@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="de" data-fach="mathe">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fragenkatalog · LMG Uetersen</title>
+  <link rel="preload" href="fonts/sourcesans3-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="kopf">
+    <div class="wrap">
+      <div class="kopf-zeile">
+        <span class="ueberzeile">LMG Uetersen · Fragenkatalog</span>
+        <nav id="faecher" aria-label="Fach"></nav>
+      </div>
+      <h1 id="titel">Impulsfragen nach Anforderungsbereich</h1>
+      <p>Fragen für Unterrichtsgespräch, Einzelauftrag, Gruppenarbeit und mündliche Prüfung – mit Erwartung.</p>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="block filter" aria-label="Auswahl und Suche">
+      <div class="zeile">
+        <span class="etikett">Stufe</span>
+        <div class="segment" id="stufen" role="group" aria-label="Stufe"></div>
+        <div class="segment" id="niveaus" role="group" aria-label="Niveau"></div>
+      </div>
+      <div class="zeile">
+        <input id="suche" type="search" placeholder="Begriff suchen, z. B. Normalenvektor, Schar, windschief …" autocomplete="off" aria-label="Fragen durchsuchen">
+        <label class="schalter"><input type="checkbox" id="alleStufen"> auch andere Stufen</label>
+      </div>
+    </section>
+    <div id="inhalt" aria-live="polite"></div>
+  </main>
+
+  <footer class="wrap fuss">
+    <p>AFB-Angaben sind die typische Einstufung – was im Unterricht schon ähnlich lief, ist höchstens AFB II. Favoriten (Herz) werden nur auf diesem Gerät gespeichert.</p>
+  </footer>
+
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

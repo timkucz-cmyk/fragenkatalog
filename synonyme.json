@@ -1,0 +1,17 @@
+[
+  ["Ableitung", "Differenzialrechnung", "Differentialrechnung", "Differenzenquotient", "Differenzialquotient", "h-Methode", "Steigung", "Tangente", "Änderungsrate"],
+  ["Integral", "Integralrechnung", "Stammfunktion", "Fläche unter", "Hauptsatz", "Bestand", "Rekonstruktion"],
+  ["Vektorprodukt", "Kreuzprodukt"],
+  ["Skalarprodukt", "orthogonal", "senkrecht", "Projektion"],
+  ["Normalenvektor", "Normale", "Koordinatenform", "Normalenform"],
+  ["Parameterform", "Richtungsvektor", "Stützvektor", "Spannvektor"],
+  ["Schar", "Scharen", "Parameter", "Büschel"],
+  ["windschief", "Lagebeziehung", "Lage", "parallel", "identisch", "Schnittpunkt"],
+  ["Winkel", "Schnittwinkel", "Kosinus", "Sinus"],
+  ["Betrag", "Länge", "Abstand"],
+  ["kollinear", "linear abhängig", "linear unabhängig", "Linearkombination", "komplanar"],
+  ["Modell", "Modellieren", "Modellannahme", "Sachkontext"],
+  ["Spurpunkt", "Spurgerade", "Achsenabschnitt"],
+  ["Ebene", "Ebenen", "Ebenengleichung"],
+  ["Gerade", "Geraden", "Geradengleichung"]
+]

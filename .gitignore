@@ -1,0 +1,6 @@
+.arbeit/
+.claude/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store

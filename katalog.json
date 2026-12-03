@@ -1,0 +1,30 @@
+{
+  "faecher": [
+    {
+      "id": "mathe", "name": "Mathe",
+      "stufen": [
+        { "id": "7", "name": "Klasse 7", "kurz": "7", "themen": [] },
+        { "id": "8", "name": "Klasse 8", "kurz": "8", "themen": [] },
+        { "id": "9", "name": "Klasse 9", "kurz": "9", "themen": [] },
+        { "id": "10", "name": "Klasse 10", "kurz": "10", "themen": [] },
+        { "id": "e", "name": "E-Phase", "kurz": "E", "niveau": true, "themen": [] },
+        { "id": "q1", "name": "Q1", "kurz": "Q1", "niveau": true, "themen": [
+          { "id": "analytische-geometrie", "titel": "Analytische Geometrie", "datei": "inhalte/mathe/q1/analytische-geometrie.json" }
+        ] },
+        { "id": "q2", "name": "Q2", "kurz": "Q2", "niveau": true, "themen": [] }
+      ]
+    },
+    {
+      "id": "physik", "name": "Physik",
+      "stufen": [
+        { "id": "7", "name": "Klasse 7", "kurz": "7", "themen": [] },
+        { "id": "8", "name": "Klasse 8", "kurz": "8", "themen": [] },
+        { "id": "9", "name": "Klasse 9", "kurz": "9", "themen": [] },
+        { "id": "10", "name": "Klasse 10", "kurz": "10", "themen": [] },
+        { "id": "e", "name": "E-Phase", "kurz": "E", "niveau": true, "themen": [] },
+        { "id": "q1", "name": "Q1", "kurz": "Q1", "niveau": true, "themen": [] },
+        { "id": "q2", "name": "Q2", "kurz": "Q2", "niveau": true, "themen": [] }
+      ]
+    }
+  ]
+}
