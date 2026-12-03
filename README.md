@@ -2,6 +2,8 @@
 
 Nachschlagewerk mit Impulsfragen für den Mathe- und Physikunterricht (LMG Uetersen), sortiert nach Fach, Stufe, Thema, Unterthema und Anforderungsbereich. Gedacht für das Unterrichtsgespräch, Einzelaufträge, Gruppenarbeiten und mündliche Prüfungen – jede Frage mit kurzer Erwartung.
 
+**Online:** https://timkucz-cmyk.github.io/fragenkatalog/
+
 ## Bedienung
 
 - Fach oben rechts, Stufe und (in E, Q1, Q2) Niveau gN/eN im Auswahlblock
