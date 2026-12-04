@@ -1,0 +1,2335 @@
+{
+ "fach": "mathe",
+ "stufe": "10",
+ "titel": "Trigonometrie",
+ "quelle": "Lerntheke 10/trigonometrie (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Katheten und Hypotenuse",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre an deinem Geodreieck, welche Seiten die Katheten sind und welche die Hypotenuse ist.",
+       "e": [
+        "Das Geodreieck ist ein rechtwinkliges Dreieck (gleichschenklig-rechtwinklig)",
+        "Hypotenuse: die lange Seite mit der Zentimeterskala, sie liegt dem rechten Winkel gegenüber",
+        "Katheten: die beiden kürzeren Seiten, sie bilden den rechten Winkel an der Spitze",
+        "die Hypotenuse ist die längste Seite"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib für das Dreieck $A(0\\mid 0)$, $B(4\\mid 0)$, $C(4\\mid 3)$ die Hypotenuse und die Katheten an.",
+       "e": [
+        "Hypotenuse $\\overline{AC}$ (Länge 5)",
+        "Katheten $\\overline{AB}$ (waagerecht, Länge 4) und $\\overline{BC}$ (senkrecht, Länge 3)",
+        "der rechte Winkel liegt bei $B$, weil dort eine waagerechte und eine senkrechte Seite zusammentreffen"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K6",
+       "f": "In einem rechtwinkligen Dreieck ist $\\alpha$ einer der beiden spitzen Winkel. Gib an, welche Seiten an $\\alpha$ anliegen und welche Seite $\\alpha$ gegenüberliegt.",
+       "e": [
+        "An $\\alpha$ liegen die Hypotenuse und eine Kathete an",
+        "die andere Kathete liegt $\\alpha$ gegenüber",
+        "die Hypotenuse liegt an beiden spitzen Winkeln an, nur dem rechten Winkel liegt sie gegenüber"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Ein rechtwinkliges Dreieck hat die Seitenlängen $7\\,\\mathrm{cm}$, $24\\,\\mathrm{cm}$ und $25\\,\\mathrm{cm}$. Gib an, welche Seiten die Katheten sind.",
+       "e": [
+        "Katheten: $7\\,\\mathrm{cm}$ und $24\\,\\mathrm{cm}$",
+        "die Hypotenuse ist immer die längste Seite, hier $25\\,\\mathrm{cm}$",
+        "der rechte Winkel liegt zwischen den beiden Katheten, also der 25-cm-Seite gegenüber",
+        "Kontrolle: $7^2+24^2=49+576=625=25^2$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein rechtwinkliges Dreieck ist so gezeichnet, dass eine Seite waagerecht unten liegt und der rechte Winkel oben gegenüber. Jonas zeigt auf eine der schrägen Seiten und sagt: „Das ist die Hypotenuse, sie ist ja schräg.“ Erkläre seinen Fehler.",
+       "e": [
+        "Die Hypotenuse ist die Seite gegenüber dem rechten Winkel, hier die waagerechte untere Seite",
+        "die beiden schrägen Seiten bilden den rechten Winkel, sie sind die Katheten",
+        "ob eine Seite schräg, waagerecht oder senkrecht gezeichnet ist, spielt keine Rolle"
+       ],
+       "fv": "Die Hypotenuse ist immer die schräge Seite, die Katheten liegen waagerecht und senkrecht."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Lea nennt in einem stumpfwinkligen Dreieck die längste Seite Hypotenuse und die anderen beiden Seiten Katheten. Beurteile ihr Vorgehen.",
+       "e": [
+        "Nicht richtig: Katheten und Hypotenuse gibt es nur in rechtwinkligen Dreiecken",
+        "die längste Seite liegt hier dem stumpfen Winkel gegenüber, nicht einem rechten",
+        "die Namen würden in die Irre führen, denn Regeln wie der Satz des Pythagoras gelten in diesem Dreieck nicht"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Im spitzwinkligen Dreieck $ABC$ ist $D$ der Fußpunkt der Höhe $h_c$ auf der Seite $c$. Gib in den Teildreiecken $ADC$ und $DBC$ jeweils die Hypotenuse an.",
+       "e": [
+        "Beide Teildreiecke haben bei $D$ einen rechten Winkel",
+        "im Dreieck $ADC$ ist $b=\\overline{AC}$ die Hypotenuse, Katheten sind $\\overline{AD}$ und $h_c$",
+        "im Dreieck $DBC$ ist $a=\\overline{BC}$ die Hypotenuse, Katheten sind $\\overline{DB}$ und $h_c$",
+        "$h_c$ ist in beiden Teildreiecken Kathete; so entstehen rechtwinklige Dreiecke in einem Dreieck ohne rechten Winkel"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein senkrechter Antennenmast ist mit einem straff gespannten Seil von seiner Spitze zu einem Haken im waagerechten Boden gesichert. Gib an, welche Strecken in diesem Modell die Katheten und welche die Hypotenuse sind.",
+       "e": [
+        "Hypotenuse: das Seil von der Mastspitze bis zum Haken",
+        "Katheten: der Mast vom Fuß bis zur Spitze und die Bodenstrecke vom Mastfuß bis zum Haken",
+        "der rechte Winkel liegt am Mastfuß",
+        "Annahmen: Mast genau senkrecht, Boden waagerecht, Seil gerade gespannt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Eine Kathete kann genauso lang sein wie die Hypotenuse, wenn die andere Kathete sehr kurz ist.“",
+       "e": [
+        "Falsch: Die Hypotenuse ist immer länger als jede Kathete",
+        "Begründung: Sie liegt dem größten Winkel ($90°$) gegenüber, oder mit Pythagoras $c^2=a^2+b^2>a^2$",
+        "wird die andere Kathete immer kürzer, nähert sich die Hypotenuse der Kathete nur an",
+        "bei Länge 0 gäbe es kein Dreieck mehr, nur noch eine Strecke"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein rechtwinkliges Dreieck kann gleichschenklig sein, aber niemals gleichseitig.“",
+       "e": [
+        "Die Aussage stimmt",
+        "gleichschenklig: Die beiden Katheten sind gleich lang, die spitzen Winkel sind dann je $45°$",
+        "gleichseitig geht nicht: Die Hypotenuse ist immer länger als die Katheten",
+        "auch über die Winkel: Gleichseitige Dreiecke haben drei $60°$-Winkel, also keinen rechten"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Auf einer Wanderkarte ist ein gerader Weg, der gleichmäßig einen Hang hinaufführt, $800\\,\\mathrm{m}$ lang. Beurteile, ob man beim Wandern auf diesem Weg $800\\,\\mathrm{m}$ zurücklegt.",
+       "e": [
+        "Nein, etwas mehr: Die Karte zeigt die waagerechte Strecke",
+        "im Modell ist die Kartenstrecke eine Kathete, der Höhenunterschied die andere Kathete, der echte Weg die Hypotenuse",
+        "Beispiel: bei $150\\,\\mathrm{m}$ Höhenunterschied etwa $\\sqrt{800^2+150^2}\\,\\mathrm{m}\\approx 814\\,\\mathrm{m}$",
+        "Modellannahmen: gerader Weg, gleichmäßige Steigung; bei flachen Wegen ist der Unterschied klein"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Im Dreieck $ABC$ ist der Winkel bei $A$ stumpf. Untersuche, wo die Höhe von $C$ auf die Gerade $AB$ liegt und welche Seiten in den entstehenden rechtwinkligen Dreiecken Hypotenusen sind.",
+       "e": [
+        "Die Höhe liegt außerhalb des Dreiecks: Ihr Fußpunkt $D$ liegt auf der Verlängerung von $\\overline{AB}$ über $A$ hinaus",
+        "rechtwinklige Dreiecke $ADC$ und $DBC$ mit dem rechten Winkel bei $D$",
+        "Hypotenusen: $b=\\overline{AC}$ und $a=\\overline{BC}$; $h_c$ ist jeweils Kathete",
+        "das Dreieck $ABC$ ist das große Dreieck $DBC$ ohne das kleine Dreieck $ADC$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Satz des Pythagoras",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Drachen hängt an einer $50\\,\\mathrm{m}$ langen, straff gespannten Schnur. Er steht waagerecht gemessen $30\\,\\mathrm{m}$ von der Hand entfernt. Berechne, wie hoch er über der Hand fliegt.",
+       "e": [
+        "$40\\,\\mathrm{m}$ über der Hand",
+        "die Schnur ist die Hypotenuse, gesucht ist eine Kathete",
+        "$\\sqrt{50^2-30^2}\\,\\mathrm{m}=\\sqrt{1600}\\,\\mathrm{m}=40\\,\\mathrm{m}$",
+        "Annahmen: Schnur gerade, Boden waagerecht; über dem Boden kommt noch die Handhöhe dazu"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was der Satz des Pythagoras über die Quadrate aussagt, die man auf die drei Seiten eines rechtwinkligen Dreiecks zeichnet.",
+       "e": [
+        "Die beiden Kathetenquadrate haben zusammen denselben Flächeninhalt wie das Hypotenusenquadrat",
+        "als Gleichung: $a^2+b^2=c^2$, wenn $c$ die Hypotenuse ist",
+        "das Hypotenusenquadrat ist das größte der drei Quadrate"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein Quadrat mit der Seitenlänge $5\\,\\mathrm{cm}$ wird durch eine Diagonale in zwei Dreiecke geteilt. Gib die Länge der Diagonale exakt an.",
+       "e": [
+        "$5\\sqrt{2}\\,\\mathrm{cm}\\approx 7{,}07\\,\\mathrm{cm}$",
+        "die Dreiecke sind gleichschenklig-rechtwinklig, die Diagonale ist ihre Hypotenuse",
+        "$d^2=5^2+5^2=50$, also $d=\\sqrt{50}=5\\sqrt{2}$"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, woran du erkennst, ob du beim Satz des Pythagoras die Quadrate addieren oder subtrahieren musst.",
+       "e": [
+        "Zuerst den rechten Winkel und damit die Hypotenuse bestimmen",
+        "Hypotenuse gesucht: Kathetenquadrate addieren, $c=\\sqrt{a^2+b^2}$",
+        "Kathete gesucht: vom Hypotenusenquadrat das Quadrat der bekannten Kathete subtrahieren, $a=\\sqrt{c^2-b^2}$",
+        "Kontrolle: Eine berechnete Kathete muss kürzer sein als die Hypotenuse"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Im Dreieck $ABC$ liegt der rechte Winkel bei $B$, es ist $a=12\\,\\mathrm{cm}$ und $b=13\\,\\mathrm{cm}$. Lukas rechnet $c=\\sqrt{12^2+13^2}\\,\\mathrm{cm}\\approx 17{,}7\\,\\mathrm{cm}$. Erkläre seinen Fehler.",
+       "e": [
+        "Der rechte Winkel liegt bei $B$, also ist $b$ die Hypotenuse, nicht $c$",
+        "Lukas hat $a^2+b^2=c^2$ auswendig benutzt, ohne auf die Lage des rechten Winkels zu achten",
+        "richtig: $c=\\sqrt{13^2-12^2}\\,\\mathrm{cm}=\\sqrt{25}\\,\\mathrm{cm}=5\\,\\mathrm{cm}$"
+       ],
+       "fv": "Der Satz des Pythagoras heißt immer $a^2+b^2=c^2$, egal wo der rechte Winkel liegt."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Mia hat für ein rechtwinkliges Dreieck die Katheten $4{,}8\\,\\mathrm{cm}$ und $6{,}4\\,\\mathrm{cm}$ und die Hypotenuse $8{,}6\\,\\mathrm{cm}$ berechnet. Beurteile mit dem Satz des Pythagoras, ob ihre Werte zusammenpassen.",
+       "e": [
+        "Die Werte passen nicht zusammen, mindestens einer ist falsch",
+        "$4{,}8^2+6{,}4^2=23{,}04+40{,}96=64$, also müsste die Hypotenuse $8{,}0\\,\\mathrm{cm}$ lang sein",
+        "$8{,}6^2=73{,}96\\neq 64$",
+        "Pythagoras eignet sich als Probe, wenn alle drei Seiten auf anderem Weg berechnet wurden"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein gleichseitiges Dreieck hat die Seitenlänge $6\\,\\mathrm{cm}$. Berechne seine Höhe.",
+       "e": [
+        "$h=3\\sqrt{3}\\,\\mathrm{cm}\\approx 5{,}20\\,\\mathrm{cm}$",
+        "die Höhe teilt das Dreieck in zwei rechtwinklige Dreiecke mit der Hypotenuse $6\\,\\mathrm{cm}$ und der Kathete $3\\,\\mathrm{cm}$ (halbe Seite)",
+        "$h=\\sqrt{6^2-3^2}\\,\\mathrm{cm}=\\sqrt{27}\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Ein Segelboot fährt $9\\,\\mathrm{km}$ nach Osten, dann $5\\,\\mathrm{km}$ nach Norden und dann noch $3\\,\\mathrm{km}$ nach Osten. Bestimme seine Entfernung vom Start.",
+       "e": [
+        "$13\\,\\mathrm{km}$",
+        "insgesamt $9\\,\\mathrm{km}+3\\,\\mathrm{km}=12\\,\\mathrm{km}$ nach Osten und $5\\,\\mathrm{km}$ nach Norden",
+        "diese beiden Strecken sind die Katheten eines rechtwinkligen Dreiecks: $\\sqrt{12^2+5^2}\\,\\mathrm{km}=\\sqrt{169}\\,\\mathrm{km}$"
+       ],
+       "fv": "Pythagoras nur mit den Teilstrecken 9 km und 5 km rechnen und die letzten 3 km einfach addieren."
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Ein rechtwinkliges Dreieck hat die Katheten $3\\,\\mathrm{cm}$ und $4\\,\\mathrm{cm}$. Begründe, warum du mit dem Satz des Pythagoras zwar die Hypotenuse, aber nicht die spitzen Winkel berechnen kannst.",
+       "e": [
+        "Der Satz verknüpft nur die drei Seitenlängen, Winkel kommen darin außer dem rechten nicht vor",
+        "die Winkel sind durch die drei Seiten festgelegt (SSS), aber es fehlt eine Rechenregel zwischen Seite und Winkel",
+        "ohne eine solche Regel bleibt nur Zeichnen und Messen (etwa $37°$ und $53°$)",
+        "genau diese Verbindung von Seitenverhältnissen und Winkeln liefert die Trigonometrie"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Verdoppelt man in einem rechtwinkligen Dreieck eine Kathete, verdoppelt sich auch die Hypotenuse.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Katheten $3\\,\\mathrm{cm}$ und $4\\,\\mathrm{cm}$, Hypotenuse $5\\,\\mathrm{cm}$; mit $6\\,\\mathrm{cm}$ statt $3\\,\\mathrm{cm}$ wird die Hypotenuse $\\sqrt{52}\\,\\mathrm{cm}\\approx 7{,}21\\,\\mathrm{cm}$, nicht $10\\,\\mathrm{cm}$",
+        "die Hypotenuse hängt über die Quadrate von beiden Katheten ab, nicht proportional von einer",
+        "verdoppeln sich beide Katheten, verdoppelt sich auch die Hypotenuse (ähnliches Dreieck)"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Schrank ist $2{,}20\\,\\mathrm{m}$ hoch und $60\\,\\mathrm{cm}$ tief. Er liegt auf dem Rücken und soll in einem $2{,}25\\,\\mathrm{m}$ hohen Raum durch Kippen aufgerichtet werden. Beurteile, ob das klappt.",
+       "e": [
+        "Nein, er stößt beim Kippen an die Decke",
+        "beim Kippen um die untere Kante ragt die Diagonale der Seitenfläche zeitweise senkrecht nach oben",
+        "Diagonale: $\\sqrt{2{,}20^2+0{,}60^2}\\,\\mathrm{m}=\\sqrt{5{,}2}\\,\\mathrm{m}\\approx 2{,}28\\,\\mathrm{m}>2{,}25\\,\\mathrm{m}$",
+        "Modellannahmen: Seitenfläche als Rechteck, Kippen um eine feste Kante; in der Praxis hebt oder schiebt man beim Aufrichten"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ben sagt: „Ein Dreieck mit den Seiten $1\\,\\mathrm{cm}$, $1\\,\\mathrm{cm}$ und $1{,}4\\,\\mathrm{cm}$ ist rechtwinklig.“ Beurteile seine Aussage.",
+       "e": [
+        "Nicht genau: $1^2+1^2=2$, aber $1{,}4^2=1{,}96$",
+        "rechtwinklig wäre es erst mit der Hypotenuse $\\sqrt{2}\\,\\mathrm{cm}\\approx 1{,}414\\,\\mathrm{cm}$, und $\\sqrt{2}$ ist keine abbrechende Dezimalzahl",
+        "die 1,4-cm-Seite ist etwas zu kurz, der Winkel ihr gegenüber ist etwas kleiner als $90°$ (etwa $89°$)",
+        "in einer Zeichnung sieht man den Unterschied nicht; exakt rechtwinklig ist das Dreieck trotzdem nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Innenwinkelsumme",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Innenwinkelsumme für die beiden spitzen Winkel eines rechtwinkligen Dreiecks bedeutet.",
+       "e": [
+        "Die beiden spitzen Winkel ergeben zusammen immer $90°$",
+        "denn $180°-90°=90°$ bleiben für die beiden anderen Winkel",
+        "kennt man einen spitzen Winkel $\\alpha$, ist der andere $90°-\\alpha$"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "In einem Drachenviereck ist der Winkel an der Spitze $60°$ groß, der gegenüberliegende Winkel $100°$. Die beiden übrigen Winkel sind gleich groß. Bestimme sie.",
+       "e": [
+        "Beide sind $100°$ groß",
+        "Innenwinkelsumme im Viereck: $360°$",
+        "$(360°-60°-100°):2=200°:2=100°$"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass ein Dreieck höchstens einen stumpfen Winkel haben kann.",
+       "e": [
+        "Zwei stumpfe Winkel wären zusammen schon mehr als $180°$",
+        "die Innenwinkelsumme beträgt aber genau $180°$, und der dritte Winkel muss größer als $0°$ sein",
+        "ebenso kann ein Dreieck höchstens einen rechten Winkel haben"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Rechteck wird durch eine Diagonale in zwei Dreiecke geteilt. Die Diagonale schließt mit der langen Seite einen Winkel von $28°$ ein. Gib die Winkel der beiden Teildreiecke an.",
+       "e": [
+        "Beide Teildreiecke haben die Winkel $90°$, $28°$ und $62°$",
+        "der rechte Winkel ist eine Ecke des Rechtecks",
+        "$180°-90°-28°=62°$; im zweiten Dreieck liegt der $28°$-Winkel an der gegenüberliegenden Ecke (Wechselwinkel)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "In einem rechtwinkligen Dreieck ist $\\alpha=35°$. Nils berechnet den anderen spitzen Winkel so: $\\beta=180°-35°=145°$. Erkläre seinen Fehler.",
+       "e": [
+        "Nils hat den rechten Winkel vergessen",
+        "richtig: $\\beta=180°-90°-35°=55°$",
+        "Kontrolle: $145°$ ist stumpf, ein rechtwinkliges Dreieck hat aber außer dem rechten nur spitze Winkel"
+       ]
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Lea sagt: „Ein Viereck mit zwei rechten Winkeln ist ein Rechteck.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "die beiden anderen Winkel müssen zusammen nur $360°-180°=180°$ ergeben",
+        "Gegenbeispiel: Trapez mit den Winkeln $90°$, $90°$, $60°$ und $120°$",
+        "erst bei drei rechten Winkeln ist auch der vierte $90°$"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Eine Raute hat einen Innenwinkel von $70°$. Die beiden Diagonalen zerlegen die Raute in vier rechtwinklige Dreiecke. Gib die Winkel dieser Dreiecke an.",
+       "e": [
+        "Jedes Teildreieck hat die Winkel $90°$, $35°$ und $55°$",
+        "die Diagonalen einer Raute stehen senkrecht aufeinander und halbieren die Innenwinkel",
+        "die anderen Innenwinkel der Raute sind $180°-70°=110°$, halbiert $55°$",
+        "Kontrolle: $90°+35°+55°=180°$"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Zelt hat als Querschnitt ein gleichschenkliges Dreieck. Die Zeltwände dürfen mit dem Boden höchstens einen Winkel von $60°$ einschließen. Bestimme, wie groß der Winkel an der Zeltspitze mindestens sein muss.",
+       "e": [
+        "Mindestens $60°$",
+        "die Wände bilden mit dem Boden die beiden gleich großen Basiswinkel",
+        "Winkel an der Spitze: $180°-2\\cdot\\text{Basiswinkel}\\ge 180°-2\\cdot 60°=60°$",
+        "je flacher die Wände, desto größer der Winkel an der Spitze"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Lisa zerlegt ein Sechseck vom Mittelpunkt aus in sechs Dreiecke und schließt: „Die Innenwinkelsumme des Sechsecks ist $6\\cdot 180°=1080°$.“ Beurteile ihre Überlegung.",
+       "e": [
+        "Falsch, richtig sind $720°$",
+        "die Winkel der sechs Dreiecke am Mittelpunkt gehören nicht zu den Innenwinkeln des Sechsecks, sie ergeben zusammen $360°$",
+        "$1080°-360°=720°$",
+        "allgemein für ein $n$-Eck: $(n-2)\\cdot 180°$, beim Viereck $360°$"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Untersuche, ob die Innenwinkelsumme von $360°$ auch für ein Viereck gilt, das wie eine Pfeilspitze nach innen geknickt ist.",
+       "e": [
+        "Ja, auch dann beträgt sie $360°$",
+        "der Innenwinkel an der eingeknickten Ecke ist größer als $180°$ (überstumpf)",
+        "die Diagonale von dieser Ecke aus liegt innen und teilt das Viereck in zwei Dreiecke: $2\\cdot 180°=360°$",
+        "Beispiel: $30°$, $40°$, $30°$ und $260°$"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K4",
+       "f": "Bei der Vermessung eines dreieckigen Feldes misst Ali zwei Winkel und berechnet den dritten, Ben misst alle drei Winkel. Beurteile die beiden Vorgehensweisen.",
+       "e": [
+        "Bens Vorgehen ist besser, weil er eine Kontrolle hat",
+        "bei Ali stecken die Messfehler der beiden gemessenen Winkel unbemerkt im berechneten dritten",
+        "bei Ben zeigt die Summe, ob er sich vermessen hat: Sie sollte $180°$ sein, eine kleine Abweichung kann man auf die drei Winkel verteilen",
+        "Alis Weg ist schneller und genügt, wenn die Messung sehr genau ist"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „In einem Dreieck kann man aus zwei Winkeln immer den dritten berechnen, aus zwei Seiten aber nicht immer die dritte.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Winkel: Die Summe ist immer $180°$, der dritte ist $180°$ minus die beiden bekannten",
+        "Seiten: Für die Seitenlängen gibt es keine feste Summe, die dritte Seite hängt vom Winkel zwischen den beiden ab",
+        "nur mit einem rechten Winkel hilft der Satz des Pythagoras, sonst braucht man den eingeschlossenen Winkel (später Kosinussatz)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Ähnliche Dreiecke",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum zwei rechtwinklige Dreiecke schon ähnlich sind, wenn sie in einem spitzen Winkel übereinstimmen.",
+       "e": [
+        "Beide haben einen rechten Winkel und den gleichen spitzen Winkel",
+        "der dritte Winkel ist dann wegen der Innenwinkelsumme ebenfalls gleich: $90°$ minus den spitzen Winkel",
+        "Dreiecke, die in allen Winkeln übereinstimmen, sind ähnlich",
+        "also stimmen auch die Verhältnisse entsprechender Seiten überein"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein rechtwinkliges Dreieck hat die Katheten $5\\,\\mathrm{cm}$ und $12\\,\\mathrm{cm}$ und die Hypotenuse $13\\,\\mathrm{cm}$. Ein ähnliches Dreieck hat die Hypotenuse $6{,}5\\,\\mathrm{cm}$. Bestimme seine Katheten.",
+       "e": [
+        "$2{,}5\\,\\mathrm{cm}$ und $6\\,\\mathrm{cm}$",
+        "Streckfaktor $k=\\frac{6{,}5}{13}=0{,}5$",
+        "alle Seiten mit $0{,}5$ multiplizieren"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "An einer Geraden ist ein Steigungsdreieck 2 Einheiten breit und 1 Einheit hoch. Ein zweites Steigungsdreieck an derselben Geraden ist 6 Einheiten breit. Gib seine Höhe an.",
+       "e": [
+        "3 Einheiten",
+        "Steigungsdreiecke an derselben Geraden sind ähnlich: rechter Winkel und gleicher Winkel zwischen Gerade und Waagerechter",
+        "das Verhältnis Höhe zu Breite ist gleich: $\\frac{1}{2}=\\frac{3}{6}=0{,}5$, das ist die Steigung"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass alle gleichschenklig-rechtwinkligen Dreiecke zueinander ähnlich sind.",
+       "e": [
+        "Alle haben dieselben Winkel: $90°$, $45°$ und $45°$",
+        "die Basiswinkel sind gleich groß und ergeben zusammen $90°$",
+        "gleiche Winkel bedeutet ähnlich, nur die Größe ist verschieden"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein rechtwinkliges Dreieck hat die Katheten $3\\,\\mathrm{cm}$ und $4\\,\\mathrm{cm}$. Ein ähnliches Dreieck hat eine $6\\,\\mathrm{cm}$ lange Kathete. Ben sagt: „Die andere Kathete ist dann $8\\,\\mathrm{cm}$ lang.“ Beurteile seine Aussage.",
+       "e": [
+        "Nicht sicher, es gibt zwei Möglichkeiten",
+        "entspricht die 6-cm-Kathete der 3-cm-Kathete: $k=2$, die andere ist $8\\,\\mathrm{cm}$",
+        "entspricht sie der 4-cm-Kathete: $k=1{,}5$, die andere ist $4{,}5\\,\\mathrm{cm}$",
+        "man muss wissen, welche Seiten einander entsprechen (z. B. über den gleichen gegenüberliegenden Winkel)"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein kleines rechtwinkliges Dreieck hat die Katheten $3\\,\\mathrm{cm}$ und $5\\,\\mathrm{cm}$. Ein ähnliches großes hat die kürzere Kathete $4{,}5\\,\\mathrm{cm}$. Mia rechnet für die längere Kathete $5\\,\\mathrm{cm}+1{,}5\\,\\mathrm{cm}=6{,}5\\,\\mathrm{cm}$. Erkläre ihren Fehler.",
+       "e": [
+        "Mia hat addiert statt multipliziert",
+        "bei ähnlichen Dreiecken werden alle Seiten mit demselben Faktor gestreckt: $k=\\frac{4{,}5}{3}=1{,}5$",
+        "richtig: $5\\,\\mathrm{cm}\\cdot 1{,}5=7{,}5\\,\\mathrm{cm}$",
+        "Kontrolle: Das Verhältnis der Katheten muss gleich bleiben, $\\frac{3}{5}=\\frac{4{,}5}{7{,}5}=0{,}6$"
+       ],
+       "fv": "Bei ähnlichen Figuren kommt zu jeder Seite derselbe Betrag dazu."
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Untersuche, ob zwei rechtwinklige Dreiecke mit den Katheten $4\\,\\mathrm{cm}$ und $10\\,\\mathrm{cm}$ bzw. $6\\,\\mathrm{cm}$ und $15\\,\\mathrm{cm}$ ähnlich sind.",
+       "e": [
+        "Ja, sie sind ähnlich",
+        "Katheten: $\\frac{6}{4}=\\frac{15}{10}=1{,}5$",
+        "Hypotenusen mit Pythagoras: $\\sqrt{116}\\,\\mathrm{cm}\\approx 10{,}77\\,\\mathrm{cm}$ und $\\sqrt{261}\\,\\mathrm{cm}\\approx 16{,}16\\,\\mathrm{cm}$, Verhältnis ebenfalls $1{,}5$",
+        "alle drei Seitenverhältnisse stimmen überein"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Straße steigt gleichmäßig an. Nach $200\\,\\mathrm{m}$ Fahrt entlang der Straße ist man $16\\,\\mathrm{m}$ höher. Bestimme, wie viel höher man nach $750\\,\\mathrm{m}$ Fahrt ist.",
+       "e": [
+        "$60\\,\\mathrm{m}$ höher",
+        "Straße, Höhenunterschied und Waagerechte bilden rechtwinklige Dreiecke mit gleichem Steigungswinkel, sie sind ähnlich",
+        "das Verhältnis Höhe zu Fahrstrecke bleibt gleich: $\\frac{16}{200}=0{,}08$",
+        "$750\\,\\mathrm{m}\\cdot 0{,}08=60\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Haben zwei rechtwinklige Dreiecke dasselbe Verhältnis von kürzerer Kathete zu Hypotenuse, dann sind sie ähnlich.“",
+       "e": [
+        "Die Aussage stimmt",
+        "streckt man das erste Dreieck mit $k$ = Verhältnis der Hypotenusen, stimmen Hypotenuse und kürzere Kathete mit dem zweiten überein",
+        "die dritte Seite ist nach Pythagoras durch die beiden anderen festgelegt, also stimmt auch sie überein",
+        "damit sind alle Seitenverhältnisse gleich; auch die Winkel sind gleich"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "In einem rechtwinkligen Dreieck wird die Höhe auf die Hypotenuse eingezeichnet. Untersuche, ob die beiden Teildreiecke zum großen Dreieck ähnlich sind.",
+       "e": [
+        "Ja, alle drei Dreiecke sind zueinander ähnlich",
+        "jedes Teildreieck hat einen rechten Winkel am Fußpunkt der Höhe",
+        "jedes Teildreieck hat außerdem einen spitzen Winkel mit dem großen Dreieck gemeinsam",
+        "zwei gleiche Winkel genügen, der dritte folgt aus der Innenwinkelsumme"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "K4",
+       "f": "Ali und Ben sollen in einem rechtwinkligen Dreieck mit einem $35°$-Winkel das Verhältnis der gegenüberliegenden Kathete zur Hypotenuse durch Zeichnen und Messen bestimmen. Ali zeichnet die Hypotenuse $4\\,\\mathrm{cm}$ lang, Ben $20\\,\\mathrm{cm}$. Beurteile, wessen Ergebnis genauer ist.",
+       "e": [
+        "Bens Ergebnis ist voraussichtlich genauer",
+        "theoretisch erhalten beide dasselbe Verhältnis (etwa 0,57), weil die Dreiecke ähnlich sind",
+        "der Messfehler ist bei beiden etwa gleich groß (rund $1\\,\\mathrm{mm}$), bezogen auf die längere Strecke bei Ben aber viel kleiner",
+        "Ali kann etwa zwischen 0,55 und 0,60 liegen, Ben nur zwischen 0,57 und 0,58"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Ein rechtwinkliges Dreieck mit den Katheten $3\\,\\mathrm{cm}$ und $4\\,\\mathrm{cm}$ wird zu einem ähnlichen Dreieck mit der Hypotenuse $1\\,\\mathrm{cm}$ verkleinert. Untersuche, wie die neuen Katheten mit den Seitenverhältnissen des alten Dreiecks zusammenhängen.",
+       "e": [
+        "Die neuen Katheten sind $0{,}6\\,\\mathrm{cm}$ und $0{,}8\\,\\mathrm{cm}$",
+        "alte Hypotenuse $5\\,\\mathrm{cm}$, Streckfaktor $k=\\frac{1}{5}=0{,}2$",
+        "$0{,}6=\\frac{3}{5}$ und $0{,}8=\\frac{4}{5}$: Die Katheten sind genau die Verhältnisse Kathete zu Hypotenuse",
+        "bei Hypotenuse 1 werden Seitenverhältnisse zu Längen; diese Idee nutzt der Einheitskreis"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Bruchgleichungen umformen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $0{,}8=\\frac{6}{x}$ nach $x$ auflöst.",
+       "e": [
+        "$x=7{,}5$",
+        "mit $x$ multiplizieren: $0{,}8\\cdot x=6$",
+        "durch $0{,}8$ teilen: $x=\\frac{6}{0{,}8}=7{,}5$",
+        "Probe: $\\frac{6}{7{,}5}=0{,}8$"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Stelle die Gleichung $q=\\frac{a}{c}$ nach $c$ um.",
+       "e": [
+        "$c=\\frac{a}{q}$",
+        "mit $c$ multiplizieren: $q\\cdot c=a$, dann durch $q$ teilen",
+        "Beispiel: $q=0{,}6$ und $a=3$ ergibt $c=\\frac{3}{0{,}6}=5$"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Rechnung, ob die Lösung der Gleichung $\\frac{7}{x}=0{,}35$ größer oder kleiner als 7 ist.",
+       "e": [
+        "Größer als 7 (genau $x=20$)",
+        "7 geteilt durch $x$ ergibt weniger als 1, also muss der Nenner größer als der Zähler sein",
+        "wäre $x=7$, käme 1 heraus; wäre $x$ kleiner als 7, käme mehr als 1 heraus"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "In einem rechtwinkligen Dreieck ist das Verhältnis einer Kathete zur Hypotenuse $0{,}28$. Die Hypotenuse ist $25\\,\\mathrm{cm}$ lang. Berechne die Kathete.",
+       "e": [
+        "$7\\,\\mathrm{cm}$",
+        "Ansatz: $0{,}28=\\frac{x}{25\\,\\mathrm{cm}}$",
+        "mit $25\\,\\mathrm{cm}$ multiplizieren: $x=0{,}28\\cdot 25\\,\\mathrm{cm}=7\\,\\mathrm{cm}$",
+        "Kontrolle: Die Kathete ist kürzer als die Hypotenuse"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ole löst die Gleichung $0{,}6=\\frac{5}{x}$ so: $x=5\\cdot 0{,}6=3$. Erkläre seinen Fehler.",
+       "e": [
+        "Ole hat gerechnet, als stünde $x$ im Zähler",
+        "richtig: mit $x$ multiplizieren, $0{,}6\\cdot x=5$, dann durch $0{,}6$ teilen: $x=\\frac{5}{0{,}6}\\approx 8{,}33$",
+        "Probe deckt den Fehler auf: $\\frac{5}{3}\\approx 1{,}67\\neq 0{,}6$"
+       ],
+       "fv": "Steht $x$ im Nenner, wird trotzdem mit der Zahl multipliziert."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tom sagt: „Bei $0{,}4=\\frac{x}{8}$ und bei $0{,}4=\\frac{8}{x}$ kommt für $x$ dasselbe heraus.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch",
+        "$0{,}4=\\frac{x}{8}$ ergibt $x=0{,}4\\cdot 8=3{,}2$",
+        "$0{,}4=\\frac{8}{x}$ ergibt $x=\\frac{8}{0{,}4}=20$",
+        "Überschlag: Im ersten Fall muss $x$ kleiner als 8 sein, im zweiten größer"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Bei einer Treppe soll das Verhältnis Stufenhöhe zu Stufentiefe $0{,}6$ betragen. Eine Stufe ist $17\\,\\mathrm{cm}$ hoch. Berechne, wie tief sie sein muss.",
+       "e": [
+        "Etwa $28{,}3\\,\\mathrm{cm}$",
+        "Ansatz: $0{,}6=\\frac{17\\,\\mathrm{cm}}{x}$, die gesuchte Größe steht im Nenner",
+        "$x=\\frac{17\\,\\mathrm{cm}}{0{,}6}\\approx 28{,}3\\,\\mathrm{cm}$",
+        "plausibel: Die Tiefe ist größer als die Höhe, weil das Verhältnis kleiner als 1 ist"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "In einem rechtwinkligen Dreieck gilt für die Katheten $\\frac{a}{b}=0{,}75$ und $a=6\\,\\mathrm{cm}$. Berechne die Hypotenuse.",
+       "e": [
+        "$c=10\\,\\mathrm{cm}$",
+        "$0{,}75=\\frac{6\\,\\mathrm{cm}}{b}$ ergibt $b=\\frac{6\\,\\mathrm{cm}}{0{,}75}=8\\,\\mathrm{cm}$",
+        "Pythagoras: $c=\\sqrt{6^2+8^2}\\,\\mathrm{cm}=10\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "In einem rechtwinkligen Dreieck ist eine Kathete $5\\,\\mathrm{cm}$ lang, $x$ ist die Länge der Hypotenuse. Untersuche, welche Werte $q$ in der Gleichung $q=\\frac{5}{x}$ annehmen kann.",
+       "e": [
+        "Nur Werte zwischen 0 und 1, also $0<q<1$",
+        "die Hypotenuse ist länger als die Kathete, also $x>5$ und damit $\\frac{5}{x}<1$",
+        "je länger die Hypotenuse, desto näher liegt $q$ an 0; ist sie kaum länger als $5\\,\\mathrm{cm}$, liegt $q$ knapp unter 1",
+        "für $q\\ge 1$ hätte die Gleichung zwar Lösungen, aber kein passendes Dreieck"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Kim sagt: „Steht $x$ im Zähler, multipliziere ich, steht $x$ im Nenner, teile ich.“ Beurteile ihre Regel.",
+       "e": [
+        "Für einfache Gleichungen wie $q=\\frac{x}{a}$ und $q=\\frac{a}{x}$ stimmt sie: $x=q\\cdot a$ bzw. $x=\\frac{a}{q}$",
+        "unklar bleibt, was durch was geteilt wird: Es heißt $\\frac{a}{q}$, nicht $\\frac{q}{a}$",
+        "bei Nennern wie $x+2$ hilft die Regel nicht, dort multipliziert man zuerst mit dem ganzen Nenner",
+        "sicherer ist es, jeden Schritt als Äquivalenzumformung aufzuschreiben"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Lisa rundet in der Gleichung $\\frac{5}{x}=0{,}58$ den Wert $0{,}58$ auf $0{,}6$. Beurteile, wie sich das auf das Ergebnis für $x$ auswirkt.",
+       "e": [
+        "$x$ wird etwa $0{,}29$ zu klein: $\\frac{5}{0{,}6}\\approx 8{,}33$ statt $\\frac{5}{0{,}58}\\approx 8{,}62$",
+        "der Rundungsfehler von etwa $3\\,\\%$ im Verhältnis überträgt sich auf etwa $3\\,\\%$ im Ergebnis",
+        "ein größerer Wert im Nenner der Umformung $\\frac{5}{q}$ macht $x$ kleiner",
+        "deshalb Zwischenergebnisse nicht runden, sondern mit dem genauen Wert weiterrechnen"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lea sagt: „Verdoppelt sich $q$, dann halbiert sich $x$ bei $q=\\frac{5}{x}$, aber verdoppelt sich bei $q=\\frac{x}{5}$.“ Beurteile ihre Aussage.",
+       "e": [
+        "Die Aussage stimmt",
+        "aus $q=\\frac{5}{x}$ folgt $x=\\frac{5}{q}$: $x$ ist antiproportional zu $q$",
+        "aus $q=\\frac{x}{5}$ folgt $x=5\\cdot q$: $x$ ist proportional zu $q$",
+        "Beispiel: $q=0{,}4$ und $q=0{,}8$ ergeben $x=12{,}5$ und $x=6{,}25$ bzw. $x=2$ und $x=4$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Einheitskreis und Seitenverhältnisse",
+   "titel": "Sinus und Kosinus am Einheitskreis",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, wie man am Einheitskreis den Sinus und den Kosinus eines Winkels $\\alpha$ abliest.",
+       "e": [
+        "Einheitskreis: Kreis um den Ursprung mit dem Radius 1",
+        "den Winkel $\\alpha$ von der positiven $x$-Achse aus abtragen, der freie Schenkel schneidet den Kreis im Punkt $P$",
+        "die $x$-Koordinate von $P$ ist $\\cos\\alpha$, die $y$-Koordinate ist $\\sin\\alpha$, also $P(\\cos\\alpha\\mid\\sin\\alpha)$"
+       ],
+       "fv": "Sinus und Kosinus werden vertauscht – der Sinus gehört zur Höhe ($y$), der Kosinus zur waagerechten Lage ($x$)."
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Zum Winkel $\\alpha$ gehört am Einheitskreis der Punkt $P(-0{,}28\\mid 0{,}96)$. Gib $\\sin\\alpha$ und $\\cos\\alpha$ an.",
+       "e": [
+        "$\\sin\\alpha=0{,}96$ und $\\cos\\alpha=-0{,}28$",
+        "der Sinus ist die $y$-Koordinate, der Kosinus die $x$-Koordinate",
+        "$P$ liegt links der $y$-Achse, $\\alpha$ ist also stumpf (etwa $106°$)"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe am Einheitskreis, dass $\\sin\\alpha$ nie größer als 1 sein kann.",
+       "e": [
+        "Der Punkt $P$ liegt auf einem Kreis mit dem Radius 1",
+        "seine $y$-Koordinate (Höhe über der $x$-Achse) kann nicht größer sein als der Radius",
+        "den größten Wert 1 erreicht der Sinus bei $90°$, im Punkt $(0\\mid 1)$",
+        "ebenso liegt $\\cos\\alpha$ immer zwischen $-1$ und $1$"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Beschreibe, wie sich $\\sin\\alpha$ und $\\cos\\alpha$ verändern, wenn $\\alpha$ von $0°$ bis $180°$ wächst.",
+       "e": [
+        "$P$ wandert auf dem oberen Halbkreis von $(1\\mid 0)$ über $(0\\mid 1)$ nach $(-1\\mid 0)$",
+        "$\\sin\\alpha$ steigt von 0 bis 1 (bei $90°$) und fällt dann wieder auf 0",
+        "$\\cos\\alpha$ fällt die ganze Zeit: von 1 über 0 (bei $90°$) bis $-1$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Lisa schreibt: „$\\sin(150°)=-\\sin(30°)=-0{,}5$, weil der Punkt zu $150°$ links von der $y$-Achse liegt.“ Erkläre ihren Fehler.",
+       "e": [
+        "Richtig ist $\\sin(150°)=\\sin(30°)=0{,}5$",
+        "links der $y$-Achse ist die $x$-Koordinate negativ, also der Kosinus, nicht der Sinus",
+        "die Punkte zu $30°$ und $150°$ sind Spiegelbilder an der $y$-Achse und liegen gleich hoch",
+        "negativ ist $\\cos(150°)=-\\cos(30°)\\approx -0{,}87$"
+       ]
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Für einen spitzen Winkel $\\alpha$ gilt $\\cos\\alpha=0{,}6$. Bestimme $\\sin\\alpha$ ohne Taschenrechner.",
+       "e": [
+        "$\\sin\\alpha=0{,}8$",
+        "der Punkt $P(0{,}6\\mid y)$ liegt auf dem Einheitskreis; das Lot auf die $x$-Achse ergibt ein rechtwinkliges Dreieck mit der Hypotenuse 1",
+        "Pythagoras: $0{,}6^2+y^2=1$, also $y^2=0{,}64$",
+        "$y$ ist positiv, weil $P$ auf dem oberen Halbkreis liegt"
+       ],
+       "fv": "$\\sin\\alpha=1-0{,}6=0{,}4$ – Sinus und Kosinus ergänzen sich nicht zu 1, nur ihre Quadrate."
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Tom sagt: „Der Kosinus eines Innenwinkels im Dreieck ist immer positiv.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch",
+        "bei einem stumpfen Winkel liegt $P$ links der $y$-Achse, der Kosinus ist negativ, z. B. $\\cos(120°)=-0{,}5$",
+        "bei $90°$ ist der Kosinus 0",
+        "richtig wäre die Aussage für den Sinus: Er ist für alle Innenwinkel positiv"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Riesenrad hat den Radius 20 m, seine Achse liegt 22 m über dem Boden. Eine Gondel ist aus der waagerechten Lage neben der Achse um $40°$ nach oben gedreht. Bestimme ihre Höhe über dem Boden.",
+       "e": [
+        "Etwa 34,9 m",
+        "die Gondel liegt wie der Punkt am Einheitskreis, nur 20-mal so weit von der Achse entfernt",
+        "Höhe über der Achse: $20\\,\\mathrm{m}\\cdot\\sin(40°)\\approx 12{,}9\\,\\mathrm{m}$",
+        "dazu die Achshöhe: $22\\,\\mathrm{m}+12{,}9\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Es gibt einen Winkel, für den Sinus und Kosinus beide 0,5 sind.“",
+       "e": [
+        "Falsch",
+        "der Punkt wäre $(0{,}5\\mid 0{,}5)$; sein Abstand vom Ursprung ist $\\sqrt{0{,}25+0{,}25}\\approx 0{,}71$, nicht 1",
+        "er liegt also nicht auf dem Einheitskreis; für jeden Winkel gilt $(\\sin\\alpha)^2+(\\cos\\alpha)^2=1$",
+        "gleich groß sind Sinus und Kosinus nur bei $45°$, dann aber etwa $0{,}71$"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, für welche Winkel zwischen $0°$ und $180°$ gilt: $\\sin\\alpha>\\cos\\alpha$.",
+       "e": [
+        "Für alle Winkel mit $45°<\\alpha\\le 180°$",
+        "bis $45°$ liegt $P$ unterhalb der Winkelhalbierenden $y=x$, dort ist $x>y$; bei $45°$ sind beide gleich",
+        "zwischen $45°$ und $90°$ liegt $P$ oberhalb der Winkelhalbierenden",
+        "ab $90°$ ist $\\cos\\alpha\\le 0$, der Sinus aber positiv bzw. bei $180°$ gilt $0>-1$"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Erläutere, warum man für stumpfe Winkel den Einheitskreis braucht und die Festlegung „Sinus gleich Gegenkathete durch Hypotenuse“ nicht ausreicht.",
+       "e": [
+        "In einem rechtwinkligen Dreieck sind die beiden anderen Winkel spitz, einen stumpfen Winkel gibt es dort nicht",
+        "am Einheitskreis sind Sinus und Kosinus als Koordinaten für alle Winkel von $0°$ bis $180°$ festgelegt",
+        "für spitze Winkel stimmen beide Festlegungen überein (Lot von $P$: Dreieck mit Hypotenuse 1)",
+        "gebraucht wird das z. B. beim Sinus- und Kosinussatz in stumpfwinkligen Dreiecken"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Haben zwei Winkel zwischen $0°$ und $180°$ denselben Sinuswert, dann sind sie gleich groß.“",
+       "e": [
+        "Falsch, Gegenbeispiel: $\\sin(30°)=\\sin(150°)=0{,}5$",
+        "die Punkte zu $\\alpha$ und $180°-\\alpha$ sind Spiegelbilder an der $y$-Achse und liegen gleich hoch",
+        "jeder Sinuswert zwischen 0 und 1 gehört zu zwei Winkeln, nur der Wert 1 gehört allein zu $90°$",
+        "für den Kosinus stimmt die Aussage: Jeder Kosinuswert gehört zu genau einem Winkel"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Einheitskreis und Seitenverhältnisse",
+   "titel": "Besondere Werte von Sinus und Kosinus",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Gib den Winkel zwischen $0°$ und $180°$ an, für den $\\cos\\alpha=-\\frac{1}{2}\\sqrt{2}$ ist.",
+       "e": [
+        "$\\alpha=135°$",
+        "der Kosinus ist negativ, der Punkt liegt also links der $y$-Achse",
+        "er ist das Spiegelbild des Punktes zu $45°$ an der $y$-Achse: $\\cos(135°)=-\\cos(45°)$"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit dem Taschenrechner $\\cos(37°)$ bestimmst.",
+       "e": [
+        "Zuerst prüfen, ob der Rechner im Gradmodus ist (D in der Anzeige), sonst im Einstellungsmenü umstellen",
+        "cos-Taste drücken, 37 eingeben, Klammer schließen, Ergebnis anzeigen lassen",
+        "Ergebnis: $\\cos(37°)\\approx 0{,}799$"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass $\\tan(45°)=1$ ist.",
+       "e": [
+        "In einem rechtwinkligen Dreieck mit einem $45°$-Winkel ist der dritte Winkel $180°-90°-45°=45°$",
+        "das Dreieck ist gleichschenklig, Gegenkathete und Ankathete sind gleich lang",
+        "$\\tan(45°)=\\frac{\\text{Gegenkathete}}{\\text{Ankathete}}=1$"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ordne $\\sin(0°)$, $\\sin(45°)$, $\\sin(90°)$, $\\cos(135°)$ und $\\cos(180°)$ der Größe nach.",
+       "e": [
+        "$\\cos(180°)<\\cos(135°)<\\sin(0°)<\\sin(45°)<\\sin(90°)$",
+        "Werte: $-1$, $-\\frac{1}{2}\\sqrt{2}\\approx -0{,}71$, $0$, $\\frac{1}{2}\\sqrt{2}\\approx 0{,}71$, $1$",
+        "am Einheitskreis ablesen: Sinus als Höhe, Kosinus als Lage links oder rechts der $y$-Achse"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ben vereinfacht: „$\\sin(45°)=\\frac{1}{2}\\sqrt{2}=\\sqrt{\\frac{1}{2}\\cdot 2}=1$.“ Erkläre seinen Fehler.",
+       "e": [
+        "Ein Faktor vor der Wurzel muss quadriert werden, wenn man ihn unter die Wurzel zieht",
+        "richtig: $\\frac{1}{2}\\sqrt{2}=\\sqrt{\\frac{1}{4}\\cdot 2}=\\sqrt{0{,}5}\\approx 0{,}71$",
+        "Plausibilität: Der Sinus ist nur bei $90°$ gleich 1, bei $45°$ liegt der Punkt am Einheitskreis tiefer"
+       ]
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Förderband ist um $45°$ geneigt und hebt Kisten um 3 m an. Bestimme ohne Taschenrechner die Länge des Bandes.",
+       "e": [
+        "$3\\sqrt{2}\\,\\mathrm{m}\\approx 4{,}24\\,\\mathrm{m}$",
+        "die 3 m sind die Gegenkathete des $45°$-Winkels, das Band ist die Hypotenuse: $\\sin(45°)=\\frac{3\\,\\mathrm{m}}{x}$",
+        "$x=\\frac{3\\,\\mathrm{m}}{\\frac{1}{2}\\sqrt{2}}=\\frac{6}{\\sqrt{2}}\\,\\mathrm{m}=3\\sqrt{2}\\,\\mathrm{m}$",
+        "oder: Dreieck gleichschenklig, beide Katheten 3 m, Pythagoras: $\\sqrt{18}=3\\sqrt{2}$"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „$\\sin(90°)=2\\cdot\\sin(45°)$, weil $90°$ doppelt so groß ist wie $45°$.“",
+       "e": [
+        "Falsch",
+        "$2\\cdot\\sin(45°)=2\\cdot\\frac{1}{2}\\sqrt{2}=\\sqrt{2}\\approx 1{,}41$, aber $\\sin(90°)=1$",
+        "ein Sinuswert größer als 1 ist am Einheitskreis gar nicht möglich",
+        "der Sinus ist nicht proportional zum Winkel"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Der Taschenrechner zeigt $\\cos(89°)\\approx 0{,}0175$ und $\\cos(91°)\\approx -0{,}0175$. Erkläre die beiden Werte am Einheitskreis.",
+       "e": [
+        "Beide Punkte liegen ganz nah bei $(0\\mid 1)$, wo $\\cos(90°)=0$ ist",
+        "der Punkt zu $89°$ liegt knapp rechts, der zu $91°$ knapp links der $y$-Achse",
+        "die beiden Punkte sind Spiegelbilder an der $y$-Achse, deshalb gleicher Betrag, anderes Vorzeichen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Begründe mit einem gleichseitigen Dreieck, dass $\\sin(30°)=0{,}5$ ist.",
+       "e": [
+        "Die Höhe halbiert das gleichseitige Dreieck (Seitenlänge $s$) in zwei rechtwinklige Dreiecke",
+        "in jedem halben Dreieck sind die Winkel $90°$, $60°$ und $30°$ (der $60°$-Winkel an der Spitze wird halbiert)",
+        "die Gegenkathete des $30°$-Winkels ist die halbe Grundseite $\\frac{s}{2}$, die Hypotenuse ist $s$",
+        "$\\sin(30°)=\\frac{s/2}{s}=0{,}5$"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Für jeden Winkel zwischen $0°$ und $180°$ ist $\\sin\\alpha+\\cos\\alpha\\ge 1$.“",
+       "e": [
+        "Falsch, Gegenbeispiel $135°$: $\\frac{1}{2}\\sqrt{2}+\\left(-\\frac{1}{2}\\sqrt{2}\\right)=0$",
+        "noch deutlicher bei $180°$: $0+(-1)=-1$",
+        "für spitze Winkel stimmt sie (z. B. $45°$: $\\sqrt{2}\\approx 1{,}41$), für stumpfe ist der Kosinus negativ"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Untersuche, was mit $\\tan\\alpha$ passiert, wenn $\\alpha$ von $45°$ aus immer näher an $90°$ heranrückt.",
+       "e": [
+        "$\\tan\\alpha$ wird beliebig groß: $\\tan(45°)=1$, $\\tan(80°)\\approx 5{,}7$, $\\tan(89°)\\approx 57{,}3$",
+        "im rechtwinkligen Dreieck wird die Ankathete im Verhältnis zur Gegenkathete immer kürzer",
+        "bei $90°$ wäre die Ankathete 0 – man müsste durch 0 teilen, $\\tan(90°)$ ist nicht definiert"
+       ],
+       "fv": "$\\tan(90°)=1$, weil der Sinus dort 1 ist."
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Lea sagt: „Der Taschenrechner zeigt $\\sin(45°)=0{,}7071067812$, das ist der exakte Wert.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch, der exakte Wert ist $\\frac{1}{2}\\sqrt{2}$",
+        "$\\sqrt{2}$ ist irrational, die Dezimalzahl bricht nie ab und wird nicht periodisch; der Rechner rundet auf 10 Stellen",
+        "Probe: $0{,}7071067812^2=0{,}50000000002\\ldots$, also nicht genau $0{,}5$",
+        "für exakte Rechnungen (z. B. ohne Taschenrechner) schreibt man deshalb $\\frac{1}{2}\\sqrt{2}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Einheitskreis und Seitenverhältnisse",
+   "titel": "Sinus, Kosinus und Tangens im rechtwinkligen Dreieck",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum die Begriffe Gegenkathete und Ankathete nur zusammen mit einem Winkel sinnvoll sind.",
+       "e": [
+        "Beide Seiten sind Katheten; welche Gegen- und welche Ankathete ist, hängt vom gewählten spitzen Winkel ab",
+        "die Gegenkathete liegt dem Winkel gegenüber, die Ankathete liegt an ihm an",
+        "die Gegenkathete von $\\alpha$ ist die Ankathete des anderen spitzen Winkels",
+        "nur die Hypotenuse steht fest: Sie liegt dem rechten Winkel gegenüber"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Im Dreieck $DEF$ liegt der rechte Winkel bei $E$, der Winkel $\\varphi$ bei $F$. Gib $\\sin\\varphi$, $\\cos\\varphi$ und $\\tan\\varphi$ als Seitenverhältnisse an.",
+       "e": [
+        "Hypotenuse $\\overline{DF}$ (gegenüber dem rechten Winkel), Gegenkathete von $\\varphi$ ist $\\overline{DE}$, Ankathete $\\overline{EF}$",
+        "$\\sin\\varphi=\\frac{\\overline{DE}}{\\overline{DF}}$, $\\cos\\varphi=\\frac{\\overline{EF}}{\\overline{DF}}$",
+        "$\\tan\\varphi=\\frac{\\overline{DE}}{\\overline{EF}}$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein rechtwinkliges Dreieck hat die Katheten 5 cm und 12 cm. Gib $\\sin\\alpha$, $\\cos\\alpha$ und $\\tan\\alpha$ für den Winkel $\\alpha$ gegenüber der 5-cm-Kathete an.",
+       "e": [
+        "Hypotenuse mit Pythagoras: $\\sqrt{25+144}\\,\\mathrm{cm}=13\\,\\mathrm{cm}$",
+        "$\\sin\\alpha=\\frac{5}{13}$, $\\cos\\alpha=\\frac{12}{13}$, $\\tan\\alpha=\\frac{5}{12}$",
+        "5 cm ist Gegenkathete, 12 cm Ankathete von $\\alpha$"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Erkläre, was $\\tan\\alpha=2$ über ein rechtwinkliges Dreieck aussagt.",
+       "e": [
+        "Die Gegenkathete von $\\alpha$ ist doppelt so lang wie die Ankathete",
+        "das gilt für jedes Dreieck mit diesem Winkel, unabhängig von seiner Größe",
+        "$\\alpha$ ist größer als $45°$ (genauer etwa $63{,}4°$), weil bei $45°$ der Tangens 1 ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Im Dreieck $ABC$ liegt der rechte Winkel bei $B$. Paul schreibt $\\sin\\alpha=\\frac{a}{c}$. Erkläre seinen Fehler.",
+       "e": [
+        "Die Hypotenuse liegt dem rechten Winkel gegenüber, hier also $b$, nicht $c$",
+        "richtig: $\\sin\\alpha=\\frac{a}{b}$ (Gegenkathete durch Hypotenuse)",
+        "Pauls Verhältnis $\\frac{a}{c}$ ist Gegenkathete durch Ankathete, also $\\tan\\alpha$"
+       ],
+       "fv": "Die Hypotenuse heißt immer $c$."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lena sagt: „In einem größeren rechtwinkligen Dreieck mit demselben Winkel $\\alpha$ ist $\\sin\\alpha$ größer, weil die Seiten länger sind.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "die beiden Dreiecke stimmen in allen Winkeln überein und sind deshalb ähnlich",
+        "in ähnlichen Dreiecken sind die Seitenverhältnisse gleich: Gegenkathete und Hypotenuse wachsen mit demselben Faktor",
+        "$\\sin\\alpha$ hängt nur vom Winkel ab"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "In einem rechtwinkligen Dreieck sind $\\alpha$ und $\\beta$ die beiden spitzen Winkel. Begründe, dass $\\sin\\alpha=\\cos\\beta$ gilt.",
+       "e": [
+        "Die Gegenkathete von $\\alpha$ ist die Ankathete von $\\beta$",
+        "beide Verhältnisse teilen dieselbe Kathete durch dieselbe Hypotenuse",
+        "wegen $\\alpha+\\beta=90°$ heißt das: $\\sin\\alpha=\\cos(90°-\\alpha)$, z. B. $\\sin(20°)=\\cos(70°)\\approx 0{,}34$"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Messung beurteilen",
+       "k": "K4",
+       "f": "Mia zeichnet ein rechtwinkliges Dreieck mit einem $30°$-Winkel, misst die Gegenkathete mit 3,1 cm und die Hypotenuse mit 6,0 cm und erhält $\\sin(30°)\\approx 0{,}52$. Beurteile ihr Ergebnis.",
+       "e": [
+        "Der richtige Wert ist $\\sin(30°)=0{,}5$, Mia liegt etwa 3 % zu hoch",
+        "schon 1 mm Mess- oder Zeichenfehler bei 3 cm macht etwa 3 % aus, auch der Winkel ist nur auf etwa $1°$ genau gezeichnet",
+        "das Vorgehen ist richtig; ein größeres Dreieck würde genauere Werte liefern",
+        "deshalb nimmt man die Werte aus dem Taschenrechner statt aus Zeichnungen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Begründe, dass für jeden spitzen Winkel $\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$ gilt.",
+       "e": [
+        "$\\frac{\\sin\\alpha}{\\cos\\alpha}=\\frac{\\text{Gegenkathete}}{\\text{Hypotenuse}}:\\frac{\\text{Ankathete}}{\\text{Hypotenuse}}$",
+        "beim Teilen durch einen Bruch mit dem Kehrwert malnehmen: Die Hypotenuse kürzt sich weg",
+        "übrig bleibt $\\frac{\\text{Gegenkathete}}{\\text{Ankathete}}=\\tan\\alpha$",
+        "Probe: $\\frac{\\sin(30°)}{\\cos(30°)}\\approx\\frac{0{,}5}{0{,}866}\\approx 0{,}577\\approx\\tan(30°)$"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Für einen spitzen Winkel kann $\\tan\\alpha$ nie gleich $\\sin\\alpha$ sein.“",
+       "e": [
+        "Richtig, es gilt sogar immer $\\tan\\alpha>\\sin\\alpha$",
+        "beide haben die Gegenkathete im Zähler",
+        "beim Tangens steht die Ankathete im Nenner, beim Sinus die Hypotenuse; die Ankathete ist kürzer als die Hypotenuse",
+        "durch eine kleinere Zahl geteilt ergibt einen größeren Wert, z. B. $\\tan(30°)\\approx 0{,}58>\\sin(30°)=0{,}5$"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Erläutere, wie die Seitenverhältnisse im rechtwinkligen Dreieck mit dem Einheitskreis zusammenhängen.",
+       "e": [
+        "Am Einheitskreis entsteht durch das Lot von $P$ auf die $x$-Achse ein rechtwinkliges Dreieck mit der Hypotenuse 1",
+        "seine Katheten sind $\\cos\\alpha$ (Ankathete) und $\\sin\\alpha$ (Gegenkathete)",
+        "jedes andere rechtwinklige Dreieck mit dem Winkel $\\alpha$ ist dazu ähnlich, gestreckt mit der Hypotenusenlänge als Faktor",
+        "deshalb gilt dort $\\sin\\alpha=\\frac{\\text{Gegenkathete}}{\\text{Hypotenuse}}$ und $\\cos\\alpha=\\frac{\\text{Ankathete}}{\\text{Hypotenuse}}$"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Ein Dreieck hat die Seiten 4 cm, 5 cm und 8 cm. Ole sagt: „Für den Winkel gegenüber der 4-cm-Seite ist $\\sin\\alpha=\\frac{4}{8}$.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch: Das Dreieck ist nicht rechtwinklig ($4^2+5^2=41\\neq 64=8^2$), es gibt keine Hypotenuse",
+        "„Gegenkathete durch Hypotenuse“ gilt nur im rechtwinkligen Dreieck",
+        "tatsächlich ist $\\sin\\alpha\\approx 0{,}41$ ($\\alpha\\approx 24{,}1°$), nicht $0{,}5$",
+        "in beliebigen Dreiecken braucht man den Sinus- oder Kosinussatz"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Rechtwinklige Dreiecke",
+   "titel": "Seitenlängen berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du in einem rechtwinkligen Dreieck eine fehlende Seite berechnest, wenn ein spitzer Winkel und eine Seite bekannt sind.",
+       "e": [
+        "Alle Seiten zum bekannten Winkel benennen: Gegenkathete, Ankathete, Hypotenuse",
+        "$\\sin$, $\\cos$ und $\\tan$ des Winkels als Seitenverhältnisse aufschreiben und die gesuchte Seite markieren",
+        "die Gleichung wählen, in der nur die gesuchte Seite unbekannt ist",
+        "nach der gesuchten Seite umformen und ausrechnen (Taschenrechner im Gradmodus)"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "In einem rechtwinkligen Dreieck ist die Hypotenuse 12 cm lang, ein spitzer Winkel beträgt $52°$. Berechne die Ankathete dieses Winkels.",
+       "e": [
+        "Etwa 7,39 cm",
+        "Ankathete und Hypotenuse: Kosinus, $\\cos(52°)=\\frac{x}{12\\,\\mathrm{cm}}$",
+        "$x=12\\,\\mathrm{cm}\\cdot\\cos(52°)\\approx 7{,}39\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "In einer Lösung steht $a=9\\,\\mathrm{cm}\\cdot\\cos(40°)\\approx 6{,}9\\,\\mathrm{cm}$. Erläutere, welche Größen hier gegeben und welche gesucht waren.",
+       "e": [
+        "Gegeben: die Hypotenuse (9 cm) und ein spitzer Winkel ($40°$)",
+        "gesucht: die Seite $a$, sie ist die Ankathete des $40°$-Winkels",
+        "die Gleichung kommt aus $\\cos(40°)=\\frac{a}{9\\,\\mathrm{cm}}$ durch Malnehmen mit 9 cm"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine 6 m lange Leiter lehnt an einer senkrechten Hauswand und bildet mit dem waagerechten Boden einen Winkel von $70°$. Berechne, wie hoch die Leiter an der Wand reicht.",
+       "e": [
+        "Etwa 5,64 m",
+        "Leiter = Hypotenuse, Höhe an der Wand = Gegenkathete des $70°$-Winkels",
+        "$h=6\\,\\mathrm{m}\\cdot\\sin(70°)\\approx 5{,}64\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "In einem rechtwinkligen Dreieck ist die Ankathete von $35°$ 8 cm lang, gesucht ist die Gegenkathete. Emma rechnet $8\\,\\mathrm{cm}\\cdot\\sin(35°)\\approx 4{,}59\\,\\mathrm{cm}$. Erkläre ihren Fehler.",
+       "e": [
+        "Der Sinus verbindet Gegenkathete und Hypotenuse; die 8 cm sind aber keine Hypotenuse",
+        "Gegenkathete und Ankathete gehören zum Tangens: $\\tan(35°)=\\frac{x}{8\\,\\mathrm{cm}}$",
+        "richtig: $x=8\\,\\mathrm{cm}\\cdot\\tan(35°)\\approx 5{,}60\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K1",
+       "f": "In einem rechtwinkligen Dreieck sind die Hypotenuse $c=10\\,\\mathrm{cm}$ und $\\alpha=30°$ gegeben. Max berechnet $a$ mit dem Sinus und dann $b$ mit Pythagoras, Lea berechnet $b$ direkt mit dem Kosinus. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide Wege sind richtig: $a=10\\,\\mathrm{cm}\\cdot\\sin(30°)=5\\,\\mathrm{cm}$, $b\\approx 8{,}66\\,\\mathrm{cm}$",
+        "Max: $b=\\sqrt{10^2-5^2}\\,\\mathrm{cm}\\approx 8{,}66\\,\\mathrm{cm}$; Lea: $b=10\\,\\mathrm{cm}\\cdot\\cos(30°)\\approx 8{,}66\\,\\mathrm{cm}$",
+        "Leas Weg nutzt nur gegebene Werte; bei Max wirkt sich ein Fehler oder Runden bei $a$ auch auf $b$ aus",
+        "Max' Weg kann umgekehrt als Probe für Leas Ergebnis dienen"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Eine Rolltreppe ist um $30°$ geneigt und überwindet 6 m Höhenunterschied. Berechne ihre Länge.",
+       "e": [
+        "12 m",
+        "Höhe = Gegenkathete, Rolltreppe = Hypotenuse: $\\sin(30°)=\\frac{6\\,\\mathrm{m}}{x}$",
+        "die gesuchte Länge steht im Nenner: mit $x$ malnehmen, dann durch $\\sin(30°)$ teilen",
+        "$x=\\frac{6\\,\\mathrm{m}}{\\sin(30°)}=\\frac{6\\,\\mathrm{m}}{0{,}5}=12\\,\\mathrm{m}$"
+       ],
+       "fv": "$x=6\\,\\mathrm{m}\\cdot\\sin(30°)=3\\,\\mathrm{m}$ – kürzer als die Höhe, das kann für eine Hypotenuse nicht sein."
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein gleichschenkliges Dreieck hat 10 cm lange Schenkel, der Winkel an der Spitze beträgt $50°$. Berechne die Länge der Basis.",
+       "e": [
+        "Etwa 8,45 cm",
+        "die Höhe auf die Basis teilt das Dreieck in zwei gleiche rechtwinklige Dreiecke mit dem Winkel $25°$ an der Spitze",
+        "halbe Basis = Gegenkathete von $25°$: $10\\,\\mathrm{cm}\\cdot\\sin(25°)\\approx 4{,}23\\,\\mathrm{cm}$",
+        "Basis: $2\\cdot 10\\,\\mathrm{cm}\\cdot\\sin(25°)\\approx 8{,}45\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Flugzeug startet unter einem Steigwinkel von $12°$. Tom berechnet seine Höhe nach 3 km Flugstrecke mit $3\\,\\mathrm{km}\\cdot\\sin(12°)\\approx 624\\,\\mathrm{m}$. Beurteile sein Modell.",
+       "e": [
+        "Die Rechnung passt zum Modell: Flugstrecke = Hypotenuse, Höhe = Gegenkathete",
+        "Annahme: Das Flugzeug steigt vom Abheben an geradlinig mit genau $12°$; in Wirklichkeit rollt es erst, hebt ab und ändert den Steigwinkel",
+        "die 3 km müssen die Strecke durch die Luft sein, nicht die Strecke über Grund (sonst Tangens)",
+        "die Erdkrümmung spielt auf 3 km keine Rolle; als Schätzung (etwa 600 m) ist das Ergebnis brauchbar"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "In einem rechtwinkligen Dreieck ist eine Kathete 5 cm lang, der ihr gegenüberliegende Winkel $\\alpha$ wird immer kleiner. Untersuche, was mit der Hypotenuse passiert.",
+       "e": [
+        "Die Hypotenuse wird beliebig lang",
+        "$x=\\frac{5\\,\\mathrm{cm}}{\\sin\\alpha}$: bei $30°$ 10 cm, bei $10°$ etwa 28,8 cm, bei $1°$ etwa 286 cm",
+        "$\\sin\\alpha$ geht gegen 0, und durch eine immer kleinere Zahl geteilt wird das Ergebnis immer größer",
+        "anschaulich: Das Dreieck wird sehr flach und lang"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Von einem Dreieck kennt man $b=6\\,\\mathrm{cm}$, $c=9\\,\\mathrm{cm}$ und den Winkel $\\alpha=40°$ zwischen ihnen. Erläutere, wie man seinen Flächeninhalt berechnen kann, ohne die dritte Seite zu kennen.",
+       "e": [
+        "Höhe $h_c$ von $C$ auf die Seite $c$ einzeichnen: Es entsteht ein rechtwinkliges Dreieck mit der Hypotenuse $b$",
+        "$h_c$ ist die Gegenkathete von $\\alpha$: $h_c=6\\,\\mathrm{cm}\\cdot\\sin(40°)\\approx 3{,}86\\,\\mathrm{cm}$",
+        "$A=\\frac{1}{2}\\cdot c\\cdot h_c=\\frac{1}{2}\\cdot 9\\cdot 6\\cdot\\sin(40°)\\,\\mathrm{cm^2}\\approx 17{,}4\\,\\mathrm{cm^2}$",
+        "allgemein: $A=\\frac{1}{2}\\cdot b\\cdot c\\cdot\\sin\\alpha$"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Alle rechtwinkligen Dreiecke mit einer 10 cm langen Hypotenuse werden verglichen. Untersuche, für welchen spitzen Winkel $\\alpha$ der Umfang am größten ist.",
+       "e": [
+        "Für $\\alpha=45°$ (gleichschenklig): $u=10\\,\\mathrm{cm}\\cdot(1+\\sqrt{2})\\approx 24{,}14\\,\\mathrm{cm}$",
+        "Umfang: $u=10\\,\\mathrm{cm}+10\\,\\mathrm{cm}\\cdot\\sin\\alpha+10\\,\\mathrm{cm}\\cdot\\cos\\alpha$",
+        "Werte probieren: $30°$ und $60°$ ergeben je etwa 23,66 cm, $40°$ und $50°$ je etwa 24,09 cm",
+        "symmetrisch, weil $\\alpha$ und $90°-\\alpha$ dasselbe Dreieck (nur gespiegelt) liefern; die Mitte $45°$ ist am größten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Rechtwinklige Dreiecke",
+   "titel": "Winkel berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du in einem rechtwinkligen Dreieck einen spitzen Winkel berechnest, wenn zwei Seiten bekannt sind.",
+       "e": [
+        "Seiten zum gesuchten Winkel benennen: Gegenkathete, Ankathete, Hypotenuse",
+        "die Funktion wählen, in der beide bekannten Seiten vorkommen ($\\sin$, $\\cos$ oder $\\tan$)",
+        "das Seitenverhältnis als Zahl bestimmen",
+        "mit der Arcusfunktion den Winkel berechnen (SHIFT und $\\sin$, $\\cos$ bzw. $\\tan$, Gradmodus)"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Gleichung $\\arcsin(0{,}5)=30°$ bedeutet.",
+       "e": [
+        "$30°$ ist der Winkel, dessen Sinus $0{,}5$ ist: $\\sin(30°)=0{,}5$",
+        "der Arcus kehrt den Sinus um: Aus einem Seitenverhältnis wird der Winkel",
+        "im rechtwinkligen Dreieck: Ist die Gegenkathete halb so lang wie die Hypotenuse, ist der Winkel $30°$"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein rechtwinkliges Dreieck hat eine 9 cm lange Hypotenuse und eine 4 cm lange Kathete. Berechne den Winkel, der dieser Kathete gegenüberliegt.",
+       "e": [
+        "Etwa $26{,}4°$",
+        "4 cm ist die Gegenkathete, 9 cm die Hypotenuse: Sinus",
+        "$\\sin\\alpha=\\frac{4}{9}$, also $\\alpha=\\arcsin\\left(\\frac{4}{9}\\right)\\approx 26{,}4°$"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Seilbahn überwindet auf 2 km Seillänge 600 m Höhenunterschied. Berechne den Neigungswinkel des Seils, wenn es gerade gespannt ist.",
+       "e": [
+        "Etwa $17{,}5°$",
+        "Seil = Hypotenuse, Höhenunterschied = Gegenkathete",
+        "$\\sin\\alpha=\\frac{600\\,\\mathrm{m}}{2000\\,\\mathrm{m}}=0{,}3$, also $\\alpha=\\arcsin(0{,}3)\\approx 17{,}5°$",
+        "Einheiten vorher angleichen (2 km = 2000 m)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein rechtwinkliges Dreieck hat die Katheten 6 cm und 8 cm. Jan berechnet den Winkel gegenüber der 6-cm-Kathete mit $\\arcsin\\left(\\frac{6}{8}\\right)\\approx 48{,}6°$. Erkläre seinen Fehler.",
+       "e": [
+        "Die 8 cm sind eine Kathete, keine Hypotenuse – der Sinus passt nicht",
+        "gegeben sind Gegen- und Ankathete, also Tangens: $\\alpha=\\arctan\\left(\\frac{6}{8}\\right)\\approx 36{,}9°$",
+        "Kontrolle: Hypotenuse 10 cm, $\\arcsin\\left(\\frac{6}{10}\\right)\\approx 36{,}9°$"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Der Taschenrechner meldet bei $\\arcsin(1{,}25)$ einen Fehler. Erkläre, was das für die Aufgabe bedeutet.",
+       "e": [
+        "Kein Winkel hat den Sinus 1,25, denn der Sinus ist höchstens 1",
+        "im Dreieck hieße das: Die Gegenkathete ist länger als die Hypotenuse – das ist unmöglich",
+        "wahrscheinlich wurden die Seiten vertauscht (Hypotenuse in den Zähler) oder die Angaben passen nicht zusammen"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "In einem rechtwinkligen Dreieck sind alle drei Seiten bekannt. Begründe, dass man den gleichen Winkel mit $\\arcsin$, $\\arccos$ oder $\\arctan$ berechnen kann.",
+       "e": [
+        "Alle drei Verhältnisse gehören zum selben Winkel, jede Arcusfunktion führt zu ihm zurück",
+        "Beispiel Seiten 3, 4, 5 (cm): $\\arcsin(0{,}6)=\\arccos(0{,}8)=\\arctan(0{,}75)\\approx 36{,}9°$",
+        "kleine Unterschiede entstehen nur durch gerundete Seitenlängen; am besten mit den gegebenen, ungerundeten Werten rechnen"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein 12 m hoher, senkrechter Fahnenmast wirft auf ebenem Boden einen 7 m langen Schatten. Berechne, unter welchem Winkel die Sonnenstrahlen auf den Boden treffen.",
+       "e": [
+        "Etwa $59{,}7°$",
+        "Mast und Schatten sind die Katheten, der Winkel liegt an der Schattenspitze",
+        "Gegenkathete 12 m, Ankathete 7 m: $\\alpha=\\arctan\\left(\\frac{12}{7}\\right)\\approx 59{,}7°$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, welche Winkel der Taschenrechner für $\\arccos(1)$ und $\\arccos(0)$ liefert, und deute die Ergebnisse im rechtwinkligen Dreieck.",
+       "e": [
+        "$\\arccos(1)=0°$, $\\arccos(0)=90°$",
+        "$\\cos\\alpha=1$: Ankathete so lang wie die Hypotenuse, die Gegenkathete ist 0 – das Dreieck ist zur Strecke zusammengeklappt",
+        "$\\cos\\alpha=0$: Ankathete 0, der Winkel wäre ein zweiter rechter Winkel – auch kein echtes Dreieck",
+        "im rechtwinkligen Dreieck liegt $\\cos\\alpha$ also echt zwischen 0 und 1"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lisa sagt: „Ist in einem rechtwinkligen Dreieck eine Kathete doppelt so lang wie die andere, ist auch der eine spitze Winkel doppelt so groß wie der andere.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "$\\arctan(2)\\approx 63{,}4°$ und $\\arctan(0{,}5)\\approx 26{,}6°$, das ist etwa das 2,4-Fache",
+        "doppelt so groß wären $30°$ und $60°$, dort ist $\\tan(60°):\\tan(30°)=3$",
+        "Winkel und Seitenverhältnis sind nicht proportional"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass für zwei positive Zahlen $a$ und $b$ immer $\\arctan\\left(\\frac{a}{b}\\right)+\\arctan\\left(\\frac{b}{a}\\right)=90°$ gilt.",
+       "e": [
+        "Man zeichnet ein rechtwinkliges Dreieck mit den Katheten $a$ und $b$",
+        "$\\arctan\\left(\\frac{a}{b}\\right)$ ist der Winkel gegenüber $a$, $\\arctan\\left(\\frac{b}{a}\\right)$ der Winkel gegenüber $b$",
+        "das sind die beiden spitzen Winkel; mit dem rechten Winkel ergeben sie $180°$, zusammen also $90°$",
+        "Probe: $\\arctan(2)+\\arctan(0{,}5)\\approx 63{,}4°+26{,}6°=90°$"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K4",
+       "f": "Ein Schild zeigt 10 % Steigung. Ole berechnet den Neigungswinkel mit $\\arcsin(0{,}1)$, Mia mit $\\arctan(0{,}1)$. Beurteile die beiden Ansätze.",
+       "e": [
+        "Mia hat recht: 10 % heißt 10 m Höhe auf 100 m waagerechte Strecke, also Gegenkathete durch Ankathete",
+        "$\\arctan(0{,}1)\\approx 5{,}71°$; Ole erhält $\\arcsin(0{,}1)\\approx 5{,}74°$ (er setzt die Länge der Straße als Hypotenuse ein)",
+        "bei kleinen Steigungen ist der Unterschied winzig, weil Straße und waagerechte Strecke fast gleich lang sind",
+        "bei großen Steigungen nicht: 100 % ergibt $45°$, mit dem Arcussinus käme $90°$ heraus"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Beliebige Dreiecke",
+   "titel": "Sinussatz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Formuliere den Sinussatz für das Dreieck $ABC$.",
+       "e": [
+        "$\\frac{a}{\\sin\\alpha}=\\frac{b}{\\sin\\beta}=\\frac{c}{\\sin\\gamma}$",
+        "gleichwertig, z. B.: $\\frac{a}{b}=\\frac{\\sin\\alpha}{\\sin\\beta}$",
+        "die Seiten verhalten sich wie die Sinuswerte ihrer Gegenwinkel",
+        "gilt in jedem Dreieck, nicht nur im rechtwinkligen"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K1",
+       "f": "Beschreibe, welche Größen eines Dreiecks bekannt sein müssen, damit du den Sinussatz anwenden kannst.",
+       "e": [
+        "Ein Paar aus einer Seite und ihrem Gegenwinkel, z. B. $a$ und $\\alpha$",
+        "dazu eine weitere Größe: eine Seite (dann wird ein Winkel berechnet) oder ein Winkel (dann eine Seite)",
+        "sind zwei Winkel bekannt, liefert die Innenwinkelsumme den dritten und damit oft erst das Paar"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "In einem Dreieck gilt $\\frac{a}{\\sin\\alpha}=10\\,\\mathrm{cm}$ und $\\beta=30°$. Gib $b$ an.",
+       "e": [
+        "$b=5\\,\\mathrm{cm}$",
+        "nach dem Sinussatz ist auch $\\frac{b}{\\sin\\beta}=10\\,\\mathrm{cm}$",
+        "$b=10\\,\\mathrm{cm}\\cdot\\sin(30°)=10\\,\\mathrm{cm}\\cdot 0{,}5$"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Im Dreieck $ABC$ sind $c=12\\,\\mathrm{cm}$, $\\alpha=40°$ und $\\beta=75°$ gegeben. Berechne $a$.",
+       "e": [
+        "Etwa 8,51 cm",
+        "zuerst mit der Innenwinkelsumme $\\gamma=180°-40°-75°=65°$, damit ist das Paar $c$, $\\gamma$ bekannt",
+        "$\\frac{a}{12\\,\\mathrm{cm}}=\\frac{\\sin(40°)}{\\sin(65°)}$, also $a=12\\,\\mathrm{cm}\\cdot\\frac{\\sin(40°)}{\\sin(65°)}\\approx 8{,}51\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Gegeben sind $a=6\\,\\mathrm{cm}$, $\\alpha=35°$ und $\\beta=80°$, gesucht ist $c$. Ali rechnet $c=6\\,\\mathrm{cm}\\cdot\\frac{\\sin(80°)}{\\sin(35°)}\\approx 10{,}3\\,\\mathrm{cm}$. Erkläre seinen Fehler.",
+       "e": [
+        "$c$ liegt dem Winkel $\\gamma$ gegenüber, nicht $\\beta$ – Ali hat in Wirklichkeit $b$ berechnet",
+        "zuerst $\\gamma=180°-35°-80°=65°$",
+        "richtig: $c=6\\,\\mathrm{cm}\\cdot\\frac{\\sin(65°)}{\\sin(35°)}\\approx 9{,}48\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Untersuche, was der Sinussatz in einem Dreieck mit $\\gamma=90°$ liefert.",
+       "e": [
+        "Wegen $\\sin(90°)=1$ wird $\\frac{a}{\\sin\\alpha}=\\frac{c}{1}=c$",
+        "umgeformt: $\\sin\\alpha=\\frac{a}{c}$",
+        "das ist die bekannte Regel „Gegenkathete durch Hypotenuse“, denn $c$ ist hier die Hypotenuse",
+        "der Sinussatz passt also zum rechtwinkligen Dreieck und erweitert es auf beliebige Dreiecke"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Zwei Feuerwachtürme $A$ und $B$ stehen 5 km auseinander. Von $A$ sieht man einen Brand unter $62°$ zur Verbindungslinie $AB$, von $B$ unter $71°$. Berechne die Entfernung des Brandes von $A$.",
+       "e": [
+        "Etwa 6,46 km",
+        "Winkel am Brand: $180°-62°-71°=47°$, er liegt der Strecke $\\overline{AB}=5\\,\\mathrm{km}$ gegenüber",
+        "die gesuchte Strecke liegt dem Winkel bei $B$ ($71°$) gegenüber",
+        "$x=5\\,\\mathrm{km}\\cdot\\frac{\\sin(71°)}{\\sin(47°)}\\approx 6{,}46\\,\\mathrm{km}$"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Im Dreieck $ABC$ sind $b=9\\,\\mathrm{cm}$, $c=6\\,\\mathrm{cm}$ und $\\beta=100°$ gegeben. Berechne $\\gamma$.",
+       "e": [
+        "$\\gamma\\approx 41{,}0°$",
+        "Paar $b$, $\\beta$ bekannt: $\\sin\\gamma=\\frac{6\\cdot\\sin(100°)}{9}\\approx 0{,}657$",
+        "der zweite Winkel mit diesem Sinuswert, $180°-41{,}0°=139{,}0°$, ist unmöglich, weil $\\beta$ schon stumpf ist"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Von einem Dreieck sind $a=5\\,\\mathrm{cm}$, $b=7\\,\\mathrm{cm}$ und $\\alpha=40°$ bekannt. Untersuche, ob das Dreieck damit eindeutig festgelegt ist.",
+       "e": [
+        "Nein, es gibt zwei Dreiecke",
+        "Sinussatz: $\\sin\\beta=\\frac{7\\cdot\\sin(40°)}{5}\\approx 0{,}900$, also $\\beta\\approx 64{,}1°$ oder $\\beta\\approx 115{,}9°$",
+        "beide passen, denn $40°+115{,}9°<180°$; dann ist $\\gamma\\approx 75{,}9°$ bzw. $\\gamma\\approx 24{,}1°$",
+        "Grund: Der bekannte Winkel liegt der kürzeren der beiden Seiten gegenüber (vgl. Kongruenzsatz SsW)"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe mit dem Sinussatz, dass in einem Dreieck mit $\\alpha=\\beta$ auch $a=b$ gilt.",
+       "e": [
+        "Aus $\\alpha=\\beta$ folgt $\\sin\\alpha=\\sin\\beta$",
+        "Sinussatz: $\\frac{a}{b}=\\frac{\\sin\\alpha}{\\sin\\beta}=1$, also $a=b$",
+        "das Dreieck ist gleichschenklig – die Umkehrung des Basiswinkelsatzes"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "K4",
+       "f": "Zwei Beobachter stehen 100 m auseinander und peilen einen fernen Berggipfel an. Gegen ihre Verbindungslinie messen sie $88°$ und $89°$. Beurteile, wie zuverlässig die daraus berechnete Entfernung ist.",
+       "e": [
+        "Sehr unzuverlässig",
+        "Winkel am Gipfel nur $3°$: Entfernung vom Beobachter mit $88°$ etwa $100\\,\\mathrm{m}\\cdot\\frac{\\sin(89°)}{\\sin(3°)}\\approx 1{,}9\\,\\mathrm{km}$",
+        "ist ein Winkel nur $0{,}5°$ falsch, wird der Winkel am Gipfel $2{,}5°$ oder $3{,}5°$ – die Entfernung etwa 2,3 km oder 1,6 km",
+        "besser: die Standlinie viel länger wählen, damit der Winkel am Gipfel größer wird"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Begründen",
+       "k": "K6",
+       "f": "Im spitzwinkligen Dreieck $ABC$ ist $h_c$ die Höhe auf $c$. Begründe mit $h_c$, dass $\\frac{a}{\\sin\\alpha}=\\frac{b}{\\sin\\beta}$ gilt.",
+       "e": [
+        "Die Höhe $h_c$ teilt das Dreieck in zwei rechtwinklige Dreiecke",
+        "links ist $b$ die Hypotenuse: $h_c=b\\cdot\\sin\\alpha$; rechts ist $a$ die Hypotenuse: $h_c=a\\cdot\\sin\\beta$",
+        "gleichsetzen: $b\\cdot\\sin\\alpha=a\\cdot\\sin\\beta$",
+        "durch $\\sin\\alpha\\cdot\\sin\\beta$ teilen: $\\frac{b}{\\sin\\beta}=\\frac{a}{\\sin\\alpha}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Beliebige Dreiecke",
+   "titel": "Kosinussatz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Formuliere den Kosinussatz für die Seite $c$ im Dreieck $ABC$.",
+       "e": [
+        "$c^2=a^2+b^2-2\\cdot a\\cdot b\\cdot\\cos\\gamma$",
+        "$\\gamma$ ist der Winkel zwischen $a$ und $b$ und liegt $c$ gegenüber",
+        "entsprechend für die anderen Seiten, z. B. $a^2=b^2+c^2-2\\cdot b\\cdot c\\cdot\\cos\\alpha$"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K1",
+       "f": "Beschreibe die beiden Fälle, in denen du den Kosinussatz brauchst.",
+       "e": [
+        "Zwei Seiten und der eingeschlossene Winkel sind bekannt, die dritte Seite ist gesucht",
+        "alle drei Seiten sind bekannt, ein Winkel ist gesucht (Kosinussatz nach $\\cos$ umstellen, dann $\\arccos$)",
+        "in beiden Fällen ist kein Paar aus Seite und Gegenwinkel bekannt, deshalb hilft der Sinussatz nicht"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Im Dreieck $ABC$ sind $a=7\\,\\mathrm{cm}$, $b=10\\,\\mathrm{cm}$ und $\\gamma=50°$ gegeben. Berechne $c$.",
+       "e": [
+        "Etwa 7,68 cm",
+        "$c^2=7^2+10^2-2\\cdot 7\\cdot 10\\cdot\\cos(50°)\\approx 149-90{,}0=59{,}0$",
+        "$c=\\sqrt{59{,}0}\\,\\mathrm{cm}\\approx 7{,}68\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Ein Dreieck hat die Seiten 4 cm, 5 cm und 6 cm. Berechne seinen größten Winkel.",
+       "e": [
+        "Etwa $82{,}8°$",
+        "der größte Winkel liegt der längsten Seite (6 cm) gegenüber",
+        "$\\cos\\gamma=\\frac{4^2+5^2-6^2}{2\\cdot 4\\cdot 5}=\\frac{5}{40}=0{,}125$",
+        "$\\gamma=\\arccos(0{,}125)\\approx 82{,}8°$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Für $a=3\\,\\mathrm{cm}$, $b=5\\,\\mathrm{cm}$ und $\\gamma=120°$ rechnet Finn $c^2=9+25-15=19$. Erkläre seinen Fehler.",
+       "e": [
+        "$\\cos(120°)=-0{,}5$ ist negativ: $-2\\cdot 3\\cdot 5\\cdot(-0{,}5)=+15$",
+        "richtig: $c^2=9+25+15=49$, also $c=7\\,\\mathrm{cm}$",
+        "Plausibilität: Bei einem stumpfen Winkel muss $c^2$ größer sein als $a^2+b^2=34$"
+       ],
+       "fv": "Das Minus im Kosinussatz wird als „immer abziehen“ verstanden, auch wenn der Kosinus negativ ist."
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Zwei Wanderer starten am selben Punkt. Der eine geht 3 km geradeaus nach Norden, der andere 4 km geradeaus in eine Richtung, die mit Norden $60°$ einschließt. Berechne ihren Abstand.",
+       "e": [
+        "Etwa 3,61 km",
+        "Dreieck aus den beiden Wegen und dem Abstand; der Winkel zwischen den Wegen ist $60°$",
+        "$x^2=3^2+4^2-2\\cdot 3\\cdot 4\\cdot\\cos(60°)=25-12=13$",
+        "$x=\\sqrt{13}\\,\\mathrm{km}\\approx 3{,}61\\,\\mathrm{km}$"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bleiben die Seiten $a$ und $b$ gleich und wird der Winkel $\\gamma$ zwischen ihnen größer, dann wird $c$ länger.“",
+       "e": [
+        "Richtig",
+        "von $0°$ bis $180°$ wird $\\cos\\gamma$ immer kleiner (am Einheitskreis wandert der Punkt nach links)",
+        "dann wird $-2ab\\cdot\\cos\\gamma$ und damit $c^2$ immer größer",
+        "Beispiel $a=3$, $b=5$ (cm): bei $60°$ ist $c\\approx 4{,}36\\,\\mathrm{cm}$, bei $90°$ etwa 5,83 cm, bei $120°$ genau 7 cm"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Parallelogramm hat die Seitenlängen 6 cm und 4 cm und einen Innenwinkel von $70°$. Berechne die Länge der längeren Diagonale.",
+       "e": [
+        "Etwa 8,27 cm",
+        "die Winkel im Parallelogramm sind $70°$ und $110°$; die längere Diagonale liegt dem stumpfen Winkel gegenüber",
+        "Kosinussatz im Teildreieck: $d^2=6^2+4^2-2\\cdot 6\\cdot 4\\cdot\\cos(110°)\\approx 68{,}4$",
+        "$d\\approx 8{,}27\\,\\mathrm{cm}$ (die kürzere wäre etwa 5,97 cm)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, was der Kosinussatz für $\\gamma=180°$ liefert, und deute das Ergebnis.",
+       "e": [
+        "$\\cos(180°)=-1$, also $c^2=a^2+b^2+2ab=(a+b)^2$ und $c=a+b$",
+        "das „Dreieck“ ist flach: $C$ liegt auf der Strecke $\\overline{AB}$",
+        "$c=a+b$ ist der größte Wert, den $c$ annehmen kann; in einem echten Dreieck ist $c<a+b$",
+        "entsprechend für $\\gamma=0°$: $c=|a-b|$"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Für die Seiten 3 cm, 4 cm und 8 cm liefert der Kosinussatz für den größten Winkel $\\cos\\gamma=-1{,}625$. Erkläre, was das bedeutet.",
+       "e": [
+        "Es gibt keinen Winkel mit diesem Kosinus, am Einheitskreis liegt $\\cos\\gamma$ zwischen $-1$ und $1$",
+        "es gibt also kein Dreieck mit diesen Seiten",
+        "Grund: $3+4<8$, die beiden kurzen Seiten reichen nicht von einem Ende der 8-cm-Seite zum anderen",
+        "der Taschenrechner meldet bei $\\arccos(-1{,}625)$ einen Fehler"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für einen Tunnel misst man von einem Punkt $P$ aus die Entfernungen zu den beiden Tunneleingängen (1,2 km und 1,5 km) und den Winkel zwischen den Peilrichtungen ($75°$). Der Kosinussatz ergibt etwa 1,66 km Tunnellänge. Beurteile das Ergebnis.",
+       "e": [
+        "Rechnung stimmt: $x^2=1{,}2^2+1{,}5^2-2\\cdot 1{,}2\\cdot 1{,}5\\cdot\\cos(75°)\\approx 2{,}76$, $x\\approx 1{,}66\\,\\mathrm{km}$",
+        "Annahme: $P$ und beide Eingänge liegen gleich hoch; liegen sie verschieden hoch, sind Entfernungen und Winkel nicht in einer waagerechten Ebene",
+        "Annahme: Der Tunnel verläuft gerade",
+        "Messfehler bei Winkel und Entfernungen wirken sich auf die Länge aus; für den Bau braucht man sehr genaue Messungen"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ist in einem Dreieck $c^2$ größer als $a^2+b^2$, dann ist $\\gamma$ stumpf.“",
+       "e": [
+        "Richtig",
+        "Kosinussatz: $c^2=a^2+b^2-2ab\\cdot\\cos\\gamma$",
+        "$c^2>a^2+b^2$ geht nur, wenn $-2ab\\cdot\\cos\\gamma$ positiv ist, also $\\cos\\gamma<0$",
+        "am Einheitskreis ist der Kosinus genau für Winkel über $90°$ negativ; entsprechend: $c^2=a^2+b^2$ heißt $\\gamma=90°$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Beliebige Dreiecke",
+   "titel": "Passenden Lösungsansatz wählen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man bei einer Dreiecksaufgabe zuerst prüft, ob ein rechter Winkel vorliegt.",
+       "e": [
+        "Im rechtwinkligen Dreieck reichen die einfachen Werkzeuge: Pythagoras, $\\sin$, $\\cos$, $\\tan$ und die Arcusfunktionen",
+        "Pythagoras und „Gegenkathete durch Hypotenuse“ gelten nur dort",
+        "ohne rechten Winkel braucht man den Sinus- oder den Kosinussatz",
+        "so steht es auch am Anfang des Entscheidungsbaums"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Von einem Dreieck sind $a=7\\,\\mathrm{cm}$, $\\alpha=58°$ und $\\beta=44°$ bekannt. Gib an, mit welchem Ansatz du $b$ berechnest.",
+       "e": [
+        "Sinussatz",
+        "das Paar $a$, $\\alpha$ ist bekannt, und $b$ liegt dem bekannten Winkel $\\beta$ gegenüber",
+        "$b=7\\,\\mathrm{cm}\\cdot\\frac{\\sin(44°)}{\\sin(58°)}\\approx 5{,}73\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K2",
+       "f": "Formuliere eine kurze Dreiecksaufgabe, die man mit dem Kosinussatz lösen muss.",
+       "e": [
+        "Kein rechter Winkel und kein bekanntes Paar aus Seite und Gegenwinkel",
+        "Typ 1: zwei Seiten und der eingeschlossene Winkel gegeben, dritte Seite gesucht (z. B. $a=4\\,\\mathrm{cm}$, $b=6\\,\\mathrm{cm}$, $\\gamma=50°$, gesucht $c$)",
+        "Typ 2: drei Seiten gegeben, ein Winkel gesucht",
+        "mit Sachkontext z. B.: zwei Wege mit bekanntem Winkel dazwischen, gesucht die Luftlinie"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was ein „eingeschlossener Winkel“ ist und warum er für die Wahl des Ansatzes wichtig ist.",
+       "e": [
+        "Der eingeschlossene Winkel liegt zwischen den beiden gegebenen Seiten, z. B. $\\gamma$ zwischen $a$ und $b$",
+        "zwei Seiten mit eingeschlossenem Winkel: kein Paar aus Seite und Gegenwinkel, also Kosinussatz",
+        "zwei Seiten mit einem nicht eingeschlossenen Winkel: Dieser Winkel bildet mit einer Seite ein Paar, also Sinussatz"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "In einem Dreieck ohne rechten Winkel sind $a=8\\,\\mathrm{cm}$, $b=5\\,\\mathrm{cm}$ und $\\gamma=40°$ gegeben. Sara rechnet $c=\\sqrt{8^2+5^2}\\,\\mathrm{cm}\\approx 9{,}43\\,\\mathrm{cm}$. Erkläre ihren Fehler.",
+       "e": [
+        "Der Satz des Pythagoras gilt nur, wenn $\\gamma=90°$ ist",
+        "zwei Seiten und der eingeschlossene Winkel: Kosinussatz",
+        "$c^2=89-80\\cdot\\cos(40°)\\approx 27{,}7$, also $c\\approx 5{,}26\\,\\mathrm{cm}$",
+        "Plausibilität: Bei $40°$ statt $90°$ muss $c$ deutlich kürzer sein"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K1",
+       "f": "In einem rechtwinkligen Dreieck sind die Hypotenuse 10 cm und eine Kathete 6 cm lang. Vergleiche, wie man die andere Kathete mit Pythagoras und wie man sie mit Arcus und Kosinus berechnet.",
+       "e": [
+        "Pythagoras: $\\sqrt{10^2-6^2}\\,\\mathrm{cm}=8\\,\\mathrm{cm}$ in einem Schritt und exakt",
+        "Umweg: $\\alpha=\\arcsin(0{,}6)\\approx 36{,}9°$, dann $10\\,\\mathrm{cm}\\cdot\\cos(36{,}9°)\\approx 8{,}00\\,\\mathrm{cm}$",
+        "der Umweg braucht zwei Schritte, und gerundete Zwischenwerte verfälschen das Ergebnis leicht",
+        "sind zwei Seiten bekannt und eine Seite gesucht, ist Pythagoras der passende Ansatz"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein dreieckiges Grundstück hat die Seiten 30 m, 40 m und 50 m. Tim will den Winkel zwischen den beiden kürzeren Seiten mit dem Kosinussatz berechnen. Beurteile seinen Ansatz.",
+       "e": [
+        "Der Ansatz funktioniert, ist aber umständlich",
+        "$30^2+40^2=2500=50^2$: Nach der Umkehrung des Satzes von Pythagoras ist der Winkel genau $90°$",
+        "der Kosinussatz liefert dasselbe: $\\cos\\gamma=\\frac{900+1600-2500}{2\\cdot 30\\cdot 40}=0$, also $90°$"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Von einem Dreieck kennt man $a=6\\,\\mathrm{cm}$ und $b=9\\,\\mathrm{cm}$. Gib einen Winkel an, den man zusätzlich kennen muss, damit man mit dem Sinussatz weiterrechnen kann.",
+       "e": [
+        "$\\alpha$ oder $\\beta$, denn dann ist ein Paar aus Seite und Gegenwinkel bekannt",
+        "am besten $\\beta$ (gegenüber der längeren Seite): Dann ist $\\alpha$ eindeutig spitz, z. B. bei $\\beta=60°$: $\\sin\\alpha\\approx 0{,}577$, $\\alpha\\approx 35{,}3°$",
+        "bei bekanntem $\\alpha$ kann es zwei Dreiecke geben",
+        "mit $\\gamma$ (eingeschlossen) bräuchte man zuerst den Kosinussatz"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Jonas sagt: „Mit dem Sinussatz kann ich jedes Dreieck berechnen, von dem drei Größen bekannt sind.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch",
+        "drei Seiten oder zwei Seiten mit eingeschlossenem Winkel: kein Paar aus Seite und Gegenwinkel, dann braucht man den Kosinussatz",
+        "drei Winkel: Es lässt sich gar keine Länge berechnen (beliebig viele ähnliche Dreiecke)",
+        "richtig ist die Aussage nur, wenn unter den drei Größen ein Paar aus Seite und Gegenwinkel ist (ggf. nach der Innenwinkelsumme)"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Begründe, warum man einen Winkel, der stumpf sein könnte, besser mit dem Kosinussatz als mit dem Sinussatz berechnet.",
+       "e": [
+        "Zu einem Sinuswert gibt es zwei Winkel zwischen $0°$ und $180°$ ($\\alpha$ und $180°-\\alpha$); der Taschenrechner liefert nur den spitzen",
+        "beim Sinussatz muss man deshalb selbst entscheiden, ob der Winkel spitz oder stumpf ist",
+        "zu jedem Kosinuswert gibt es nur einen Winkel; ein negativer Kosinus liefert mit $\\arccos$ direkt den stumpfen Winkel",
+        "Tipp: zuerst den größten Winkel mit dem Kosinussatz, die übrigen sind dann sicher spitz"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "In einem Dreieck sind $a=b=6\\,\\mathrm{cm}$ und $\\gamma=40°$. Untersuche, ob du $c$ ohne Sinus- und Kosinussatz berechnen kannst.",
+       "e": [
+        "Ja: Das Dreieck ist gleichschenklig, die Höhe von $C$ halbiert $\\gamma$ und die Seite $c$",
+        "im halben Dreieck: $\\frac{c}{2}=6\\,\\mathrm{cm}\\cdot\\sin(20°)$, also $c\\approx 4{,}10\\,\\mathrm{cm}$",
+        "Kontrolle mit dem Kosinussatz: $c^2=72-72\\cdot\\cos(40°)\\approx 16{,}8$, ebenfalls $c\\approx 4{,}10\\,\\mathrm{cm}$",
+        "die Basiswinkel folgen aus der Innenwinkelsumme: je $70°$"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Mia sagt: „Sinus- und Kosinussatz brauche ich nie, ich zerlege jedes Dreieck mit einer Höhe in rechtwinklige Dreiecke.“ Beurteile ihre Aussage.",
+       "e": [
+        "Im Prinzip geht das: Beide Sätze lassen sich so herleiten",
+        "aber die passende Höhe muss erst gefunden werden; bei stumpfen Winkeln liegt ihr Fußpunkt außerhalb des Dreiecks",
+        "es werden mehrere Schritte mit Zwischenergebnissen nötig, Rundungsfehler häufen sich",
+        "Sinus- und Kosinussatz fassen diese Schritte in einer Gleichung zusammen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Beliebige Dreiecke",
+   "titel": "Sachprobleme mit Trigonometrie",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen Höhenwinkel und Tiefenwinkel.",
+       "e": [
+        "Beide werden am Auge des Beobachters gegen die Waagerechte gemessen",
+        "Höhenwinkel: Blick nach oben, z. B. zu einer Turmspitze",
+        "Tiefenwinkel: Blick nach unten, z. B. von einem Turm auf ein Boot",
+        "der Tiefenwinkel vom Turm zum Boot ist so groß wie der Höhenwinkel vom Boot zum Turm (Wechselwinkel an Parallelen)"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Aus 120 m waagerechter Entfernung sieht man die Nabe eines Windrads unter einem Höhenwinkel von $38°$. Berechne die Nabenhöhe, wenn man die Augenhöhe vernachlässigt.",
+       "e": [
+        "Etwa 94 m",
+        "rechtwinkliges Dreieck: Entfernung = Ankathete, Nabenhöhe = Gegenkathete des Höhenwinkels",
+        "$h=120\\,\\mathrm{m}\\cdot\\tan(38°)\\approx 93{,}8\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein Flugzeug fliegt in 1 500 m Höhe. Der Pilot sieht den Anfang der Landebahn unter einem Tiefenwinkel von $6°$. Berechne die waagerechte Entfernung zur Landebahn.",
+       "e": [
+        "Etwa 14,3 km",
+        "Skizze: Der Tiefenwinkel liegt am Flugzeug zwischen der Waagerechten und der Blicklinie; im Dreieck findet man ihn als Winkel an der Landebahn wieder",
+        "Höhe = Gegenkathete, waagerechte Entfernung = Ankathete: $e=\\frac{1500\\,\\mathrm{m}}{\\tan(6°)}\\approx 14\\,272\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Haus ist 9 m breit und hat ein symmetrisches Satteldach mit $38°$ Dachneigung. Berechne die Höhe des Dachs vom Dachboden bis zum First.",
+       "e": [
+        "Etwa 3,52 m",
+        "die Senkrechte vom First teilt den Giebel in zwei rechtwinklige Dreiecke mit 4,5 m waagerechter Kathete",
+        "$h=4{,}5\\,\\mathrm{m}\\cdot\\tan(38°)\\approx 3{,}52\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K4",
+       "f": "Lena hält ihr Handy in 1,6 m Augenhöhe und misst aus 20 m Entfernung den Höhenwinkel $40°$ zur Spitze eines Baums. Als Baumhöhe gibt sie $20\\,\\mathrm{m}\\cdot\\tan(40°)\\approx 16{,}8\\,\\mathrm{m}$ an. Erkläre ihren Fehler.",
+       "e": [
+        "Der Höhenwinkel wird in Augenhöhe gemessen, das Dreieck beginnt 1,6 m über dem Boden",
+        "$16{,}8\\,\\mathrm{m}$ ist nur die Höhe über dem Handy",
+        "richtig: $16{,}8\\,\\mathrm{m}+1{,}6\\,\\mathrm{m}\\approx 18{,}4\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein gleichschenkliges Trapez hat die lange Grundseite 10 cm, 4 cm lange Schenkel und an der langen Grundseite Winkel von $60°$. Berechne die Länge der kurzen Grundseite.",
+       "e": [
+        "6 cm",
+        "die beiden Höhen von den oberen Ecken schneiden links und rechts je ein rechtwinkliges Dreieck ab",
+        "in jedem ist das Stück auf der Grundseite die Ankathete von $60°$: $4\\,\\mathrm{cm}\\cdot\\cos(60°)=2\\,\\mathrm{cm}$",
+        "kurze Grundseite: $10\\,\\mathrm{cm}-2\\cdot 2\\,\\mathrm{cm}=6\\,\\mathrm{cm}$ (Höhe nebenbei: $4\\,\\mathrm{cm}\\cdot\\sin(60°)\\approx 3{,}46\\,\\mathrm{cm}$)"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Rollstuhlrampe darf höchstens 6 % Steigung haben. Eine 5 m lange Rampe überwindet 35 cm Höhe. Beurteile, ob sie zulässig ist.",
+       "e": [
+        "Nicht zulässig: Die Steigung beträgt etwa 7 %",
+        "die 5 m sind die schräge Länge (Hypotenuse); die Steigung bezieht sich auf die waagerechte Strecke",
+        "waagerecht: $\\sqrt{5^2-0{,}35^2}\\,\\mathrm{m}\\approx 4{,}99\\,\\mathrm{m}$, Steigung $\\frac{0{,}35}{4{,}99}\\approx 0{,}070$",
+        "auch der Winkel zeigt es: $\\arcsin(0{,}07)\\approx 4{,}0°$, erlaubt wären nur $\\arctan(0{,}06)\\approx 3{,}4°$"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Von einem Leuchtturm sieht man aus 60 m Höhe ein Boot unter dem Tiefenwinkel $8°$, etwas später unter $12°$. Berechne, wie weit das Boot in dieser Zeit auf den Turm zugefahren ist.",
+       "e": [
+        "Etwa 145 m",
+        "zwei rechtwinklige Dreiecke mit derselben Gegenkathete 60 m; die Entfernung ist jeweils die Ankathete",
+        "vorher: $\\frac{60\\,\\mathrm{m}}{\\tan(8°)}\\approx 426{,}9\\,\\mathrm{m}$, nachher: $\\frac{60\\,\\mathrm{m}}{\\tan(12°)}\\approx 282{,}3\\,\\mathrm{m}$",
+        "Differenz: etwa 144,6 m"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Modellieren",
+       "k": "K3",
+       "f": "Von einem Punkt aus sieht man die Oberkante einer senkrechten Felswand unter $30°$. Geht man 40 m geradewegs auf die Wand zu, sind es $45°$. Berechne die Höhe der Felswand.",
+       "e": [
+        "Etwa 54,6 m",
+        "Weg 1: Bei $45°$ ist der Abstand zur Wand gleich der Höhe $h$, also $\\tan(30°)=\\frac{h}{h+40\\,\\mathrm{m}}$; umformen ergibt $h\\approx 54{,}6\\,\\mathrm{m}$",
+        "Weg 2: Im Dreieck aus beiden Standpunkten und der Oberkante sind die Winkel $30°$, $135°$ und $15°$; Sinussatz: Sichtlinie vom nahen Punkt $40\\,\\mathrm{m}\\cdot\\frac{\\sin(30°)}{\\sin(15°)}\\approx 77{,}3\\,\\mathrm{m}$",
+        "dann $h=77{,}3\\,\\mathrm{m}\\cdot\\sin(45°)\\approx 54{,}6\\,\\mathrm{m}$ (Augenhöhe vernachlässigt)"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Höhe eines 20 km entfernten Berggipfels soll aus der Entfernung und dem Höhenwinkel berechnet werden. Beurteile das Modell „rechtwinkliges Dreieck mit waagerechtem Boden“.",
+       "e": [
+        "Auf 20 km macht sich die Erdkrümmung bemerkbar: Der Boden ist nicht eben, der Fußpunkt des Bergs liegt etwa 30 m unter der Waagerechten durch den Beobachter",
+        "das Ergebnis wäre also um etwa 30 m zu klein",
+        "auch die Entfernung muss waagerecht und genau bekannt sein (Karte); kleine Winkelfehler wirken sich auf 20 km stark aus",
+        "zusätzlich wird Licht in der Luft leicht abgelenkt; für Schätzungen ist das Modell brauchbar, für genaue Vermessung nicht"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "K4",
+       "f": "Die Höhe eines etwa 50 m hohen Turms soll über den Höhenwinkel bestimmt werden, der nur auf $1°$ genau messbar ist. Beurteile, ob man sich besser 10 m oder 50 m vom Turm entfernt aufstellt.",
+       "e": [
+        "50 m sind günstiger",
+        "aus 10 m ist der Höhenwinkel etwa $78{,}7°$; $1°$ mehr oder weniger ergibt etwa 55,0 m bzw. 45,8 m",
+        "aus 50 m ist der Höhenwinkel $45°$; $1°$ Fehler ergibt etwa 51,8 m bzw. 48,3 m",
+        "nahe an $90°$ wächst der Tangens sehr schnell, kleine Winkelfehler werden dort stark vergrößert"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Im Dezember steht die Sonne bei uns mittags nur etwa $13°$ hoch. Ein 8 m hohes Nachbarhaus steht 20 m südlich vor einem Fenster, dessen Unterkante 1 m über dem Boden liegt. Beurteile, ob mittags Sonne auf das Fenster fällt.",
+       "e": [
+        "Nein, das Fenster liegt bis etwa 3,4 m Höhe im Schatten",
+        "der Sonnenstrahl über die Dachkante fällt auf 20 m um $20\\,\\mathrm{m}\\cdot\\tan(13°)\\approx 4{,}6\\,\\mathrm{m}$",
+        "er trifft die Hauswand also in $8\\,\\mathrm{m}-4{,}6\\,\\mathrm{m}\\approx 3{,}4\\,\\mathrm{m}$ Höhe",
+        "Annahmen: ebener Boden, Sonne genau im Süden, Dachkante als höchster Punkt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Beliebige Dreiecke",
+   "titel": "Grad- und Bogenmaß",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c11-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was man unter dem Bogenmaß eines Winkels versteht.",
+       "e": [
+        "Das Bogenmaß ist die Länge des Bogens, den der Winkel am Einheitskreis (Radius 1) ausschneidet",
+        "ein voller Winkel $360°$ entspricht dem ganzen Umfang $2\\pi$, also $180°$ dem Wert $\\pi$",
+        "das Bogenmaß ist eine reine Zahl ohne Gradzeichen (manchmal mit „rad“ gekennzeichnet)"
+       ]
+      },
+      {
+       "id": "c11-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib die Winkel $180°$, $90°$ und $45°$ im Bogenmaß an.",
+       "e": [
+        "$180°$ entspricht $\\pi$ (halber Umfang des Einheitskreises)",
+        "$90°$ entspricht $\\frac{\\pi}{2}\\approx 1{,}57$",
+        "$45°$ entspricht $\\frac{\\pi}{4}\\approx 0{,}79$"
+       ]
+      },
+      {
+       "id": "c11-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Rechne den Winkel $x=1$ (Bogenmaß) ins Gradmaß um.",
+       "e": [
+        "Etwa $57{,}3°$",
+        "$\\pi$ entspricht $180°$, also entspricht 1 dem Winkel $\\frac{180°}{\\pi}$",
+        "allgemein: $\\alpha=\\frac{x}{\\pi}\\cdot 180°$"
+       ]
+      },
+      {
+       "id": "c11-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Rad mit dem Radius 1 m rollt, bis es sich um den Winkel $x=2{,}5$ (Bogenmaß) gedreht hat. Gib an, wie weit es dabei gerollt ist.",
+       "e": [
+        "2,5 m",
+        "beim Radius 1 ist das Bogenmaß genau die Länge des abgerollten Bogens",
+        "zum Vergleich: Das sind etwa $143°$, also weniger als eine halbe Umdrehung ($\\pi\\approx 3{,}14$)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mia rechnet $60°$ ins Bogenmaß um: $60\\cdot\\frac{180}{\\pi}\\approx 3438$. Erkläre ihren Fehler.",
+       "e": [
+        "Sie hat den Umrechnungsfaktor umgedreht",
+        "richtig: $x=\\frac{60°}{180°}\\cdot\\pi=\\frac{\\pi}{3}\\approx 1{,}05$",
+        "Plausibilität: $60°$ ist weniger als $180°$, das Bogenmaß muss also kleiner als $\\pi\\approx 3{,}14$ sein"
+       ]
+      },
+      {
+       "id": "c11-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tom sagt: „Der Winkel $x=3$ im Bogenmaß ist kleiner als ein gestreckter Winkel.“ Beurteile seine Aussage.",
+       "e": [
+        "Richtig",
+        "ein gestreckter Winkel ($180°$) hat das Bogenmaß $\\pi\\approx 3{,}14$, und $3<\\pi$",
+        "umgerechnet: $\\frac{3}{\\pi}\\cdot 180°\\approx 171{,}9°$"
+       ]
+      },
+      {
+       "id": "c11-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Schiff fährt auf dem Äquator so weit, dass sich sein Längengrad um $1°$ ändert. Berechne die Strecke, wenn der Erdradius 6 371 km beträgt.",
+       "e": [
+        "Etwa 111 km",
+        "$1°$ im Bogenmaß: $\\frac{\\pi}{180}\\approx 0{,}01745$",
+        "der Äquator ist ein Kreis mit dem Radius 6 371 km, der Bogen ist $r$-mal so lang wie am Einheitskreis: $6371\\,\\mathrm{km}\\cdot\\frac{\\pi}{180}\\approx 111{,}2\\,\\mathrm{km}$",
+        "ebenso mit dem Kreisbogen: $\\frac{1°}{360°}\\cdot 2\\pi\\cdot 6371\\,\\mathrm{km}$"
+       ]
+      },
+      {
+       "id": "c11-a-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Der Taschenrechner zeigt im Gradmodus für $\\sin(\\pi)$ den Wert $0{,}0548$, nicht 0. Erkläre das.",
+       "e": [
+        "Im Gradmodus wird $\\pi$ als $3{,}14…°$ verstanden, also als sehr kleiner Winkel",
+        "$\\sin(3{,}14°)\\approx 0{,}055$; der Punkt am Einheitskreis liegt knapp über der $x$-Achse",
+        "$\\sin(\\pi)=0$ gilt nur im Bogenmaß-Modus (R in der Anzeige), weil $\\pi$ dort $180°$ bedeutet",
+        "vor jeder Rechnung den Modus prüfen: D für Grad, R für Bogenmaß"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Für kleine Winkel im Bogenmaß gilt $\\sin x\\approx x$.“",
+       "e": [
+        "Richtig, aber nur für kleine Winkel",
+        "am Einheitskreis ist $x$ die Länge des Bogens und $\\sin x$ die Höhe des Punktes; bei kleinen Winkeln ist der Bogen fast gerade und fast senkrecht",
+        "$\\sin(0{,}1)\\approx 0{,}0998$, aber $\\sin(1)\\approx 0{,}84$",
+        "die Höhe ist immer etwas kleiner als der Bogen; im Gradmaß gilt die Näherung nicht ($\\sin(10°)\\neq 10$)"
+       ]
+      },
+      {
+       "id": "c11-a-3-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe am Kreis ohne Rechnung, dass der Winkel $x=1$ (Bogenmaß) etwas kleiner als $60°$ ist.",
+       "e": [
+        "Zu $x=1$ gehört am Kreis mit Radius $r$ ein Bogen der Länge $r$",
+        "bei $60°$ bilden die beiden Radien und die Sehne ein gleichseitiges Dreieck, die Sehne ist also genau $r$ lang",
+        "der Bogen ist länger als die Sehne, bei $60°$ also länger als $r$",
+        "ein Bogen der Länge $r$ gehört deshalb zu einem kleineren Winkel (etwa $57{,}3°$)"
+       ]
+      },
+      {
+       "id": "c11-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Gib eine Formel für den Flächeninhalt eines Kreisausschnitts mit dem Radius $r$ und dem Mittelpunktswinkel $x$ im Bogenmaß an.",
+       "e": [
+        "$A=\\frac{1}{2}\\cdot r^2\\cdot x$",
+        "der Ausschnitt ist der Anteil $\\frac{x}{2\\pi}$ der ganzen Kreisfläche $\\pi r^2$",
+        "$\\frac{x}{2\\pi}\\cdot\\pi r^2=\\frac{1}{2}\\cdot r^2\\cdot x$",
+        "Probe: Für $x=2\\pi$ ergibt sich die ganze Kreisfläche $\\pi r^2$"
+       ]
+      },
+      {
+       "id": "c11-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Roboterarm wird mit Winkeln im Bogenmaß gesteuert. Tim gibt 90 ein und meint $90°$. Beurteile, was passiert.",
+       "e": [
+        "Der Arm dreht sich um 90 im Bogenmaß, das sind etwa $5157°$",
+        "das sind 14 volle Umdrehungen und noch etwa $117°$",
+        "der Arm endet bei etwa $117°$ statt bei $90°$ – und dreht sich vorher vielfach im Kreis",
+        "richtig wäre die Eingabe $\\frac{\\pi}{2}\\approx 1{,}57$"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

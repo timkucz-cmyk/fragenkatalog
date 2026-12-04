@@ -1,0 +1,2566 @@
+{
+ "fach": "physik",
+ "stufe": "10",
+ "titel": "Energieversorgung",
+ "quelle": "Lerntheke 10/energieversorgung (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Energieformen und Energieflussdiagramm",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was die Breite der Pfeile in einem Energieflussdiagramm angibt.",
+       "e": [
+        "die Breite gibt an, wie viel Energie übertragen wird (bei Kraftwerken oft: welche Leistung)",
+        "doppelt so breit heißt doppelt so viel Energie",
+        "wird im System nichts gespeichert, sind die abgehenden Pfeile zusammen so breit wie die zugeführten (Energieerhaltung)",
+        "ein schmaler Pfeil für die Nutzenergie neben einem breiten Pfeil für thermische Energie zeigt einen kleinen Wirkungsgrad"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Im Energieflussdiagramm eines Notstromaggregats (Dieselmotor mit Generator) gehen $100\\,\\mathrm{kJ}$ chemische Energie hinein, $30\\,\\mathrm{kJ}$ elektrische Energie kommen heraus. Gib an, was der dritte Pfeil darstellt.",
+       "e": [
+        "$70\\,\\mathrm{kJ}$ nicht nutzbare thermische Energie",
+        "sie geht über Abgas, Kühlung und den heißen Motor an die Umgebung",
+        "Energieerhaltung: $100\\,\\mathrm{kJ} = 30\\,\\mathrm{kJ} + 70\\,\\mathrm{kJ}$",
+        "der Pfeil ist mehr als doppelt so breit wie der Pfeil für die elektrische Energie"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre am Weg der Energie vom Kraftwerk bis zur Steckdose den Unterschied zwischen Energieumwandlung und Energieübertragung.",
+       "e": [
+        "Umwandlung: Die Energieform ändert sich, z. B. im Generator von kinetischer in elektrische Energie",
+        "Übertragung (Transport): Die Energie wird als elektrische Energie über Leitungen zum Haus gebracht, die Form bleibt gleich",
+        "in den angeschlossenen Geräten wird sie wieder umgewandelt, z. B. im Wasserkocher in thermische Energie",
+        "auch in den Leitungen wird ein kleiner Teil in thermische Energie umgewandelt"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Zuordnen",
+       "k": "FW",
+       "f": "Gib an, in welcher Energieform die Energie in Kohle, in Erdgas, in Uran und im Wasser eines hoch gelegenen Stausees gespeichert ist.",
+       "e": [
+        "Kohle und Erdgas: chemische Energie",
+        "Uran: Kernenergie",
+        "Stausee: potenzielle Energie (Höhenenergie) des Wassers",
+        "alle sind Energiespeicher: Umgewandelt wird die Energie erst im Kraftwerk"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler zeichnet das Energieflussdiagramm eines Gaskraftwerks: hinein $600\\,\\mathrm{MW}$, heraus $400\\,\\mathrm{MW}$ elektrisch und $300\\,\\mathrm{MW}$ thermisch. Erläutere den Fehler.",
+       "e": [
+        "die abgehenden Pfeile ($700\\,\\mathrm{MW}$) sind zusammen breiter als der zugeführte ($600\\,\\mathrm{MW}$)",
+        "das widerspricht der Energieerhaltung: Das Kraftwerk kann keine Energie erzeugen und hat keinen Speicher, aus dem es zusätzlich Energie nimmt",
+        "stimmig wäre z. B. $400\\,\\mathrm{MW}$ elektrisch und $200\\,\\mathrm{MW}$ thermisch bei $600\\,\\mathrm{MW}$ zugeführt"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Elektroauto fährt bergab und lädt dabei mit dem Motor als Generator seinen Akku. Gib die Energieumwandlungskette an.",
+       "e": [
+        "potenzielle Energie (Höhenenergie) → kinetische Energie des Autos → elektrische Energie (Motor als Generator) → chemische Energie im Akku",
+        "der Akku ist ein Speicher: Die Energie kann später wieder zum Fahren genutzt werden",
+        "bei jedem Schritt entsteht nebenbei nicht nutzbare thermische Energie (Reifen, Lager, Motor, Akku)"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Ein altes Kohlekraftwerk wird durch ein modernes ersetzt, das bei gleicher elektrischer Leistung weniger Kohle braucht. Sage begründet vorher, wie sich das Energieflussdiagramm ändert.",
+       "e": [
+        "der Pfeil für die elektrische Energie bleibt gleich breit",
+        "der zugeführte Pfeil (chemische Energie der Kohle) wird schmaler",
+        "der Pfeil für die Abwärme wird um genauso viel schmaler, denn zugeführt = elektrisch + thermisch",
+        "der Nutzpfeil macht einen größeren Anteil des zugeführten Pfeils aus: Der Wirkungsgrad ist größer"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Fernwärmespeicher (ein großer Wassertank) nimmt an einem Tag $500\\,\\mathrm{MWh}$ thermische Energie auf und gibt $400\\,\\mathrm{MWh}$ ab. Beschreibe sein Energieflussdiagramm.",
+       "e": [
+        "Speicher als Kasten mit Systemgrenze: ein Pfeil mit $500\\,\\mathrm{MWh}$ hinein, Pfeile mit zusammen $400\\,\\mathrm{MWh}$ hinaus (an die Wohnungen, ein kleiner Teil durch die Wand an die Umgebung)",
+        "die Pfeilbreiten stehen im Verhältnis $5 : 4$",
+        "Bilanz: $\\Delta E_{System} = E_{zu} - E_{ab} = 500\\,\\mathrm{MWh} - 400\\,\\mathrm{MWh} = 100\\,\\mathrm{MWh}$",
+        "die Energie im Speicher nimmt um $100\\,\\mathrm{MWh}$ zu, das Wasser wird wärmer"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Im Haushalt wird Strom verbraucht.“",
+       "e": [
+        "physikalisch ungenau, im Alltag aber üblich",
+        "der elektrische Strom (die bewegten Ladungen) wird nicht verbraucht: Er fließt im geschlossenen Stromkreis, in Hin- und Rückleitung ist die Stromstärke gleich",
+        "auch Energie wird nicht verbraucht: Elektrische Energie wird in andere Formen umgewandelt (Licht, thermische und kinetische Energie)",
+        "gemeint ist: Der Haushalt entnimmt dem Netz elektrische Energie, gemessen und bezahlt in $\\mathrm{kWh}$"
+       ],
+       "fv": "Viele denken, im Gerät werde der Strom „aufgebraucht“, sodass in der Rückleitung weniger fließt."
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Die Energieumwandlungskette eines Elektroautos beginnt an der Ladesäule.“",
+       "e": [
+        "hängt davon ab, wo man die Systemgrenze zieht",
+        "für das Auto allein ist das sinnvoll: elektrische Energie → chemische Energie im Akku → kinetische Energie",
+        "für die Energieversorgung beginnt die Kette früher, im Kraftwerk: z. B. chemische Energie von Kohle oder Erdgas, kinetische Energie des Windes, Strahlungsenergie der Sonne",
+        "wer Elektroauto und Benziner vergleicht (Abwärme, CO₂), muss die ganze Kette betrachten"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „In einem Energieflussdiagramm kann ein abgehender Pfeil nie breiter sein als alle zugeführten Pfeile zusammen.“",
+       "e": [
+        "stimmt nur, wenn im System keine Energie gespeichert oder entnommen wird",
+        "enthält das System einen Speicher, kann mehr Energie abgehen als zugeführt wird, z. B. bei einem Akku beim Entladen oder einem Stausee, aus dem Wasser durch die Turbinen fließt",
+        "dann ist $\\Delta E_{System} = E_{zu} - E_{ab} < 0$: Der Speicher leert sich",
+        "die Energieerhaltung gilt trotzdem"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Energie geht nie verloren, also kann es gar kein Energieproblem geben.“",
+       "e": [
+        "falsch, obwohl die Energieerhaltung stimmt",
+        "bei jeder Umwandlung wird ein Teil zu thermischer Energie der Umgebung; am Ende landet fast alle genutzte Energie dort (Entwertung)",
+        "diese Energie lässt sich praktisch nicht mehr nutzen",
+        "das Problem ist, genug nutzbare Energie bereitzustellen: Vorräte an Kohle, Erdgas und Uran sind begrenzt, ihre Nutzung hat Folgen (CO₂, radioaktiver Abfall)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Energie, Leistung, Wirkungsgrad",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, dass $1\\,\\mathrm{kWh} = 3{,}6\\,\\mathrm{MJ}$ ist.",
+       "e": [
+        "$1\\,\\mathrm{kWh}$ ist die Energie, die bei einer Leistung von $1\\,\\mathrm{kW}$ in einer Stunde umgesetzt wird",
+        "$E = P \\cdot t = 1\\,000\\,\\mathrm{W} \\cdot 3\\,600\\,\\mathrm{s} = 3\\,600\\,000\\,\\mathrm{J}$, denn $1\\,\\mathrm{W} \\cdot 1\\,\\mathrm{s} = 1\\,\\mathrm{J}$",
+        "$3\\,600\\,000\\,\\mathrm{J} = 3\\,600\\,\\mathrm{kJ} = 3{,}6\\,\\mathrm{MJ}$"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Größenordnung abschätzen",
+       "k": "FW",
+       "f": "Ordne die Leistungen $5\\,\\mathrm{kW}$, $3\\,\\mathrm{MW}$ und $1{,}4\\,\\mathrm{GW}$ je einer passenden Anlage zur Energieversorgung zu.",
+       "e": [
+        "$5\\,\\mathrm{kW}$: Photovoltaikanlage auf dem Dach eines Einfamilienhauses",
+        "$3\\,\\mathrm{MW}$: eine große Windkraftanlage",
+        "$1{,}4\\,\\mathrm{GW} = 1\\,400\\,\\mathrm{MW}$: ein großer Kraftwerksblock, z. B. eines Kernkraftwerks",
+        "jeder Vorsatz bedeutet das Tausendfache des vorigen: $1\\,\\mathrm{GW} = 1\\,000\\,\\mathrm{MW} = 1\\,000\\,000\\,\\mathrm{kW}$"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Photovoltaikanlage liefert an einem Sommertag in $10$ Stunden $30\\,\\mathrm{kWh}$ elektrische Energie. Berechne ihre mittlere Leistung.",
+       "e": [
+        "$P = 3\\,\\mathrm{kW}$",
+        "$P = \\frac{E}{t} = \\frac{30\\,\\mathrm{kWh}}{10\\,\\mathrm{h}} = 3\\,\\mathrm{kW}$",
+        "mit $\\mathrm{kWh}$ und $\\mathrm{h}$ muss man nicht in Joule und Sekunden umrechnen",
+        "mittags ist die Leistung größer, morgens und abends kleiner"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Auf dem Typenschild des Generators einer Windkraftanlage steht „$P = 5\\,\\mathrm{MW}$, $\\eta = 97\\,\\%$“. Erläutere die beiden Angaben.",
+       "e": [
+        "$P = 5\\,\\mathrm{MW}$: Der Generator gibt höchstens $5\\,\\mathrm{MW}$ elektrische Leistung ab, also $5\\,\\mathrm{MJ}$ elektrische Energie in jeder Sekunde",
+        "$\\eta = 97\\,\\%$: $97\\,\\%$ der zugeführten Energie (kinetische Energie der Welle) werden zu elektrischer Energie",
+        "die übrigen $3\\,\\%$ werden zu nicht nutzbarer thermischer Energie, der Generator wird warm",
+        "zugeführt werden dann $P_{zu} = \\frac{5\\,\\mathrm{MW}}{0{,}97} \\approx 5{,}15\\,\\mathrm{MW}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Eine Photovoltaikanlage mit $10\\,\\mathrm{kW}$ und einem Wirkungsgrad von $20\\,\\%$ liefert nur $2\\,\\mathrm{kW}$.“ Erläutere den Fehler.",
+       "e": [
+        "die $10\\,\\mathrm{kW}$ sind schon die abgegebene elektrische Leistung bei voller Sonne, also die Nutzleistung",
+        "der Wirkungsgrad bezieht sich auf die einfallende Strahlungsleistung: $P_{zu} = \\frac{10\\,\\mathrm{kW}}{0{,}20} = 50\\,\\mathrm{kW}$",
+        "der Schüler hat den Wirkungsgrad ein zweites Mal angewendet",
+        "richtig: Die Anlage liefert bei voller Sonne $10\\,\\mathrm{kW}$"
+       ]
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Der Gasmotor einer Biogasanlage bekommt in jeder Stunde Gas mit $7{,}2\\,\\mathrm{GJ}$ chemischer Energie und gibt $700\\,\\mathrm{kW}$ elektrische Leistung ab. Bestimme den Wirkungsgrad.",
+       "e": [
+        "$\\eta = 35\\,\\%$",
+        "zuerst die Einheiten angleichen: $P_{zu} = \\frac{7{,}2 \\cdot 10^{9}\\,\\mathrm{J}}{3\\,600\\,\\mathrm{s}} = 2 \\cdot 10^{6}\\,\\mathrm{W} = 2\\,\\mathrm{MW}$",
+        "$\\eta = \\frac{P_{Nutz}}{P_{zu}} = \\frac{0{,}7\\,\\mathrm{MW}}{2\\,\\mathrm{MW}} = 0{,}35$",
+        "die übrigen $1{,}3\\,\\mathrm{MW}$ sind Abwärme"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Ein Kraftwerk hat einen Wirkungsgrad von $40\\,\\%$, die Leitungen bis zum Haus von $90\\,\\%$. Beurteile die Aussage: „Im Haus kommen $40\\,\\% - 10\\,\\% = 30\\,\\%$ der Energie der Kohle an.“",
+       "e": [
+        "falsch, es kommen $36\\,\\%$ an",
+        "die Leitungen geben $90\\,\\%$ der elektrischen Energie weiter, nicht $90\\,\\%$ der Energie der Kohle",
+        "von $100\\,\\%$ werden $40\\,\\%$ elektrische Energie, davon kommen $90\\,\\%$ an: $0{,}40 \\cdot 0{,}90 = 0{,}36$",
+        "in einer Kette werden die Wirkungsgrade multipliziert"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "In Deutschland gibt es rund $40$ Millionen Haushalte. Angenommen, in jedem laufen ständig Geräte im Standby mit zusammen $10\\,\\mathrm{W}$. Schätze ab, welcher Kraftwerksleistung das entspricht.",
+       "e": [
+        "etwa $400\\,\\mathrm{MW}$, ungefähr ein mittelgroßer Kraftwerksblock",
+        "$40\\,000\\,000 \\cdot 10\\,\\mathrm{W} = 400\\,000\\,000\\,\\mathrm{W} = 400\\,\\mathrm{MW}$",
+        "diese Leistung muss rund um die Uhr bereitstehen, im Jahr sind das etwa $3{,}5\\,\\mathrm{TWh}$",
+        "kleine Leistungen summieren sich bei sehr vielen Geräten und langer Zeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Hausakku wird $4\\,\\mathrm{h}$ lang mit $2{,}5\\,\\mathrm{kW}$ geladen und gibt abends $2\\,\\mathrm{h}$ lang $4{,}25\\,\\mathrm{kW}$ ab. Beurteile die Rechnung $\\eta = \\frac{4{,}25\\,\\mathrm{kW}}{2{,}5\\,\\mathrm{kW}} = 170\\,\\%$.",
+       "e": [
+        "falsch, der Wirkungsgrad beträgt $85\\,\\%$",
+        "mit Leistungen darf man nur rechnen, wenn Zufuhr und Abgabe gleich lange dauern; beim Speicher muss man die Energien vergleichen",
+        "$E_{zu} = 2{,}5\\,\\mathrm{kW} \\cdot 4\\,\\mathrm{h} = 10\\,\\mathrm{kWh}$, $E_{Nutz} = 4{,}25\\,\\mathrm{kW} \\cdot 2\\,\\mathrm{h} = 8{,}5\\,\\mathrm{kWh}$",
+        "$\\eta = \\frac{8{,}5\\,\\mathrm{kWh}}{10\\,\\mathrm{kWh}} = 0{,}85$; über $100\\,\\%$ widerspräche der Energieerhaltung"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründe, warum man bei Kraftwerken vor allem die Leistung angibt, auf der Stromrechnung aber die Energie.",
+       "e": [
+        "Leistung beschreibt den Moment, Energie die Summe über die Zeit",
+        "das Netz muss in jedem Moment so viel Leistung bereitstellen, wie gerade gebraucht wird; die Leistung sagt, wie viel ein Kraftwerk dazu beitragen kann",
+        "auf der Rechnung zählt, wie viel elektrische Energie insgesamt entnommen wurde: $E = P \\cdot t$, gemessen in $\\mathrm{kWh}$",
+        "ein Gerät mit kleiner Leistung, das lange läuft, kann mehr Energie brauchen als eines mit großer Leistung, das nur kurz läuft"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Werbeaussage: „Ein Balkonkraftwerk mit $800\\,\\mathrm{W}$ deckt den Strombedarf eines Haushalts.“",
+       "e": [
+        "stimmt nicht",
+        "$800\\,\\mathrm{W}$ liefert es nur bei voller Sonne, nachts nichts, im Winter wenig: im Jahr etwa $600$ bis $800\\,\\mathrm{kWh}$, nicht $0{,}8\\,\\mathrm{kW} \\cdot 8\\,760\\,\\mathrm{h} \\approx 7\\,000\\,\\mathrm{kWh}$",
+        "ein Haushalt braucht etwa $3\\,000\\,\\mathrm{kWh}$ im Jahr",
+        "auch die Leistung reicht oft nicht: Wasserkocher oder Herd brauchen allein über $2\\,\\mathrm{kW}$",
+        "sinnvoll ist es trotzdem, es deckt einen Teil des Bedarfs am Tag"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Der Wirkungsgrad einer ganzen Umwandlungskette ist höchstens so groß wie der kleinste Wirkungsgrad in der Kette.“",
+       "e": [
+        "richtig",
+        "jedes Glied gibt nur einen Teil der ankommenden Energie weiter, der Anteil kann dadurch nur kleiner werden",
+        "die Wirkungsgrade werden multipliziert, alle Faktoren sind höchstens $1$: z. B. $0{,}40 \\cdot 0{,}90 \\cdot 0{,}95 \\approx 0{,}34 < 0{,}40$",
+        "Folgerung: Am meisten bringt es, das schwächste Glied zu verbessern, beim Kohlekraftwerk die Umwandlung der Wärme"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Potenzielle und kinetische Energie",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum ein Wasserkraftwerk an einem hohen Staudamm aus derselben Wassermenge mehr Energie gewinnen kann als eines an einem flachen Fluss.",
+       "e": [
+        "die potenzielle Energie $E_{Pot} = m \\cdot g \\cdot H$ ist proportional zur Fallhöhe $H$",
+        "bei gleicher Masse $m$ liefert die doppelte Fallhöhe die doppelte Energie",
+        "am Staudamm fällt das Wasser z. B. $100\\,\\mathrm{m}$ tief, am Flusswehr nur wenige Meter",
+        "ein Kraftwerk am flachen Fluss braucht deshalb sehr viel mehr Wasser für dieselbe Energie"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Gib die potenzielle Energie von $1\\,\\mathrm{m^3}$ Wasser, das $100\\,\\mathrm{m}$ über der Turbine liegt, in Kilowattstunden an.",
+       "e": [
+        "$E_{Pot} \\approx 0{,}27\\,\\mathrm{kWh}$",
+        "$m = 1\\,000\\,\\mathrm{kg}$: $E_{Pot} = 1\\,000\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 100\\,\\mathrm{m} = 981\\,000\\,\\mathrm{J}$",
+        "$981\\,000\\,\\mathrm{J} : 3\\,600\\,000\\,\\mathrm{J}$ je $\\mathrm{kWh} \\approx 0{,}27\\,\\mathrm{kWh}$",
+        "eine ganze Tonne Wasser liefert also höchstens so viel Energie, wie ein Wasserkocher ($2\\,\\mathrm{kW}$) in gut acht Minuten umsetzt"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was die Größe $H$ in der Formel $E_{Pot} = m \\cdot g \\cdot H$ bei einem Pumpspeicherwerk bedeutet.",
+       "e": [
+        "$H$ ist der Höhenunterschied zwischen dem Wasserspiegel im Oberbecken und der Turbine bzw. dem Unterbecken",
+        "das Nullniveau liegt unten, wo das Wasser die Turbine verlässt",
+        "die Höhe über dem Meeresspiegel spielt keine Rolle",
+        "beim Leerlaufen sinkt der Wasserspiegel im Oberbecken, $H$ wird etwas kleiner"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie man die kinetische Energie von $1\\,\\mathrm{t}$ Luft bei einer Windgeschwindigkeit von $12\\,\\mathrm{m/s}$ berechnet.",
+       "e": [
+        "$E_{kin} = \\frac{1}{2} \\cdot m \\cdot v^2$ mit $m = 1\\,000\\,\\mathrm{kg}$ und $v = 12\\,\\mathrm{m/s}$",
+        "zuerst die Geschwindigkeit quadrieren: $(12\\,\\mathrm{m/s})^2 = 144\\,\\mathrm{m^2/s^2}$",
+        "$E_{kin} = \\frac{1}{2} \\cdot 1\\,000\\,\\mathrm{kg} \\cdot 144\\,\\mathrm{m^2/s^2} = 72\\,000\\,\\mathrm{J} = 72\\,\\mathrm{kJ}$",
+        "Einheit: $1\\,\\mathrm{kg \\cdot m^2/s^2} = 1\\,\\mathrm{J}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Bei Wind mit $36\\,\\mathrm{km/h}$ rechnet ein Schüler für $1\\,\\mathrm{kg}$ Luft: $E_{kin} = \\frac{1}{2} \\cdot 1 \\cdot 36^2\\,\\mathrm{J} = 648\\,\\mathrm{J}$. Erläutere den Fehler.",
+       "e": [
+        "die Geschwindigkeit muss in $\\mathrm{m/s}$ eingesetzt werden: $36\\,\\mathrm{km/h} = 10\\,\\mathrm{m/s}$",
+        "richtig: $E_{kin} = \\frac{1}{2} \\cdot 1\\,\\mathrm{kg} \\cdot (10\\,\\mathrm{m/s})^2 = 50\\,\\mathrm{J}$",
+        "weil $v$ quadriert wird, ist das falsche Ergebnis nicht $3{,}6$-mal, sondern $3{,}6^2 \\approx 13$-mal zu groß"
+       ]
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Windrad bremst die durchströmende Luft von $10\\,\\mathrm{m/s}$ auf $6\\,\\mathrm{m/s}$ ab. Bestimme, welchen Anteil ihrer kinetischen Energie die Luft dabei abgibt.",
+       "e": [
+        "$64\\,\\%$",
+        "je Kilogramm Luft: vorher $\\frac{1}{2} \\cdot 1\\,\\mathrm{kg} \\cdot (10\\,\\mathrm{m/s})^2 = 50\\,\\mathrm{J}$, nachher $\\frac{1}{2} \\cdot 1\\,\\mathrm{kg} \\cdot (6\\,\\mathrm{m/s})^2 = 18\\,\\mathrm{J}$",
+        "abgegeben: $32\\,\\mathrm{J}$ von $50\\,\\mathrm{J}$, also $\\frac{32}{50} = 0{,}64$",
+        "die Energie sinkt stärker als die Geschwindigkeit, weil $v$ im Quadrat eingeht"
+       ],
+       "fv": "Viele schließen von $40\\,\\%$ weniger Geschwindigkeit auf $40\\,\\%$ weniger Energie."
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Kilogramm Luft bei orkanartigem Sturm ($30\\,\\mathrm{m/s}$) hat mehr Energie als ein Kilogramm Wasser in einem Stausee $100\\,\\mathrm{m}$ über der Turbine.“",
+       "e": [
+        "falsch, das Wasser hat gut doppelt so viel Energie",
+        "Luft: $E_{kin} = \\frac{1}{2} \\cdot 1\\,\\mathrm{kg} \\cdot (30\\,\\mathrm{m/s})^2 = 450\\,\\mathrm{J}$",
+        "Wasser: $E_{Pot} = 1\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 100\\,\\mathrm{m} = 981\\,\\mathrm{J}$",
+        "je Kilogramm liegen beide in derselben Größenordnung; Windräder brauchen trotzdem riesige Rotoren, weil ein Kubikmeter Luft nur etwa $1{,}2\\,\\mathrm{kg}$ Masse hat"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Fluss fließt mit $2\\,\\mathrm{m/s}$ und fällt an einem Wehr $3\\,\\mathrm{m}$ tief. Begründe, welche Energieform ein Kraftwerk an diesem Wehr vor allem nutzt.",
+       "e": [
+        "vor allem die potenzielle Energie, also das Gefälle",
+        "je Kilogramm Wasser: $E_{Pot} = 1\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 3\\,\\mathrm{m} \\approx 29\\,\\mathrm{J}$",
+        "$E_{kin} = \\frac{1}{2} \\cdot 1\\,\\mathrm{kg} \\cdot (2\\,\\mathrm{m/s})^2 = 2\\,\\mathrm{J}$, nur etwa ein Fünfzehntel",
+        "deshalb staut man Flüsse für Laufwasserkraftwerke auf: Die Fallhöhe bringt viel mehr als die Strömung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Weht der Wind doppelt so schnell, liefert ein Windrad viermal so viel Leistung.“",
+       "e": [
+        "zu niedrig: Im einfachen Modell steigt die Leistung auf das Achtfache",
+        "jedes Kilogramm Luft hat bei doppelter Geschwindigkeit die vierfache kinetische Energie ($v^2$)",
+        "zugleich strömt in jeder Sekunde doppelt so viel Luft durch den Rotor: $2 \\cdot 4 = 8$",
+        "in der Praxis begrenzt der Generator die Leistung (Nennleistung), bei Sturm wird abgeschaltet"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Beurteile die Idee, mit einem Windrad der Luft ihre gesamte kinetische Energie zu entziehen.",
+       "e": [
+        "nicht möglich",
+        "die Luft hinter dem Rotor stünde dann still und würde sich stauen",
+        "neue Luft könnte nicht nachströmen, das Windrad bekäme keinen Wind mehr",
+        "die Luft muss mit einer Restgeschwindigkeit weiterströmen; höchstens etwa $59\\,\\%$ der Energie lassen sich entziehen, gute Anlagen erreichen rund $45\\,\\%$"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile, ob man mit $E_{Pot} = m \\cdot g \\cdot H$ die elektrische Energie berechnen kann, die ein Speicherkraftwerk aus dem Wasser seines Stausees gewinnt.",
+       "e": [
+        "die Formel liefert nur eine obere Grenze",
+        "Reibung in den Rohren, Turbine und Generator wandeln einen Teil in nicht nutzbare thermische Energie um, der Wirkungsgrad liegt bei etwa $85$ bis $90\\,\\%$",
+        "das Wasser verlässt die Turbine noch mit etwas kinetischer Energie",
+        "die Fallhöhe $H$ sinkt, während sich der Stausee leert; man rechnet mit einer mittleren Höhe"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Begründe, warum Schleswig-Holstein viel Windenergie, aber kaum Wasserkraft nutzt.",
+       "e": [
+        "das Land ist flach: Flüsse haben kaum Gefälle, $H$ und damit $E_{Pot} = m \\cdot g \\cdot H$ sind klein",
+        "für nennenswerte Energie bräuchte man riesige Wassermengen oder hohe Staudämme, dafür fehlen Berge und Täler",
+        "an der Küste und auf dem flachen Land weht oft starker Wind",
+        "die Windgeschwindigkeit geht im Quadrat in $E_{kin}$ ein, guter Wind lohnt sich deshalb besonders"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Atomkerne, Nuklide, Isotope",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Vergleichen",
+       "k": "FW",
+       "f": "Gib an, worin sich die Kerne ${}^{235}_{92}\\mathrm{U}$ und ${}^{238}_{92}\\mathrm{U}$ gleichen und worin sie sich unterscheiden.",
+       "e": [
+        "gleich: $92$ Protonen, also dasselbe Element Uran; die beiden sind Isotope",
+        "verschieden: $235 - 92 = 143$ bzw. $238 - 92 = 146$ Neutronen",
+        "deshalb sind Massenzahl und Masse verschieden",
+        "als neutrale Atome haben beide $92$ Elektronen und verhalten sich chemisch gleich"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, warum die Bezeichnung „Uran-235“ einen Kern vollständig festlegt, obwohl nur eine Zahl angegeben ist.",
+       "e": [
+        "der Name „Uran“ legt die Ordnungszahl fest: Jeder Urankern hat $92$ Protonen",
+        "$235$ ist die Massenzahl, die Zahl aller Nukleonen (Protonen und Neutronen)",
+        "daraus folgt die Neutronenzahl $235 - 92 = 143$",
+        "gleichwertig ist die Nuklidschreibweise ${}^{235}_{92}\\mathrm{U}$"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum ein Atom Uran-235 genau $92$ Elektronen hat.",
+       "e": [
+        "ein Atom ist nach außen elektrisch neutral",
+        "der Kern hat $92$ positiv geladene Protonen, also braucht die Hülle $92$ negativ geladene Elektronen",
+        "die $143$ Neutronen sind ungeladen und spielen dafür keine Rolle",
+        "hat ein Teilchen mehr oder weniger Elektronen, ist es kein neutrales Atom, sondern ein Ion"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Größenordnung abschätzen",
+       "k": "FW",
+       "f": "Ein Atom wird so stark vergrößert, dass es so groß wie ein Fußballstadion ist. Schätze ab, wie groß der Atomkern dann wäre.",
+       "e": [
+        "etwa wie ein Stecknadelkopf oder eine Erbse, also wenige Millimeter",
+        "der Kern ist etwa $10\\,000$- bis $100\\,000$-mal kleiner als das Atom",
+        "trotzdem steckt im Kern fast die ganze Masse des Atoms (über $99{,}9\\,\\%$)",
+        "der Rest des Stadions wäre fast leer, dort bewegen sich nur die Elektronen der Hülle"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin liest aus ${}^{239}_{94}\\mathrm{Pu}$ ab: „$239$ Neutronen und $94$ Elektronen im Kern.“ Erläutere die Fehler.",
+       "e": [
+        "die obere Zahl ist die Massenzahl, die Zahl aller Nukleonen: Der Kern hat $239 - 94 = 145$ Neutronen",
+        "die untere Zahl ist die Ordnungszahl: Der Kern hat $94$ Protonen",
+        "Elektronen gehören nicht zum Kern, sondern zur Atomhülle; im neutralen Atom sind es $94$"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Für Kernkraftwerke muss der Anteil von Uran-235 im Uran erhöht werden. Begründe, warum man Uran-235 dafür nicht chemisch von Uran-238 trennen kann.",
+       "e": [
+        "beide sind Isotope desselben Elements: gleiche Protonenzahl, gleiche Elektronenhülle",
+        "chemische Reaktionen hängen von der Elektronenhülle ab, deshalb verhalten sich beide chemisch gleich",
+        "sie unterscheiden sich nur um drei Neutronen, also in der Masse um gut $1\\,\\%$",
+        "man nutzt diesen kleinen Massenunterschied, z. B. in schnell rotierenden Zentrifugen; das ist sehr aufwendig"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Isotope sind radioaktive Atome.“",
+       "e": [
+        "falsch",
+        "Isotope sind Atome desselben Elements mit verschiedener Neutronenzahl, das sagt nichts über Radioaktivität",
+        "es gibt stabile Isotope, z. B. ${}^{12}_{6}\\mathrm{C}$ und ${}^{13}_{6}\\mathrm{C}$, und instabile, z. B. ${}^{14}_{6}\\mathrm{C}$",
+        "gemeint ist im Alltag meist „radioaktives Isotop“"
+       ],
+       "fv": "Im Alltag wird „Isotop“ oft als Wort für radioaktive Stoffe benutzt."
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In der Nuklidkarte stehen das stabile Cäsium-133 und das radioaktive Cäsium-137 aus Kernkraftwerken in derselben Zeile, vier Kästchen voneinander entfernt. Erläutere, was diese Lage bedeutet.",
+       "e": [
+        "gleiche Zeile: gleiche Protonenzahl ($55$), also dasselbe Element; die beiden sind Isotope",
+        "nach rechts nimmt die Neutronenzahl um je eins zu: Cäsium-137 hat vier Neutronen mehr ($82$ statt $78$)",
+        "Cäsium-137 hat für einen stabilen Kern zu viele Neutronen und ist deshalb ein β⁻-Strahler",
+        "in derselben Spalte stünden Kerne mit gleicher Neutronenzahl, aber verschiedenen Elementen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Kern ${}^{235}_{92}\\mathrm{U}$ spaltet sich in zwei mittelschwere Kerne. Begründe, warum diese Bruchstücke zu viele Neutronen haben.",
+       "e": [
+        "schwere Kerne brauchen viel mehr Neutronen als Protonen, damit die Kernkraft die elektrische Abstoßung der vielen Protonen ausgleicht: Uran-235 hat etwa $1{,}55$ Neutronen je Proton",
+        "stabile mittelschwere Kerne kommen mit weniger aus, etwa $1{,}3$ bis $1{,}46$ Neutronen je Proton (z. B. ${}^{88}_{38}\\mathrm{Sr}$, ${}^{138}_{56}\\mathrm{Ba}$)",
+        "die Bruchstücke übernehmen ungefähr das Verhältnis des Urans und haben deshalb zu viele Neutronen",
+        "Folgen: Bei der Spaltung werden einige Neutronen frei, und die Spaltprodukte sind β⁻-Strahler"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Die Eigenschaften eines Atoms werden durch seine Massenzahl bestimmt.“",
+       "e": [
+        "nur teilweise richtig",
+        "die chemischen Eigenschaften bestimmt die Protonenzahl (Ordnungszahl), denn sie legt die Zahl der Elektronen in der Hülle fest",
+        "die Massenzahl bestimmt im Wesentlichen die Masse",
+        "ob ein Kern stabil ist, hängt vom Verhältnis von Neutronen zu Protonen ab; Kerne mit gleicher Massenzahl können verschiedene Elemente sein, z. B. ${}^{14}_{6}\\mathrm{C}$ und ${}^{14}_{7}\\mathrm{N}$"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Jeder Atomkern besteht aus Protonen und Neutronen.“",
+       "e": [
+        "fast immer richtig, aber es gibt ein Gegenbeispiel",
+        "der Kern des gewöhnlichen Wasserstoffs ${}^{1}_{1}\\mathrm{H}$ ist ein einzelnes Proton ohne Neutron",
+        "Massenzahl und Ordnungszahl sind dort beide $1$",
+        "ohne Proton gibt es keinen Atomkern: Ein freies Neutron ${}^{1}_{0}\\mathrm{n}$ gehört zu keinem Element"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "In vielen Büchern ist ein Atomkern als Haufen aus roten und blauen Kugeln gezeichnet, die fest aneinanderhaften. Beurteile diese Darstellung.",
+       "e": [
+        "geeignet, um Anzahl und Art der Nukleonen zu zeigen und Isotope zu vergleichen",
+        "sie zeigt, dass Protonen und Neutronen dicht gepackt sind",
+        "sie zeigt nicht, warum der Kern zusammenhält: Die Kernkraft wirkt nur zwischen direkten Nachbarn, die Protonen stoßen sich zugleich elektrisch ab",
+        "Protonen und Neutronen sind keine harten, farbigen Kugeln, und das Größenverhältnis zur Hülle fehlt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Strahlungsarten α, β, γ",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre, woraus α-, β⁻- und γ-Strahlung jeweils bestehen.",
+       "e": [
+        "α-Strahlung: Heliumkerne ${}^{4}_{2}\\mathrm{He}$ aus zwei Protonen und zwei Neutronen, zweifach positiv geladen",
+        "β⁻-Strahlung: Elektronen, die aus dem Atomkern kommen, einfach negativ geladen",
+        "γ-Strahlung: sehr energiereiche elektromagnetische Strahlung (wie Licht, nur viel energiereicher), ungeladen",
+        "α und β⁻ sind Teilchenstrahlung, γ ist Wellenstrahlung"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Begründe an der Gleichung ${}^{238}_{92}\\mathrm{U} \\to {}^{234}_{90}\\mathrm{Th} + {}^{4}_{2}\\mathrm{He}$, welche Strahlungsart hier auftritt.",
+       "e": [
+        "α-Strahlung",
+        "das abgegebene Teilchen ist ein Heliumkern ${}^{4}_{2}\\mathrm{He}$",
+        "die Massenzahl sinkt um $4$ ($238 \\to 234$), die Ordnungszahl um $2$ ($92 \\to 90$): Aus Uran wird Thorium",
+        "Kontrolle: $238 = 234 + 4$ und $92 = 90 + 2$"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man den Tochterkern beim β⁻-Zerfall von ${}^{137}_{55}\\mathrm{Cs}$ bestimmt (Element 56 ist Barium).",
+       "e": [
+        "Ergebnis: ${}^{137}_{56}\\mathrm{Ba}$",
+        "im Kern wandelt sich ein Neutron in ein Proton um, das entstehende Elektron ${}^{0}_{-1}\\mathrm{e}$ verlässt den Kern",
+        "die Massenzahl bleibt $137$, die Ordnungszahl steigt um $1$ auf $56$",
+        "Gleichung: ${}^{137}_{55}\\mathrm{Cs} \\to {}^{137}_{56}\\mathrm{Ba} + {}^{0}_{-1}\\mathrm{e}$"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum α-Strahlung schon von einem Blatt Papier gestoppt wird, γ-Strahlung aber dicke Wände durchdringt.",
+       "e": [
+        "α-Teilchen sind vergleichsweise schwer und zweifach geladen: Sie stoßen sehr oft mit Atomen zusammen und ionisieren sie",
+        "bei jedem Stoß verlieren sie Energie, nach kurzer Strecke ist sie aufgebraucht",
+        "γ-Strahlung ist ungeladen und wechselwirkt nur selten mit den Atomen",
+        "sie wird deshalb nur allmählich abgeschwächt und nie ganz gestoppt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Beim β⁻-Zerfall wird ein Elektron aus der Atomhülle herausgeschleudert.“ Erläutere den Fehler.",
+       "e": [
+        "das Elektron stammt aus dem Kern, nicht aus der Hülle",
+        "im Kern wandelt sich ein Neutron in ein Proton und ein Elektron um; das Elektron verlässt den Kern sofort",
+        "deshalb steigt die Ordnungszahl um $1$, es entsteht ein anderes Element",
+        "würde nur ein Hüllenelektron fehlen, wäre es ein Ion desselben Elements"
+       ],
+       "fv": "Weil Elektronen sonst in der Hülle sitzen, vermuten viele die Herkunft der β⁻-Teilchen dort."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Abgebrannte Brennelemente senden vor allem β⁻- und γ-Strahlung aus. Begründe, welche der beiden Strahlungsarten die Wandstärke eines Transportbehälters bestimmt.",
+       "e": [
+        "die γ-Strahlung",
+        "β⁻-Strahlung wird schon von wenigen Millimetern Metall gestoppt",
+        "γ-Strahlung durchdringt Stoffe weit und wird nur allmählich geschwächt, dafür braucht man sehr dicke Wände aus Stahl oder Gusseisen (rund $40\\,\\mathrm{cm}$)",
+        "zusätzlich treten Neutronen aus, sie werden durch Kunststoffeinlagen im Behälter abgebremst und abgefangen"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Vor einem Präparat misst ein Zählrohr hinter einem Blatt Papier fast dieselbe Impulsrate wie ohne Papier, hinter $5\\,\\mathrm{mm}$ Aluminium deutlich weniger, aber noch mehr als die Nullrate. Bestimme, welche Strahlungsarten das Präparat aussendet.",
+       "e": [
+        "β⁻- und γ-Strahlung, keine nennenswerte α-Strahlung",
+        "Papier ändert kaum etwas: α-Strahlung erreicht das Zählrohr nicht oder kommt nicht vor",
+        "Aluminium senkt die Impulsrate deutlich: Ein großer Teil war β⁻-Strahlung",
+        "hinter dem Aluminium bleibt mehr als die Nullrate: Dieser Rest ist γ-Strahlung"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Kern sendet ein α-Teilchen aus und wird dabei zu ${}^{222}_{86}\\mathrm{Rn}$. Bestimme den Ausgangskern (Element 88 ist Radium).",
+       "e": [
+        "${}^{226}_{88}\\mathrm{Ra}$, also Radium-226",
+        "das α-Teilchen ${}^{4}_{2}\\mathrm{He}$ wieder hinzurechnen: Massenzahl $222 + 4 = 226$, Ordnungszahl $86 + 2 = 88$",
+        "Gleichung: ${}^{226}_{88}\\mathrm{Ra} \\to {}^{222}_{86}\\mathrm{Rn} + {}^{4}_{2}\\mathrm{He}$",
+        "Radon ist ein radioaktives Gas, das aus dem Boden in Keller gelangen kann"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Zum Abschirmen von γ-Strahlung braucht man Blei, Beton oder Wasser helfen nicht.“",
+       "e": [
+        "falsch",
+        "jeder Stoff schwächt γ-Strahlung, entscheidend sind Dichte und Dicke der Schicht",
+        "Blei hat eine große Dichte und schirmt deshalb schon in dünner Schicht gut ab; mit Beton oder Wasser braucht man viel dickere Schichten",
+        "im Kernkraftwerk nutzt man deshalb meterdicke Betonwände und tiefe Wasserbecken für abgebrannte Brennelemente"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein radioaktiver Stoff sendet immer nur eine Strahlungsart aus.“",
+       "e": [
+        "falsch",
+        "nach einem α- oder β⁻-Zerfall ist der Tochterkern oft noch angeregt und gibt zusätzlich γ-Strahlung ab, z. B. bei Kobalt-60 oder Cäsium-137",
+        "ist der Tochterkern selbst radioaktiv, kommen weitere Zerfälle hinzu: In der Zerfallsreihe von Uran-238 treten α- und β⁻-Strahlung auf",
+        "eine Probe kann deshalb mehrere Strahlungsarten zugleich aussenden"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beim γ-Zerfall ändern sich Massenzahl und Ordnungszahl nicht. Beurteile die Aussage: „Dann hat sich im Kern gar nichts verändert.“",
+       "e": [
+        "falsch",
+        "der Kern war vorher angeregt, also energiereicher; er gibt diese Energie als γ-Strahlung ab",
+        "Zahl und Art der Nukleonen bleiben gleich, der Kern ist danach aber in einem energieärmeren Zustand",
+        "vergleichbar mit einem angeregten Atom, dessen Hülle Licht aussendet"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "In Zerfallsgleichungen schreibt man das β⁻-Teilchen als ${}^{0}_{-1}\\mathrm{e}$. Beurteile diese Schreibweise.",
+       "e": [
+        "nützliche Buchführung: Damit stimmen die Summen der oberen und der unteren Zahlen auf beiden Seiten",
+        "die obere $0$ heißt: kein Nukleon; die Masse des Elektrons ist nicht null, aber sehr klein (etwa $\\frac{1}{1\\,800}$ der Protonenmasse)",
+        "die untere $-1$ ist keine Ordnungszahl im eigentlichen Sinn, sondern die Ladung des Elektrons",
+        "das Elektron ist weder Atomkern noch Element"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Halbwertszeit",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was die Angabe $T_{1/2} = 29\\,\\mathrm{a}$ für Strontium-90 bedeutet.",
+       "e": [
+        "nach $29$ Jahren ist die Hälfte der Strontium-90-Kerne zerfallen, die andere Hälfte ist noch da",
+        "nach weiteren $29$ Jahren ist die Hälfte des Rests zerfallen: Nach $58$ Jahren ist noch ein Viertel übrig",
+        "die Halbwertszeit gilt für eine große Anzahl von Kernen und hängt nicht von der Menge ab",
+        "Strontium-90 entsteht bei der Kernspaltung und gehört zum radioaktiven Abfall"
+       ]
+      },
+      {
+       "id": "g6-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie man bestimmt, welcher Anteil von Radon-222 ($T_{1/2} \\approx 3{,}8\\,\\mathrm{d}$) nach $19$ Tagen noch vorhanden ist.",
+       "e": [
+        "Ergebnis: $\\frac{1}{32}$, gut $3\\,\\%$",
+        "Zahl der Halbwertszeiten: $19\\,\\mathrm{d} : 3{,}8\\,\\mathrm{d} = 5$",
+        "fünfmal halbieren: $1 \\to \\frac{1}{2} \\to \\frac{1}{4} \\to \\frac{1}{8} \\to \\frac{1}{16} \\to \\frac{1}{32}$",
+        "kurz: $\\left(\\frac{1}{2}\\right)^5 = \\frac{1}{32}$"
+       ]
+      },
+      {
+       "id": "g6-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Diagramm ist die Anzahl der noch nicht zerfallenen Kerne über der Zeit aufgetragen. Beschreibe, wie man daraus die Halbwertszeit abliest.",
+       "e": [
+        "einen Startwert ablesen, z. B. $800$ Kerne bei $t = 0$",
+        "den halben Wert ($400$ Kerne) auf der Hochachse suchen und an der Kurve die zugehörige Zeit ablesen",
+        "die Zeitspanne vom Startwert bis zum halben Wert ist die Halbwertszeit",
+        "Kontrolle: Von $400$ bis $200$ Kernen vergeht dieselbe Zeit"
+       ]
+      },
+      {
+       "id": "g6-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum die Aktivität eines Präparats nach einer Halbwertszeit ebenfalls auf die Hälfte gesunken ist.",
+       "e": [
+        "die Aktivität gibt an, wie viele Kerne in jeder Sekunde zerfallen (Einheit $\\mathrm{Bq}$)",
+        "jeder Kern zerfällt mit derselben Wahrscheinlichkeit, deshalb ist die Zahl der Zerfälle je Sekunde proportional zur Zahl der vorhandenen Kerne",
+        "nach einer Halbwertszeit ist nur noch die Hälfte der Kerne da, also zerfallen auch nur noch halb so viele je Sekunde"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin rechnet: „Nach drei Halbwertszeiten ist noch $\\frac{1}{6}$ übrig, denn $2 \\cdot 3 = 6$.“ Erläutere den Fehler.",
+       "e": [
+        "richtig ist $\\frac{1}{8}$",
+        "in jeder Halbwertszeit wird der Rest halbiert, die Hälften werden nacheinander genommen: $\\frac{1}{2} \\cdot \\frac{1}{2} \\cdot \\frac{1}{2} = \\frac{1}{8}$",
+        "sie hat $2 \\cdot 3$ statt $2^3 = 8$ gerechnet",
+        "Kontrolle durch Halbieren: $1 \\to \\frac{1}{2} \\to \\frac{1}{4} \\to \\frac{1}{8}$"
+       ]
+      },
+      {
+       "id": "g6-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Nach einem Reaktorunfall gelangen gleich viele Kerne Iod-131 ($T_{1/2} = 8\\,\\mathrm{d}$) und Cäsium-137 ($T_{1/2} = 30\\,\\mathrm{a}$) in die Umwelt. Sage begründet vorher, welcher der beiden Stoffe nach einem Jahr noch eine Rolle spielt.",
+       "e": [
+        "nach einem Jahr spielt nur noch Cäsium-137 eine Rolle",
+        "Iod-131: Ein Jahr sind gut $45$ Halbwertszeiten; schon nach $80$ Tagen (zehn Halbwertszeiten) ist weniger als ein Tausendstel übrig",
+        "Cäsium-137: Ein Jahr ist nur $\\frac{1}{30}$ der Halbwertszeit, es sind noch fast $98\\,\\%$ vorhanden",
+        "in den ersten Wochen strahlt dagegen das Iod viel stärker: Bei gleicher Kernzahl bedeutet die kurze Halbwertszeit viel mehr Zerfälle je Sekunde"
+       ]
+      },
+      {
+       "id": "g6-a-2-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Die Aktivität eines Präparats ist in $10$ Jahren von $48\\,\\mathrm{kBq}$ auf $12\\,\\mathrm{kBq}$ gesunken. Bestimme die Halbwertszeit.",
+       "e": [
+        "$T_{1/2} = 5\\,\\mathrm{a}$",
+        "$48\\,\\mathrm{kBq} \\to 24\\,\\mathrm{kBq} \\to 12\\,\\mathrm{kBq}$: zweimal halbiert",
+        "zwei Halbwertszeiten in $10$ Jahren, also $T_{1/2} = 10\\,\\mathrm{a} : 2 = 5\\,\\mathrm{a}$"
+       ]
+      },
+      {
+       "id": "g6-a-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Man simuliert den Zerfall mit $100$ Würfeln: Nach jedem Wurf werden alle Sechsen als „zerfallen“ entfernt. Bestimme, nach etwa wie vielen Würfen noch die Hälfte der Würfel übrig ist.",
+       "e": [
+        "nach etwa $4$ Würfen",
+        "bei jedem Wurf bleiben im Mittel $\\frac{5}{6}$ der Würfel übrig",
+        "im Mittel $100 \\to 83 \\to 69 \\to 58 \\to 48$: Nach dem vierten Wurf ist die Hälfte unterschritten",
+        "die „Halbwertszeit“ beträgt knapp $4$ Würfe; beim echten Würfeln streut das Ergebnis, weil der Zufall entscheidet"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Stoff mit kurzer Halbwertszeit ist ungefährlicher als einer mit langer.“",
+       "e": [
+        "so pauschal falsch, es kommt auf den Zeitraum an",
+        "bei gleicher Kernzahl zerfallen bei kurzer Halbwertszeit viel mehr Kerne je Sekunde: Die Aktivität und damit die Strahlung ist anfangs sehr groß",
+        "dafür ist der Stoff schnell abgeklungen, z. B. Iod-131 nach einigen Monaten",
+        "ein Stoff mit langer Halbwertszeit strahlt schwächer, aber sehr lange, z. B. Plutonium-239 über Zehntausende Jahre"
+       ]
+      },
+      {
+       "id": "g6-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein einzelner Kobalt-60-Kern zerfällt nach $5{,}3$ Jahren.“",
+       "e": [
+        "falsch",
+        "der Zerfall eines einzelnen Kerns ist zufällig, man kann nicht vorhersagen, wann er zerfällt",
+        "er kann in der nächsten Sekunde oder erst nach Jahrzehnten zerfallen; innerhalb von $5{,}3$ Jahren zerfällt er mit einer Wahrscheinlichkeit von $50\\,\\%$",
+        "die Halbwertszeit ist eine Aussage über sehr viele Kerne"
+       ]
+      },
+      {
+       "id": "g6-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Beurteile die Faustregel: „Nach zehn Halbwertszeiten ist ein radioaktiver Stoff verschwunden.“",
+       "e": [
+        "als grobe Faustregel brauchbar, wörtlich aber falsch",
+        "nach zehn Halbwertszeiten ist noch $\\left(\\frac{1}{2}\\right)^{10} = \\frac{1}{1\\,024}$ vorhanden, etwa $0{,}1\\,\\%$",
+        "bei kleiner Ausgangsaktivität ist das unbedeutend; bei einer riesigen Menge, z. B. im Abfall eines Kernkraftwerks, kann auch ein Tausendstel noch gefährlich sein",
+        "ob ein Stoff ungefährlich ist, hängt von der Restaktivität ab, nicht allein von der Zahl der Halbwertszeiten"
+       ]
+      },
+      {
+       "id": "g6-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründe, warum man für radioaktive Stoffe die Halbwertszeit angibt und nicht die Zeit, bis alles zerfallen ist.",
+       "e": [
+        "die Halbwertszeit ist für jedes Nuklid fest und hängt nicht davon ab, wie viel vom Stoff da ist",
+        "die Zeit, bis alles zerfallen ist, hängt von der Ausgangsmenge ab: Mehr Kerne brauchen mehr Halbwertszeiten",
+        "sie lässt sich auch nicht genau angeben, weil der Zerfall der letzten Kerne zufällig ist",
+        "mit der Halbwertszeit kann man für jede Menge angeben, welcher Anteil nach einer bestimmten Zeit noch da ist"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Kraftwerke",
+   "titel": "Wärmekraftwerk",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Auf einem Kraftwerksschema führt eine Leitung mit einer Pumpe vom Kondensator zurück zum Kessel. Erläutere, wozu diese Leitung dient.",
+       "e": [
+        "das im Kondensator wieder flüssig gewordene Wasser wird zurück in den Kessel gepumpt",
+        "das Wasser läuft in einem geschlossenen Wasser-Dampf-Kreislauf: Kessel → Turbine → Kondensator → Pumpe → Kessel",
+        "so braucht man kaum neues, aufwendig gereinigtes Wasser",
+        "das Kühlwasser für den Kondensator ist ein eigener, getrennter Kreislauf"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Gib für ein Kraftwerk, das Müll verbrennt, die Energieumwandlungskette mit den zugehörigen Bauteilen an.",
+       "e": [
+        "Kessel: chemische Energie des Mülls → thermische Energie (heißer Wasserdampf)",
+        "Turbine: thermische Energie des Dampfes → kinetische Energie (Drehung der Welle)",
+        "Generator: kinetische Energie → elektrische Energie",
+        "Kondensator und Kühlturm geben die nicht nutzbare thermische Energie an die Umgebung ab",
+        "der Aufbau ist derselbe wie beim Kohlekraftwerk, nur der Brennstoff ist ein anderer"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen dem Kühlturm und dem Schornstein eines Kohlekraftwerks.",
+       "e": [
+        "Schornstein: Hier verlassen die gereinigten Abgase der Verbrennung das Kraftwerk, z. B. CO₂",
+        "Kühlturm: Hier gibt das Kühlwasser die Abwärme aus dem Kondensator an die Luft ab",
+        "die weiße Wolke über dem Kühlturm besteht aus feinen Tröpfchen von verdunstetem Kühlwasser, sie ist kein Rauch",
+        "ein Kernkraftwerk hat deshalb Kühltürme, aber keinen Schornstein für Verbrennungsabgase"
+       ],
+       "fv": "„Aus dem Kühlturm kommen die Abgase des Kraftwerks.“"
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum der Dampf hinter der Turbine kälter ist als vor der Turbine.",
+       "e": [
+        "der Dampf gibt in der Turbine Energie ab: Er dreht die Schaufelräder und damit die Welle",
+        "dabei wird ein Teil seiner thermischen Energie in kinetische Energie umgewandelt",
+        "mit weniger thermischer Energie sinken Temperatur und Druck des Dampfes",
+        "die restliche thermische Energie gibt er im Kondensator ab"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "In einem Vortrag heißt es: „Der Generator wandelt die Wärme des Dampfes in elektrische Energie um.“ Erläutere den Fehler.",
+       "e": [
+        "ein Zwischenschritt fehlt: Der Generator bekommt keinen Dampf",
+        "die Turbine wandelt die thermische Energie des Dampfes in kinetische Energie (Drehung) um",
+        "der Generator sitzt auf derselben Welle und wandelt kinetische Energie in elektrische Energie um",
+        "jedes Bauteil ist ein eigener Energiewandler mit eigener Eingangs- und Ausgangsform"
+       ]
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Kernkraftwerk mit Druckwasserreaktor hat drei getrennte Wasserkreisläufe. Begründe, warum man den Kreislauf durch den Reaktor von dem durch die Turbine trennt.",
+       "e": [
+        "das Wasser im Reaktorkreislauf strömt an den Brennstäben vorbei und kann radioaktive Stoffe aufnehmen",
+        "es bleibt im Sicherheitsbehälter und gibt seine Wärme im Dampferzeuger an einen zweiten Kreislauf ab",
+        "der Dampf für die Turbine ist deshalb nicht radioaktiv belastet, Turbine und Kondensator bleiben sauber",
+        "der dritte Kreislauf ist das Kühlwasser zwischen Kondensator und Kühlturm oder Fluss"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "In einem Gas-und-Dampf-Kraftwerk treiben die heißen Abgase zuerst eine Gasturbine an und erzeugen danach noch Dampf für eine Dampfturbine. Begründe, warum dieses Kraftwerk aus dem Erdgas mehr elektrische Energie gewinnt als ein Kraftwerk mit nur einer Turbine.",
+       "e": [
+        "die Abgase hinter der Gasturbine sind noch sehr heiß (etwa $600\\,°\\mathrm{C}$)",
+        "ohne zweite Stufe ginge diese thermische Energie als Abwärme verloren",
+        "so wird sie ein zweites Mal genutzt, erst danach wird die Restwärme abgegeben",
+        "Wirkungsgrad etwa $60\\,\\%$ statt etwa $40\\,\\%$"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Modellkraftwerk besteht aus einem Wasserkessel auf einer Herdplatte, einem kleinen Windrad im Dampfstrahl und einem Fahrraddynamo mit Lämpchen. Ordne die Teile den Bauteilen eines Kohlekraftwerks zu.",
+       "e": [
+        "Herdplatte und Wasserkessel: Feuerung und Kessel (Dampferzeuger)",
+        "Windrad im Dampfstrahl: Turbine",
+        "Fahrraddynamo: Generator; Lämpchen: Verbraucher im Stromnetz",
+        "es fehlen Kondensator, Pumpe und Kühlturm: Der Dampf entweicht in den Raum, das Wasser muss nachgefüllt werden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Den Kühlturm könnte man weglassen, er verschwendet ja nur Energie.“",
+       "e": [
+        "falsch: Ohne Kühlung wird der Dampf hinter der Turbine nicht wieder flüssig, der Kreislauf bricht ab",
+        "die Turbine gibt nur dann viel Energie ab, wenn der Dampf hinter ihr stark abgekühlt wird (großer Temperatur- und Druckunterschied)",
+        "ein Wärmekraftwerk muss deshalb immer einen Teil der Wärme an die Umgebung abgeben",
+        "statt über den Kühlturm kann man die Abwärme an einen Fluss oder als Fernwärme an Häuser abgeben, aber irgendwohin muss sie"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "In einem Heft ist ein Kohlekraftwerk als Kette von drei Kästchen gezeichnet: Kessel → Turbine → Generator. Beurteile, was diese Darstellung zeigt und was sie weglässt.",
+       "e": [
+        "sie zeigt richtig die Reihenfolge der Energieumwandlungen, jedes Kästchen ist ein Energiewandler",
+        "sie lässt den Kreislauf des Wassers mit Kondensator und Pumpe weg",
+        "sie lässt die Abwärme weg, den größten Energiestrom im Kraftwerk (bei $\\eta = 40\\,\\%$ sind es $60\\,\\%$ der zugeführten Energie)",
+        "für Fragen zum Wirkungsgrad braucht man ein Energieflussdiagramm mit Abzweigen"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "In älteren Kohlekraftwerken wird der Dampf auf etwa $500\\,°\\mathrm{C}$ erhitzt, in modernen auf über $600\\,°\\mathrm{C}$. Begründe, warum man den Dampf so stark erhitzt.",
+       "e": [
+        "je heißer der Dampf vor der Turbine und je kälter er danach ist, desto mehr Energie kann er in der Turbine abgeben",
+        "der Wirkungsgrad steigt: moderne Kohlekraftwerke erreichen etwa $45\\,\\%$, ältere etwa $35\\,\\%$",
+        "für dieselbe elektrische Energie braucht man weniger Kohle, es entsteht weniger CO₂",
+        "Grenze: Kessel und Turbine müssen Temperatur und Druck aushalten, dafür braucht man teure Spezialstähle"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Geothermiekraftwerk nutzt heißes Wasser aus mehreren Kilometern Tiefe, um eine Turbine anzutreiben. Beurteile, ob es ein Wärmekraftwerk ist.",
+       "e": [
+        "ja: Wärme treibt über heißes Wasser oder Dampf eine Turbine mit Generator an",
+        "statt eines Kessels mit Feuer liefert das heiße Tiefenwasser die Wärme, es wird nichts verbrannt",
+        "auch hier braucht man eine Kühlung, Abwärme entsteht wie in jedem Wärmekraftwerk",
+        "entscheidend für den Begriff ist nicht der Brennstoff, sondern dass Wärme die Turbine antreibt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Kraftwerke",
+   "titel": "Kraftwerkstypen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Erkläre am Beispiel eines Kohlekraftwerks den Unterschied zwischen Energiequelle und Energieform.",
+       "e": [
+        "Energiequelle: woher die Energie stammt, hier die Kohle",
+        "Energieform: in welcher Form die Energie vorliegt, hier chemische Energie der Kohle",
+        "im Kraftwerk ändert sich die Energieform (chemisch → thermisch → kinetisch → elektrisch), die Quelle bleibt die Kohle",
+        "dieselbe Energieform kann aus verschiedenen Quellen stammen, z. B. chemische Energie aus Kohle, Erdgas oder Holz"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie eine Windkraftanlage elektrische Energie bereitstellt.",
+       "e": [
+        "der Wind dreht die Rotorblätter: kinetische Energie der Luft → kinetische Energie des Rotors",
+        "der Rotor treibt in der Gondel (oft über ein Getriebe) einen Generator an: kinetische Energie → elektrische Energie",
+        "die Luft wird dabei abgebremst, aber nicht ganz, sonst könnte sie nicht weiterströmen",
+        "es gibt keinen Dampf, keinen Brennstoff und nur wenig Abwärme"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere den Unterschied zwischen einem Laufwasserkraftwerk an einem Fluss und einem Speicherkraftwerk an einer Talsperre.",
+       "e": [
+        "Laufwasserkraftwerk: nutzt das fließende Wasser des Flusses, kleine Fallhöhe, große Wassermenge; die Leistung hängt davon ab, wie viel Wasser der Fluss führt",
+        "Speicherkraftwerk: Das Wasser wird im Stausee gesammelt, große Fallhöhe, vor allem potenzielle Energie",
+        "das Speicherkraftwerk kann nach Bedarf Strom liefern, das Laufwasserkraftwerk kaum",
+        "bei beiden treibt das Wasser eine Turbine mit Generator an"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einer Übersicht zum Strommix Deutschlands 2024 steht: „Windkraft: rund ein Drittel“. Erläutere, was diese Angabe bedeutet.",
+       "e": [
+        "von der elektrischen Energie, die 2024 in Deutschland erzeugt wurde, stammte etwa ein Drittel aus Windkraftanlagen an Land und auf See",
+        "gemeint ist die Energie im ganzen Jahr, nicht die Leistung zu jedem Zeitpunkt: bei Sturm deutlich mehr, bei Windstille fast nichts",
+        "Windkraft war 2024 die größte einzelne Quelle; große Anteile hatten auch Photovoltaik, Braunkohle und Erdgas",
+        "Kernkraft trug nichts mehr bei, die letzten Kernkraftwerke wurden im April 2023 abgeschaltet"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin gibt für eine Photovoltaikanlage die Kette „Strahlungsenergie → thermische Energie → elektrische Energie“ an. Erläutere den Fehler.",
+       "e": [
+        "Solarzellen wandeln Strahlungsenergie direkt in elektrische Energie um",
+        "thermische Energie entsteht nur nebenbei (die Module werden warm); sie ist kein Zwischenschritt, sondern nicht nutzbare Energie",
+        "vermutlich verwechselt mit einem Sonnenkollektor auf dem Dach, der Wasser erwärmt",
+        "deshalb braucht eine Photovoltaikanlage weder Turbine noch Generator"
+       ]
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Gezeitenkraftwerk nutzt Ebbe und Flut: Das Wasser strömt durch Turbinen in ein Becken hinter einem Damm und später wieder hinaus. Ordne es nach Energiequelle und Energieumwandlung ein.",
+       "e": [
+        "Umwandlung wie im Wasserkraftwerk: potenzielle und kinetische Energie des Wassers → kinetische Energie der Turbine → elektrische Energie (Generator)",
+        "Energiequelle: die Gezeiten, die durch die Anziehung des Mondes (und der Sonne) und die Drehung der Erde entstehen",
+        "die Leistung ist gut vorhersagbar, richtet sich aber nach den Gezeiten und nicht nach dem Bedarf",
+        "Beispiel: La Rance in Frankreich, in Betrieb seit 1966"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Kraftwerk, das keinen Brennstoff braucht, gibt auch keine Abwärme ab.“",
+       "e": [
+        "falsch: Auch Wind-, Wasser- und Photovoltaikanlagen wandeln einen Teil der Energie in nicht nutzbare thermische Energie um",
+        "Beispiele: Reibung in Lagern und Getriebe, Erwärmung von Generator und Leitungen; Photovoltaikmodule wandeln rund $80\\,\\%$ der Strahlung in Wärme um",
+        "richtig ist: Sie brauchen keinen Kühlturm, weil keine Wärme eine Turbine antreibt",
+        "die Abwärme ist dort weniger problematisch, weil dafür kein Brennstoff bezahlt und verbrannt wird"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ordne die Kraftwerkstypen Kohle, Erdgas, Kernkraft, Wasser, Wind, Photovoltaik und Fusion in Gruppen danach, wie die elektrische Energie entsteht.",
+       "e": [
+        "Wärme treibt eine Turbine mit Generator an (Wärmekraftwerke): Kohle, Erdgas, Kernkraft, später Fusion",
+        "strömendes Wasser oder strömende Luft treibt Turbine bzw. Rotor mit Generator direkt an: Wasser, Wind",
+        "ohne Turbine und Generator: Photovoltaik (Strahlungsenergie direkt in elektrische Energie)",
+        "Fusionskraftwerke gibt es noch nicht; geplant sind Wärmekraftwerke mit Dampfturbine (Stand 2026)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Fast alle Kraftwerke nutzen letztlich Energie der Sonne.“",
+       "e": [
+        "trifft für viele zu: Photovoltaik direkt; Wind entsteht, weil die Sonne die Luft ungleichmäßig erwärmt; Regen in den Bergen stammt aus Wasser, das die Sonne verdunstet hat",
+        "Kohle und Erdgas sind Reste von Pflanzen und Kleinstlebewesen, die vor Jahrmillionen Sonnenenergie gespeichert haben",
+        "Ausnahmen: Kernkraftwerke (Uran entstand in Sternexplosionen, bevor es die Sonne gab), Geothermie, Gezeitenkraftwerke",
+        "„fast alle“ ist also gut vertretbar; ein Fusionskraftwerk macht nach, was in der Sonne geschieht, nutzt aber nicht ihre Energie"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Je weniger Umwandlungsschritte ein Kraftwerk hat, desto größer ist sein Wirkungsgrad.“",
+       "e": [
+        "als allgemeine Regel falsch, auch wenn bei jedem Schritt Abwärme entsteht",
+        "Gegenbeispiel: Photovoltaik hat nur einen Schritt und etwa $20\\,\\%$, ein Wasserkraftwerk mehrere Schritte und etwa $90\\,\\%$",
+        "entscheidend ist, wie gut die einzelnen Schritte sind; die Umwandlung von Wärme in Bewegung schafft nur etwa $40\\,\\%$ bis $60\\,\\%$",
+        "bei mehreren Schritten werden die einzelnen Wirkungsgrade multipliziert, z. B. $0{,}9 \\cdot 0{,}9 = 0{,}81$"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Ein Fusionskraftwerk ist auch nur ein Kernkraftwerk.“",
+       "e": [
+        "teils richtig: Beide nutzen Kernenergie und sind (geplant) Wärmekraftwerke mit Dampfturbine, Generator und Kühlung",
+        "Unterschied: Spaltung schwerer Kerne (Uran) gegenüber Verschmelzung leichter Kerne (Wasserstoff-Isotope)",
+        "bei der Fusion gibt es keine Kettenreaktion und keine langlebigen Spaltprodukte; die Wände werden aber durch Neutronen radioaktiv",
+        "im Alltag meint „Kernkraftwerk“ ein Kraftwerk mit Kernspaltung; Fusionskraftwerke liefern noch keinen Strom (Stand 2026)"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Randfall",
+       "k": "B",
+       "f": "Ein Biogaskraftwerk verbrennt Gas aus Mais und Gülle. Beurteile, ob es eher einem Erdgaskraftwerk oder einer Photovoltaikanlage ähnelt.",
+       "e": [
+        "technisch wie ein Erdgaskraftwerk: chemische Energie des Gases → thermische → kinetische → elektrische Energie, mit Abwärme",
+        "von der Energiequelle her wie Photovoltaik: Die Energie stammt aus Pflanzen, die mit Sonnenlicht jedes Jahr nachwachsen",
+        "anders als Photovoltaik ist es regelbar, weil man das Gas speichern kann",
+        "beide Vergleiche sind berechtigt, je nachdem, welches Kriterium man betrachtet"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Kraftwerke",
+   "titel": "Energie und Leistung von Kraftwerken, Abwärme",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Ein Kraftwerksblock hat laut Datenblatt eine elektrische Leistung von $800\\,\\mathrm{MW}$. Erläutere, was diese Angabe bedeutet.",
+       "e": [
+        "bei voller Leistung gibt der Block in jeder Sekunde $800\\,\\mathrm{MJ}$ elektrische Energie ans Netz ab",
+        "in einer Stunde mit voller Leistung sind das $800\\,\\mathrm{MWh}$",
+        "es ist eine Leistung, keine Energiemenge: Wie viel Energie geliefert wird, hängt von der Betriebszeit ab",
+        "„elektrisch“ meint die abgegebene Leistung; die zugeführte ist größer, bei $\\eta = 40\\,\\%$ sind es $2\\,000\\,\\mathrm{MW}$"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man die elektrische Energie berechnet, die eine Windkraftanlage mit $3\\,\\mathrm{MW}$ in $10$ Stunden bei voller Leistung liefert.",
+       "e": [
+        "$E = P \\cdot t = 3\\,\\mathrm{MW} \\cdot 10\\,\\mathrm{h} = 30\\,\\mathrm{MWh}$",
+        "Leistung in $\\mathrm{MW}$ mal Zeit in $\\mathrm{h}$ ergibt direkt $\\mathrm{MWh}$",
+        "$30\\,\\mathrm{MWh} = 30\\,000\\,\\mathrm{kWh}$",
+        "in Joule: $30\\,000 \\cdot 3{,}6\\,\\mathrm{MJ} = 108\\,000\\,\\mathrm{MJ} = 108\\,\\mathrm{GJ}$"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Kernkraftwerk wandelt etwa ein Drittel der Wärme aus dem Reaktor in elektrische Energie um und liefert $1\\,300\\,\\mathrm{MW}$. Bestimme die Leistung der Abwärme.",
+       "e": [
+        "$P_{Abw} \\approx 2\\,600\\,\\mathrm{MW}$",
+        "zugeführte Leistung: $P_{zu} = \\frac{P_{Nutz}}{\\eta} = 3 \\cdot 1\\,300\\,\\mathrm{MW} = 3\\,900\\,\\mathrm{MW}$",
+        "$P_{Abw} = P_{zu} - P_{Nutz} = 3\\,900\\,\\mathrm{MW} - 1\\,300\\,\\mathrm{MW}$",
+        "die Abwärme ist doppelt so groß wie die elektrische Leistung; sie geht über Kühltürme oder einen Fluss an die Umgebung"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im Energieflussdiagramm eines Kraftwerks ist der Pfeil für die elektrische Energie genauso breit wie der Pfeil für die Abwärme. Gib den Wirkungsgrad an.",
+       "e": [
+        "$\\eta = 50\\,\\%$",
+        "die Pfeilbreite gibt die Energie an; zugeführt = elektrische Energie + Abwärme",
+        "der Eingangspfeil ist also doppelt so breit wie der Pfeil der elektrischen Energie",
+        "$\\eta = \\frac{E_{Nutz}}{E_{zu}} = \\frac{1}{2}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für ein Kraftwerk, das ein Jahr lang ohne Pause $500\\,\\mathrm{MW}$ liefert, rechnet ein Schüler: $E = 500\\,\\mathrm{MW} \\cdot 365 = 182\\,500\\,\\mathrm{MWh}$. Erläutere den Fehler.",
+       "e": [
+        "er hat mit Tagen statt mit Stunden gerechnet; Megawatt mal Tage ergibt keine $\\mathrm{MWh}$",
+        "ein Jahr hat $365 \\cdot 24\\,\\mathrm{h} = 8\\,760\\,\\mathrm{h}$",
+        "richtig: $E = 500\\,\\mathrm{MW} \\cdot 8\\,760\\,\\mathrm{h} = 4\\,380\\,000\\,\\mathrm{MWh} = 4\\,380\\,\\mathrm{GWh}$",
+        "mit Einheiten in jeder Zeile wäre der Fehler aufgefallen"
+       ]
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Kraftwerk gibt $1\\,200\\,\\mathrm{MW}$ Abwärme an einen Fluss ab, der in jeder Sekunde $100\\,\\mathrm{m^3}$ Wasser führt. Bestimme, um wie viel sich der Fluss erwärmt ($c_{Wasser} = 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$).",
+       "e": [
+        "um knapp $3\\,\\mathrm{K}$",
+        "in jeder Sekunde: $Q = 1\\,200\\,\\mathrm{MJ} = 1{,}2 \\cdot 10^{9}\\,\\mathrm{J}$ für $m = 100\\,000\\,\\mathrm{kg}$ Wasser",
+        "$\\Delta T = \\frac{Q}{m \\cdot c} = \\frac{1{,}2 \\cdot 10^{9}\\,\\mathrm{J}}{100\\,000\\,\\mathrm{kg} \\cdot 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}} \\approx 2{,}9\\,\\mathrm{K}$",
+        "im Sommer kann das Fische gefährden; deshalb gibt es Grenzwerte, Kühltürme oder das Kraftwerk muss gedrosselt werden"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Einem Gaskraftwerk mit $\\eta = 55\\,\\%$ wird in jeder Stunde Erdgas mit $2\\,000\\,\\mathrm{MWh}$ chemischer Energie zugeführt. Bestimme seine elektrische Leistung.",
+       "e": [
+        "$P_{el} = 1\\,100\\,\\mathrm{MW}$",
+        "elektrische Energie je Stunde: $E_{Nutz} = 0{,}55 \\cdot 2\\,000\\,\\mathrm{MWh} = 1\\,100\\,\\mathrm{MWh}$",
+        "$P = \\frac{E}{t} = \\frac{1\\,100\\,\\mathrm{MWh}}{1\\,\\mathrm{h}} = 1\\,100\\,\\mathrm{MW}$",
+        "die übrigen $900\\,\\mathrm{MWh}$ je Stunde sind Abwärme, also $900\\,\\mathrm{MW}$"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Haushalt braucht im Mittel eine elektrische Leistung von etwa $0{,}4\\,\\mathrm{kW}$. Schätze ab, wie viele Haushalte ein Kraftwerk mit $1\\,000\\,\\mathrm{MW}$ versorgen kann.",
+       "e": [
+        "rechnerisch etwa $2{,}5$ Millionen Haushalte",
+        "$\\frac{1\\,000\\,000\\,\\mathrm{kW}}{0{,}4\\,\\mathrm{kW}} = 2\\,500\\,000$",
+        "$0{,}4\\,\\mathrm{kW}$ im Mittel entsprechen etwa $3\\,500\\,\\mathrm{kWh}$ im Jahr ($0{,}4\\,\\mathrm{kW} \\cdot 8\\,760\\,\\mathrm{h}$)",
+        "Annahmen: Das Kraftwerk läuft immer voll, der Bedarf ist gleichmäßig; tatsächlich schwankt er (abends mehr), und Industrie und Gewerbe brauchen den größeren Teil des Stroms"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein Kraftwerk mit $60\\,\\%$ Wirkungsgrad gibt für dieselbe elektrische Energie halb so viel Abwärme ab wie eines mit $30\\,\\%$.“",
+       "e": [
+        "falsch, es ist sogar deutlich weniger als die Hälfte",
+        "je $1\\,\\mathrm{MWh}$ elektrisch bei $30\\,\\%$: zugeführt $3{,}33\\,\\mathrm{MWh}$, Abwärme $2{,}33\\,\\mathrm{MWh}$",
+        "bei $60\\,\\%$: zugeführt $1{,}67\\,\\mathrm{MWh}$, Abwärme $0{,}67\\,\\mathrm{MWh}$",
+        "Verhältnis $\\frac{0{,}67}{2{,}33} \\approx 0{,}29$: nur gut ein Viertel der Abwärme",
+        "allgemein: Abwärme je Nutzenergie $= \\frac{1 - \\eta}{\\eta}$, sie fällt mit steigendem $\\eta$ stark ab"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Für die Jahresenergie eines Kraftwerks rechnet jemand mit $E = P \\cdot 8\\,760\\,\\mathrm{h}$. Beurteile dieses Modell.",
+       "e": [
+        "es liefert nur eine obere Grenze: Das Kraftwerk müsste das ganze Jahr ohne Pause mit voller Leistung laufen",
+        "reale Kraftwerke stehen zur Wartung still und laufen nach Bedarf oft mit weniger Leistung",
+        "Wind und Sonne liefern nur bei passendem Wetter: In Deutschland kommen Windkraftanlagen an Land auf etwa $2\\,000$, Photovoltaikanlagen auf etwa $1\\,000$ Volllaststunden im Jahr",
+        "besser: mit der Zahl der Volllaststunden oder mit der mittleren Leistung rechnen"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Eine Kilowattstunde ist eine winzige Energiemenge.“",
+       "e": [
+        "das kommt auf den Vergleich an",
+        "$1\\,\\mathrm{kWh} = 3{,}6\\,\\mathrm{MJ}$: Damit könnte man ein Auto von $1\\,\\mathrm{t}$ etwa $370\\,\\mathrm{m}$ hoch heben ($H = \\frac{E}{m \\cdot g}$)",
+        "wer mit $100\\,\\mathrm{W}$ in die Pedale tritt, braucht für $1\\,\\mathrm{kWh}$ zehn Stunden",
+        "verglichen mit dem Jahresbedarf eines Haushalts (einige tausend $\\mathrm{kWh}$) oder mit einer Stunde eines großen Kraftwerks ($1\\,000\\,\\mathrm{MWh}$) ist sie dagegen klein"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Randfall",
+       "k": "B",
+       "f": "Ein Windrad wandelt etwa $45\\,\\%$ der Energie des Windes in elektrische Energie um, ein Kohlekraftwerk etwa $40\\,\\%$ der chemischen Energie der Kohle. Beurteile, ob die beiden deshalb etwa gleich gut sind.",
+       "e": [
+        "nur eingeschränkt vergleichbar, weil die zugeführte Energie eine ganz andere Bedeutung hat",
+        "Kohle muss abgebaut, bezahlt und verbrannt werden; jedes Prozent mehr Wirkungsgrad spart Brennstoff und CO₂",
+        "der Wind kostet nichts und wird nicht verbraucht; ein kleinerer Wirkungsgrad bedeutet nur, dass man größere oder mehr Anlagen braucht",
+        "beim Windrad zählen eher der Ertrag im Jahr und die Kosten je $\\mathrm{kWh}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Kraftwerke",
+   "titel": "Kraftwerke und Speicher vergleichen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, in welcher Form ein Pumpspeicherwerk Energie speichert.",
+       "e": [
+        "als potenzielle Energie des Wassers im hoch gelegenen Oberbecken",
+        "Speichern: Bei Überschuss treiben Elektromotoren Pumpen an, die Wasser aus dem Unterbecken hochpumpen",
+        "Abgeben: Bei Bedarf fließt das Wasser durch Turbinen zurück, Generatoren liefern elektrische Energie",
+        "elektrische Energie selbst wird also nicht gespeichert, sie wird umgewandelt und später zurückverwandelt"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen regelbaren und nicht regelbaren Kraftwerken an je einem Beispiel.",
+       "e": [
+        "regelbar: Die Leistung lässt sich nach dem Bedarf erhöhen oder senken, z. B. Gaskraftwerk (in Minuten) oder Speicherwasserkraftwerk",
+        "nicht regelbar: Die Leistung hängt von Wetter und Tageszeit ab, z. B. Wind und Photovoltaik",
+        "Wind- und Photovoltaikanlagen kann man nur drosseln, nicht nach Bedarf hochfahren",
+        "im Stromnetz muss in jedem Moment so viel eingespeist werden, wie gebraucht wird; dafür braucht man regelbare Kraftwerke oder Speicher"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Ein Diagramm zeigt die Leistung aller Photovoltaikanlagen an einem sonnigen Frühlingstag: nachts null, mittags ein hoher Berg. Beschreibe, was ein Pumpspeicherwerk an diesem Tag sinnvollerweise tut.",
+       "e": [
+        "mittags, wenn mehr Solarstrom da ist als gebraucht wird: Wasser hochpumpen",
+        "abends und nachts, wenn die Photovoltaik nichts liefert: Wasser ablassen und Strom liefern",
+        "so wird Energie vom Mittag in den Abend verschoben",
+        "sonst müssten mittags Anlagen abgeregelt und abends andere Kraftwerke hochgefahren werden"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Pumpspeicherwerk hat einen Wirkungsgrad von $75\\,\\%$. Berechne, wie viel elektrische Energie man zum Hochpumpen braucht, damit es später $600\\,\\mathrm{MWh}$ liefert.",
+       "e": [
+        "$E_{zu} = 800\\,\\mathrm{MWh}$",
+        "$E_{zu} = \\frac{E_{Nutz}}{\\eta} = \\frac{600\\,\\mathrm{MWh}}{0{,}75}$",
+        "$200\\,\\mathrm{MWh}$ werden in Motoren, Pumpen, Rohren, Turbinen und Generatoren zu nicht nutzbarer thermischer Energie",
+        "Kontrolle: Die zugeführte Energie muss größer sein als die abgegebene"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Pumpspeicherwerk ist sinnlos, weil man mehr Energie hineinsteckt, als man zurückbekommt.“",
+       "e": [
+        "der erste Teil stimmt: Der Wirkungsgrad liegt bei etwa $75\\,\\%$ bis $80\\,\\%$",
+        "sinnvoll ist es trotzdem: Es verschiebt Energie aus Zeiten mit Überschuss in Zeiten mit hohem Bedarf",
+        "ohne Speicher müsste man bei Überschuss Wind- und Photovoltaikanlagen abschalten und bei Bedarf zusätzliche Kraftwerke hochfahren",
+        "der Wirkungsgrad ist nicht das einzige Kriterium; wichtig ist auch, wann die Energie zur Verfügung steht"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "FW",
+       "f": "Vergleiche ein Pumpspeicherwerk mit einem großen Batteriespeicher nach zwei Kriterien.",
+       "e": [
+        "Wirkungsgrad: Batterie etwa $90\\,\\%$, Pumpspeicher etwa $75\\,\\%$ bis $80\\,\\%$",
+        "Standort: Pumpspeicher brauchen einen großen Höhenunterschied und zwei Becken, Batterien passen fast überall hin, z. B. neben einen Windpark",
+        "Lebensdauer: Pumpspeicher viele Jahrzehnte, Batterien etwa $15$ bis $20$ Jahre",
+        "Reaktion: Batterien in Sekundenbruchteilen, Pumpspeicher in etwa einer Minute; beide speichern für Stunden, nicht für Wochen"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Pumpspeicherwerk soll $1\\,\\mathrm{GWh}$ speichern, sein Oberbecken liegt $500\\,\\mathrm{m}$ über dem Unterbecken. Bestimme, wie viel Wasser das Oberbecken mindestens fassen muss.",
+       "e": [
+        "etwa $730\\,000\\,\\mathrm{m^3}$, also rund $0{,}73$ Millionen Kubikmeter",
+        "$1\\,\\mathrm{GWh} = 1\\,000\\,000\\,\\mathrm{kWh} = 3{,}6 \\cdot 10^{12}\\,\\mathrm{J}$",
+        "$m = \\frac{E_{Pot}}{g \\cdot H} = \\frac{3{,}6 \\cdot 10^{12}\\,\\mathrm{J}}{9{,}81\\,\\mathrm{N/kg} \\cdot 500\\,\\mathrm{m}} \\approx 7{,}3 \\cdot 10^{8}\\,\\mathrm{kg}$",
+        "Annahmen: keine Verluste, für alles Wasser dieselbe Fallhöhe; wegen des Wirkungsgrads braucht man in Wirklichkeit mehr Wasser"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Braunkohlekraftwerk stößt etwa $1\\,100\\,\\mathrm{g}$ CO₂ je $\\mathrm{kWh}$ aus, ein Gaskraftwerk etwa $350\\,\\mathrm{g}$. Bestimme, wie viel CO₂ ein Haushalt mit $2\\,500\\,\\mathrm{kWh}$ im Jahr einspart, wenn sein Strom aus dem Gas- statt aus dem Braunkohlekraftwerk kommt.",
+       "e": [
+        "etwa $1{,}9\\,\\mathrm{t}$ CO₂ im Jahr",
+        "Ersparnis je $\\mathrm{kWh}$: $1\\,100\\,\\mathrm{g} - 350\\,\\mathrm{g} = 750\\,\\mathrm{g}$",
+        "$750\\,\\mathrm{g} \\cdot 2\\,500 = 1\\,875\\,000\\,\\mathrm{g} \\approx 1{,}9\\,\\mathrm{t}$",
+        "bei Strom aus Wind oder Photovoltaik (im Betrieb kein CO₂) wären es sogar $2{,}75\\,\\mathrm{t}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Mit genug Pumpspeicherwerken könnte Deutschland ganz ohne regelbare Kraftwerke auskommen.“",
+       "e": [
+        "kaum möglich: Alle deutschen Pumpspeicherwerke zusammen speichern nur knapp $40\\,\\mathrm{GWh}$",
+        "Deutschland braucht im Mittel etwa $57\\,\\mathrm{GW}$ (rund $500\\,\\mathrm{TWh}$ im Jahr), der Speicher reicht also für weniger als eine Stunde",
+        "im Winter gibt es Tage bis Wochen mit wenig Wind und Sonne (Dunkelflaute), dafür bräuchte man ein Vielfaches",
+        "für viele neue Pumpspeicher fehlen in Deutschland geeignete Berge und Täler",
+        "Ergänzungen: Batterien für Stunden, Stromimporte, Reservekraftwerke"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "In einem Vergleich werden Kraftwerke nur danach bewertet, wie viel CO₂ sie im Betrieb je Kilowattstunde ausstoßen. Beurteile dieses Vorgehen.",
+       "e": [
+        "CO₂ ist ein wichtiges Kriterium, allein reicht es aber nicht",
+        "nur der Betrieb zählt: Bau der Anlagen, Abbau und Transport der Brennstoffe (Tagebau, Uranbergbau) und Herstellung der Module fehlen",
+        "andere Kriterien fehlen: Regelbarkeit und Versorgungssicherheit, Abfälle, Unfallrisiken, Flächenbedarf, Kosten, Abhängigkeit von Importen",
+        "Kernkraftwerk und Windpark lägen beide bei fast null, unterscheiden sich aber stark bei Abfall, Risiko und Regelbarkeit",
+        "eine begründete Bewertung wägt mehrere Kriterien gegeneinander ab"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Ein E-Auto-Akku speichert etwa $60\\,\\mathrm{kWh}$. Beurteile die Idee, geparkte E-Autos als Speicher für das Stromnetz zu nutzen.",
+       "e": [
+        "Größenordnung: Eine Million Autos mit je $60\\,\\mathrm{kWh}$ speichern $60\\,\\mathrm{GWh}$, mehr als alle deutschen Pumpspeicherwerke zusammen",
+        "dafür: Die Akkus sind schon vorhanden, die meisten Autos stehen über 20 Stunden am Tag",
+        "dagegen: Das Auto muss zur Abfahrt geladen sein, häufiges Laden und Entladen lässt den Akku altern, man braucht Ladegeräte, die in beide Richtungen arbeiten",
+        "Urteil z. B.: als Ergänzung für einige Stunden sinnvoll, kein Ersatz für Reserven über Wochen"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Randfall",
+       "k": "K",
+       "f": "Beurteile, ob man ein Pumpspeicherwerk zu den Kraftwerken zählen sollte.",
+       "e": [
+        "technisch ja: Es hat Turbinen und Generatoren und speist elektrische Energie ins Netz ein",
+        "es hat aber keine eigene Energiequelle: Es gibt nur Energie ab, die vorher hineingepumpt wurde",
+        "ein Pumpspeicherwerk ohne natürlichen Zufluss nimmt sogar ein Viertel bis ein Drittel mehr Energie auf, als es abgibt",
+        "treffender ist „Speicher“: Es verschiebt Energie zeitlich, statt sie aus einer Quelle bereitzustellen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Kernenergie",
+   "titel": "Kernspaltung von Uran-235",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie man in der Gleichung ${}^{235}_{92}\\mathrm{U} + {}^{1}_{0}\\mathrm{n} \\to {}^{141}_{56}\\mathrm{Ba} + {}^{92}_{36}\\mathrm{Kr} + x \\cdot {}^{1}_{0}\\mathrm{n}$ die Zahl $x$ der Neutronen bestimmt.",
+       "e": [
+        "$x = 3$",
+        "Massenzahlen links: $235 + 1 = 236$, das einfallende Neutron mitzählen",
+        "rechts: $141 + 92 + x = 233 + x$, also $x = 236 - 233 = 3$",
+        "Kontrolle mit den Ordnungszahlen: $92 + 0 = 56 + 36$; Neutronen haben die Ordnungszahl 0"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man Urankerne mit Neutronen und nicht mit Protonen spaltet.",
+       "e": [
+        "Neutronen sind elektrisch neutral und werden vom positiv geladenen Kern nicht abgestoßen",
+        "schon ein langsames Neutron kann deshalb in den Kern gelangen und eingefangen werden",
+        "ein Proton würde von den 92 Protonen des Urankerns stark abgestoßen und käme nur mit sehr großer Geschwindigkeit hinein",
+        "außerdem setzt jede Spaltung neue Neutronen frei, die weitere Kerne spalten können"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Am Ende einer Spaltungsgleichung steht „$+\\ 3 \\cdot {}^{1}_{0}\\mathrm{n}$“. Erläutere, was diese Angabe bedeutet.",
+       "e": [
+        "bei der Spaltung werden drei Neutronen freigesetzt",
+        "$\\mathrm{n}$ steht für Neutron; die obere 1 ist die Massenzahl (ein Nukleon), die untere 0 die Ordnungszahl (keine Ladung, kein Proton)",
+        "diese Neutronen sind schnell und können weitere Urankerne spalten",
+        "wie viele es sind, hängt von den Spaltprodukten ab, meist zwei oder drei"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was bei der Spaltung eines Uran-235-Kerns außer den beiden Bruchstücken entsteht.",
+       "e": [
+        "zwei bis drei schnelle Neutronen",
+        "viel Energie, etwa $3{,}2 \\cdot 10^{-11}\\,\\mathrm{J}$ je Spaltung",
+        "γ-Strahlung",
+        "die Bruchstücke selbst sind radioaktiv und senden danach β⁻- und γ-Strahlung aus"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler ergänzt ${}^{235}_{92}\\mathrm{U} + {}^{1}_{0}\\mathrm{n} \\to {}^{132}_{50}\\mathrm{Sn} + \\ ? + 3 \\cdot {}^{1}_{0}\\mathrm{n}$ durch ${}^{101}_{39}\\mathrm{Y}$ (Yttrium). Erläutere den Fehler.",
+       "e": [
+        "die Massenzahl stimmt: $236 - 132 - 3 = 101$",
+        "Fehler: Er hat bei der Ordnungszahl die drei Neutronen abgezogen, $92 - 50 - 3 = 39$",
+        "Neutronen haben die Ordnungszahl 0; richtig ist $Z = 92 - 50 = 42$",
+        "das Spaltprodukt ist ${}^{101}_{42}\\mathrm{Mo}$ (Molybdän)"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Die beiden Bruchstücke einer Kernspaltung fliegen mit großer Geschwindigkeit auseinander. Erkläre, warum.",
+       "e": [
+        "beide Bruchstücke sind positiv geladen, zusammen haben sie 92 Protonen",
+        "gleichnamige Ladungen stoßen sich ab (Grundgesetz der Elektrostatik); die Kernkräfte wirken nur auf sehr kurze Abstände und halten die getrennten Teile nicht mehr zusammen",
+        "der größte Teil der frei werdenden Energie ist deshalb kinetische Energie der Bruchstücke",
+        "im Brennstab werden sie nach wenigen tausendstel Millimetern abgebremst, die Energie wird zu thermischer Energie"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Auch Uran-233 lässt sich spalten: ${}^{233}_{92}\\mathrm{U} + {}^{1}_{0}\\mathrm{n} \\to {}^{138}_{54}\\mathrm{Xe} + \\ ? + 3 \\cdot {}^{1}_{0}\\mathrm{n}$. Bestimme das fehlende Spaltprodukt (Element 38 ist Strontium, Sr).",
+       "e": [
+        "${}^{93}_{38}\\mathrm{Sr}$",
+        "Massenzahl: links $233 + 1 = 234$, also $A = 234 - 138 - 3 = 93$",
+        "Ordnungszahl: $Z = 92 - 54 = 38$, also Strontium",
+        "das Verfahren ist dasselbe wie bei Uran-235, nur die Massenzahl links ist eine andere"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Bei der Spaltung von Uran-235 entstehen immer Barium und Krypton.“",
+       "e": [
+        "falsch: Barium und Krypton sind nur ein häufig gezeigtes Beispiel",
+        "welche Bruchstücke entstehen, ist zufällig; es gibt Hunderte verschiedene Paare, meist ein leichteres (Massenzahl um 95) und ein schwereres (um 140)",
+        "auch die Zahl der freigesetzten Neutronen schwankt, meist zwei oder drei",
+        "fest ist nur: Die Summen der Massenzahlen und der Ordnungszahlen bleiben gleich"
+       ],
+       "fv": "„Ein Urankern spaltet sich immer auf dieselbe Weise.“"
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Das Neutron zerschlägt den Urankern wie eine Billardkugel, deshalb spalten schnelle Neutronen besser als langsame.“",
+       "e": [
+        "falsch: Das Neutron ist nur der Auslöser, nicht der Hammer",
+        "der Kern fängt das Neutron ein, wird zu Uran-236, gerät in Schwingungen und zerfällt dann von selbst",
+        "die frei werdende Energie stammt aus dem Kern, nicht aus der Bewegung des Neutrons",
+        "Uran-235 fängt langsame Neutronen viel leichter ein als schnelle; deshalb bremst man die Neutronen im Reaktor ab"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Die Kernspaltung wird oft mit einem Wassertropfen verglichen, der zu schwingen beginnt, sich einschnürt und in zwei Tropfen zerreißt. Beurteile dieses Modell.",
+       "e": [
+        "passt zum Ablauf: Anregung durch das Neutron, Schwingung, Verformung, Einschnürung, Teilung",
+        "passt zum Zusammenhalt: Wie die Oberflächenspannung den Tropfen hält die Kernkraft den Kern zusammen",
+        "Grenze: Beim Kern treibt die elektrische Abstoßung der Protonen die Teile auseinander, und es wird viel Energie frei; ein Tropfen braucht dafür Energie von außen",
+        "Grenze: Das Modell erklärt nicht, dass Neutronen und Strahlung frei werden und die Bruchstücke radioaktiv sind"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Uran-238-Kern fängt ein Neutron ein, ohne sich zu spalten. Sage begründet vorher, was danach mit dem Kern geschieht (Element 93 ist Neptunium, Np, Element 94 Plutonium, Pu).",
+       "e": [
+        "es entsteht Uran-239; es hat zu viele Neutronen und ist instabil",
+        "es zerfällt durch β⁻-Zerfall: Ein Neutron wird zum Proton, es entsteht ${}^{239}_{93}\\mathrm{Np}$",
+        "auch Neptunium-239 ist ein β⁻-Strahler, es entsteht ${}^{239}_{94}\\mathrm{Pu}$",
+        "so bildet sich im Reaktor Plutonium-239; es ist selbst spaltbar und findet sich im abgebrannten Brennstoff"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Bei der Kernspaltung gelingt, wovon die Alchemisten träumten: ein Element in ein anderes zu verwandeln.“",
+       "e": [
+        "stimmt im Kern: Aus Uran (92 Protonen) werden z. B. Barium (56) und Krypton (36), also andere Elemente",
+        "chemische Reaktionen verändern nur die Elektronenhülle; die Zahl der Protonen und damit das Element bleiben gleich, deshalb scheiterten die Alchemisten",
+        "Kernreaktionen und radioaktive Zerfälle ändern die Protonenzahl",
+        "aber nicht gezielt: Die Produkte entstehen zufällig und sind radioaktiv; Gold herzustellen wäre extrem aufwendig"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Kernenergie",
+   "titel": "Kettenreaktion, Moderator, Steuerstäbe",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "In einer Meldung heißt es: „Der Reaktor ist wieder kritisch.“ Erläutere, was das bedeutet.",
+       "e": [
+        "der Reaktor läuft normal: Die Kettenreaktion erhält sich selbst",
+        "im Mittel löst jede Spaltung genau eine neue Spaltung aus, die Leistung bleibt konstant",
+        "„unterkritisch“: weniger als eine, die Kettenreaktion bricht ab; „überkritisch“: mehr als eine, die Leistung steigt",
+        "„kritisch“ ist hier ein Fachbegriff und bedeutet nicht „gefährlich“"
+       ],
+       "fv": "„Kritisch“ heißt, dass der Reaktor kurz vor einem Unfall steht."
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einer Skizze zur Kettenreaktion enden manche Neutronenpfeile an einem grauen Balken oder führen aus dem Bild hinaus. Erläutere, was diese Pfeile darstellen.",
+       "e": [
+        "Neutronen, die keine neue Spaltung auslösen",
+        "grauer Balken: Ein Steuerstab fängt das Neutron ein",
+        "aus dem Bild hinaus: Das Neutron verlässt den Reaktorkern",
+        "wie viele Neutronen so verloren gehen, entscheidet, ob die Kettenreaktion wächst, gleich bleibt oder abbricht"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie ein Kernreaktor bei einer Störung schnell abgeschaltet wird.",
+       "e": [
+        "alle Steuerstäbe werden in wenigen Sekunden ganz in den Reaktorkern eingefahren (Schnellabschaltung)",
+        "sie fangen so viele Neutronen ein, dass jede Spaltung im Mittel weniger als eine neue auslöst",
+        "die Kettenreaktion bricht ab, die Zahl der Spaltungen sinkt rasch",
+        "beim Druckwasserreaktor werden die Stäbe von Magneten gehalten; fällt der Strom aus, fallen sie von selbst hinein"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum das Wasser in einem Druckwasserreaktor zwei Aufgaben zugleich erfüllt.",
+       "e": [
+        "Moderator: Es bremst die schnellen Neutronen aus den Spaltungen ab, damit sie Uran-235 spalten können",
+        "Kühlmittel: Es nimmt die Wärme aus den Brennstäben auf und transportiert sie zum Dampferzeuger",
+        "beides geschieht, weil das Wasser direkt zwischen den Brennstäben hindurchströmt",
+        "Wasser ist billig, überall verfügbar und kann viel Wärme aufnehmen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Der Moderator heißt so, weil er die Kettenreaktion mäßigt und den Reaktor bremst.“ Erläutere den Fehler.",
+       "e": [
+        "der Moderator mäßigt nur die Geschwindigkeit der Neutronen, nicht die Kettenreaktion",
+        "langsame Neutronen spalten Uran-235 viel besser, der Moderator ermöglicht die Kettenreaktion erst",
+        "gebremst wird die Kettenreaktion durch die Steuerstäbe, die Neutronen einfangen",
+        "im Druckwasserreaktor gilt sogar: Fehlt der Moderator (Wasser verdampft), sinkt die Leistung"
+       ],
+       "fv": "„Der Moderator bremst die Kettenreaktion.“"
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Sage begründet vorher, was mit der Leistung eines Reaktors geschieht, wenn im Mittel $1{,}01$ Neutronen je Spaltung eine neue Spaltung auslösen.",
+       "e": [
+        "die Leistung steigt immer weiter",
+        "jede Generation hat $1\\,\\%$ mehr Spaltungen als die vorige",
+        "nach $100$ Generationen etwa das $2{,}7$-Fache ($1{,}01^{100} \\approx 2{,}7$), nach $1\\,000$ Generationen etwa das $21\\,000$-Fache",
+        "da die Generationen sehr schnell aufeinanderfolgen, müssen die Steuerstäbe rechtzeitig weiter eingefahren werden, bis wieder genau ein Neutron je Spaltung eine neue auslöst"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "FW",
+       "f": "Brennstoff für Kernkraftwerke enthält etwa $3$ bis $5\\,\\%$ Uran-235, Material für Kernwaffen über $90\\,\\%$. Begründe diesen Unterschied.",
+       "e": [
+        "im Reaktor bremst der Moderator die Neutronen ab; dann reichen wenige Prozent Uran-235 für eine Kettenreaktion",
+        "die Kettenreaktion bleibt kontrolliert, mit diesem Brennstoff ist keine nukleare Explosion möglich",
+        "in einer Kernwaffe gibt es keinen Moderator: Fast jedes schnelle Neutron muss sofort einen Uran-235-Kern spalten",
+        "nur mit fast reinem Uran-235 wächst die Zahl der Spaltungen in einem winzigen Bruchteil einer Sekunde lawinenartig an",
+        "deshalb wird die Anreicherung von Uran international überwacht"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Sind alle Steuerstäbe eingefahren, ist der Reaktor sofort ungefährlich.“",
+       "e": [
+        "falsch: Die Kettenreaktion stoppt, aber die radioaktiven Spaltprodukte zerfallen weiter",
+        "ihre Zerfälle erzeugen Wärme (Nachzerfallswärme): direkt nach dem Abschalten etwa $6\\,\\%$ der vorherigen Leistung, nach einem Tag noch etwa ein halbes Prozent",
+        "bei einem großen Reaktor sind das nach einem Tag noch über $10\\,\\mathrm{MW}$, er muss tage- und monatelang weiter gekühlt werden",
+        "fällt die Kühlung aus, können die Brennstäbe überhitzen und schmelzen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "In einem bekannten Modellversuch liegen Hunderte gespannte Mausefallen mit je zwei Tischtennisbällen in einem Kasten; ein hineingeworfener Ball löst eine Lawine aus. Beurteile dieses Modell der Kettenreaktion.",
+       "e": [
+        "passt: Ein Auslöser genügt, jede ausgelöste Falle setzt mehrere „Neutronen“ frei, die Zahl der ausgelösten Fallen wächst lawinenartig",
+        "passt: Die Energie war vorher in den gespannten Federn gespeichert, wie im Kern",
+        "Grenze: Es zeigt nur die unkontrollierte Kettenreaktion; Moderator und Steuerstäbe fehlen",
+        "Bälle, die über den Rand fliegen, entsprechen verlorenen Neutronen; in einem kleinen Kasten bricht die Lawine deshalb früher ab",
+        "Erweiterung: Tücher oder Netze, die Bälle abfangen, spielen die Rolle von Steuerstäben"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "In Oklo (Gabun) lief vor knapp zwei Milliarden Jahren in einer Uranlagerstätte mit Grundwasser von selbst eine Kettenreaktion ab. Begründe, warum das heute nicht mehr möglich ist.",
+       "e": [
+        "Uran-235 hat eine kleinere Halbwertszeit (etwa $700$ Millionen Jahre) als Uran-238 (etwa $4{,}5$ Milliarden Jahre)",
+        "früher war der Anteil an Uran-235 deshalb größer, damals etwa $3\\,\\%$, so viel wie heute in Reaktorbrennstoff",
+        "das Grundwasser wirkte als Moderator",
+        "heute hat natürliches Uran nur noch $0{,}7\\,\\%$ Uran-235; mit Wasser als Moderator reicht das nicht für eine Kettenreaktion"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Beim Unfall in Tschernobyl 1986 stieg die Leistung des Reaktors in Sekunden auf ein Vielfaches. In diesem Reaktortyp bremste Graphit die Neutronen, das Kühlwasser fing einen Teil der Neutronen ein. Erläutere, warum Dampfblasen im Kühlwasser die Kettenreaktion dort verstärkten.",
+       "e": [
+        "in Dampfblasen ist viel weniger Wasser, es werden weniger Neutronen eingefangen",
+        "der Graphit bremst die Neutronen weiterhin ab; mehr Neutronen lösen neue Spaltungen aus, mehr als eine je Spaltung",
+        "mehr Spaltungen → mehr Wärme → mehr Dampf → noch mehr Spaltungen: Die Leistung schaukelt sich auf",
+        "im Druckwasserreaktor ist es umgekehrt: Dort ist Wasser der Moderator, Dampfblasen senken die Leistung"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wer Kernkraftwerke betreibt, kann damit automatisch Kernwaffen bauen.“",
+       "e": [
+        "zu pauschal: Brennstoff mit $3$ bis $5\\,\\%$ Uran-235 ist für Waffen ungeeignet",
+        "es gibt aber Verbindungen: Anreicherungsanlagen könnten Uran höher anreichern, und im Reaktor entsteht aus Uran-238 Plutonium, das man aus abgebrannten Brennelementen abtrennen könnte",
+        "dafür braucht man zusätzliche, aufwendige Anlagen; deshalb kontrolliert die Internationale Atomenergiebehörde Anlagen und Brennstoffe",
+        "Urteil: Kernenergie erleichtert den Zugang zu Waffenmaterial, führt aber nicht automatisch dazu"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Kernenergie",
+   "titel": "Massendefekt, Spaltung und Fusion",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere den Begriff Massendefekt am Beispiel der Kernspaltung.",
+       "e": [
+        "nach der Spaltung haben Bruchstücke und Neutronen zusammen etwas weniger Masse als Urankern und Neutron vorher",
+        "diese Massendifferenz $\\Delta m$ heißt Massendefekt",
+        "sie entspricht der frei werdenden Energie: $E = \\Delta m \\cdot c^2$",
+        "bei der Spaltung ist es nur etwa $0{,}1\\,\\%$ der Masse"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man die Energie berechnet, die einem Massendefekt von $1\\,\\mathrm{mg}$ entspricht.",
+       "e": [
+        "$E = \\Delta m \\cdot c^2$ mit $\\Delta m = 1\\,\\mathrm{mg} = 10^{-6}\\,\\mathrm{kg}$ und $c = 3{,}00 \\cdot 10^{8}\\,\\mathrm{m/s}$",
+        "$E = 10^{-6}\\,\\mathrm{kg} \\cdot (3{,}00 \\cdot 10^{8}\\,\\mathrm{m/s})^2 = 9 \\cdot 10^{10}\\,\\mathrm{J}$",
+        "das sind $25\\,000\\,\\mathrm{kWh}$, etwa der Jahresbedarf von sieben Haushalten",
+        "die Masse muss in Kilogramm eingesetzt werden, dann ergibt sich die Energie in Joule"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Nenne je ein Beispiel für eine Kernspaltung und eine Kernfusion und gib an, wo sie stattfinden.",
+       "e": [
+        "Kernspaltung: Uran-235 wird nach dem Einfang eines Neutrons in zwei mittelschwere Kerne gespalten, im Kernkraftwerk",
+        "Kernfusion: Wasserstoffkerne verschmelzen zu Helium, in der Sonne und anderen Sternen",
+        "auf der Erde läuft Fusion bisher nur in Forschungsanlagen, z. B. Wendelstein 7-X in Greifswald",
+        "bei beiden wird Energie frei, weil die Produkte zusammen leichter sind als die Ausgangsteilchen"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "In Deutschland werden in einem Jahr rund $500\\,\\mathrm{TWh} = 1{,}8 \\cdot 10^{18}\\,\\mathrm{J}$ elektrische Energie genutzt. Berechne, welcher Masse diese Energie nach $E = m \\cdot c^2$ entspricht.",
+       "e": [
+        "$m = 20\\,\\mathrm{kg}$",
+        "$m = \\frac{E}{c^2} = \\frac{1{,}8 \\cdot 10^{18}\\,\\mathrm{J}}{(3{,}00 \\cdot 10^{8}\\,\\mathrm{m/s})^2} = \\frac{1{,}8 \\cdot 10^{18}}{9 \\cdot 10^{16}}\\,\\mathrm{kg}$",
+        "so wenig, weil $c^2$ riesig ist",
+        "in Kernkraftwerken wird nur ein winziger Teil des Brennstoffs zu Energie, die Brennstoffmasse ist viel größer"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für einen Massendefekt von $2\\,\\mathrm{mg}$ rechnet eine Schülerin: $E = 2 \\cdot (3 \\cdot 10^{8})^2 = 1{,}8 \\cdot 10^{17}\\,\\mathrm{J}$. Erläutere den Fehler.",
+       "e": [
+        "sie hat die Masse nicht in Kilogramm umgerechnet",
+        "$2\\,\\mathrm{mg} = 2 \\cdot 10^{-6}\\,\\mathrm{kg}$",
+        "richtig: $E = 2 \\cdot 10^{-6}\\,\\mathrm{kg} \\cdot (3 \\cdot 10^{8}\\,\\mathrm{m/s})^2 = 1{,}8 \\cdot 10^{11}\\,\\mathrm{J}$",
+        "ihr Ergebnis ist eine Million Mal zu groß; mit Einheiten in der Rechnung wäre der Fehler aufgefallen"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Bei der Kernspaltung verschwinden ein paar Neutronen, daraus entsteht die Energie.“",
+       "e": [
+        "falsch: Die Zahl der Nukleonen bleibt gleich, die Massenzahlen ergeben links und rechts $236$",
+        "die Massenzahl zählt nur Teilchen; die Masse eines Kerns ist aber etwas kleiner als die Summe der Massen seiner Nukleonen",
+        "die Kerne nach der Spaltung sind fester gebunden und deshalb zusammen etwas leichter: Massendefekt",
+        "die fehlende Masse wird als Energie frei, vor allem als kinetische Energie der Bruchstücke"
+       ],
+       "fv": "„Beim Massendefekt gehen Teilchen verloren.“"
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "FW",
+       "f": "Bei der Fusion von Deuterium und Tritium wird etwa $0{,}4\\,\\%$ der Masse zu Energie, bei der Spaltung von Uran-235 etwa $0{,}1\\,\\%$. Vergleiche die Energie, die je Kilogramm Brennstoff frei wird.",
+       "e": [
+        "die Fusion liefert je Kilogramm etwa viermal so viel Energie",
+        "Spaltung: $\\Delta m = 1\\,\\mathrm{g}$ je $\\mathrm{kg}$, $E = 0{,}001\\,\\mathrm{kg} \\cdot c^2 = 9 \\cdot 10^{13}\\,\\mathrm{J}$",
+        "Fusion: $\\Delta m = 4\\,\\mathrm{g}$ je $\\mathrm{kg}$, $E = 3{,}6 \\cdot 10^{14}\\,\\mathrm{J}$",
+        "beides ist millionenfach mehr als bei der Verbrennung von Kohle (etwa $3 \\cdot 10^{7}\\,\\mathrm{J}$ je $\\mathrm{kg}$)"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Begründe, warum Kernfusion in der Sonne erst bei Temperaturen von rund $15$ Millionen Kelvin abläuft.",
+       "e": [
+        "Wasserstoffkerne (Protonen) sind positiv geladen und stoßen sich ab",
+        "Temperatur ist ein Maß für die Bewegung der Teilchen (Teilchenmodell)",
+        "nur bei extrem hoher Temperatur sind die Kerne so schnell, dass sie sich trotz der Abstoßung sehr nahe kommen; dann halten die Kernkräfte sie zusammen",
+        "bei der Spaltung ist keine hohe Temperatur nötig: Das auslösende Neutron ist ungeladen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Einen Massendefekt gibt es nur bei Kernreaktionen.“",
+       "e": [
+        "falsch: $E = m \\cdot c^2$ gilt immer, auch bei der Verbrennung sind die Produkte etwas leichter",
+        "bei $1\\,\\mathrm{kg}$ Kohle (etwa $3 \\cdot 10^{7}\\,\\mathrm{J}$): $\\Delta m = \\frac{3 \\cdot 10^{7}\\,\\mathrm{J}}{9 \\cdot 10^{16}\\,\\mathrm{m^2/s^2}} \\approx 3 \\cdot 10^{-10}\\,\\mathrm{kg}$, ein Drittel Mikrogramm",
+        "das ist nur ein Dreimilliardstel der Masse und mit keiner Waage messbar",
+        "bei Kernreaktionen ist der Anteil etwa drei Millionen Mal größer (Spaltung $0{,}1\\,\\%$), deshalb spricht man vor allem dort vom Massendefekt"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Fusionskraftwerke werden oft als „Sonne auf der Erde“ bezeichnet. Beurteile diesen Vergleich.",
+       "e": [
+        "passt: In beiden verschmelzen Wasserstoffkerne zu Helium, die Energie stammt aus dem Massendefekt",
+        "Unterschied: Die Sonne hält das heiße Gas durch ihre eigene Schwerkraft zusammen, auf der Erde braucht man starke Magnetfelder",
+        "Unterschied: Auf der Erde verschmilzt man Deuterium und Tritium und braucht über $100$ Millionen Kelvin, weil der riesige Druck im Sonneninneren fehlt",
+        "Stand 2026 liefert noch kein Fusionskraftwerk Strom; die Forschungsanlage ITER in Frankreich ist im Bau"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Weil Spaltung und Fusion Energie liefern, kann man aus jedem Atomkern Energie gewinnen, wenn man ihn spaltet oder mit anderen verschmilzt.“",
+       "e": [
+        "falsch: Energie wird nur frei, wenn die Produkte zusammen weniger Masse haben als die Ausgangskerne",
+        "das gilt für die Spaltung sehr schwerer Kerne (wie Uran) und für die Fusion sehr leichter Kerne (wie Wasserstoff)",
+        "bei mittelschweren Kernen um Eisen müsste man für Spaltung und Fusion Energie hineinstecken",
+        "beide Vorgänge liefern Energie, weil sie „in Richtung Eisen“ führen"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "EG",
+       "f": "Beurteile die Aussage: „Ein Kernkraftwerk wird mit der Zeit leichter, weil Masse in Energie umgewandelt wird.“",
+       "e": [
+        "im Prinzip richtig, aber unmessbar wenig",
+        "ein Reaktor mit $3\\,000\\,\\mathrm{MW}$ Wärmeleistung setzt im Jahr etwa $9{,}5 \\cdot 10^{16}\\,\\mathrm{J}$ frei",
+        "$\\Delta m = \\frac{E}{c^2} \\approx 1\\,\\mathrm{kg}$ pro Jahr",
+        "verglichen mit rund $100\\,\\mathrm{t}$ Brennstoff im Reaktor und Tausenden Tonnen Stahl und Beton nicht messbar; die Zahl der Nukleonen ändert sich nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Strahlung",
+   "titel": "Biologische Wirkung ionisierender Strahlung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was man unter ionisierender Strahlung versteht.",
+       "e": [
+        "Strahlung, deren Energie ausreicht, um Elektronen aus Atomen oder Molekülen herauszuschlagen; dabei entstehen Ionen",
+        "dazu gehören α-, β- und γ-Strahlung, Röntgenstrahlung und Neutronen",
+        "sichtbares Licht, Wärmestrahlung oder die Strahlung von Handys ionisieren nicht",
+        "in Zellen können dadurch Moleküle zerbrechen oder sich verändern, z. B. die Erbsubstanz DNA"
+       ],
+       "fv": "„Jede Strahlung, auch die von Handys, ist radioaktiv.“"
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Erkläre den Unterschied zwischen einer Bestrahlung von außen und der Aufnahme radioaktiver Stoffe in den Körper.",
+       "e": [
+        "Bestrahlung von außen: Die Quelle bleibt außerhalb, sie wirkt nur, solange man in ihrer Nähe ist",
+        "Aufnahme (Inkorporation): Radioaktive Stoffe gelangen durch Atmen, Essen, Trinken oder Wunden in den Körper und strahlen dort weiter, bis sie zerfallen oder ausgeschieden sind",
+        "im Körper wirkt auch α-Strahlung, die von außen schon von der Haut gestoppt wird",
+        "durch Bestrahlung von außen wird der Körper nicht radioaktiv"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum Gewebe, deren Zellen sich oft teilen, besonders empfindlich auf ionisierende Strahlung reagieren.",
+       "e": [
+        "Beispiele: Knochenmark (Blutbildung), Darmschleimhaut, Haarwurzeln, Keimdrüsen, ungeborene Kinder",
+        "bei jeder Teilung wird die DNA kopiert, ein Schaden wird an die Tochterzellen weitergegeben",
+        "eine geschädigte Zelle kann sich oft nicht mehr richtig teilen und stirbt",
+        "deshalb gehören Übelkeit, veränderte Blutwerte und Haarausfall zu den ersten Zeichen der Strahlenkrankheit"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Bild trifft Strahlung die DNA-Doppelhelix und trennt beide Stränge an derselben Stelle durch. Erläutere, warum ein solcher Doppelstrangbruch gefährlicher ist als ein Bruch in nur einem Strang.",
+       "e": [
+        "bei einem Einzelstrangbruch dient der unversehrte zweite Strang als Vorlage, die Zelle repariert meist fehlerfrei",
+        "beim Doppelstrangbruch fehlt diese Vorlage, die Reparatur gelingt oft nicht oder fehlerhaft",
+        "Folgen: Die Zelle stirbt, oder sie teilt sich mit veränderter Erbinformation weiter",
+        "aus solchen veränderten Zellen kann Jahre später Krebs entstehen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin sagt: „Nach einer Röntgenaufnahme sollte man kein Baby auf den Arm nehmen, weil man dann selbst strahlt.“ Erläutere den Fehler.",
+       "e": [
+        "Röntgenstrahlung wird im Körper teils absorbiert, aber nicht gespeichert; es entstehen keine radioaktiven Stoffe",
+        "nach dem Abschalten des Geräts gibt es keine Strahlung mehr, auch nicht vom Körper",
+        "sie verwechselt Bestrahlung mit der Aufnahme radioaktiver Stoffe",
+        "anders bei nuklearmedizinischen Untersuchungen: Dort wird ein radioaktiver Stoff gespritzt, und für einige Stunden empfiehlt man tatsächlich Abstand zu Kleinkindern"
+       ],
+       "fv": "„Wer bestrahlt wurde, ist danach selbst radioaktiv.“"
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "In Teilen Bayerns sind Wildschweinfleisch und Waldpilze bis heute teils mit Cäsium-137 aus dem Reaktorunfall von Tschernobyl 1986 belastet. Begründe, warum man für solche Lebensmittel Grenzwerte festlegt.",
+       "e": [
+        "beim Essen gelangt Cäsium-137 in den Körper und strahlt dort von innen (β- und γ-Strahlung), bis es ausgeschieden ist",
+        "Cäsium-137 hat eine Halbwertszeit von etwa $30$ Jahren, seit 1986 ist erst gut die Hälfte zerfallen",
+        "Pilze reichern Cäsium aus dem Boden an, Wildschweine fressen solche Pilze",
+        "Grenzwert $600\\,\\mathrm{Bq/kg}$: Stärker belastetes Fleisch darf nicht verkauft werden, so bleibt die zusätzliche Dosis klein"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Früher bemalten Arbeiterinnen Zifferblätter mit radiumhaltiger Leuchtfarbe und spitzten die Pinsel mit den Lippen an. Radium ist ein α-Strahler und lagert sich wie Calcium in den Knochen ein. Erläutere, warum das so gefährlich war.",
+       "e": [
+        "über den Mund gelangte Radium in den Körper (Aufnahme in den Körper)",
+        "in den Knochen strahlte es jahrelang direkt auf Knochen und Knochenmark",
+        "α-Teilchen geben ihre ganze Energie auf kürzester Strecke an diese Zellen ab und richten dort große Schäden an",
+        "Folgen waren Knochenkrebs und zerstörte Kieferknochen; von außen hätte schon die Haut die α-Strahlung abgehalten"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Strahlung ist nur gefährlich, wenn man sofort etwas davon merkt.“",
+       "e": [
+        "falsch: Ionisierende Strahlung kann man weder sehen noch spüren",
+        "Frühschäden (Übelkeit, Haarausfall, Strahlenkrankheit) treten erst nach sehr hohen Dosen in kurzer Zeit auf, etwa ab $500$ bis $1\\,000\\,\\mathrm{mSv}$",
+        "Spätschäden wie Krebs können auch nach kleineren Dosen entstehen, oft erst nach Jahren oder Jahrzehnten",
+        "deshalb misst man die Dosis mit Dosimetern, statt sich auf das eigene Gefühl zu verlassen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Jemand vergleicht das Krebsrisiko durch Strahlung mit einer Lotterie: Jede Dosis ist ein Los, mit mehr Losen steigt die Chance auf einen „Treffer“, der Treffer selbst wird aber nicht schlimmer. Beurteile diesen Vergleich.",
+       "e": [
+        "passt für Spätschäden wie Krebs: Die Wahrscheinlichkeit steigt mit der Dosis, die Schwere der Erkrankung hängt nicht von der Dosis ab",
+        "passt auch: Schon mit wenigen Losen kann es einen treffen, mit vielen Losen muss es nicht",
+        "passt nicht für Frühschäden: Sie treten erst oberhalb einer Schwelle auf und werden mit der Dosis immer schwerer",
+        "Grenze: Zellen reparieren viele Schäden; bei kleinen Dosen ist das Risiko nur abgeschätzt"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Bei einer Strahlentherapie wird ein Tumor absichtlich mit einer sehr hohen Dosis bestrahlt. Begründe, warum man ionisierende Strahlung gegen Krebs einsetzen kann, obwohl sie Krebs verursachen kann.",
+       "e": [
+        "eine hohe Dosis tötet Zellen ab, bei der Therapie ist genau das gewollt",
+        "Tumorzellen teilen sich oft schnell und reparieren Schäden schlechter als gesunde Zellen",
+        "die Strahlung wird aus mehreren Richtungen auf den Tumor gerichtet und in vielen kleinen Portionen gegeben; das gesunde Gewebe bekommt weniger ab und kann sich erholen",
+        "das Risiko eines späteren zweiten Tumors ist klein im Vergleich zum Nutzen"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Nach einem Reaktorunfall werden Jodtabletten verteilt. Beurteile die Aussage: „Jodtabletten schützen vor der Strahlung.“",
+       "e": [
+        "nur teilweise richtig: Sie schützen nur die Schilddrüse vor radioaktivem Iod-131",
+        "die Schilddrüse speichert Iod und unterscheidet nicht zwischen radioaktivem und stabilem Iod; ist sie mit stabilem Iod aus der Tablette gesättigt, nimmt sie kaum Iod-131 auf",
+        "gegen andere Stoffe wie Cäsium-137 und gegen Bestrahlung von außen helfen sie nicht",
+        "sie wirken nur, wenn man sie kurz vor oder bald nach der Freisetzung einnimmt; ohne Anlass eingenommen können sie schaden"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Natürliche Strahlung gab es schon immer, also ist sie für uns ungefährlich.“",
+       "e": [
+        "zu einfach: Natürliche Strahlung wirkt genauso wie künstliche, entscheidend ist die Dosis",
+        "Zellen reparieren die meisten Schäden, deshalb schadet die übliche Dosis den meisten Menschen nicht erkennbar",
+        "trotzdem verursacht natürliche Strahlung einen Teil der Krebsfälle: Radon in Wohnungen ist in Deutschland nach dem Rauchen die häufigste Ursache für Lungenkrebs",
+        "„natürlich“ heißt nicht „harmlos“; deshalb lüftet man z. B. Keller in Gegenden mit viel Radon gut"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Strahlung",
+   "titel": "Strahlendosen und Strahlenschutz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen den Einheiten Becquerel und Sievert.",
+       "e": [
+        "Becquerel ($\\mathrm{Bq}$) gibt die Aktivität einer Quelle an: die Zahl der Zerfälle pro Sekunde",
+        "Sievert ($\\mathrm{Sv}$, meist $\\mathrm{mSv}$) gibt die Strahlendosis eines Menschen an: wie stark die aufgenommene Strahlung dem Körper schaden kann",
+        "die Dosis hängt nicht nur von der Aktivität ab, sondern auch von Strahlungsart, Abstand, Abschirmung, Dauer und davon, ob der Stoff im Körper ist",
+        "kurz: Eine Quelle hat eine Aktivität in Becquerel, ein Mensch erhält eine Dosis in Sievert"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie man beim Umgang mit einem radioaktiven Präparat im Physikunterricht die drei Regeln des Strahlenschutzes befolgt.",
+       "e": [
+        "Abstand: Präparat nur mit Zange oder Pinzette anfassen, nicht in die Tasche stecken, nicht vor den Körper halten",
+        "Abschirmung: im Bleibehälter aufbewahren und transportieren",
+        "Aufenthaltsdauer: erst kurz vor der Messung herausnehmen und gleich danach zurücklegen",
+        "zusätzlich: nicht essen und trinken, danach Hände waschen, damit nichts in den Körper gelangt"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Ein Messgerät zeigt am Boden in Norddeutschland etwa $0{,}08\\,\\mu\\mathrm{Sv/h}$, im Flugzeug in $10\\,\\mathrm{km}$ Höhe etwa $5\\,\\mu\\mathrm{Sv/h}$. Erläutere diese Angaben.",
+       "e": [
+        "angegeben ist die Dosisleistung, die Dosis, die man in einer Stunde erhält",
+        "im Flugzeug ist sie etwa $60$-mal so groß",
+        "Grund: kosmische Strahlung aus dem Weltall; in großer Höhe schirmt weniger Luft sie ab",
+        "bei einem Flug von $10\\,\\mathrm{h}$: $10 \\cdot 5\\,\\mu\\mathrm{Sv} = 50\\,\\mu\\mathrm{Sv} = 0{,}05\\,\\mathrm{mSv}$"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, wozu Beschäftigte in einer Röntgenpraxis ein Dosimeter tragen.",
+       "e": [
+        "das Dosimeter misst die Dosis, die die Person über Wochen und Monate erhält, und summiert sie",
+        "Strahlung spürt man nicht, ohne Messung bliebe eine zu hohe Dosis unbemerkt",
+        "so wird geprüft, ob der Grenzwert für Beschäftigte ($20\\,\\mathrm{mSv}$ im Jahr) eingehalten wird",
+        "auffällige Werte weisen auf Fehler hin, z. B. auf eine fehlende Abschirmung"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Stehe ich doppelt so weit von einer kleinen Strahlenquelle weg, bekomme ich die halbe Dosis.“ Erläutere den Fehler.",
+       "e": [
+        "die Dosis sinkt viel stärker, auf etwa ein Viertel",
+        "die Strahlung breitet sich nach allen Seiten aus und verteilt sich auf eine Kugeloberfläche",
+        "bei doppeltem Abstand ist die Kugeloberfläche viermal so groß, bei dreifachem neunmal",
+        "deshalb ist Abstand eine sehr wirksame Schutzmaßnahme, z. B. mit einer langen Zange"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Begründen",
+       "k": "B",
+       "f": "Für die Bevölkerung gilt ein Grenzwert von $1\\,\\mathrm{mSv}$ zusätzlicher Dosis im Jahr, für Beschäftigte mit Strahlung $20\\,\\mathrm{mSv}$. Begründe diesen Unterschied.",
+       "e": [
+        "Beschäftigte haben den Beruf gewählt, sind ausgebildet und über die Risiken informiert",
+        "ihre Dosis wird mit Dosimetern überwacht, sie werden ärztlich untersucht",
+        "zur Bevölkerung gehören auch Kinder, Schwangere und Kranke, die nicht gefragt werden und nichts messen",
+        "beide Grenzwerte gelten zusätzlich zur natürlichen Strahlung und ohne medizinische Untersuchungen"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "An einem Arbeitsplatz misst man eine Dosisleistung von $0{,}2\\,\\mathrm{mSv/h}$. Ein Techniker soll bei diesem Einsatz höchstens $1\\,\\mathrm{mSv}$ erhalten. Bestimme, wie lange er dort arbeiten darf.",
+       "e": [
+        "höchstens $5\\,\\mathrm{h}$",
+        "Dosis gleich Dosisleistung mal Zeit, also $t = \\frac{1\\,\\mathrm{mSv}}{0{,}2\\,\\mathrm{mSv/h}} = 5\\,\\mathrm{h}$",
+        "dauert die Arbeit länger, wechseln sich mehrere Personen ab (Aufenthaltsdauer)",
+        "mit größerem Abstand oder einer Abschirmung sinkt die Dosisleistung, dann darf er länger arbeiten"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Nach dem Unfall in Fukushima 2011 lag die zusätzliche Dosis im ersten Jahr für die meisten Menschen in Japan unter $1\\,\\mathrm{mSv}$, in einigen später geräumten Orten bei über $20\\,\\mathrm{mSv}$. Ordne diese Werte ein.",
+       "e": [
+        "unter $1\\,\\mathrm{mSv}$: weniger als die natürliche Strahlung eines Jahres (in Deutschland etwa $2{,}1\\,\\mathrm{mSv}$), innerhalb des Grenzwerts für die Bevölkerung",
+        "über $20\\,\\mathrm{mSv}$: so viel wie der Jahresgrenzwert für Beschäftigte mit Strahlung, etwa das Zehnfache der natürlichen Dosis",
+        "deshalb wurden Orte mit mehr als $20\\,\\mathrm{mSv}$ im Jahr geräumt",
+        "nach gängiger Abschätzung steigt das Krebsrisiko um etwa $5\\,\\%$ je Sievert, bei $20\\,\\mathrm{mSv}$ also um etwa $0{,}1\\,\\%$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Eine Bleischürze schützt beim Röntgen vollständig vor der Strahlung.“",
+       "e": [
+        "falsch: Blei schwächt Röntgenstrahlung stark ab, aber nie vollständig",
+        "die Schürze schützt nur die abgedeckten Körperteile; der untersuchte Bereich muss ja durchstrahlt werden",
+        "sie wirkt vor allem gegen Streustrahlung, die im Körper und im Raum entsteht",
+        "für Patienten empfehlen Fachleute inzwischen oft keine Schürze mehr, weil moderne Geräte sehr gezielt strahlen; für das Personal bleibt sie wichtig"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "In einem Modell halbiert jeder Zentimeter Blei die durchgelassene γ-Strahlung. Beurteile die Aussage: „Dann schirmen $2\\,\\mathrm{cm}$ Blei die γ-Strahlung vollständig ab.“",
+       "e": [
+        "falsch: Jeder Zentimeter halbiert das, was noch ankommt; nach $2\\,\\mathrm{cm}$ bleibt ein Viertel",
+        "nach $10\\,\\mathrm{cm}$ ist es $\\left(\\frac{1}{2}\\right)^{10} = \\frac{1}{1\\,024}$, weniger als ein Tausendstel, aber nicht null",
+        "das entspricht der Halbwertszeit beim Zerfall: Der Rest halbiert sich immer wieder",
+        "Abschirmung kann γ-Strahlung nur schwächen, nie ganz stoppen; man wählt die Dicke so, dass der Rest klein genug ist"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Ärztin empfiehlt eine Computertomografie (CT) des Bauchs, etwa $10\\,\\mathrm{mSv}$. Der Patient will aus Angst vor Strahlung verzichten. Beurteile diese Entscheidung.",
+       "e": [
+        "$10\\,\\mathrm{mSv}$ entsprechen etwa fünf Jahren natürlicher Strahlung",
+        "das zusätzliche Krebsrisiko ist nach gängiger Abschätzung klein, etwa $0{,}05\\,\\%$",
+        "der Nutzen kann groß sein, z. B. eine innere Blutung oder einen Tumor früh zu erkennen",
+        "sinnvoll ist, nach Verfahren ohne ionisierende Strahlung zu fragen (Ultraschall, MRT) und unnötige Wiederholungen zu vermeiden",
+        "Urteil: Ist die CT medizinisch begründet, überwiegt meist der Nutzen"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Astronauten auf der Raumstation ISS erhalten an einem Tag etwa so viel Strahlung wie Menschen auf der Erde in einem Vierteljahr. Beurteile, wie gut sich die drei Strahlenschutzregeln auf einer Reise zum Mars anwenden lassen.",
+       "e": [
+        "Abstand: kaum möglich, die kosmische Strahlung kommt von allen Seiten",
+        "Abschirmung: nur begrenzt, jedes Kilogramm Wand oder Wasser muss mitgeflogen werden; bei Sonnenstürmen hilft ein besonders abgeschirmter Schutzraum",
+        "Aufenthaltsdauer: Die Reise dauert viele Monate, man kann nur versuchen, sie zu verkürzen",
+        "der Grenzwert für Beschäftigte auf der Erde ($20\\,\\mathrm{mSv}$ im Jahr) wäre schnell überschritten; für Raumfahrer gelten eigene Grenzwerte für das ganze Berufsleben"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Strahlung",
+   "titel": "Nutzen und Gefahren, Endlagerung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man in einer Papierfabrik mit einem β-Strahler die Dicke der Papierbahn überwacht.",
+       "e": [
+        "auf einer Seite der Bahn ein β-Strahler, auf der anderen ein Zählrohr",
+        "dickeres Papier absorbiert mehr β-Strahlung, die Zählrate sinkt; dünneres Papier lässt mehr durch",
+        "weicht die Zählrate vom Sollwert ab, werden die Walzen automatisch nachgestellt",
+        "β-Strahlung passt, weil Papier sie teilweise absorbiert; α-Strahlung würde ganz gestoppt, γ-Strahlung kaum geschwächt"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Nenne je ein Beispiel für den Nutzen radioaktiver Stoffe in Medizin, Technik und Energieversorgung.",
+       "e": [
+        "Medizin: Strahlentherapie gegen Krebs, Untersuchung von Organen mit radioaktiven Stoffen (Szintigrafie)",
+        "Technik: Dickenmessung, Prüfen von Schweißnähten, Sterilisieren von Spritzen, Altersbestimmung",
+        "Energieversorgung: Kernkraftwerk, Radionuklidbatterie für Raumsonden",
+        "Röntgenaufnahmen nutzen ionisierende Strahlung aus einer Röhre, aber keine radioaktiven Stoffe"
+       ],
+       "fv": "„Röntgenstrahlung ist radioaktive Strahlung.“"
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen einem Zwischenlager und einem Endlager für hochradioaktive Abfälle.",
+       "e": [
+        "Zwischenlager: Hallen, meist an den Standorten der Kernkraftwerke; die Abfälle stehen in dicken Castor-Behältern, kühlen ab und werden überwacht",
+        "Zwischenlager sind befristet genehmigt, meist für etwa $40$ Jahre",
+        "Endlager: mehrere hundert Meter tief im Gestein und für immer; nach dem Verschließen soll es ohne Überwachung sicher sein",
+        "das deutsche Endlager soll die Abfälle für eine Million Jahre sicher einschließen"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Erläutere, wie man mit der Radiokarbonmethode (Kohlenstoff-14, $T_{1/2} \\approx 5\\,730\\,\\mathrm{a}$) das Alter eines alten Holzstücks bestimmt.",
+       "e": [
+        "lebende Pflanzen nehmen ständig Kohlenstoff auf, darunter einen kleinen, fast gleichbleibenden Anteil radioaktives C-14",
+        "nach dem Tod kommt kein neuer Kohlenstoff hinzu, das C-14 zerfällt",
+        "aus dem Rest folgt das Alter: noch die Hälfte → etwa $5\\,730$ Jahre, noch ein Viertel → etwa $11\\,460$ Jahre",
+        "brauchbar bis etwa $50\\,000$ Jahre, danach ist zu wenig C-14 übrig"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Seit dem Atomausstieg 2023 hat Deutschland kein Problem mehr mit radioaktivem Abfall.“",
+       "e": [
+        "falsch: Am 15. April 2023 wurden die letzten drei Kernkraftwerke abgeschaltet; seitdem entsteht nur kein neuer Abfall aus der Stromerzeugung mehr",
+        "die vorhandenen hochradioaktiven Abfälle (abgebrannte Brennelemente) stehen in Zwischenlagern und brauchen ein Endlager",
+        "beim Rückbau der Kraftwerke entstehen große Mengen schwach- und mittelradioaktiver Abfälle",
+        "auch Medizin und Forschung erzeugen weiter radioaktive Abfälle; ein Endlagerstandort ist noch nicht gefunden (Stand 2026)"
+       ]
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Vergleiche die Abfälle eines Kohlekraftwerks mit denen eines Kernkraftwerks.",
+       "e": [
+        "Kohle: sehr große Mengen CO₂, dazu Staub, Schwefel- und Stickoxide und Asche; sie verteilen sich sofort in Luft und Umwelt",
+        "Kernkraft: sehr kleine Mengen, aber hochradioaktiv und Zehntausende Jahre gefährlich; sie müssen abgeschirmt und eingeschlossen werden",
+        "die Gefahren sind verschieden: bei Kohle verteilt und sofort (Klima, Gesundheit), bei Kernkraft konzentriert und sehr langfristig",
+        "welche Abfälle schwerer wiegen, hängt von der Gewichtung der Kriterien ab"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, welche Eigenschaften das Gestein eines Endlagers haben sollte.",
+       "e": [
+        "dicht: Es darf kein Wasser zu den Abfällen gelangen, denn Wasser könnte radioaktive Stoffe lösen und nach oben transportieren",
+        "stabil: über sehr lange Zeit keine Erdbeben, Vulkane oder Hohlräume, die einstürzen könnten",
+        "tief genug, damit Eiszeiten und Abtragung es nicht erreichen",
+        "es muss die Wärme der Abfälle aushalten; in Deutschland kommen Steinsalz, Ton und Granit in Frage"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Im ehemaligen Salzbergwerk Asse wurden von 1967 bis 1978 schwach- und mittelradioaktive Abfälle eingelagert; heute dringt Wasser ein, und die Abfälle sollen zurückgeholt werden. Erläutere, was man daraus für ein Endlager lernen kann.",
+       "e": [
+        "ein altes Bergwerk mit großen Hohlräumen war ungeeignet: Das Gestein gibt nach, Wasser kann eindringen",
+        "Wasser ist die größte Gefahr für ein Endlager",
+        "die Langzeitsicherheit muss vorher gründlich untersucht und mit anderen Standorten verglichen werden",
+        "Entscheidungen müssen offen und nachvollziehbar sein, damit die Menschen der Lösung vertrauen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Nimm Stellung zu der Forderung, für das deutsche Endlager einfach den am längsten untersuchten Ort zu nehmen, statt Standorte in ganz Deutschland zu vergleichen.",
+       "e": [
+        "dafür: schneller und billiger; die Genehmigungen der Zwischenlager laufen in den nächsten Jahrzehnten aus",
+        "dagegen: Gesucht ist der Ort mit der bestmöglichen Sicherheit, das lässt sich nur durch einen Vergleich zeigen",
+        "dagegen: Ohne nachvollziehbaren Vergleich fehlt das Vertrauen; der früher ohne Vergleich ausgewählte Salzstock Gorleben schied 2020 aus der Suche aus",
+        "Urteil z. B.: Eine Fehlentscheidung wirkt sehr lange, deshalb lieber gründlich vergleichen und Zwischenlager länger nutzen (begründete Gegenposition ebenso möglich)"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein Endlager soll eine Million Jahre sicher sein. Beurteile, ob man Sicherheit über einen so langen Zeitraum überhaupt nachweisen kann.",
+       "e": [
+        "ein direkter Nachweis ist unmöglich: Den Menschen gibt es erst seit rund $300\\,000$ Jahren, Sprachen und Staaten ändern sich viel schneller",
+        "man stützt sich auf Gesteinsschichten, die schon viele Millionen Jahre stabil sind, und auf Computermodelle für Wasser, Wärme und Eiszeiten",
+        "Modelle haben Unsicherheiten; man rechnet deshalb mit ungünstigen Annahmen und mehreren Barrieren (Behälter, Verfüllung, Gestein)",
+        "Urteil: keine Gewissheit, aber eine begründete Prognose; eine dauerhafte Lagerung an der Oberfläche wäre unsicherer, weil Menschen sie ständig überwachen müssten"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Radioaktive Stoffe sind immer gefährlich und sollten verboten werden.“",
+       "e": [
+        "zu pauschal: Die Gefahr hängt von Aktivität, Strahlungsart, Halbwertszeit, Abstand und davon ab, ob der Stoff in den Körper gelangt",
+        "radioaktive Stoffe sind überall: Kalium-40 im eigenen Körper (rund $4\\,000\\,\\mathrm{Bq}$), Radon in der Luft, Uran im Gestein; ein Verbot ist unmöglich",
+        "ihr Nutzen rettet Leben: Krebstherapie, Diagnostik, Sterilisieren von Medizinprodukten",
+        "sinnvoll sind strenge Regeln: Genehmigungen, Strahlenschutz, sichere Entsorgung"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Randfall",
+       "k": "B",
+       "f": "Beurteile, ob ein Endlager so gebaut werden sollte, dass man die Abfälle später wieder herausholen kann.",
+       "e": [
+        "dafür: Werden Fehler entdeckt wie in der Asse oder gibt es später bessere Verfahren, kann man reagieren",
+        "dagegen: Offene Zugänge sind Schwachstellen, durch die Wasser eindringen kann; ein offenes Lager muss lange bewacht werden",
+        "Kompromiss in Deutschland: Rückholung während des Betriebs möglich, Bergung bis $500$ Jahre nach dem Verschluss",
+        "Urteil mit Abwägung zwischen Sicherheit und Handlungsmöglichkeiten künftiger Generationen; beide Positionen sind begründbar"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

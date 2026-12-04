@@ -1,0 +1,2359 @@
+{
+ "fach": "mathe",
+ "stufe": "8",
+ "titel": "Terme und Gleichungen",
+ "quelle": "Lerntheke 8/terme-und-gleichungen (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Rationale Zahlen und Vorzeichenregeln",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Term $7-3x$, was der Satz „Das Minus gehört zum Summanden dahinter“ bedeutet.",
+       "e": [
+        "$7-3x$ ist die Summe $7+(-3x)$, die Summanden sind $7$ und $-3x$",
+        "beim Vertauschen wandert das Minus mit: $7-3x=-3x+7$",
+        "beim Ausmultiplizieren rechnet man mit $-3x$: $2\\cdot(7-3x)=14-6x$",
+        "beim Einsetzen, z. B. $x=4$: $7+(-12)=-5$"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du beim Vereinfachen von $(-2x)\\cdot(-3)\\cdot(-x)$ das Vorzeichen bestimmst.",
+       "e": [
+        "Ergebnis: $-6x^2$",
+        "Zahlen und Variablen getrennt multiplizieren: $2\\cdot 3=6$ und $x\\cdot x=x^2$",
+        "Minuszeichen zählen: drei negative Faktoren",
+        "ungerade Anzahl ergibt Minus, gerade Anzahl ergibt Plus"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Rechnung, dass die Lösung der Gleichung $x+9=4$ negativ sein muss.",
+       "e": [
+        "Lösung: $x=-5$",
+        "addiert man 9 zu 0 oder einer positiven Zahl, ist das Ergebnis mindestens 9",
+        "das Ergebnis 4 ist kleiner als 9, also muss $x$ negativ sein",
+        "rückwärts: $4-9=-5$; Probe: $-5+9=4$"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Auf der Zahlengeraden liegt die Zahl $a$ links von 0. Gib an, ob $-a$, $a^2$ und $a^3$ links oder rechts von 0 liegen.",
+       "e": [
+        "$-a$ liegt rechts: die Gegenzahl einer negativen Zahl ist positiv",
+        "$a^2$ liegt rechts: zwei negative Faktoren ergeben Plus",
+        "$a^3$ liegt links: drei negative Faktoren ergeben Minus",
+        "Beispiel $a=-2$: $-a=2$, $a^2=4$, $a^3=-8$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Paula vereinfacht $-3x-5x$ zu $8x$ und sagt: „Minus und Minus ergibt Plus.“ Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $-3x-5x=-8x$",
+        "„Minus mal Minus ergibt Plus“ gilt nur beim Multiplizieren und Dividieren",
+        "hier werden die Summanden $-3x$ und $-5x$ addiert: $(-3)+(-5)=-8$",
+        "Kontrolle mit $x=1$: $-3-5=-8$, nicht 8"
+       ],
+       "fv": "Die Vorzeichenregel der Multiplikation wird auf das Addieren und Subtrahieren übertragen."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ben sagt: „$x=-2$ kann keine Lösung von $x^2-3x=10$ sein, weil eine negative Zahl die linke Seite kleiner macht.“ Beurteile Bens Aussage.",
+       "e": [
+        "Falsch, $x=-2$ ist eine Lösung",
+        "$(-2)^2=4$ und $-3\\cdot(-2)=+6$, zusammen $4+6=10$",
+        "für negative $x$ sind beide Summanden positiv, die linke Seite wird nicht kleiner",
+        "auch $x=5$ ist eine Lösung: $25-15=10$"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Am Morgen zeigt ein Thermometer $-7$ °C, danach steigt die Temperatur jede Stunde um $1{,}5$ °C. Bestimme mit einer Gleichung, nach wie vielen Stunden es 5 °C sind.",
+       "e": [
+        "nach 8 Stunden",
+        "Gleichung: $-7+1{,}5t=5$ ($t$: Zeit in Stunden)",
+        "$1{,}5t=12$, also $t=12:1{,}5=8$",
+        "Probe: $-7+1{,}5\\cdot 8=-7+12=5$"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib zwei Zahlen an, deren Produkt $-12$ und deren Summe 1 ist.",
+       "e": [
+        "$4$ und $-3$",
+        "das Produkt ist negativ, also ist genau eine der beiden Zahlen negativ",
+        "Paare mit Produkt $-12$ durchgehen: nur bei $4$ und $-3$ ist die Summe 1",
+        "passt zum Ausmultiplizieren: $(x+4)\\cdot(x-3)=x^2+x-12$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, für welche Zahlen $x$ das Produkt $(x-3)\\cdot(x+2)$ negativ ist.",
+       "e": [
+        "für alle Zahlen zwischen $-2$ und $3$",
+        "ein Produkt aus zwei Faktoren ist negativ, wenn genau ein Faktor negativ ist",
+        "$x-3$ ist negativ für $x<3$, $x+2$ ist positiv für $x>-2$",
+        "für $x=3$ und $x=-2$ ist das Produkt 0, außerhalb haben beide Faktoren dasselbe Vorzeichen",
+        "Beispiel $x=0$: $(-3)\\cdot 2=-6$"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Ole sagt: „Setze ich in $x^2+3x$ statt $x$ die Gegenzahl $-x$ ein, erhalte ich genau die Gegenzahl des Termwerts.“ Beurteile Oles Aussage.",
+       "e": [
+        "Falsch",
+        "$(-x)^2+3\\cdot(-x)=x^2-3x$, die Gegenzahl des Termwerts wäre aber $-x^2-3x$",
+        "Gegenbeispiel $x=1$: Termwert $1+3=4$; mit $-1$ eingesetzt $1-3=-2$, nicht $-4$",
+        "das Quadrat behält sein Vorzeichen, nur der Summand $3x$ wechselt es"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Max löst $-x-3=-5$ und sagt: „Auf beiden Seiten steht vorne ein Minus, das lasse ich einfach weg.“ Beurteile Max’ Vorgehen.",
+       "e": [
+        "Falsch: aus $x-3=5$ folgt $x=8$, Probe: $-8-3=-11\\neq -5$",
+        "richtig ist $x=2$, Probe: $-2-3=-5$",
+        "erlaubt ist, beide Seiten mit $-1$ zu multiplizieren; dann wechselt jeder Summand sein Vorzeichen: $x+3=5$",
+        "„Minus weglassen“ klappt nur, wenn auf jeder Seite nur ein Summand steht, z. B. $-x=-7$"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Untersuche, welche Zahlen die Gleichung $(x-1)^2=9$ erfüllen.",
+       "e": [
+        "$x=4$ und $x=-2$",
+        "quadriert ergeben $3$ und $-3$ den Wert 9",
+        "also $x-1=3$ oder $x-1=-3$",
+        "Probe: $(4-1)^2=9$ und $(-2-1)^2=(-3)^2=9$"
+       ],
+       "fv": "Nur an positive Zahlen gedacht: Die Lösung $-2$ wird übersehen."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Rechenreihenfolge",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum $20-8-5$ den Wert 7 hat und nicht 17.",
+       "e": [
+        "gleichrangige Rechnungen von links nach rechts: $20-8=12$, dann $12-5=7$",
+        "17 entsteht, wenn man zuerst $8-5$ rechnet, das ist der Term $20-(8-5)$",
+        "für ihn gilt: Minus vor der Klammer, also $20-8+5=17$"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $2\\cdot(10-(3+4))$ berechnest.",
+       "e": [
+        "Ergebnis: 6",
+        "Klammern von innen nach außen: zuerst $3+4=7$",
+        "dann die äußere Klammer: $10-7=3$",
+        "zuletzt $2\\cdot 3=6$"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Formuliere eine Rechenanweisung, die zum Term $2\\cdot(x+3)^2$ passt.",
+       "e": [
+        "„Addiere zu einer Zahl 3, quadriere das Ergebnis und verdopple es.“",
+        "Reihenfolge wie beim Berechnen: Klammer, Potenz, Punkt",
+        "nicht passend: „Verdopple eine Zahl, addiere 3 und quadriere“, das wäre $(2x+3)^2$"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K2",
+       "f": "Gib an, ob der Term $4\\cdot(x-1)+7$ eine Summe oder ein Produkt ist.",
+       "e": [
+        "eine Summe",
+        "die letzte Rechnung beim Berechnen ist die Addition von 7",
+        "das Produkt $4\\cdot(x-1)$ ist nur einer der beiden Summanden",
+        "ein Produkt wäre z. B. $4\\cdot(x+6)$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jana löst $2+3x=17$ und rechnet zuerst $2+3=5$, also $5x=17$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $x=5$",
+        "Punkt vor Strich: $3x$ ist das Produkt $3\\cdot x$, die 2 wird erst danach addiert",
+        "$2+3x$ ist nicht dasselbe wie $(2+3)\\cdot x$",
+        "richtig: $3x=15$, also $x=5$; Probe: $2+15=17$"
+       ],
+       "fv": "Zahlen werden zusammengefasst, obwohl eine davon zu einem Produkt mit $x$ gehört."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib an, wo du im Term $x+3\\cdot x+1$ Klammern setzen musst, damit er gleichwertig zu $x^2+4x+3$ ist.",
+       "e": [
+        "$(x+3)\\cdot(x+1)$",
+        "ausmultipliziert: $x^2+x+3x+3=x^2+4x+3$",
+        "ohne Klammern gilt Punkt vor Strich: $x+3x+1=4x+1$"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Für 5 Kinder kostet der Eintritt im Freibad je 4 €, dazu kauft jedes Kind Pommes für 3 €. Tim rechnet $4+3\\cdot 5$. Beurteile Tims Rechnung.",
+       "e": [
+        "Falsch, Tim erhält nur 19 €",
+        "Punkt vor Strich: $4+3\\cdot 5=4+15$ bedeutet einmal Eintritt und fünfmal Pommes",
+        "richtig: $(4+3)\\cdot 5=35$ oder $4\\cdot 5+3\\cdot 5=35$, also 35 €",
+        "die Klammer ist nötig, weil zuerst der Preis pro Kind gebildet wird"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Der Flächeninhalt eines Beets wird mit dem Term $8\\cdot 5-3\\cdot 2$ (in m²) berechnet. Beschreibe, wie das Beet aussehen kann.",
+       "e": [
+        "ein Rechteck mit 8 m mal 5 m, aus dem ein Rechteck mit 3 m mal 2 m fehlt, z. B. an einer Ecke (L-Form)",
+        "Punkt vor Strich passt zur Figur: erst beide Rechtecksflächen, dann abziehen",
+        "Flächeninhalt: $40-6=34$, also 34 m²"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Mia sagt: „Klammern um ein Produkt kann man immer weglassen, zum Beispiel ist $5+(2\\cdot x)$ dasselbe wie $5+2x$.“ Beurteile Mias Aussage.",
+       "e": [
+        "Stimmt nur, wenn das Produkt Summand einer Summe oder Differenz ist, dort gilt ohnehin Punkt vor Strich",
+        "Gegenbeispiel Potenz: $(2x)^2=4x^2$, aber in $2x^2$ wird nur $x$ quadriert",
+        "Gegenbeispiel Division: $12:(2\\cdot 3)=2$, aber $12:2\\cdot 3=18$",
+        "nötig ist die Klammer, wenn eine Potenz auf das ganze Produkt wirkt oder davor geteilt wird"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Paul sagt: „Setzt man in $a+b\\cdot c$ eine Klammer um $a+b$, wird der Wert immer größer.“ Beurteile Pauls Aussage.",
+       "e": [
+        "Stimmt nicht immer",
+        "Beispiel $a=2$, $b=3$, $c=4$: $(2+3)\\cdot 4=20$ ist größer als $2+3\\cdot 4=14$",
+        "Gegenbeispiel $c=0{,}5$: $(2+3)\\cdot 0{,}5=2{,}5$ ist kleiner als $2+3\\cdot 0{,}5=3{,}5$",
+        "allgemein: $(a+b)\\cdot c=a\\cdot c+b\\cdot c$, man vergleicht also $a\\cdot c$ mit $a$; für $c=1$ oder $a=0$ sind beide Werte gleich"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Ein einfacher Taschenrechner zeigt nach der Eingabe 2 + 3 × 4 = das Ergebnis 20. Beurteile, ob man mit diesem Taschenrechner Terme richtig berechnen kann.",
+       "e": [
+        "Er rechnet jede Eingabe sofort aus, also von links nach rechts: $(2+3)\\cdot 4=20$",
+        "richtig wäre Punkt vor Strich: $2+3\\cdot 4=14$",
+        "man kann ihn nur nutzen, wenn man die Reihenfolge selbst vorgibt, z. B. erst $3\\cdot 4$, dann $+\\,2$ eingeben",
+        "Schultaschenrechner beachten die Rechenreihenfolge"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Die Regel Punkt vor Strich ist überflüssig, man könnte ja immer Klammern setzen.“",
+       "e": [
+        "Im Prinzip richtig: mit genügend Klammern ist jeder Term eindeutig",
+        "Punkt vor Strich ist eine Vereinbarung, kein Rechengesetz",
+        "die Regel spart viele Klammern, z. B. $3x+2y$ statt $(3\\cdot x)+(2\\cdot y)$",
+        "ohne sie wären längere Terme wie $x^2+4x+3$ schwer lesbar"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Brüche und Dezimalzahlen ohne Taschenrechner",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum $\\frac{x}{4}$ und $\\frac{1}{4}x$ dasselbe bedeuten.",
+       "e": [
+        "$\\frac{x}{4}$ heißt $x:4$",
+        "$\\frac{1}{4}x$ heißt ein Viertel von $x$, also ebenfalls $x:4$",
+        "Beispiel $x=12$: $\\frac{12}{4}=3$ und $\\frac{1}{4}\\cdot 12=3$",
+        "ebenso ist $\\frac{3x}{4}=\\frac{3}{4}x$"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Wert des Terms $\\frac{3}{4}x$ für $x=\\frac{2}{3}$ berechnest.",
+       "e": [
+        "Ergebnis: $\\frac{1}{2}$",
+        "Bruch mal Bruch: Zähler mal Zähler, Nenner mal Nenner",
+        "vor dem Ausrechnen kürzen: $\\frac{3\\cdot 2}{4\\cdot 3}=\\frac{2}{4}=\\frac{1}{2}$",
+        "ohne Kürzen: $\\frac{6}{12}=\\frac{1}{2}$"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Verfahren vergleichen",
+       "k": "K1",
+       "f": "Vergleiche die Umformungen „$:0{,}5$“ und „$\\cdot 2$“ beim Lösen der Gleichung $0{,}5x=7$.",
+       "e": [
+        "Beide führen zu $x=14$",
+        "durch $0{,}5=\\frac{1}{2}$ teilen heißt mit dem Kehrwert 2 multiplizieren",
+        "„$\\cdot 2$“ ist ohne Taschenrechner einfacher",
+        "Probe: $0{,}5\\cdot 14=7$"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Begründen",
+       "k": "K3",
+       "f": "Entscheide mit einem Überschlag, ob die Lösung der Gleichung $0{,}48x=2{,}4$ ungefähr $0{,}5$, 5 oder 50 ist.",
+       "e": [
+        "ungefähr 5 (genau: $x=5$)",
+        "$0{,}48$ ist fast $0{,}5$, die Hälfte von $x$ ist also etwa $2{,}4$",
+        "$x$ ist damit etwa doppelt so groß wie $2{,}4$",
+        "Kontrolle: $0{,}48\\cdot 5=2{,}4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Lukas kürzt im Term $\\frac{5+2x}{5}$ die beiden Fünfen und erhält $2x$. Nimm Stellung.",
+       "e": [
+        "Falsch, kürzen darf man nur gemeinsame Faktoren, nicht Summanden",
+        "richtig: $\\frac{5+2x}{5}=\\frac{5}{5}+\\frac{2x}{5}=1+0{,}4x$",
+        "Kontrolle mit $x=5$: $\\frac{5+10}{5}=3$, aber $2\\cdot 5=10$"
+       ],
+       "fv": "Aus Summen wird gekürzt."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Bei der Gleichung $0{,}6x+1{,}8=3$ multipliziert Mats zuerst beide Seiten mit 10, Ida rechnet direkt mit den Dezimalzahlen. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide erhalten $x=2$",
+        "Ida: $0{,}6x=1{,}2$, also $x=1{,}2:0{,}6=2$",
+        "Mats: $6x+18=30$, also $6x=12$ und $x=2$",
+        "bei Mats verschwinden die Dezimalzahlen; jeder Summand auf beiden Seiten muss mit 10 multipliziert werden"
+       ],
+       "fv": "Nur die Dezimalzahlen werden mit 10 multipliziert, die ganze Zahl auf der anderen Seite bleibt stehen."
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tom sagt: „$\\frac{1}{2}x+\\frac{1}{3}x=\\frac{2}{5}x$.“ Beurteile Toms Aussage.",
+       "e": [
+        "Falsch, richtig ist $\\frac{5}{6}x$",
+        "erst gleichnamig machen: $\\frac{3}{6}x+\\frac{2}{6}x=\\frac{5}{6}x$",
+        "Kontrolle mit $x=6$: $3+2=5$, aber $\\frac{2}{5}\\cdot 6=2{,}4$",
+        "$\\frac{2}{5}$ ist sogar kleiner als $\\frac{1}{2}$, die Summe muss aber größer sein"
+       ],
+       "fv": "Zähler plus Zähler und Nenner plus Nenner."
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Lea gibt ein Drittel ihres Taschengelds für Kino und ein Viertel für Süßigkeiten aus. Danach hat sie noch 10 €. Bestimme ihr Taschengeld mit einer Gleichung.",
+       "e": [
+        "24 €",
+        "Gleichung: $x-\\frac{1}{3}x-\\frac{1}{4}x=10$ ($x$: Taschengeld in €)",
+        "übrig ist $1-\\frac{4}{12}-\\frac{3}{12}=\\frac{5}{12}$, also $\\frac{5}{12}x=10$ und $x=10\\cdot\\frac{12}{5}=24$",
+        "Probe: Kino 8 €, Süßigkeiten 6 €, $24-8-6=10$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Eine Gleichung mit Dezimalzahlen kann man durch Multiplizieren mit 10, 100, … in eine Gleichung mit ganzen Zahlen verwandeln, bei Brüchen geht das nicht.“",
+       "e": [
+        "Der erste Teil stimmt: je nach Anzahl der Nachkommastellen mit 10, 100, … multiplizieren, z. B. $0{,}25x=1{,}5$ mal 100: $25x=150$",
+        "der zweite Teil ist falsch: bei Brüchen multipliziert man mit dem Hauptnenner",
+        "Beispiel: $\\frac{x}{3}+\\frac{x}{4}=7$ mal 12 ergibt $4x+3x=84$, also $x=12$",
+        "Dezimalzahlen sind Brüche mit dem Nenner 10, 100, …; diese Zehnerpotenz ist ein gemeinsamer Nenner"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, ob die Gleichung $\\frac{x}{2}=\\frac{x}{3}$ eine Lösung hat.",
+       "e": [
+        "genau eine Lösung: $x=0$",
+        "für $x\\neq 0$ ist die Hälfte einer Zahl nicht gleich ihrem Drittel",
+        "mit 6 multiplizieren: $3x=2x$, also $x=0$",
+        "Probe: $\\frac{0}{2}=0=\\frac{0}{3}$"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Drei Geschwister kaufen ein Geschenk für 50 €. Ole rechnet $50:3=16{,}67$ und sagt: „Jeder zahlt 16,67 €.“ Beurteile Oles Rechnung.",
+       "e": [
+        "Fast richtig, aber nicht genau: $3\\cdot 16{,}67=50{,}01$, ein Cent zu viel",
+        "$50:3=16{,}666\\ldots$ ist eine periodische Dezimalzahl, genau ist $\\frac{50}{3}=16\\frac{2}{3}$",
+        "in Cent geht die Teilung nicht auf: z. B. zahlen zwei je 16,67 € und einer 16,66 €"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Emma sagt: „Kommen in einer Gleichung nur ganze Zahlen vor, ist auch die Lösung eine ganze Zahl.“ Beurteile Emmas Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $2x+1=4$ hat die Lösung $x=1{,}5$",
+        "Gegenbeispiel: $3x=1$ hat die Lösung $x=\\frac{1}{3}$, die man nicht als abbrechende Dezimalzahl schreiben kann",
+        "beim Teilen durch die Zahl vor $x$ entsteht oft ein Bruch"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Rechengesetze",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen dem Kommutativgesetz und dem Assoziativgesetz.",
+       "e": [
+        "Kommutativgesetz: Zahlen vertauschen, z. B. $3+8=8+3$ oder $4\\cdot 7=7\\cdot 4$",
+        "Assoziativgesetz: Klammern anders setzen, z. B. $(3+8)+2=3+(8+2)$",
+        "beide gelten nur in reinen Summen oder reinen Produkten",
+        "zusammen erlauben sie, Zahlen in beliebiger Reihenfolge zusammenzufassen, z. B. $3+8+7=(3+7)+8$"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $6\\cdot 99$ mit dem Distributivgesetz im Kopf berechnest.",
+       "e": [
+        "Ergebnis: 594",
+        "$99$ als $100-1$ schreiben",
+        "ausmultiplizieren: $6\\cdot(100-1)=600-6=594$"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib die Rechengesetze an, die in der Rechnung $(-4)\\cdot 7\\cdot(-25)=(-4)\\cdot(-25)\\cdot 7=100\\cdot 7=700$ benutzt werden.",
+       "e": [
+        "erster Schritt: Kommutativgesetz, $7$ und $-25$ werden vertauscht",
+        "zweiter Schritt: Assoziativgesetz, zuerst wird $(-4)\\cdot(-25)$ zusammengefasst",
+        "dabei Vorzeichenregel: $(-4)\\cdot(-25)=+100$",
+        "Ziel: ein Teilprodukt 100 macht den Rest einfach"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit den Rechengesetzen, dass $4\\cdot x\\cdot 5=20x$ ist.",
+       "e": [
+        "Kommutativgesetz: $4\\cdot x\\cdot 5=4\\cdot 5\\cdot x$",
+        "Assoziativgesetz: $(4\\cdot 5)\\cdot x=20\\cdot x=20x$",
+        "erlaubt, weil der Term ein reines Produkt ist",
+        "$x$ steht für eine Zahl, also gelten dieselben Gesetze wie beim Rechnen mit Zahlen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nils rechnet $48:(8:2)=48:8:2=3$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $48:(8:2)=48:4=12$",
+        "das Assoziativgesetz gilt nicht für die Division, die Klammer darf man nicht weglassen",
+        "$48:8:2$ bedeutet $(48:8):2=3$, also etwas anderes"
+       ],
+       "fv": "Das Assoziativgesetz wird auf die Division übertragen."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Jonas sagt: „$3\\cdot(4\\cdot 5)$ ist dasselbe wie $3\\cdot 4\\cdot 3\\cdot 5$, das ist das Distributivgesetz.“ Beurteile Jonas’ Aussage.",
+       "e": [
+        "Falsch: $3\\cdot(4\\cdot 5)=60$, aber $3\\cdot 4\\cdot 3\\cdot 5=180$",
+        "das Distributivgesetz gilt für ein Produkt mit einer Summe oder Differenz: $3\\cdot(4+5)=3\\cdot 4+3\\cdot 5$",
+        "in einem reinen Produkt lässt man die Klammer einfach weg (Assoziativgesetz): $3\\cdot 4\\cdot 5$",
+        "bei Termen entsprechend: $3\\cdot 2x=6x$, nicht $18x$"
+       ],
+       "fv": "Der Faktor vor der Klammer wird auf jeden Faktor in der Klammer verteilt."
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Zahl für $\\square$ an, sodass man $36\\cdot\\square+36\\cdot 13$ geschickt im Kopf berechnen kann.",
+       "e": [
+        "z. B. 87: $36\\cdot 87+36\\cdot 13=36\\cdot 100=3600$",
+        "Distributivgesetz rückwärts (ausklammern): $36\\cdot(\\square+13)$",
+        "die Zahl so wählen, dass $\\square+13$ eine runde Zahl ist, z. B. auch 7 oder 27"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Hausmeister kauft 8 Packungen Kreide zu je 2,25 € und 8 Schwämme zu je 1,75 €. Bestimme den Gesamtpreis geschickt im Kopf.",
+       "e": [
+        "32 €",
+        "ausklammern: $8\\cdot 2{,}25+8\\cdot 1{,}75=8\\cdot(2{,}25+1{,}75)$",
+        "$2{,}25+1{,}75=4$, also $8\\cdot 4=32$",
+        "das geht, weil von beiden Artikeln gleich viele gekauft werden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Für $23\\cdot 11$ schreibt man die Summe $2+3=5$ zwischen die Ziffern 2 und 3 und erhält 253. Begründe diesen Kopfrechentrick mit dem Distributivgesetz.",
+       "e": [
+        "$23\\cdot 11=23\\cdot(10+1)=230+23=253$",
+        "bei $230+23$ addieren sich an der Zehnerstelle die beiden Ziffern 2 und 3",
+        "die Hunderterziffer ist die erste Ziffer, die Einerziffer die zweite",
+        "Grenze: Ist die Summe größer als 9, entsteht ein Übertrag, z. B. $78\\cdot 11=858$"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Das Distributivgesetz gilt auch fürs Teilen: $a:(b+c)=a:b+a:c$.“",
+       "e": [
+        "Falsch: $12:(2+4)=2$, aber $12:2+12:4=6+3=9$",
+        "richtig ist das Verteilen, wenn eine Summe geteilt wird: $(b+c):a=b:a+c:a$",
+        "Beispiel: $(8+4):2=4+2=6$",
+        "deshalb darf man $\\frac{6x+9}{3}$ gliedweise teilen: $2x+3$"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Leon sagt: „Rechengesetze sind nur Tricks fürs Kopfrechnen, bei Termen mit Variablen braucht man sie nicht.“ Beurteile Leons Aussage.",
+       "e": [
+        "Falsch, alle Termumformungen beruhen auf den Rechengesetzen",
+        "Zusammenfassen: $3x+5x=(3+5)\\cdot x=8x$ (Distributivgesetz)",
+        "Ordnen: $2\\cdot x\\cdot 3=6x$ (Kommutativ- und Assoziativgesetz)",
+        "Variablen stehen für Zahlen, deshalb gelten für sie dieselben Gesetze"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, für welche Zahlen $(a-b)-c=a-(b-c)$ gilt.",
+       "e": [
+        "nur für $c=0$, $a$ und $b$ sind beliebig",
+        "links: $a-b-c$; rechts mit Minus vor der Klammer: $a-b+c$",
+        "gleich nur, wenn $-c=+c$ ist, also $c=0$",
+        "Beispiel $a=10$, $b=4$, $c=1$: $(10-4)-1=5$, aber $10-(4-1)=7$; das Assoziativgesetz gilt für die Subtraktion nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Gleichungen durch Rückwärtsrechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $5x-8=27$ durch Rückwärtsrechnen löst.",
+       "e": [
+        "Lösung: $x=7$",
+        "Rechenkette: $x$ wird mit 5 multipliziert, dann wird 8 subtrahiert, Ergebnis 27",
+        "rückwärts mit den Umkehrrechnungen: $27+8=35$, dann $35:5=7$",
+        "Kontrolle: $5\\cdot 7-8=27$"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Stelle die Gleichung $2\\cdot(x+3)=16$ als Rechenkette dar.",
+       "e": [
+        "$x\\xrightarrow{+3}x+3\\xrightarrow{\\cdot 2}16$",
+        "die Klammer legt die Reihenfolge fest: erst $+3$, dann $\\cdot 2$",
+        "rückwärts: $16:2=8$, $8-3=5$, also $x=5$",
+        "Kontrolle: $2\\cdot(5+3)=16$"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man beim Rückwärtsrechnen die Schritte in umgekehrter Reihenfolge ausführt.",
+       "e": [
+        "Der letzte Rechenschritt muss zuerst rückgängig gemacht werden, wie beim Ausziehen: erst die Schuhe, dann die Socken",
+        "Beispiel $4x+7=31$: zuletzt wurde 7 addiert, also zuerst $31-7=24$, dann $24:4=6$",
+        "falsche Reihenfolge: $31:4=7{,}75$ und $7{,}75-7=0{,}75$; Kontrolle: $4\\cdot 0{,}75+7=10\\neq 31$"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Gleichung an, die man in zwei Schritten rückwärts lösen kann und deren Lösung $-3$ ist.",
+       "e": [
+        "z. B. $2x+10=4$",
+        "Rechenkette mit $-3$ vorwärts: $-3\\cdot 2=-6$, $-6+10=4$",
+        "Kontrolle rückwärts: $4-10=-6$, $-6:2=-3$",
+        "auch richtig z. B. $x:3+5=4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Bei der Gleichung $x:4-3=2$ rechnet Ida rückwärts $2+3=5$ und $5:4=1{,}25$. Nimm Stellung.",
+       "e": [
+        "Falsch, die Lösung ist $x=20$",
+        "die Umkehrung von „geteilt durch 4“ ist „mal 4“: $5\\cdot 4=20$",
+        "Ida hat die Reihenfolge richtig umgekehrt, die Rechenart aber nicht",
+        "Kontrolle: $20:4-3=2$; mit $1{,}25$ ergibt die linke Seite eine negative Zahl"
+       ],
+       "fv": "Nur die Reihenfolge wird umgekehrt, nicht die Rechenart."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Löse die Gleichung $x\\cdot(x+1)=56$ durch Probieren.",
+       "e": [
+        "$x=7$, denn $7\\cdot 8=56$",
+        "Rückwärtsrechnen geht nicht, weil $x$ zweimal vorkommt",
+        "gesucht sind zwei aufeinanderfolgende Zahlen mit dem Produkt 56",
+        "auch $x=-8$ ist eine Lösung: $(-8)\\cdot(-7)=56$"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Malte verschenkt die Hälfte seiner Murmeln und verliert danach 4. Ihm bleiben 6 Murmeln. Bestimme durch Rückwärtsrechnen, wie viele er am Anfang hatte.",
+       "e": [
+        "20 Murmeln",
+        "Rechenkette: $:2$, dann $-4$, Ergebnis 6",
+        "rückwärts: $6+4=10$, dann $10\\cdot 2=20$",
+        "Kontrolle: $20:2=10$, $10-4=6$"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Rechteck hat den Umfang 30 cm, eine Seite ist 6 cm lang. Bestimme die andere Seite durch Rückwärtsrechnen.",
+       "e": [
+        "9 cm",
+        "Umfang: $(a+6)\\cdot 2=30$",
+        "rückwärts: $30:2=15$, dann $15-6=9$",
+        "Kontrolle: $2\\cdot 9+2\\cdot 6=30$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, welche Lösungen die Gleichungen $x:5=0$ und $5:x=0$ haben.",
+       "e": [
+        "$x:5=0$ hat die Lösung $x=0$, rückwärts: $0\\cdot 5=0$",
+        "$5:x=0$ hat keine Lösung",
+        "ein Quotient ist nur dann 0, wenn die geteilte Zahl 0 ist, hier ist sie aber 5",
+        "rückwärts müsste man $5:0$ rechnen, durch 0 kann man nicht teilen"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Finn sagt: „Durch Probieren findet man immer alle Lösungen einer Gleichung.“ Beurteile Finns Aussage.",
+       "e": [
+        "Falsch",
+        "Lösungen müssen keine ganzen Zahlen sein, z. B. hat $3x=2$ die Lösung $\\frac{2}{3}$, die errät man kaum",
+        "man weiß beim Probieren nicht, ob man alle Lösungen gefunden hat, z. B. hat $x\\cdot x=16$ die Lösungen 4 und $-4$",
+        "Probieren eignet sich zum Schätzen und Kontrollieren, sicher ist ein Lösungsverfahren wie Rückwärtsrechnen"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Rätsel: „Denk dir eine Zahl, addiere 5, verdopple, subtrahiere 4, halbiere und subtrahiere die gedachte Zahl.“ Am Ende kommt 3 heraus. Untersuche, ob man daraus die gedachte Zahl bestimmen kann.",
+       "e": [
+        "Nein, für jede gedachte Zahl kommt 3 heraus",
+        "Term: $((x+5)\\cdot 2-4):2-x=(2x+6):2-x=x+3-x=3$",
+        "die gedachte Zahl wird am Ende wieder abgezogen, $x$ kommt also zweimal vor und Rückwärtsrechnen geht nicht",
+        "jede Zahl ist Lösung der Gleichung $((x+5)\\cdot 2-4):2-x=3$"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Beim Rückwärtsrechnen macht man „$+3$“ mit „$-3$“ rückgängig. Untersuche, ob es Rechenschritte gibt, die man mit sich selbst rückgängig macht.",
+       "e": [
+        "Ja, z. B. „mal $(-1)$“: $(-1)\\cdot(-1)\\cdot x=x$",
+        "„von 10 subtrahieren“: $10-(10-x)=x$",
+        "„Kehrwert bilden“ (nicht bei 0): der Kehrwert von $\\frac{1}{x}$ ist wieder $x$",
+        "bei „plus eine Zahl“ oder „mal eine Zahl“ geht es sonst nur in den Sonderfällen $+0$ und $\\cdot 1$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Terme",
+   "titel": "Terme aufstellen und vereinfachen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Stelle einen Term zur Rechenanweisung auf: „Subtrahiere von einer Zahl 5, multipliziere das Ergebnis mit 4 und addiere dann die Zahl selbst.“",
+       "e": [
+        "$4\\cdot(x-5)+x$ ($x$: die gedachte Zahl)",
+        "die Klammer ist nötig, weil zuerst subtrahiert und dann multipliziert wird",
+        "vereinfacht: $4x-20+x=5x-20$",
+        "Kontrolle mit $x=10$: $4\\cdot 5+10=30$ und $5\\cdot 10-20=30$"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass $x+x+x$ und $3x$ gleichwertig sind, $x\\cdot x\\cdot x$ und $3x$ aber nicht.",
+       "e": [
+        "$x+x+x$: dreimal dieselbe Zahl addiert, das ist $3\\cdot x$",
+        "$x\\cdot x\\cdot x$: dreimal dieselbe Zahl multipliziert, das ist $x^3$",
+        "Gegenbeispiel $x=2$: $2\\cdot 2\\cdot 2=8$, aber $3\\cdot 2=6$"
+       ],
+       "fv": "Gleiche Faktoren werden wie gleiche Summanden zusammengefasst."
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Term $6a-4+2a-7-a$ vereinfachst.",
+       "e": [
+        "Ergebnis: $7a-11$",
+        "das Vorzeichen gehört zum Summanden dahinter; sortieren: $6a+2a-a-4-7$",
+        "Summanden mit $a$ zusammenfassen: $6a+2a-a=7a$",
+        "Zahlen zusammenfassen: $-4-7=-11$"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Die Anzahl der Plättchen in Figur $n$ eines Musters ist $2n+1$. Beschreibe, wie das Muster von Figur zu Figur wächst.",
+       "e": [
+        "Von Figur zu Figur kommen 2 Plättchen dazu (Faktor 2 vor $n$)",
+        "Figur 1 hat 3, Figur 2 hat 5, Figur 3 hat 7 Plättchen",
+        "die 1 steht für ein Plättchen, das in jeder Figur gleich bleibt",
+        "passendes Muster: ein L aus einem Eckplättchen und zwei Armen mit je $n$ Plättchen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Hannah vereinfacht $8x-3x+2x$ zu $3x$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $7x$",
+        "Hannah hat zuerst $3x+2x=5x$ gerechnet und dann $8x-5x$",
+        "das Minus gehört nur zu $3x$: $8x-3x+2x=5x+2x=7x$",
+        "Kontrolle mit $x=1$: $8-3+2=7$, nicht 3"
+       ],
+       "fv": "Ein Minus wird auch auf die folgenden Summanden angewendet."
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Quader ist $x$ cm lang, $2x$ cm breit und 3 cm hoch. Stelle einen vereinfachten Term für die Summe aller Kantenlängen auf.",
+       "e": [
+        "$12x+12$ (in cm)",
+        "ein Quader hat 12 Kanten, jede der drei Längen kommt viermal vor",
+        "$4\\cdot x+4\\cdot 2x+4\\cdot 3=4x+8x+12=12x+12$",
+        "Kontrolle mit $x=1$: $4\\cdot(1+2+3)=24$ und $12+12=24$ ✓"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Figur $n$ eines Musters ist ein Kreuz aus Quadraten: ein Quadrat in der Mitte und vier Arme aus je $n$ Quadraten. Stelle einen Term für die Anzahl der Quadrate auf.",
+       "e": [
+        "$4n+1$",
+        "vier Arme mit je $n$ Quadraten: $4n$",
+        "dazu das Quadrat in der Mitte: $+1$",
+        "Kontrolle: Figur 1 hat 5 Quadrate, Figur 2 hat 9"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Paul sagt: „$x^2+x^2=x^4$.“ Beurteile Pauls Aussage.",
+       "e": [
+        "Falsch, richtig ist $x^2+x^2=2x^2$",
+        "gleiche Summanden werden gezählt, nicht multipliziert",
+        "Kontrolle mit $x=2$: $4+4=8$, aber $2^4=16$",
+        "$x^4$ wäre $x^2\\cdot x^2$"
+       ],
+       "fv": "Beim Addieren gleicher Potenzen werden die Hochzahlen addiert."
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "In einer Zahlenmauer ist jeder Stein die Summe der beiden Steine darunter. Unten stehen $x$, 5 und $2x$. Untersuche, wie sich der oberste Stein ändert, wenn man die 5 durch 6 ersetzt.",
+       "e": [
+        "Der oberste Stein wird um 2 größer, egal welche Zahl $x$ ist",
+        "mit 5: mittlere Reihe $x+5$ und $5+2x$, oben $3x+10$",
+        "mit 6: mittlere Reihe $x+6$ und $6+2x$, oben $3x+12$",
+        "Grund: Der mittlere Stein geht in beide Steine darüber ein und zählt oben doppelt"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „In einem Term mit Plus und Minus darf man die Summanden beliebig vertauschen.“",
+       "e": [
+        "Richtig, wenn jeder Summand sein Vorzeichen mitnimmt",
+        "$10-x$ ist $10+(-x)$, also gleich $-x+10$",
+        "falsch ist $10-x=x-10$: für $x=0$ ergibt sich 10 bzw. $-10$",
+        "das Vertauschen ist also nur erlaubt, wenn man das Minus als Vorzeichen des Summanden dahinter liest"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Mila sagt: „Haben zwei Terme für zwei verschiedene Zahlen jeweils denselben Wert, dann sind sie gleichwertig.“ Beurteile Milas Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $x^2$ und $3x-2$ haben für $x=1$ beide den Wert 1 und für $x=2$ beide den Wert 4",
+        "für $x=3$ aber: $9$ und $7$",
+        "Einsetzen kann Gleichwertigkeit nur widerlegen, zeigen kann man sie mit Termumformungen"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Randfall",
+       "k": "K4",
+       "f": "Von einer 10 m langen Schnur werden $x$ Stücke von je 2 m abgeschnitten. Die Restlänge in m ist $10-2x$. Untersuche, für welche Werte von $x$ der Term sinnvoll ist.",
+       "e": [
+        "Nur für $x=0$, 1, 2, 3, 4 oder 5",
+        "$x$ ist eine Anzahl, also eine natürliche Zahl",
+        "bei $x=5$ ist die Restlänge 0, bei $x=6$ ergäbe sich $-2$ – das ist keine Länge",
+        "berechnen kann man den Term für jede Zahl, die Sachsituation schränkt ihn ein"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Terme",
+   "titel": "Termwerte berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Mit der Rechnung $3\\cdot(-1)^2-4\\cdot(-1)=7$ wurde der Wert eines Terms berechnet. Gib den Term und die eingesetzte Zahl an.",
+       "e": [
+        "Term $3x^2-4x$, eingesetzt wurde $x=-1$",
+        "überall, wo im Term $x$ steht, steht in der Rechnung $(-1)$",
+        "Kontrolle: $3\\cdot 1+4=7$ ✓"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man beim Berechnen von $\\frac{x+6}{2}$ für $x=4$ zuerst addieren muss.",
+       "e": [
+        "Der Bruchstrich wirkt wie eine Klammer: $\\frac{x+6}{2}=(x+6):2$",
+        "richtig: $(4+6):2=5$",
+        "falsch wäre $4+6:2=7$"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Eine Pizza mit $a$ Extrabelägen kostet $8+1{,}5a$ Euro. Erkläre, was der Wert dieses Terms für $a=4$ bedeutet.",
+       "e": [
+        "$8+1{,}5\\cdot 4=8+6=14$",
+        "eine Pizza mit 4 Extrabelägen kostet 14 €",
+        "8 € ist der Grundpreis, jeder Extrabelag kostet 1,50 €"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Rechnung, dass der Term $x^2+1$ für jede Zahl einen positiven Wert hat.",
+       "e": [
+        "Ein Quadrat ist nie negativ: $x^2\\ge 0$, auch für negative $x$",
+        "plus 1 ergibt also mindestens 1",
+        "der kleinste Wert ist 1, für $x=0$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jannik berechnet den Term $-x^2+5$ für $x=3$ und erhält 14. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $-4$",
+        "$-x^2$ bedeutet $-(x^2)$: erst quadrieren, dann das Minus",
+        "$-3^2+5=-9+5=-4$",
+        "Jannik hat $(-3)^2+5=9+5=14$ gerechnet"
+       ],
+       "fv": "$-x^2$ wird als $(-x)^2$ gelesen."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Zahl an, für die der Term $x^2-6x$ einen negativen Wert hat.",
+       "e": [
+        "Zum Beispiel $x=1$: $1-6=-5$",
+        "jede Zahl zwischen 0 und 6 passt, z. B. $x=3$: $9-18=-9$",
+        "für $x=0$ und $x=6$ ist der Wert 0, für negative $x$ und für $x>6$ positiv"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Greta sagt: „Setzt man in einen Term eine größere Zahl ein, wird der Wert immer größer.“ Beurteile Gretas Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel $10-x$: für $x=1$ ist der Wert 9, für $x=2$ nur 8",
+        "auch bei $x^2$ nicht immer: für $-3$ ist der Wert 9, für $-2$ nur 4",
+        "bei Termen wie $3x+1$ stimmt es"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Der Umfang einer Figur ist $4x+2$ (in cm). Ella setzt $x=-1$ ein und erhält $-2$. Erkläre, was dieses Ergebnis bedeutet.",
+       "e": [
+        "Einen Umfang von $-2$ cm gibt es nicht",
+        "rechnerisch ist $4\\cdot(-1)+2=-2$ richtig",
+        "$x$ steht hier für eine Länge, sinnvoll sind nur Zahlen $x>0$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Henri sagt: „Der Term $x^2-x$ hat für jede Zahl einen Wert, der größer oder gleich null ist.“ Beurteile Henris Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel $x=0{,}5$: $0{,}25-0{,}5=-0{,}25$",
+        "für ganze Zahlen stimmt es, dort ist $x^2$ nie kleiner als $x$",
+        "zwischen 0 und 1 ist $x^2$ kleiner als $x$, deshalb wird der Wert negativ"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, ob es eine Zahl gibt, für die die Terme $2x+5$ und $2x-1$ denselben Wert haben.",
+       "e": [
+        "Nein, es gibt keine solche Zahl",
+        "für jede Zahl ist $2x+5$ um 6 größer als $2x-1$",
+        "beide Terme enthalten $2x$, nur die Zahl am Ende ist verschieden",
+        "Beispiel: $x=0$ ergibt 5 und $-1$, $x=10$ ergibt 25 und 19"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Getränkehändler berechnet den Preis für $k$ Kisten mit $12k+5$ Euro (5 € Liefergebühr). Ab 10 Kisten liefert er kostenlos. Beurteile den Term für eine Bestellung von 12 Kisten.",
+       "e": [
+        "Der Term liefert $12\\cdot 12+5=149$, also 149 €, richtig sind aber 144 €",
+        "ab 10 Kisten gilt der Term $12k$",
+        "der Term $12k+5$ beschreibt die Situation nur für 1 bis 9 Kisten",
+        "ein Term gilt oft nur in einem Bereich der Sachsituation"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, für welche Zahlen $x$ der Term $\\frac{12}{x-3}$ einen Wert größer als 12 hat.",
+       "e": [
+        "Für alle Zahlen zwischen 3 und 4",
+        "für $x=3$ hat der Term keinen Wert, weil man durch 0 nicht teilen kann",
+        "Beispiele: $x=3{,}5$ ergibt 24, $x=4$ genau 12, $x=5$ nur 6",
+        "für $x<3$ ist der Nenner negativ, also auch der Wert"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Terme",
+   "titel": "Distributivgesetz: ausmultiplizieren und ausklammern",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erkläre das Distributivgesetz $a\\cdot(b+c)=a\\cdot b+a\\cdot c$ an einem Rechteck.",
+       "e": [
+        "Rechteck mit der Breite $a$ und der Länge $b+c$",
+        "Flächeninhalt als Ganzes: $a\\cdot(b+c)$",
+        "zerlegt in zwei Teilrechtecke: $a\\cdot b$ und $a\\cdot c$",
+        "beide Terme beschreiben dieselbe Fläche, also sind sie gleich"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $(x-3)\\cdot(x+5)$ mit dem Malkreuz ausmultiplizierst.",
+       "e": [
+        "Ergebnis: $x^2+2x-15$",
+        "jeden Summanden der ersten Klammer mit jedem Summanden der zweiten multiplizieren, das Minus gehört zur 3",
+        "Teilprodukte: $x\\cdot x=x^2$, $x\\cdot 5=5x$, $(-3)\\cdot x=-3x$, $(-3)\\cdot 5=-15$",
+        "zusammenfassen: $5x-3x=2x$"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bestimme den Faktor, der in $\\square\\cdot(2x-3)=8x^2-12x$ vor der Klammer fehlt.",
+       "e": [
+        "Der Faktor ist $4x$",
+        "$4x\\cdot 2x=8x^2$ und $4x\\cdot(-3)=-12x$",
+        "Kontrolle: Ausmultiplizieren ergibt wieder $8x^2-12x$"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum $-(x-5)$ dasselbe ist wie $-x+5$.",
+       "e": [
+        "Das Minus vor der Klammer bedeutet $(-1)\\cdot(x-5)$",
+        "Distributivgesetz: $(-1)\\cdot x+(-1)\\cdot(-5)=-x+5$",
+        "jedes Vorzeichen in der Klammer dreht sich um"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Pia klammert bei $4x^2+4x$ den Faktor $4x$ aus und schreibt $4x\\cdot x$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $4x\\cdot(x+1)$",
+        "beim zweiten Summanden bleibt $4x:4x=1$ übrig, nicht nichts",
+        "Probe durch Ausmultiplizieren: $4x\\cdot x=4x^2$ – der Summand $4x$ fehlt"
+       ],
+       "fv": "Wird ein Summand ganz ausgeklammert, bleibt nichts statt 1 übrig."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Für $12x-8$ schreibt Elias $2\\cdot(6x-4)$, Frieda $4\\cdot(3x-2)$. Vergleiche die beiden Ergebnisse.",
+       "e": [
+        "Beide sind richtig, ausmultipliziert ergibt sich jeweils $12x-8$",
+        "Frieda hat den größten gemeinsamen Faktor 4 ausgeklammert",
+        "bei Elias kann man aus $6x-4$ noch 2 ausklammern: $2\\cdot 2\\cdot(3x-2)$",
+        "üblich ist, so viel wie möglich auszuklammern"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tarik sagt: „Ausklammern ist dasselbe wie durch eine Zahl teilen.“ Beurteile Tariks Aussage.",
+       "e": [
+        "Falsch",
+        "beim Ausklammern ändert sich der Wert des Terms nicht: $6x+9=3\\cdot(2x+3)$",
+        "beim Teilen durch 3 entstünde $2x+3$, ein anderer Term",
+        "geteilt werden nur die Summanden in der Klammer, der Faktor bleibt davor stehen"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein Rechteck ist aus vier Teilrechtecken mit den Flächeninhalten $x^2$, $5x$, $2x$ und 10 zusammengesetzt. Gib die Seitenlängen des Rechtecks an.",
+       "e": [
+        "$x+5$ und $x+2$",
+        "$x^2$ ist das Quadrat mit den Seiten $x$ und $x$",
+        "$5x=x\\cdot 5$ und $2x=x\\cdot 2$, dazu passt das Teilrechteck $5\\cdot 2=10$",
+        "Kontrolle: $(x+5)\\cdot(x+2)=x^2+7x+10$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe mit Ausklammern, dass die Summe von drei aufeinanderfolgenden geraden Zahlen immer durch 6 teilbar ist.",
+       "e": [
+        "Drei aufeinanderfolgende gerade Zahlen: $2n$, $2n+2$, $2n+4$",
+        "Summe: $6n+6=6\\cdot(n+1)$",
+        "ein Produkt mit dem Faktor 6 ist durch 6 teilbar",
+        "Beispiel: $4+6+8=18=6\\cdot 3$"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Multipliziert man zwei Klammern mit je zwei Summanden aus, erhält man immer vier Summanden.“",
+       "e": [
+        "Falsch: Es entstehen vier Teilprodukte, aber oft lassen sie sich zusammenfassen",
+        "$(x+2)\\cdot(x+3)=x^2+5x+6$: drei Summanden",
+        "$(x+3)\\cdot(x-3)=x^2-9$: zwei Summanden",
+        "vier bleiben z. B. bei $(x+2)\\cdot(y+3)=xy+3x+2y+6$"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib zwei Klammern an, deren Produkt $x^2+8x+12$ ist.",
+       "e": [
+        "$(x+2)\\cdot(x+6)$",
+        "die Zahlen in den Klammern müssen multipliziert 12 und addiert 8 ergeben",
+        "Möglichkeiten für 12: $1\\cdot 12$, $2\\cdot 6$, $3\\cdot 4$ – nur bei 2 und 6 ist die Summe 8",
+        "Kontrolle: $x^2+6x+2x+12=x^2+8x+12$ ✓"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein quadratischer Platz mit der Seitenlänge $x$ m wird an einer Seite um 4 m verlängert und an der anderen um 1 m verkürzt. Untersuche, ob der Platz dadurch größer wird.",
+       "e": [
+        "Neuer Flächeninhalt: $(x+4)\\cdot(x-1)=x^2+3x-4$ (in m²)",
+        "Änderung gegenüber $x^2$: $3x-4$",
+        "größer wird der Platz nur, wenn $3x>4$ ist, also bei einer Seitenlänge über $1\\frac{1}{3}$ m",
+        "Beispiel $x=1$: Die neue Fläche ist $5\\cdot 0=0$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Terme",
+   "titel": "Terme mit mehreren Variablen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Stelle einen Term für den Oberflächeninhalt eines Quaders mit den Kantenlängen $a$, $b$ und $c$ auf.",
+       "e": [
+        "$2ab+2ac+2bc$, auch richtig: $2\\cdot(ab+ac+bc)$",
+        "der Quader hat sechs Seitenflächen, je zwei gegenüberliegende sind gleich groß",
+        "die drei verschiedenen Flächen: $a\\cdot b$, $a\\cdot c$ und $b\\cdot c$"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $3ab-2a+5ba-a$ vereinfachst.",
+       "e": [
+        "Ergebnis: $8ab-3a$",
+        "$ba$ ist dasselbe wie $ab$ (Kommutativgesetz)",
+        "gleichartige Summanden zusammenfassen: $3ab+5ab=8ab$ und $-2a-a=-3a$",
+        "$ab$ und $a$ sind nicht gleichartig, also ist der Term fertig vereinfacht"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man $4x+3y$ nicht weiter vereinfachen kann, $4x\\cdot 3y$ aber schon.",
+       "e": [
+        "Beim Addieren lassen sich nur gleichartige Summanden zusammenfassen, $x$ und $y$ sind verschieden",
+        "beim Multiplizieren darf man die Faktoren ordnen: $4\\cdot 3\\cdot x\\cdot y=12xy$",
+        "$12xy$ ist eine kürzere Schreibweise desselben Produkts"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Umfang einer Figur ist $2a+2b+c$. Beschreibe eine passende Figur.",
+       "e": [
+        "Zum Beispiel ein Haus von vorne: zwei Wände der Höhe $a$, zwei Dachseiten der Länge $b$ und der Boden der Breite $c$",
+        "die Figur braucht zwei Paare gleich langer Seiten und eine einzelne Seite",
+        "es gibt viele passende Figuren"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nele vereinfacht $2a\\cdot 3b\\cdot a$ zu $6ab$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $6a^2b$",
+        "$a$ kommt zweimal als Faktor vor: $a\\cdot a=a^2$",
+        "Zahlen multiplizieren: $2\\cdot 3=6$, Variablen ordnen: $a\\cdot a\\cdot b$",
+        "Kontrolle mit $a=2$, $b=1$: $4\\cdot 3\\cdot 2=24$, aber $6\\cdot 2\\cdot 1=12$"
+       ],
+       "fv": "Ein Faktor, der mehrfach vorkommt, wird nur einmal gezählt."
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "In einem Theater gibt es $r$ Reihen mit je $p$ Plätzen. Die ersten zwei Reihen sind gesperrt. Stelle einen Term für die Anzahl der freien Plätze auf.",
+       "e": [
+        "$(r-2)\\cdot p=rp-2p$",
+        "$r-2$ Reihen bleiben frei, jede mit $p$ Plätzen",
+        "Beispiel $r=12$, $p=20$: $240-40=200$ Plätze"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lotta sagt: „$a^2b$ und $ab^2$ sind gleichwertig, weil dieselben Buchstaben vorkommen.“ Beurteile Lottas Aussage.",
+       "e": [
+        "Falsch",
+        "$a^2b=a\\cdot a\\cdot b$, aber $ab^2=a\\cdot b\\cdot b$",
+        "Gegenbeispiel $a=2$, $b=1$: $a^2b=4$, $ab^2=2$",
+        "gleich sind die Werte nur in Sonderfällen, z. B. für $a=b$"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib Zahlen für $a$ und $b$ an, für die der Term $3a-2b$ den Wert 0 hat.",
+       "e": [
+        "Zum Beispiel $a=2$ und $b=3$: $6-6=0$",
+        "es muss $3a=2b$ gelten",
+        "es gibt unendlich viele Paare, z. B. auch $a=4$, $b=6$ oder $a=-2$, $b=-3$ oder $a=b=0$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit einem Term, dass die Differenz aus einer zweistelligen Zahl und ihrer Spiegelzahl immer durch 9 teilbar ist.",
+       "e": [
+        "Zahl mit Zehnerziffer $a$ und Einerziffer $b$: $10a+b$, Spiegelzahl: $10b+a$",
+        "Differenz: $10a+b-(10b+a)=9a-9b=9\\cdot(a-b)$",
+        "ein Vielfaches von 9 ist durch 9 teilbar",
+        "Beispiel: $72-27=45=9\\cdot 5$"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für eine Feier kostet der Raum $R$ Euro und das Essen $E$ Euro pro Person. Bei $n$ Personen zahlt jede $\\frac{R}{n}+E$ Euro. Beurteile die Aussage: „Kommen doppelt so viele, zahlt jede Person nur noch die Hälfte.“",
+       "e": [
+        "Falsch, nur der Anteil für den Raum halbiert sich",
+        "bei $2n$ Personen: $\\frac{R}{2n}+E$, das Essen kostet weiter $E$",
+        "Beispiel $R=200$, $E=15$: bei 20 Personen 25 €, bei 40 Personen 20 €, nicht 12,50 €",
+        "die Aussage stimmt nur, wenn $E=0$ ist"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, wie sich Umfang und Flächeninhalt eines Rechtecks mit den Seiten $a$ und $b$ ändern, wenn man $a$ verdoppelt und $b$ halbiert.",
+       "e": [
+        "Der Flächeninhalt bleibt gleich: $2a\\cdot\\frac{b}{2}=ab$",
+        "Umfang vorher $2a+2b$, nachher $4a+b$, Änderung $2a-b$",
+        "der Umfang wächst für $b<2a$, bleibt gleich für $b=2a$ und sinkt für $b>2a$",
+        "Beispiel $a=3$, $b=4$: Umfang 14 wird 16, Flächeninhalt 12 bleibt"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Setzt man $a=b$, darf man $3a+2b$ zu $5a$ vereinfachen.“",
+       "e": [
+        "Für den Fall $a=b$ stimmt es: $3a+2a=5a$",
+        "das ist aber keine Termumformung für alle Zahlen: für $a=1$, $b=2$ ist $3a+2b=7$, aber $5a=5$",
+        "$3a+2b$ und $5a$ sind nicht gleichwertig, sie haben nur für $a=b$ denselben Wert"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Binomische Formeln",
+   "titel": "Binomische Formeln",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erkläre die erste binomische Formel $(a+b)^2=a^2+2ab+b^2$ an einem Quadrat mit der Seitenlänge $a+b$.",
+       "e": [
+        "Der Flächeninhalt des ganzen Quadrats ist $(a+b)^2$",
+        "Zerlegung: ein Quadrat $a^2$, ein Quadrat $b^2$ und zwei Rechtecke mit je $a\\cdot b$",
+        "zusammen $a^2+2ab+b^2$",
+        "die beiden Rechtecke erklären den Mittelteil $2ab$"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $(3x-4)^2$ mit einer binomischen Formel ausmultiplizierst.",
+       "e": [
+        "Ergebnis: $9x^2-24x+16$",
+        "2. binomische Formel mit $a=3x$ und $b=4$",
+        "$a^2=(3x)^2=9x^2$, Mittelteil $-2\\cdot 3x\\cdot 4=-24x$, $b^2=16$"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum beim Ausmultiplizieren von $(a+b)\\cdot(a-b)$ kein Mittelteil entsteht.",
+       "e": [
+        "Es entstehen die Teilprodukte $a^2$, $-ab$, $+ab$ und $-b^2$",
+        "$-ab+ab=0$, die gemischten Glieder heben sich auf",
+        "übrig bleibt $a^2-b^2$"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Berechne $72\\cdot 68$ geschickt mit einer binomischen Formel.",
+       "e": [
+        "$72\\cdot 68=(70+2)\\cdot(70-2)$",
+        "3. binomische Formel: $70^2-2^2=4900-4$",
+        "Ergebnis: 4896"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Sophie rechnet $(2x+5)^2=4x^2+10x+25$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $4x^2+20x+25$",
+        "im Mittelteil fehlt der Faktor 2: $2\\cdot 2x\\cdot 5=20x$",
+        "Kontrolle mit $x=1$: $(2+5)^2=49$, Sophies Term ergibt $4+10+25=39$"
+       ],
+       "fv": "Im Mittelteil wird nur $a\\cdot b$ statt $2\\cdot a\\cdot b$ gerechnet."
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Milan sagt: „$(-a-b)^2$ ist dasselbe wie $(a+b)^2$.“ Beurteile Milans Aussage.",
+       "e": [
+        "Richtig",
+        "$-a-b=-(a+b)$, und eine Zahl und ihre Gegenzahl haben dasselbe Quadrat",
+        "ausmultipliziert: $(-a)^2+2\\cdot(-a)\\cdot(-b)+(-b)^2=a^2+2ab+b^2$"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Jonte multipliziert $(x+4)^2$ mit dem Malkreuz aus, Ida mit der binomischen Formel. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide erhalten $x^2+8x+16$",
+        "das Malkreuz liefert vier Teilprodukte, darunter zweimal $4x$",
+        "die Formel fasst die beiden gleichen Teilprodukte sofort zu $2\\cdot x\\cdot 4=8x$ zusammen und ist schneller",
+        "das Malkreuz zeigt, woher das $2ab$ kommt, und klappt bei jedem Produkt zweier Summen"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Vereinfache $(x-2)^2-(x+2)\\cdot(x-2)$.",
+       "e": [
+        "Ergebnis: $-4x+8$",
+        "$(x-2)^2=x^2-4x+4$ und $(x+2)\\cdot(x-2)=x^2-4$",
+        "Minus vor der Klammer: $x^2-4x+4-(x^2-4)=x^2-4x+4-x^2+4$",
+        "Kontrolle mit $x=3$: $1-5=-4$ und $-12+8=-4$ ✓"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, für welche Zahlen $a$ und $b$ die falsche Formel $(a+b)^2=a^2+b^2$ trotzdem stimmt.",
+       "e": [
+        "Genau dann, wenn $a=0$ oder $b=0$ ist",
+        "richtig ist $(a+b)^2=a^2+2ab+b^2$, es fehlt also $2ab$",
+        "$2ab=0$ gilt nur, wenn einer der Faktoren 0 ist",
+        "Beispiel: $(0+5)^2=25=0^2+5^2$"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Für Zahlen mit der Endziffer 5 gibt es einen Kopfrechentrick: Für $35^2$ rechnet man $3\\cdot 4=12$ und hängt 25 an, also 1225. Begründe den Trick mit der ersten binomischen Formel.",
+       "e": [
+        "$35^2=(30+5)^2=900+300+25=1225$",
+        "allgemein: $(10a+5)^2=100a^2+100a+25$",
+        "$100a^2+100a=100\\cdot a\\cdot(a+1)$: Vor der 25 steht also $a\\cdot(a+1)$",
+        "Beispiel $65^2$: $6\\cdot 7=42$, also 4225"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Die binomischen Formeln wurden an Quadraten mit den Seitenlängen $a$ und $b$ gezeigt. Beurteile, ob sie auch für negative Zahlen gelten.",
+       "e": [
+        "Sie gelten für alle Zahlen",
+        "das Flächenbild funktioniert nur für positive Längen, es veranschaulicht die Formeln nur",
+        "begründet sind die Formeln durch Ausmultiplizieren, und das Distributivgesetz gilt für alle Zahlen",
+        "Beispiel $a=5$, $b=-2$: $(5-2)^2=9$ und $25-20+4=9$"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib zwei Zahlen $a$ und $b$ an, für die $(a-b)^2$ größer ist als $(a+b)^2$.",
+       "e": [
+        "Zum Beispiel $a=3$, $b=-1$: $(a-b)^2=16$, $(a+b)^2=4$",
+        "der Unterschied ist $(a-b)^2-(a+b)^2=-4ab$",
+        "$(a-b)^2$ ist größer, wenn $a\\cdot b$ negativ ist, also eine Zahl positiv und die andere negativ"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Binomische Formeln",
+   "titel": "Faktorisieren mit binomischen Formeln",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $x^2+18x+81$ als Produkt schreibst.",
+       "e": [
+        "Ergebnis: $(x+9)^2$",
+        "Quadrate suchen: $x^2$ und $81=9^2$, also $a=x$ und $b=9$",
+        "Mittelteil prüfen: $2\\cdot x\\cdot 9=18x$ ✓, mit Plus, also 1. binomische Formel",
+        "Probe: wieder ausmultiplizieren"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass sich $a^2+16$ nicht mit einer binomischen Formel als Produkt schreiben lässt.",
+       "e": [
+        "Es gibt keinen Mittelteil, die 1. und 2. binomische Formel kommen also nicht in Frage",
+        "die 3. binomische Formel braucht ein Minus zwischen den Quadraten, wie bei $a^2-16=(a+4)\\cdot(a-4)$",
+        "zu zwei Quadraten mit Plus dazwischen gibt es keine binomische Formel"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was „faktorisieren“ bedeutet.",
+       "e": [
+        "Eine Summe oder Differenz wird als Produkt geschrieben",
+        "es ist die Umkehrung des Ausmultiplizierens",
+        "Beispiel: $x^2-9=(x+3)\\cdot(x-3)$",
+        "auch Ausklammern ist Faktorisieren: $5x+10=5\\cdot(x+2)$"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Berechne $53^2-47^2$ geschickt im Kopf.",
+       "e": [
+        "Ergebnis: 600",
+        "3. binomische Formel rückwärts: $53^2-47^2=(53+47)\\cdot(53-47)$",
+        "$=100\\cdot 6=600$",
+        "das geht schneller als $2809-2209$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Aylin schreibt $9x^2-12x+4$ als $(9x-2)^2$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $(3x-2)^2$",
+        "$9x^2=(3x)^2$, also ist $a=3x$ und nicht $9x$",
+        "Mittelteil prüfen: $2\\cdot 3x\\cdot 2=12x$ ✓",
+        "Probe zeigt den Fehler: $(9x-2)^2=81x^2-36x+4$"
+       ],
+       "fv": "Der Vorfaktor wird direkt als $a$ übernommen, statt die Zahl zu suchen, deren Quadrat er ist."
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein quadratischer Bilderrahmen ist außen 25 cm breit, der quadratische Ausschnitt innen 15 cm. Berechne den Flächeninhalt des Rahmens geschickt mit einer binomischen Formel.",
+       "e": [
+        "Rahmen = großes Quadrat minus kleines Quadrat: $25^2-15^2$",
+        "$=(25+15)\\cdot(25-15)=40\\cdot 10=400$",
+        "der Rahmen ist $400\\,\\mathrm{cm^2}$ groß",
+        "Kontrolle: $625-225=400$"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Greta schreibt $4x^2+8x+4$ als $(2x+2)^2$, Ole als $4\\cdot(x+1)^2$. Vergleiche die beiden Ergebnisse.",
+       "e": [
+        "Beide sind richtig",
+        "Greta: $4x^2=(2x)^2$, $4=2^2$ und $2\\cdot 2x\\cdot 2=8x$ ✓",
+        "Ole klammert zuerst 4 aus: $4\\cdot(x^2+2x+1)=4\\cdot(x+1)^2$",
+        "gleichwertig, denn $(2x+2)^2=(2\\cdot(x+1))^2=4\\cdot(x+1)^2$"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bestimme die Zahl, die man zu $x^2+14x$ addieren muss, damit man den Term als Quadrat einer Summe schreiben kann.",
+       "e": [
+        "49, denn $x^2+14x+49=(x+7)^2$",
+        "Mittelteil: $14x=2\\cdot x\\cdot b$, also $b=7$",
+        "es fehlt noch $b^2=49$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Jeder Term der Form $x^2+bx+c$ lässt sich mit einer binomischen Formel faktorisieren.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel $x^2+4x+5$: Zum Mittelteil $4x$ gehört $(x+2)^2=x^2+4x+4$, nicht $+5$",
+        "es klappt nur, wenn $c$ das Quadrat der Hälfte von $b$ ist, z. B. $x^2+6x+9=(x+3)^2$",
+        "oder wenn $b=0$ ist und $c$ eine negative Quadratzahl, z. B. $x^2-16$"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Begründe mit einer binomischen Formel, dass der Term $x^2-8x+20$ nie kleiner als 4 ist.",
+       "e": [
+        "$x^2-8x+20=x^2-8x+16+4=(x-4)^2+4$",
+        "ein Quadrat ist nie negativ, also ist der Wert mindestens 4",
+        "den kleinsten Wert 4 hat der Term für $x=4$"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass $n^2-1$ für keine natürliche Zahl $n>2$ eine Primzahl ist.",
+       "e": [
+        "$n^2-1=(n+1)\\cdot(n-1)$ (3. binomische Formel)",
+        "für $n>2$ sind beide Faktoren größer als 1, also gibt es einen echten Teiler",
+        "Beispiel $n=6$: $35=7\\cdot 5$",
+        "für $n=2$ ist $n^2-1=3$ eine Primzahl, weil dann $n-1=1$ ist"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Quadrat hat den Flächeninhalt $9x^2+30x+25$ (in cm²). Untersuche, welche Zahlen für $x$ in Frage kommen.",
+       "e": [
+        "Seitenlänge: $9x^2+30x+25=(3x+5)^2$, also $3x+5$ (in cm)",
+        "die Seitenlänge muss positiv sein: $3x+5>0$, also $x>-\\frac{5}{3}$",
+        "auch negative $x$ sind möglich, z. B. $x=-1$: Seitenlänge 2 cm, Flächeninhalt $9-30+25=4$ ✓"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Gleichungen und Ungleichungen",
+   "titel": "Gleichungen lösen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Auf einer Waage im Gleichgewicht liegen links 3 gleiche Dosen und 100 g, rechts eine Dose und 500 g. Beschreibe, wie du am Waagemodell die Masse einer Dose bestimmst.",
+       "e": [
+        "Gleichung: $3x+100=x+500$ ($x$: Masse einer Dose in g)",
+        "auf beiden Seiten eine Dose wegnehmen: $2x+100=500$",
+        "auf beiden Seiten 100 g wegnehmen: $2x=400$",
+        "beide Seiten halbieren: $x=200$, eine Dose wiegt 200 g"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Beim Lösen einer Gleichung erhält Emil am Ende $7=7$. Erkläre, was das bedeutet.",
+       "e": [
+        "$x$ ist beim Umformen weggefallen, übrig bleibt eine wahre Aussage",
+        "die Gleichung ist für jede Zahl erfüllt: $L=\\mathbb{Q}$",
+        "Beispiel: $3\\cdot(x+2)+1=3x+7$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $2\\cdot(x+3)=5x-9$ löst.",
+       "e": [
+        "Klammer auflösen: $2x+6=5x-9$",
+        "$\\mid -2x$: $6=3x-9$, dann $\\mid +9$: $15=3x$",
+        "$\\mid :3$: $x=5$",
+        "Probe: links $2\\cdot 8=16$, rechts $25-9=16$ ✓"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Bestimme die Zahl mit einer Gleichung: „Das Dreifache einer Zahl, vermindert um 4, ist so groß wie die Zahl, vermehrt um 10.“",
+       "e": [
+        "Gleichung: $3x-4=x+10$",
+        "$\\mid -x$: $2x-4=10$, $\\mid +4$: $2x=14$, $\\mid :2$: $x=7$",
+        "Probe: $21-4=17$ und $7+10=17$ ✓"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Merle rechnet bei $4x+8=20$ „$\\mid :4$“ und schreibt $x+8=5$. Nimm Stellung.",
+       "e": [
+        "Falsch: Beim Teilen muss die ganze Seite durch 4 geteilt werden, also auch die 8",
+        "richtig: $x+2=5$, also $x=3$",
+        "Probe: $4\\cdot 3+8=20$ ✓",
+        "Merles Weg führt auf $x=-3$, Probe: $-12+8=-4\\neq 20$"
+       ],
+       "fv": "Beim Dividieren wird nur ein Summand geteilt."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Löse die Gleichung $\\frac{x}{3}+2=\\frac{x}{2}$.",
+       "e": [
+        "$x=12$",
+        "beide Seiten mit 6 multiplizieren, dann verschwinden die Brüche: $2x+12=3x$",
+        "$\\mid -2x$: $12=x$",
+        "Probe: $4+2=6$ und $12:2=6$ ✓"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tom sagt: „Die Gleichungen $2x+1=7$ und $2x+3=9$ sind äquivalent.“ Beurteile Toms Aussage.",
+       "e": [
+        "Richtig",
+        "beide haben die Lösung $x=3$",
+        "die zweite entsteht aus der ersten durch $\\mid +2$, also durch eine Äquivalenzumformung",
+        "äquivalent heißt: dieselbe Lösungsmenge"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bestimme die Zahl im Kästchen so, dass $x=4$ die Lösung von $5x-3=2x+\\square$ ist.",
+       "e": [
+        "Die Zahl ist 9",
+        "$x=4$ einsetzen: links $20-3=17$, rechts $8+\\square$",
+        "$8+\\square=17$, also $\\square=9$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Kilian sagt: „Ich darf beide Seiten einer Gleichung quadrieren, das ist ja auf beiden Seiten dasselbe.“ Beurteile Kilians Aussage.",
+       "e": [
+        "Quadrieren ist keine Äquivalenzumformung",
+        "aus $x=3$ wird $x^2=9$, diese Gleichung hat aber auch die Lösung $-3$",
+        "die Lösungsmenge ändert sich, weil sich das Quadrieren nicht eindeutig rückgängig machen lässt",
+        "Äquivalenzumformungen müssen sich rückgängig machen lassen"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, ob eine Gleichung der Form $ax+b=cx+d$ genau zwei Lösungen haben kann.",
+       "e": [
+        "Nein",
+        "nach dem Umformen steht immer $(a-c)\\cdot x=d-b$",
+        "für $a\\neq c$ gibt es genau eine Lösung",
+        "für $a=c$ bleibt eine Aussage ohne $x$: wahr ($L=\\mathbb{Q}$) oder falsch ($L=\\{\\,\\}$)"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Beurteile, ob man die Gleichung $3x-5=x+1$ mit dem Waagemodell lösen kann.",
+       "e": [
+        "Nicht direkt: $-5$ lässt sich nicht als Gewicht auf eine Waagschale legen",
+        "auch negative Lösungen kann die Waage nicht darstellen",
+        "die Äquivalenzumformungen gelten trotzdem: $\\mid +5$ und $\\mid -x$ ergeben $2x=6$, also $x=3$",
+        "das Modell veranschaulicht die Regeln, passt aber nicht zu jeder Gleichung"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Untersuche, ob die Gleichung $(x+3)^2=(x-3)^2$ eine Lösung hat.",
+       "e": [
+        "Ja, genau eine: $x=0$",
+        "ausmultiplizieren: $x^2+6x+9=x^2-6x+9$",
+        "$\\mid -x^2$ und $\\mid -9$: $6x=-6x$, also $12x=0$ und $x=0$",
+        "Deutung: $x+3$ und $x-3$ haben nur dann dasselbe Quadrat, wenn sie gleich weit von 0 entfernt sind, also für $x=0$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Gleichungen und Ungleichungen",
+   "titel": "Probe",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit der Probe prüfst, ob $x=3$ die Gleichung $4x-5=x+4$ löst.",
+       "e": [
+        "$x=3$ in die Ausgangsgleichung einsetzen und beide Seiten getrennt ausrechnen",
+        "links: $4\\cdot 3-5=7$, rechts: $3+4=7$",
+        "beide Seiten sind gleich, also ist 3 eine Lösung"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Bei der Probe erhält Romy links 11 und rechts 13. Erkläre, was das bedeutet.",
+       "e": [
+        "Die eingesetzte Zahl ist keine Lösung der Gleichung",
+        "beim Lösen ist ein Fehler passiert, oder die Probe selbst ist falsch gerechnet",
+        "Romy muss ihren Rechenweg Zeile für Zeile prüfen"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erkläre, was die Probe mit dem Waagemodell zu tun hat.",
+       "e": [
+        "Die Probe prüft, ob die Waage im Gleichgewicht ist",
+        "man ersetzt $x$ auf beiden Seiten durch die gefundene Zahl und vergleicht",
+        "beide Seiten gleich: Gleichgewicht, die Zahl ist eine Lösung"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne lange Rechnung, dass $x=0$ keine Lösung von $7x+2=5x-3$ ist.",
+       "e": [
+        "Für $x=0$ steht links 2 und rechts $-3$",
+        "$2\\neq -3$, also ist 0 keine Lösung",
+        "mit 0 geht die Probe besonders schnell, weil alle Summanden mit $x$ wegfallen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man bei der Probe in die Ausgangsgleichung einsetzt und nicht in eine umgeformte Zeile.",
+       "e": [
+        "Ein Fehler beim Umformen steckt in allen späteren Zeilen",
+        "setzt man dort ein, kann die Probe stimmen, obwohl die Lösung falsch ist",
+        "nur die Ausgangsgleichung ist sicher richtig",
+        "Beispiel: Aus $2\\cdot(x+1)=10$ wird fälschlich $2x+1=10$; $x=4{,}5$ passt in diese Zeile, aber nicht in die Ausgangsgleichung"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Hannes prüft, ob $x=2$ die Gleichung $3\\cdot(x-4)=x-8$ löst: links $3\\cdot 2-4=2$, rechts $2-8=-6$. Er sagt: „2 ist keine Lösung.“ Nimm Stellung.",
+       "e": [
+        "Hannes hat beim Einsetzen die Klammer weggelassen: $3\\cdot 2-4$ statt $3\\cdot(2-4)$",
+        "richtig: links $3\\cdot(-2)=-6$, rechts $2-8=-6$",
+        "2 ist also doch eine Lösung"
+       ],
+       "fv": "Beim Einsetzen werden Klammern weggelassen."
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Zur Aufgabe „Drei Freunde teilen 48 €: Arne bekommt doppelt so viel wie Bea, Cem 8 € mehr als Bea“ erhält Jakob für Beas Anteil $x=10$. Prüfe die Lösung am Text.",
+       "e": [
+        "Die Lösung stimmt",
+        "Bea 10 €, Arne 20 €, Cem 18 €",
+        "zusammen $10+20+18=48$ ✓",
+        "die Probe am Text prüft auch, ob die Gleichung richtig aufgestellt wurde"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bei einer Gleichung ergibt die Probe mit $x=3$ links und rechts jeweils 14. Gib eine passende Gleichung an, in der $x$ auf beiden Seiten vorkommt.",
+       "e": [
+        "Zum Beispiel $5x-1=2x+8$",
+        "links: $15-1=14$, rechts: $6+8=14$ ✓",
+        "jede Gleichung, deren Seiten für $x=3$ beide 14 ergeben, passt, z. B. auch $4x+2=x+11$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lina sagt: „Wenn die Probe stimmt, war mein Rechenweg fehlerfrei.“ Beurteile Linas Aussage.",
+       "e": [
+        "Falsch",
+        "die Probe prüft nur das Ergebnis, nicht den Weg",
+        "zwei Fehler können sich zufällig aufheben, oder die Lösung wurde geraten",
+        "sicher ist nach einer richtigen Probe nur: Die Zahl löst die Gleichung"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Bei der Gleichung $3\\cdot(x-1)=3x-3$ macht Ole die Probe mit $x=5$, und sie stimmt. Er sagt: „Also ist 5 die Lösung.“ Beurteile Oles Aussage.",
+       "e": [
+        "5 ist eine Lösung, aber nicht die einzige",
+        "ausmultipliziert steht auf beiden Seiten $3x-3$: Jede Zahl ist eine Lösung, $L=\\mathbb{Q}$",
+        "die Probe zeigt nur, dass eine Zahl passt, nicht, dass es keine weiteren gibt"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Zum Rätsel „Kommen 3 Personen dazu, sind es 7 mehr als doppelt so viele wie vorher“ erhält Jana $x=-4$, und die Probe in der Gleichung stimmt. Beurteile ihr Ergebnis.",
+       "e": [
+        "Die Gleichung $x+3=2x+7$ ist richtig gelöst, Probe: $-1=-1$ ✓",
+        "eine Anzahl von $-4$ Personen gibt es aber nicht",
+        "das Rätsel hat keine sinnvolle Lösung",
+        "zur Probe bei Sachaufgaben gehört auch die Frage, ob die Zahl zur Situation passt"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Theo sagt: „Die Probe brauche ich nicht, ich rechne einfach jeden Schritt zweimal.“ Beurteile Theos Vorgehen.",
+       "e": [
+        "Zweimal rechnen ist schwächer als die Probe",
+        "wer einen Fehler aus Gewohnheit macht, z. B. bei Vorzeichen, macht ihn beim zweiten Mal wieder",
+        "die Probe ist ein anderer Weg: Sie setzt das Ergebnis ein und prüft unabhängig vom Rechenweg",
+        "außerdem ist die Probe meist schneller"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Gleichungen und Ungleichungen",
+   "titel": "Probleme mit Gleichungen lösen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe die vier Schritte, mit denen du ein Sachproblem mit einer Gleichung löst.",
+       "e": [
+        "Verstehen: Was ist gegeben, was ist gesucht?",
+        "Modellieren: Variable festlegen, Terme und Gleichung aufstellen",
+        "Rechnen: Gleichung mit Äquivalenzumformungen lösen",
+        "Rückschau: Probe am Text, passt das Ergebnis zur Situation, Antwortsatz"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "In einem Bus sitzen $x$ Fahrgäste. An einer Haltestelle steigen 12 aus und 5 ein, danach sind 31 Fahrgäste im Bus. Bestimme $x$ mit einer Gleichung.",
+       "e": [
+        "$x-12+5=31$",
+        "zusammengefasst: $x-7=31$, also $x=38$",
+        "vorher saßen 38 Fahrgäste im Bus, Probe: $38-12+5=31$ ✓"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein 12 m langes Seil wird in zwei Stücke geschnitten, das eine ist 2 m länger als das andere. Bestimme die beiden Längen mit einer Gleichung.",
+       "e": [
+        "$x$: Länge des kürzeren Stücks in m, das längere ist $x+2$",
+        "$x+x+2=12$, also $2x=10$ und $x=5$",
+        "die Stücke sind 5 m und 7 m lang"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für die Anzahl der Busse für einen Schulausflug erhält Leonie $x=3{,}4$. Erkläre, wie viele Busse bestellt werden müssen.",
+       "e": [
+        "4 Busse",
+        "mit 3 Bussen kommen nicht alle mit",
+        "eine Anzahl von Bussen ist eine ganze Zahl, hier muss man aufrunden, obwohl die Nachkommastelle kleiner als 5 ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K4",
+       "f": "Ein Pulli kostet 15 € mehr als ein T-Shirt, zusammen kosten beide 47 €. Nina stellt die Gleichung $x+15x=47$ auf. Nimm Stellung.",
+       "e": [
+        "Falsch: „15 € mehr“ heißt $x+15$, nicht $15x$",
+        "richtig: $x+x+15=47$, also $2x=32$ und $x=16$",
+        "das T-Shirt kostet 16 €, der Pulli 31 €",
+        "Probe am Text: $16+31=47$ ✓"
+       ],
+       "fv": "„mehr als“ wird als „mal“ übersetzt."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "In einem Dreieck ist ein Winkel doppelt so groß wie der kleinste Winkel, der dritte ist 20° größer als der kleinste. Bestimme die drei Winkel.",
+       "e": [
+        "40°, 80° und 60°",
+        "Winkelsumme im Dreieck: $x+2x+x+20=180$",
+        "$4x+20=180$, $4x=160$, $x=40$",
+        "Probe: $40+80+60=180$ ✓"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Handwerker berechnet 40 € für die Anfahrt und 36 € pro Arbeitsstunde. Die Rechnung beträgt 202 €. Bestimme, wie lange er gearbeitet hat.",
+       "e": [
+        "$40+36x=202$ ($x$: Arbeitszeit in Stunden)",
+        "$\\mid -40$: $36x=162$, $\\mid :36$: $x=4{,}5$",
+        "er hat 4,5 Stunden gearbeitet, also 4 Stunden 30 Minuten"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Elias sagt: „Bei einer Sachaufgabe ist die Lösung der Gleichung schon die Antwort auf die Frage.“ Beurteile Elias’ Aussage.",
+       "e": [
+        "Falsch",
+        "die Variable steht oft für eine andere Größe als die gesuchte, z. B. $x$ für die Breite, gefragt ist aber die Länge",
+        "manchmal muss man runden oder prüfen, ob die Zahl zur Situation passt",
+        "die Antwort braucht einen Antwortsatz mit Einheit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Becken mit 1200 l wird mit 40 l pro Minute gefüllt, gleichzeitig laufen 15 l pro Minute ab. Aus $40x-15x=1200$ folgt $x=48$. Beurteile, welche Annahmen in dieser Rechnung stecken.",
+       "e": [
+        "Das Becken ist am Anfang leer",
+        "Zufluss und Abfluss bleiben die ganze Zeit gleich stark",
+        "in Wirklichkeit hängt der Abfluss oft vom Wasserstand ab: Bei vollem Becken läuft mehr ab",
+        "die 48 Minuten sind deshalb nur ein ungefährer Wert"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, ob es drei aufeinanderfolgende natürliche Zahlen gibt, deren Summe 100 ist.",
+       "e": [
+        "Nein",
+        "$x+(x+1)+(x+2)=100$ ergibt $3x+3=100$, also $3x=97$",
+        "$x=32{,}33\\ldots$ ist keine natürliche Zahl",
+        "die Summe ist immer $3\\cdot(x+1)$, also durch 3 teilbar, 100 aber nicht"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Bastian sagt: „Führt eine Sachaufgabe auf eine Gleichung ohne Lösung, habe ich mich verrechnet.“ Beurteile Bastians Aussage.",
+       "e": [
+        "Nicht unbedingt, manche Situationen haben wirklich keine Lösung",
+        "Beispiel: Kerze A ist 20 cm lang, Kerze B 15 cm, beide brennen 1 cm pro Stunde ab: $20-x=15-x$ führt auf $20=15$",
+        "die Kerzen sind nie gleich lang, die Gleichung hat zu Recht keine Lösung",
+        "Gleichung und Rechnung sollte man trotzdem zuerst prüfen"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Clara hat in vier Tests die Noten 2, 3, 3 und 4. Nach dem fünften Test möchte sie einen Durchschnitt von 2,0 haben. Beurteile ihr Ziel mit einer Gleichung.",
+       "e": [
+        "Das Ziel ist nicht erreichbar",
+        "$\\frac{2+3+3+4+x}{5}=2$ ergibt $12+x=10$, also $x=-2$",
+        "eine Note $-2$ gibt es nicht, selbst mit einer 1 wäre der Durchschnitt $\\frac{13}{5}=2{,}6$",
+        "die Gleichung hat eine Lösung, die Situation nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Gleichungen und Ungleichungen",
+   "titel": "Ungleichungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen den Lösungsmengen von $x<3$ und $x\\le 3$.",
+       "e": [
+        "Bei $x\\le 3$ gehört die 3 dazu, bei $x<3$ nicht",
+        "an der Zahlengeraden: offener Kreis bei 3 für $<$, voller Punkt für $\\le$",
+        "in beiden Fällen gehören alle Zahlen links von 3 dazu, auch Zahlen wie 2,9"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "An einer Zahlengeraden ist bei 4 ein offener Kreis gezeichnet und der Bereich links davon markiert. Gib die Lösungsmenge an.",
+       "e": [
+        "$L=\\{x\\mid x<4\\}$",
+        "offener Kreis: 4 gehört nicht dazu, also $<$ und nicht $\\le$",
+        "markiert links: alle Zahlen kleiner als 4"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Ungleichung $3x-5>7$ löst.",
+       "e": [
+        "$\\mid +5$: $3x>12$",
+        "$\\mid :3$: $x>4$, das Zeichen bleibt, weil durch eine positive Zahl geteilt wird",
+        "$L=\\{x\\mid x>4\\}$"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe an einem Zahlenbeispiel, warum sich das Relationszeichen beim Multiplizieren mit $-1$ umdreht.",
+       "e": [
+        "$2<5$ ist wahr, nach $\\cdot(-1)$ erhält man $-2$ und $-5$",
+        "$-2<-5$ ist falsch, richtig ist $-2>-5$",
+        "mal $-1$ spiegelt die Zahlen an der 0, dadurch dreht sich ihre Reihenfolge um"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Lukas löst $-6+2x<4$ und dreht dabei das Zeichen um, weil eine negative Zahl vorkommt. Er erhält $x>5$. Nimm Stellung.",
+       "e": [
+        "Falsch: Umgedreht wird nur beim Multiplizieren mit oder Teilen durch eine negative Zahl",
+        "richtig: $\\mid +6$: $2x<10$, $\\mid :2$: $x<5$",
+        "Probe mit $x=0$: $-6<4$ ist wahr, 0 gehört aber nicht zu Lukas’ Ergebnis $x>5$"
+       ],
+       "fv": "Das Zeichen wird umgedreht, sobald irgendwo ein Minus steht."
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Klasse verkauft Waffeln für 1,50 € pro Stück, die Zutaten haben 24 € gekostet. Bestimme mit einer Ungleichung, wie viele Waffeln sie mindestens verkaufen muss, um Gewinn zu machen.",
+       "e": [
+        "$1{,}5w-24>0$ ($w$: Anzahl der Waffeln)",
+        "$1{,}5w>24$, also $w>16$",
+        "bei 16 Waffeln ist der Gewinn genau 0, es müssen mindestens 17 Waffeln verkauft werden"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Nora sagt: „Die Zahl 4 gehört zur Lösungsmenge von $2x-1\\ge 7$.“ Beurteile Noras Aussage.",
+       "e": [
+        "Richtig",
+        "$2\\cdot 4-1=7$, und $7\\ge 7$ ist wahr",
+        "gelöst: $2x\\ge 8$, also $x\\ge 4$ – die 4 ist die Grenze und gehört wegen $\\ge$ dazu",
+        "bei $2x-1>7$ gehörte sie nicht dazu"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Gib eine ganze Zahl an, die die Ungleichung $5-2x>x-7$ erfüllt, und eine, die sie nicht erfüllt.",
+       "e": [
+        "Lösen: $\\mid +2x$ und $\\mid +7$ ergibt $12>3x$, also $x<4$",
+        "erfüllt z. B. von 3: $-1>-4$ ✓",
+        "nicht erfüllt z. B. von 4: $-3>-3$ ist falsch"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche die Lösungsmenge der Ungleichung $2x+1>2x$.",
+       "e": [
+        "$L=\\mathbb{Q}$, jede Zahl ist eine Lösung",
+        "$\\mid -2x$: $1>0$, eine immer wahre Aussage",
+        "die linke Seite ist immer um 1 größer als die rechte",
+        "umgekehrt hat $2x+1<2x$ die Lösungsmenge $L=\\{\\,\\}$"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Bestimme alle natürlichen Zahlen, die beide Ungleichungen $3x>7$ und $2x-1<11$ erfüllen.",
+       "e": [
+        "3, 4 und 5",
+        "$3x>7$: $x>\\frac{7}{3}$, also $x>2{,}33\\ldots$",
+        "$2x-1<11$: $2x<12$, also $x<6$",
+        "gesucht sind die natürlichen Zahlen zwischen 2,33… und 6"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Aus $a<b$ folgt $a^2<b^2$.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel $a=-3$, $b=1$: $-3<1$, aber $9>1$",
+        "für positive Zahlen stimmt die Aussage",
+        "Quadrieren ist bei Ungleichungen keine erlaubte Umformung, wenn negative Zahlen vorkommen können"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Taxi kostet 4 € Grundpreis und 2,50 € pro km. Mats hat 20 € und rechnet $4+2{,}5x\\le 20$, also $x\\le 6{,}4$. Beurteile, ob Mats 6,4 km weit fahren kann.",
+       "e": [
+        "Rechnerisch richtig: $2{,}5x\\le 16$, also $x\\le 6{,}4$",
+        "das Modell nimmt an, dass der Preis gleichmäßig mit jedem Meter steigt",
+        "rechnet das Taxi pro angefangenem Kilometer ab, reicht das Geld nur für 6 km (19 €)",
+        "Wartezeit im Stau oder Zuschläge machen die Fahrt teurer, eine Reserve ist sinnvoll"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

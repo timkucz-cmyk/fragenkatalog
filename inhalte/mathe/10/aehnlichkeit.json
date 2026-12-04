@@ -1,0 +1,2033 @@
+{
+ "fach": "mathe",
+ "stufe": "10",
+ "titel": "Ähnlichkeit",
+ "quelle": "Lerntheke 10/aehnlichkeit (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Winkel an Geradenkreuzungen und Innenwinkelsumme",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Zwei Parallelen werden von einer Geraden geschnitten. Erkläre den Unterschied zwischen Stufenwinkeln und Wechselwinkeln.",
+       "e": [
+        "Stufenwinkel liegen auf derselben Seite der schneidenden Geraden und jeweils auf derselben Seite ihrer Parallele (F-Form)",
+        "Wechselwinkel liegen auf verschiedenen Seiten der schneidenden Geraden und jeweils auf der anderen Seite ihrer Parallele (Z-Form)",
+        "an Parallelen sind Stufenwinkel und Wechselwinkel jeweils gleich groß"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K1",
+       "f": "Beschreibe, wie man mit einer Parallelen zu $\\overline{AB}$ durch $C$ begründet, dass die Innenwinkelsumme im Dreieck $ABC$ $180°$ beträgt.",
+       "e": [
+        "Parallele $p$ zu $\\overline{AB}$ durch $C$ zeichnen",
+        "die Winkel bei $C$ links und rechts von $\\gamma$ sind Wechselwinkel zu $\\alpha$ und $\\beta$, also gleich groß",
+        "diese beiden Winkel und $\\gamma$ bilden zusammen einen gestreckten Winkel auf $p$",
+        "also $\\alpha+\\beta+\\gamma=180°$"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Zwei Geraden $g$ und $h$ werden von einer dritten Geraden geschnitten, zwei Stufenwinkel sind beide $72°$ groß. Gib an, was daraus für $g$ und $h$ folgt.",
+       "e": [
+        "$g$ und $h$ sind parallel",
+        "Umkehrung des Stufenwinkelsatzes: Sind Stufenwinkel gleich groß, sind die Geraden parallel",
+        "wären $g$ und $h$ nicht parallel, hätten sie verschiedene Neigungen gegen die dritte Gerade"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Eine Gerade schneidet zwei Parallelen, dabei entstehen acht Winkel. Einer ist $65°$ groß. Gib die Größen der übrigen sieben Winkel an.",
+       "e": [
+        "drei weitere Winkel sind $65°$, vier Winkel sind $180°-65°=115°$",
+        "am selben Schnittpunkt: Scheitelwinkel gleich groß, Nebenwinkel ergänzen sich zu $180°$",
+        "am anderen Schnittpunkt wiederholt sich alles (Stufenwinkel an Parallelen)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "In einer X-Figur schneiden sich die Geraden $AA'$ und $BB'$ in $S$, $S$ liegt zwischen $A$ und $A'$ sowie zwischen $B$ und $B'$, und es gilt $\\overline{AB}\\parallel\\overline{A'B'}$. Begründe, dass die Dreiecke $SAB$ und $SA'B'$ in allen Winkeln übereinstimmen.",
+       "e": [
+        "bei $S$: Die beiden Winkel sind Scheitelwinkel, also gleich groß",
+        "bei $A$ und $A'$: Wechselwinkel an den Parallelen $AB$ und $A'B'$ (geschnitten von $AA'$), also gleich groß",
+        "bei $B$ und $B'$: ebenso Wechselwinkel (geschnitten von $BB'$)",
+        "damit sind die Dreiecke nach Ähnlichkeitssatz (1) ähnlich"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Im Dreieck $ABC$ liegt $D$ auf $\\overline{AB}$ und $E$ auf $\\overline{AC}$. Mia schreibt: „Die Winkel bei $D$ im Dreieck $ADE$ und bei $B$ im Dreieck $ABC$ sind Stufenwinkel, also gleich groß.“ Erkläre, was in ihrer Begründung fehlt.",
+       "e": [
+        "Stufenwinkel sind nur an Parallelen gleich groß",
+        "sie muss wissen oder zeigen, dass $\\overline{DE}\\parallel\\overline{BC}$ gilt",
+        "liegt $\\overline{DE}$ schräg zu $\\overline{BC}$, sind die beiden Winkel verschieden groß"
+       ],
+       "fv": "Stufen- und Wechselwinkel seien immer gleich groß, auch ohne Parallelen."
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass ein Außenwinkel eines Dreiecks so groß ist wie die Summe der beiden nicht anliegenden Innenwinkel.",
+       "e": [
+        "Außenwinkel bei $C$ ist Nebenwinkel zu $\\gamma$: $\\gamma'=180°-\\gamma$",
+        "Innenwinkelsumme: $\\alpha+\\beta=180°-\\gamma$",
+        "also $\\gamma'=\\alpha+\\beta$, für jede Ecke und jedes Dreieck"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Die Innenwinkel eines Dreiecks verhalten sich wie $2:3:4$. Bestimme die drei Winkel.",
+       "e": [
+        "$40°$, $60°$ und $80°$",
+        "Ansatz $2x+3x+4x=180°$, also $9x=180°$ und $x=20°$",
+        "Probe: $40°+60°+80°=180°$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Jedes Dreieck hat mindestens einen Winkel, der höchstens $60°$ groß ist.“",
+       "e": [
+        "Die Aussage ist richtig",
+        "wären alle drei Winkel größer als $60°$, wäre die Summe größer als $180°$",
+        "Grenzfall: gleichseitiges Dreieck, alle Winkel genau $60°$",
+        "ebenso hat jedes Dreieck mindestens einen Winkel von mindestens $60°$"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Bei einem Dreieck $ABC$ bleiben $A$ und $B$ fest, $C$ wandert auf der Mittelsenkrechten von $\\overline{AB}$ immer weiter von $\\overline{AB}$ weg. Beschreibe, wie sich die Winkel verändern.",
+       "e": [
+        "$\\gamma$ wird immer kleiner und nähert sich $0°$",
+        "$\\alpha$ und $\\beta$ bleiben gleich groß und nähern sich je $90°$, weil die Summe $180°$ bleibt",
+        "Grenzfall: Die Schenkel bei $A$ und $B$ stehen senkrecht auf $\\overline{AB}$ und sind parallel, sie schneiden sich nicht mehr",
+        "passt dazu: An Parallelen ergänzen sich die beiden Innenwinkel auf derselben Seite zu $180°$"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, wie viele Winkel man bei zwei Vierecken vergleichen muss, um sicher zu sein, dass alle vier Winkel übereinstimmen.",
+       "e": [
+        "drei Winkel reichen",
+        "Winkelsumme im Viereck $360°$: Der vierte Winkel ist $360°$ minus die drei anderen",
+        "zwei Winkel reichen nicht, z. B. $90°$, $90°$, $60°$, $120°$ und $90°$, $90°$, $100°$, $80°$",
+        "beim Dreieck reichen entsprechend zwei Winkel"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eratosthenes nahm an, dass die Sonnenstrahlen in Assuan und im etwa $800\\,\\mathrm{km}$ entfernten Alexandria parallel einfallen. Mit Wechselwinkeln schloss er, dass der Schattenwinkel von $7{,}2°$ in Alexandria so groß ist wie der Winkel am Erdmittelpunkt. Beurteile seine Annahme.",
+       "e": [
+        "Annahme gut: Die Sonne ist etwa $150$ Millionen km entfernt, die Strahlen an beiden Orten weichen nur um etwa $0{,}0003°$ voneinander ab",
+        "mit parallelen Strahlen ist der Schluss über Wechselwinkel richtig",
+        "$7{,}2°$ ist $\\frac{1}{50}$ des Vollwinkels, also Erdumfang etwa $50\\cdot 800\\,\\mathrm{km}=40\\,000\\,\\mathrm{km}$",
+        "größere Fehlerquellen: Entfernung der Städte, Messung des Schattenwinkels, Orte nicht genau in Nord-Süd-Richtung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Kongruenz und Kongruenzsätze",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Nenne die vier Kongruenzsätze für Dreiecke.",
+       "e": [
+        "SSS: drei Seiten",
+        "SWS: zwei Seiten und der eingeschlossene Winkel",
+        "WSW: eine Seite und die beiden anliegenden Winkel (wegen der Innenwinkelsumme auch zwei beliebige Winkel und eine Seite)",
+        "SsW: zwei Seiten und der Winkel, der der längeren Seite gegenüberliegt"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Begründen",
+       "k": "K6",
+       "f": "Von einem Dreieck $ABC$ kennt man $b=6\\,\\mathrm{cm}$, $c=8\\,\\mathrm{cm}$ und $\\alpha=35°$. Begründe, ob das Dreieck damit eindeutig festgelegt ist.",
+       "e": [
+        "Ja, eindeutig festgelegt",
+        "$b$ und $c$ treffen sich in $A$, $\\alpha$ ist also der eingeschlossene Winkel",
+        "Kongruenzsatz SWS"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Erkläre, warum es keinen Kongruenzsatz „WWW“ gibt.",
+       "e": [
+        "Drei Winkel legen nur die Form eines Dreiecks fest, nicht seine Größe",
+        "streckt man ein Dreieck zentrisch, bleiben alle Winkel gleich, die Seiten ändern sich",
+        "WWW ist deshalb ein Ähnlichkeitssatz, kein Kongruenzsatz",
+        "außerdem ist der dritte Winkel durch die beiden anderen schon festgelegt"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Zwei Dreiecke sind nach SSS kongruent. Gib an, was du daraus über ihre Winkel, Höhen und Flächeninhalte schließen kannst.",
+       "e": [
+        "Alles stimmt überein: entsprechende Winkel gleich groß, entsprechende Höhen gleich lang, Flächeninhalte gleich",
+        "kongruente Dreiecke lassen sich genau aufeinanderlegen",
+        "„entsprechend“ beachten: gleiche Winkel liegen gleich langen Seiten gegenüber"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Zwei Dreiecke stimmen in $a=5\\,\\mathrm{cm}$, $b=6\\,\\mathrm{cm}$ und $\\alpha=40°$ überein. Lea schreibt: „Kongruent nach SWS.“ Erkläre ihren Fehler.",
+       "e": [
+        "$\\alpha$ liegt nicht zwischen $a$ und $b$, sondern der Seite $a$ gegenüber, eingeschlossen wäre $\\gamma$",
+        "es geht um SsW, dafür muss der Winkel der längeren Seite gegenüberliegen",
+        "hier liegt $\\alpha$ der kürzeren Seite $a=5\\,\\mathrm{cm}$ gegenüber, es gibt zwei verschiedene Dreiecke ($c\\approx 1{,}4\\,\\mathrm{cm}$ oder $c\\approx 7{,}8\\,\\mathrm{cm}$)",
+        "die Dreiecke müssen also nicht kongruent sein"
+       ],
+       "fv": "Zwei Seiten und irgendein Winkel reichen immer für SWS."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Begründe mit einem Kongruenzsatz, dass die beiden Diagonalen eines Rechtecks $ABCD$ gleich lang sind.",
+       "e": [
+        "Dreiecke $ABD$ und $BAC$ betrachten",
+        "$\\overline{AB}$ ist gemeinsam, $\\overline{AD}=\\overline{BC}$, die Winkel bei $A$ und $B$ sind rechte Winkel",
+        "kongruent nach SWS, also $\\overline{BD}=\\overline{AC}$"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Zwei rechtwinklige Dreiecke haben beide eine $10\\,\\mathrm{cm}$ lange Hypotenuse und eine $6\\,\\mathrm{cm}$ lange Kathete. Begründe, dass sie kongruent sind.",
+       "e": [
+        "Mit Pythagoras ist die zweite Kathete in beiden Dreiecken $\\sqrt{10^2-6^2}=8\\,\\mathrm{cm}$",
+        "alle drei Seiten stimmen überein: kongruent nach SSS",
+        "oder direkt SsW: Der rechte Winkel liegt der längsten Seite gegenüber"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gegeben ist das Dreieck $A(1\\mid 1)$, $B(5\\mid 1)$, $C(2\\mid 4)$. Gib die Eckpunkte eines dazu kongruenten Dreiecks an, das nicht durch Verschieben entsteht.",
+       "e": [
+        "z. B. Spiegelung an der $x$-Achse: $A'(1\\mid -1)$, $B'(5\\mid -1)$, $C'(2\\mid -4)$",
+        "oder Drehung um $180°$ um den Ursprung: $(-1\\mid -1)$, $(-5\\mid -1)$, $(-2\\mid -4)$",
+        "Spiegeln, Drehen und Verschieben ändern keine Längen und Winkel, die Seiten bleiben $4$, $\\sqrt{10}$ und $\\sqrt{18}$ (SSS)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Schreiner baut einen Fensterrahmen aus zwei gleich langen oberen und unteren und zwei gleich langen seitlichen Leisten. Er misst beide Diagonalen und sagt: „Sind sie gleich lang, ist der Rahmen rechtwinklig.“ Beurteile seine Methode.",
+       "e": [
+        "Die Methode stimmt",
+        "gegenüberliegende Seiten gleich lang: Der Rahmen ist ein Parallelogramm",
+        "bei gleich langen Diagonalen sind die Dreiecke $ABD$ und $BAC$ kongruent nach SSS, also sind die Winkel bei $A$ und $B$ gleich groß",
+        "im Parallelogramm ergänzen sie sich zu $180°$, also je $90°$",
+        "ohne gleich lange Gegenseiten reicht es nicht: Auch ein gleichschenkliges Trapez hat gleich lange Diagonalen"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Ein Handy ist $2\\,\\mathrm{km}$ von Funkmast A und $2{,}5\\,\\mathrm{km}$ von Funkmast B entfernt, die Masten stehen $3\\,\\mathrm{km}$ auseinander. Untersuche, ob die Position des Handys damit eindeutig festgelegt ist.",
+       "e": [
+        "Nein, es gibt zwei mögliche Positionen",
+        "nach SSS ist das Dreieck aus Masten und Handy in Form und Größe eindeutig, nicht aber seine Lage",
+        "das Handy kann auf beiden Seiten der Verbindungslinie der Masten liegen (Spiegelbild)",
+        "ein dritter Mast, der nicht auf dieser Linie steht, entscheidet"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Stimmen zwei Dreiecke in allen drei Winkeln und in zwei Seitenlängen überein, sind sie kongruent.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiel: Dreiecke mit den Seiten $8$, $12$, $18$ und $12$, $18$, $27$ (in cm), Streckfaktor $1{,}5$",
+        "gleiche Winkel (ähnlich), zwei gemeinsame Längen 12 cm und 18 cm, aber nicht kongruent",
+        "richtig wird die Aussage, wenn die gleich langen Seiten einander entsprechen (dann WSW)"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K4",
+       "f": "Ein Viereck soll genau nachgebaut werden, man hat nur ein Maßband. Untersuche, welche Längen man messen muss.",
+       "e": [
+        "Die vier Seiten und eine Diagonale",
+        "die Diagonale zerlegt das Viereck in zwei Dreiecke, die jeweils nach SSS festgelegt sind",
+        "die vier Seiten allein reichen nicht: Ein Viereck aus Stäben mit Gelenken lässt sich verschieben",
+        "zusätzlich muss man wissen, auf welcher Seite der Diagonale die Ecken liegen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Bruch- und Verhältnisgleichungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $\\frac{x}{12}=\\frac{3}{8}$ löst.",
+       "e": [
+        "$x=4{,}5$",
+        "beide Seiten mit 12 multiplizieren: $x=\\frac{3}{8}\\cdot 12=\\frac{36}{8}$",
+        "Probe: $\\frac{4{,}5}{12}=0{,}375=\\frac{3}{8}$"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man bei $\\frac{3}{x}=\\frac{4}{10}$ auf beiden Seiten den Kehrwert bilden darf.",
+       "e": [
+        "Zwei gleiche Zahlen (ungleich 0) haben auch gleiche Kehrwerte",
+        "dann steht $x$ im Zähler: $\\frac{x}{3}=\\frac{10}{4}$, also $x=7{,}5$",
+        "Voraussetzung: $x\\neq 0$, sonst ist der Bruch nicht definiert"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib die Aussage „$a$ verhält sich zu $b$ wie $3$ zu $5$“ als Gleichung an.",
+       "e": [
+        "$\\frac{a}{b}=\\frac{3}{5}$ oder $a:b=3:5$",
+        "gleichwertig: $5a=3b$ oder $a=0{,}6\\cdot b$",
+        "passende Paare z. B. $6$ und $10$ oder $1{,}5$ und $2{,}5$"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "In einem Teig sind Mehl und Zucker im Verhältnis $5:2$ gemischt. Berechne, wie viel Zucker man zu $350\\,\\mathrm{g}$ Mehl braucht.",
+       "e": [
+        "$140\\,\\mathrm{g}$ Zucker",
+        "Ansatz $\\frac{x}{350}=\\frac{2}{5}$, also $x=\\frac{2}{5}\\cdot 350$",
+        "oder: ein Anteil sind $350:5=70\\,\\mathrm{g}$, Zucker sind 2 Anteile"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ole löst $\\frac{x+4}{5}=\\frac{x}{3}$, multipliziert über Kreuz und schreibt $x+4\\cdot 3=5x$. Erkläre seinen Fehler.",
+       "e": [
+        "Klammer vergessen: Der ganze Zähler $x+4$ wird mit 3 multipliziert",
+        "richtig: $3\\cdot(x+4)=5x$, also $3x+12=5x$ und $x=6$",
+        "Oles Ergebnis $x=3$ fällt bei der Probe durch: $\\frac{7}{5}\\neq\\frac{3}{3}$"
+       ],
+       "fv": "Beim Multiplizieren eines Bruchs wird nur der erste Summand im Zähler multipliziert."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass man aus $\\frac{a}{b}=\\frac{c}{d}$ auch $\\frac{a}{c}=\\frac{b}{d}$ folgern darf (alle Zahlen ungleich 0).",
+       "e": [
+        "Beide Gleichungen sind gleichwertig zu $a\\cdot d=b\\cdot c$",
+        "oder: $\\frac{a}{b}=\\frac{c}{d}$ mit $b$ multiplizieren und durch $c$ teilen",
+        "Beispiel: $\\frac{2}{4}=\\frac{3}{6}$ und $\\frac{2}{3}=\\frac{4}{6}$",
+        "bei Strahlensätzen darf man deshalb Verhältnisse innerhalb einer Figur oder zwischen den Figuren ansetzen"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Mia erhält bei einer Strahlensatzaufgabe aus $\\frac{x}{4}=\\frac{6}{x+2}$ die Lösungen $x=4$ und $x=-6$. Beurteile, welche Lösung sie angeben muss.",
+       "e": [
+        "Nur $x=4$, denn $x$ ist eine Streckenlänge und muss positiv sein",
+        "beide Zahlen lösen die Gleichung: $x\\cdot(x+2)=24$, also $x^2+2x-24=0$",
+        "Probe: $\\frac{4}{4}=1=\\frac{6}{6}$"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Zwei Geschwister teilen $48$ Euro im Verhältnis $1:3$. Nora sagt: „Ich bekomme ein Drittel, also 16 Euro.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch: Sie bekommt 12 Euro, ihr Bruder 36 Euro",
+        "$1:3$ heißt: 4 gleiche Teile, Nora bekommt 1 Teil, also ein Viertel",
+        "Verhältnis Teil zu Teil ($1:3$) nicht mit Teil zum Ganzen ($1:4$) verwechseln"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Kim sagt: „Gilt $\\frac{a}{b}=\\frac{c}{d}$, dann hat auch $\\frac{a+c}{b+d}$ denselben Wert.“ Beurteile ihre Aussage.",
+       "e": [
+        "Die Aussage ist richtig (für positive Zahlen)",
+        "Beispiel: $\\frac{2}{3}=\\frac{4}{6}$ und $\\frac{2+4}{3+6}=\\frac{6}{9}=\\frac{2}{3}$",
+        "allgemein: $a=k\\cdot b$ und $c=k\\cdot d$, also $a+c=k\\cdot(b+d)$",
+        "Anwendung: Bei Strahlensätzen kann man Teilstrecken zu ganzen Strecken zusammenfassen"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ben stellt in einer V-Figur für eine Teilstrecke $x$ und die ganze Strecke $x+2$ die Gleichung $\\frac{x}{x+2}=\\frac{5}{4}$ auf und erhält $x=-10$. Beurteile seinen Ansatz.",
+       "e": [
+        "Der Ansatz kann nicht stimmen",
+        "für positive $x$ ist $x$ kleiner als $x+2$, der Bruch also immer kleiner als 1",
+        "$\\frac{5}{4}$ ist größer als 1, deshalb gibt es keine positive Lösung",
+        "vermutlich hat Ben die Verhältnisse vertauscht, richtig wäre z. B. $\\frac{x+2}{x}=\\frac{5}{4}$ mit $x=8$"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Jonas löst $\\frac{x}{x-3}=\\frac{3}{x-3}$ durch Multiplizieren mit $x-3$ und erhält $x=3$. Beurteile sein Ergebnis.",
+       "e": [
+        "Die Gleichung hat keine Lösung",
+        "für $x=3$ ist der Nenner 0, die Brüche sind nicht definiert",
+        "Multiplizieren mit $x-3$ ist nur erlaubt, wenn $x-3\\neq 0$ ist",
+        "deshalb vorher die Definitionsmenge festlegen oder die Probe machen"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Modellieren",
+       "k": "K3",
+       "f": "Ein Vater ist heute dreimal so alt wie seine Tochter. Untersuche, ob ihre Alter einmal im Verhältnis $2:1$ stehen werden.",
+       "e": [
+        "Ja, wenn die Tochter doppelt so alt ist wie heute",
+        "Tochter $t$, Vater $3t$, nach $n$ Jahren: $\\frac{3t+n}{t+n}=2$ ergibt $n=t$",
+        "Beispiel: heute 12 und 36 Jahre, in 12 Jahren 24 und 48 Jahre",
+        "danach nähert sich das Verhältnis immer mehr 1, erreicht es aber nie: Der Altersunterschied bleibt gleich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Flächeninhalt und Quadervolumen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man Flächeninhalte in $\\mathrm{cm^2}$ und Volumen in $\\mathrm{cm^3}$ angibt.",
+       "e": [
+        "Flächeninhalt: Anzahl der Einheitsquadrate mit $1\\,\\mathrm{cm}$ Seitenlänge, die hineinpassen",
+        "Volumen: Anzahl der Einheitswürfel mit $1\\,\\mathrm{cm}$ Kantenlänge",
+        "bei der Fläche werden zwei Längen multipliziert ($\\mathrm{cm}\\cdot\\mathrm{cm}$), beim Quader drei ($\\mathrm{cm}\\cdot\\mathrm{cm}\\cdot\\mathrm{cm}$)"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du den Flächeninhalt des Dreiecks $A(1\\mid 1)$, $B(7\\mid 3)$, $C(3\\mid 6)$ ohne Höhe bestimmst.",
+       "e": [
+        "Ergänzen zum achsenparallelen Rechteck von $x=1$ bis $7$ und $y=1$ bis $6$: $6\\cdot 5=30$",
+        "drei rechtwinklige Randdreiecke abziehen: $\\frac{6\\cdot 2}{2}+\\frac{4\\cdot 3}{2}+\\frac{2\\cdot 5}{2}=6+6+5=17$",
+        "Flächeninhalt $30-17=13$ Flächeneinheiten"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein quaderförmiger Sandkasten ist $2\\,\\mathrm{m}$ lang und $1{,}5\\,\\mathrm{m}$ breit und soll $30\\,\\mathrm{cm}$ hoch mit Sand gefüllt werden. Berechne, wie viel Liter Sand man braucht.",
+       "e": [
+        "$900$ Liter",
+        "$V=2\\,\\mathrm{m}\\cdot 1{,}5\\,\\mathrm{m}\\cdot 0{,}3\\,\\mathrm{m}=0{,}9\\,\\mathrm{m^3}$",
+        "$1\\,\\mathrm{m^3}=1000\\,\\mathrm{dm^3}=1000$ Liter"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Ein Quader hat das Volumen $120\\,\\mathrm{cm^3}$ und eine Grundfläche von $4\\,\\mathrm{cm}$ mal $5\\,\\mathrm{cm}$. Gib seine Höhe an.",
+       "e": [
+        "$h=6\\,\\mathrm{cm}$",
+        "$V=G\\cdot h$ mit $G=20\\,\\mathrm{cm^2}$",
+        "$h=\\frac{120}{20}=6$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein gleichschenkliges Trapez hat die parallelen Seiten $10\\,\\mathrm{cm}$ und $4\\,\\mathrm{cm}$ und $5\\,\\mathrm{cm}$ lange Schenkel. Max rechnet $\\frac{10+4}{2}\\cdot 5=35\\,\\mathrm{cm^2}$. Erkläre seinen Fehler.",
+       "e": [
+        "Er nimmt den schrägen Schenkel als Höhe, die Höhe steht aber senkrecht auf den parallelen Seiten",
+        "Überstand auf jeder Seite $\\frac{10-4}{2}=3\\,\\mathrm{cm}$, mit Pythagoras $h=\\sqrt{5^2-3^2}=4\\,\\mathrm{cm}$",
+        "richtig: $A=\\frac{10+4}{2}\\cdot 4=28\\,\\mathrm{cm^2}$"
+       ],
+       "fv": "Die schräge Seite wird als Höhe verwendet."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Bei einem Quader wird die Länge um 10 % vergrößert und die Breite um 10 % verkleinert, die Höhe bleibt. Lena sagt: „Das Volumen bleibt gleich.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch: Das Volumen wird um 1 % kleiner",
+        "neues Volumen $1{,}1\\cdot a\\cdot 0{,}9\\cdot b\\cdot c=0{,}99\\cdot a\\cdot b\\cdot c$",
+        "Beispiel: $10\\cdot 10\\cdot 5=500$ wird zu $11\\cdot 9\\cdot 5=495$ (in $\\mathrm{cm^3}$)"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Begründe, dass $1\\,\\mathrm{mm}$ Niederschlag einem Liter Wasser pro Quadratmeter entspricht.",
+       "e": [
+        "Das Regenwasser auf $1\\,\\mathrm{m^2}$ bildet einen Quader mit $1\\,\\mathrm{mm}$ Höhe",
+        "in Dezimetern: $10\\,\\mathrm{dm}\\cdot 10\\,\\mathrm{dm}\\cdot 0{,}01\\,\\mathrm{dm}=1\\,\\mathrm{dm^3}$",
+        "$1\\,\\mathrm{dm^3}=1$ Liter"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Stein wird in ein quaderförmiges Aquarium mit $50\\,\\mathrm{cm}$ mal $30\\,\\mathrm{cm}$ Grundfläche gelegt, der Wasserstand steigt um $0{,}8\\,\\mathrm{cm}$. Bestimme das Volumen des Steins.",
+       "e": [
+        "$1200\\,\\mathrm{cm^3}=1{,}2$ Liter",
+        "das verdrängte Wasser bildet einen Quader: $50\\cdot 30\\cdot 0{,}8=1200$",
+        "Annahme: Der Stein liegt ganz unter Wasser und es läuft nichts über"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Bei einem Trapez mit $a=8\\,\\mathrm{cm}$ und $h=5\\,\\mathrm{cm}$ wird die Seite $c$ immer kürzer, bis sie die Länge 0 hat. Beschreibe, was dabei mit der Figur und mit der Formel $A=\\frac{a+c}{2}\\cdot h$ passiert.",
+       "e": [
+        "Die Figur wird zum Dreieck mit Grundseite $a$ und Höhe $h$",
+        "die Formel wird zu $A=\\frac{a}{2}\\cdot h$, das ist die Dreiecksformel: $20\\,\\mathrm{cm^2}$",
+        "anderer Randfall $c=a$: Parallelogramm, die Formel wird zu $a\\cdot h$",
+        "die Trapezformel enthält Dreieck und Parallelogramm als Sonderfälle"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Container ist innen $12\\,\\mathrm{m}$ lang, $2{,}4\\,\\mathrm{m}$ breit und $2{,}6\\,\\mathrm{m}$ hoch. Lena teilt sein Volumen durch das Volumen eines würfelförmigen Kartons mit $45\\,\\mathrm{cm}$ Kantenlänge und sagt: „Es passen 821 Kartons hinein.“ Beurteile ihr Ergebnis.",
+       "e": [
+        "Zu viele: Das Volumen-Teilen ergibt nur eine obere Grenze",
+        "die Kartons passen nur ganz hinein: $12:0{,}45\\approx 26{,}7$, $2{,}4:0{,}45\\approx 5{,}3$, $2{,}6:0{,}45\\approx 5{,}8$",
+        "also $26\\cdot 5\\cdot 5=650$ Kartons, der Rest bleibt als Lücke frei",
+        "Lenas Rechnung stimmt nur, wenn die Maße genau aufgehen"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Trapez $ABCD$ mit den parallelen Seiten $a=\\overline{AB}$ und $c=\\overline{CD}$ wird durch die Diagonale $\\overline{AC}$ in zwei Dreiecke geteilt. Untersuche, in welchem Verhältnis die Flächeninhalte der beiden Dreiecke stehen.",
+       "e": [
+        "Im Verhältnis $a:c$",
+        "beide Dreiecke haben dieselbe Höhe $h$, den Abstand der Parallelen",
+        "$A_{ABC}=\\frac{1}{2}\\cdot a\\cdot h$ und $A_{ACD}=\\frac{1}{2}\\cdot c\\cdot h$, der Faktor $\\frac{1}{2}\\cdot h$ kürzt sich"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein quaderförmiges Gefäß, in das genau 1 Liter passt, kann beliebig niedrig sein.“",
+       "e": [
+        "Mathematisch richtig: $G\\cdot h=1000\\,\\mathrm{cm^3}$, je kleiner $h$, desto größer die Grundfläche $G$",
+        "bei $1\\,\\mathrm{mm}$ Höhe braucht man $G=\\frac{1000}{0{,}1}=10\\,000\\,\\mathrm{cm^2}=1\\,\\mathrm{m^2}$",
+        "bei $0{,}1\\,\\mathrm{mm}$ schon $10\\,\\mathrm{m^2}$",
+        "praktisch begrenzt: Riesige Grundfläche, das Wasser bildet keine so dünne Schicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Satz des Pythagoras",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Formuliere den Satz des Pythagoras für ein Dreieck $ABC$ mit dem rechten Winkel bei $C$.",
+       "e": [
+        "$a^2+b^2=c^2$",
+        "$c$ ist die Hypotenuse, sie liegt dem rechten Winkel gegenüber und ist die längste Seite",
+        "$a$ und $b$ sind die Katheten, sie bilden den rechten Winkel",
+        "gilt nur in rechtwinkligen Dreiecken"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Ein rechtwinkliges Dreieck hat eine $25\\,\\mathrm{cm}$ lange Hypotenuse und eine $7\\,\\mathrm{cm}$ lange Kathete. Beschreibe, wie du die andere Kathete berechnest.",
+       "e": [
+        "$b=24\\,\\mathrm{cm}$",
+        "Satz umstellen: $b^2=c^2-a^2=625-49=576$",
+        "Wurzel ziehen: $b=\\sqrt{576}=24$"
+       ],
+       "fv": "Die Quadrate werden addiert, obwohl die Hypotenuse gegeben ist."
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Bestimme den Abstand der Punkte $A(1\\mid -1)$ und $B(9\\mid 14)$.",
+       "e": [
+        "$\\overline{AB}=17$ Längeneinheiten",
+        "Steigungsdreieck mit den Katheten $9-1=8$ und $14-(-1)=15$",
+        "$\\sqrt{8^2+15^2}=\\sqrt{289}=17$"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Erkläre, wie du ohne Zeichnung prüfst, ob ein Dreieck mit den Seiten $9\\,\\mathrm{cm}$, $12\\,\\mathrm{cm}$ und $15\\,\\mathrm{cm}$ rechtwinklig ist.",
+       "e": [
+        "Umkehrung des Satzes des Pythagoras: Gilt $a^2+b^2=c^2$ für die längste Seite $c$, ist das Dreieck rechtwinklig",
+        "$9^2+12^2=81+144=225=15^2$",
+        "also rechtwinklig, der rechte Winkel liegt der 15-cm-Seite gegenüber"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Tom berechnet die Hypotenuse zu den Katheten $6\\,\\mathrm{cm}$ und $8\\,\\mathrm{cm}$ so: $\\sqrt{6^2+8^2}=6+8=14$. Erkläre seinen Fehler.",
+       "e": [
+        "Die Wurzel aus einer Summe ist nicht die Summe der Wurzeln",
+        "richtig: $\\sqrt{36+64}=\\sqrt{100}=10\\,\\mathrm{cm}$",
+        "Kontrolle: Zwei Seiten zusammen sind immer länger als die dritte, $14\\,\\mathrm{cm}$ kann nicht stimmen"
+       ],
+       "fv": "$\\sqrt{a^2+b^2}=a+b$"
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Von einem rechtwinkligen Dreieck kennt man zwei Seiten: $6\\,\\mathrm{cm}$ und $10\\,\\mathrm{cm}$. Ben sagt: „Die dritte Seite ist damit eindeutig.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch: Es gibt zwei Möglichkeiten",
+        "ist $10\\,\\mathrm{cm}$ die Hypotenuse: $\\sqrt{100-36}=8\\,\\mathrm{cm}$",
+        "sind beide Seiten Katheten: $\\sqrt{36+100}=\\sqrt{136}\\approx 11{,}7\\,\\mathrm{cm}$",
+        "eindeutig wird es erst, wenn man weiß, wo der rechte Winkel liegt"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "In einer V-Figur mit Scheitel $S$ ist $\\overline{AB}\\parallel\\overline{A'B'}$, der Winkel bei $A$ ist ein rechter. Es ist $\\overline{SA}=8\\,\\mathrm{cm}$, $\\overline{AB}=6\\,\\mathrm{cm}$ und $\\overline{SA'}=12\\,\\mathrm{cm}$. Bestimme $\\overline{SB'}$.",
+       "e": [
+        "$\\overline{SB'}=15\\,\\mathrm{cm}$",
+        "Pythagoras im Dreieck $SAB$: $\\overline{SB}=\\sqrt{8^2+6^2}=10\\,\\mathrm{cm}$",
+        "Streckfaktor $k=\\frac{12}{8}=1{,}5$, also $\\overline{SB'}=1{,}5\\cdot 10\\,\\mathrm{cm}$",
+        "oder: $\\overline{A'B'}=9\\,\\mathrm{cm}$ und Pythagoras im großen Dreieck"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Fernseher hat eine Bildschirmdiagonale von 55 Zoll ($1\\,\\mathrm{Zoll}=2{,}54\\,\\mathrm{cm}$) und das Format $16:9$. Bestimme Breite und Höhe des Bildschirms.",
+       "e": [
+        "Breite etwa $122\\,\\mathrm{cm}$, Höhe etwa $68\\,\\mathrm{cm}$",
+        "Ansatz: Breite $16x$, Höhe $9x$, Diagonale $\\sqrt{256x^2+81x^2}=\\sqrt{337}\\cdot x\\approx 18{,}36\\cdot x$",
+        "$18{,}36\\cdot x=55$ ergibt $x\\approx 3{,}0$, also etwa 48 Zoll mal 27 Zoll",
+        "umgerechnet: $47{,}9\\cdot 2{,}54\\approx 122$ und $27{,}0\\cdot 2{,}54\\approx 68{,}5$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Jana prüft ein Dreieck mit den Seiten $5\\,\\mathrm{cm}$, $6\\,\\mathrm{cm}$ und $8\\,\\mathrm{cm}$: $25+36=61$, aber $8^2=64$. Beurteile, was sie daraus über den größten Winkel schließen kann.",
+       "e": [
+        "Der größte Winkel (gegenüber der 8-cm-Seite) ist größer als $90°$, das Dreieck ist stumpfwinklig",
+        "bei einem rechten Winkel wäre die dritte Seite nur $\\sqrt{61}\\approx 7{,}8\\,\\mathrm{cm}$ lang",
+        "eine längere Gegenseite braucht einen weiter geöffneten Winkel",
+        "allgemein: $a^2+b^2<c^2$ stumpf, $=$ rechtwinklig, $>$ spitz"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine $1\\,\\mathrm{km}$ lange Schiene ist an beiden Enden fest. Im Sommer wird sie $1\\,\\mathrm{m}$ länger und knickt in der Mitte nach oben, sodass zwei gerade Stücke entstehen. Untersuche, wie hoch der Knick liegt.",
+       "e": [
+        "Etwa $22\\,\\mathrm{m}$ hoch, überraschend viel",
+        "halbe Länge vorher $500\\,\\mathrm{m}$, nachher $500{,}5\\,\\mathrm{m}$ (Hypotenuse)",
+        "$h=\\sqrt{500{,}5^2-500^2}=\\sqrt{500{,}25}\\approx 22{,}4\\,\\mathrm{m}$",
+        "Modellgrenzen: Echte Schienen biegen sich bogenförmig und eher seitlich, Dehnungsfugen verhindern das; die Größenordnung zeigt aber, warum man sie braucht"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Lea sagt: „Verlängert man alle Seiten eines rechtwinkligen Dreiecks um $1\\,\\mathrm{cm}$, ist das neue Dreieck wieder rechtwinklig.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: aus $6$, $8$, $10$ wird $7$, $9$, $11$ (in cm), und $49+81=130\\neq 121$",
+        "richtig wäre: alle Seiten mit demselben Faktor multiplizieren, $(ka)^2+(kb)^2=k^2\\cdot c^2=(kc)^2$",
+        "Addieren verändert die Verhältnisse und damit die Form, Multiplizieren erhält sie (Ähnlichkeit)"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Die Seitenlängen 3, 4 und 5 sind aufeinanderfolgende natürliche Zahlen und bilden ein rechtwinkliges Dreieck. Untersuche, ob es weitere solche Dreiecke gibt.",
+       "e": [
+        "Nein, 3, 4, 5 ist das einzige",
+        "Ansatz: $x^2+(x+1)^2=(x+2)^2$",
+        "vereinfacht $x^2-2x-3=0$, Lösungen $x=3$ und $x=-1$",
+        "$x=-1$ ist keine Länge, also bleibt nur $x=3$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Zentrische Streckung",
+   "titel": "Zentrische Streckung durchführen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du einen Punkt $P$ mit dem Streckzentrum $S$ und dem Streckfaktor $k=2{,}5$ streckst.",
+       "e": [
+        "Strahl von $S$ durch $P$ zeichnen",
+        "die Länge $\\overline{SP}$ messen",
+        "von $S$ aus $\\overline{SP'}=2{,}5\\cdot\\overline{SP}$ auf dem Strahl abtragen",
+        "$P'$ liegt auf demselben Strahl, von $S$ aus gesehen hinter $P$"
+       ],
+       "fv": "Die $k$-fache Länge wird ab $P$ statt ab $S$ abgetragen."
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib den Bildpunkt von $P(4\\mid 1)$ bei der zentrischen Streckung mit $S(2\\mid 3)$ und $k=3$ an.",
+       "e": [
+        "$P'(8\\mid -3)$",
+        "von $S$ nach $P$: 2 nach rechts, 2 nach unten",
+        "mal 3: von $S$ aus 6 nach rechts, 6 nach unten"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was der Streckfaktor $k=0{,}5$ über das Bild einer Figur aussagt.",
+       "e": [
+        "Das Bild ist eine Verkleinerung: Alle Strecken sind halb so lang",
+        "jeder Bildpunkt liegt halb so weit von $S$ entfernt wie sein Urpunkt, also zwischen $S$ und $P$",
+        "die Winkel bleiben gleich, Bildstrecken sind parallel zu den Originalstrecken"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bei einer zentrischen Streckung mit $S(0\\mid 0)$ und $k=2$ ist der Bildpunkt $P'(6\\mid -4)$. Gib den Punkt $P$ an.",
+       "e": [
+        "$P(3\\mid -2)$",
+        "$\\overline{SP'}=2\\cdot\\overline{SP}$, also ist $P$ halb so weit von $S$ entfernt",
+        "von $S$ nach $P'$: 6 nach rechts, 4 nach unten; die Hälfte davon führt zu $P$",
+        "gleichwertig: Streckung von $P'$ mit $k=0{,}5$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nils streckt $P(3\\mid 2)$ mit $S(1\\mid 1)$ und $k=2$. Er verdoppelt die Koordinaten und erhält $P'(6\\mid 4)$. Erkläre seinen Fehler.",
+       "e": [
+        "Koordinaten verdoppeln klappt nur, wenn $S$ im Ursprung liegt",
+        "verdoppelt werden muss der Weg von $S$ nach $P$: 2 nach rechts, 1 nach oben",
+        "von $S$ aus 4 nach rechts, 2 nach oben: $P'(5\\mid 3)$"
+       ],
+       "fv": "Strecken heißt „Koordinaten mal $k$“, unabhängig von der Lage von $S$."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Ein Quadrat mit 4 cm Seitenlänge wird mit $k=1{,}5$ gestreckt, das Streckzentrum ist der Mittelpunkt des Quadrats. Beschreibe die Lage des Bildes.",
+       "e": [
+        "Das Bild ist ein Quadrat mit 6 cm Seitenlänge und demselben Mittelpunkt",
+        "seine Seiten sind parallel zu denen des Originals",
+        "es umschließt das Original mit einem 1 cm breiten Rand ringsum",
+        "denn der Abstand vom Mittelpunkt zu jeder Seite wächst von 2 cm auf 3 cm"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei einer zentrischen Streckung ist jede Bildstrecke parallel zu ihrer Originalstrecke.“",
+       "e": [
+        "Richtig",
+        "Original und Bild bilden mit $S$ eine Strahlensatzfigur, die Dreiecke $SAB$ und $SA'B'$ sind ähnlich",
+        "Sonderfall: Liegt die Strecke auf einer Geraden durch $S$, liegt das Bild auf derselben Geraden",
+        "Folge: Winkel bleiben erhalten"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Bei der Gummiband-Methode sind zwei gleiche Gummibänder verknotet, ein Ende ist bei $S$ festgehalten, der Knoten fährt die Figur nach und ein Stift im anderen Ende zeichnet. Begründe, welcher Streckfaktor entsteht.",
+       "e": [
+        "$k=2$",
+        "$S$, Knoten und Stift liegen bei gespanntem Band immer auf einer Geraden",
+        "beide Bänder dehnen sich gleich, der Knoten liegt in der Mitte zwischen $S$ und Stift",
+        "der Stift ist also doppelt so weit von $S$ entfernt wie der Knoten: $\\overline{SP'}=2\\cdot\\overline{SP}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Beschreibe, was bei einer zentrischen Streckung mit $k=0$ mit einer Figur passiert.",
+       "e": [
+        "Alle Bildpunkte fallen auf $S$, denn $\\overline{SP'}=0\\cdot\\overline{SP}=0$",
+        "die Figur schrumpft auf einen Punkt",
+        "Form und Winkel gehen verloren, das Bild ist nicht ähnlich zur Figur",
+        "deshalb ist $k=0$ als Streckfaktor ausgeschlossen"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Eine Figur wird mit $S$ und $k=2$ gestreckt, das Bild danach noch einmal mit demselben $S$ und $k=3$. Untersuche, ob man das mit einer einzigen Streckung erreichen kann.",
+       "e": [
+        "Ja, mit $S$ und $k=6$",
+        "erst wird jeder Abstand von $S$ verdoppelt, dann verdreifacht: $3\\cdot 2=6$",
+        "allgemein: Bei gleichem Zentrum multiplizieren sich die Streckfaktoren",
+        "die Reihenfolge spielt keine Rolle"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Beamer wirft ein Bild an die Wand. Beurteile, ob das Wandbild eine zentrische Streckung des Bildes im Beamer ist.",
+       "e": [
+        "Als Modell brauchbar: Das Objektiv wirkt wie das Streckzentrum, die Lichtstrahlen gehen von dort aus",
+        "das gilt nur, wenn die Wand parallel zum Bild im Beamer steht",
+        "steht der Beamer schräg, wird das Bild zum Trapez verzerrt und ist nicht mehr ähnlich (Trapezkorrektur)",
+        "außerdem ist das Objektiv kein Punkt, das Modell ist eine Vereinfachung"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Lukas sagt: „Bei einer zentrischen Streckung mit $k=2$ liegt das Bild immer außerhalb der Figur.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch, es hängt von der Lage von $S$ ab",
+        "liegt $S$ in einem Dreieck oder auf seinem Rand, enthält das Bild das ganze Dreieck ($S$ bleibt fest, alles wird von $S$ weg vergrößert)",
+        "liegt $S$ knapp außerhalb, überlappen sich Bild und Figur teilweise",
+        "nur wenn $S$ weit genug außerhalb liegt, liegt das Bild ganz außerhalb"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Zentrische Streckung",
+   "titel": "Streckzentrum und Streckfaktor bestimmen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Ein Dreieck $ABC$ und sein Bild $A'B'C'$ sind gezeichnet. Beschreibe, wie du das Streckzentrum findest.",
+       "e": [
+        "Die Geraden durch $A$ und $A'$ sowie durch $B$ und $B'$ zeichnen",
+        "ihr Schnittpunkt ist das Streckzentrum $S$",
+        "zwei Geraden genügen, die Gerade durch $C$ und $C'$ dient zur Kontrolle: Sie muss auch durch $S$ gehen"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Bei einer zentrischen Streckung mit $S(1\\mid 2)$ wird $P(3\\mid 3)$ auf $P'(-3\\mid 0)$ abgebildet. Gib den Streckfaktor an.",
+       "e": [
+        "$k=-2$",
+        "von $S$ nach $P$: 2 nach rechts, 1 nach oben",
+        "von $S$ nach $P'$: 4 nach links, 2 nach unten, also doppelt so weit in die Gegenrichtung",
+        "Gegenrichtung bedeutet negatives Vorzeichen"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was ein negativer Streckfaktor bei einer zentrischen Streckung bedeutet.",
+       "e": [
+        "Der Bildpunkt liegt auf der Geraden durch $P$ und $S$, aber auf der anderen Seite von $S$",
+        "$|k|$ gibt an, wie viel Mal so lang die Bildstrecken sind",
+        "das Bild steht „auf dem Kopf“, es ist um $180°$ um $S$ gedreht",
+        "$k=-1$ ist eine Punktspiegelung an $S$"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Eine 5 cm lange Seite eines Dreiecks hat im Bild die Länge 2 cm, das Bild steht auf dem Kopf. Gib den Streckfaktor an.",
+       "e": [
+        "$k=-0{,}4$",
+        "Betrag: Bildlänge durch Originallänge, $\\frac{2}{5}=0{,}4$, also eine Verkleinerung",
+        "„auf dem Kopf“ heißt: Das Bild liegt auf der anderen Seite von $S$, $k$ ist negativ"
+       ],
+       "fv": "Der Streckfaktor wird als Originallänge durch Bildlänge berechnet ($2{,}5$ statt $0{,}4$)."
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Bei einer Streckung mit $S(0\\mid 0)$ wird $P(2\\mid 2)$ auf $P'(-3\\mid -3)$ abgebildet. Jana sagt: „$k=1{,}5$, denn $P'$ ist 1,5-mal so weit von $S$ entfernt wie $P$.“ Erkläre ihren Fehler.",
+       "e": [
+        "Jana hat nur den Betrag bestimmt und das Vorzeichen vergessen",
+        "$P'$ liegt auf der anderen Seite von $S$, also ist $k$ negativ",
+        "richtig: $k=-1{,}5$, Probe: $-1{,}5\\cdot 2=-3$"
+       ],
+       "fv": "Der Streckfaktor ist immer positiv, weil Längen positiv sind."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Die Strecke $A(1\\mid 1)$, $B(3\\mid 1)$ hat bei einer zentrischen Streckung die Bildstrecke $A'(4\\mid 4)$, $B'(0\\mid 4)$. Bestimme Streckzentrum und Streckfaktor.",
+       "e": [
+        "$S(2\\mid 2)$ und $k=-2$",
+        "die Gerade durch $A$ und $A'$ ist $y=x$, die Gerade durch $B$ und $B'$ ist $y=-x+4$; sie schneiden sich in $(2\\mid 2)$",
+        "$\\overline{A'B'}=4$ ist doppelt so lang wie $\\overline{AB}=2$, und $A'$, $B'$ liegen auf der anderen Seite von $S$",
+        "Probe: von $S$ nach $A$ $(-1\\mid -1)$, von $S$ nach $A'$ $(2\\mid 2)$"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ob $k$ negativ ist, sieht man immer daran, dass das Bild auf dem Kopf steht.“",
+       "e": [
+        "Bei unsymmetrischen Figuren stimmt das: $k<0$ dreht das Bild um $180°$",
+        "bei punktsymmetrischen Figuren (Quadrat, Rechteck, Kreis) sieht das gedrehte Bild aber genauso aus",
+        "sicher ist nur: Bei $k<0$ liegen Punkt und Bildpunkt auf verschiedenen Seiten von $S$",
+        "also besser einzelne Punktpaare und ihre Lage zu $S$ prüfen"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Quadrat $ABCD$ mit dem Mittelpunkt $M$ soll durch eine zentrische Streckung wieder auf sich selbst abgebildet werden, wobei $A$ auf $C$ fällt. Gib Streckzentrum und Streckfaktor an.",
+       "e": [
+        "$S=M$ und $k=-1$",
+        "$A$ und $C$ liegen auf einer Diagonalen, $M$ halbiert sie: $\\overline{MC}=\\overline{MA}$ in Gegenrichtung",
+        "dabei fällt auch $B$ auf $D$ und umgekehrt, das Quadrat geht in sich über (Punktspiegelung)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Ole sagt: „Kenne ich einen Punkt $P$ und seinen Bildpunkt $P'$, kann ich Streckzentrum und Streckfaktor bestimmen.“ Beurteile seine Aussage am Beispiel $P(2\\mid 1)$, $P'(6\\mid 3)$.",
+       "e": [
+        "Falsch: Es gibt unendlich viele passende Streckungen",
+        "$S$ muss nur auf der Geraden durch $P$ und $P'$ liegen",
+        "z. B. $S(0\\mid 0)$ mit $k=3$, $S(-2\\mid -1)$ mit $k=2$ oder $S(4\\mid 2)$ mit $k=-1$",
+        "man braucht zwei Punktpaare mit verschiedenen Verbindungsgeraden, deren Schnittpunkt ist $S$"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Eine Streckung mit $k=-2$ kann man durch eine Streckung mit $k=2$ und eine Punktspiegelung an $S$ ersetzen.“",
+       "e": [
+        "Richtig",
+        "die Streckung mit $k=2$ verdoppelt alle Abstände von $S$",
+        "die Punktspiegelung an $S$ (das ist $k=-1$) bringt jeden Punkt auf die andere Seite, ohne die Abstände zu ändern",
+        "zusammen: $(-1)\\cdot 2=-2$, die Reihenfolge ist egal"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Ein Dreieck wird um 5 cm nach rechts verschoben. Untersuche, ob es eine zentrische Streckung gibt, die das Dreieck auf das verschobene Dreieck abbildet.",
+       "e": [
+        "Nein",
+        "die Geraden durch Punkt und Bildpunkt sind parallel, sie schneiden sich nicht, es gibt kein $S$",
+        "gleich groß hieße $|k|=1$: $k=1$ lässt alles am Platz, $k=-1$ stellt das Dreieck auf den Kopf",
+        "bei einem verschobenen Quadrat geht es dagegen: Punktspiegelung ($k=-1$) am Mittelpunkt zwischen beiden Quadraten"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Pappfigur wirft im dunklen Raum einen Schatten an die Wand. Beurteile, ob man aus Figur und Schatten den Ort der Lampe bestimmen kann.",
+       "e": [
+        "Im Modell ja: Die Lampe ist das Streckzentrum, der Schatten das Bild der Figur",
+        "Linien von zwei Punkten der Figur zu ihren Schattenpunkten verlängern, sie treffen sich in der Lampe",
+        "Einschränkungen: Die Lampe ist kein Punkt (unscharfe Schattenränder), die Figur muss parallel zur Wand stehen",
+        "die Messung findet im Raum statt, nicht auf dem Papier, daher nur ungefähr"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Zentrische Streckung",
+   "titel": "Flächeninhalt bei Streckung: k²",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum der Flächeninhalt eines Rechtecks bei einer Streckung mit $k=3$ neunmal so groß wird.",
+       "e": [
+        "Länge und Breite werden beide 3-mal so lang",
+        "$A'=(3\\cdot a)\\cdot(3\\cdot b)=9\\cdot a\\cdot b$",
+        "anschaulich: In das Bild passen $3\\cdot 3=9$ Kopien des Originals"
+       ],
+       "fv": "Der Flächeninhalt wächst mit demselben Faktor wie die Längen."
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Dreieck mit dem Flächeninhalt $8\\,\\mathrm{cm^2}$ wird mit $k=2{,}5$ gestreckt. Berechne den Flächeninhalt des Bildes.",
+       "e": [
+        "$50\\,\\mathrm{cm^2}$",
+        "der Flächeninhalt wird $k^2$-fach: $2{,}5^2=6{,}25$",
+        "$6{,}25\\cdot 8\\,\\mathrm{cm^2}=50\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Das Bild einer Figur hat den 16-fachen Flächeninhalt des Originals. Gib den Streckfaktor an.",
+       "e": [
+        "$k=4$ (oder $k=-4$)",
+        "der Flächeninhalt wächst mit $k^2$, also $k^2=16$",
+        "die Längen sind nur 4-mal so lang, nicht 16-mal"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Gib an, wie sich der Flächeninhalt einer Figur bei einer Streckung mit $k=-2$ ändert.",
+       "e": [
+        "Er wird 4-mal so groß",
+        "Flächeninhalt mal $k^2=(-2)^2=4$",
+        "das negative Vorzeichen dreht das Bild nur um $180°$, die Größe hängt von $|k|$ ab"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Lena möchte ein Bild mit doppeltem Flächeninhalt und stellt am Kopierer 200 % ein. Erkläre ihren Fehler.",
+       "e": [
+        "200 % verdoppelt die Längen, also $k=2$",
+        "der Flächeninhalt wird dann $2^2=4$-mal so groß",
+        "für doppelten Flächeninhalt braucht man $k^2=2$, also $k=\\sqrt{2}\\approx 1{,}41$",
+        "richtig wäre etwa 141 % (wie beim Vergrößern von DIN A4 auf DIN A3)"
+       ],
+       "fv": "Doppelter Streckfaktor wird mit doppeltem Flächeninhalt gleichgesetzt."
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Pizza mit 30 cm Durchmesser kostet 9 Euro, eine gleich dicke mit 40 cm Durchmesser 14 Euro. Entscheide, welche Pizza im Verhältnis günstiger ist.",
+       "e": [
+        "Die große Pizza ist günstiger",
+        "die Pizzen sind ähnlich mit $k=\\frac{40}{30}=\\frac{4}{3}$, die Fläche ist $\\left(\\frac{4}{3}\\right)^2\\approx 1{,}78$-mal so groß",
+        "der Preis ist nur $\\frac{14}{9}\\approx 1{,}56$-mal so hoch",
+        "man muss die Kreisfläche dafür nicht ausrechnen"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Zwei ähnliche Dreiecke haben die Flächeninhalte $12\\,\\mathrm{cm^2}$ und $27\\,\\mathrm{cm^2}$. Die kürzeste Seite des kleinen Dreiecks ist 4 cm lang. Berechne die kürzeste Seite des großen.",
+       "e": [
+        "6 cm",
+        "$k^2=\\frac{27}{12}=2{,}25$, also $k=1{,}5$",
+        "kürzeste Seite: $1{,}5\\cdot 4\\,\\mathrm{cm}=6\\,\\mathrm{cm}$"
+       ],
+       "fv": "Das Flächenverhältnis $2{,}25$ wird direkt auf die Seiten angewendet."
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Auf einer Karte im Maßstab $1:10\\,000$ hat ein Waldstück den Flächeninhalt $6\\,\\mathrm{cm^2}$. Bestimme die wirkliche Fläche.",
+       "e": [
+        "$60\\,000\\,\\mathrm{m^2}$ (6 ha)",
+        "Längen in Wirklichkeit 10 000-mal so lang, Flächen $10\\,000^2=100\\,000\\,000$-mal so groß",
+        "$6\\,\\mathrm{cm^2}\\cdot 100\\,000\\,000=600\\,000\\,000\\,\\mathrm{cm^2}=60\\,000\\,\\mathrm{m^2}$",
+        "einfacher: 1 cm auf der Karte sind 100 m, also ist $1\\,\\mathrm{cm^2}$ gleich $100\\,\\mathrm{m}\\cdot 100\\,\\mathrm{m}=10\\,000\\,\\mathrm{m^2}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Tom sagt: „Die $k^2$-Regel gilt nur für Vielecke, bei Figuren mit krummen Rändern nicht.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch, sie gilt für jede Figur",
+        "man kann jede Figur näherungsweise mit kleinen Quadraten auslegen; jedes Quadrat wird $k^2$-mal so groß, also auch die Summe",
+        "Beispiel Kreis: Der Radius wird $k$-mal so lang, der Flächeninhalt $k^2$-mal so groß"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Untersuche, für welche Streckfaktoren der Flächeninhalt des Bildes kleiner ist als der des Originals.",
+       "e": [
+        "Für $-1<k<1$ (ohne $k=0$)",
+        "dann ist $k^2<1$, der Flächeninhalt schrumpft",
+        "für $k=1$ und $k=-1$ bleibt er gleich, für $|k|>1$ wächst er",
+        "auch negative $k$ wie $k=-0{,}5$ verkleinern (auf ein Viertel)"
+       ],
+       "fv": "Negative Streckfaktoren werden für Verkleinerungen gehalten."
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "In einem Film ist ein Riese in allen Maßen 10-mal so groß wie ein Mensch. Beurteile, ob er wie ein Mensch laufen könnte.",
+       "e": [
+        "Kaum: Sein Körper wäre wie ein gestreckter Mensch gebaut, das trägt nicht",
+        "das Volumen und damit das Gewicht wird $10^3=1000$-mal so groß",
+        "der Querschnitt der Knochen (eine Fläche) wird nur $10^2=100$-mal so groß",
+        "jeder Quadratzentimeter Knochen müsste 10-mal so viel tragen; große Tiere haben deshalb verhältnismäßig dickere Beine"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Bei einem Dreieck wird nur die Höhe verdoppelt, die Grundseite bleibt gleich. Beurteile, ob der Flächeninhalt nach der $k^2$-Regel 4-mal so groß wird.",
+       "e": [
+        "Nein, er wird nur doppelt so groß: $\\frac{1}{2}\\cdot g\\cdot 2h=2\\cdot\\frac{1}{2}\\cdot g\\cdot h$",
+        "das ist keine zentrische Streckung, das neue Dreieck ist nicht ähnlich",
+        "die $k^2$-Regel gilt nur, wenn alle Längen mit demselben Faktor $k$ gestreckt werden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Ähnlichkeit",
+   "titel": "Kongruenz und Ähnlichkeit unterscheiden",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, mit welchen Bewegungen man zwei kongruente Figuren genau aufeinanderlegen kann.",
+       "e": [
+        "Durch Verschieben, Drehen und Spiegeln (Umklappen) oder eine Kombination davon",
+        "dabei bleiben alle Längen, Winkel und der Flächeninhalt gleich",
+        "kongruent heißt deshalb deckungsgleich: gleiche Form und gleiche Größe",
+        "Vergrößern oder Verkleinern gehört nicht dazu"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Entscheide, ob das Dreieck $A(0\\mid 0)$, $B(4\\mid 0)$, $C(0\\mid 3)$ und das Dreieck $D(6\\mid 1)$, $E(6\\mid 9)$, $F(0\\mid 1)$ kongruent, ähnlich oder keins von beiden sind.",
+       "e": [
+        "Ähnlich, aber nicht kongruent",
+        "beide sind rechtwinklig: $ABC$ bei $A$ mit den Katheten 4 und 3, $DEF$ bei $D$ mit den Katheten 8 und 6",
+        "alle Seiten von $DEF$ sind doppelt so lang ($k=2$), die Winkel stimmen überein",
+        "verschieden groß, also nicht deckungsgleich"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass zwei kongruente Figuren immer auch ähnlich sind.",
+       "e": [
+        "Kongruente Figuren haben gleiche Winkel und gleich lange entsprechende Seiten",
+        "alle Seitenverhältnisse sind also 1, das ist ein gemeinsamer Faktor $k=1$",
+        "nach der Definition: mit $k=1$ strecken, das Bild ist zur anderen Figur kongruent",
+        "Kongruenz ist der Sonderfall der Ähnlichkeit mit $k=1$"
+       ],
+       "fv": "Ähnlich wird als „ähnlich, aber nicht gleich“ verstanden, kongruente Figuren gelten dann als nicht ähnlich."
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Nenne je ein Beispiel aus dem Alltag für kongruente und für ähnliche Figuren.",
+       "e": [
+        "Kongruent: z. B. zwei Briefmarken derselben Sorte, zwei Fliesen, zwei Seiten im selben Heft",
+        "ähnlich: z. B. ein Foto und seine Vergrößerung, ein Stadtplan und der Stadtgrundriss, ein Modellauto und das echte Auto",
+        "bei ähnlichen Figuren stimmen Form und Winkel überein, die Größe nicht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Mia sagt: „Zwei Quadrate sind immer kongruent, weil alle Winkel $90°$ und alle Seiten gleich lang sind.“ Erkläre ihren Fehler.",
+       "e": [
+        "„Alle Seiten gleich lang“ gilt nur innerhalb eines Quadrats, nicht zwischen zwei Quadraten",
+        "ein Quadrat mit 2 cm und eines mit 5 cm Seitenlänge sind nicht deckungsgleich",
+        "richtig ist: Zwei Quadrate sind immer ähnlich (gleiche Winkel, Seitenverhältnis überall gleich)",
+        "kongruent sind sie nur bei gleicher Seitenlänge"
+       ]
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Tim sagt: „Ein Dreieck und sein Spiegelbild sind nicht kongruent, weil man das Spiegelbild durch Verschieben und Drehen nicht auf das Dreieck legen kann.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch: Dreieck und Spiegelbild sind kongruent",
+        "auch Spiegeln gehört zu den Bewegungen, die Längen und Winkel erhalten",
+        "ausgeschnitten und umgedreht passt das Spiegelbild genau auf das Dreieck",
+        "richtig an Tims Beobachtung: Der Umlaufsinn der Ecken ist vertauscht"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Untersuche, ob das Bild einer Figur bei einer zentrischen Streckung mit $k=-1$ kongruent zur Figur ist.",
+       "e": [
+        "Ja, es ist kongruent",
+        "jede Strecke ist $|k|=1$-mal so lang, also gleich lang; die Winkel bleiben gleich",
+        "das Bild liegt auf der anderen Seite von $S$ und steht auf dem Kopf",
+        "die Streckung mit $k=-1$ ist eine Punktspiegelung an $S$, also eine Drehung um $180°$"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Zwei Vierecke, die in allen vier Seitenlängen übereinstimmen, sind kongruent.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: ein Quadrat mit 4 cm Seitenlänge und eine Raute mit 4 cm Seitenlänge und den Winkeln $60°$ und $120°$",
+        "die Seiten stimmen überein, die Winkel nicht",
+        "anders als beim Dreieck (SSS) legen vier Seiten ein Viereck nicht fest, es ist „wackelig“"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei ähnliche Figuren mit gleichem Umfang sind kongruent.“",
+       "e": [
+        "Richtig",
+        "bei ähnlichen Figuren ist jede Seite der einen $k$-mal so lang wie die entsprechende der anderen, also auch der Umfang",
+        "gleicher Umfang bedeutet $k=1$",
+        "mit $k=1$ sind alle entsprechenden Seiten gleich lang und die Winkel gleich: kongruent"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Zwei ähnliche Dreiecke haben beide eine 6 cm lange Seite. Beurteile, ob sie kongruent sein müssen.",
+       "e": [
+        "Nein, sie müssen nicht kongruent sein",
+        "Beispiel: Seiten 4 cm, 6 cm, 8 cm und Seiten 6 cm, 9 cm, 12 cm (ähnlich mit $k=1{,}5$)",
+        "die beiden 6-cm-Seiten entsprechen einander nicht",
+        "kongruent sind sie nur, wenn die gleich langen Seiten entsprechende Seiten sind (dann $k=1$)"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Lena sagt: „Zwei Legosteine derselben Sorte sind kongruent.“ Beurteile ihre Aussage.",
+       "e": [
+        "Als Modell sinnvoll: Die Steine sind in Form und Größe praktisch gleich und passen gleich gut",
+        "genau genommen nicht: Jedes hergestellte Teil weicht minimal ab (Fertigungstoleranz)",
+        "Kongruenz ist ein mathematischer Begriff für ideale Figuren",
+        "in der Praxis heißt „kongruent“: gleich im Rahmen der Messgenauigkeit"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Untersuche, ob es zwei Kreise gibt, die nicht ähnlich zueinander sind.",
+       "e": [
+        "Nein, alle Kreise sind zueinander ähnlich",
+        "ein Kreis mit Radius $r_1$ wird durch zentrische Streckung mit dem Faktor $k=\\frac{r_2}{r_1}$ zu einem Kreis mit Radius $r_2$",
+        "das Bild ist zum zweiten Kreis kongruent (gleicher Radius)",
+        "kongruent sind zwei Kreise genau dann, wenn ihre Radien gleich sind"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Ähnlichkeit",
+   "titel": "Ähnliche Vielecke",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was es bedeutet, dass zwei Vielecke ähnlich sind.",
+       "e": [
+        "Sie haben dieselbe Form, aber nicht unbedingt dieselbe Größe",
+        "alle entsprechenden Winkel sind gleich groß",
+        "alle entsprechenden Seiten stehen im selben Verhältnis $k$",
+        "Definition: Man kann das eine Vieleck so zentrisch strecken, dass das Bild zum anderen kongruent ist"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass ein Rechteck mit 4 cm × 10 cm und eines mit 6 cm × 15 cm ähnlich sind.",
+       "e": [
+        "Alle Winkel sind in beiden Rechtecken $90°$",
+        "kurze Seiten: $\\frac{6}{4}=1{,}5$, lange Seiten: $\\frac{15}{10}=1{,}5$",
+        "gleiche Winkel und gleiche Seitenverhältnisse, also ähnlich mit $k=1{,}5$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du zu einem gegebenen Fünfeck ein ähnliches Fünfeck mit doppelt so langen Seiten zeichnest.",
+       "e": [
+        "Zentrische Streckung mit $k=2$: ein Streckzentrum $S$ wählen, z. B. eine Ecke",
+        "für jede Ecke den Abstand von $S$ verdoppeln und die Bildpunkte verbinden",
+        "anderer Weg: Winkel übernehmen und jede Seite doppelt so lang zeichnen",
+        "Kontrolle: Bildseiten parallel und doppelt so lang"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Ein Modellauto ist im Maßstab $1:18$ gebaut. Erkläre, was das für Längen und Winkel des Modells bedeutet.",
+       "e": [
+        "Modell und Auto sind ähnlich mit $k=\\frac{1}{18}\\approx 0{,}056$",
+        "jede Länge des Modells ist der 18. Teil der echten Länge, z. B. 4,5 m Autolänge ergeben 25 cm",
+        "alle Winkel sind gleich, deshalb sieht das Modell „echt“ aus"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Lars sagt: „Zwei Rauten mit je 5 cm Seitenlänge sind immer ähnlich, weil alle Seitenverhältnisse 1 sind.“ Erkläre seinen Fehler.",
+       "e": [
+        "Bei Vielecken müssen gleiche Seitenverhältnisse und gleiche Winkel zusammen erfüllt sein",
+        "Rauten mit gleicher Seitenlänge können verschiedene Winkel haben",
+        "Gegenbeispiel: ein Quadrat mit 5 cm Seitenlänge und eine schmale Raute mit $40°$ und $140°$",
+        "nur bei Dreiecken reicht eine der beiden Bedingungen"
+       ],
+       "fv": "Was für Dreiecke gilt (eine Bedingung reicht), wird auf Vierecke übertragen."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Foto im Format 10 cm × 15 cm soll als Abzug im Format 13 cm × 18 cm bestellt werden. Untersuche, ob der Abzug ähnlich zum Foto ist.",
+       "e": [
+        "Nein, nicht ähnlich",
+        "$\\frac{13}{10}=1{,}3$, aber $\\frac{18}{15}=1{,}2$",
+        "das Bild muss beschnitten werden oder bekommt einen weißen Rand",
+        "ähnlich wäre z. B. 12 cm × 18 cm ($k=1{,}2$)"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass alle regelmäßigen Sechsecke zueinander ähnlich sind.",
+       "e": [
+        "In jedem regelmäßigen Sechseck sind alle Innenwinkel $120°$, also stimmen die Winkel überein",
+        "alle Seiten eines regelmäßigen Sechsecks sind gleich lang",
+        "das Verhältnis der Seitenlängen zweier Sechsecke ist deshalb für alle Seitenpaare gleich",
+        "gleiche Winkel und gleiche Seitenverhältnisse: ähnlich"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Pia meint: „Ein Bild mit 20 cm × 30 cm und einem 5 cm breiten Rahmen ringsum ist außen ähnlich zum Bild.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "außen misst der Rahmen 30 cm × 40 cm",
+        "$\\frac{30}{20}=1{,}5$, aber $\\frac{40}{30}\\approx 1{,}33$",
+        "ein gleich breiter Rand addiert zu allen Seiten dieselbe Länge, statt sie mit demselben Faktor zu multiplizieren"
+       ],
+       "fv": "Vergrößern wird als „überall gleich viel dazu“ verstanden."
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Das Vieleck $F_1$ ist ähnlich zu $F_2$, und $F_2$ ist ähnlich zu $F_3$. Beurteile, ob $F_1$ dann auch ähnlich zu $F_3$ ist.",
+       "e": [
+        "Ja",
+        "die Winkel von $F_1$ und $F_2$ stimmen überein, ebenso die von $F_2$ und $F_3$, also auch die von $F_1$ und $F_3$",
+        "die Seiten von $F_2$ sind $k_1$-mal so lang wie die von $F_1$, die von $F_3$ $k_2$-mal so lang wie die von $F_2$",
+        "also sind die Seiten von $F_3$ $k_1\\cdot k_2$-mal so lang wie die von $F_1$, z. B. $2\\cdot 1{,}5=3$"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Von einem Rechteck mit 10 cm × 16 cm wird ein Quadrat mit 10 cm Seitenlänge abgeschnitten. Untersuche, ob das Restrechteck zum Ausgangsrechteck ähnlich ist.",
+       "e": [
+        "Nein, aber fast",
+        "das Restrechteck misst 6 cm × 10 cm",
+        "$\\frac{10}{6}\\approx 1{,}67$, das Ausgangsrechteck hat $\\frac{16}{10}=1{,}6$",
+        "genau ähnlich wäre es bei einem Seitenverhältnis von etwa $1{,}618$ (goldenes Rechteck)"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Verlängert man bei einem Vieleck alle Seiten um 2 cm und behält die Winkel bei, ist das neue Vieleck nie ähnlich zum alten.“",
+       "e": [
+        "Falsch, es gibt Ausnahmen",
+        "bei Vielecken mit lauter gleich langen Seiten (z. B. Quadrat, gleichseitiges Dreieck, regelmäßiges Sechseck) entsteht ein ähnliches Vieleck",
+        "bei verschieden langen Seiten ändern sich die Verhältnisse: aus 2 cm × 4 cm wird 4 cm × 6 cm, $\\frac{4}{2}\\neq\\frac{6}{4}$",
+        "im Allgemeinen ist das neue Vieleck also nicht ähnlich"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Beurteile die Aussage: „Ein Kleinkind ist eine verkleinerte Ausgabe eines Erwachsenen.“",
+       "e": [
+        "Mathematisch nicht: Die Proportionen sind verschieden, Kind und Erwachsener sind nicht ähnlich",
+        "beim Kleinkind ist der Kopf etwa ein Viertel der Körpergröße, beim Erwachsenen etwa ein Siebtel bis ein Achtel",
+        "Beine und Arme sind beim Kind im Verhältnis kürzer",
+        "Ähnlichkeit würde verlangen, dass alle Längen mit demselben Faktor wachsen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Ähnlichkeit",
+   "titel": "Ähnlichkeitssätze für Dreiecke",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Gib die beiden Ähnlichkeitssätze für Dreiecke an.",
+       "e": [
+        "(1) Stimmen zwei Dreiecke in allen Winkeln überein, sind sie ähnlich",
+        "(2) Stehen alle drei Seitenpaare im selben Verhältnis, sind sie ähnlich",
+        "bei Dreiecken reicht eine der beiden Bedingungen, bei Vielecken braucht man beide"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Erkläre, warum man bei zwei Dreiecken nur zwei Winkel vergleichen muss, um Ähnlichkeit nachzuweisen.",
+       "e": [
+        "Die Innenwinkelsumme im Dreieck ist $180°$",
+        "stimmen zwei Winkel überein, ist auch der dritte gleich: $180°$ minus die beiden anderen",
+        "damit stimmen alle drei Winkel überein, Ähnlichkeitssatz (1) gilt"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du prüfst, ob die Dreiecke mit den Seiten 6 cm, 4 cm, 7 cm und 10,5 cm, 9 cm, 6 cm ähnlich sind.",
+       "e": [
+        "Seiten beider Dreiecke der Größe nach ordnen: 4, 6, 7 und 6, 9, 10,5",
+        "kürzeste zu kürzester, mittlere zu mittlerer, längste zu längster: $\\frac{6}{4}=\\frac{9}{6}=\\frac{10{,}5}{7}=1{,}5$",
+        "alle Verhältnisse gleich, also ähnlich nach Ähnlichkeitssatz (2) mit $k=1{,}5$"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Im Dreieck $ABC$ liegt $D$ auf $\\overline{AC}$ und $E$ auf $\\overline{BC}$, und $\\overline{DE}$ ist parallel zu $\\overline{AB}$. Begründe, dass die Dreiecke $ABC$ und $DEC$ ähnlich sind.",
+       "e": [
+        "Der Winkel bei $C$ gehört zu beiden Dreiecken",
+        "die Winkel bei $A$ und $D$ sind Stufenwinkel an Parallelen, also gleich groß; ebenso bei $B$ und $E$",
+        "alle Winkel stimmen überein: ähnlich nach Ähnlichkeitssatz (1)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Kim vergleicht die Dreiecke mit $a=4$, $b=6$, $c=8$ und $a=9$, $b=6$, $c=12$ (in cm), rechnet $\\frac{9}{4}$, $\\frac{6}{6}$, $\\frac{12}{8}$ und sagt: „Nicht ähnlich.“ Erkläre ihren Fehler.",
+       "e": [
+        "Kim vergleicht nach den Buchstaben, nicht nach entsprechenden Seiten",
+        "entsprechende Seiten findet man über die Größe (oder die gegenüberliegenden Winkel)",
+        "der Größe nach: 4, 6, 8 und 6, 9, 12, alle Verhältnisse $1{,}5$",
+        "die Dreiecke sind also ähnlich"
+       ],
+       "fv": "Seiten mit gleichem Namen werden für entsprechende Seiten gehalten."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Zwei Häuser haben symmetrische Giebel mit gleicher Dachneigung. Der erste Giebel ist 8 m breit, seine Dachschrägen sind 5 m lang. Der zweite ist 12 m breit. Berechne die Länge seiner Dachschrägen.",
+       "e": [
+        "7,5 m",
+        "gleiche Dachneigung heißt gleiche Basiswinkel, also stimmen alle Winkel überein: ähnlich nach Satz (1)",
+        "$k=\\frac{12}{8}=1{,}5$, Dachschräge $1{,}5\\cdot 5\\,\\mathrm{m}=7{,}5\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Gegenbeispiel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Zwei rechtwinklige Dreiecke sind immer ähnlich.“",
+       "e": [
+        "Falsch",
+        "ein gemeinsamer Winkel ($90°$) reicht nicht, es braucht einen zweiten",
+        "Gegenbeispiel: Winkel $90°$, $45°$, $45°$ und $90°$, $30°$, $60°$",
+        "richtig wäre: Rechtwinklige Dreiecke mit einem weiteren gleichen Winkel sind ähnlich"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Dreieck hat die Seiten 5 cm, 6 cm und 8 cm. Ein ähnliches Dreieck hat den Umfang 38 cm. Bestimme seine Seitenlängen.",
+       "e": [
+        "10 cm, 12 cm und 16 cm",
+        "Umfang des ersten Dreiecks: 19 cm",
+        "alle Seiten wachsen mit demselben Faktor, also auch der Umfang: $k=\\frac{38}{19}=2$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Stimmen zwei Dreiecke in zwei Seitenverhältnissen überein, sind sie ähnlich.“",
+       "e": [
+        "Falsch, zwei Verhältnisse reichen allein nicht",
+        "Beispiel: Seiten 4 cm und 6 cm mit $30°$ dazwischen, und Seiten 8 cm und 12 cm mit $90°$ dazwischen",
+        "die Verhältnisse sind $\\frac{8}{4}=\\frac{12}{6}=2$, die Formen aber verschieden",
+        "ähnlich sind sie, wenn auch das dritte Verhältnis stimmt (Satz (2)) oder der eingeschlossene Winkel gleich ist"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Ein Dreieck hat einen Winkel von $100°$, ein anderes einen Winkel von $80°$. Untersuche, ob die beiden Dreiecke ähnlich sein können.",
+       "e": [
+        "Nein",
+        "ähnlich hieße: Beide Dreiecke haben dieselben drei Winkel",
+        "dann hätte ein Dreieck die Winkel $100°$ und $80°$, zusammen schon $180°$",
+        "für den dritten Winkel bliebe $0°$, das ist kein Dreieck"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "K4",
+       "f": "Mia misst zwei gezeichnete Dreiecke aus und erhält die Seitenverhältnisse 1,49, 1,52 und 1,50. Beurteile, ob die Dreiecke ähnlich sind.",
+       "e": [
+        "Wahrscheinlich ja, wenn sie als ähnlich gezeichnet sein sollen",
+        "gezeichnete Längen kann man nur auf etwa 1 mm genau messen, das erklärt kleine Abweichungen",
+        "streng mathematisch sind verschiedene Verhältnisse nicht ähnlich",
+        "sicherer: zusätzlich zwei Winkel messen oder mit gegebenen Maßen rechnen"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Zwei Dreiecke sind ähnlich mit dem Faktor $k$. Begründe, dass dann auch ihre entsprechenden Höhen im Verhältnis $k$ stehen.",
+       "e": [
+        "Jede Höhe zerlegt ihr Dreieck in zwei rechtwinklige Teildreiecke",
+        "ein Teildreieck im einen und das entsprechende im anderen Dreieck haben den rechten Winkel und einen Winkel des großen Dreiecks gemeinsam, sind also ähnlich",
+        "ihre Hypotenusen sind entsprechende Dreiecksseiten im Verhältnis $k$",
+        "also stehen auch die Höhen (Katheten) im Verhältnis $k$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Strahlensätze",
+   "titel": "Strahlensätze: Streckenlängen berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Gib den 1. Strahlensatz für zwei Strahlen mit dem Anfangspunkt $S$ an, die von den Parallelen $\\overline{AB}$ und $\\overline{A'B'}$ geschnitten werden.",
+       "e": [
+        "Die Abschnitte auf dem einen Strahl stehen im selben Verhältnis wie die entsprechenden Abschnitte auf dem anderen Strahl",
+        "$\\frac{\\overline{SA'}}{\\overline{SA}}=\\frac{\\overline{SB'}}{\\overline{SB}}$",
+        "Voraussetzung: $\\overline{AB}$ und $\\overline{A'B'}$ sind parallel"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Verfahren vergleichen",
+       "k": "K1",
+       "f": "Beschreibe, woran du erkennst, ob du für eine gesuchte Länge den 1. oder den 2. Strahlensatz brauchst.",
+       "e": [
+        "Liegen gesuchte und gegebene Strecken nur auf den Strahlen: 1. Strahlensatz",
+        "liegt die gesuchte oder eine gegebene Strecke auf einer der Parallelen: 2. Strahlensatz",
+        "beim 2. Strahlensatz müssen die Strahlenabschnitte bei $S$ beginnen"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "In einer V-Figur mit $\\overline{AB}\\parallel\\overline{A'B'}$ ist $\\overline{SA}=2{,}5\\,\\mathrm{cm}$, $\\overline{SA'}=4\\,\\mathrm{cm}$ und $\\overline{AB}=3\\,\\mathrm{cm}$. Beschreibe, wie du $\\overline{A'B'}$ berechnest.",
+       "e": [
+        "$\\overline{A'B'}=4{,}8\\,\\mathrm{cm}$",
+        "$\\overline{A'B'}$ liegt auf einer Parallelen: 2. Strahlensatz",
+        "$\\frac{\\overline{A'B'}}{3}=\\frac{4}{2{,}5}=1{,}6$, also $\\overline{A'B'}=1{,}6\\cdot 3\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Erkläre, was bei der X-Figur anders ist als bei der V-Figur.",
+       "e": [
+        "Bei der X-Figur liegt $S$ zwischen den beiden Parallelen, die Geraden kreuzen sich in $S$",
+        "die Strahlensätze gelten genauso, mit den Abschnitten ab $S$",
+        "das zweite Dreieck steht „auf dem Kopf“: zentrische Streckung mit negativem $k$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "In einer V-Figur ist $\\overline{SA}=4\\,\\mathrm{cm}$, $\\overline{SA'}=10\\,\\mathrm{cm}$ und $\\overline{AB}=6\\,\\mathrm{cm}$. Kim rechnet $\\frac{x}{6}=\\frac{4}{10}$ und erhält $\\overline{A'B'}=2{,}4\\,\\mathrm{cm}$. Erkläre ihren Fehler.",
+       "e": [
+        "Kim hat ein Verhältnis falsch herum aufgestellt",
+        "richtig: $\\frac{x}{6}=\\frac{10}{4}$, also $\\overline{A'B'}=15\\,\\mathrm{cm}$",
+        "Plausibilität: $A'$ liegt weiter von $S$ weg als $A$, also muss $\\overline{A'B'}$ länger sein als $\\overline{AB}$",
+        "Tipp: Beide Brüche gleich aufbauen, z. B. „außen durch innen“"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "In einer V-Figur ist $\\overline{AB}=4\\,\\mathrm{cm}$, $\\overline{A'B'}=10\\,\\mathrm{cm}$ und $\\overline{SA'}=15\\,\\mathrm{cm}$. Berechne $\\overline{AA'}$.",
+       "e": [
+        "$\\overline{AA'}=9\\,\\mathrm{cm}$",
+        "2. Strahlensatz: $\\frac{\\overline{SA}}{15}=\\frac{4}{10}$, also $\\overline{SA}=6\\,\\mathrm{cm}$",
+        "dann $\\overline{AA'}=\\overline{SA'}-\\overline{SA}=15\\,\\mathrm{cm}-6\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Beim 1. Strahlensatz darf ich auch die Teilstrecken zwischen den Parallelen benutzen, beim 2. Strahlensatz nicht.“",
+       "e": [
+        "Richtig",
+        "1. Strahlensatz: Mit $\\overline{SA'}=k\\cdot\\overline{SA}$ und $\\overline{SB'}=k\\cdot\\overline{SB}$ gilt auch $\\overline{AA'}=(k-1)\\cdot\\overline{SA}$, ebenso auf dem anderen Strahl, also $\\frac{\\overline{AA'}}{\\overline{SA}}=\\frac{\\overline{BB'}}{\\overline{SB}}$",
+        "2. Strahlensatz: Die Parallelen stehen im Verhältnis $\\overline{SA'}:\\overline{SA}$, nicht im Verhältnis $\\overline{AA'}:\\overline{SA}$"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Zwei Strahlen gehen von $S$ aus. Es ist $\\overline{SA}=3\\,\\mathrm{cm}$, $\\overline{SA'}=7{,}5\\,\\mathrm{cm}$, $\\overline{SB}=4\\,\\mathrm{cm}$ und $\\overline{SB'}=10\\,\\mathrm{cm}$. Untersuche, ob $\\overline{AB}$ und $\\overline{A'B'}$ parallel sind.",
+       "e": [
+        "Ja, sie sind parallel",
+        "$\\frac{7{,}5}{3}=2{,}5$ und $\\frac{10}{4}=2{,}5$",
+        "stehen die Abschnitte ab $S$ auf beiden Strahlen im selben Verhältnis, sind die Strecken parallel (Umkehrung des 1. Strahlensatzes)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Gilt $\\frac{\\overline{A'B'}}{\\overline{AB}}=\\frac{\\overline{SA'}}{\\overline{SA}}$, dann sind $\\overline{AB}$ und $\\overline{A'B'}$ parallel.“",
+       "e": [
+        "Falsch, der 2. Strahlensatz lässt sich nicht umkehren",
+        "ein Kreis um $A'$ mit dem Radius $\\overline{A'B'}$ kann den zweiten Strahl in zwei Punkten schneiden, nur einer liefert die Parallele",
+        "Beispiel (Winkel bei $S$ etwa $53°$): $\\overline{SA}=5$, $\\overline{SA'}=10$, $\\overline{SB}=2$; für $\\overline{SB'}=4$ und für $\\overline{SB'}=8$ ist $\\overline{A'B'}$ jeweils doppelt so lang wie $\\overline{AB}$",
+        "parallel nur bei $\\overline{SB'}=4$; die Parallelität prüft man mit den Abschnitten auf den Strahlen"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Erläutere, wie die Strahlensätze mit der zentrischen Streckung zusammenhängen.",
+       "e": [
+        "Die Streckung mit Zentrum $S$ und $k=\\frac{\\overline{SA'}}{\\overline{SA}}$ bildet $A$ auf $A'$ und $B$ auf $B'$ ab",
+        "1. Strahlensatz: Alle Abstände von $S$ werden mit demselben $k$ multipliziert",
+        "2. Strahlensatz: Die Bildstrecke $\\overline{A'B'}$ ist parallel und $|k|$-mal so lang wie $\\overline{AB}$",
+        "X-Figur entspricht einem negativen Streckfaktor"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Drei Strahlen gehen von $S$ aus und werden von zwei Parallelen in $A$, $B$, $C$ und $A'$, $B'$, $C'$ geschnitten. Begründe, dass $\\frac{\\overline{A'B'}}{\\overline{AB}}=\\frac{\\overline{B'C'}}{\\overline{BC}}$ gilt.",
+       "e": [
+        "Beide Brüche sind gleich $\\frac{\\overline{SB'}}{\\overline{SB}}$",
+        "linker Bruch: 2. Strahlensatz mit den Strahlen durch $A$ und $B$",
+        "rechter Bruch: 2. Strahlensatz mit den Strahlen durch $B$ und $C$",
+        "die Parallelen werden also im selben Verhältnis geteilt, wie bei einer zentrischen Streckung"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "In einer V-Figur wird die Parallele durch $A'$ und $B'$ immer näher an $S$ geschoben, dann durch $S$ hindurch auf die andere Seite. Beschreibe, wie sich $\\overline{A'B'}$ und der Streckfaktor dabei verändern.",
+       "e": [
+        "$\\overline{A'B'}$ wird immer kürzer, $k=\\frac{\\overline{SA'}}{\\overline{SA}}$ wird kleiner",
+        "geht die Parallele durch $S$, ist $\\overline{A'B'}=0$ und $k=0$, es gibt keine Strahlensatzfigur",
+        "auf der anderen Seite entsteht eine X-Figur: $k$ ist negativ, $\\overline{A'B'}$ wächst wieder"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Strahlensätze",
+   "titel": "Strahlensätze in Sachsituationen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein 1,5 m langer, senkrechter Stab wirft einen 2 m langen Schatten. Ein Baum wirft zur selben Zeit einen 18 m langen Schatten. Berechne die Höhe des Baums.",
+       "e": [
+        "13,5 m",
+        "Stab und Baum stehen senkrecht, die Sonnenstrahlen sind parallel: ähnliche Dreiecke bzw. Strahlensatzfigur",
+        "$\\frac{h}{1{,}5}=\\frac{18}{2}=9$, also $h=9\\cdot 1{,}5\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du beim Lösen einer Sachaufgabe mit den Strahlensätzen vorgehst.",
+       "e": [
+        "Skizze anfertigen und die bekannten Längen eintragen",
+        "Strahlensatzfigur suchen: Zentrum $S$ und zwei parallele Strecken (V- oder X-Figur)",
+        "passenden Strahlensatz als Verhältnisgleichung aufstellen und lösen",
+        "Ergebnis mit Einheit angeben und auf Plausibilität prüfen"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Münze mit 16 mm Durchmesser deckt den Vollmond genau ab, wenn man sie 1,77 m vor das Auge hält. Der Mond ist etwa 384 000 km entfernt. Bestimme den Monddurchmesser.",
+       "e": [
+        "Etwa 3 470 km",
+        "das Auge ist $S$, Münze und Monddurchmesser sind (näherungsweise) parallel: 2. Strahlensatz",
+        "$\\frac{d}{16\\,\\mathrm{mm}}=\\frac{384\\,000\\,\\mathrm{km}}{1{,}77\\,\\mathrm{m}}$, also $d=\\frac{16}{1770}\\cdot 384\\,000\\,\\mathrm{km}\\approx 3\\,471\\,\\mathrm{km}$",
+        "Münze und Abstand in derselben Einheit (mm) rechnen"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Mit einem Försterdreieck (gleichschenklig-rechtwinklig) peilt man über die schräge Seite die Baumspitze an. Erkläre, warum man die Baumhöhe dann ohne Rechnung angeben kann.",
+       "e": [
+        "Die Peillinie ist um $45°$ geneigt",
+        "das Dreieck aus Auge, Stamm (auf Augenhöhe) und Baumspitze ist ähnlich zum Försterdreieck, also auch gleichschenklig",
+        "Höhe über Augenhöhe = Abstand zum Baum",
+        "Baumhöhe = Abstand zum Baum + Augenhöhe"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine 1,60 m große Person steht 3 m von einer 4 m hohen Straßenlaterne entfernt. Berechne die Länge ihres Schattens.",
+       "e": [
+        "2 m",
+        "Zentrum $S$ ist die Schattenspitze, Laterne und Person sind parallel (senkrecht)",
+        "mit Schattenlänge $x$: $\\frac{x}{x+3}=\\frac{1{,}6}{4}$",
+        "$4x=1{,}6x+4{,}8$, also $2{,}4x=4{,}8$ und $x=2$"
+       ],
+       "fv": "Die 3 m werden als Abstand ab $S$ eingesetzt, obwohl sie zwischen Laterne und Person liegen."
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Lea steht am Flussufer genau gegenüber einem Baum, geht 30 m am Ufer entlang und steckt einen Stab. Nach weiteren 10 m geht sie senkrecht vom Ufer weg, bis Stab und Baum in einer Linie liegen. Das sind 8 m. Bestimme die Breite des Flusses.",
+       "e": [
+        "24 m",
+        "X-Figur mit dem Stab als $S$; die Flussbreite und die 8-m-Strecke stehen beide senkrecht zum Ufer, also parallel",
+        "2. Strahlensatz: $\\frac{b}{8}=\\frac{30}{10}$, also $b=3\\cdot 8\\,\\mathrm{m}$",
+        "gemessen wird vom Ufer bis zum Baum, nicht ganz bis zum Wasserrand drüben"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Jonas misst um 10 Uhr den Schatten eines Fahnenmasts und um 12 Uhr den Schatten seines 1-m-Stabs. Erkläre, warum seine Rechnung für die Masthöhe nicht stimmt.",
+       "e": [
+        "Die Sonne steht um 12 Uhr höher als um 10 Uhr, die Schatten sind mittags kürzer",
+        "die Sonnenstrahlen haben dann eine andere Richtung, die Dreiecke sind nicht ähnlich",
+        "das Verhältnis Höhe zu Schatten ist nur zur selben Zeit gleich",
+        "hier ist der Stabschatten zu kurz gemessen, die Masthöhe wird zu groß"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Ein 2 m langer Stab wirft einen 1,6 m langen Schatten, ein Turm zur selben Zeit einen 20 m langen. Ben erhält für den Turm eine Höhe von 16 m. Beurteile sein Ergebnis, bevor du nachrechnest.",
+       "e": [
+        "Bens Ergebnis kann nicht stimmen",
+        "der Stab ist länger als sein Schatten, also muss auch der Turm höher als 20 m sein",
+        "Ben hat das Verhältnis vertauscht ($20\\cdot\\frac{1{,}6}{2}$)",
+        "richtig: $h=20\\cdot\\frac{2}{1{,}6}=25$, der Turm ist 25 m hoch"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Messung beurteilen",
+       "k": "K3",
+       "f": "Bei einer Flussbreitenmessung mit einer X-Figur stehen die beiden Strecken am Ufer im Verhältnis 30 m zu 3 m. Beurteile, ob das eine günstige Wahl ist.",
+       "e": [
+        "Eher ungünstig",
+        "die Flussbreite ist das Zehnfache der kurzen Querstrecke, jeder Messfehler dort wird verzehnfacht",
+        "schon 10 cm Fehler bei der 3-m-Strecke ändern das Ergebnis um etwa 3 %",
+        "besser: Strecken mit ähnlicher Länge (z. B. 30 m zu 20 m), wenn genug Platz am Ufer ist"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Bei der Höhenbestimmung mit Schatten rechnet man mit ähnlichen Dreiecken. Beurteile die Annahmen, die man dabei macht.",
+       "e": [
+        "Sonnenstrahlen sind parallel: gut erfüllt, weil die Sonne sehr weit entfernt ist",
+        "Stab und Baum stehen senkrecht, der Boden ist eben und waagerecht: oft nur ungefähr",
+        "die Schattenspitze ist scharf: in Wirklichkeit gibt es einen unscharfen Halbschatten",
+        "der Baumschatten beginnt in der Mitte des Stamms, gemessen wird aber meist ab dem Stammrand"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Auf einem Foto ist ein 1,80 m großer Mann 2 cm hoch und ein Turm 15 cm. Lea schließt: „Der Turm ist 13,5 m hoch.“ Beurteile ihren Schluss.",
+       "e": [
+        "Nur richtig, wenn Mann und Turm gleich weit von der Kamera entfernt sind",
+        "die Kamera ist das Zentrum $S$: Je weiter ein Gegenstand entfernt ist, desto kleiner wird er abgebildet",
+        "steht der Turm weiter hinten als der Mann (üblich), ist er in Wirklichkeit höher als 13,5 m",
+        "man bräuchte die Entfernungen beider zur Kamera"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Eine 1,60 m große Person steht 3 m von einer Laterne entfernt. Untersuche, wie sich ihr Schatten verändert, wenn die Laterne immer niedriger wird.",
+       "e": [
+        "Der Schatten wird immer länger: bei 4 m Laterne 2 m, bei 3 m etwa 3,4 m, bei 2 m schon 12 m",
+        "allgemein $x=\\frac{1{,}6\\cdot 3}{H-1{,}6}$ mit der Laternenhöhe $H$ in m",
+        "bei $H=1{,}6$ m verlaufen die Lichtstrahlen über den Kopf waagerecht, der Schatten endet nicht",
+        "dann gibt es keinen Schnittpunkt $S$, keine Strahlensatzfigur mehr"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

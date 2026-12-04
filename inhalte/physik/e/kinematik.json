@@ -1,0 +1,2999 @@
+{
+ "fach": "physik",
+ "stufe": "e",
+ "titel": "Kinematik",
+ "quelle": "Lerntheke e/kinematik (Checkliste)",
+ "niveaus": [
+  "gN",
+  "eN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "SI-Einheiten und Vorsätze",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g1-e-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum das Kilogramm unter den SI-Basiseinheiten eine Sonderrolle hat.",
+       "e": [
+        "einzige Basiseinheit, die selbst schon einen Vorsatz trägt (kilo $=10^3$)",
+        "Vorsätze werden deshalb an das Gramm gehängt: $1\\,\\mathrm{mg}=10^{-3}\\,\\mathrm g=10^{-6}\\,\\mathrm{kg}$",
+        "beim Umrechnen in die Basiseinheit also erst in Gramm denken, dann durch $1000$ teilen"
+       ],
+       "fv": "„Milli heißt $10^{-3}$, also ist $1\\,\\mathrm{mg}=10^{-3}\\,\\mathrm{kg}$.“"
+      },
+      {
+       "id": "g1-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "EG",
+       "f": "Eine Abstandssonde liefert 50 Messwerte pro Sekunde, der Wagen fährt mit $0{,}80\\,\\mathrm{m/s}$. Geben Sie an, wie weit der Wagen zwischen zwei Messwerten fährt.",
+       "e": [
+        "$1{,}6\\,\\mathrm{cm}=1{,}6\\cdot10^{-2}\\,\\mathrm m$",
+        "zeitlicher Abstand $\\Delta t=\\frac{1}{50}\\,\\mathrm s=20\\,\\mathrm{ms}=2\\cdot10^{-2}\\,\\mathrm s$",
+        "$\\Delta s=0{,}80\\,\\mathrm{m/s}\\cdot2\\cdot10^{-2}\\,\\mathrm s=1{,}6\\cdot10^{-2}\\,\\mathrm m$",
+        "die Sonde löst die Bewegung also im Zentimeterbereich auf"
+       ]
+      },
+      {
+       "id": "g1-e-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie $8\\,\\mathrm{cm/ms}$ in SI-Basiseinheiten umrechnen.",
+       "e": [
+        "Ergebnis: $80\\,\\mathrm{m/s}$",
+        "jeden Vorsatz durch seine Zehnerpotenz ersetzen: $\\frac{8\\cdot10^{-2}\\,\\mathrm m}{10^{-3}\\,\\mathrm s}$",
+        "Zehnerpotenzen zusammenfassen: $10^{-2}:10^{-3}=10^{1}$",
+        "ein Vorsatz im Nenner wirkt umgekehrt: milli im Nenner vergrößert den Zahlenwert"
+       ]
+      },
+      {
+       "id": "g1-e-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Prozessor arbeitet mit der Taktfrequenz $3{,}2\\,\\mathrm{GHz}$. Geben Sie die Dauer eines Takts mit passendem Vorsatz an.",
+       "e": [
+        "$T=\\frac{1}{3{,}2\\cdot10^{9}\\,\\mathrm{Hz}}\\approx3{,}1\\cdot10^{-10}\\,\\mathrm s=0{,}31\\,\\mathrm{ns}$ (oder $310\\,\\mathrm{ps}$)",
+        "$1\\,\\mathrm{Hz}=1\\,\\mathrm{s^{-1}}$: Der Kehrwert macht aus giga ($10^{9}$) den Faktor $10^{-9}$, also nano",
+        "zur Größenordnung: Licht kommt in dieser Zeit nur etwa $9\\,\\mathrm{cm}$ weit"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Mitschüler rechnet: $1\\,\\mathrm{g/cm^3}=\\frac{0{,}001\\,\\mathrm{kg}}{0{,}01\\,\\mathrm{m^3}}=0{,}1\\,\\mathrm{kg/m^3}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $1000\\,\\mathrm{kg/m^3}$",
+        "der Vorsatz wird mit potenziert: $1\\,\\mathrm{cm^3}=(10^{-2}\\,\\mathrm m)^3=10^{-6}\\,\\mathrm{m^3}$",
+        "$\\frac{10^{-3}\\,\\mathrm{kg}}{10^{-6}\\,\\mathrm{m^3}}=10^{3}\\,\\mathrm{kg/m^3}$",
+        "Plausibilität: Ein Kubikmeter Wasser hat eine Masse von einer Tonne"
+       ]
+      },
+      {
+       "id": "g1-e-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Eine Mitschülerin schreibt die Einheit der Geschwindigkeit als $\\mathrm{ms^{-1}}$. Beurteilen Sie diese Schreibweise.",
+       "e": [
+        "missverständlich: $\\mathrm{ms^{-1}}$ ohne Abstand bedeutet „pro Millisekunde“, also $10^{3}\\,\\mathrm{s^{-1}}$",
+        "gemeint ist $\\mathrm{m\\,s^{-1}}$ bzw. $\\mathrm{m/s}$, Meter mal Sekunde hoch minus eins",
+        "Regel: Vorsätze stehen ohne Abstand vor der Einheit, zwischen zwei Einheiten steht ein Abstand oder ein Malpunkt"
+       ]
+      },
+      {
+       "id": "g1-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Schülerin setzt in $a=\\frac{2s}{t^2}$ die Strecke in Millimetern und die Zeit in Millisekunden ein und erhält $0{,}0016$. Geben Sie die Beschleunigung in $\\mathrm{m/s^2}$ an.",
+       "e": [
+        "$a=1{,}6\\,\\mathrm{m/s^2}$",
+        "das Ergebnis hat die Einheit $\\mathrm{mm/ms^2}$, der Vorsatz im Nenner wird quadriert",
+        "$1\\,\\mathrm{mm/ms^2}=\\frac{10^{-3}\\,\\mathrm m}{10^{-6}\\,\\mathrm{s^2}}=10^{3}\\,\\mathrm{m/s^2}$",
+        "Probe z. B. mit $s=800\\,\\mathrm{mm}$, $t=1000\\,\\mathrm{ms}$: $\\frac{2\\cdot0{,}80\\,\\mathrm m}{(1{,}0\\,\\mathrm s)^2}=1{,}6\\,\\mathrm{m/s^2}$"
+       ]
+      },
+      {
+       "id": "g1-e-2-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie Sie mit einem Lineal die Dicke eines Blatts Kopierpapier möglichst genau bestimmen.",
+       "e": [
+        "viele Blätter stapeln, z. B. eine Packung mit 500 Blatt, und die Stapelhöhe messen (etwa $5\\,\\mathrm{cm}$)",
+        "durch die Anzahl teilen: $d=\\frac{5{,}0\\,\\mathrm{cm}}{500}=0{,}10\\,\\mathrm{mm}=1{,}0\\cdot10^{-4}\\,\\mathrm m$",
+        "die Ableseungenauigkeit von etwa $1\\,\\mathrm{mm}$ verteilt sich auf 500 Blatt: nur $2\\cdot10^{-6}\\,\\mathrm m=2\\,\\mu\\mathrm m$ pro Blatt",
+        "Stapel leicht zusammendrücken, sonst zählt Luft zwischen den Blättern mit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Setzt man in $F=m\\cdot a$ die Masse in Gramm ein, erhält man die Kraft in Millinewton.“",
+       "e": [
+        "richtig, solange $a$ in $\\mathrm{m/s^2}$ eingesetzt wird",
+        "$1\\,\\mathrm g\\cdot1\\,\\mathrm{m/s^2}=10^{-3}\\,\\mathrm{kg\\cdot m/s^2}=10^{-3}\\,\\mathrm N=1\\,\\mathrm{mN}$: Vorsätze gehen wie Faktoren durch die Rechnung",
+        "mit $a$ in $\\mathrm{cm/s^2}$ wäre die Einheit $\\mathrm{g\\cdot cm/s^2}=10^{-5}\\,\\mathrm N$, das Ergebnis müsste umgerechnet werden",
+        "allgemein: Nur mit den kohärenten SI-Einheiten stehen in physikalischen Gleichungen keine Umrechnungsfaktoren"
+       ]
+      },
+      {
+       "id": "g1-e-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Untersuchen Sie, ob man eine Temperatur von $20\\,\\mathrm{°C}$ und eine Temperaturänderung von $20\\,\\mathrm{°C}$ auf dieselbe Weise in Kelvin umrechnet.",
+       "e": [
+        "nein",
+        "Temperatur: Der Nullpunkt ist verschoben, $T=(20+273{,}15)\\,\\mathrm K=293{,}15\\,\\mathrm K$",
+        "Temperaturänderung: Die Skalenschritte sind gleich groß, $\\Delta T=20\\,\\mathrm K$",
+        "Umrechnen ist also nicht immer Multiplizieren mit einem Faktor; Änderungsraten wie $15\\,\\mathrm{°C/min}$ sind gleich $15\\,\\mathrm{K/min}$"
+       ]
+      },
+      {
+       "id": "g1-e-3-3",
+       "art": "Modelle vergleichen",
+       "k": "B",
+       "f": "Bis 2019 war das Kilogramm durch einen Metallzylinder bei Paris festgelegt, seitdem über die Planck-Konstante. Beurteilen Sie diese Änderung.",
+       "e": [
+        "Vorteil: Eine Naturkonstante ist überall und jederzeit gleich, die Einheit lässt sich in jedem entsprechend ausgestatteten Labor darstellen",
+        "der Zylinder war ein Einzelstück: Vergleiche nur an einem Ort, und er konnte sich durch Abrieb oder Ablagerungen verändern (Abweichungen zu den Kopien im Mikrogrammbereich)",
+        "Nachteil: Die Messung über die Planck-Konstante ist aufwendig und wenig anschaulich",
+        "derselbe Weg wie bei Meter und Sekunde, die schon vorher über die Lichtgeschwindigkeit und eine Atomschwingung festgelegt waren"
+       ]
+      },
+      {
+       "id": "g1-e-3-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Ein Mensch hat in seinem Leben etwa eine Milliarde Herzschläge.“",
+       "e": [
+        "Abschätzung: 80 Jahre $\\approx80\\cdot3{,}2\\cdot10^{7}\\,\\mathrm s\\approx2{,}5\\cdot10^{9}\\,\\mathrm s$",
+        "Ruhepuls 60 bis 80 Schläge pro Minute, also etwa $1\\,\\mathrm{s^{-1}}$: rund $2{,}5$ bis $3{,}4\\cdot10^{9}$ Schläge",
+        "die Größenordnung $10^{9}$ stimmt, die Aussage unterschätzt aber eher (etwa drei Milliarden)",
+        "unsicher sind Lebensdauer und Puls (Schlaf, Sport, Kindheit) – für eine Größenordnung reicht die Abschätzung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Rechnen mit Größengleichungen, Einheitenprobe",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g2-e-1-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Zeigen Sie, dass $\\mathrm{N/kg}$ und $\\mathrm{m/s^2}$ dieselbe Einheit sind.",
+       "e": [
+        "aus $F=m\\cdot a$: $1\\,\\mathrm N=1\\,\\mathrm{kg\\cdot m/s^2}$",
+        "$\\frac{\\mathrm N}{\\mathrm{kg}}=\\frac{\\mathrm{kg\\cdot m/s^2}}{\\mathrm{kg}}=\\mathrm{m/s^2}$",
+        "deshalb ist $g=9{,}81\\,\\mathrm{N/kg}$ (Kraft pro Masse) dasselbe wie die Fallbeschleunigung $9{,}81\\,\\mathrm{m/s^2}$"
+       ]
+      },
+      {
+       "id": "g2-e-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie an der Gewitterregel „Sekunden zwischen Blitz und Donner geteilt durch drei ergibt die Entfernung“ den Unterschied zwischen Zahlenwertgleichung und Größengleichung.",
+       "e": [
+        "die Regel ist eine Zahlenwertgleichung: Sie stimmt nur, wenn man die Zeit in Sekunden einsetzt, und liefert die Entfernung in Kilometern",
+        "dahinter steht die Größengleichung $d=v_{Schall}\\cdot t$ mit $v_{Schall}\\approx343\\,\\mathrm{m/s}\\approx\\frac13\\,\\mathrm{km/s}$",
+        "eine Größengleichung gilt bei jeder Einheitenwahl, weil die Einheiten mitgerechnet werden",
+        "Beispiel: $3\\,\\mathrm s$ ergibt $d\\approx343\\,\\mathrm{m/s}\\cdot3\\,\\mathrm s\\approx1\\,\\mathrm{km}$"
+       ]
+      },
+      {
+       "id": "g2-e-1-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Rechnung für einen Bremsweg liefert ein Ergebnis mit der Einheit $\\mathrm{m^2/s}$. Deuten Sie dieses Ergebnis.",
+       "e": [
+        "die Rechnung ist sicher falsch: Ein Weg hat die Einheit $\\mathrm m$",
+        "es ist ein Faktor mit der Einheit $\\mathrm{m/s}$ zu viel, z. B. $v^2\\cdot t$ statt $v\\cdot t$",
+        "den Zahlenwert nicht weiterverwenden, sondern die Formel prüfen"
+       ]
+      },
+      {
+       "id": "g2-e-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Für eine Wurfbahn gilt $s_y=-0{,}40\\,\\frac{1}{\\mathrm m}\\cdot s_x^2+2{,}0\\,\\mathrm m$. Begründen Sie, warum der Faktor vor $s_x^2$ die Einheit $\\frac{1}{\\mathrm m}$ haben muss.",
+       "e": [
+        "jeder Summand muss wie $s_y$ die Einheit $\\mathrm m$ haben",
+        "$s_x^2$ hat die Einheit $\\mathrm{m^2}$, also braucht der Faktor $\\frac{1}{\\mathrm m}$: $\\frac{1}{\\mathrm m}\\cdot\\mathrm{m^2}=\\mathrm m$",
+        "passt zur Herkunft $\\frac{g}{2v_0^2}$: $\\frac{\\mathrm{m/s^2}}{\\mathrm{m^2/s^2}}=\\frac{1}{\\mathrm m}$ (hier mit $v_0\\approx3{,}5\\,\\mathrm{m/s}$)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Wenn die Einheitenprobe stimmt, ist die Formel richtig.“",
+       "e": [
+        "falsch: Die Einheitenprobe ist nur eine notwendige Bedingung",
+        "Zahlenfaktoren und Vorzeichen fallen nicht auf: $s=a\\,t^2$ statt $s=\\frac12\\,a\\,t^2$ besteht die Probe",
+        "ebenso vertauschte Größen gleicher Einheit, z. B. Fallhöhe statt Wurfweite",
+        "umgekehrt gilt: Schlägt die Probe fehl, ist die Formel sicher falsch"
+       ],
+       "fv": "„Die Einheit stimmt, also ist das Ergebnis richtig.“"
+      },
+      {
+       "id": "g2-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Mitschüler berechnet die Fallzeit aus $h=1{,}25\\,\\mathrm m$ mit $t=\\sqrt{2\\,h\\cdot g}$ und erhält $5{,}0\\,\\mathrm s$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $t=\\sqrt{\\frac{2h}{g}}\\approx0{,}50\\,\\mathrm s$",
+        "die Einheitenprobe deckt den Fehler auf: $\\sqrt{\\mathrm m\\cdot\\mathrm{m/s^2}}=\\mathrm{m/s}$ – eine Geschwindigkeit, keine Zeit",
+        "die Sekunde wurde einfach angehängt, statt die Einheiten mitzurechnen",
+        "auch die Plausibilität spricht dagegen: $5\\,\\mathrm s$ Fallzeit für gut einen Meter ist viel zu lang"
+       ]
+      },
+      {
+       "id": "g2-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Für die Luftwiderstandskraft gilt $F_L=\\frac12\\,c_w\\,\\rho\\,A\\,v^2$. Zeigen Sie mit einer Einheitenprobe, dass der Luftwiderstandsbeiwert $c_w$ keine Einheit hat.",
+       "e": [
+        "$\\rho\\,A\\,v^2$ hat die Einheit $\\frac{\\mathrm{kg}}{\\mathrm{m^3}}\\cdot\\mathrm{m^2}\\cdot\\frac{\\mathrm{m^2}}{\\mathrm{s^2}}=\\frac{\\mathrm{kg\\cdot m}}{\\mathrm{s^2}}=\\mathrm N$",
+        "das ist schon die Einheit der Kraft, für $c_w$ bleibt keine Einheit übrig",
+        "$c_w$ ist eine reine Zahl, die von der Form des Körpers abhängt (Auto etwa $0{,}3$)"
+       ]
+      },
+      {
+       "id": "g2-e-2-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Erläutern Sie, warum Auswertungen in Excel besonders anfällig für Einheitenfehler sind.",
+       "e": [
+        "Excel rechnet nur mit Zahlenwerten, also mit Zahlenwertgleichungen; eine Einheitenprobe findet nicht statt",
+        "Einheiten stehen höchstens im Spaltenkopf und gehen beim Kopieren oder Weiterrechnen leicht verloren, z. B. Zeit in $\\mathrm{ms}$ aus der Messsoftware, Strecke in $\\mathrm{cm}$",
+        "Gegenmaßnahme: Einheit in jede Spaltenüberschrift, vor dem Rechnen in SI-Einheiten umrechnen, Ergebnisse auf Plausibilität prüfen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-e-3-1",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Die Fallzeit im Vakuum hängt höchstens von der Fallhöhe $h$, von $g$ und von der Masse $m$ ab. Begründen Sie allein mit den Einheiten, wie die Fallzeit von diesen Größen abhängen muss.",
+       "e": [
+        "$\\frac{h}{g}$ hat die Einheit $\\frac{\\mathrm m}{\\mathrm{m/s^2}}=\\mathrm{s^2}$, also $t\\sim\\sqrt{\\frac{h}{g}}$",
+        "die Masse kann nicht vorkommen: Keine andere Größe enthält $\\mathrm{kg}$, das sich herauskürzen könnte",
+        "den Zahlenfaktor ($\\sqrt2$) liefert die Einheitenbetrachtung nicht, dafür braucht man das Bewegungsgesetz",
+        "Folgerung ohne Rechnung: vierfache Höhe, doppelte Fallzeit"
+       ]
+      },
+      {
+       "id": "g2-e-3-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum in Ausdrücken wie $10^{x}$ oder $\\sin x$ die Größe $x$ keine Einheit haben darf.",
+       "e": [
+        "der Wert hinge sonst von der Einheitenwahl ab: $x=1\\,\\mathrm m$ ergäbe $10^{1}$, dieselbe Länge als $x=100\\,\\mathrm{cm}$ ergäbe $10^{100}$",
+        "eine physikalische Aussage darf nicht davon abhängen, ob man in Metern oder Zentimetern rechnet",
+        "dort stehen deshalb nur Verhältnisse gleichartiger Größen, z. B. ein Winkel als Bogenlänge durch Radius",
+        "die Einheitenprobe umfasst also auch: Argumente solcher Funktionen müssen einheitenlos sein"
+       ]
+      },
+      {
+       "id": "g2-e-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Vergleichen Sie Einheitenprobe und Grenzfallbetrachtung als Kontrolle für die Formel $s_W=v_0\\cdot\\sqrt{\\frac{2h}{g}}$ für die Wurfweite beim waagerechten Wurf.",
+       "e": [
+        "Einheitenprobe: $\\mathrm{\\frac ms}\\cdot\\sqrt{\\frac{\\mathrm m}{\\mathrm{m/s^2}}}=\\mathrm{\\frac ms}\\cdot\\mathrm s=\\mathrm m$ – prüft, ob die Formel in sich stimmig ist",
+        "Grenzfälle: $v_0=0$ oder $h=0$ ergibt $s_W=0$; größeres $g$ ergibt kürzere Weite; doppelte Abwurfgeschwindigkeit, doppelte Weite – prüft die Struktur der Abhängigkeiten",
+        "beide ergänzen sich, aber beide übersehen einen falschen Zahlenfaktor wie die $2$ unter der Wurzel",
+        "den Faktor sichern nur die Herleitung oder eine Messung"
+       ]
+      },
+      {
+       "id": "g2-e-3-4",
+       "art": "Modell beurteilen",
+       "k": "FW",
+       "f": "Die Fahrschul-Faustformel für den Bremsweg lautet $s_B=\\left(\\frac{v}{10}\\right)^2$ mit $v$ in $\\mathrm{km/h}$ und $s_B$ in $\\mathrm m$. Untersuchen Sie, mit welcher Bremsverzögerung diese Formel rechnet.",
+       "e": [
+        "$a\\approx3{,}9\\,\\mathrm{m/s^2}$",
+        "Vergleich mit der Größengleichung $s_B=\\frac{v^2}{2a}$, z. B. bei $100\\,\\mathrm{km/h}\\approx27{,}8\\,\\mathrm{m/s}$: Faustformel $100\\,\\mathrm m$, also $a=\\frac{(27{,}8\\,\\mathrm{m/s})^2}{2\\cdot100\\,\\mathrm m}\\approx3{,}9\\,\\mathrm{m/s^2}$",
+        "das gilt für jede Geschwindigkeit, weil beide Formeln $s_B\\sim v^2$ enthalten",
+        "realistisch für eine normale Bremsung; bei einer Gefahrenbremsung (etwa doppelte Verzögerung) halbiert sich der Weg"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Formeln umstellen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g3-e-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, in welcher Reihenfolge Sie $s=\\frac12\\,a\\,t^2+s_0$ nach $t$ umstellen.",
+       "e": [
+        "$t=\\sqrt{\\frac{2\\,(s-s_0)}{a}}$",
+        "die Rechenschritte beim Berechnen von $s$ rückwärts umkehren: zuerst $-s_0$, dann $\\cdot2$, dann $:a$, zuletzt die Wurzel",
+        "typischer Fehler: $s_0$ erst nach dem Wurzelziehen abziehen oder die Klammer um $s-s_0$ vergessen"
+       ]
+      },
+      {
+       "id": "g3-e-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum man beim Umstellen von $s=\\frac12\\,a\\,t^2$ nach $t$ nur die positive Wurzel verwendet.",
+       "e": [
+        "die Gleichung beschreibt eine Bewegung, die bei $t=0$ aus der Ruhe beginnt; nur $t\\ge0$ gehört zum Vorgang",
+        "die negative Lösung ist mathematisch richtig: Die Parabel ist symmetrisch, $s$ wäre zur Zeit $-t$ genauso groß",
+        "physikalisch hieße das, der Körper wäre vorher in Gegenrichtung gerollt und bis $t=0$ zum Stillstand abgebremst worden – das ist nicht der betrachtete Vorgang"
+       ]
+      },
+      {
+       "id": "g3-e-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Die Gleichung $a=\\frac{2\\,(s-v_0\\,t)}{t^2}$ ist durch Umstellen entstanden. Geben Sie die ursprüngliche Gleichung an.",
+       "e": [
+        "$s=\\frac12\\,a\\,t^2+v_0\\,t$",
+        "Rückweg: $\\cdot t^2$, $:2$, $+v_0\\,t$",
+        "das Zeit-Ort-Gesetz der gleichmäßig beschleunigten Bewegung mit Anfangsgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "g3-e-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Wagen rollt reibungsfrei eine Rampe aus der Höhe $h$ hinab und erreicht unten $v=\\sqrt{2\\,g\\,h}$. Geben Sie an, aus welcher Höhe er starten muss, damit er unten doppelt so schnell ist.",
+       "e": [
+        "aus der vierfachen Höhe $4h$",
+        "umgestellt: $h=\\frac{v^2}{2g}$, die Höhe ist proportional zu $v^2$",
+        "$(2v)^2=4v^2$, also vierfache Höhe"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Mitschülerin stellt $v=\\sqrt{v_x^2+v_y^2}$ nach $v_y$ um und erhält $v_y=v-v_x$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Wurzel aus einer Summe ist nicht die Summe der Wurzeln",
+        "richtig: quadrieren, $v_x^2$ abziehen, Wurzel ziehen: $v_y=\\sqrt{v^2-v_x^2}$",
+        "Gegenbeispiel: $v=5\\,\\mathrm{m/s}$ und $v_x=3\\,\\mathrm{m/s}$ ergeben $v_y=4\\,\\mathrm{m/s}$, nicht $2\\,\\mathrm{m/s}$"
+       ],
+       "fv": "„Wurzel und Quadrat heben sich auf, auch bei einer Summe.“"
+      },
+      {
+       "id": "g3-e-2-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Ein Wagen soll auf der Fahrbahn aus der Ruhe auf $0{,}80\\,\\mathrm m$ Strecke die Geschwindigkeit $1{,}2\\,\\mathrm{m/s}$ erreichen. Bestimmen Sie die nötige Beschleunigung.",
+       "e": [
+        "$a=0{,}90\\,\\mathrm{m/s^2}$",
+        "zwei Gleichungen $v=a\\,t$ und $s=\\frac12\\,a\\,t^2$, die Zeit ist unbekannt",
+        "$t=\\frac{v}{a}$ einsetzen: $s=\\frac{v^2}{2a}$, also $a=\\frac{v^2}{2s}=\\frac{(1{,}2\\,\\mathrm{m/s})^2}{2\\cdot0{,}80\\,\\mathrm m}$",
+        "alternativ über die mittlere Geschwindigkeit $\\frac v2$: $t=\\frac{2s}{v}\\approx1{,}3\\,\\mathrm s$, dann $a=\\frac{v}{t}$"
+       ]
+      },
+      {
+       "id": "g3-e-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Ein Mitschüler stellt immer erst die Formel um und setzt dann Werte ein, eine Mitschülerin setzt erst ein und stellt dann um. Beurteilen Sie beide Vorgehensweisen.",
+       "e": [
+        "beide sind mathematisch korrekt",
+        "erst umstellen: Die allgemeine Formel erlaubt Einheitenprobe und Grenzfallbetrachtung, ist wiederverwendbar, Zwischenergebnisse werden nicht gerundet",
+        "erst einsetzen: bei unübersichtlichen Gleichungen manchmal einfacher, aber Einheiten und Zwischenrundungen werden leicht zur Fehlerquelle",
+        "bei vielen Messwerten (Excel) ist die umgestellte Formel klar im Vorteil"
+       ]
+      },
+      {
+       "id": "g3-e-2-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Stellen Sie die Bahngleichung $s_y=-\\frac{g}{2\\,v_0^2}\\,s_x^2+h_0$ des waagerechten Wurfs nach $v_0$ um.",
+       "e": [
+        "$v_0=s_x\\cdot\\sqrt{\\frac{g}{2\\,(h_0-s_y)}}$",
+        "zuerst nach dem Bruch auflösen: $h_0-s_y=\\frac{g\\,s_x^2}{2\\,v_0^2}$",
+        "dann $v_0^2$ isolieren und die positive Wurzel ziehen",
+        "sinnvoll nur für $s_y<h_0$: Der Körper ist gefallen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-e-3-1",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ein Auto bremst aus $v_0=10\\,\\mathrm{m/s}$ mit $a=-2\\,\\mathrm{m/s^2}$. Die Gleichung $16\\,\\mathrm m=\\frac12\\,a\\,t^2+v_0\\,t$ liefert $t=2\\,\\mathrm s$ und $t=8\\,\\mathrm s$. Deuten Sie die beiden Lösungen.",
+       "e": [
+        "$t=2\\,\\mathrm s$ ist die gesuchte Zeit, das Auto ist dann noch in Fahrt",
+        "das Auto steht schon bei $t=\\frac{v_0}{|a|}=5\\,\\mathrm s$ nach $25\\,\\mathrm m$; danach gilt die Gleichung nicht mehr",
+        "$t=8\\,\\mathrm s$ gehört zu einem Modell, in dem das Auto nach dem Stillstand rückwärts beschleunigt und die Marke ein zweites Mal erreicht – eine Bremse tut das nicht",
+        "für Strecken über $25\\,\\mathrm m$ hat die Gleichung keine Lösung: So weit kommt das Auto nicht"
+       ]
+      },
+      {
+       "id": "g3-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Eine Formel kann man immer nach jeder darin vorkommenden Größe umstellen.“",
+       "e": [
+        "so nicht richtig",
+        "kommt die Größe mehrfach vor, z. B. $t$ in $s=\\frac12\\,a\\,t^2+v_0\\,t$, braucht man eine Lösungsformel und erhält eventuell zwei oder keine Lösung",
+        "steht sie in einer Funktion (Wurzel, Sinus, Exponent), braucht man die Umkehrfunktion; manche Gleichungen wie $\\cos x=x$ lassen sich gar nicht umstellen, nur näherungsweise lösen",
+        "außerdem Einschränkungen: nicht durch null teilen, keine Wurzel aus negativen Zahlen"
+       ]
+      },
+      {
+       "id": "g3-e-3-3",
+       "art": "Vorhersage begründen",
+       "k": "B",
+       "f": "Ein Mitschüler meint: „Bei nasser Straße ist die Bremsverzögerung um 20 % kleiner, also wird der Bremsweg bei gleicher Geschwindigkeit um 20 % länger.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "falsch: Der Bremsweg wird um 25 % länger",
+        "nach dem Bremsweg umgestellt: $s_B=\\frac{v^2}{2a}$, bei gleichem $v$ ist $s_B$ umgekehrt proportional zu $a$",
+        "$a$ wird zu $0{,}8\\,a$, also $s_B$ zu $\\frac{1}{0{,}8}\\,s_B=1{,}25\\,s_B$",
+        "allgemein: Bei umgekehrter Proportionalität sind prozentuale Änderungen nicht gleich groß; halbe Verzögerung ergibt doppelten Bremsweg"
+       ],
+       "fv": "„Wird eine Größe um 20 % kleiner, wird die andere um 20 % größer.“"
+      },
+      {
+       "id": "g3-e-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Untersuchen Sie, ob das Quadrieren beider Seiten einer Gleichung eine Äquivalenzumformung ist.",
+       "e": [
+        "nein: Aus $A=B$ folgt $A^2=B^2$, aber aus $A^2=B^2$ folgt nur $A=B$ oder $A=-B$",
+        "beim Quadrieren können Scheinlösungen entstehen: $\\sqrt{x}=-2$ führt auf $x=4$, aber $\\sqrt4=2$",
+        "beim Umstellen mit Wurzeln deshalb eine Probe machen oder das Vorzeichen physikalisch prüfen",
+        "Beispiel: aus $v_y^2=v^2-v_x^2$ folgt $v_y=\\pm\\sqrt{v^2-v_x^2}$; ob die Bewegung nach oben oder unten geht, entscheidet die Physik"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "km/h und m/s umrechnen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g4-e-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Entscheiden Sie ohne Taschenrechner, ob $30\\,\\mathrm{m/s}$ schneller ist als $100\\,\\mathrm{km/h}$.",
+       "e": [
+        "ja: $30\\,\\mathrm{m/s}=108\\,\\mathrm{km/h}$",
+        "$1\\,\\mathrm{m/s}=3{,}6\\,\\mathrm{km/h}$: Der Zahlenwert in $\\mathrm{km/h}$ ist 3,6-mal so groß",
+        "Gegenrichtung als Kontrolle: $100\\,\\mathrm{km/h}\\approx27{,}8\\,\\mathrm{m/s}<30\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "g4-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "EG",
+       "f": "Geben Sie für Fußgänger, Radfahrerin, Auto auf der Autobahn und ICE typische Geschwindigkeiten in $\\mathrm{m/s}$ an.",
+       "e": [
+        "Fußgänger etwa $5\\,\\mathrm{km/h}\\approx1{,}4\\,\\mathrm{m/s}$, Rad etwa $18\\,\\mathrm{km/h}=5\\,\\mathrm{m/s}$",
+        "Autobahn $130\\,\\mathrm{km/h}\\approx36\\,\\mathrm{m/s}$, ICE $300\\,\\mathrm{km/h}\\approx83\\,\\mathrm{m/s}$",
+        "solche Vergleichswerte dienen als Plausibilitätskontrolle für Rechenergebnisse"
+       ]
+      },
+      {
+       "id": "g4-e-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man $90\\,\\mathrm{km/h}$ im Kopf in $\\mathrm{m/s}$ umrechnet.",
+       "e": [
+        "Ergebnis: $25\\,\\mathrm{m/s}$",
+        "über einen Ankerwert: $36\\,\\mathrm{km/h}=10\\,\\mathrm{m/s}$, und $90=2{,}5\\cdot36$, also $2{,}5\\cdot10\\,\\mathrm{m/s}$",
+        "oder: Teilen durch 3,6 ist Multiplizieren mit $\\frac{10}{36}=\\frac{5}{18}$: $90\\cdot\\frac{5}{18}=25$",
+        "Kontrolle: Der Wert in $\\mathrm{m/s}$ ist kleiner als der in $\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "g4-e-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Läuferin läuft mit einer Pace von $5\\,\\mathrm{min/km}$. Geben Sie ihre Geschwindigkeit in $\\mathrm{km/h}$ und in $\\mathrm{m/s}$ an.",
+       "e": [
+        "$12\\,\\mathrm{km/h}\\approx3{,}3\\,\\mathrm{m/s}$",
+        "die Pace ist der Kehrwert der Geschwindigkeit: Zeit pro Strecke statt Strecke pro Zeit",
+        "$1\\,\\mathrm{km}$ in $5\\,\\mathrm{min}$ heißt $12\\,\\mathrm{km}$ in $60\\,\\mathrm{min}$; dann $12:3{,}6\\approx3{,}3$",
+        "größere Pace heißt langsamer"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Auto beschleunigt in $5\\,\\mathrm s$ von 0 auf $100\\,\\mathrm{km/h}$. Eine Mitschülerin rechnet $a=\\frac{100}{5}=20\\,\\mathrm{m/s^2}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $a\\approx5{,}6\\,\\mathrm{m/s^2}$",
+        "sie hat $\\mathrm{km/h}$ und $\\mathrm s$ gemischt: $20\\,\\frac{\\mathrm{km/h}}{\\mathrm s}$ sind nicht $20\\,\\mathrm{m/s^2}$",
+        "erst umrechnen: $100\\,\\mathrm{km/h}\\approx27{,}8\\,\\mathrm{m/s}$, $a=\\frac{27{,}8\\,\\mathrm{m/s}}{5\\,\\mathrm s}$",
+        "Plausibilität: $20\\,\\mathrm{m/s^2}$ wären etwa das Doppelte der Fallbeschleunigung"
+       ]
+      },
+      {
+       "id": "g4-e-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Deuten Sie $g=9{,}81\\,\\mathrm{m/s^2}$, indem Sie den Wert in $\\frac{\\mathrm{km/h}}{\\mathrm s}$ angeben.",
+       "e": [
+        "$g\\approx35\\,\\frac{\\mathrm{km/h}}{\\mathrm s}$",
+        "nur der Zähler ist eine Geschwindigkeit, deshalb genügt hier der Faktor 3,6: $9{,}81\\cdot3{,}6\\approx35{,}3$",
+        "Deutung: Ohne Luftwiderstand wird ein fallender Körper in jeder Sekunde um etwa $35\\,\\mathrm{km/h}$ schneller, nach $3\\,\\mathrm s$ hat er rund $106\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "g4-e-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Verkehrskampagne warnt: „Zwei Sekunden aufs Handy geschaut – bei Tempo 100 fährt man über 50 Meter blind.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "die Aussage stimmt",
+        "$100\\,\\mathrm{km/h}\\approx27{,}8\\,\\mathrm{m/s}$, in $2\\,\\mathrm s$ also etwa $56\\,\\mathrm m$",
+        "das ist in der Größenordnung des gesamten Bremswegs einer Vollbremsung aus dieser Geschwindigkeit"
+       ]
+      },
+      {
+       "id": "g4-e-2-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "In einem Video mit 30 Bildern pro Sekunde bewegt sich ein Auto von Bild zu Bild um etwa $0{,}5\\,\\mathrm m$. Beurteilen Sie, ob damit nachgewiesen ist, dass es schneller als $50\\,\\mathrm{km/h}$ fährt.",
+       "e": [
+        "$v\\approx0{,}5\\,\\mathrm m\\cdot30\\,\\mathrm{s^{-1}}=15\\,\\mathrm{m/s}=54\\,\\mathrm{km/h}$",
+        "das sind nur 8 % über dem Limit",
+        "schon $0{,}05\\,\\mathrm m$ Ableseungenauigkeit pro Bild sind 10 %, dazu kommt die Unsicherheit des Maßstabs",
+        "kein sicherer Nachweis; besser die Strecke über viele Bilder hinweg messen, dann ist der relative Fehler kleiner"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-e-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Untersuchen Sie, ob man eine Beschleunigung von $\\mathrm{m/s^2}$ in $\\mathrm{km/h^2}$ ebenfalls mit dem Faktor 3,6 umrechnet.",
+       "e": [
+        "nein, der Faktor ist $3{,}6\\cdot3600=12\\,960$",
+        "die Stunde steht im Nenner im Quadrat: $1\\,\\mathrm{m/s^2}=\\frac{10^{-3}\\,\\mathrm{km}}{\\left(\\frac{1}{3600}\\,\\mathrm h\\right)^2}=12\\,960\\,\\mathrm{km/h^2}$",
+        "z. B. $g=9{,}81\\,\\mathrm{m/s^2}\\approx1{,}27\\cdot10^{5}\\,\\mathrm{km/h^2}$",
+        "der Faktor 3,6 gilt nur, wenn genau eine Strecke durch eine Zeit umgerechnet wird, z. B. auch bei $\\frac{\\mathrm{km/h}}{\\mathrm s}$"
+       ]
+      },
+      {
+       "id": "g4-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler sagt: „Vor dem Rechnen muss man $\\mathrm{km/h}$ immer in $\\mathrm{m/s}$ umrechnen.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "nicht immer: Mit mitgeführten Einheiten rechnet man auch mit $\\mathrm{km/h}$ richtig, z. B. $72\\,\\mathrm{km/h}\\cdot0{,}25\\,\\mathrm h=18\\,\\mathrm{km}$",
+        "nötig ist die Umrechnung, sobald Größen mit SI-Einheiten dazukommen, z. B. eine Beschleunigung in $\\mathrm{m/s^2}$ oder $g$",
+        "typische Falle ohne Umrechnung: Zeit in Minuten eingesetzt, $72\\cdot15=1080$ „km“",
+        "sinnvoll: Einheiten passend wählen und konsequent mitschreiben"
+       ]
+      },
+      {
+       "id": "g4-e-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Schiff fährt mit 20 Knoten, also 20 Seemeilen pro Stunde ($1\\,\\mathrm{sm}=1852\\,\\mathrm m$). Leiten Sie den Umrechnungsfaktor von Knoten in $\\mathrm{m/s}$ her.",
+       "e": [
+        "$1\\,\\mathrm{kn}=\\frac{1852\\,\\mathrm m}{3600\\,\\mathrm s}\\approx0{,}514\\,\\mathrm{m/s}$, also $20\\,\\mathrm{kn}\\approx10{,}3\\,\\mathrm{m/s}$",
+        "allgemein: Faktor $=\\frac{\\text{Länge der Einheit in m}}{\\text{Dauer der Einheit in s}}$; für $\\mathrm{km/h}$: $\\frac{1000}{3600}=\\frac{1}{3{,}6}$",
+        "Merkregel: Knoten mal ein halb ergibt ungefähr $\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "g4-e-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Beurteilen Sie, ob es sinnvoll wäre, Tempolimits im Straßenverkehr in $\\mathrm{m/s}$ statt in $\\mathrm{km/h}$ anzugeben.",
+       "e": [
+        "für $\\mathrm{m/s}$: SI-Einheit, und der Wert zeigt direkt den Weg pro Sekunde, z. B. Reaktionsweg: bei $14\\,\\mathrm{m/s}$ etwa $14\\,\\mathrm m$ je Sekunde Reaktionszeit",
+        "für $\\mathrm{km/h}$: Entfernungen stehen in $\\mathrm{km}$, Fahrzeiten denkt man in Stunden; die Reisezeit lässt sich direkt abschätzen",
+        "runde Grenzen würden krumm: $30$, $50$, $100\\,\\mathrm{km/h}$ entsprechen $8{,}3$, $13{,}9$, $27{,}8\\,\\mathrm{m/s}$; dazu Gewohnheit und Umstellungskosten",
+        "begründetes Urteil in beide Richtungen möglich; entscheidend ist der Zweck (Gefahr: Weg pro Sekunde, Reiseplanung: Kilometer pro Stunde)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Signifikante Stellen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g5-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, warum $0{,}40\\,\\mathrm s$ und $0{,}4\\,\\mathrm s$ als Messwerte nicht dasselbe aussagen.",
+       "e": [
+        "$0{,}40\\,\\mathrm s$ hat zwei signifikante Stellen und ist auf Hundertstelsekunden genau",
+        "$0{,}4\\,\\mathrm s$ ist nur auf Zehntel genau, der Wert kann zwischen $0{,}35\\,\\mathrm s$ und $0{,}45\\,\\mathrm s$ liegen",
+        "die Endnull ist keine überflüssige Ziffer, sondern eine Information über die Messgenauigkeit"
+       ]
+      },
+      {
+       "id": "g5-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Geben Sie an, wie viele signifikante Stellen die Angabe $1200\\,\\mathrm m$ hat.",
+       "e": [
+        "nicht eindeutig: zwei, drei oder vier",
+        "Nullen am Ende einer ganzen Zahl können Platzhalter oder gemessene Ziffern sein",
+        "eindeutig mit Zehnerpotenz oder Vorsatz: $1{,}2\\cdot10^{3}\\,\\mathrm m$ (zwei Stellen), $1{,}20\\,\\mathrm{km}$ (drei Stellen)"
+       ]
+      },
+      {
+       "id": "g5-e-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie man das Ergebnis von $12{,}3\\,\\mathrm m+0{,}456\\,\\mathrm m$ sinnvoll rundet.",
+       "e": [
+        "$12{,}8\\,\\mathrm m$",
+        "beim Addieren und Subtrahieren zählt die letzte gemeinsame Dezimalstelle, nicht die Anzahl signifikanter Stellen",
+        "$12{,}3\\,\\mathrm m$ ist nur auf Dezimeter bekannt, Zentimeter und Millimeter der Summe sind deshalb bedeutungslos",
+        "anders als beim Multiplizieren und Dividieren"
+       ]
+      },
+      {
+       "id": "g5-e-1-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Eine Strecke endet auf einem Maßband mit Millimeterteilung genau an der Marke $80\\,\\mathrm{cm}$. Geben Sie an, wie Sie den Messwert notieren.",
+       "e": [
+        "$80{,}0\\,\\mathrm{cm}$ bzw. $0{,}800\\,\\mathrm m$",
+        "das Maßband erlaubt die Ablesung auf Millimeter, auch die Null an dieser Stelle ist gemessen",
+        "„$80\\,\\mathrm{cm}$“ würde eine geringere Genauigkeit angeben als tatsächlich erreicht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Schülerin berechnet $a=\\frac{2\\cdot0{,}800\\,\\mathrm m}{(1{,}25\\,\\mathrm s)^2}$ und gibt $a=1\\,\\mathrm{m/s^2}$ an. Nehmen Sie Stellung.",
+       "e": [
+        "zu stark gerundet: richtig ist $a=1{,}02\\,\\mathrm{m/s^2}$",
+        "beide Messwerte haben drei signifikante Stellen, also auch das Ergebnis",
+        "die $2$ ist ein exakter Faktor aus der Formel und begrenzt die Stellenzahl nicht",
+        "mit „$1\\,\\mathrm{m/s^2}$“ wird vorhandene Messgenauigkeit verschenkt"
+       ]
+      },
+      {
+       "id": "g5-e-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Ein Ergebnis mit mehr Nachkommastellen ist genauer.“",
+       "e": [
+        "falsch",
+        "die Zahl der Nachkommastellen hängt von der Einheit ab: $1{,}234\\,\\mathrm{km}$ und $1234\\,\\mathrm m$ sind gleich genau",
+        "maßgeblich sind die signifikanten Stellen, und die sind durch die Messung begrenzt",
+        "zusätzliche Stellen aus dem Taschenrechner sind Scheingenauigkeit"
+       ]
+      },
+      {
+       "id": "g5-e-2-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Die Videoanalyse gibt Orte mit sechs Nachkommastellen aus, z. B. $0{,}482\\,317\\,\\mathrm m$. Beurteilen Sie, wie viele dieser Stellen aussagekräftig sind.",
+       "e": [
+        "höchstens drei Nachkommastellen, also $0{,}482\\,\\mathrm m$, eher weniger",
+        "die Auflösung ist durch die Pixel begrenzt: Bei etwa $1{,}5\\,\\mathrm m$ Bildbreite und 1920 Pixeln entspricht ein Pixel knapp $1\\,\\mathrm{mm}$",
+        "dazu kommen Ungenauigkeiten beim Setzen der Marken und beim Maßstab, oft mehrere Pixel",
+        "die Software rechnet ungerundet; welche Stellen gelten, muss man selbst aus der Messung ableiten"
+       ]
+      },
+      {
+       "id": "g5-e-2-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "In einer Aufgabe wird mit $g=10\\,\\mathrm{m/s^2}$ statt $9{,}81\\,\\mathrm{m/s^2}$ gerechnet. Beurteilen Sie, wann diese Näherung angemessen ist.",
+       "e": [
+        "die Näherung weicht um etwa 2 % ab",
+        "angemessen für Überschläge und wenn die übrigen Angaben nur ein bis zwei signifikante Stellen haben",
+        "bei Messwerten mit drei signifikanten Stellen verfälscht sie schon die dritte Stelle, dann $9{,}81\\,\\mathrm{m/s^2}$ verwenden",
+        "ein Ergebnis mit $g=10\\,\\mathrm{m/s^2}$ verdient höchstens zwei signifikante Stellen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-e-3-1",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Zwei Lichtschranken liefern die Zeitpunkte $t_1=2{,}64\\,\\mathrm s$ und $t_2=2{,}71\\,\\mathrm s$. Untersuchen Sie, wie genau die Zeitdifferenz bekannt ist.",
+       "e": [
+        "$\\Delta t=0{,}07\\,\\mathrm s$ hat nur noch eine signifikante Stelle",
+        "jeder Messwert ist auf etwa $\\pm0{,}005\\,\\mathrm s$ genau (rund 0,2 %), die Differenz nur auf etwa $\\pm0{,}01\\,\\mathrm s$ – das sind rund 14 %",
+        "beim Subtrahieren fast gleich großer Werte gehen signifikante Stellen verloren",
+        "Folgerung fürs Experiment: Lichtschranken weiter auseinander stellen, damit die Differenz groß wird"
+       ]
+      },
+      {
+       "id": "g5-e-3-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie am Beispiel $v=\\frac{2{,}46\\,\\mathrm m}{0{,}83\\,\\mathrm s}$ die Faustregel, dass ein Quotient nur so viele signifikante Stellen hat wie der ungenauere Messwert.",
+       "e": [
+        "$v\\approx2{,}96\\,\\mathrm{m/s}$, sinnvoll gerundet $3{,}0\\,\\mathrm{m/s}$",
+        "$0{,}83\\,\\mathrm s$ ist auf $\\pm0{,}005\\,\\mathrm s$ genau, das sind etwa 0,6 %; $2{,}46\\,\\mathrm m$ nur etwa 0,2 %",
+        "beim Multiplizieren und Dividieren addieren sich die relativen Abweichungen ungefähr: rund 0,8 %, also etwa $\\pm0{,}02\\,\\mathrm{m/s}$",
+        "der ungenauere Wert bestimmt die Unsicherheit; schon die zweite Nachkommastelle ist unsicher"
+       ]
+      },
+      {
+       "id": "g5-e-3-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Untersuchen Sie, ob die Messwerte $0{,}98\\,\\mathrm s$ und $1{,}02\\,\\mathrm s$ unterschiedlich genau sind.",
+       "e": [
+        "nach der Stellenzahl ja (zwei bzw. drei signifikante Stellen), tatsächlich kaum",
+        "beide sind auf $\\pm0{,}005\\,\\mathrm s$ genau, relativ etwa 0,51 % bzw. 0,49 %",
+        "die Anzahl signifikanter Stellen ist nur ein grobes Maß für die relative Genauigkeit; sie springt, wenn ein Wert eine Zehnerpotenz überschreitet",
+        "Faustregeln zur Stellenzahl sind deshalb Orientierung, keine genaue Fehlerrechnung"
+       ]
+      },
+      {
+       "id": "g5-e-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Im 100-m-Lauf werden offizielle Zeiten auf Hundertstelsekunden angegeben. Beurteilen Sie, ob Tausendstelsekunden sinnvoll wären.",
+       "e": [
+        "messen ließen sich Tausendstel, aussagekräftig wären sie kaum",
+        "in $1\\,\\mathrm{ms}$ legt ein Sprinter bei rund $10\\,\\mathrm{m/s}$ nur etwa $1\\,\\mathrm{cm}$ zurück",
+        "Unterschiede dieser Größenordnung entstehen schon durch Bahnmarkierung, Startposition und die Auswertung des Zielfotos",
+        "Hundertstel (rund $10\\,\\mathrm{cm}$) sind deshalb eine sinnvolle Stellenzahl; mehr Stellen täuschen Genauigkeit vor"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Diagramme lesen, Steigung deuten",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g6-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie an einem Diagramm, in dem die Spannung $U$ über der Stromstärke $I$ aufgetragen ist, warum die Steigung eines Graphen in der Physik eine Einheit hat.",
+       "e": [
+        "Steigung $\\frac{\\Delta U}{\\Delta I}$ ist ein Quotient zweier Größen, ihre Einheiten werden mit dividiert",
+        "hier $\\frac{\\mathrm V}{\\mathrm A}=\\Omega$: Die Steigung ist der Widerstand",
+        "einheitenlos ist eine Steigung nur, wenn auf beiden Achsen gleichartige Größen stehen"
+       ]
+      },
+      {
+       "id": "g6-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Für eine Feder ist die Kraft $F$ über der Dehnung $s$ aufgetragen; der Graph ist eine Ursprungsgerade durch $(4{,}0\\,\\mathrm{cm}\\mid2{,}0\\,\\mathrm N)$. Deuten Sie die Steigung dieses Graphen.",
+       "e": [
+        "Steigung $D=\\frac{2{,}0\\,\\mathrm N}{4{,}0\\,\\mathrm{cm}}=0{,}50\\,\\mathrm{N/cm}=50\\,\\mathrm{N/m}$",
+        "je Zentimeter Dehnung braucht man $0{,}50\\,\\mathrm N$ mehr Kraft: ein Maß für die Härte der Feder",
+        "größere Steigung heißt härtere Feder; beim Federkraftmesser legt sie zusammen mit der größten Dehnung den Messbereich fest"
+       ]
+      },
+      {
+       "id": "g6-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein E-Bike-Akku verliert in der Ebene 0,5 % Ladung pro Kilometer, bergauf 2 % pro Kilometer. Beschreiben Sie den Graphen Ladestand über Strecke für $10\\,\\mathrm{km}$ Ebene und anschließend $10\\,\\mathrm{km}$ Anstieg bei vollem Akku.",
+       "e": [
+        "fallende Gerade von 100 % auf 95 % nach $10\\,\\mathrm{km}$",
+        "dann mit Knick eine viermal so steil fallende Gerade bis 75 % nach $20\\,\\mathrm{km}$",
+        "Steigungen −0,5 % pro km und −2 % pro km: negativ, weil der Ladestand abnimmt"
+       ]
+      },
+      {
+       "id": "g6-e-1-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Im Diagramm Tankinhalt über gefahrener Strecke hat der Graph die Steigung $-0{,}060\\,\\mathrm{L/km}$. Deuten Sie diesen Wert.",
+       "e": [
+        "Verbrauch $6{,}0\\,\\mathrm L$ auf $100\\,\\mathrm{km}$",
+        "der Betrag der Steigung ist der Kraftstoff pro Kilometer",
+        "das negative Vorzeichen zeigt: Der Tankinhalt nimmt mit der Strecke ab",
+        "Gerade heißt konstanter Verbrauch; Tanken wäre ein senkrechter Sprung nach oben"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "In einem Diagramm Temperatur über Zeit (ein Kästchen: $10\\,\\mathrm{°C}$ bzw. $2\\,\\mathrm{min}$) zählt ein Mitschüler am Steigungsdreieck 3 Kästchen nach oben und 6 nach rechts und gibt die Steigung $0{,}5$ an. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Kästchen sind keine Größen",
+        "mit der Achsenteilung: $\\frac{30\\,\\mathrm{°C}}{12\\,\\mathrm{min}}=2{,}5\\,\\mathrm{°C/min}$",
+        "die Steigung hat eine Einheit, und ihr Zahlenwert hängt von der Achsenteilung ab, nicht vom Aussehen des Dreiecks"
+       ]
+      },
+      {
+       "id": "g6-e-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Je steiler ein Graph aussieht, desto größer ist die Änderungsrate.“",
+       "e": [
+        "gilt nur innerhalb eines Diagramms bzw. bei gleicher Achsenteilung",
+        "Diagramme mit verschiedener Skalierung lassen sich nicht nach Augenmaß vergleichen: Eine gestreckte Achse macht einen flachen Verlauf steil",
+        "vergleichen deshalb über die berechnete Steigung mit Einheit",
+        "Vorsicht bei Grafiken in Medien: abgeschnittene oder gestauchte Achsen übertreiben Entwicklungen"
+       ]
+      },
+      {
+       "id": "g6-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie Sie aus einer gekrümmten Abkühlkurve (Temperatur über Zeit) die Abkühlrate zum Zeitpunkt $t=5\\,\\mathrm{min}$ bestimmen.",
+       "e": [
+        "Tangente bei $t=5\\,\\mathrm{min}$ an den Graphen legen und an ihr ein großes Steigungsdreieck ablesen",
+        "die Steigung der Tangente ist die momentane Änderungsrate in $\\mathrm{°C/min}$, beim Abkühlen negativ",
+        "ein Dreieck zwischen zwei Kurvenpunkten (Sekante) liefert nur eine mittlere Rate",
+        "bei einer Abkühlkurve wird die Rate mit der Zeit kleiner: Die Kurve flacht ab"
+       ]
+      },
+      {
+       "id": "g6-e-2-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Messpunkte streuen leicht um eine Gerade. Ein Mitschüler bestimmt die Steigung mit einem Steigungsdreieck zwischen den ersten beiden Messpunkten. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "ungünstig: Bei zwei benachbarten Punkten wirkt sich die Streuung auf die kleine Differenz stark aus",
+        "besser zuerst eine Ausgleichsgerade durch alle Punkte legen, z. B. als Trendlinie in Excel",
+        "dann ein großes Steigungsdreieck an der Geraden ablesen, nicht an Messpunkten",
+        "so gehen alle Messungen ein und Streuungen gleichen sich teilweise aus"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Untersuchen Sie, wann die Steigung eines Graphen mit dem Quotienten aus $y$-Wert und $x$-Wert eines Punktes übereinstimmt.",
+       "e": [
+        "genau bei einer Ursprungsgeraden, also bei Proportionalität",
+        "mit Achsenabschnitt nicht: Ein Taxi mit 4 Euro Grundpreis und 2 Euro pro km kostet für $10\\,\\mathrm{km}$ 24 Euro; der Quotient ist 2,40 Euro pro km, die Steigung 2 Euro pro km",
+        "bei gekrümmten Graphen ist $\\frac yx$ die Steigung der Ursprungsgeraden durch den Punkt, also eine mittlere Rate seit dem Nullpunkt",
+        "die Steigung ist immer $\\frac{\\Delta y}{\\Delta x}$, nicht $\\frac yx$"
+       ]
+      },
+      {
+       "id": "g6-e-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Der Weltrekord im 100-m-Lauf sank von $9{,}95\\,\\mathrm s$ (1968) auf $9{,}58\\,\\mathrm s$ (2009). Beurteilen Sie eine Prognose, die diesen Verlauf als Gerade in die Zukunft verlängert.",
+       "e": [
+        "Steigung etwa $-0{,}009\\,\\mathrm s$ pro Jahr; verlängert ergäbe sich nach rund 1000 Jahren die Zeit null – offensichtlich unsinnig",
+        "Extrapolation über den Messbereich hinaus setzt voraus, dass der Zusammenhang dort gleich bleibt",
+        "realistisch flacht der Verlauf ab und nähert sich einer körperlichen Grenze",
+        "für kurze Zeiträume kann die Gerade eine brauchbare Näherung sein, für lange nicht"
+       ]
+      },
+      {
+       "id": "g6-e-3-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Gruppe trägt bei einer Feder die Kraft über der Dehnung auf, eine andere die Dehnung über der Kraft. Untersuchen Sie, wie sich Steigung und Bedeutung dabei ändern.",
+       "e": [
+        "bei Geraden wird die Steigung zum Kehrwert, z. B. $0{,}50\\,\\mathrm{N/cm}$ und $2{,}0\\,\\mathrm{cm/N}$",
+        "auch die Einheit und die Bedeutung kehren sich um: Kraft pro Dehnung (Härte) bzw. Dehnung pro Kraft (Nachgiebigkeit)",
+        "$2{,}0\\,\\mathrm{cm/N}$ ist der Skalenabstand eines Federkraftmessers mit dieser Feder",
+        "die physikalische Information ist dieselbe; man muss nur wissen, welche Größe auf welcher Achse steht"
+       ]
+      },
+      {
+       "id": "g6-e-3-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Sie bestimmen die Dichte von Aluminium aus Masse und Volumen mehrerer verschieden großer Stücke. Begründen Sie, warum die Steigung im Diagramm Masse über Volumen zuverlässiger ist als der Mittelwert der einzelnen Quotienten $\\frac mV$.",
+       "e": [
+        "im Diagramm erwartet man eine Ursprungsgerade; ob die Punkte darauf liegen, prüft schon das Modell",
+        "eine konstante Verfälschung, z. B. immer $1\\,\\mathrm{cm^3}$ zu viel Volumen durch den Faden im Messzylinder, verschiebt nur die Gerade, die Steigung bleibt richtig; die Einzelquotienten wären verfälscht, besonders bei kleinen Stücken",
+        "Ausreißer fallen im Diagramm sofort auf",
+        "Ergebnis über eine Ausgleichsgerade und ein großes Steigungsdreieck: etwa $2{,}7\\,\\mathrm{g/cm^3}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Bewegungen beschreiben",
+   "titel": "Gleichförmige Bewegung: Gesetz, Tabelle, Diagramm",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c2-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Ein Zug fährt nach dem Gesetz $s(t)=-25\\,\\mathrm{m/s}\\cdot t+4000\\,\\mathrm{m}$, wobei $s$ der Ort ab dem Bahnhof ist. Erläutern Sie die Bedeutung der beiden Parameter.",
+       "e": [
+        "$s_0=4000\\,\\mathrm{m}$: Zum Zeitpunkt $t=0$ ist der Zug $4\\,\\mathrm{km}$ vom Bahnhof entfernt – ein Ort, keine zurückgelegte Strecke",
+        "$v=-25\\,\\mathrm{m/s}$ ($90\\,\\mathrm{km/h}$): Das Minuszeichen heißt, er fährt entgegen der Ortsachse, also auf den Bahnhof zu",
+        "er erreicht den Bahnhof ($s=0$) nach $t=\\dfrac{4000\\,\\mathrm{m}}{25\\,\\mathrm{m/s}}=160\\,\\mathrm{s}$"
+       ],
+       "fv": "Das negative Vorzeichen bedeute, dass der Zug langsamer wird."
+      },
+      {
+       "id": "c2-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Wagen bewegt sich gleichförmig. Eine Tabelle zeigt bei $t=2\\,\\mathrm{s}$, $5\\,\\mathrm{s}$ und $8\\,\\mathrm{s}$ die Orte $11\\,\\mathrm{m}$, $17\\,\\mathrm{m}$ und $23\\,\\mathrm{m}$. Stellen Sie das Bewegungsgesetz auf.",
+       "e": [
+        "$s(t)=2\\,\\mathrm{m/s}\\cdot t+7\\,\\mathrm{m}$",
+        "$v=\\dfrac{\\Delta s}{\\Delta t}=\\dfrac{6\\,\\mathrm{m}}{3\\,\\mathrm{s}}=2\\,\\mathrm{m/s}$",
+        "$s_0$ steht nicht in der Tabelle, sondern wird zurückgerechnet: $s_0=11\\,\\mathrm{m}-2\\,\\mathrm{m/s}\\cdot2\\,\\mathrm{s}=7\\,\\mathrm{m}$",
+        "Probe mit $t=8\\,\\mathrm{s}$: $16\\,\\mathrm{m}+7\\,\\mathrm{m}=23\\,\\mathrm{m}$"
+       ],
+       "fv": "Der erste Tabellenwert $11\\,\\mathrm{m}$ sei die Anfangsstrecke."
+      },
+      {
+       "id": "c2-e-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Der t-s-Graph einer gleichförmigen Bewegung ist eine fallende Gerade, die die t-Achse bei $8\\,\\mathrm{s}$ schneidet. Deuten Sie diesen Schnittpunkt.",
+       "e": [
+        "bei $t=8\\,\\mathrm{s}$ ist der Körper am Nullpunkt der Ortsachse ($s=0$)",
+        "er bewegt sich dort mit unveränderter Geschwindigkeit weiter, danach zu negativen Orten",
+        "Stillstand wäre ein waagerechter Graph, kein Schnittpunkt mit der t-Achse"
+       ],
+       "fv": "Beim Schnitt mit der t-Achse bleibe der Körper stehen oder sei am Ziel."
+      },
+      {
+       "id": "c2-e-1-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, welcher Parameter des Gesetzes $s(t)=v\\cdot t+s_0$ sich ändert, wenn man den Nullpunkt der Ortsachse um $100\\,\\mathrm{m}$ in positive Richtung verlegt.",
+       "e": [
+        "nur $s_0$: Jeder Ort wird um $100\\,\\mathrm{m}$ kleiner, $s_0'=s_0-100\\,\\mathrm{m}$",
+        "$v$ bleibt, weil die Ortsänderungen $\\Delta s$ und damit die Steigung gleich bleiben",
+        "im t-s-Diagramm: Gerade um $100\\,\\mathrm{m}$ nach unten verschoben, parallel zur alten",
+        "die Bewegung selbst ändert sich nicht, nur ihre Beschreibung – der Nullpunkt ist frei wählbar"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Radfahrer nähert sich mit $5\\,\\mathrm{m/s}$ einer Ampel und ist bei $t=0$ noch $30\\,\\mathrm{m}$ von ihr entfernt. Ein Mitschüler stellt mit der Ampel als Nullpunkt $s(t)=5\\,\\mathrm{m/s}\\cdot t+30\\,\\mathrm{m}$ auf. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Mit der Fahrtrichtung als positiver Richtung liegt der Startort vor dem Nullpunkt, $s(t)=5\\,\\mathrm{m/s}\\cdot t-30\\,\\mathrm{m}$",
+        "Kontrolle: Ampel ($s=0$) bei $t=6\\,\\mathrm{s}$; sein Gesetz liefert $s=0$ bei $t=-6\\,\\mathrm{s}$ – der Radfahrer wäre schon an der Ampel vorbei",
+        "ebenso richtig mit umgekehrter Achse: $s(t)=-5\\,\\mathrm{m/s}\\cdot t+30\\,\\mathrm{m}$",
+        "die Vorzeichen von $v$ und $s_0$ hängen gemeinsam von der gewählten Achsenrichtung ab"
+       ]
+      },
+      {
+       "id": "c2-e-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei einer gleichförmigen Bewegung ist der Ort proportional zur Zeit.“",
+       "e": [
+        "nur richtig für $s_0=0$; mit Anfangsstrecke ist $s(t)=v\\cdot t+s_0$ linear, aber nicht proportional",
+        "Beispiel $s(t)=2\\,\\mathrm{m/s}\\cdot t+6\\,\\mathrm{m}$: Doppelte Zeit ($2\\,\\mathrm{s}\\to4\\,\\mathrm{s}$) ergibt $10\\,\\mathrm{m}\\to14\\,\\mathrm{m}$, nicht den doppelten Ort",
+        "proportional sind immer Ortsänderung und Zeitspanne: $\\Delta s=v\\cdot\\Delta t$",
+        "im Diagramm: eine Gerade, aber nur bei $s_0=0$ eine Ursprungsgerade"
+       ]
+      },
+      {
+       "id": "c2-e-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Schiff passiert um 10:00 Uhr Kilometer 12 des Nord-Ostsee-Kanals und fährt mit $15\\,\\mathrm{km/h}$ in Richtung steigender Kilometer. Bestimmen Sie mit einem Bewegungsgesetz, wann es Kilometer 57 erreicht.",
+       "e": [
+        "um 13:00 Uhr",
+        "Zeitnullpunkt 10:00 Uhr, Ort in km: $s(t)=15\\,\\mathrm{km/h}\\cdot t+12\\,\\mathrm{km}$",
+        "$57\\,\\mathrm{km}=15\\,\\mathrm{km/h}\\cdot t+12\\,\\mathrm{km}\\Rightarrow t=3{,}0\\,\\mathrm{h}$",
+        "geschickt gewählt: Kilometrierung als Ortsachse, Einheiten km und h, keine Umrechnung nötig; mit Zeitnullpunkt 0:00 Uhr wäre $s_0=-138\\,\\mathrm{km}$, ein rein rechnerischer Wert"
+       ]
+      },
+      {
+       "id": "c2-e-2-4",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Eine Fußgängerin geht vom Start aus $20\\,\\mathrm{s}$ lang mit $1{,}5\\,\\mathrm{m/s}$, wartet $10\\,\\mathrm{s}$ und geht dann mit derselben Geschwindigkeit zurück. Stellen Sie das Bewegungsgesetz für den Rückweg auf.",
+       "e": [
+        "$s(t)=-1{,}5\\,\\mathrm{m/s}\\cdot t+75\\,\\mathrm{m}$ für $30\\,\\mathrm{s}\\le t\\le50\\,\\mathrm{s}$",
+        "der Rückweg beginnt bei $t=30\\,\\mathrm{s}$ am Ort $30\\,\\mathrm{m}$: $s(t)=-1{,}5\\,\\mathrm{m/s}\\cdot(t-30\\,\\mathrm{s})+30\\,\\mathrm{m}$",
+        "$75\\,\\mathrm{m}$ ist nur der Achsenabschnitt der verlängerten Geraden, kein Ort, an dem sie je war",
+        "Probe: $s(50\\,\\mathrm{s})=0$, sie ist wieder am Start"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-e-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Navigationsgerät berechnet die Ankunftszeit, indem es die Route in Abschnitte teilt und jeden Abschnitt als gleichförmige Bewegung mit einer typischen Geschwindigkeit behandelt. Beurteilen Sie dieses Modell.",
+       "e": [
+        "sinnvoll: je Abschnitt $\\Delta t=\\dfrac{\\Delta s}{v}$, die Summe ergibt die Fahrzeit; Schwankungen (Ampeln, Kurven) gleichen sich auf langen Strecken weitgehend aus",
+        "die typische Geschwindigkeit ist eine Durchschnittsgeschwindigkeit, nicht die erlaubte Höchstgeschwindigkeit; Verkehrsdaten passen sie laufend an",
+        "Grenzen: Stau, Pausen, Baustellen; auf kurzen Strecken fallen Anfahren und Halten stark ins Gewicht",
+        "das Modell sagt Fahrzeiten gut voraus, momentane Orte und Geschwindigkeiten nur grob"
+       ]
+      },
+      {
+       "id": "c2-e-3-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Jemand fährt die erste Hälfte einer Strecke mit $30\\,\\mathrm{km/h}$, die zweite mit $60\\,\\mathrm{km/h}$ und gibt als Durchschnittsgeschwindigkeit $45\\,\\mathrm{km/h}$ an. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig sind $40\\,\\mathrm{km/h}$",
+        "Beispiel $60\\,\\mathrm{km}$: Die ersten $30\\,\\mathrm{km}$ dauern $1\\,\\mathrm{h}$, die zweiten $0{,}5\\,\\mathrm{h}$; $\\bar v=\\dfrac{60\\,\\mathrm{km}}{1{,}5\\,\\mathrm{h}}=40\\,\\mathrm{km/h}$",
+        "der langsame Abschnitt dauert länger und zählt deshalb stärker: $\\bar v$ ist Gesamtstrecke durch Gesamtzeit",
+        "$45\\,\\mathrm{km/h}$ stimmt nur, wenn beide Abschnitte gleich lange dauern"
+       ],
+       "fv": "Die Durchschnittsgeschwindigkeit sei der Mittelwert der beiden Geschwindigkeiten."
+      },
+      {
+       "id": "c2-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Zeigt eine Wertetabelle in gleichen Zeitschritten gleiche Ortsänderungen, dann ist die Bewegung gleichförmig.“",
+       "e": [
+        "nicht zwingend: Die Tabelle liefert nur Stichproben, dazwischen kann der Körper schneller und langsamer werden",
+        "Beispiel: Ein Fahrzeug im regelmäßigen Stop-and-go mit einem Takt von $10\\,\\mathrm{s}$ zeigt in $10$-s-Schritten gleiche Ortsänderungen",
+        "gleiche Differenzen sind notwendig, aber nicht hinreichend; kleinere Zeitschritte machen das Modell glaubwürdiger, beweisen es aber nie",
+        "das Modell „gleichförmig“ ist gerechtfertigt, wenn es für die Fragestellung genau genug ist, z. B. für Ankunftszeiten"
+       ]
+      },
+      {
+       "id": "c2-e-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Bei der Bahn plant man Zugfahrten mit Bildfahrplänen: Weg-Zeit-Diagrammen, in denen jeder Zug als Linienzug erscheint. Beurteilen Sie, welche Vorteile diese Darstellung gegenüber Tabellen und Bewegungsgesetzen hat.",
+       "e": [
+        "viele Züge auf einen Blick: Die Steigung zeigt die Geschwindigkeit, waagerechte Stücke zeigen die Halte",
+        "Konflikte sofort sichtbar: Schnittpunkte heißen gleicher Ort zur gleichen Zeit; ein kleiner Abstand zweier gleich gerichteter Linien heißt zu dichte Zugfolge",
+        "die Tabelle (Fahrplan) liefert exakte Zeiten für Fahrgäste, das Gesetz erlaubt genaue Rechnungen; Zusammenhänge zeigen beide schlechter",
+        "Grenze: Geraden idealisieren, Anfahren und Bremsen werden vereinfacht dargestellt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Bewegungen beschreiben",
+   "titel": "Begegnen und Überholen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c3-e-1-1",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im t-s-Diagramm sind die Geraden zweier gleich gerichtet fahrender Autos eingezeichnet. Beschreiben Sie, was der senkrechte und was der waagerechte Abstand der beiden Geraden angibt.",
+       "e": [
+        "senkrechter Abstand: Abstand der Autos zum selben Zeitpunkt",
+        "waagerechter Abstand: Zeitspanne, mit der beide denselben Ort passieren, z. B. ein Ortsschild",
+        "Schnittpunkt: Beide Abstände sind null – das Überholen",
+        "parallele Geraden (gleiche Geschwindigkeit): Beide Abstände bleiben konstant, es kommt nie zum Überholen"
+       ]
+      },
+      {
+       "id": "c3-e-1-2",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Zwei je $200\\,\\mathrm{m}$ lange ICE fahren auf parallelen Gleisen mit je $250\\,\\mathrm{km/h}$ aneinander vorbei. Berechnen Sie, wie lange es vom Treffen der Zugspitzen dauert, bis sich die Zugenden passiert haben.",
+       "e": [
+        "$t\\approx2{,}9\\,\\mathrm{s}$",
+        "Annäherungsgeschwindigkeit $250\\,\\mathrm{km/h}+250\\,\\mathrm{km/h}=500\\,\\mathrm{km/h}\\approx138{,}9\\,\\mathrm{m/s}$",
+        "zurückzulegen sind beide Zuglängen, also $400\\,\\mathrm{m}$: $t=\\dfrac{400\\,\\mathrm{m}}{138{,}9\\,\\mathrm{m/s}}\\approx2{,}9\\,\\mathrm{s}$",
+        "Kontrolle mit Gesetzen (Spitzen bei $t=0$ am Ort $0$): Zugenden bei $-200\\,\\mathrm{m}+69{,}4\\,\\mathrm{m/s}\\cdot t$ und $200\\,\\mathrm{m}-69{,}4\\,\\mathrm{m/s}\\cdot t$"
+       ],
+       "fv": "Es zähle nur eine Zuglänge oder nur die Geschwindigkeit eines Zuges."
+      },
+      {
+       "id": "c3-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "EG",
+       "f": "Ein Lkw passiert bei $t=0$ eine Brücke mit $22\\,\\mathrm{m/s}$, ein Pkw passiert dieselbe Brücke $60\\,\\mathrm{s}$ später mit $33\\,\\mathrm{m/s}$. Stellen Sie für beide Fahrzeuge Bewegungsgesetze mit gemeinsamem Nullpunkt auf.",
+       "e": [
+        "Nullpunkt an der Brücke: $s_L(t)=22\\,\\mathrm{m/s}\\cdot t$",
+        "$s_P(t)=33\\,\\mathrm{m/s}\\cdot(t-60\\,\\mathrm{s})=33\\,\\mathrm{m/s}\\cdot t-1980\\,\\mathrm{m}$ für $t\\ge60\\,\\mathrm{s}$",
+        "der Zeitversatz steckt im Term $t-60\\,\\mathrm{s}$; ausmultipliziert erscheint er als negative Anfangsstrecke",
+        "Ausblick: Gleichsetzen liefert das Überholen bei $t=180\\,\\mathrm{s}$, $3{,}96\\,\\mathrm{km}$ hinter der Brücke"
+       ]
+      },
+      {
+       "id": "c3-e-1-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Bei der Berechnung, wann ein Pkw einen Lkw überholt, erhält eine Mitschülerin $t=-20\\,\\mathrm{s}$. Deuten Sie das Ergebnis.",
+       "e": [
+        "rechnerisch schneiden sich die Geraden vor Beginn der Beobachtung",
+        "fuhren beide schon vorher so, fand das Überholen vor $20\\,\\mathrm{s}$ statt; im betrachteten Zeitraum überholt niemand mehr",
+        "fuhren sie vorher anders (z. B. noch gar nicht auf dieser Straße), liegt die Lösung außerhalb des Gültigkeitsbereichs und ist bedeutungslos",
+        "prüfen lohnt sich trotzdem: Oft steckt ein Vorzeichenfehler bei $s_0$ oder $v$ dahinter"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-e-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Auto fährt an einer Ampel gleichmäßig beschleunigt an, als gerade ein Radfahrer mit konstant $6\\,\\mathrm{m/s}$ vorbeifährt. Bestimmen Sie die Geschwindigkeit des Autos in dem Moment, in dem es den Radfahrer einholt.",
+       "e": [
+        "$12\\,\\mathrm{m/s}$, unabhängig von der Beschleunigung",
+        "Gleichsetzen: $\\tfrac12\\,a\\,t^2=6\\,\\mathrm{m/s}\\cdot t\\Rightarrow t=\\dfrac{12\\,\\mathrm{m/s}}{a}$, also $v_A=a\\cdot t=12\\,\\mathrm{m/s}$",
+        "anschaulich: gleiche Strecke in gleicher Zeit heißt gleiche Durchschnittsgeschwindigkeit $6\\,\\mathrm{m/s}$; aus dem Stand ist sie bei gleichmäßiger Beschleunigung die halbe Endgeschwindigkeit",
+        "im t-s-Diagramm: Der Parabelast schneidet die Gerade dort, wo er doppelt so steil ist wie sie"
+       ]
+      },
+      {
+       "id": "c3-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Pkw überholt mit $108\\,\\mathrm{km/h}$ einen $18\\,\\mathrm{m}$ langen Lkw, der $90\\,\\mathrm{km/h}$ fährt. Eine Mitschülerin berechnet die Überholdauer mit $t=\\dfrac{18\\,\\mathrm{m}}{30\\,\\mathrm{m/s}}=0{,}6\\,\\mathrm{s}$. Nehmen Sie Stellung.",
+       "e": [
+        "viel zu kurz: Entscheidend ist, wie schnell der Pkw gegenüber dem Lkw vorankommt, $30\\,\\mathrm{m/s}-25\\,\\mathrm{m/s}=5\\,\\mathrm{m/s}$",
+        "allein für die Lkw-Länge: $\\dfrac{18\\,\\mathrm{m}}{5\\,\\mathrm{m/s}}=3{,}6\\,\\mathrm{s}$",
+        "zusätzlich zählen die eigene Länge und die Abstände davor und danach, z. B. $18\\,\\mathrm{m}+4{,}5\\,\\mathrm{m}+2\\cdot20\\,\\mathrm{m}=62{,}5\\,\\mathrm{m}$: $12{,}5\\,\\mathrm{s}$",
+        "in dieser Zeit fährt der Pkw $375\\,\\mathrm{m}$ auf der Gegenfahrbahn"
+       ],
+       "fv": "Beim Überholen zähle die eigene Geschwindigkeit statt der Geschwindigkeitsdifferenz."
+      },
+      {
+       "id": "c3-e-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Auf einer $30\\,\\mathrm{km}$ langen eingleisigen Strecke fahren zwei Züge gleichzeitig an den Enden ab, der langsame mit $72\\,\\mathrm{km/h}$, der schnelle mit $108\\,\\mathrm{km/h}$. Kreuzen können sie nur in einem Bahnhof $10\\,\\mathrm{km}$ vom Start des langsamen Zuges. Bestimmen Sie, welcher Zug dort wie lange warten muss.",
+       "e": [
+        "der langsame Zug, etwa $2{,}8\\,\\mathrm{min}$",
+        "Ankunft im Bahnhof: langsam $\\dfrac{10\\,\\mathrm{km}}{72\\,\\mathrm{km/h}}\\approx8{,}3\\,\\mathrm{min}$, schnell $\\dfrac{20\\,\\mathrm{km}}{108\\,\\mathrm{km/h}}\\approx11{,}1\\,\\mathrm{min}$",
+        "Kontrolle: Ohne Bahnhof träfen sie sich nach $10\\,\\mathrm{min}$ bei $12\\,\\mathrm{km}$, also erst hinter dem Bahnhof – der langsame Zug ist dort zuerst",
+        "im Modell fehlen Brems- und Anfahrzeiten, real verliert der haltende Zug noch mehr Zeit"
+       ]
+      },
+      {
+       "id": "c3-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Zwei Läuferinnen starten gemeinsam auf einer $400$-m-Bahn und laufen konstant mit $5{,}0\\,\\mathrm{m/s}$ und $4{,}0\\,\\mathrm{m/s}$. Beurteilen Sie die Aussage: „Die schnellere überrundet die langsamere, wenn sie $400\\,\\mathrm{m}$ gelaufen ist.“",
+       "e": [
+        "falsch: Überrunden heißt, der Vorsprung beträgt $400\\,\\mathrm{m}$",
+        "der Vorsprung wächst mit $1{,}0\\,\\mathrm{m/s}$, also überrundet sie nach $400\\,\\mathrm{s}$",
+        "dann hat die schnellere $2000\\,\\mathrm{m}$ (5 Runden), die langsamere $1600\\,\\mathrm{m}$ (4 Runden) zurückgelegt",
+        "nach $400\\,\\mathrm{m}$ ($80\\,\\mathrm{s}$) führt sie erst mit $80\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Untersuchen Sie, wie oft zwei Fahrzeuge auf einer geraden Straße höchstens am selben Ort sein können, wenn beide gleichförmig fahren bzw. wenn eines gleichmäßig beschleunigt.",
+       "e": [
+        "beide gleichförmig: Zwei Geraden schneiden sich höchstens einmal; nie bei gleicher Geschwindigkeit und verschiedenem Startort, ständig bei gleichem Gesetz (nebeneinander)",
+        "eines beschleunigt: Gleichsetzen führt auf eine quadratische Gleichung, also höchstens zwei Treffpunkte",
+        "Beispiel: Ein Radfahrer überholt ein gerade anfahrendes Auto, kurz darauf überholt das Auto den Radfahrer",
+        "auch zwei Bewegungen mit je konstanter Beschleunigung treffen sich höchstens zweimal; mehr nur bei abschnittsweise wechselnden Bewegungen"
+       ]
+      },
+      {
+       "id": "c3-e-3-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Pkw braucht für das Überholen eines Lkw $12{,}5\\,\\mathrm{s}$ und fährt dabei konstant $108\\,\\mathrm{km/h}$. Bestimmen Sie, wie weit die Landstraße mindestens frei einsehbar sein muss, wenn Gegenverkehr mit $100\\,\\mathrm{km/h}$ kommen kann.",
+       "e": [
+        "mindestens etwa $720\\,\\mathrm{m}$",
+        "Pkw: $30\\,\\mathrm{m/s}\\cdot12{,}5\\,\\mathrm{s}=375\\,\\mathrm{m}$; Gegenverkehr: $27{,}8\\,\\mathrm{m/s}\\cdot12{,}5\\,\\mathrm{s}\\approx347\\,\\mathrm{m}$",
+        "beim Überholbeginn muss die Straße auf die Summe frei sein, $\\approx722\\,\\mathrm{m}$ – noch ohne jede Reserve",
+        "Modellgrenzen: Der Pkw beschleunigt real erst beim Ausscheren, Gegenverkehr kann schneller sein; Überholen auf Landstraßen braucht fast einen Kilometer Sicht"
+       ]
+      },
+      {
+       "id": "c3-e-3-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Zwischen zwei Endhaltestellen fahren in beide Richtungen alle $10\\,\\mathrm{min}$ Busse, die Fahrzeit beträgt $30\\,\\mathrm{min}$. Untersuchen Sie mithilfe eines t-s-Diagramms, wie vielen entgegenkommenden Bussen ein Fahrgast unterwegs begegnet.",
+       "e": [
+        "fünf unterwegs und je einer an den Endhaltestellen, wenn die Busse an beiden Enden zu denselben Zeiten abfahren; bei um $5\\,\\mathrm{min}$ versetztem Takt sechs unterwegs",
+        "im Diagramm: eigene Fahrt als steigende Gerade über $30\\,\\mathrm{min}$, Gegenbusse als parallele fallende Geraden im Abstand von $10\\,\\mathrm{min}$",
+        "geschnitten werden alle Gegenbusse, die weniger als $30\\,\\mathrm{min}$ vor oder nach der eigenen Abfahrt starten: Abfahrten bei $-20$, $-10$, $0$, $10$, $20\\,\\mathrm{min}$",
+        "allgemein: Das Zeitfenster ist doppelt so lang wie die Fahrzeit, weil sich beide bewegen"
+       ]
+      },
+      {
+       "id": "c3-e-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Im Schnittpunkt zweier t-s-Graphen überholt immer derjenige, dessen Graph dort die größere Steigung hat.“",
+       "e": [
+        "nur richtig, wenn beide in positive Richtung fahren",
+        "bei Gegenverkehr (Steigungen mit verschiedenen Vorzeichen) ist der Schnittpunkt eine Begegnung, kein Überholen",
+        "fahren beide in negative Richtung, überholt der mit der kleineren Steigung, z. B. $-5\\,\\mathrm{m/s}$ gegenüber $-3\\,\\mathrm{m/s}$",
+        "allgemein: Bei gleicher Fahrtrichtung überholt, wer betragsmäßig schneller ist; bei gekrümmten Graphen zählt die Tangentensteigung im Schnittpunkt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Bewegungen beschreiben",
+   "titel": "Beschleunigung als Änderungsrate",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c4-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie an der Angabe $a=3\\,\\mathrm{m/s^2}$ die Bedeutung der Einheit $\\mathrm{m/s^2}$.",
+       "e": [
+        "$\\mathrm{m/s^2}=\\dfrac{\\mathrm{m/s}}{\\mathrm{s}}$: Die Geschwindigkeit ändert sich je Sekunde um $3\\,\\mathrm{m/s}$",
+        "aus dem Stand: nach $1\\,\\mathrm{s}$ $3\\,\\mathrm{m/s}$, nach $4\\,\\mathrm{s}$ $12\\,\\mathrm{m/s}$",
+        "über die momentane Geschwindigkeit oder die Strecke sagt die Angabe allein nichts"
+       ],
+       "fv": "$a=3\\,\\mathrm{m/s^2}$ heiße, der Körper lege je Sekunde $3\\,\\mathrm{m}$ zurück."
+      },
+      {
+       "id": "c4-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Für ein Auto ergibt sich im Zeitraum von $0$ bis $10\\,\\mathrm{s}$ die mittlere Beschleunigung $2\\,\\mathrm{m/s^2}$. Geben Sie an, was man daraus sicher folgern kann.",
+       "e": [
+        "sicher: Die Geschwindigkeit ist in den $10\\,\\mathrm{s}$ insgesamt um $20\\,\\mathrm{m/s}$ ($72\\,\\mathrm{km/h}$) gestiegen",
+        "nicht folgern lassen sich die Endgeschwindigkeit (dazu fehlt $v_0$), die Strecke und ob $a$ die ganze Zeit $2\\,\\mathrm{m/s^2}$ betrug",
+        "die mittlere Beschleunigung ist eine mittlere Änderungsrate, $\\bar a=\\dfrac{\\Delta v}{\\Delta t}$, im t-v-Diagramm die Steigung der Sekante"
+       ]
+      },
+      {
+       "id": "c4-e-1-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Airbag bremst bei einem Unfall den Kopf in etwa $0{,}1\\,\\mathrm{s}$ von $50\\,\\mathrm{km/h}$ auf null ab. Berechnen Sie die mittlere Beschleunigung in Vielfachen von $g$.",
+       "e": [
+        "Betrag etwa $139\\,\\mathrm{m/s^2}\\approx14\\,g$",
+        "$50\\,\\mathrm{km/h}\\approx13{,}9\\,\\mathrm{m/s}$; $a=\\dfrac{0-13{,}9\\,\\mathrm{m/s}}{0{,}1\\,\\mathrm{s}}\\approx-139\\,\\mathrm{m/s^2}$",
+        "ohne Airbag, Aufprall auf das Lenkrad in etwa $0{,}01\\,\\mathrm{s}$: zehnmal so viel, rund $140\\,g$",
+        "der Airbag wirkt, weil er die Bremszeit verlängert: gleiches $\\Delta v$, größeres $\\Delta t$"
+       ]
+      },
+      {
+       "id": "c4-e-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Eine Tacho-App zeigt beim Anfahren einer S-Bahn nach $0$, $2$, $4$ und $6\\,\\mathrm{s}$ die Geschwindigkeiten $0$; $1{,}2$; $2{,}4$ und $3{,}6\\,\\mathrm{m/s}$. Geben Sie die Beschleunigung an.",
+       "e": [
+        "$a=0{,}6\\,\\mathrm{m/s^2}$",
+        "je $2\\,\\mathrm{s}$ nimmt $v$ um $1{,}2\\,\\mathrm{m/s}$ zu: $a=\\dfrac{1{,}2\\,\\mathrm{m/s}}{2\\,\\mathrm{s}}$",
+        "gleiche Zunahmen in gleichen Zeitschritten: gleichmäßig beschleunigt, $v(t)=0{,}6\\,\\mathrm{m/s^2}\\cdot t$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bremsen bedeutet negative Beschleunigung.“",
+       "e": [
+        "nur richtig, wenn sich der Körper in positive Richtung bewegt",
+        "Bremsen heißt: Die Beschleunigung ist der Geschwindigkeit entgegengerichtet, der Betrag von $v$ nimmt ab",
+        "Beispiel: $v$ ändert sich in $3\\,\\mathrm{s}$ von $-10\\,\\mathrm{m/s}$ auf $-4\\,\\mathrm{m/s}$: $a=\\dfrac{-4\\,\\mathrm{m/s}-(-10\\,\\mathrm{m/s})}{3\\,\\mathrm{s}}=+2\\,\\mathrm{m/s^2}$, obwohl der Körper langsamer wird",
+        "das Vorzeichen von $a$ hängt von der Achsenrichtung ab, das Bremsen nicht"
+       ],
+       "fv": "Positive Beschleunigung heiße schneller werden, negative langsamer werden."
+      },
+      {
+       "id": "c4-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Tennisball trifft mit $20\\,\\mathrm{m/s}$ senkrecht auf eine Wand und prallt mit $15\\,\\mathrm{m/s}$ zurück, die Kontaktzeit beträgt $5\\,\\mathrm{ms}$. Ein Mitschüler berechnet $a=\\dfrac{15\\,\\mathrm{m/s}-20\\,\\mathrm{m/s}}{0{,}005\\,\\mathrm{s}}=-1000\\,\\mathrm{m/s^2}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Richtung kehrt sich um; mit der Anflugrichtung als positiver Richtung ist die Endgeschwindigkeit $-15\\,\\mathrm{m/s}$",
+        "$\\Delta v=-15\\,\\mathrm{m/s}-20\\,\\mathrm{m/s}=-35\\,\\mathrm{m/s}$, also $a=-7000\\,\\mathrm{m/s^2}$ (gut $700\\,g$)",
+        "er hat nur die Beträge verglichen; die Beschleunigung ist die Änderungsrate der Geschwindigkeit mit ihrer Richtung"
+       ]
+      },
+      {
+       "id": "c4-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Ein Radtacho zeigt bei $t=1\\,\\mathrm{s}$, $2\\,\\mathrm{s}$ und $3\\,\\mathrm{s}$ die Geschwindigkeiten $2{,}0$; $3{,}5$ und $4{,}5\\,\\mathrm{m/s}$. Bestimmen Sie einen möglichst guten Schätzwert für die Beschleunigung zum Zeitpunkt $t=2\\,\\mathrm{s}$.",
+       "e": [
+        "$a\\approx1{,}25\\,\\mathrm{m/s^2}$",
+        "einseitig erhält man $1{,}5\\,\\mathrm{m/s^2}$ (davor) bzw. $1{,}0\\,\\mathrm{m/s^2}$ (danach) – die Beschleunigung nimmt ab",
+        "besser das symmetrische Intervall: $\\dfrac{4{,}5\\,\\mathrm{m/s}-2{,}0\\,\\mathrm{m/s}}{2\\,\\mathrm{s}}=1{,}25\\,\\mathrm{m/s^2}$",
+        "gesucht ist die momentane Änderungsrate, die Tangentensteigung im t-v-Diagramm; kürzere Zeitschritte verbessern die Schätzung"
+       ]
+      },
+      {
+       "id": "c4-e-2-4",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Widerlegen Sie die Aussage „Wenn die Beschleunigung abnimmt, wird der Körper langsamer“ mit einem Gegenbeispiel.",
+       "e": [
+        "Gegenbeispiel: Ein Auto beschleunigt bei Vollgas anfangs mit $3\\,\\mathrm{m/s^2}$, bei hoher Geschwindigkeit nur noch mit $1\\,\\mathrm{m/s^2}$ – es wird trotzdem ständig schneller",
+        "solange $a$ in Bewegungsrichtung zeigt, nimmt die Geschwindigkeit zu, nur immer langsamer",
+        "langsamer wird der Körper erst, wenn $a$ der Geschwindigkeit entgegengerichtet ist",
+        "im t-v-Diagramm: steigender Graph, der flacher wird"
+       ],
+       "fv": "Abnehmende Beschleunigung bedeute abnehmende Geschwindigkeit."
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Die Änderungsrate der Beschleunigung nennt man Ruck. Erläutern Sie die Bedeutung dieser Größe am Beispiel eines Busses, der mit konstanter Bremsbeschleunigung bis zum Stillstand bremst.",
+       "e": [
+        "Ruck $=\\dfrac{\\Delta a}{\\Delta t}$, Einheit $\\mathrm{m/s^3}$: Er gibt an, wie schnell sich die Beschleunigung ändert",
+        "während des Bremsens mit konstantem $a$ ist der Ruck null, die Bremswirkung ist gleichmäßig",
+        "beim Anhalten springt $a$ plötzlich von z. B. $-1{,}5\\,\\mathrm{m/s^2}$ auf null: sehr großer Ruck, spürbar als Stoß",
+        "geübte Fahrer lösen die Bremse kurz vor dem Halt, damit $a$ allmählich auf null geht; bei Bahnen und Aufzügen wird der Ruck aus Komfortgründen begrenzt"
+       ]
+      },
+      {
+       "id": "c4-e-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Für einen Sportwagen, der in $3{,}1\\,\\mathrm{s}$ von $0$ auf $100\\,\\mathrm{km/h}$ beschleunigt, rechnet man mit konstanter Beschleunigung. Beurteilen Sie dieses Modell.",
+       "e": [
+        "Modell: $a=\\dfrac{27{,}8\\,\\mathrm{m/s}}{3{,}1\\,\\mathrm{s}}\\approx9{,}0\\,\\mathrm{m/s^2}$ – richtige Endgeschwindigkeit, aber nur ein Mittelwert",
+        "real nimmt $a$ ab: Die Motorleistung ist begrenzt und der Luftwiderstand wächst; am Start begrenzt die Haftung der Reifen",
+        "im t-v-Diagramm ist der reale Graph nach unten gekrümmt und liegt über der Modellgeraden: Die reale Strecke ist größer als die Modellstrecke $\\tfrac12\\cdot27{,}8\\,\\mathrm{m/s}\\cdot3{,}1\\,\\mathrm{s}\\approx43\\,\\mathrm{m}$",
+        "brauchbar für Endgeschwindigkeit und Größenordnung, nicht für Ort und Geschwindigkeit zu Zwischenzeiten"
+       ]
+      },
+      {
+       "id": "c4-e-3-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ein Smartphone-Sensor misst beim Anfahren eines Zuges laufend die Beschleunigung. Erläutern Sie, warum Geschwindigkeit und Ort, die man daraus berechnet, mit der Zeit immer ungenauer werden.",
+       "e": [
+        "aus $a$ erhält man $v$ nur schrittweise, indem man $\\Delta v=a\\cdot\\Delta t$ aufsummiert; dazu braucht man $v_0$, für den Ort zusätzlich $s_0$",
+        "ein kleiner systematischer Fehler in $a$ wird mit aufsummiert: $0{,}05\\,\\mathrm{m/s^2}$ ergeben nach $60\\,\\mathrm{s}$ schon $3\\,\\mathrm{m/s}$ Geschwindigkeitsfehler",
+        "der Ortsfehler wächst sogar quadratisch: $\\tfrac12\\cdot0{,}05\\,\\mathrm{m/s^2}\\cdot(60\\,\\mathrm{s})^2=90\\,\\mathrm{m}$",
+        "deshalb koppelt man solche Sensoren mit GPS-Ortungen, die den Fehler immer wieder korrigieren"
+       ]
+      },
+      {
+       "id": "c4-e-3-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Fahrzeug beschleunigt nacheinander mit den konstanten Beschleunigungen $a_1$ und $a_2$. Untersuchen Sie, wann die mittlere Beschleunigung gleich dem Mittelwert $\\tfrac12\\,(a_1+a_2)$ ist.",
+       "e": [
+        "genau dann, wenn beide Abschnitte gleich lange dauern (oder $a_1=a_2$)",
+        "$\\bar a=\\dfrac{\\Delta v_{ges}}{\\Delta t_{ges}}=\\dfrac{a_1\\,\\Delta t_1+a_2\\,\\Delta t_2}{\\Delta t_1+\\Delta t_2}$: ein nach der Dauer gewichteter Mittelwert",
+        "Beispiel: $2\\,\\mathrm{s}$ mit $4\\,\\mathrm{m/s^2}$, dann $8\\,\\mathrm{s}$ mit $1\\,\\mathrm{m/s^2}$: $\\bar a=\\dfrac{16\\,\\mathrm{m/s}}{10\\,\\mathrm{s}}=1{,}6\\,\\mathrm{m/s^2}$, nicht $2{,}5\\,\\mathrm{m/s^2}$",
+        "gleiche Struktur wie bei der Durchschnittsgeschwindigkeit: Mittelwerte von Änderungsraten werden über die Zeit gewichtet"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Bewegungen beschreiben",
+   "titel": "t-s-, t-v- und t-a-Diagramme",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c5-e-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein t-v-Diagramm zeigt über $5\\,\\mathrm{s}$ eine waagerechte Strecke bei $v=-2\\,\\mathrm{m/s}$. Beschreiben Sie die zugehörigen Abschnitte im t-s- und im t-a-Diagramm.",
+       "e": [
+        "t-s: fallende Gerade mit Steigung $-2\\,\\mathrm{m/s}$, Ortsänderung $-10\\,\\mathrm{m}$",
+        "wo die Gerade liegt, bleibt offen: Den Anfangsort enthält das t-v-Diagramm nicht",
+        "t-a: $a=0$, der Graph liegt auf der t-Achse",
+        "Bewegung: gleichförmig mit $2\\,\\mathrm{m/s}$ entgegen der Ortsachse"
+       ]
+      },
+      {
+       "id": "c5-e-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie man aus dem t-v-Diagramm einer Bremsung bis zum Stillstand Bremszeit, Bremsbeschleunigung und Bremsweg bestimmt.",
+       "e": [
+        "Bremszeit $t_B$: Schnittpunkt der Geraden mit der t-Achse",
+        "Bremsbeschleunigung: Steigung der Geraden, $a=\\dfrac{0-v_0}{t_B}$ (negativ bei positiver Fahrtrichtung)",
+        "Bremsweg: Dreiecksfläche unter dem Graphen, $s=\\tfrac12\\,v_0\\,t_B$ – dasselbe Ergebnis wie $s=\\tfrac12\\,a\\,t_B^2+v_0\\,t_B$",
+        "Beispiel $v_0=20\\,\\mathrm{m/s}$, $t_B=4\\,\\mathrm{s}$: $a=-5\\,\\mathrm{m/s^2}$, $s=40\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c5-e-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Geben Sie an, woran man im t-s-, im t-v- und im t-a-Diagramm erkennt, dass ein Körper in einem Moment ruht.",
+       "e": [
+        "t-s: waagerechter Abschnitt oder waagerechte Tangente",
+        "t-v: Der Graph erreicht die t-Achse ($v=0$)",
+        "t-a: gar nicht – im Umkehrpunkt ruht der Körper kurz, obwohl $a\\neq0$ ist",
+        "umgekehrt heißt $a=0$ nur konstante Geschwindigkeit, nicht Ruhe"
+       ],
+       "fv": "Ist $a=0$, dann steht der Körper."
+      },
+      {
+       "id": "c5-e-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "EG",
+       "f": "Ein Wagen bewegt sich nach $s(t)=-1{,}5\\,\\mathrm{m/s^2}\\cdot t^2+12\\,\\mathrm{m/s}\\cdot t$. Geben Sie Anfangsgeschwindigkeit und Beschleunigung an.",
+       "e": [
+        "$v_0=12\\,\\mathrm{m/s}$ und $a=-3\\,\\mathrm{m/s^2}$",
+        "Vergleich mit $s(t)=\\tfrac12\\,a\\,t^2+v_0\\,t$: $\\tfrac12\\,a=-1{,}5\\,\\mathrm{m/s^2}$",
+        "daraus $v(t)=-3\\,\\mathrm{m/s^2}\\cdot t+12\\,\\mathrm{m/s}$: Stillstand nach $4\\,\\mathrm{s}$ bei $s=24\\,\\mathrm{m}$"
+       ],
+       "fv": "Der Faktor vor $t^2$ sei die Beschleunigung."
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler sagt beim Blick auf ein t-s-Diagramm: „Hier sieht man, wie der Radfahrer den Berg hinauf- und wieder hinunterfährt.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "falsch: Das t-s-Diagramm zeigt den Ort auf einer Achse in Abhängigkeit von der Zeit, nicht die Strecke im Gelände",
+        "ein steigender Graph heißt Bewegung in positive Ortsrichtung, ein fallender Bewegung zurück, ein waagerechter Stillstand – nicht bergauf, bergab oder eben",
+        "Beispiel: Fährt der Radfahrer bergauf und wird dabei langsamer, wird der Graph flacher, obwohl der Berg steiler werden kann",
+        "die Bahn im Raum zeigt erst ein Diagramm mit zwei Ortskoordinaten, z. B. Höhe über Strecke"
+       ],
+       "fv": "Der Graph wird als Bild der Bewegung gelesen (Graph als Landschaft)."
+      },
+      {
+       "id": "c5-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Auto bremst gleichmäßig mit $-6\\,\\mathrm{m/s^2}$ und steht nach $3\\,\\mathrm{s}$. Ein Mitschüler berechnet den Bremsweg mit $s=\\tfrac12\\,a\\,t^2$ und erhält $-27\\,\\mathrm{m}$. Nehmen Sie Stellung.",
+       "e": [
+        "Ansatz unvollständig: $s=\\tfrac12\\,a\\,t^2$ gilt nur für den Start aus dem Stand, beim Bremsen fehlt $v_0\\,t$",
+        "$v_0=6\\,\\mathrm{m/s^2}\\cdot3\\,\\mathrm{s}=18\\,\\mathrm{m/s}$; $s=-27\\,\\mathrm{m}+54\\,\\mathrm{m}=27\\,\\mathrm{m}$",
+        "der Betrag stimmt trotzdem: Bremsen bis zum Stillstand ist das zeitlich gespiegelte Anfahren mit gleichem $|a|$ (gleiche Dreiecksfläche im t-v-Diagramm)",
+        "ein negativer Bremsweg bei positiver Fahrtrichtung hätte ihn stutzig machen müssen"
+       ]
+      },
+      {
+       "id": "c5-e-2-3",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Das t-a-Diagramm eines Aufzugs zeigt $2\\,\\mathrm{s}$ lang $1\\,\\mathrm{m/s^2}$, dann $6\\,\\mathrm{s}$ lang null und dann $2\\,\\mathrm{s}$ lang $-1\\,\\mathrm{m/s^2}$. Beschreiben Sie das zugehörige t-v- und t-s-Diagramm.",
+       "e": [
+        "Annahme nötig: Der Aufzug startet aus der Ruhe – das t-a-Diagramm legt $v_0$ nicht fest",
+        "t-v: Gerade von $0$ auf $2\\,\\mathrm{m/s}$, waagerecht bis $8\\,\\mathrm{s}$, Gerade zurück auf null bei $10\\,\\mathrm{s}$",
+        "t-s: Parabelast bis $(2\\,\\mathrm{s}\\mid2\\,\\mathrm{m})$, Gerade bis $(8\\,\\mathrm{s}\\mid14\\,\\mathrm{m})$, Parabelast, der bei $(10\\,\\mathrm{s}\\mid16\\,\\mathrm{m})$ waagerecht ausläuft, ohne Knicke",
+        "Fahrhöhe $16\\,\\mathrm{m}$, etwa fünf Stockwerke"
+       ]
+      },
+      {
+       "id": "c5-e-2-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Geben Sie ein Bewegungsgesetz für einen Körper an, der bei $t=0$ am Ort $5\\,\\mathrm{m}$ ist, sich mit $4\\,\\mathrm{m/s}$ in negative Richtung bewegt und dabei gleichmäßig langsamer wird.",
+       "e": [
+        "z. B. $s(t)=1\\,\\mathrm{m/s^2}\\cdot t^2-4\\,\\mathrm{m/s}\\cdot t+5\\,\\mathrm{m}$, also $a=2\\,\\mathrm{m/s^2}$",
+        "$v_0=-4\\,\\mathrm{m/s}$ und $s_0=5\\,\\mathrm{m}$ liegen fest; $a$ muss positiv sein, weil die Beschleunigung der Bewegung entgegenwirkt",
+        "gültig bis zum Stillstand: $v(t)=2\\,\\mathrm{m/s^2}\\cdot t-4\\,\\mathrm{m/s}=0$ bei $t=2\\,\\mathrm{s}$, Ort $1\\,\\mathrm{m}$",
+        "jedes $a>0$ passt, es legt nur Bremszeit und Haltepunkt fest"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-e-3-1",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Zwei Autos fahren mit $30\\,\\mathrm{km/h}$ und $50\\,\\mathrm{km/h}$ und beginnen an derselben Stelle gleich stark zu bremsen. Bestimmen Sie die Geschwindigkeit des schnelleren Autos an der Stelle, an der das langsamere zum Stehen kommt.",
+       "e": [
+        "noch $40\\,\\mathrm{km/h}$, unabhängig von der Bremsbeschleunigung",
+        "die Bremswege $s=\\dfrac{v_0^2}{2\\,|a|}$ verhalten sich wie $30^2:50^2=900:2500$",
+        "dem schnellen Auto bleibt dort noch ein Rest-Bremsweg wie aus $\\sqrt{2500-900}\\,\\mathrm{km/h}=40\\,\\mathrm{km/h}$; auch ohne diesen Gedanken lösbar, z. B. mit $|a|=8\\,\\mathrm{m/s^2}$ durchgerechnet",
+        "mit $1\\,\\mathrm{s}$ Reaktionszeit noch drastischer: Das schnelle Auto hat am Haltepunkt des langsamen ($\\approx12{,}7\\,\\mathrm{m}$) noch gar nicht gebremst – ein Argument für Tempo 30 vor Schulen"
+       ]
+      },
+      {
+       "id": "c5-e-3-2",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Untersuchen Sie, ob t-s- und t-v-Graphen realer Bewegungen Sprünge oder Knicke haben dürfen.",
+       "e": [
+        "t-s: weder Sprünge (der Körper wäre ohne Zwischenorte woanders) noch Knicke (die Geschwindigkeit würde springen)",
+        "t-v: keine Sprünge, dafür wäre eine unendlich große Beschleunigung nötig; Knicke sind als Modell brauchbar, wenn sich die Beschleunigung sehr schnell ändert (Bremse setzt ein)",
+        "in Modellen zeichnet man trotzdem Knicke im t-s-Diagramm oder Sprünge im t-v-Diagramm (Stoß), wenn der Übergang sehr kurz ist",
+        "Prüffrage beim Zeichnen: Passen die Steigungen an den Übergängen zusammen?"
+       ]
+      },
+      {
+       "id": "c5-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Bei einer gleichmäßigen Bremsung bis zum Stillstand legt das Fahrzeug in der ersten Hälfte der Bremszeit die Hälfte des Bremswegs zurück.“",
+       "e": [
+        "falsch: In der ersten Hälfte sind es drei Viertel des Bremswegs",
+        "im t-v-Diagramm zerfällt das Dreieck unter dem Graphen bei $\\tfrac12\\,t_B$ in ein Trapez mit $\\tfrac34$ und ein kleines Dreieck mit $\\tfrac14$ der Fläche",
+        "rechnerisch, z. B. $v_0=30\\,\\mathrm{m/s}$, $a=-6\\,\\mathrm{m/s^2}$: Bremsweg $75\\,\\mathrm{m}$ in $5\\,\\mathrm{s}$, nach $2{,}5\\,\\mathrm{s}$ schon $56{,}25\\,\\mathrm{m}$",
+        "Folge: Bei halbem Bremsweg hat das Auto noch rund $71\\,\\%$ seiner Anfangsgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "c5-e-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Wagen, der eine schiefe Ebene hinaufgestoßen wird, und ein bremsendes Auto werden beide durch $s(t)=\\tfrac12\\,a\\,t^2+v_0\\,t$ mit negativem $a$ beschrieben. Begründen Sie, warum das Gesetz beim Wagen über den Umkehrpunkt hinaus gilt, beim Auto aber nicht.",
+       "e": [
+        "das Gesetz setzt eine konstante Beschleunigung voraus; entscheidend ist, ob ihre Ursache bestehen bleibt",
+        "schiefe Ebene: Die Hangabtriebskraft wirkt nach der Umkehr unverändert, der Wagen rollt mit demselben $a$ zurück (mit Rollreibung ist der Betrag beim Zurückrollen etwas kleiner)",
+        "Auto: Die bremsende Reibungskraft verschwindet im Stillstand, $a$ springt auf null; das Gesetz gilt nur bis $t_B=\\dfrac{v_0}{|a|}$",
+        "danach würde die Parabel ein Rückwärtsfahren vortäuschen; im t-s-Diagramm geht es waagerecht weiter"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Messen und Auswerten",
+   "titel": "Messwerte auswerten, Messabweichungen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c1-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, warum man in der Physik von „Messabweichung“ und nicht von „Messfehler“ spricht.",
+       "e": [
+        "jede Messung weicht vom wahren Wert ab, auch wenn alles richtig gemacht wurde – das ist unvermeidbar und kein Versehen",
+        "zufällige Abweichungen (Reaktionszeit, Ablesen) und systematische (z. B. falscher Maßstab) lassen sich verkleinern, aber nie ganz beseitigen",
+        "echte Fehler (grobe Fehler) sind vermeidbare Versehen: falsch abgelesen, Einheit verwechselt, falschen Punkt getrackt – sie werden korrigiert, nicht „eingerechnet“",
+        "ein Ausreißer geht oft auf einen solchen groben Fehler zurück"
+       ],
+       "fv": "„Wer sorgfältig genug arbeitet, misst ohne Abweichung.“"
+      },
+      {
+       "id": "c1-e-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Vier Messungen der Fahrzeit eines Wagens ergeben $2{,}31\\,\\mathrm{s}$, $2{,}28\\,\\mathrm{s}$, $2{,}35\\,\\mathrm{s}$ und $2{,}30\\,\\mathrm{s}$. Beschreiben Sie, wie Sie daraus ein Ergebnis mit Messunsicherheit angeben.",
+       "e": [
+        "zuerst prüfen, ob ein Ausreißer dabei ist – hier nicht",
+        "Mittelwert als bester Schätzwert: $\\bar t=\\dfrac{9{,}24\\,\\mathrm{s}}{4}=2{,}31\\,\\mathrm{s}$",
+        "Unsicherheit aus der Streuung abschätzen, z. B. größte Abweichung vom Mittelwert: $2{,}35\\,\\mathrm{s}-2{,}31\\,\\mathrm{s}=0{,}04\\,\\mathrm{s}$",
+        "Ergebnis: $t=(2{,}31\\pm0{,}04)\\,\\mathrm{s}$"
+       ]
+      },
+      {
+       "id": "c1-e-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum der Mittelwert mehrerer Messungen zufällige Messabweichungen verringert.",
+       "e": [
+        "zufällige Abweichungen streuen in beide Richtungen um den wahren Wert, mal zu groß, mal zu klein",
+        "in der Summe heben sie sich teilweise auf; der Mittelwert liegt deshalb meist näher am wahren Wert als ein Einzelwert",
+        "je mehr Messungen, desto zuverlässiger, aber langsam: Die Streuung des Mittelwerts sinkt etwa mit $\\tfrac{1}{\\sqrt n}$, viermal so viele Messungen halbieren sie (Ausblick)",
+        "systematische Abweichungen verschieben jeden Wert in dieselbe Richtung und bleiben im Mittelwert erhalten"
+       ]
+      },
+      {
+       "id": "c1-e-1-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In einem Diagramm sind die Messwerte zweier Gruppen für dieselbe Beschleunigung und deren bekannter Wert als waagerechte Linie eingetragen. Die Werte von Gruppe A streuen stark um die Linie, die von Gruppe B liegen dicht beieinander, aber alle deutlich darüber. Deuten Sie die beiden Messreihen.",
+       "e": [
+        "Gruppe A: große zufällige, aber kaum systematische Abweichungen – ihr Mittelwert trifft den bekannten Wert gut",
+        "Gruppe B: kleine zufällige, aber eine große systematische Abweichung – präzise, aber nicht richtig",
+        "bei B hilft häufigeres Messen nicht; die Ursache muss gesucht werden (z. B. Maßstab, Winkel)",
+        "ohne den bekannten Wert wirkte B zuverlässiger – systematische Abweichungen sieht man der Streuung nicht an"
+       ],
+       "fv": "„Wenig Streuung heißt genaues Ergebnis.“"
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler streicht aus seinen fünf Fahrzeiten grundsätzlich den größten und den kleinsten Wert, „weil das die Ausreißer sind“. Nehmen Sie Stellung.",
+       "e": [
+        "nicht zulässig: Ein Ausreißer fällt deutlich aus der Streuung der übrigen Werte – einen größten und einen kleinsten Wert hat jede Messreihe",
+        "der Mittelwert ändert sich dadurch oft kaum, z. B. bei $1{,}52$; $1{,}48$; $1{,}50$; $1{,}55$; $1{,}47$ (in $\\mathrm{s}$): $1{,}504\\,\\mathrm{s}$ statt $1{,}500\\,\\mathrm{s}$",
+        "aber die Streuung wird künstlich verkleinert (hier von $0{,}08\\,\\mathrm{s}$ auf $0{,}04\\,\\mathrm{s}$), das Ergebnis wirkt genauer, als es ist",
+        "richtig: alle Werte behalten, einen auffälligen Wert nur mit erkannter Ursache weglassen und das begründen"
+       ]
+      },
+      {
+       "id": "c1-e-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Die Zeitmessung mit der Hand hat eine zufällige Unsicherheit von etwa $0{,}1\\,\\mathrm{s}$. Vergleichen Sie ihre Eignung für einen Wagen, der $0{,}8\\,\\mathrm{s}$ unterwegs ist, und für einen $100$-m-Lauf von etwa $12\\,\\mathrm{s}$.",
+       "e": [
+        "entscheidend ist die relative Unsicherheit, nicht die absolute",
+        "Wagen: $\\dfrac{0{,}1\\,\\mathrm{s}}{0{,}8\\,\\mathrm{s}}\\approx13\\,\\%$ – für eine Auswertung kaum brauchbar",
+        "Lauf: $\\dfrac{0{,}1\\,\\mathrm{s}}{12\\,\\mathrm{s}}\\approx0{,}8\\,\\%$ – gut brauchbar",
+        "für kurze Vorgänge Videoanalyse, Lichtschranke oder Abstandssonde verwenden oder die Strecke verlängern"
+       ]
+      },
+      {
+       "id": "c1-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bei einer Videoanalyse wurde der Maßstab über eine Strecke gelegt, die als $1{,}00\\,\\mathrm{m}$ eingegeben wurde, tatsächlich aber $0{,}95\\,\\mathrm{m}$ lang ist. Ermittelt wurde $a=0{,}80\\,\\mathrm{m/s^2}$. Bestimmen Sie den korrigierten Wert.",
+       "e": [
+        "$a\\approx0{,}76\\,\\mathrm{m/s^2}$",
+        "die Software hält jede Strecke für $\\tfrac{1{,}00}{0{,}95}\\approx1{,}05$-mal so lang, wie sie ist; die Zeiten stimmen",
+        "$a$ ist proportional zur Strecke ($a=\\tfrac{2s}{t^2}$): $a=0{,}80\\,\\mathrm{m/s^2}\\cdot0{,}95=0{,}76\\,\\mathrm{m/s^2}$",
+        "eine systematische Abweichung mit bekannter Ursache kann man herausrechnen – Mitteln hätte nichts genützt"
+       ]
+      },
+      {
+       "id": "c1-e-2-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Eine Gruppe erhält für die Beschleunigung eines Wagens auf der schiefen Ebene auf zwei Stellen genau den Wert, den man ohne Reibung berechnet. Deuten Sie dieses Ergebnis.",
+       "e": [
+        "verdächtig: Mit Reibung müsste der gemessene Wert etwas kleiner sein als der reibungsfreie",
+        "vermutlich gleicht eine systematische Abweichung, die $a$ vergrößert (z. B. zu kurz gesetzter Maßstab, Winkel tatsächlich größer als angenommen), die Reibung zufällig aus",
+        "Übereinstimmung mit dem erwarteten Wert beweist keine fehlerfreie Messung",
+        "prüfen: Maßstab und Winkel nachmessen, Reibung getrennt abschätzen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Reaktionszeit beim Stoppen mit der Hand führt zu einer zufälligen Messabweichung.“",
+       "e": [
+        "nur teilweise richtig: Die Schwankung der Reaktionszeit von Messung zu Messung ist zufällig",
+        "die mittlere Reaktionszeit (etwa $0{,}2\\,\\mathrm{s}$) wirkt systematisch, wenn Start und Stopp verschieden ablaufen: Auf den Start reagiert man verzögert, das Ziel sieht man kommen – die Zeiten werden systematisch zu kurz",
+        "nur wenn man bei Start und Stopp gleich verzögert reagiert, hebt sich die mittlere Reaktionszeit heraus",
+        "Folge: Mitteln beseitigt nur den zufälligen Anteil; gegen den systematischen helfen ein anderes Verfahren oder eine Korrektur"
+       ]
+      },
+      {
+       "id": "c1-e-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Untersuchen Sie, ob man ein Messergebnis durch genügend viele Wiederholungen beliebig genau machen kann.",
+       "e": [
+        "nein",
+        "Mitteln verkleinert nur zufällige Abweichungen; systematische bleiben vollständig erhalten",
+        "auch der zufällige Anteil sinkt nur langsam, etwa mit $\\tfrac{1}{\\sqrt n}$: $100$ statt $25$ Messungen halbieren ihn nur – der Aufwand wächst schneller als der Gewinn",
+        "außerdem ist die Größe selbst oft nicht beliebig scharf festgelegt (z. B. Wann genau startet der Wagen?)"
+       ]
+      },
+      {
+       "id": "c1-e-3-3",
+       "art": "Randfall",
+       "k": "B",
+       "f": "Von zehn Fahrzeiten liegen sieben bei etwa $1{,}50\\,\\mathrm{s}$ und drei bei etwa $1{,}70\\,\\mathrm{s}$. Beurteilen Sie, ob man die drei Werte als Ausreißer behandeln darf.",
+       "e": [
+        "eher nicht: Drei ähnliche Werte deuten nicht auf ein einzelnes Versehen, sondern auf eine geänderte Bedingung",
+        "mögliche Ursachen: Start weiter oben, schleifendes Kabel, verstellte Neigung, andere Person an der Stoppuhr",
+        "der Mittelwert aller zehn Werte ($1{,}56\\,\\mathrm{s}$) beschreibt keinen der beiden Fälle",
+        "richtig: Protokoll prüfen, beide Gruppen getrennt betrachten, Ursache klären und gezielt nachmessen"
+       ]
+      },
+      {
+       "id": "c1-e-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Die Beschleunigung wird mit $a=\\dfrac{2s}{t^2}$ aus $s$ und $t$ berechnet, beide sind mit etwa $2\\,\\%$ Unsicherheit gemessen. Untersuchen Sie, welche der beiden Messungen man zuerst verbessern sollte.",
+       "e": [
+        "die Zeitmessung",
+        "$s$ geht linear ein: $2\\,\\%$ in $s$ ergeben $2\\,\\%$ in $a$",
+        "$t$ geht quadratisch ein: Ein um $2\\,\\%$ zu kleines $t$ macht $a$ um den Faktor $\\tfrac{1}{0{,}98^2}\\approx1{,}04$, also etwa $4\\,\\%$ zu groß",
+        "allgemein: Die relative Unsicherheit vervielfacht sich mit dem Exponenten – Größen mit hoher Potenz zuerst genauer messen"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c1-e-x-1",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Die Abstandssonde zeigt bei ruhendem Wagen Werte, die um etwa $1\\,\\mathrm{mm}$ schwanken. Erläutern Sie, was das für Ihre Messung bedeutet.",
+       "e": [
+        "zufällige Messabweichung (Rauschen) der Sonde; die Messung am ruhenden Wagen zeigt ihre Größe",
+        "für Strecken von einigen Dezimetern unbedeutend: $1\\,\\mathrm{mm}$ auf $50\\,\\mathrm{cm}$ sind $0{,}2\\,\\%$",
+        "kritisch am Anfang der Bewegung, wo der Wagen selbst erst wenige Millimeter gefahren ist",
+        "Abhilfe: über längere Strecken auswerten, Ausgleichskurve statt einzelner Werte"
+       ]
+      },
+      {
+       "id": "c1-e-x-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie herausfinden, ob Ihr Messverfahren eine systematische Abweichung hat.",
+       "e": [
+        "Kontrollmessung an einer bekannten Größe: z. B. eine mit dem Maßband gemessene Strecke mit Videoanalyse oder Abstandssonde nachmessen",
+        "dieselbe Bewegung mit einem zweiten, unabhängigen Verfahren messen (Video und Abstandssonde gleichzeitig) und vergleichen",
+        "Bedingungen gezielt ändern (anderer Maßstab, andere Kameraposition, andere Person): Verschiebt sich das Ergebnis, steckt dort eine systematische Ursache",
+        "Plausibilität prüfen, z. B. darf $a$ auf der schiefen Ebene mit Reibung nicht größer sein als ohne"
+       ]
+      },
+      {
+       "id": "c1-e-x-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Gruppe filmt in Zeitlupe mit $240$ Bildern pro Sekunde, die Analysesoftware rechnet aber mit $30$ Bildern pro Sekunde. Erläutern Sie die Folgen für die ermittelte Beschleunigung.",
+       "e": [
+        "jede Zeitspanne erscheint $8$-mal so lang, die Strecken stimmen",
+        "wegen $a=\\tfrac{2s}{t^2}$ wird $a$ um den Faktor $8^2=64$ zu klein, z. B. $0{,}012\\,\\mathrm{m/s^2}$ statt $0{,}75\\,\\mathrm{m/s^2}$",
+        "systematische Abweichung: An der Streuung nicht erkennbar, wohl aber an der unplausiblen Größenordnung",
+        "Abhilfe: tatsächliche Bildrate in der Software einstellen und das Ergebnis mit einer Überschlagsrechnung prüfen"
+       ]
+      },
+      {
+       "id": "c1-e-x-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Gruppe meint: „Unsere drei Messungen ergeben genau denselben Wert, also hat unser Ergebnis keine Messunsicherheit.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Gleiche Werte zeigen nur, dass die Streuung kleiner ist als die Auflösung von Anzeige oder Ablesung",
+        "die Unsicherheit beträgt dann mindestens etwa eine halbe Einheit der letzten Stelle, nicht null",
+        "systematische Abweichungen zeigt eine Wiederholung ohnehin nicht",
+        "weitere Wiederholungen bringen hier wenig; sinnvoller sind ein feineres Messverfahren oder eine Kontrollmessung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Messen und Auswerten",
+   "titel": "Beschleunigung aus einer Messreihe",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c6-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, warum man zur Bestimmung von $a$ die Strecke über $t^2$ aufträgt und nicht über $t$.",
+       "e": [
+        "aus $s=\\tfrac12at^2$ folgt: $s$ ist proportional zu $t^2$, über $t^2$ aufgetragen liegen die Punkte auf einer Ursprungsgeraden",
+        "eine Gerade erkennt man sicher und kann ihre Steigung zuverlässig bestimmen; eine gekrümmte Kurve über $t$ könnte auch eine andere Funktion sein (z. B. mit $t^3$)",
+        "die Steigung ist $\\tfrac12a$, also $a=2\\cdot\\text{Steigung}$"
+       ]
+      },
+      {
+       "id": "c6-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Die Ausgleichsgerade im $t^2$-$s$-Diagramm eines aus der Ruhe startenden Wagens hat die Steigung $0{,}19\\,\\mathrm{m/s^2}$. Bestimmen Sie die Geschwindigkeit des Wagens nach $2{,}0\\,\\mathrm{s}$.",
+       "e": [
+        "$v=0{,}76\\,\\mathrm{m/s}$",
+        "Steigung $=\\tfrac12a$, also $a=0{,}38\\,\\mathrm{m/s^2}$",
+        "$v=a\\cdot t=0{,}38\\,\\mathrm{m/s^2}\\cdot2{,}0\\,\\mathrm{s}=0{,}76\\,\\mathrm{m/s}$"
+       ],
+       "fv": "Steigung als $a$ genommen oder $v=\\tfrac{s}{t}$ gerechnet – beides liefert $0{,}38\\,\\mathrm{m/s}$, die halbe Endgeschwindigkeit."
+      },
+      {
+       "id": "c6-e-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie man aus einer Messreihe von Zeiten und Strecken ohne Linearisierung die Beschleunigung bestimmt.",
+       "e": [
+        "Voraussetzung: Start aus der Ruhe bei $t=0$ und $s=0$",
+        "für jedes Wertepaar nach $a$ umstellen: $a_i=\\dfrac{2s_i}{t_i^2}$ (in Excel eine eigene Spalte)",
+        "die $a_i$ mitteln, auffällige Werte vorher prüfen",
+        "Kontrolle: Modellkurve $s=\\tfrac12\\bar a\\,t^2$ zusammen mit den Messpunkten in ein Diagramm legen"
+       ]
+      },
+      {
+       "id": "c6-e-1-4",
+       "art": "Messverfahren erläutern",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie Sie aus dem Video einer Wagenfahrt mit der Videoanalyse eine Messreihe aus Zeiten und Strecken gewinnen.",
+       "e": [
+        "Maßstab an einer bekannten Strecke in der Bewegungsebene setzen",
+        "Koordinatenursprung auf den Startpunkt, Achse in Fahrtrichtung legen",
+        "Zeitnullpunkt in das letzte Bild vor dem Losrollen setzen",
+        "den Wagen Bild für Bild immer an derselben Stelle markieren, dann die Tabelle nach Excel übertragen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Wagen startet aus der Ruhe und legt in $1{,}85\\,\\mathrm{s}$ die Strecke $1{,}20\\,\\mathrm{m}$ zurück. Eine Schülerin rechnet $v=\\tfrac{s}{t}$ und $a=\\tfrac{v}{t}$ und erhält $a\\approx0{,}35\\,\\mathrm{m/s^2}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $a=\\dfrac{2s}{t^2}\\approx0{,}70\\,\\mathrm{m/s^2}$",
+        "$\\tfrac{s}{t}\\approx0{,}65\\,\\mathrm{m/s}$ ist die mittlere Geschwindigkeit, nicht die Endgeschwindigkeit",
+        "bei gleichmäßiger Beschleunigung aus der Ruhe ist die Endgeschwindigkeit doppelt so groß wie die mittlere ($\\approx1{,}30\\,\\mathrm{m/s}$)",
+        "derselbe Faktor $2$ wie bei „Steigung $=\\tfrac12a$“"
+       ]
+      },
+      {
+       "id": "c6-e-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei der Bestimmung von $a$ über die Einzelwerte $a_i=\\dfrac{2s_i}{t_i^2}$ schwanken die ersten Werte stark, die späteren kaum. Erklären Sie das.",
+       "e": [
+        "die Ortsunsicherheit (z. B. $\\pm5\\,\\mathrm{mm}$ beim Tracking) ist für alle Punkte etwa gleich, wird aber durch $t_i^2$ geteilt",
+        "bei $t=0{,}1\\,\\mathrm{s}$: $\\dfrac{2\\cdot0{,}005\\,\\mathrm{m}}{(0{,}1\\,\\mathrm{s})^2}=1\\,\\mathrm{m/s^2}$ Unsicherheit in $a$, bei $t=1{,}0\\,\\mathrm{s}$ nur $0{,}01\\,\\mathrm{m/s^2}$",
+        "anschaulich: Am Anfang ist der Wagen erst wenige Millimeter gefahren, die Abweichung ist so groß wie die Strecke selbst",
+        "Folge: frühe Werte weglassen oder nur spätere mitteln"
+       ]
+      },
+      {
+       "id": "c6-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Wagen rollt beim Start der Videoaufnahme bereits. Erläutern Sie, wie Sie trotzdem seine Beschleunigung aus der Messreihe bestimmen.",
+       "e": [
+        "es gilt $s=v_0t+\\tfrac12at^2$: Über $t^2$ ergibt sich keine Ursprungsgerade, $\\tfrac{2s}{t^2}$ liefert falsche Werte",
+        "Weg 1: Geschwindigkeiten aus der Videoanalyse über $t$ auftragen, die Steigung im $t$-$v$-Diagramm ist $a$",
+        "Weg 2: $\\tfrac{s}{t}$ über $t$ auftragen: $\\tfrac{s}{t}=v_0+\\tfrac12at$ ist eine Gerade mit Steigung $\\tfrac12a$"
+       ]
+      },
+      {
+       "id": "c6-e-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Eine Gruppe misst nur Strecke und Zeit am Ende der Fahrbahn und rechnet $a=\\tfrac{2s}{t^2}$, eine andere wertet eine ganze Messreihe aus. Beurteilen Sie den Vorteil der Messreihe.",
+       "e": [
+        "der Einzelwert setzt das Modell voraus (gleichmäßig beschleunigt, Start aus der Ruhe bei $t=0$), die Messreihe prüft es",
+        "Ausreißer und systematische Effekte (Achsenabschnitt, falscher Zeitnullpunkt, Abbremsen am Ende) werden im Diagramm sichtbar",
+        "zufällige Abweichungen einzelner Punkte gleichen sich über Ausgleichsgerade oder Mittelung teilweise aus",
+        "der Einzelwert ist schnell und bei sauberem Aufbau nicht falsch – man sieht ihm aber nicht an, wie zuverlässig er ist"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-e-3-1",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Bei einer Videoanalyse wurde der Zeitnullpunkt $0{,}1\\,\\mathrm{s}$ nach dem tatsächlichen Start des Wagens gesetzt. Untersuchen Sie, wie sich das auf die Bestimmung von $a$ über das $t^2$-$s$-Diagramm auswirkt.",
+       "e": [
+        "tatsächlich gilt $s=\\tfrac12a\\,(t+0{,}1\\,\\mathrm{s})^2$: Bei $t=0$ hat der Wagen schon Strecke und Geschwindigkeit",
+        "die Punkte liegen nicht auf einer Ursprungsgeraden: positiver Achsenabschnitt, am Anfang steiler, leicht gekrümmt",
+        "die Ausgleichsgerade wird zu steil, $a$ zu groß – z. B. bei $a=0{,}76\\,\\mathrm{m/s^2}$ und Messung bis $1{,}6\\,\\mathrm{s}$ etwa $0{,}84\\,\\mathrm{m/s^2}$",
+        "Erkennungszeichen: Die Einzelwerte $a_i$ sind am Anfang stark überhöht und nehmen systematisch ab"
+       ]
+      },
+      {
+       "id": "c6-e-3-2",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Beurteilen Sie, ob man die Beschleunigung aus einer Videoanalyse besser über die Linearisierung oder über die Steigung im $t$-$v$-Diagramm bestimmt.",
+       "e": [
+        "$t$-$v$-Diagramm: Die Software berechnet $v$ aus Differenzen benachbarter Orte; schon $\\pm1\\,\\mathrm{mm}$ bei $\\tfrac{1}{30}\\,\\mathrm{s}$ Bildabstand ergeben Schwankungen bis $0{,}06\\,\\mathrm{m/s}$",
+        "dafür braucht es keinen Start aus der Ruhe und keinen genauen Zeitnullpunkt, und ob $a$ konstant ist, sieht man direkt",
+        "Linearisierung: nutzt die glatteren Ortswerte, setzt aber $v_0=0$ und den richtigen Zeitnullpunkt voraus",
+        "Urteil: bei sauberem Start aus der Ruhe meist die Linearisierung, bei unklarem Start die Ausgleichsgerade im $t$-$v$-Diagramm über viele Punkte"
+       ]
+      },
+      {
+       "id": "c6-e-3-3",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Die Messpunkte liegen im $t^2$-$s$-Diagramm gut auf einer Ursprungsgeraden. Beurteilen Sie, ob damit bewiesen ist, dass sich der Wagen gleichmäßig beschleunigt bewegt.",
+       "e": [
+        "gut bestätigt, aber nicht bewiesen: Eine exakte Ursprungsgerade hieße $s=\\tfrac12at^2$, also gleichmäßige Beschleunigung aus der Ruhe",
+        "Messpunkte liegen nur im Rahmen der Messunsicherheit auf der Geraden; eine leicht abnehmende Beschleunigung (z. B. durch Reibung) kann in der Streuung untergehen",
+        "die Aussage gilt nur für den Messbereich",
+        "empfindlicher prüfen: die Einzelwerte $a_i$ über $t$ auftragen – ein Trend fällt dort eher auf als in der Geraden"
+       ]
+      },
+      {
+       "id": "c6-e-3-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Galilei fand an der schiefen Ebene, dass sich die Strecken in aufeinanderfolgenden gleich langen Zeitabschnitten wie $1:3:5:7$ verhalten. Erläutern Sie den Zusammenhang mit $s=\\tfrac12at^2$.",
+       "e": [
+        "nach $1$, $2$, $3$, $4$ Zeitabschnitten $\\tau$ ist $s=\\tfrac12a\\tau^2$ mal $1$, $4$, $9$, $16$",
+        "die Strecken in den einzelnen Abschnitten sind die Differenzen: $1$, $3$, $5$, $7$ mal $\\tfrac12a\\tau^2$ – die ungeraden Zahlen",
+        "aufeinanderfolgende Abschnitte unterscheiden sich stets um $a\\tau^2$; das gilt sogar, wenn der Wagen schon rollt",
+        "Beispiel: Abschnitte $1{,}5\\,\\mathrm{cm}$; $4{,}5\\,\\mathrm{cm}$; $7{,}5\\,\\mathrm{cm}$ bei $\\tau=0{,}2\\,\\mathrm{s}$: $a=\\dfrac{0{,}03\\,\\mathrm{m}}{(0{,}2\\,\\mathrm{s})^2}=0{,}75\\,\\mathrm{m/s^2}$"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, welchen Neigungswinkel Sie für die Messreihe mit dem Wagen auf der Fahrbahn wählen.",
+       "e": [
+        "wenige Grad, z. B. $4^\\circ$: ohne Reibung $a\\approx0{,}7\\,\\mathrm{m/s^2}$, etwa $2\\,\\mathrm{s}$ für $1{,}5\\,\\mathrm{m}$",
+        "zu steil: kurze Fahrzeit, wenige Messpunkte, große Wege zwischen zwei Bildern, harter Aufprall am Ende",
+        "zu flach: Reibung im Verhältnis groß, Unebenheiten der Bahn stören, der Wagen bleibt womöglich stehen",
+        "Winkel genau bestimmen (z. B. über Höhe und Länge: $\\sin\\alpha=\\tfrac{h}{l}$), falls $a$ mit $g\\cdot\\sin\\alpha$ verglichen werden soll"
+       ]
+      },
+      {
+       "id": "c6-e-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Im $t^2$-$s$-Diagramm Ihrer Messreihe liegen die letzten Punkte deutlich unter der Geraden. Erläutern Sie, wie Sie mit diesen Punkten umgehen.",
+       "e": [
+        "zuerst die Ursache im Video suchen: Wagen erreicht den Puffer oder wird abgefangen, Tracking verliert den Wagen, Verzerrung der Kamera am Bildrand",
+        "auch möglich: Die Bahn hängt durch oder die Reibung wächst",
+        "liegt die Ursache außerhalb der untersuchten Bewegung, den Auswertebereich begründet auf den gültigen Teil beschränken",
+        "nicht einfach weglassen, weil sie „stören“ – ist die Abweichung echt, gehört sie in die Beurteilung"
+       ]
+      },
+      {
+       "id": "c6-e-x-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ihr Partner möchte bei der Excel-Trendlinie „Schnittpunkt $=0$“ erzwingen, „weil der Wagen bei $s=0$ startet“. Beurteilen Sie den Vorschlag.",
+       "e": [
+        "berechtigt, wenn der Ursprung gesichert ist: Start aus der Ruhe genau bei $t=0$ und $s=0$",
+        "erst frei rechnen lassen: Ist der Achsenabschnitt klein gegenüber der Streuung, ändert das Erzwingen die Steigung kaum",
+        "ist er deutlich (z. B. Ortsnullpunkt verschoben), verfälscht das Erzwingen die Steigung – die freie Gerade bliebe dagegen richtig",
+        "ein großer Achsenabschnitt ist selbst ein Befund: Nullpunkte prüfen"
+       ]
+      },
+      {
+       "id": "c6-e-x-4",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Sie messen die Bewegung des Wagens mit der Abstandssonde statt mit dem Video. Beschreiben Sie, worauf Sie beim Aufbau achten.",
+       "e": [
+        "Sonde genau in Bewegungsrichtung ausrichten, der Wagen fährt auf ihrer Achse",
+        "Mindestabstand laut Gerät einhalten, sonst sind die Werte unbrauchbar",
+        "große, ebene Reflexionsfläche am Wagen (z. B. Karton als Fahne); bei Ultraschallsonden keine Hände oder Gegenstände im Messkegel",
+        "die Sonde misst Abstände: $s=d-d_0$ mit dem Startabstand $d_0$, sonst steckt ein Achsenabschnitt in den Daten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Fall und Wurf",
+   "titel": "Freier Fall ideal und real",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c7-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, welche Idealisierungen im Modell des freien Falls stecken.",
+       "e": [
+        "einzige Kraft ist die Gewichtskraft; Luftreibung (und Auftrieb) werden vernachlässigt",
+        "$g$ gilt als konstant – das passt für kleine Fallhöhen am selben Ort",
+        "Start aus der Ruhe; dann gelten $s=\\tfrac12gt^2$ und $v=g\\cdot t$ für alle Körper gleich",
+        "streng erfüllt nur im Vakuum, näherungsweise für kompakte, schwere Körper bei kleiner Fallhöhe"
+       ]
+      },
+      {
+       "id": "c7-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Im $t$-$v$-Diagramm eines fallenden Kaffeefilters steigt der Graph zunächst steil an und verläuft dann waagerecht. Deuten Sie den Verlauf.",
+       "e": [
+        "anfangs ist $v$ klein, die Luftreibung gering: Steigung nahe $g$, fast freier Fall",
+        "mit wachsender Geschwindigkeit wächst die Luftreibung, die Steigung (Beschleunigung) nimmt ab",
+        "waagerecht: konstante Endgeschwindigkeit, Luftreibungskraft und Gewichtskraft sind gleich groß",
+        "der Filter fällt dann gleichförmig, obwohl die Gewichtskraft weiter wirkt"
+       ],
+       "fv": "„Solange eine Kraft wirkt, wird der Körper schneller.“ – Entscheidend ist die Summe der Kräfte."
+      },
+      {
+       "id": "c7-e-1-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Im luftleer gepumpten Fallrohr fallen eine Feder und eine Münze gleich schnell. Deuten Sie das Ergebnis.",
+       "e": [
+        "ohne Luft hängt die Fallbewegung nicht von Masse, Form oder Material ab: Alle Körper fallen mit derselben Beschleunigung $g$",
+        "die verschiedenen Fallzeiten in Luft gehen also allein auf die Luftreibung zurück",
+        "die Gewichtskräfte sind trotzdem verschieden – die Münze ist aber im selben Maß schwerer in Bewegung zu setzen",
+        "Kontrollexperiment: Nur eine Bedingung (Luft) wurde geändert"
+       ]
+      },
+      {
+       "id": "c7-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Im freien Fall ist ein Körper nach $2\\,\\mathrm{s}$ doppelt so schnell und doppelt so weit gefallen wie nach $1\\,\\mathrm{s}$.“",
+       "e": [
+        "Geschwindigkeit: richtig, $v=g\\cdot t$ ist proportional zu $t$ ($9{,}81\\,\\mathrm{m/s}$ bzw. $19{,}62\\,\\mathrm{m/s}$)",
+        "Strecke: falsch, $s=\\tfrac12gt^2$ wächst mit $t^2$, also viermal so weit ($4{,}9\\,\\mathrm{m}$ bzw. $19{,}6\\,\\mathrm{m}$)",
+        "anschaulich: In der zweiten Sekunde ist der Körper im Mittel dreimal so schnell wie in der ersten"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt, warum eine Stahlkugel in Luft schneller fällt als eine gleich große Styroporkugel: „Auf die Stahlkugel wirkt eine größere Kraft.“ Nehmen Sie Stellung.",
+       "e": [
+        "unvollständig: Die größere Gewichtskraft muss auch eine entsprechend größere Masse beschleunigen – im Vakuum fallen beide gleich",
+        "entscheidend ist die Luftreibung: Bei gleicher Größe, Form und Geschwindigkeit ist sie für beide Kugeln gleich groß",
+        "im Verhältnis zur großen Gewichtskraft der Stahlkugel ist sie klein, im Verhältnis zur kleinen Gewichtskraft der Styroporkugel groß – diese wird stärker gebremst"
+       ],
+       "fv": "„Schwere Körper fallen schneller, weil sie schwerer sind.“"
+      },
+      {
+       "id": "c7-e-2-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie mit einer Rechnung, ob das Modell des freien Falls für einen Regentropfen aus $1500\\,\\mathrm{m}$ Höhe taugt.",
+       "e": [
+        "Modell: $v=\\sqrt{2gh}=\\sqrt{2\\cdot9{,}81\\,\\mathrm{m/s^2}\\cdot1500\\,\\mathrm{m}}\\approx172\\,\\mathrm{m/s}\\approx620\\,\\mathrm{km/h}$",
+        "tatsächlich erreichen Regentropfen nur wenige Meter pro Sekunde (große Tropfen etwa $9\\,\\mathrm{m/s}$) – sonst wäre Regen gefährlich",
+        "das Modell taugt nicht: Die Luftreibung ist für kleine, leichte Tropfen groß im Verhältnis zur Gewichtskraft, die Endgeschwindigkeit ist schon nach kurzer Strecke erreicht"
+       ]
+      },
+      {
+       "id": "c7-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Astronaut ließ 1971 auf dem Mond ($g=1{,}62\\,\\mathrm{m/s^2}$) einen Hammer und eine Feder aus etwa $1{,}6\\,\\mathrm{m}$ Höhe fallen. Sagen Sie begründet voraus, was er beobachtete.",
+       "e": [
+        "beide kamen gleichzeitig unten an: Der Mond hat keine Atmosphäre, also keine Luftreibung",
+        "Falldauer $t=\\sqrt{\\dfrac{2h}{g}}=\\sqrt{\\dfrac{2\\cdot1{,}6\\,\\mathrm{m}}{1{,}62\\,\\mathrm{m/s^2}}}\\approx1{,}4\\,\\mathrm{s}$ – etwa $2{,}5$-mal so lang wie für den Hammer auf der Erde ($\\approx0{,}57\\,\\mathrm{s}$)",
+        "auf der Erde würde die Feder dagegen langsam hinuntersegeln"
+       ]
+      },
+      {
+       "id": "c7-e-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Felix Baumgartner erreichte 2012 beim Sprung aus $39\\,\\mathrm{km}$ Höhe etwa $1360\\,\\mathrm{km/h}$, ein Fallschirmspringer aus $4\\,\\mathrm{km}$ Höhe erreicht nur etwa $200\\,\\mathrm{km/h}$. Erklären Sie den Unterschied.",
+       "e": [
+        "in großer Höhe ist die Luft sehr dünn, die Luftreibung bei gleicher Geschwindigkeit viel kleiner",
+        "Baumgartner fiel deshalb anfangs fast frei: Ohne Luft wären $1360\\,\\mathrm{km/h}\\approx378\\,\\mathrm{m/s}$ nach knapp $40\\,\\mathrm{s}$ und gut $7\\,\\mathrm{km}$ erreicht",
+        "in dichter Luft sind Luftreibung und Gewichtskraft schon bei etwa $200\\,\\mathrm{km/h}$ gleich groß: Endgeschwindigkeit",
+        "mit zunehmender Luftdichte wurde auch Baumgartner wieder abgebremst"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Die Fallbeschleunigung $g=9{,}81\\,\\mathrm{m/s^2}$ ist eine Naturkonstante.“",
+       "e": [
+        "falsch: $g$ hängt vom Ort ab – am Äquator etwa $9{,}78\\,\\mathrm{m/s^2}$, an den Polen etwa $9{,}83\\,\\mathrm{m/s^2}$ (Erdrotation, Abplattung)",
+        "mit der Höhe nimmt $g$ ab: in $400\\,\\mathrm{km}$ Höhe (ISS) noch etwa $8{,}7\\,\\mathrm{m/s^2}$; auf dem Mond $1{,}62\\,\\mathrm{m/s^2}$",
+        "universell ist etwas anderes: Am selben Ort fallen ohne Luft alle Körper mit derselben Beschleunigung",
+        "$9{,}81\\,\\mathrm{m/s^2}$ ist ein Wert für unsere Breiten; für Rechnungen in der Schule genügt er"
+       ]
+      },
+      {
+       "id": "c7-e-3-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Aus derselben Höhe wird eine Kugel fallen gelassen und $0{,}5\\,\\mathrm{s}$ später eine zweite. Untersuchen Sie, wie sich der Abstand der beiden Kugeln während des Falls ändert (ohne Luftreibung).",
+       "e": [
+        "der Abstand wächst gleichmäßig, also linear mit der Zeit",
+        "beide haben dieselbe Beschleunigung $g$, ihr Geschwindigkeitsunterschied bleibt konstant: $g\\cdot0{,}5\\,\\mathrm{s}\\approx4{,}9\\,\\mathrm{m/s}$",
+        "beim Start der zweiten Kugel ist die erste schon $\\tfrac12g\\,(0{,}5\\,\\mathrm{s})^2\\approx1{,}2\\,\\mathrm{m}$ gefallen, danach kommen je Sekunde etwa $4{,}9\\,\\mathrm{m}$ dazu",
+        "Alltag: Tropfen aus einem tropfenden Wasserhahn haben im Fallen immer größere Abstände"
+       ],
+       "fv": "„Der Abstand bleibt gleich, weil beide gleich schnell fallen.“"
+      },
+      {
+       "id": "c7-e-3-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Galilei widerlegte die Aussage „Schwere Körper fallen schneller als leichte“ mit einem Gedankenexperiment: Man bindet einen schweren und einen leichten Stein zusammen. Erläutern Sie seine Argumentation.",
+       "e": [
+        "nach der Aussage bremst der langsamere leichte Stein den schweren: Das Paar müsste langsamer fallen als der schwere Stein allein",
+        "zugleich ist das Paar schwerer als der schwere Stein allein, müsste also schneller fallen",
+        "beides zugleich ist unmöglich – die Annahme führt auf einen Widerspruch",
+        "ohne Luftreibung kann die Fallbewegung also nicht von der Masse abhängen; das Fallrohr bestätigt das"
+       ]
+      },
+      {
+       "id": "c7-e-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Um die Tiefe eines Brunnens zu bestimmen, lässt man einen Stein fallen und stoppt die Zeit bis zum hörbaren Aufschlag: $2{,}0\\,\\mathrm{s}$. Beurteilen Sie die Berechnung der Tiefe mit $s=\\tfrac12gt^2$.",
+       "e": [
+        "Modell: $s=\\tfrac12\\cdot9{,}81\\,\\mathrm{m/s^2}\\cdot(2{,}0\\,\\mathrm{s})^2\\approx19{,}6\\,\\mathrm{m}$",
+        "Schalllaufzeit: Der Schall braucht für knapp $20\\,\\mathrm{m}$ etwa $0{,}05\\,\\mathrm{s}$; berücksichtigt man das, ergeben sich etwa $18{,}6\\,\\mathrm{m}$",
+        "die Reaktionszeit beim Stoppen nach dem Hören verlängert die gemessene Zeit, die Luftreibung verkürzt die Fallstrecke um einige Prozent",
+        "alle Effekte wirken in dieselbe Richtung: Der Brunnen ist flacher als berechnet, die Rechnung liefert eine Obergrenze"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c7-e-x-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Gruppe filmt eine fallende Kugel aus kurzer Entfernung, der Maßstab hängt an der Wand dahinter. Erläutern Sie, wie sich das auf den gemessenen Wert für $g$ auswirkt.",
+       "e": [
+        "die Kugel ist näher an der Kamera als der Maßstab und erscheint vergrößert: Alle Fallstrecken werden zu groß gemessen",
+        "Beispiel: Kugel $1{,}0\\,\\mathrm{m}$, Wand $1{,}2\\,\\mathrm{m}$ vor der Kamera – Strecken und $g$ um den Faktor $1{,}2$ zu groß, etwa $11{,}8\\,\\mathrm{m/s^2}$",
+        "dazu kommen Verzerrungen bei schrägem Blick nach oben und unten (Weitwinkel)",
+        "Abhilfe: Maßstab in die Fallebene halten, Kamera weit entfernt auf halber Fallhöhe aufstellen"
+       ]
+      },
+      {
+       "id": "c7-e-x-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie die Fallhöhe für die Bestimmung von $g$ mit einer Stahlkugel und Videoanalyse.",
+       "e": [
+        "nicht zu klein: Aus $1\\,\\mathrm{m}$ dauert der Fall nur $0{,}45\\,\\mathrm{s}$ – bei $30$ Bildern pro Sekunde nur etwa $13$ Bilder, in Zeitlupe ($240$ Bilder pro Sekunde) über $100$",
+        "größere Höhe: mehr Punkte, relativ kleinere Ortsabweichungen",
+        "aber: Die Kamera muss weiter weg, die Kugel wird im Bild kleiner, und am Ende liegen zwischen zwei Bildern große Wege (aus $1\\,\\mathrm{m}$ bei $30$ Bildern pro Sekunde knapp $15\\,\\mathrm{cm}$)",
+        "Kompromiss: etwa $1$ bis $2\\,\\mathrm{m}$ mit Zeitlupe; die Luftreibung spielt für die Stahlkugel dabei noch keine Rolle"
+       ]
+      },
+      {
+       "id": "c7-e-x-3",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Mit derselben Videoanalyse erhalten Sie aus $1{,}5\\,\\mathrm{m}$ Höhe für eine Stahlkugel $9{,}7\\,\\mathrm{m/s^2}$ und für einen Tischtennisball $8{,}8\\,\\mathrm{m/s^2}$. Deuten Sie die Messwerte.",
+       "e": [
+        "Stahlkugel: etwa $1\\,\\%$ unter $g$ – im Rahmen der Messabweichungen, nahezu idealer freier Fall",
+        "die Stahlkugel dient zugleich als Kontrollmessung: Aufbau und Auswertung sind in Ordnung",
+        "Tischtennisball: etwa $10\\,\\%$ darunter, deutlich mehr als die Messabweichung – Ursache ist die Luftreibung, groß im Verhältnis zur kleinen Gewichtskraft",
+        "genau genommen ist der Ball nicht gleichmäßig beschleunigt: $8{,}8\\,\\mathrm{m/s^2}$ ist ein Mittelwert, im $t$-$v$-Diagramm flacht der Graph ab"
+       ]
+      },
+      {
+       "id": "c7-e-x-4",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie Sie mit ineinandergesteckten Kaffeefiltern und der Abstandssonde untersuchen, wie die Endgeschwindigkeit von der Masse abhängt.",
+       "e": [
+        "$1$, $2$, $3$, … ineinandergesteckte Filter: Form und Fläche bleiben gleich, nur die Masse ändert sich",
+        "Sonde senkrecht über oder unter der Fallstrecke, Filter aus genügend großer Höhe (etwa $2\\,\\mathrm{m}$) fallen lassen, Mindestabstand beachten",
+        "Endgeschwindigkeit als Steigung des geraden Teils im $t$-$s$-Diagramm; je Filterzahl mehrfach messen und mitteln",
+        "Auswertung: Endgeschwindigkeit über die Filterzahl $n$ auftragen; ist die Luftreibung proportional zu $v^2$, erwartet man eine Zunahme mit $\\sqrt n$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Fall und Wurf",
+   "titel": "Waagerechter Wurf",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c8-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie das Unabhängigkeitsprinzip am Beispiel einer Kugel, die waagerecht über eine Tischkante rollt.",
+       "e": [
+        "die Bewegung setzt sich aus zwei Teilbewegungen zusammen, die sich gegenseitig nicht beeinflussen",
+        "waagerecht gleichförmig mit $v_0$, weil (ohne Luftreibung) waagerecht keine Kraft wirkt: $s_x=v_0\\cdot t$",
+        "senkrecht freier Fall aus der Ruhe: $s_y=-\\tfrac12\\,g\\,t^2+h_0$",
+        "Folge: Die Falldauer $t_F=\\sqrt{\\frac{2\\,h_0}{g}}$ hängt nicht von $v_0$ ab, $v_0$ bestimmt nur die Wurfweite"
+       ],
+       "fv": "Die waagerechte Bewegung „trägt“ die Kugel, sie fällt deshalb langsamer."
+      },
+      {
+       "id": "c8-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Auf einem Stroboskopbild eines waagerechten Wurfs sind die Kugelbilder in gleichen Zeitabständen aufgenommen. Beschreiben Sie, was die waagerechten und die senkrechten Abstände aufeinanderfolgender Bilder zeigen.",
+       "e": [
+        "waagerecht gleich große Abstände: gleichförmige Bewegung",
+        "senkrecht wachsende Abstände, ab dem Abwurf im Verhältnis $1:3:5:7:\\ldots$: gleichmäßig beschleunigt aus der Ruhe",
+        "die senkrechten Abstände wachsen von Bild zu Bild um denselben Betrag $g\\cdot\\Delta t^2$, z. B. $2{,}5\\,\\mathrm{cm}$ bei $\\Delta t=0{,}05\\,\\mathrm{s}$",
+        "mit Maßstab und bekanntem $\\Delta t$ lässt sich daraus $g$ bestimmen"
+       ]
+      },
+      {
+       "id": "c8-e-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Kugel rollt mit $3{,}0\\,\\mathrm{m/s}$ über eine $1{,}25\\,\\mathrm{m}$ hohe Tischkante. Bestimmen Sie den Winkel, unter dem sie auf dem Boden aufkommt.",
+       "e": [
+        "etwa $59^\\circ$ gegen die Waagerechte",
+        "$t_F=\\sqrt{\\frac{2\\cdot1{,}25\\,\\mathrm{m}}{9{,}81\\,\\mathrm{m/s^2}}}\\approx0{,}50\\,\\mathrm{s}$, $v_y=g\\cdot t_F\\approx4{,}95\\,\\mathrm{m/s}$",
+        "die Geschwindigkeit zeigt in Bahnrichtung: $\\tan\\beta=\\frac{v_y}{v_x}=\\frac{4{,}95}{3{,}0}\\approx1{,}65$",
+        "Betrag nebenbei: $v=\\sqrt{v_x^2+v_y^2}\\approx5{,}8\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c8-e-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Die Bahnkurve eines waagerechten Wurfs lautet $s_y=-0{,}20\\,\\tfrac{1}{\\mathrm{m}}\\cdot s_x^2+1{,}8\\,\\mathrm{m}$. Bestimmen Sie die Abwurfgeschwindigkeit.",
+       "e": [
+        "$v_0\\approx5{,}0\\,\\mathrm{m/s}$",
+        "Vergleich mit $s_y=-\\frac{g}{2\\,v_0^2}\\,s_x^2+h_0$: $\\frac{g}{2\\,v_0^2}=0{,}20\\,\\tfrac{1}{\\mathrm{m}}$",
+        "$v_0=\\sqrt{\\frac{9{,}81\\,\\mathrm{m/s^2}}{0{,}40\\,\\mathrm{1/m}}}\\approx4{,}95\\,\\mathrm{m/s}$",
+        "Kontrolle: Wurfweite $\\sqrt{\\frac{1{,}8}{0{,}20}}\\,\\mathrm{m}=3{,}0\\,\\mathrm{m}$, Falldauer $0{,}61\\,\\mathrm{s}$, also $v_0=\\frac{3{,}0\\,\\mathrm{m}}{0{,}61\\,\\mathrm{s}}$ – passt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "B",
+       "f": "Ein Schüler gibt als Bahnkurve $s_y=-\\frac{g}{2\\,v_0}\\cdot s_x^2+h_0$ an. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Im Nenner muss $v_0^2$ stehen",
+        "die Einheitenprobe deckt den Fehler auf: $\\frac{\\mathrm{m/s^2}}{\\mathrm{m/s}}\\cdot\\mathrm{m^2}=\\mathrm{m^2/s}$ statt $\\mathrm{m}$",
+        "Herleitung: $t=\\frac{s_x}{v_0}$ in $-\\tfrac12\\,g\\,t^2$ einsetzen, dabei wird auch $v_0$ quadriert",
+        "Plausibilität: Mit $v_0$ statt $v_0^2$ wüchse die Wurfweite nur mit $\\sqrt{v_0}$, sie ist aber proportional zu $v_0$"
+       ]
+      },
+      {
+       "id": "c8-e-2-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Sagen Sie begründet voraus, wie sich die Wurfweite ändert, wenn man die Abwurfhöhe bei gleicher Abwurfgeschwindigkeit verdoppelt.",
+       "e": [
+        "sie wächst auf das $\\sqrt2$-Fache, also um etwa $41\\,\\%$",
+        "$s_W=v_0\\cdot t_F$ und $t_F=\\sqrt{\\frac{2\\,h_0}{g}}$ wächst nur mit $\\sqrt{h_0}$",
+        "für die doppelte Wurfweite braucht man die vierfache Höhe oder die doppelte Abwurfgeschwindigkeit"
+       ],
+       "fv": "„Doppelte Höhe, doppelte Weite.“"
+      },
+      {
+       "id": "c8-e-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Stuntfahrer springt waagerecht von einer Rampe über einen $8{,}0\\,\\mathrm{m}$ breiten Graben; das andere Ufer liegt $1{,}0\\,\\mathrm{m}$ tiefer. Bestimmen Sie die Mindestgeschwindigkeit.",
+       "e": [
+        "$v_0\\approx17{,}7\\,\\mathrm{m/s}\\approx64\\,\\mathrm{km/h}$",
+        "Falldauer bis zur Höhe des Ufers: $t=\\sqrt{\\frac{2\\cdot1{,}0\\,\\mathrm{m}}{9{,}81\\,\\mathrm{m/s^2}}}\\approx0{,}45\\,\\mathrm{s}$",
+        "in dieser Zeit mindestens $8{,}0\\,\\mathrm{m}$ waagerecht: $v_0=\\frac{8{,}0\\,\\mathrm{m}}{0{,}45\\,\\mathrm{s}}$",
+        "Annahmen: Motorrad als Massepunkt, Rampe genau waagerecht, Luftreibung vernachlässigt – real plant man eine deutliche Sicherheitsreserve ein"
+       ]
+      },
+      {
+       "id": "c8-e-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Erläutern Sie, warum beim waagerechten Wurf sowohl die Bahnkurve als auch das t-$s_y$-Diagramm Parabeln sind, obwohl sie Verschiedenes darstellen.",
+       "e": [
+        "t-$s_y$-Diagramm: Höhe über der Zeit, $s_y=-\\tfrac12\\,g\\,t^2+h_0$",
+        "Bahnkurve: Höhe über dem waagerechten Ort, also das Bild der Flugbahn im Raum",
+        "weil $s_x=v_0\\cdot t$ proportional zu $t$ ist, entsteht die Bahnkurve aus dem t-$s_y$-Diagramm nur durch Strecken der Rechtsachse um den Faktor $v_0$",
+        "deshalb gleiche Form, aber andere Koeffizienten: $\\tfrac{g}{2}$ gegenüber $\\frac{g}{2\\,v_0^2}$; nur die Bahnkurve zeigt den Weg der Kugel"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Körper wird waagerecht abgeworfen und trifft unter $45^\\circ$ auf den Boden. Zeigen Sie, dass die Wurfweite dann doppelt so groß ist wie die Abwurfhöhe.",
+       "e": [
+        "$45^\\circ$ heißt beim Aufprall $v_y=v_0$, also $g\\cdot t_F=v_0$",
+        "Wurfweite: $s_W=v_0\\cdot t_F=g\\,t_F^2$",
+        "Abwurfhöhe: $h_0=\\tfrac12\\,g\\,t_F^2$, also $s_W=2\\,h_0$ – unabhängig von $g$ und $v_0$",
+        "allgemein gilt $\\tan\\beta=\\frac{v_y}{v_0}=\\frac{2\\,h_0}{s_W}$: Die Aufprallrichtung ist doppelt so steil wie die gerade Verbindung von Abwurf- und Aufprallpunkt"
+       ]
+      },
+      {
+       "id": "c8-e-3-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Ball rollt mit $2{,}0\\,\\mathrm{m/s}$ waagerecht über die oberste Kante einer Treppe mit $20\\,\\mathrm{cm}$ hohen und $30\\,\\mathrm{cm}$ tiefen Stufen. Bestimmen Sie die Stufe, auf der er zuerst aufkommt.",
+       "e": [
+        "auf der zweiten Stufe, etwa $57\\,\\mathrm{cm}$ von der Kante",
+        "Stufe 1: An ihrer Vorderkante ($s_x=0{,}30\\,\\mathrm{m}$, $t=0{,}15\\,\\mathrm{s}$) ist der Ball erst $11\\,\\mathrm{cm}$ gefallen – er fliegt darüber",
+        "Stufe 2: $40\\,\\mathrm{cm}$ Fall nach $t=\\sqrt{\\frac{2\\cdot0{,}40\\,\\mathrm{m}}{9{,}81\\,\\mathrm{m/s^2}}}\\approx0{,}29\\,\\mathrm{s}$, dabei $s_x\\approx0{,}57\\,\\mathrm{m}<0{,}60\\,\\mathrm{m}$: Er landet auf ihr",
+        "anderer Weg: Bahnkurve mit der Geraden durch die Stufenkanten schneiden, $s_x=\\frac{4\\,v_0^2}{3\\,g}\\approx0{,}54\\,\\mathrm{m}$ – im Bereich der zweiten Stufe"
+       ]
+      },
+      {
+       "id": "c8-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Beim waagerechten Wurf nimmt der Betrag der Geschwindigkeit gleichmäßig zu, weil die Beschleunigung konstant ist.“",
+       "e": [
+        "falsch: Gleichmäßig wächst nur $v_y=g\\cdot t$, der Betrag $v=\\sqrt{v_0^2+(g\\,t)^2}$ nicht",
+        "Beispiel $v_0=4{,}0\\,\\mathrm{m/s}$: nach $0{,}2\\,\\mathrm{s}$ etwa $4{,}5\\,\\mathrm{m/s}$, nach $0{,}4\\,\\mathrm{s}$ etwa $5{,}6\\,\\mathrm{m/s}$ – Zunahmen $0{,}5$ und $1{,}1\\,\\mathrm{m/s}$",
+        "anfangs wirkt die Fallbeschleunigung fast quer zur Bewegung und ändert vor allem die Richtung, später zunehmend den Betrag",
+        "konstant ist die Änderung der Geschwindigkeit als Vektor: in gleichen Zeiten jeweils $g\\cdot\\Delta t$ nach unten"
+       ]
+      },
+      {
+       "id": "c8-e-3-4",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Bei einem Demonstrationsversuch zielt ein Blasrohr waagerecht auf eine Dose, die im Moment des Abschusses losgelassen wird. Begründen Sie, dass das Geschoss die Dose trifft.",
+       "e": [
+        "Geschoss und Dose starten zur selben Zeit aus derselben Höhe, senkrecht beide aus der Ruhe",
+        "senkrecht führen beide denselben freien Fall aus: Sie sind zu jedem Zeitpunkt gleich tief gefallen",
+        "das Geschoss legt unabhängig davon waagerecht $v_0\\cdot t$ zurück; zur Zeit $t=\\frac{d}{v_0}$ ist es bei der Dose – auf gleicher Höhe",
+        "Bedingungen: Die Dose erreicht vorher nicht den Boden, Luftreibung vernachlässigbar (bei $d=5{,}0\\,\\mathrm{m}$ und $10\\,\\mathrm{m/s}$ fallen beide etwa $1{,}2\\,\\mathrm{m}$)"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c8-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie eine Videoanalyse, mit der Sie prüfen, ob eine über die Tischkante rollende Kugel dem Modell waagerechter Wurf folgt.",
+       "e": [
+        "Kugel über eine kurze Rampe immer von derselben Marke starten lassen (gleiches $v_0$), Tischkante waagerecht",
+        "Tablet fest auf einem Stativ, senkrecht zur Wurfebene und möglichst weit entfernt (Zoom) gegen Perspektivfehler; Maßstab in der Wurfebene; Zeitlupe, ruhiger Hintergrund",
+        "Auswertung: Das t-$s_x$-Diagramm muss eine Gerade sein, das t-$v_y$-Diagramm eine Gerade mit der Steigung $g$",
+        "mehrere Durchgänge, damit sich die Streuung von $v_0$ und $g$ angeben lässt"
+       ]
+      },
+      {
+       "id": "c8-e-x-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Die Videoanalyse eines waagerechten Wurfs liefert senkrecht $g\\approx9{,}8\\,\\mathrm{m/s^2}$, die waagerechte Geschwindigkeit nimmt aber während des Flugs ($0{,}40\\,\\mathrm{s}$) von $1{,}50\\,\\mathrm{m/s}$ auf $1{,}41\\,\\mathrm{m/s}$ ab. Deuten Sie das Ergebnis.",
+       "e": [
+        "Luftreibung ist als Ursache unwahrscheinlich: Senkrecht ist die Kugel schneller und müsste dann noch stärker gebremst werden, $g$ stimmt aber",
+        "wahrscheinlicher ist eine Messabweichung, z. B. Kamera schräg zur Wurfebene: Der weiter entfernte Teil der Bahn erscheint kleiner, die Strecken je Bild schrumpfen scheinbar",
+        "oder Streuung: $v_x$ aus zwei benachbarten Punkten ist unsicher, weil sich die Kugel je Bild nur wenige Zentimeter bewegt",
+        "prüfen: $v_0$ aus der Ausgleichsgeraden im t-$s_x$-Diagramm bestimmen, Kamera senkrecht zur Wurfebene ausrichten und wiederholen"
+       ]
+      },
+      {
+       "id": "c8-e-x-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie mit Excel aus den Videodaten prüfen, ob die Bahnkurve eine Parabel ist.",
+       "e": [
+        "Ursprung in den Abwurfpunkt legen: $s_x$ ab der Tischkante, $s_y$ als Fallstrecke",
+        "$s_y$ über $s_x^2$ auftragen: Bei einer Parabel liegen die Punkte auf einer Ursprungsgeraden",
+        "deren Steigung mit $\\frac{g}{2\\,v_0^2}$ vergleichen, $v_0$ aus der Steigung im t-$s_x$-Diagramm",
+        "alternativ quadratische Trendlinie für $s_y$ über $s_x$; ein deutlicher linearer Anteil zeigt, dass der Ursprung nicht im Abwurfpunkt liegt oder der Wurf nicht waagerecht war"
+       ]
+      },
+      {
+       "id": "c8-e-x-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie, woran Sie in den Videodaten erkennen, ob die Kugel die Tischkante wirklich waagerecht verlässt.",
+       "e": [
+        "waagerechter Abwurf heißt $v_y=0$ im Abwurfpunkt: Die Gerade im t-$v_y$-Diagramm schneidet die t-Achse im Abwurfzeitpunkt, das t-$s_y$-Diagramm beginnt dort waagerecht",
+        "Abweichungen entstehen, wenn die Rampe nicht waagerecht ausläuft, die Kugel am Übergang hüpft oder die Kante abgerundet ist",
+        "dann gilt $s_y=-\\tfrac12\\,g\\,t^2+v_{y0}\\,t+h_0$: Falldauer und Wurfweite weichen vom Modell waagerechter Wurf ab",
+        "$g$ aus der Steigung im t-$v_y$-Diagramm bleibt trotzdem richtig – das Modell ist dann nur für die Vorhersage der Wurfweite unbrauchbar"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Fall und Wurf",
+   "titel": "Bewegungen energetisch betrachten",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c11-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie den Energieerhaltungssatz an einer Skaterin, die aus der Ruhe vom Rand in eine Halfpipe hineinfährt (Reibung vernachlässigt).",
+       "e": [
+        "Höhenenergie wird beim Hinunterfahren in Bewegungsenergie umgewandelt und beim Hinauffahren zurück; die Summe bleibt konstant",
+        "am tiefsten Punkt ist sie am schnellsten; auf der Gegenseite erreicht sie wieder die Starthöhe, unabhängig von der Form der Rampe",
+        "für jeden Höhenunterschied $h$ unter dem Start gilt $m\\,g\\,h=\\tfrac12\\,m\\,v^2$",
+        "real wandelt Reibung einen Teil in innere Energie um: Sie kommt nicht mehr ganz hoch und muss Energie zuführen („pumpen“)"
+       ]
+      },
+      {
+       "id": "c11-e-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Ball fällt aus $1{,}8\\,\\mathrm{m}$ Höhe. Bestimmen Sie, in welcher Höhe seine Bewegungsenergie gleich seiner Höhenenergie ist (Nullniveau Boden).",
+       "e": [
+        "in $0{,}90\\,\\mathrm{m}$ Höhe",
+        "die Gesamtenergie $m\\,g\\cdot1{,}8\\,\\mathrm{m}$ bleibt erhalten; bei gleichen Anteilen hat jede Form die Hälfte: $m\\,g\\,h=\\tfrac12\\,m\\,g\\cdot1{,}8\\,\\mathrm{m}$",
+        "die Masse kürzt sich; dort ist $v=\\sqrt{2\\,g\\cdot0{,}90\\,\\mathrm{m}}\\approx4{,}2\\,\\mathrm{m/s}$",
+        "zeitlich ist das nicht die Hälfte: Der Ball ist dann schon etwa $71\\,\\%$ der Falldauer unterwegs ($\\frac{1}{\\sqrt2}$)"
+       ]
+      },
+      {
+       "id": "c11-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beschreiben Sie die Graphen von Höhenenergie, Bewegungsenergie und Gesamtenergie eines frei fallenden Steins im t-E-Diagramm.",
+       "e": [
+        "Gesamtenergie: waagerechte Gerade (ohne Luftreibung)",
+        "Bewegungsenergie: $E_{kin}=\\tfrac12\\,m\\,g^2\\,t^2$, nach oben geöffneter Parabelast aus dem Ursprung",
+        "Höhenenergie: fällt spiegelbildlich dazu (nach unten gekrümmter Parabelast); die Summe beider ist zu jedem Zeitpunkt gleich",
+        "linear verlaufen beide nur über der Höhe aufgetragen (h-E-Diagramm)"
+       ],
+       "fv": "Die Energien ändern sich gleichmäßig mit der Zeit."
+      },
+      {
+       "id": "c11-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Fährt ein Auto doppelt so schnell, hat es doppelt so viel Bewegungsenergie.“",
+       "e": [
+        "falsch: $E_{kin}=\\tfrac12\\,m\\,v^2$, bei doppelter Geschwindigkeit das Vierfache",
+        "Beispiel $1000\\,\\mathrm{kg}$: bei $50\\,\\mathrm{km/h}$ etwa $96\\,\\mathrm{kJ}$, bei $100\\,\\mathrm{km/h}$ etwa $386\\,\\mathrm{kJ}$",
+        "diese Energie muss beim Bremsen umgewandelt werden – bei gleicher Bremswirkung wird der Bremsweg viermal so lang"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "B",
+       "f": "Ein Stein wird von einem $20\\,\\mathrm{m}$ hohen Turm mit $15\\,\\mathrm{m/s}$ waagerecht geworfen. Ein Schüler berechnet die Aufprallgeschwindigkeit mit $v=\\sqrt{2\\,g\\,h}\\approx19{,}8\\,\\mathrm{m/s}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Anfangsenergie enthält auch die Bewegungsenergie $\\tfrac12\\,m\\,v_0^2$",
+        "$\\tfrac12\\,m\\,v_0^2+m\\,g\\,h=\\tfrac12\\,m\\,v^2\\Rightarrow v=\\sqrt{v_0^2+2\\,g\\,h}\\approx24{,}8\\,\\mathrm{m/s}$",
+        "$\\sqrt{2\\,g\\,h}$ ist nur die senkrechte Komponente $v_y$, die waagerechte $v_0$ bleibt erhalten",
+        "der Energieansatz liefert nur den Betrag, nicht die Richtung"
+       ]
+      },
+      {
+       "id": "c11-e-2-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Achterbahnwagen rollt mit $3{,}0\\,\\mathrm{m/s}$ über eine $20\\,\\mathrm{m}$ hohe Kuppe. Begründen Sie, ob er die nächste, $25\\,\\mathrm{m}$ hohe Kuppe ohne Antrieb erreicht (Reibung vernachlässigt).",
+       "e": [
+        "nein",
+        "für $5\\,\\mathrm{m}$ Höhengewinn braucht er je Kilogramm $g\\cdot5\\,\\mathrm{m}\\approx49\\,\\mathrm{J}$, er hat aber nur $\\tfrac12\\,(3{,}0\\,\\mathrm{m/s})^2=4{,}5\\,\\mathrm{J}$ je Kilogramm",
+        "nötig wären auf der ersten Kuppe $v\\ge\\sqrt{2\\,g\\cdot5\\,\\mathrm{m}}\\approx9{,}9\\,\\mathrm{m/s}$",
+        "die Masse und die Form der Strecke dazwischen spielen keine Rolle"
+       ]
+      },
+      {
+       "id": "c11-e-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Vergleichen Sie, was der Energieansatz und die Bewegungsgesetze bei einer kurvigen, $4{,}0\\,\\mathrm{m}$ hohen Wasserrutsche leisten.",
+       "e": [
+        "Energieansatz: Endgeschwindigkeit direkt, $v=\\sqrt{2\\,g\\,h}\\approx8{,}9\\,\\mathrm{m/s}$ (ohne Reibung), unabhängig von Form und Länge",
+        "er liefert aber keine Rutschdauer und keine Richtung",
+        "die Bewegungsgesetze mit konstantem $a$ gelten nur auf geraden Stücken gleicher Neigung; bei wechselnder Neigung reichen sie nicht",
+        "Fazit: für Geschwindigkeiten in bestimmten Höhen die Energie, für Zeiten und Orte die Kinematik"
+       ]
+      },
+      {
+       "id": "c11-e-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Schätzen Sie ab, wie hoch ein Stabhochspringer mit einer Anlaufgeschwindigkeit von $9{,}5\\,\\mathrm{m/s}$ höchstens springen kann.",
+       "e": [
+        "Bewegungsenergie wird (über die Spannenergie des Stabs) in Höhenenergie umgewandelt: $\\Delta h=\\frac{v^2}{2\\,g}\\approx4{,}6\\,\\mathrm{m}$",
+        "dazu kommt die Anfangshöhe des Körperschwerpunkts von etwa $1\\,\\mathrm{m}$: rund $5{,}6\\,\\mathrm{m}$",
+        "Weltklassespringer schaffen über $6\\,\\mathrm{m}$ – zusätzliche Energie durch Absprung und Armarbeit am Stab",
+        "verringernd wirken Verluste im Stab und die waagerechte Restgeschwindigkeit über der Latte"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründen Sie, dass Steine, die von einer Brücke mit gleich großer Geschwindigkeit in verschiedene Richtungen geworfen werden, mit gleich großer Geschwindigkeit auf dem Wasser aufkommen (Luftreibung vernachlässigt).",
+       "e": [
+        "Energieerhaltung: $\\tfrac12\\,m\\,v_0^2+m\\,g\\,h=\\tfrac12\\,m\\,v^2$, also $v=\\sqrt{v_0^2+2\\,g\\,h}$",
+        "darin kommt nur der Betrag $v_0$ vor, nicht die Richtung; die Masse kürzt sich",
+        "das gilt auch für einen Wurf senkrecht nach oben: Auf Abwurfhöhe hat der Stein wieder $v_0$",
+        "verschieden sind Flugdauer, Auftreffort und Richtung der Aufprallgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "c11-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein E-Auto kann beim Bremsen so viel Energie zurückgewinnen, dass es danach ohne Akkuenergie wieder auf dieselbe Geschwindigkeit kommt.“",
+       "e": [
+        "falsch: Höchstens die Bewegungsenergie steht zur Verfügung, z. B. $\\tfrac12\\cdot1800\\,\\mathrm{kg}\\cdot(27{,}8\\,\\mathrm{m/s})^2\\approx0{,}69\\,\\mathrm{MJ}\\approx0{,}19\\,\\mathrm{kWh}$ bei $100\\,\\mathrm{km/h}$",
+        "ein Teil wird beim Bremsen in innere Energie umgewandelt (Bremsen, Motor, Akku, Luftwiderstand) und ist für die Bewegung verloren",
+        "beim erneuten Beschleunigen gibt es wieder Verluste – die zurückgewonnene Energie reicht nur für einen Teil der Geschwindigkeit",
+        "sonst wäre das Auto ein Perpetuum mobile; Rekuperation senkt den Verbrauch, ersetzt den Akku aber nicht"
+       ]
+      },
+      {
+       "id": "c11-e-3-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, dass die Wahl des Nullniveaus der Höhenenergie das Ergebnis einer Geschwindigkeitsberechnung nicht beeinflusst.",
+       "e": [
+        "verschiebt man das Nullniveau um $d$, ändern sich alle Höhenenergien um denselben Betrag $m\\,g\\,d$",
+        "in der Bilanz $E_{kin,1}+E_{pot,1}=E_{kin,2}+E_{pot,2}$ steht dieser Betrag auf beiden Seiten und hebt sich weg",
+        "es zählen nur Höhenunterschiede: $\\tfrac12\\,m\\,v_2^2-\\tfrac12\\,m\\,v_1^2=m\\,g\\,(h_1-h_2)$",
+        "deshalb sind auch negative Höhenenergien unterhalb des Nullniveaus erlaubt"
+       ]
+      },
+      {
+       "id": "c11-e-3-4",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Zwei reibungsfreie Rutschen führen vom selben Start zum selben Ziel $3\\,\\mathrm{m}$ tiefer: eine gerade und eine, die erst steil abfällt und dann flach ausläuft. Beurteilen Sie, welches Kind zuerst unten ist.",
+       "e": [
+        "beide kommen gleich schnell an ($\\approx7{,}7\\,\\mathrm{m/s}$), denn die Endgeschwindigkeit hängt nur vom Höhenunterschied ab",
+        "auf der gebogenen Rutsche verliert das Kind früher Höhe und ist deshalb auf fast der ganzen Strecke schneller",
+        "das gleicht den etwas längeren Weg mehr als aus, solange der Umweg nicht zu groß ist: Es ist zuerst unten (Viertelkreis, $3\\,\\mathrm{m}$ breit: etwa $1{,}02\\,\\mathrm{s}$ statt $1{,}11\\,\\mathrm{s}$)",
+        "die Energieerhaltung allein liefert keine Zeiten; die schnellste Form heißt Brachistochrone (Ausblick)"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c11-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie mit geneigter Fahrbahn, Wagen und Abstandssonde ein Experiment, das die Energieerhaltung prüft.",
+       "e": [
+        "Wagen aus der Ruhe starten; die Abstandssonde misst $s$ und $v$ entlang der Fahrbahn",
+        "Höhenunterschied aus der Neigung: $\\Delta h=s\\cdot\\frac{H}{L}$ ($H$ Höhenunterschied der Fahrbahn auf der Länge $L$) oder an einzelnen Stellen direkt messen",
+        "für mehrere Stellen $\\tfrac12\\,v^2$ über $g\\,\\Delta h$ auftragen: Erwartet wird eine Ursprungsgerade mit der Steigung $1$ (die Masse kürzt sich)",
+        "eine Steigung unter $1$ zeigt den Anteil, der durch Reibung in innere Energie umgewandelt wird"
+       ]
+      },
+      {
+       "id": "c11-e-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Beim Pendelversuch ($h=20\\,\\mathrm{cm}$) liefert die Videoanalyse mit 30 Bildern pro Sekunde im tiefsten Punkt $1{,}88\\,\\mathrm{m/s}$ statt $\\sqrt{2\\,g\\,h}\\approx1{,}98\\,\\mathrm{m/s}$. Beurteilen Sie die Abweichung.",
+       "e": [
+        "rund $5\\,\\%$ zu klein, aber im Rahmen der Messunsicherheit",
+        "zwischen zwei Bildern legt die Kugel nur etwa $6{,}6\\,\\mathrm{cm}$ zurück; sind beide Orte auf $\\pm3\\,\\mathrm{mm}$ genau, ist $\\Delta s$ bis zu etwa $10\\,\\%$ unsicher",
+        "klein dagegen: die Mittelung über $\\tfrac{1}{30}\\,\\mathrm{s}$ um den tiefsten Punkt (etwa $0{,}05\\,\\%$) und $\\pm0{,}5\\,\\mathrm{cm}$ in $h$ (gut $1\\,\\%$ in $v$)",
+        "besser: über mehrere Durchgänge mitteln; eine höhere Bildrate allein verkleinert $\\Delta s$ und hilft deshalb nicht"
+       ]
+      },
+      {
+       "id": "c11-e-x-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie mit Viana und Excel prüfen, ob die Energie des Pendels während einer Schwingung erhalten bleibt.",
+       "e": [
+        "Kugel in jedem Bild erfassen; $y$ ab dem tiefsten Punkt als Höhe",
+        "Geschwindigkeit aus benachbarten Punkten: $v=\\frac{\\sqrt{\\Delta x^2+\\Delta y^2}}{\\Delta t}$",
+        "für jeden Zeitpunkt $E_{pot}=m\\,g\\,y$, $E_{kin}=\\tfrac12\\,m\\,v^2$ und die Summe berechnen und über $t$ auftragen",
+        "erwartet: $E_{pot}$ und $E_{kin}$ wechseln sich ab, die Summe bleibt bis auf die Streuung konstant und nimmt über viele Schwingungen langsam ab"
+       ]
+      },
+      {
+       "id": "c11-e-x-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Beim Pendelversuch sinkt die Umkehrhöhe in zehn Schwingungen von $20\\,\\mathrm{cm}$ auf $16\\,\\mathrm{cm}$. Deuten Sie das Ergebnis energetisch.",
+       "e": [
+        "$20\\,\\%$ der mechanischen Energie sind in zehn Schwingungen in innere Energie umgewandelt worden (Luftreibung, Reibung an der Aufhängung), je Schwingung etwa $2\\,\\%$",
+        "die Masse spielt für den Anteil keine Rolle, weil $E_{pot}=m\\,g\\,h$ proportional zur Höhe ist",
+        "die Energieerhaltung ist nicht verletzt: Erhalten bleibt die Gesamtenergie einschließlich der inneren Energie, nicht die mechanische Energie allein",
+        "für die Auswertung innerhalb einer Schwingung ist der Verlust kleiner als die Messunsicherheit, das Modell „mechanische Energie bleibt erhalten“ dort also brauchbar"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Bezugssysteme und Modelle",
+   "titel": "Mitbewegte Bezugssysteme",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c9-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Im stehenden Zug sehen Sie, wie der Nachbarzug langsam vorbeizieht, und glauben, Ihr eigener Zug fahre. Erläutern Sie die Täuschung mit dem Begriff Bezugssystem.",
+       "e": [
+        "sichtbar ist nur die Bewegung der beiden Züge relativ zueinander",
+        "im Bezugssystem des eigenen Zuges bewegt sich der Nachbarzug, im Bezugssystem des Nachbarzuges der eigene – beide Beschreibungen sind gleichwertig",
+        "wer „wirklich“ fährt, entscheidet erst ein dritter Bezugskörper, z. B. der Bahnsteig",
+        "eine Geschwindigkeitsangabe ist immer eine Angabe relativ zu einem Bezugssystem"
+       ]
+      },
+      {
+       "id": "c9-e-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Schwimmer schwimmt relativ zum Wasser mit $1{,}0\\,\\mathrm{m/s}$ senkrecht zum Ufer über einen $40\\,\\mathrm{m}$ breiten Fluss, der mit $0{,}50\\,\\mathrm{m/s}$ strömt. Bestimmen Sie, wo er am anderen Ufer ankommt.",
+       "e": [
+        "$20\\,\\mathrm{m}$ flussabwärts gegenüber dem Startpunkt",
+        "Querbewegung: $t=\\frac{40\\,\\mathrm{m}}{1{,}0\\,\\mathrm{m/s}}=40\\,\\mathrm{s}$ – die Strömung ändert daran nichts",
+        "in dieser Zeit treibt er mit dem Wasser $0{,}50\\,\\mathrm{m/s}\\cdot40\\,\\mathrm{s}=20\\,\\mathrm{m}$ ab",
+        "Geschwindigkeit gegenüber dem Ufer: $\\sqrt{1{,}0^2+0{,}50^2}\\,\\mathrm{m/s}\\approx1{,}1\\,\\mathrm{m/s}$, etwa $27^\\circ$ schräg zur Querrichtung"
+       ]
+      },
+      {
+       "id": "c9-e-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Erklären Sie, warum Ballonfahrer im Korb selbst bei starkem Wind keinen Luftzug spüren.",
+       "e": [
+        "der Ballon treibt mit der Luft und ruht nach kurzer Zeit relativ zu ihr",
+        "Luftzug ist bewegte Luft relativ zum eigenen Körper – im Bezugssystem der Luft ruhen Korb und Luft",
+        "„starker Wind“ ist die Geschwindigkeit der Luft relativ zum Boden; man erkennt sie nur an der schnell wandernden Landschaft",
+        "eine Kerzenflamme bliebe ruhig, eine Fahne hinge schlaff herunter"
+       ]
+      },
+      {
+       "id": "c9-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Gehen auf einer stehenden Rolltreppe und Fahren auf ihr dauern jeweils $40\\,\\mathrm{s}$. Beurteilen Sie die Aussage: „Geht man auf der fahrenden Rolltreppe, braucht man $20\\,\\mathrm{s}$.“",
+       "e": [
+        "richtig (gleiches Gehtempo vorausgesetzt)",
+        "die Geschwindigkeiten addieren sich: $v=\\frac{L}{40\\,\\mathrm{s}}+\\frac{L}{40\\,\\mathrm{s}}=\\frac{L}{20\\,\\mathrm{s}}$",
+        "bei ungleichen Zeiten addieren sich nicht die Zeiten, sondern ihre Kehrwerte: $40\\,\\mathrm{s}$ und $60\\,\\mathrm{s}$ ergeben $24\\,\\mathrm{s}$"
+       ],
+       "fv": "Zeiten statt Geschwindigkeiten verrechnen, z. B. bei $40\\,\\mathrm{s}$ und $60\\,\\mathrm{s}$ den Mittelwert $50\\,\\mathrm{s}$ nehmen."
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-e-2-1",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Regentropfen fallen bei Windstille senkrecht mit $6{,}0\\,\\mathrm{m/s}$. Bestimmen Sie den Winkel, unter dem ein Fahrgast sie am Fenster eines Zuges mit $108\\,\\mathrm{km/h}$ vorbeiziehen sieht.",
+       "e": [
+        "etwa $79^\\circ$ gegen die Senkrechte, also fast waagerecht schräg nach hinten unten",
+        "im Bezugssystem Zug kommt zur Fallgeschwindigkeit die Geschwindigkeit $30\\,\\mathrm{m/s}$ entgegen der Fahrtrichtung hinzu",
+        "$\\tan\\alpha=\\frac{30\\,\\mathrm{m/s}}{6{,}0\\,\\mathrm{m/s}}=5$",
+        "die Spuren sind gerade, weil beide Teilbewegungen gleichförmig sind; im stehenden Zug fallen die Tropfen senkrecht"
+       ]
+      },
+      {
+       "id": "c9-e-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Zwei Radfahrer starten gemeinsam, A mit $5\\,\\mathrm{m/s}$, B mit $7\\,\\mathrm{m/s}$; im t-s-Diagramm (Bezugssystem Straße) sind beide Ursprungsgeraden. Beschreiben Sie das t-s-Diagramm im Bezugssystem von A.",
+       "e": [
+        "A ruht: Sein Graph liegt auf der t-Achse",
+        "B: Ursprungsgerade mit der Steigung $2\\,\\mathrm{m/s}$",
+        "der Abstand beider Graphen ist zu jedem Zeitpunkt derselbe wie im Bezugssystem Straße",
+        "ein Baum am Start bewegt sich mit $-5\\,\\mathrm{m/s}$: fallende Ursprungsgerade"
+       ]
+      },
+      {
+       "id": "c9-e-2-3",
+       "art": "Fehleranalyse",
+       "k": "B",
+       "f": "Eine Schülerin sagt: „Lässt man im ICE bei $300\\,\\mathrm{km/h}$ eine Münze fallen, landet sie hinter der Hand, weil der Zug unter ihr weiterfährt.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch (bei gleichförmiger Fahrt): Die Münze landet senkrecht unter der Hand",
+        "beim Loslassen hat sie die Geschwindigkeit des Zuges und behält sie waagerecht bei; die Luft im Wagen fährt mit",
+        "Bahnsteig: waagerechter Wurf mit $83\\,\\mathrm{m/s}$ – aus $1{,}0\\,\\mathrm{m}$ Höhe fliegt sie in $0{,}45\\,\\mathrm{s}$ etwa $38\\,\\mathrm{m}$ weit, genau so weit wie der Zug",
+        "nur beim Bremsen oder Beschleunigen landet sie woanders"
+       ],
+       "fv": "Ein losgelassener Körper bleibt zurück, weil ihn nichts mehr antreibt."
+      },
+      {
+       "id": "c9-e-2-4",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Auf einem gleichförmig fahrenden Wagen wird eine Kugel fallen gelassen und von der Seite gefilmt. Beschreiben Sie, wie Sie mit Viana und Excel die Bahn der Kugel im Bezugssystem des Wagens erhalten.",
+       "e": [
+        "in Viana die Kugel und eine Marke auf dem Wagen in jedem Bild erfassen",
+        "in Excel die Koordinaten des Wagens abziehen: $x_{rel}=x_K-x_W$, $y_{rel}=y_K-y_W$",
+        "$y_{rel}$ über $x_{rel}$ auftragen: Erwartet wird eine senkrechte Linie (freier Fall), im Bezugssystem Raum dagegen eine Wurfparabel",
+        "Voraussetzung prüfen: Die Marke des Wagens muss im t-x-Diagramm eine Gerade ergeben"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-e-3-1",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Ruderer fährt flussaufwärts; unter einer Brücke fällt sein Hut ins Wasser. Nach $10\\,\\mathrm{min}$ wendet er und rudert relativ zum Wasser gleich schnell zurück. Er erreicht den Hut $1{,}0\\,\\mathrm{km}$ unterhalb der Brücke. Bestimmen Sie mithilfe des Bezugssystems Wasser die Strömungsgeschwindigkeit.",
+       "e": [
+        "$3{,}0\\,\\mathrm{km/h}\\approx0{,}83\\,\\mathrm{m/s}$",
+        "im Bezugssystem Wasser ruht der Hut; das Boot entfernt sich $10\\,\\mathrm{min}$ lang und braucht gleich schnell wieder $10\\,\\mathrm{min}$ zurück",
+        "der Hut treibt also insgesamt $20\\,\\mathrm{min}$ mit dem Wasser: $v=\\frac{1{,}0\\,\\mathrm{km}}{20\\,\\mathrm{min}}$",
+        "die Rudergeschwindigkeit spielt keine Rolle; im Bezugssystem Ufer wäre die Rechnung mit zwei verschiedenen Geschwindigkeiten deutlich länger"
+       ]
+      },
+      {
+       "id": "c9-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei konstantem Wind gleichen sich Hin- und Rückflug eines Flugzeugs zeitlich aus.“",
+       "e": [
+        "falsch: Hin und zurück dauert mit Wind immer länger",
+        "Beispiel $600\\,\\mathrm{km}$, Eigengeschwindigkeit $800\\,\\mathrm{km/h}$, Wind $100\\,\\mathrm{km/h}$: $40\\,\\mathrm{min}$ mit Rückenwind, gut $51\\,\\mathrm{min}$ mit Gegenwind – zusammen $91\\,\\mathrm{min}$ statt $90\\,\\mathrm{min}$",
+        "Grund: Mit Gegenwind ist das Flugzeug länger unterwegs, der Nachteil wirkt also länger als der Vorteil",
+        "allgemein $t=\\frac{2\\,s\\,v}{v^2-w^2}>\\frac{2\\,s}{v}$; für $w\\to v$ käme es nie zurück"
+       ]
+      },
+      {
+       "id": "c9-e-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründen Sie, dass ein Körper in allen gleichförmig zueinander bewegten Bezugssystemen dieselbe Beschleunigung hat.",
+       "e": [
+        "die Geschwindigkeiten unterscheiden sich nur um die konstante Relativgeschwindigkeit $u$: $v'=v-u$",
+        "deshalb sind die Änderungen in gleichen Zeiten gleich: $\\Delta v'=\\Delta v$, also $a'=\\frac{\\Delta v'}{\\Delta t}=a$",
+        "Folge: Im gleichförmig fahrenden Boot fällt eine Brille mit derselben Fallbeschleunigung wie am Ufer; Ort, Geschwindigkeit und Bahnform hängen vom Bezugssystem ab, Zeitdauern und Beschleunigung nicht",
+        "Ausblick: Deshalb gelten die Newtonschen Gesetze in all diesen Bezugssystemen gleichermaßen (Inertialsysteme)"
+       ]
+      },
+      {
+       "id": "c9-e-3-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Koffer ($20\\,\\mathrm{kg}$) liegt im Gepäckfach eines ICE, der gleichförmig mit $50\\,\\mathrm{m/s}$ fährt. Beurteilen Sie die Aussage: „Der Koffer hat eine Bewegungsenergie von $25\\,\\mathrm{kJ}$.“",
+       "e": [
+        "im Bezugssystem Erde richtig: $E_{kin}=\\tfrac12\\cdot20\\,\\mathrm{kg}\\cdot(50\\,\\mathrm{m/s})^2=25\\,000\\,\\mathrm{J}$; im Bezugssystem Zug ist $E_{kin}=0$",
+        "die Bewegungsenergie hängt wie die Geschwindigkeit vom Bezugssystem ab",
+        "Energiebilanzen gelten in jedem dieser Bezugssysteme, man darf innerhalb einer Bilanz aber nicht das Bezugssystem wechseln",
+        "welches sinnvoll ist, hängt von der Frage ab: Fällt der Koffer im Wagen herunter, rechnet man im Zug; prallt der Zug auf ein Hindernis, im System Erde"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Bezugssysteme und Modelle",
+   "titel": "Bewegungsmodell und Messdaten",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c10-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Geben Sie die Annahmen an, die im Modell $s=\\tfrac12\\,a\\,t^2$ für den Wagen auf der schiefen Ebene stecken.",
+       "e": [
+        "Wagen als Massepunkt, Bewegung entlang einer Geraden",
+        "Beschleunigung konstant: gleichbleibende Neigung, Reibung konstant oder vernachlässigbar",
+        "Start aus der Ruhe genau bei $t=0$ und $s=0$ – sonst braucht man $s=\\tfrac12\\,a\\,t^2+v_0\\,t+s_0$",
+        "das Modell gilt nur, solange diese Bedingungen erfüllt sind, z. B. nicht mehr am Anschlag am Ende der Fahrbahn"
+       ]
+      },
+      {
+       "id": "c10-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein angestoßener Wagen rollt über eine waagerechte Fahrbahn; die Abstandssonde zeigt im t-v-Diagramm eine leicht fallende Gerade von $0{,}50\\,\\mathrm{m/s}$ auf $0{,}44\\,\\mathrm{m/s}$ in $3{,}0\\,\\mathrm{s}$. Deuten Sie das Ergebnis.",
+       "e": [
+        "der Wagen wird durch Reibung gleichmäßig gebremst: $a=-0{,}02\\,\\mathrm{m/s^2}$",
+        "das Modell gleichförmige Bewegung ist nur eine Näherung: Mit $0{,}50\\,\\mathrm{m/s}$ sagt es nach $3{,}0\\,\\mathrm{s}$ $1{,}50\\,\\mathrm{m}$ voraus, tatsächlich sind es $1{,}41\\,\\mathrm{m}$ ($6\\,\\%$ weniger)",
+        "für kurze Zeiten genügt es, für längere Fahrten braucht man das Modell gleichmäßig verzögerte Bewegung"
+       ]
+      },
+      {
+       "id": "c10-e-1-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler sagt: „Das Modell ist falsch, denn kein einziger Messpunkt liegt genau auf der Modellkurve.“ Nehmen Sie Stellung.",
+       "e": [
+        "nicht haltbar: Messwerte streuen wegen zufälliger Messabweichungen immer",
+        "ein Modell passt, wenn die Abweichungen klein (im Rahmen der Messgenauigkeit) und regellos verteilt sind",
+        "Hinweis auf ein unpassendes Modell sind systematische Abweichungen, z. B. erst alle Punkte darüber, dann alle darunter",
+        "Modelle sind immer Vereinfachungen; entscheidend ist, ob sie für den Zweck genau genug sind"
+       ]
+      },
+      {
+       "id": "c10-e-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Bei der Videoanalyse eines waagerechten Wurfs ergibt sich im t-$s_x$-Diagramm eine Gerade und im t-$v_y$-Diagramm eine Gerade mit der Steigung $9{,}7\\,\\mathrm{m/s^2}$. Erläutern Sie, welche Modellannahmen die Daten stützen.",
+       "e": [
+        "t-$s_x$-Gerade: waagerecht gleichförmig, die Luftreibung ist vernachlässigbar",
+        "t-$v_y$-Gerade: senkrecht gleichmäßig beschleunigt; $9{,}7\\,\\mathrm{m/s^2}$ liegt nur etwa $1\\,\\%$ unter $g$",
+        "zusammen: Überlagerung aus gleichförmiger Bewegung und freiem Fall (Unabhängigkeitsprinzip)",
+        "die Daten stützen das Modell nur für diesen Wurf und diese Messgenauigkeit"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Ein Schüler legt in Excel durch die t-s-Daten eines Pakets auf einem Förderband eine quadratische Trendlinie, erhält $s=0{,}003\\,t^2+0{,}49\\,t+0{,}01$ (SI-Einheiten) mit $R^2=0{,}9999$ und folgert, das Paket werde beschleunigt. Nehmen Sie Stellung.",
+       "e": [
+        "so nicht zulässig: Ein Polynom zweiten Grades passt immer mindestens so gut wie eine Gerade; $R^2\\approx0{,}9999$ liefert hier auch die Gerade",
+        "entscheidend ist die Größe des quadratischen Anteils: $a=0{,}006\\,\\mathrm{m/s^2}$, bei $3\\,\\mathrm{s}$ Messdauer nur $2{,}7\\,\\mathrm{cm}$ von etwa $1{,}5\\,\\mathrm{m}$",
+        "ob das real ist, zeigen der Vergleich mit der Messunsicherheit und die Abweichungen von der Geraden (systematischer Bogen oder regellos)",
+        "für fast alle Zwecke: gleichförmig mit $v\\approx0{,}49\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c10-e-2-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Das Modell waagerechter Wurf sagt für eine Kugel mit $v_0=1{,}2\\,\\mathrm{m/s}$ aus $0{,}90\\,\\mathrm{m}$ Höhe eine Wurfweite von $51\\,\\mathrm{cm}$ voraus; in fünf Durchgängen landet sie zwischen $47\\,\\mathrm{cm}$ und $49\\,\\mathrm{cm}$. Beurteilen Sie das Ergebnis.",
+       "e": [
+        "die Abweichung (gut $3\\,\\mathrm{cm}$, rund $7\\,\\%$) ist deutlich größer als die Streuung ($\\pm1\\,\\mathrm{cm}$): systematisch",
+        "Luftreibung scheidet bei $1{,}2\\,\\mathrm{m/s}$ und einer kompakten Kugel praktisch aus",
+        "naheliegende Ursache: $v_0$ zu groß angesetzt, z. B. weiter vorn auf dem Tisch gemessen oder aus der Rampenhöhe berechnet (Rollen, Reibung)",
+        "erst $v_0$ direkt an der Kante messen und Höhe sowie Bezugspunkt der Weite prüfen, dann über das Modell urteilen"
+       ]
+      },
+      {
+       "id": "c10-e-2-3",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Ein Wagen wird über eine Umlenkrolle von einem fallenden Massestück gezogen. Im t-v-Diagramm der Abstandssonde steigt der Graph bis $1{,}1\\,\\mathrm{s}$ linear an und verläuft danach fast waagerecht, leicht fallend. Erläutern Sie, wie Sie die Bewegung modellieren.",
+       "e": [
+        "zwei Abschnitte: bis $1{,}1\\,\\mathrm{s}$ gleichmäßig beschleunigt, danach nahezu gleichförmig mit schwacher Bremsung durch Reibung",
+        "Ursache des Wechsels: Das Massestück setzt auf dem Boden auf, der Zug endet",
+        "für jeden Abschnitt ein eigenes Bewegungsgesetz; die Anfangswerte ($v$, $s$) des zweiten Abschnitts sind die Endwerte des ersten",
+        "$v$ springt nicht, nur $a$: Knick im t-v-Diagramm, kein Sprung"
+       ]
+      },
+      {
+       "id": "c10-e-2-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie, ob man einen $200\\,\\mathrm{m}$ langen ICE, der mit $50\\,\\mathrm{m/s}$ über eine $100\\,\\mathrm{m}$ lange Brücke fährt, als Massepunkt modellieren kann.",
+       "e": [
+        "das hängt von der Fragestellung ab",
+        "Fahrzeit zwischen zwei Städten: ja, die Zuglänge ist gegenüber der Strecke vernachlässigbar",
+        "Dauer, in der die Brücke befahren ist: nein – als Massepunkt $2\\,\\mathrm{s}$, tatsächlich $\\frac{300\\,\\mathrm{m}}{50\\,\\mathrm{m/s}}=6\\,\\mathrm{s}$",
+        "Faustregel: Massepunkt nur, wenn die Ausdehnung klein gegenüber den betrachteten Strecken ist"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Sie tragen die Differenz „Messwert minus Modellwert“ einer t-s-Messung über der Zeit auf. Erläutern Sie, was ein konstanter, ein linear wachsender und ein quadratisch wachsender Verlauf über das Modell verrät.",
+       "e": [
+        "bei gleichmäßig beschleunigter Bewegung ist die Differenz $\\Delta s=\\Delta s_0+\\Delta v_0\\cdot t+\\tfrac12\\,\\Delta a\\cdot t^2$ (Differenzen der Parameter)",
+        "konstant: Anfangsort falsch; linear wachsend: Anfangsgeschwindigkeit im Modell zu klein; quadratisch wachsend: Beschleunigung zu klein",
+        "regellos um null: Das Modell passt im Rahmen der Messgenauigkeit",
+        "passt keines dieser Muster (z. B. ein Knick), stimmt schon der Modelltyp nicht, etwa wegen einer neuen Bewegungsphase"
+       ]
+      },
+      {
+       "id": "c10-e-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Ein Auto fährt an: Die Geschwindigkeit steigt zuerst gleichmäßig, später immer langsamer. Beschreiben Sie, wie Sie aus den Messdaten den Bereich bestimmen, in dem das Modell gleichmäßig beschleunigte Bewegung gilt.",
+       "e": [
+        "zuerst eine Toleranz festlegen, z. B. die Messunsicherheit der Geschwindigkeit",
+        "Modell an die ersten Punkte anpassen ($a$ aus der Anfangssteigung im t-v-Diagramm)",
+        "Punkt für Punkt weitergehen, bis die Abweichungen die Toleranz systematisch überschreiten – dort endet der Gültigkeitsbereich",
+        "die Grenze ist keine Eigenschaft der Bewegung allein: Bei strengerer Toleranz wird der Bereich kleiner"
+       ]
+      },
+      {
+       "id": "c10-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das beste Modell ist das, das alle Messpunkte am genauesten trifft.“",
+       "e": [
+        "nicht haltbar: Mit genug Parametern (z. B. Polynom hohen Grades) trifft man jeden Punkt – auch die zufälligen Abweichungen",
+        "ein solches Modell sagt zwischen und hinter den Messpunkten oft Unsinn voraus",
+        "gutes Modell: wenige Parameter mit physikalischer Bedeutung ($v_0$, $a$, $g$), regellose Abweichungen im Rahmen der Messgenauigkeit, überprüfbare Vorhersagen",
+        "außerdem zählt der Zweck: Ein einfacheres Modell ist vorzuziehen, wenn es genau genug ist"
+       ]
+      },
+      {
+       "id": "c10-e-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Nach einem Unfall schätzt ein Gutachter die Ausgangsgeschwindigkeit aus der Länge der Bremsspur ($30\\,\\mathrm{m}$) und einer angenommenen Bremsverzögerung von $7\\,\\mathrm{m/s^2}$ ab. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "Modell: gleichmäßig verzögert bis zum Stillstand, $v_0=\\sqrt{2\\,a\\,s}=\\sqrt{2\\cdot7\\,\\mathrm{m/s^2}\\cdot30\\,\\mathrm{m}}\\approx20{,}5\\,\\mathrm{m/s}\\approx74\\,\\mathrm{km/h}$",
+        "robust gegenüber der unsicheren Verzögerung: $v_0$ wächst nur mit $\\sqrt a$, $10\\,\\%$ Abweichung in $a$ ergeben etwa $5\\,\\%$ in $v_0$",
+        "Grenzen: Prallt das Auto am Ende der Spur noch auf, ist $v_0$ eine Untergrenze; Strecken ohne Spur (ABS, Reaktionsweg) fehlen",
+        "brauchbar für eine begründete Untergrenze, nicht für einen genauen Wert"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie prüfen, ob der Wagen auf der geneigten Fahrbahn über die ganze Länge gleichmäßig beschleunigt wird.",
+       "e": [
+        "Bewegung über die gesamte Fahrbahn aufnehmen (Abstandssonde oder Video), Start aus der Ruhe",
+        "im $t$-$v$-Diagramm muss sich eine Gerade ergeben",
+        "Steigung getrennt für erste und zweite Hälfte bestimmen und vergleichen; Unterschiede größer als die Streuung sprechen gegen konstantes $a$",
+        "mögliche Ursachen bei Abweichung: durchhängende oder unebene Bahn, Reibung nicht überall gleich – dann gilt das Modell nur abschnittsweise"
+       ],
+       "id": "c10-e-x-1"
+      },
+      {
+       "id": "c10-e-x-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beschreiben Sie, wie Sie das Modell für den Wagen auf der schiefen Ebene mit einer echten Vorhersage testen, statt es nur an die Messdaten anzupassen.",
+       "e": [
+        "Modell nur an einen Teil der Daten anpassen, z. B. an die erste Hälfte der Fahrt",
+        "damit etwas vorhersagen, das noch nicht gemessen ist: Zeit oder Geschwindigkeit am Ende der Fahrbahn, Fahrt aus einer anderen Startposition",
+        "vorher festlegen, welche Abweichung noch als Übereinstimmung gilt (Messunsicherheit)",
+        "erst dann messen und vergleichen – eine Anpassung passt immer einigermaßen, eine Vorhersage kann scheitern und ist deshalb der stärkere Test"
+       ]
+      },
+      {
+       "id": "c10-e-x-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie in Excel Messwerte und Modell quantitativ vergleichen.",
+       "e": [
+        "Modellwerte in einer eigenen Spalte aus der Modellgleichung berechnen, Parameter ($v_0$, $a$) in eigenen Zellen",
+        "Messpunkte und Modellkurve in ein Diagramm, zusätzlich die Differenzen Messwert minus Modellwert über $t$",
+        "Parameter so wählen, dass die Differenzen klein und regellos werden (Ausblick: Summe der Abweichungsquadrate minimieren)",
+        "Urteil: typische Abweichung mit der Messunsicherheit vergleichen und in einem Ergebnissatz festhalten"
+       ]
+      },
+      {
+       "id": "c10-e-x-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Wagen wird auf der geneigten Fahrbahn bergauf angestoßen, kehrt um und rollt zurück. Im t-v-Diagramm der Abstandssonde ist die Gerade vor dem Umkehrpunkt etwas steiler als danach ($0{,}32$ bzw. $0{,}28\\,\\mathrm{m/s^2}$). Deuten Sie das Ergebnis.",
+       "e": [
+        "das Modell „eine konstante Beschleunigung für die ganze Fahrt“ gilt nur näherungsweise",
+        "Ursache Reibung: Sie wirkt immer gegen die Bewegung – bergauf zusätzlich zur Hangabtriebskraft, bergab ihr entgegen",
+        "Abschätzung: Anteil der Neigung etwa der Mittelwert $0{,}30\\,\\mathrm{m/s^2}$, Anteil der Reibung etwa die halbe Differenz $0{,}02\\,\\mathrm{m/s^2}$",
+        "besseres Modell: zwei Abschnitte mit verschiedenen Beschleunigungen, Knick im t-v-Diagramm bei $v=0$"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

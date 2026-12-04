@@ -1,0 +1,2747 @@
+{
+ "fach": "physik",
+ "stufe": "q1",
+ "titel": "Elektromagnetische Wellen und Licht",
+ "quelle": "Lerntheke q1/em-wellen (Checkliste)",
+ "niveaus": [
+  "gN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Wellengrößen und c = λ · f",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Auf einem grünen Laserpointer steht „$\\lambda=532\\,\\mathrm{nm}$“. Erläutern Sie diese Angabe.",
+       "e": [
+        "$\\lambda$ ist die Wellenlänge: der Abstand zweier benachbarter Stellen, die im Gleichtakt schwingen (z. B. zweier Maxima), gemessen in Ausbreitungsrichtung",
+        "$532\\,\\mathrm{nm}=5{,}32\\cdot10^{-7}\\,\\mathrm{m}$, also gut hundertmal kleiner als die Dicke eines Haares",
+        "in einer Periodendauer legt die Welle genau eine Wellenlänge zurück",
+        "die Angabe bezieht sich auf Licht in Luft bzw. im Vakuum"
+       ]
+      },
+      {
+       "id": "g1-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bestimmen Sie die Frequenz von rotem Laserlicht mit der Wellenlänge $650\\,\\mathrm{nm}$.",
+       "e": [
+        "$f=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}{650\\cdot10^{-9}\\,\\mathrm{m}}\\approx4{,}62\\cdot10^{14}\\,\\mathrm{Hz}$",
+        "vorher die Wellenlänge in Meter umrechnen",
+        "Licht schwingt also rund 460 Billionen Mal pro Sekunde"
+       ]
+      },
+      {
+       "id": "g1-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Transversalwelle breitet sich in $x$-Richtung aus. Beschreiben Sie, in welche Richtungen sie schwingen kann.",
+       "e": [
+        "in jede Richtung senkrecht zur $x$-Achse, also in der $y$-$z$-Ebene: in $y$-Richtung, in $z$-Richtung oder schräg dazwischen",
+        "bei einer Längswelle gibt es dagegen nur eine Schwingungsrichtung, die $x$-Richtung",
+        "deshalb kann man bei einer Transversalwelle eine Schwingungsrichtung auswählen (Polarisation), bei einer Längswelle nicht"
+       ]
+      },
+      {
+       "id": "g1-g-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Licht hat die Frequenz $6{,}0\\cdot10^{14}\\,\\mathrm{Hz}$. Bestimmen Sie die Periodendauer.",
+       "e": [
+        "$T=\\frac{1}{f}=\\frac{1}{6{,}0\\cdot10^{14}\\,\\mathrm{Hz}}\\approx1{,}7\\cdot10^{-15}\\,\\mathrm s$",
+        "in dieser Zeit legt das Licht genau eine Wellenlänge zurück: $c\\cdot T=500\\,\\mathrm{nm}$",
+        "so ergibt sich auch $c=\\frac{\\lambda}{T}=\\lambda\\cdot f$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Grünes Licht hat in Luft die Wellenlänge $530\\,\\mathrm{nm}$. Ein Schüler sagt: „In Glas mit $c\\approx2{,}0\\cdot10^{8}\\,\\mathrm{m/s}$ ist die Wellenlänge nur $353\\,\\mathrm{nm}$, das Licht ist dort also ultraviolett.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Rechnung stimmt: $\\lambda_{Glas}=\\frac{2{,}0}{3{,}0}\\cdot530\\,\\mathrm{nm}\\approx353\\,\\mathrm{nm}$",
+        "die Folgerung ist falsch: Beim Übergang bleibt die Frequenz gleich, sie wird von der Quelle festgelegt",
+        "die Farbe hängt an der Frequenz; Bereichsangaben wie „UV unter $400\\,\\mathrm{nm}$“ beziehen sich auf die Wellenlänge in Luft bzw. Vakuum",
+        "das Licht bleibt grün und tritt mit $530\\,\\mathrm{nm}$ wieder aus dem Glas aus"
+       ],
+       "fv": "„Die Farbe wird durch die Wellenlänge im jeweiligen Stoff bestimmt.“"
+      },
+      {
+       "id": "g1-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Schülerin erhält für gelbes Licht mit $\\lambda=550\\,\\mathrm{nm}$ die Frequenz $5{,}5\\cdot10^{5}\\,\\mathrm{Hz}$. Deuten Sie das Ergebnis.",
+       "e": [
+        "das Ergebnis ist um den Faktor $10^{9}$ zu klein, richtig ist $f\\approx5{,}5\\cdot10^{14}\\,\\mathrm{Hz}$",
+        "sie hat $550$ statt $550\\cdot10^{-9}$ eingesetzt, also mit $550\\,\\mathrm m$ gerechnet",
+        "Plausibilität: Sichtbares Licht liegt bei einigen $10^{14}\\,\\mathrm{Hz}$; $5{,}5\\cdot10^{5}\\,\\mathrm{Hz}$ wäre eine Mittelwelle des Radios mit $550\\,\\mathrm m$ Wellenlänge"
+       ]
+      },
+      {
+       "id": "g1-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "In einem Mikrowellenherd ($2{,}45\\,\\mathrm{GHz}$) ohne Drehteller schmilzt eine Schokoladentafel an Stellen, die wie die Bäuche einer stehenden Welle etwa $6\\,\\mathrm{cm}$ auseinanderliegen. Bestimmen Sie daraus die Ausbreitungsgeschwindigkeit der Mikrowellen.",
+       "e": [
+        "benachbarte Bäuche haben den Abstand $\\frac{\\lambda}{2}$, also $\\lambda\\approx12\\,\\mathrm{cm}$",
+        "$c=\\lambda\\cdot f\\approx0{,}12\\,\\mathrm m\\cdot2{,}45\\cdot10^{9}\\,\\mathrm{Hz}\\approx2{,}9\\cdot10^{8}\\,\\mathrm{m/s}$",
+        "das liegt nahe an der Lichtgeschwindigkeit: Mikrowellen breiten sich so schnell aus wie Licht",
+        "Messunsicherheit: Die Abstände der weichen Stellen sind nur auf etwa einen Zentimeter genau ablesbar"
+       ]
+      },
+      {
+       "id": "g1-g-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K",
+       "f": "Beim Schall bestimmt die Frequenz die Tonhöhe und die Amplitude die Lautstärke. Übertragen Sie diesen Zusammenhang auf Licht.",
+       "e": [
+        "die Frequenz (bzw. die Wellenlänge) bestimmt die Farbe, wie beim Schall die Tonhöhe",
+        "die Amplitude bestimmt die Helligkeit, wie beim Schall die Lautstärke",
+        "weißes Licht ist ein Gemisch vieler Frequenzen, ähnlich einem Geräusch beim Schall",
+        "Unterschied: Beim Licht schwingen keine Teilchen eines Mediums"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob man einem einzelnen, sehr kurzen Lichtblitz eine Wellenlänge und eine Frequenz zuordnen kann.",
+       "e": [
+        "Wellenlänge und Frequenz setzen eine periodische Welle voraus, die sich viele Male wiederholt",
+        "ein Blitz aus nur wenigen Schwingungen hat keine scharf bestimmte Frequenz, er enthält einen ganzen Frequenzbereich",
+        "ein Laserpuls von $1\\,\\mathrm{ns}$ enthält bei $650\\,\\mathrm{nm}$ noch etwa $4{,}6\\cdot10^{5}$ Schwingungen, dort ist die Angabe gut brauchbar",
+        "je kürzer der Puls, desto ungenauer passt die Beschreibung mit einem einzigen $\\lambda$ und $f$"
+       ]
+      },
+      {
+       "id": "g1-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Licht muss eine Transversalwelle sein, denn sonst gäbe es keine verschiedenen Farben.“",
+       "e": [
+        "die Aussage ist falsch: Farben entsprechen verschiedenen Frequenzen, und Frequenzen haben Längs- und Transversalwellen gleichermaßen",
+        "Beispiel: Schall ist in Luft eine Längswelle und hat trotzdem verschiedene Tonhöhen",
+        "dass Licht transversal ist, zeigt erst die Polarisation"
+       ]
+      },
+      {
+       "id": "g1-g-3-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Bei Wasserwellen misst man die Wellenlänge mit dem Lineal und die Frequenz mit der Stoppuhr. Beurteilen Sie, ob das bei Licht möglich ist.",
+       "e": [
+        "nicht direkt: Die Wellenlänge von rund $500\\,\\mathrm{nm}$ ist viel kleiner als jede Skaleneinteilung eines Lineals",
+        "die Frequenz von einigen $10^{14}\\,\\mathrm{Hz}$ ist viel zu hoch für jede Uhr und jedes Messgerät, das mitzählen müsste",
+        "man braucht ein indirektes Verfahren, das die winzige Wellenlänge in messbare Abstände übersetzt (Interferenz)",
+        "die Frequenz berechnet man dann mit $f=\\frac{c}{\\lambda}$"
+       ]
+      },
+      {
+       "id": "g1-g-3-4",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Eine Welle, die sich im Vakuum ausbreitet, muss eine Transversalwelle sein.“",
+       "e": [
+        "die Begründung trägt nicht: Aus der Ausbreitung im Vakuum folgt nicht, in welche Richtung etwas schwingt",
+        "richtig ist nur: Mechanische Wellen, auch Längswellen aus Verdichtungen und Verdünnungen, brauchen ein Medium; im Vakuum kann es sie nicht geben",
+        "eine Welle im Vakuum muss also aus etwas anderem bestehen (bei Licht aus Feldern)",
+        "ob sie transversal ist, muss ein Experiment klären, z. B. die Polarisation"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Interferenz und Gangunterschied",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, warum sich zwei gleichphasig ausgesandte Wellen auch bei einem Gangunterschied von $3\\cdot\\lambda$ noch verstärken.",
+       "e": [
+        "nach jeder ganzen Wellenlänge wiederholt sich der Schwingungszustand der Welle",
+        "die Welle mit dem längeren Weg kommt drei Perioden „später“, aber im gleichen Schwingungszustand an",
+        "Berg trifft auf Berg, Tal auf Tal: Verstärkung",
+        "entscheidend ist nur der Rest von $\\Delta s$ nach Abzug ganzer Wellenlängen"
+       ]
+      },
+      {
+       "id": "g2-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einer Skizze laufen von zwei Quellen Kreiswellen aus; Wellenberge sind durchgezogen, Wellentäler gestrichelt gezeichnet. Beschreiben Sie, woran Sie Orte der Verstärkung und der Auslöschung erkennen.",
+       "e": [
+        "Verstärkung: Dort kreuzen sich zwei durchgezogene Linien (Berg auf Berg) oder zwei gestrichelte (Tal auf Tal)",
+        "Auslöschung: Dort kreuzt eine durchgezogene eine gestrichelte Linie (Berg auf Tal)",
+        "verbindet man die Orte gleicher Art, erhält man Linien, die von den Quellen aus nach außen laufen; dazwischen wechseln Verstärkungs- und Auslöschungslinien ab"
+       ]
+      },
+      {
+       "id": "g2-g-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "In einem Punkt löschen sich zwei gleichphasig ausgesandte Lichtwellen mit $\\lambda=500\\,\\mathrm{nm}$ aus. Geben Sie zwei mögliche Gangunterschiede an.",
+       "e": [
+        "Auslöschung bei $\\Delta s=\\left(k-\\frac12\\right)\\cdot\\lambda$",
+        "z. B. $250\\,\\mathrm{nm}$ ($k=1$) oder $750\\,\\mathrm{nm}$ ($k=2$), ebenso $1250\\,\\mathrm{nm}$ usw.",
+        "aus der Auslöschung allein lässt sich also nicht eindeutig auf den Gangunterschied schließen"
+       ]
+      },
+      {
+       "id": "g2-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "In einem Punkt beträgt der Gangunterschied zweier gleichphasig ausgesandter, gleich starker Lichtwellen $\\frac14\\cdot\\lambda$. Geben Sie an, was dort zu beobachten ist.",
+       "e": [
+        "weder Verstärkung noch Auslöschung, sondern ein Zwischenzustand",
+        "die Wellen sind um eine Viertelperiode gegeneinander versetzt; die resultierende Amplitude liegt zwischen null und der doppelten Einzelamplitude (etwa das $1{,}4$-Fache)",
+        "es ist mittelhell, also heller als an einem Minimum, aber dunkler als an einem Maximum"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler erhält für einen Punkt $\\Delta s=s_1-s_2=-1{,}5\\,\\mathrm{\\mu m}$ bei $\\lambda=500\\,\\mathrm{nm}$ und folgert: „Negative Gangunterschiede gibt es nicht, ich habe mich verrechnet.“ Nehmen Sie Stellung.",
+       "e": [
+        "kein Rechenfehler: Das Vorzeichen zeigt nur, dass der Weg $s_2$ länger ist als $s_1$",
+        "für die Interferenz zählt der Betrag: $\\frac{1{,}5\\,\\mathrm{\\mu m}}{0{,}5\\,\\mathrm{\\mu m}}=3$, also Verstärkung (Maximum 3. Ordnung)",
+        "der Punkt liegt auf der anderen Seite der Mittellinie; deshalb liegen die Maxima symmetrisch zu beiden Seiten"
+       ]
+      },
+      {
+       "id": "g2-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "In einem Punkt verstärken sich zwei gleichphasig ausgesandte Lichtwellen mit $\\lambda=600\\,\\mathrm{nm}$ bei $\\Delta s=1{,}8\\,\\mathrm{\\mu m}$. Nun wird violettes Licht mit $400\\,\\mathrm{nm}$ verwendet. Sagen Sie begründet voraus, was in diesem Punkt geschieht.",
+       "e": [
+        "der Gangunterschied bleibt $1{,}8\\,\\mathrm{\\mu m}$, er hängt nur von der Geometrie ab",
+        "rot: $\\frac{1{,}8\\,\\mathrm{\\mu m}}{0{,}6\\,\\mathrm{\\mu m}}=3$, Verstärkung",
+        "violett: $\\frac{1{,}8\\,\\mathrm{\\mu m}}{0{,}4\\,\\mathrm{\\mu m}}=4{,}5$, also Auslöschung",
+        "Folgerung: Ob ein Ort hell oder dunkel ist, hängt von der Wellenlänge ab"
+       ]
+      },
+      {
+       "id": "g2-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Wo sich zwei Lichtwellen auslöschen, wird Energie vernichtet.“",
+       "e": [
+        "falsch: Die Energie wird nur umverteilt, nicht vernichtet",
+        "an den Maxima ist die Amplitude doppelt so groß; die Helligkeit wächst mit dem Quadrat der Amplitude, dort ist es viermal so hell wie mit einer Welle",
+        "über das ganze Muster gemittelt ist es doppelt so hell wie mit einer Welle, genau wie es zwei Quellen entspricht",
+        "was in den Minima fehlt, steckt zusätzlich in den Maxima"
+       ],
+       "fv": "„Licht plus Licht kann nicht dunkel ergeben, ohne dass Energie verloren geht.“"
+      },
+      {
+       "id": "g2-g-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Auto fährt langsam direkt auf einen UKW-Sender ($100\\,\\mathrm{MHz}$) zu; hinter dem Auto steht eine hohe Hauswand. Der Radioempfang wird etwa alle $1{,}5\\,\\mathrm m$ schlechter. Erklären Sie das mit dem Gangunterschied.",
+       "e": [
+        "am Auto überlagern sich die direkte Welle und die an der Wand reflektierte Welle",
+        "fährt das Auto um $x$ vor, wird der direkte Weg um $x$ kürzer und der Weg über die Wand um $x$ länger: $\\Delta s$ ändert sich um $2x$",
+        "$\\lambda=\\frac{c}{f}=3{,}0\\,\\mathrm m$; von einer Auslöschung zur nächsten ändert sich $\\Delta s$ um $\\lambda$, also bei $x=\\frac{\\lambda}{2}=1{,}5\\,\\mathrm m$",
+        "dort löschen sich die Wellen teilweise aus, der Empfang wird schwach"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Zwei gleichphasige Sender stehen im Abstand $d=1{,}5\\cdot\\lambda$. Ein Empfänger bewegt sich auf der Verlängerung ihrer Verbindungslinie, hinter dem zweiten Sender, von diesem weg. Beurteilen Sie, was er registriert.",
+       "e": [
+        "auf dieser Linie ist der Gangunterschied überall gleich: $\\Delta s=d=1{,}5\\cdot\\lambda$",
+        "also herrscht dort überall Auslöschung, unabhängig von der Entfernung",
+        "vollständig ist sie nur, wenn beide Wellen gleich stark ankommen; in großer Entfernung ist das gut erfüllt, nahe am Sender nicht",
+        "der Gangunterschied ist hier so groß wie überhaupt möglich, denn $\\Delta s$ kann nie größer als $d$ werden"
+       ]
+      },
+      {
+       "id": "g2-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Beim Rechnen mit dem Gangunterschied nimmt man an, dass beide Wellen im betrachteten Punkt gleich stark sind. Beurteilen Sie diese Annahme.",
+       "e": [
+        "die Amplitude einer Kreis- oder Kugelwelle nimmt mit der Entfernung ab; bei verschiedenen Wegen sind die Wellen verschieden stark",
+        "nahe an den Quellen sind die Wege sehr verschieden: Auslöschung ist dort nicht vollständig",
+        "ist der Punkt weit entfernt im Vergleich zum Abstand der Quellen, sind die Wege fast gleich lang und die Annahme gut erfüllt",
+        "deshalb stellt man den Schirm beim Doppelspalt weit entfernt auf; die Lage der Maxima und Minima hängt ohnehin nur vom Gangunterschied ab"
+       ]
+      },
+      {
+       "id": "g2-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Zwei Lichtwellen gleicher Wellenlänge treffen in einem Punkt mit $\\Delta s=\\frac{\\lambda}{2}$ zusammen. Beurteilen Sie, ob es dort sicher dunkel ist.",
+       "e": [
+        "nicht sicher: Die Regel setzt voraus, dass die Wellen gleichphasig starten und eine feste Phasenbeziehung behalten (kohärent sind)",
+        "vollständig dunkel nur bei gleicher Amplitude, sonst bleibt ein Rest",
+        "beide Wellen müssen in derselben Richtung schwingen: Senkrecht zueinander polarisierte Lichtwellen löschen sich nie aus",
+        "starten die Wellen gegenphasig, ist es bei $\\frac{\\lambda}{2}$ sogar hell"
+       ]
+      },
+      {
+       "id": "g2-g-3-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Auf einer Pfütze schillert ein dünner Ölfilm in verschiedenen Farben. Beurteilen Sie, ob man das mit der Interferenz zweier Wellen erklären kann.",
+       "e": [
+        "ja: Licht wird an der Oberseite und an der Unterseite des Films reflektiert; beide Teilwellen überlagern sich",
+        "der Gangunterschied hängt von der Dicke des Films ab, er beträgt grob die doppelte Dicke",
+        "bei einer bestimmten Dicke ist der Gangunterschied für manche Wellenlängen ein ganzes Vielfaches, für andere nicht: Diese Farben werden verstärkt, jene geschwächt",
+        "der Film ist verschieden dick, deshalb erscheinen an verschiedenen Stellen verschiedene Farben"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Beugung und Huygens’sches Prinzip",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g3-g-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Licht fällt senkrecht auf einen Doppelspalt. Begründen Sie, warum sich das Licht aus beiden Spalten auf dem Schirm überhaupt überlagern kann.",
+       "e": [
+        "an jedem Spalt wird das Licht gebeugt: Es breitet sich hinter dem Spalt auch schräg, in den geometrischen Schattenraum, aus",
+        "dadurch überlappen sich die Lichtbündel beider Spalte auf dem Schirm, und dort kann Interferenz entstehen",
+        "ohne Beugung gäbe es nur zwei helle Streifen direkt hinter den Spalten"
+       ]
+      },
+      {
+       "id": "g3-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man mit dem Huygens’schen Prinzip begründet, dass die Wellen hinter den beiden Spalten eines senkrecht beleuchteten Doppelspalts gleichphasig starten.",
+       "e": [
+        "jeder Punkt einer Wellenfront ist Ausgangspunkt einer Elementarwelle",
+        "eine ebene Wellenfront erreicht beide Spalte gleichzeitig, beide liegen auf derselben Wellenfront",
+        "die Elementarwellen in beiden Spalten starten also im selben Schwingungszustand",
+        "deshalb entscheidet hinter dem Doppelspalt allein der Gangunterschied über Verstärkung oder Auslöschung"
+       ]
+      },
+      {
+       "id": "g3-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Ein Laserstrahl fällt auf einen senkrecht stehenden, sehr schmalen Spalt. Auf dem Schirm ist der Fleck waagerecht in die Breite gezogen. Erläutern Sie, warum er nicht senkrecht verbreitert ist.",
+       "e": [
+        "gebeugt wird vor allem in der Richtung, in der die Öffnung schmal ist, hier quer zum Spalt, also waagerecht",
+        "in senkrechter Richtung ist der Spalt lang, dort begrenzt er das Bündel kaum und es gibt praktisch keine Beugung",
+        "Huygens: Quer zum Spalt gibt es nur wenige Zentren von Elementarwellen nebeneinander, die Welle läuft dort in viele Richtungen auseinander"
+       ]
+      },
+      {
+       "id": "g3-g-1-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Mikrowellen mit $\\lambda=3{,}0\\,\\mathrm{cm}$ werden an einem $6{,}0\\,\\mathrm{cm}$ breiten Spalt stark gebeugt. Bestimmen Sie, wie breit ein Spalt für rotes Licht mit $\\lambda=600\\,\\mathrm{nm}$ sein müsste, damit es ebenso stark gebeugt wird.",
+       "e": [
+        "die Stärke der Beugung hängt vom Verhältnis von Spaltbreite zu Wellenlänge ab",
+        "bei den Mikrowellen ist der Spalt $2\\cdot\\lambda$ breit",
+        "für Licht also $2\\cdot600\\,\\mathrm{nm}=1{,}2\\,\\mathrm{\\mu m}$",
+        "übliche Spalte für Licht sind viel breiter (Zehntelmillimeter), sie beugen deshalb deutlich schwächer"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Eine Gruppe schneidet in schwarze Pappe zwei $1\\,\\mathrm{mm}$ breite Schlitze im Abstand von $3\\,\\mathrm{mm}$ und beleuchtet sie mit einem aufgeweiteten Laserstrahl. Auf dem Schirm sieht sie nur zwei helle Streifen und folgert: „Licht verhält sich hier wie Teilchen.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Folgerung ist voreilig: Auch das Wellenmodell sagt genau dieses Bild voraus",
+        "die Schlitze sind etwa $1500$-mal so breit wie die Wellenlänge, das Licht wird kaum gebeugt; die Bündel überlappen auf dem Schirm fast nicht",
+        "wo sie sich überlappen, wären die Streifen wegen des großen Spaltabstands sehr eng (Bruchteile eines Millimeters) und kaum zu erkennen",
+        "für ein deutliches Muster braucht man Spalte und Spaltabstände im Zehntelmillimeterbereich"
+       ]
+      },
+      {
+       "id": "g3-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Laserstrahl fällt auf eine kreisrunde Lochblende mit $0{,}1\\,\\mathrm{mm}$ Durchmesser. Sagen Sie begründet voraus, wie der Fleck auf einem entfernten Schirm aussieht.",
+       "e": [
+        "der Fleck ist deutlich größer als das Loch: Das Licht wird gebeugt",
+        "die Öffnung ist in allen Richtungen klein, deshalb wird das Licht in alle Richtungen gleich gebeugt: Der Fleck bleibt rund",
+        "um den hellen Fleck können schwache helle Ringe auftreten",
+        "Gegensatz zum Spalt: Dort ist das Licht nur quer zum Spalt aufgeweitet"
+       ]
+      },
+      {
+       "id": "g3-g-2-3",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Hinter einem Bergrücken empfängt man einen Mittelwellensender ($\\lambda\\approx300\\,\\mathrm m$) noch gut, einen UKW-Sender ($\\lambda\\approx3\\,\\mathrm m$) kaum. Erklären Sie den Unterschied.",
+       "e": [
+        "beide Funkwellen werden an der Kante des Bergrückens gebeugt",
+        "wie stark, hängt vom Verhältnis der Wellenlänge zur Größe des Hindernisses ab",
+        "die langen Mittelwellen werden stark in den Schattenraum hinter dem Berg gebeugt, die kurzen UKW-Wellen kaum",
+        "UKW breitet sich deshalb fast geradlinig wie Licht aus und braucht freie Sicht zum Sender"
+       ]
+      },
+      {
+       "id": "g3-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Huygens’sche Prinzip passt nur zu Wasser- und Schallwellen; bei Licht schwingt ja nichts, das Elementarwellen aussenden könnte.“",
+       "e": [
+        "falsch: Das Prinzip ist eine Konstruktionsregel für die Ausbreitung von Wellenfronten und setzt kein Medium voraus",
+        "bei Licht übernimmt jede Stelle, an der das Feld schwingt, die Rolle eines Zentrums einer Elementarwelle",
+        "seine Vorhersagen (Beugung, Brechung, Interferenzmuster) werden bei Licht bestätigt",
+        "Huygens hat das Prinzip ursprünglich sogar für Licht aufgestellt (1678)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie das Argument: „Licht wirft scharfe Schatten, also kann es keine Welle sein.“",
+       "e": [
+        "der Schluss ist nicht zwingend: Beugung ist nur merklich, wenn Hindernisse oder Öffnungen nicht viel größer als die Wellenlänge sind",
+        "die Wellenlänge des Lichts (rund $0{,}5\\,\\mathrm{\\mu m}$) ist viel kleiner als Alltagsgegenstände, deshalb erscheinen Schatten fast scharf",
+        "genau betrachtet sind Schattenränder nicht scharf: Mit einem Laser sieht man an einer Rasierklinge feine helle und dunkle Säume",
+        "das Wellenmodell enthält das geradlinige Licht der Strahlenoptik als Grenzfall"
+       ]
+      },
+      {
+       "id": "g3-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob man mit einem Lichtmikroskop ein Virus mit $100\\,\\mathrm{nm}$ Durchmesser in seiner Form erkennen kann.",
+       "e": [
+        "nein: Das Virus ist kleiner als die Wellenlänge des sichtbaren Lichts ($400\\,\\mathrm{nm}$ bis $700\\,\\mathrm{nm}$)",
+        "an so kleinen Strukturen wird das Licht so stark gebeugt, dass feine Einzelheiten verschwimmen",
+        "man sieht höchstens einen unscharfen Lichtfleck, keine Form",
+        "Ausweg: Wellen mit viel kleinerer Wellenlänge, z. B. im Elektronenmikroskop"
+       ]
+      },
+      {
+       "id": "g3-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Beim Doppelspalt rechnet man so, als ginge von jedem Spalt genau eine Elementarwelle aus. Beurteilen Sie dieses Modell.",
+       "e": [
+        "gut, solange die Spalte schmal sind im Vergleich zu ihrem Abstand: Dann wirkt jeder Spalt wie eine einzelne Quelle",
+        "ein realer Spalt hat eine Breite; von jedem seiner Punkte gehen Elementarwellen aus, die sich ebenfalls überlagern",
+        "dadurch sind die äußeren Maxima schwächer als die inneren; die Lage der Maxima ändert sich nicht",
+        "für Lage und Abstand der Streifen reicht das einfache Modell"
+       ]
+      },
+      {
+       "id": "g3-g-3-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Ein dünnes Haar im Laserstrahl erzeugt auf dem Schirm ein Streifenmuster, ähnlich wie ein Spalt. Beurteilen Sie, ob das zum Huygens’schen Prinzip passt.",
+       "e": [
+        "ja: Beugung gibt es nicht nur an Spalten, sondern auch an Hindernissen",
+        "das Licht läuft links und rechts am Haar vorbei und wird an beiden Kanten in den Schattenraum gebeugt",
+        "die gebeugten Wellen beider Seiten überlagern sich mit Gangunterschied, so entstehen helle und dunkle Streifen",
+        "je dünner das Haar, desto breiter das Muster; so kann man die Haardicke bestimmen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Elektrische und magnetische Felder",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g4-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, wie man nachweist, dass an einem Ort ein elektrisches bzw. ein magnetisches Feld besteht.",
+       "e": [
+        "elektrisches Feld: Auf einen ruhenden geladenen Probekörper wirkt dort eine Kraft",
+        "magnetisches Feld: Eine Kompassnadel wird ausgerichtet, auf einen stromdurchflossenen Leiter oder eine bewegte Ladung wirkt eine Kraft",
+        "das Feld ist auch ohne Probekörper vorhanden; der Probekörper macht es nur sichtbar"
+       ]
+      },
+      {
+       "id": "g4-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Geben Sie zwei Möglichkeiten an, in einer Spule eine Spannung zu induzieren, ohne dass sich ein Magnet bewegt.",
+       "e": [
+        "in einer benachbarten Feldspule den Strom ein- oder ausschalten",
+        "durch die Feldspule einen Wechselstrom schicken: Ihr Magnetfeld ändert ständig Stärke und Richtung",
+        "die Spule selbst im Magnetfeld drehen oder ihre Fläche ändern",
+        "gemeinsam ist allen: Das Magnetfeld in der Spule (der Fluss durch die Spule) ändert sich"
+       ]
+      },
+      {
+       "id": "g4-g-1-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie mit einer Beobachtung aus dem Unterricht, dass ein Magnetfeld auch im Vakuum existiert.",
+       "e": [
+        "im Fadenstrahlrohr ist fast keine Luft; trotzdem werden die Elektronen im Feld der Helmholtzspulen auf eine Kreisbahn gelenkt",
+        "das Feld braucht also keinen Stoff als Träger",
+        "weitere Belege: Das Magnetfeld der Erde reicht weit in den luftleeren Weltraum, eine Kompassnadel in einem evakuierten Glaskolben wird ebenfalls ausgerichtet"
+       ]
+      },
+      {
+       "id": "g4-g-1-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Metallstab liegt in Richtung der Feldlinien eines elektrischen Feldes, das ständig seine Richtung umkehrt. Beschreiben Sie, was mit den Elektronen im Stab geschieht.",
+       "e": [
+        "auf die Elektronen wirkt eine Kraft entgegen der Feldrichtung; sie verschieben sich zu einem Stabende",
+        "kehrt das Feld um, werden sie zum anderen Ende geschoben",
+        "die Elektronen schwingen im Takt des Feldes hin und her: Im Stab fließt ein Wechselstrom",
+        "zwischen den Stabenden liegt eine Wechselspannung; so arbeitet ein Empfangsstab einer Antenne"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-g-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine kontaktlose Bankkarte enthält keine Batterie. Erläutern Sie, wie ihr Chip am Lesegerät mit Energie versorgt wird.",
+       "e": [
+        "im Lesegerät fließt Wechselstrom (etwa $13{,}56\\,\\mathrm{MHz}$) durch eine Spule; ihr Magnetfeld ändert ständig Stärke und Richtung",
+        "in der Karte steckt eine flache Spule aus wenigen Windungen am Rand",
+        "das sich ändernde Magnetfeld induziert darin eine Wechselspannung, die den Chip versorgt",
+        "nur auf wenige Zentimeter Abstand, weil das Feld der Spule mit der Entfernung rasch abnimmt"
+       ]
+      },
+      {
+       "id": "g4-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Der Wechselstrom in einer Feldspule behält seine Stärke, seine Frequenz wird aber von $50\\,\\mathrm{Hz}$ auf $5\\,\\mathrm{kHz}$ erhöht. Sagen Sie begründet voraus, wie sich die Spannung in einer benachbarten Induktionsspule ändert.",
+       "e": [
+        "die induzierte Spannung hängt davon ab, wie schnell sich das Magnetfeld ändert",
+        "bei $100$-facher Frequenz durchläuft das Feld dieselben Werte in einem Hundertstel der Zeit",
+        "die induzierte Spannung wird etwa $100$-mal so groß und schwingt ebenfalls mit $5\\,\\mathrm{kHz}$",
+        "deshalb arbeiten Sender und Empfänger mit hohen Frequenzen"
+       ]
+      },
+      {
+       "id": "g4-g-2-3",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Kondensator liegt an Wechselspannung. Ein Schüler sagt: „Zwischen den Platten gibt es kein elektrisches Feld, weil sich die Polung ständig umkehrt und das Feld im Mittel null ist.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Zu jedem Zeitpunkt besteht ein Feld, nur ändert es ständig Betrag und Richtung",
+        "„im Mittel null“ heißt nicht „immer null“: Eine Ladung zwischen den Platten wird hin und her beschleunigt",
+        "gerade ein sich änderndes Feld ist für elektromagnetische Wellen entscheidend"
+       ],
+       "fv": "„Ein Wechselfeld ist im Mittel null, also wirkungslos.“"
+      },
+      {
+       "id": "g4-g-2-4",
+       "art": "Modelle vergleichen",
+       "k": "K",
+       "f": "Vergleichen Sie das elektrische und das magnetische Feld hinsichtlich ihrer Ursachen und ihrer Feldlinien.",
+       "e": [
+        "elektrisches Feld: Ursache sind Ladungen; Feldlinien beginnen bei positiven und enden bei negativen Ladungen",
+        "magnetisches Feld: Ursache sind bewegte Ladungen (Ströme) bzw. Dauermagnete; Feldlinien sind geschlossen, es gibt keine einzelnen Pole",
+        "gemeinsam: Beide üben Kräfte aus, speichern Energie (Kondensator, Spule) und existieren auch im Vakuum",
+        "verknüpft sind sie z. B. durch die Induktion: Ein sich änderndes Magnetfeld bewirkt eine Spannung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Feld ist nur eine Hilfsvorstellung, um Kräfte zu zeichnen; physikalisch existiert es nicht.“",
+       "e": [
+        "Feldlinien sind eine Hilfsvorstellung, das Feld selbst nicht",
+        "ein Feld speichert Energie: Ein geladener Kondensator oder eine stromdurchflossene Spule geben sie wieder ab",
+        "Änderungen eines Feldes breiten sich mit endlicher Geschwindigkeit aus und können sich von ihrer Quelle lösen",
+        "ein Ding, das Energie trägt und Zeit zur Ausbreitung braucht, ist mehr als eine Rechenhilfe"
+       ]
+      },
+      {
+       "id": "g4-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Beurteilen Sie die Annahme, dass sich eine Änderung des Stroms in einer Spule sofort im ganzen Raum auf das Magnetfeld auswirkt.",
+       "e": [
+        "streng genommen falsch: Die Änderung breitet sich mit Lichtgeschwindigkeit aus; bis $100\\,\\mathrm m$ Entfernung braucht sie etwa $0{,}33\\,\\mathrm{\\mu s}$",
+        "bei $50\\,\\mathrm{Hz}$ (Periodendauer $20\\,\\mathrm{ms}$) ist das völlig vernachlässigbar, die Annahme ist gut",
+        "bei $100\\,\\mathrm{MHz}$ (Periodendauer $10\\,\\mathrm{ns}$) hinkt das Feld in $100\\,\\mathrm m$ Entfernung rund 33 Perioden hinterher",
+        "dann ist das Feld in der Ferne keine Momentaufnahme der Spule mehr, sondern eine laufende Welle"
+       ]
+      },
+      {
+       "id": "g4-g-3-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "In einer geschlossenen Aluminiumbox hat ein Handy keinen Empfang, ein Kompass in derselben Box zeigt aber weiter nach Norden. Deuten Sie die Beobachtung.",
+       "e": [
+        "das Magnetfeld der Erde ist zeitlich konstant; Aluminium ist nicht ferromagnetisch, das Feld durchdringt die Box ungehindert",
+        "das Funksignal besteht aus sehr schnell wechselnden Feldern; sie induzieren in den leitenden Wänden Ströme",
+        "die Felder dieser Ströme schwächen das wechselnde Feld im Inneren fast vollständig",
+        "eine leitende Hülle schirmt also schnell veränderliche Felder ab, ruhende Magnetfelder nicht"
+       ]
+      },
+      {
+       "id": "g4-g-3-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Unter einer Hochspannungsleitung ($50\\,\\mathrm{Hz}$) leuchtet eine Leuchtstoffröhre schwach, die man senkrecht in der Hand hält. Erläutern Sie die Beobachtung.",
+       "e": [
+        "zwischen Leitung und Erdboden besteht ein starkes elektrisches Wechselfeld (am Boden einige $\\mathrm{kV}$ pro Meter)",
+        "zwischen den Enden der senkrechten Röhre liegt deshalb eine Wechselspannung von einigen Kilovolt",
+        "das Feld treibt Ladungen im Gas hin und her, das Gas leuchtet",
+        "das ist eine Wirkung des Feldes in der Nähe der Leitung, keine abgestrahlte Welle: Bei $50\\,\\mathrm{Hz}$ wäre die Wellenlänge $6000\\,\\mathrm{km}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Rechtwinklige Dreiecke: Sinus, Tangens, Pythagoras",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g5-g-1-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Lichtfleck liegt auf einem Schirm im Abstand $e=2{,}50\\,\\mathrm m$ genau $a=30\\,\\mathrm{cm}$ neben der Mitte. Bestimmen Sie den Winkel $\\alpha$ zwischen dem Lichtweg und der Mittelachse.",
+       "e": [
+        "$e$ ist die Ankathete, $a$ die Gegenkathete: $\\tan\\alpha=\\frac{a}{e}=\\frac{0{,}30\\,\\mathrm m}{2{,}50\\,\\mathrm m}=0{,}12$",
+        "$\\alpha=\\tan^{-1}(0{,}12)\\approx6{,}84^\\circ$ (Taschenrechner im Gradmaß)",
+        "beide Längen in derselben Einheit einsetzen"
+       ]
+      },
+      {
+       "id": "g5-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie den Aufbau Spalt–Schirm mit Schirmabstand $e$ und einem Lichtfleck im Abstand $a$ von der Mitte und kennzeichnen Sie das rechtwinklige Dreieck mit dem Winkel $\\alpha$.",
+       "e": [
+        "Ecken: Spalt (Winkel $\\alpha$), Mitte des Schirms (rechter Winkel), Lichtfleck",
+        "Ankathete $e$ (Spalt bis Schirmmitte), Gegenkathete $a$ (auf dem Schirm), Hypotenuse ist der Lichtweg $\\sqrt{e^2+a^2}$",
+        "damit $\\tan\\alpha=\\frac{a}{e}$ und $\\sin\\alpha=\\frac{a}{\\sqrt{e^2+a^2}}$"
+       ]
+      },
+      {
+       "id": "g5-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Bei $e=2{,}00\\,\\mathrm m$ liegt ein Lichtfleck $0{,}50\\,\\mathrm m$ neben der Mitte. Bestimmen Sie, um wie viel der Lichtweg zum Fleck länger ist als $e$.",
+       "e": [
+        "Pythagoras: $s=\\sqrt{(2{,}00\\,\\mathrm m)^2+(0{,}50\\,\\mathrm m)^2}\\approx2{,}062\\,\\mathrm m$",
+        "der Weg ist nur etwa $6{,}2\\,\\mathrm{cm}$ länger als $e$, also gut $3\\,\\%$",
+        "bei kleinen Abständen $a$ sind Lichtweg und Schirmabstand fast gleich lang"
+       ]
+      },
+      {
+       "id": "g5-g-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Licht wird um $\\alpha=20^\\circ$ gegen die Mittelachse abgelenkt; der Schirm steht $e=1{,}50\\,\\mathrm m$ entfernt. Bestimmen Sie den Abstand des Lichtflecks von der Mitte.",
+       "e": [
+        "$a=e\\cdot\\tan\\alpha=1{,}50\\,\\mathrm m\\cdot\\tan(20^\\circ)\\approx0{,}546\\,\\mathrm m$",
+        "also rund $55\\,\\mathrm{cm}$ neben der Mitte",
+        "Kontrolle: $\\tan(20^\\circ)\\approx0{,}36$, $a$ ist gut ein Drittel von $e$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-g-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Für Winkel unter $10^\\circ$ sind $\\sin\\alpha$ und $\\tan\\alpha$ praktisch gleich.“",
+       "e": [
+        "bei $10^\\circ$: $\\sin\\alpha\\approx0{,}1736$, $\\tan\\alpha\\approx0{,}1763$, Unterschied etwa $1{,}5\\,\\%$",
+        "bei $5^\\circ$ nur noch etwa $0{,}4\\,\\%$; der Unterschied wächst ungefähr mit dem Quadrat des Winkels",
+        "„praktisch gleich“ hängt von der Messgenauigkeit ab: Ist $a$ nur auf einige Prozent genau, ist die Näherung bis $10^\\circ$ unbedenklich"
+       ]
+      },
+      {
+       "id": "g5-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler berechnet den Winkel zu einem Lichtfleck mit $a=0{,}60\\,\\mathrm m$ bei $e=1{,}50\\,\\mathrm m$ über $\\sin\\alpha=\\frac{a}{e}$ und erhält $23{,}6^\\circ$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $e$ ist die Ankathete, nicht die Hypotenuse",
+        "richtig: $\\tan\\alpha=\\frac{0{,}60}{1{,}50}=0{,}40$, also $\\alpha\\approx21{,}8^\\circ$",
+        "bei kleinen Winkeln fällt der Fehler kaum auf, bei großen wird er deutlich"
+       ],
+       "fv": "„Im Aufbau ist immer der Schirmabstand die Hypotenuse.“"
+      },
+      {
+       "id": "g5-g-2-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Am Doppelspalt treten zwei rechtwinklige Dreiecke auf: das kleine mit Hypotenuse $d$ und Gegenkathete $\\Delta s$ und das große mit den Katheten $e$ und $a$. Begründen Sie, dass beide denselben Winkel $\\alpha$ enthalten.",
+       "e": [
+        "im großen Dreieck ist $\\alpha$ der Winkel zwischen Lichtweg und Mittelachse",
+        "im kleinen Dreieck liegt der Winkel bei $S_1$ zwischen der Spaltebene und dem Lot auf den Lichtweg",
+        "die Schenkel der beiden Winkel stehen paarweise senkrecht aufeinander (Spaltebene senkrecht zur Mittelachse, Lot senkrecht zum Lichtweg), also sind die Winkel gleich",
+        "deshalb gilt $\\sin\\alpha=\\frac{\\Delta s}{d}$ und zugleich $\\tan\\alpha=\\frac{a}{e}$"
+       ]
+      },
+      {
+       "id": "g5-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Rechnung liefert für einen Winkel $\\sin\\alpha=1{,}2$. Deuten Sie das Ergebnis.",
+       "e": [
+        "es gibt keinen solchen Winkel: Der Sinus ist Gegenkathete durch Hypotenuse, und die Hypotenuse ist die längste Seite, also $\\sin\\alpha\\le1$",
+        "entweder ist die Rechnung falsch (z. B. Einheiten nicht umgerechnet)",
+        "oder die Rechnung ist richtig, und die gesuchte Richtung existiert nicht: Ein Maximum dieser Ordnung gibt es dann nicht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-g-3-1",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Eine Schülerin will den Gangunterschied am Doppelspalt ($d=0{,}25\\,\\mathrm{mm}$, $e=2{,}00\\,\\mathrm m$, $a=5{,}0\\,\\mathrm{mm}$) genau mit dem Satz des Pythagoras aus den beiden Wegen berechnen statt mit $\\Delta s=d\\cdot\\sin\\alpha$. Beurteilen Sie diesen Weg.",
+       "e": [
+        "grundsätzlich richtig: $s_1\\approx2{,}0000059\\,\\mathrm m$, $s_2\\approx2{,}0000066\\,\\mathrm m$, $\\Delta s\\approx6{,}25\\cdot10^{-7}\\,\\mathrm m=625\\,\\mathrm{nm}$",
+        "die Wege unterscheiden sich erst in der siebten Stelle; rundet man Zwischenergebnisse auf wenige Stellen, erhält man $\\Delta s=0$",
+        "$d\\cdot\\sin\\alpha$ liefert denselben Wert ohne diese Gefahr, weil der winzige Unterschied direkt berechnet wird",
+        "der Pythagoras-Weg ist eine gute Kontrolle, aber unpraktisch"
+       ]
+      },
+      {
+       "id": "g5-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Begründung: „Bei kleinen Winkeln ist $\\sin\\alpha\\approx\\tan\\alpha$, weil dann Ankathete und Hypotenuse fast gleich lang sind.“",
+       "e": [
+        "zutreffend: $\\sin\\alpha$ und $\\tan\\alpha$ haben dieselbe Gegenkathete, nur verschiedene Nenner",
+        "bei kleinem Winkel ist die Gegenkathete kurz, nach Pythagoras ist die Hypotenuse dann kaum länger als die Ankathete",
+        "Beispiel: $e=1\\,\\mathrm m$, $a=0{,}2\\,\\mathrm m$ ergibt eine Hypotenuse von $1{,}02\\,\\mathrm m$, nur $2\\,\\%$ länger",
+        "der relative Unterschied wächst mit dem Quadrat von $\\frac{a}{e}$, deshalb versagt die Näherung bei großen Winkeln schnell"
+       ]
+      },
+      {
+       "id": "g5-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Liegt ein Lichtfleck doppelt so weit von der Schirmmitte entfernt, ist auch sein Winkel doppelt so groß.“",
+       "e": [
+        "nur näherungsweise für kleine Winkel: Bei $e=1{,}00\\,\\mathrm m$ gehören zu $4\\,\\mathrm{cm}$ und $8\\,\\mathrm{cm}$ die Winkel $2{,}29^\\circ$ und $4{,}57^\\circ$",
+        "für große Abstände nicht: Zu $a=1{,}0\\,\\mathrm m$ und $2{,}0\\,\\mathrm m$ gehören $45^\\circ$ und $63{,}4^\\circ$",
+        "der Tangens ist nicht proportional zum Winkel, nur bei kleinen Winkeln fast",
+        "Folge: Gleiche Winkelabstände ergeben auf einem ebenen Schirm nach außen hin größere Abstände"
+       ]
+      },
+      {
+       "id": "g5-g-3-4",
+       "art": "Randfall",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ob der Taschenrechner auf DEG oder RAD steht, ist egal, wenn ich mit $\\tan^{-1}$ den Winkel bestimme und davon sofort den Sinus nehme.“",
+       "e": [
+        "zutreffend, solange beide Schritte im selben Modus laufen: $\\tan^{-1}$ liefert den Winkel in der eingestellten Einheit, $\\sin$ deutet ihn in derselben Einheit",
+        "Beispiel: $\\sin(\\tan^{-1}(0{,}0750))\\approx0{,}0748$ in beiden Modi",
+        "falsch wird es, wenn man den Winkel abliest und als Grad angibt, obwohl RAD eingestellt war, oder ihn in einem anderen Modus weiterverwendet",
+        "sicher ist es, den Rechner auf DEG zu stellen und Winkel in Grad anzugeben"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Zehnerpotenzen und Vorsätze",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g6-g-1-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Doppelspalt hat den Spaltabstand $d=0{,}25\\,\\mathrm{mm}$, das Laserlicht die Wellenlänge $633\\,\\mathrm{nm}$. Bestimmen Sie, wie viele Wellenlängen in den Spaltabstand passen.",
+       "e": [
+        "$d=2{,}5\\cdot10^{-4}\\,\\mathrm m$, $\\lambda=6{,}33\\cdot10^{-7}\\,\\mathrm m$",
+        "$\\frac{d}{\\lambda}=\\frac{2{,}5\\cdot10^{-4}}{6{,}33\\cdot10^{-7}}\\approx395$, also rund 400 Wellenlängen",
+        "der Spaltabstand ist viel größer als die Wellenlänge; deshalb liegen die Maxima unter kleinen Winkeln"
+       ]
+      },
+      {
+       "id": "g6-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Geben Sie die Zehnerpotenzen zu den Vorsätzen n, µ, m, k, M und G an.",
+       "e": [
+        "n (Nano) $10^{-9}$, µ (Mikro) $10^{-6}$, m (Milli) $10^{-3}$",
+        "k (Kilo) $10^{3}$, M (Mega) $10^{6}$, G (Giga) $10^{9}$",
+        "benachbarte Vorsätze unterscheiden sich jeweils um den Faktor $1000$",
+        "Groß- und Kleinschreibung beachten: m (Milli) und M (Mega) liegen um $10^{9}$ auseinander"
+       ]
+      },
+      {
+       "id": "g6-g-1-3",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Ordnen Sie der Größe nach und geben Sie jeweils die Zehnerpotenz in Meter an: Durchmesser eines Atoms, Wellenlänge von grünem Licht, Dicke eines Haares, Wellenlänge eines Langwellensenders.",
+       "e": [
+        "Atom: etwa $10^{-10}\\,\\mathrm m$",
+        "grünes Licht: etwa $5\\cdot10^{-7}\\,\\mathrm m=500\\,\\mathrm{nm}$",
+        "Haar: etwa $5\\cdot10^{-5}$ bis $10^{-4}\\,\\mathrm m$",
+        "Langwellensender: etwa $10^{3}\\,\\mathrm m$, also einige Kilometer",
+        "zwischen Atom und Langwelle liegen rund 13 Zehnerpotenzen"
+       ]
+      },
+      {
+       "id": "g6-g-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man $\\frac{3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}{600\\,\\mathrm{nm}}$ ohne Taschenrechner berechnet.",
+       "e": [
+        "$600\\,\\mathrm{nm}=6\\cdot10^{-7}\\,\\mathrm m$ schreiben",
+        "Zahlen und Zehnerpotenzen getrennt teilen: $\\frac{3}{6}=0{,}5$ und $\\frac{10^{8}}{10^{-7}}=10^{8-(-7)}=10^{15}$",
+        "Ergebnis $0{,}5\\cdot10^{15}\\,\\mathrm{Hz}=5\\cdot10^{14}\\,\\mathrm{Hz}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler gibt für $\\lambda=532\\,\\mathrm{nm}$ in den Taschenrechner „532 × 10E-9“ ein. Nehmen Sie Stellung.",
+       "e": [
+        "„10E-9“ bedeutet $10\\cdot10^{-9}=10^{-8}$, nicht $10^{-9}$",
+        "der Rechner rechnet also mit $5{,}32\\cdot10^{-6}\\,\\mathrm m$, das Ergebnis ist um den Faktor 10 falsch",
+        "richtig: nur „532E-9“ eingeben, ohne zusätzliche 10 vor dem E"
+       ],
+       "fv": "„Die E-Taste heißt ‚mal zehn hoch‘, also tippe ich die 10 noch einmal ein.“"
+      },
+      {
+       "id": "g6-g-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Für $\\lambda=\\frac{a\\cdot d}{e}$ mit $a=5{,}76\\,\\mathrm{mm}$, $d=0{,}25\\,\\mathrm{mm}$ und $e=2{,}40\\,\\mathrm m$ rechnet eine Schülerin zuerst alles in Meter um, ein Schüler setzt die Werte mit ihren Einheiten ein. Vergleichen Sie die beiden Wege.",
+       "e": [
+        "beide führen zu $\\lambda=6{,}0\\cdot10^{-7}\\,\\mathrm m=600\\,\\mathrm{nm}$",
+        "alles in Meter: $\\frac{5{,}76\\cdot10^{-3}\\cdot0{,}25\\cdot10^{-3}}{2{,}40}\\,\\mathrm m$, die Einheit ergibt sich von selbst",
+        "mit Einheiten: $\\frac{1{,}44\\,\\mathrm{mm^2}}{2{,}40\\,\\mathrm m}=0{,}60\\,\\mathrm{mm^2/m}$; erst mit $1\\,\\mathrm{mm^2}=10^{-6}\\,\\mathrm{m^2}$ wird daraus $0{,}60\\cdot10^{-6}\\,\\mathrm m$",
+        "Fehlerquelle beim zweiten Weg: die gemischten Einheiten nicht umrechnen und $0{,}60$ als Ergebnis angeben"
+       ]
+      },
+      {
+       "id": "g6-g-2-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "In einem Heft steht für einen UKW-Sender $f=100\\,\\mathrm{mHz}$. Deuten Sie die Angabe.",
+       "e": [
+        "mHz heißt Millihertz, also $0{,}1\\,\\mathrm{Hz}$: Das würde eine Wellenlänge von $3\\cdot10^{9}\\,\\mathrm m$ ergeben, etwa achtmal die Entfernung Erde–Mond",
+        "gemeint ist $100\\,\\mathrm{MHz}=10^{8}\\,\\mathrm{Hz}$ mit $\\lambda=3\\,\\mathrm m$",
+        "die Verwechslung von m und M macht einen Faktor $10^{9}$ aus"
+       ]
+      },
+      {
+       "id": "g6-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Der Bereich des sichtbaren Lichts ist im elektromagnetischen Spektrum riesig, er reicht immerhin über $300\\,\\mathrm{nm}$, von $400\\,\\mathrm{nm}$ bis $700\\,\\mathrm{nm}$.“",
+       "e": [
+        "falsch: $300\\,\\mathrm{nm}$ sind winzig gegenüber Wellenlängen von Funkwellen im Meter- und Kilometerbereich",
+        "sinnvoller ist der Vergleich über Faktoren: Das sichtbare Licht umfasst nur den Faktor $\\frac{700}{400}=1{,}75$",
+        "das ganze Spektrum reicht von Kilometern bis unter $10^{-12}\\,\\mathrm m$, also über mehr als 15 Zehnerpotenzen",
+        "das sichtbare Licht ist ein sehr schmaler Ausschnitt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Auf die Zehnerpotenz kommt es beim Ergebnis nicht so an, Hauptsache, die Ziffern stimmen.“",
+       "e": [
+        "falsch: Die Zehnerpotenz entscheidet, um welche Strahlung es sich handelt",
+        "Beispiel: $5\\cdot10^{-7}\\,\\mathrm m$ ist grünes Licht, $5\\cdot10^{-4}\\,\\mathrm m$ wäre Strahlung im fernen Infrarot",
+        "die Ziffern geben die Genauigkeit an, die Zehnerpotenz die Größenordnung; ein Fehler dort ist der schwerere",
+        "deshalb zuerst die Größenordnung auf Plausibilität prüfen"
+       ]
+      },
+      {
+       "id": "g6-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Regel: „Beim Umrechnen von Nanometer in Meter schiebt man das Komma um neun Stellen nach links.“",
+       "e": [
+        "für Längen richtig: $633\\,\\mathrm{nm}=0{,}000\\,000\\,633\\,\\mathrm m$",
+        "für Flächen nicht: $1\\,\\mathrm{nm^2}=10^{-18}\\,\\mathrm{m^2}$, also 18 Stellen",
+        "für Kehrwerte umgekehrt: $500$ Linien pro Millimeter sind $5\\cdot10^{5}$ Linien pro Meter, die Zahl wird größer",
+        "sicherer ist, den Vorsatz durch seine Zehnerpotenz zu ersetzen und mitzurechnen"
+       ]
+      },
+      {
+       "id": "g6-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründen Sie, warum bei elektromagnetischen Wellen die Hochzahlen von $\\lambda$ in Meter und $f$ in Hertz zusammen immer 7 oder 8 ergeben.",
+       "e": [
+        "$\\lambda\\cdot f=c=3\\cdot10^{8}\\,\\mathrm{m/s}$, gilt für alle elektromagnetischen Wellen im Vakuum",
+        "beide Vorfaktoren liegen zwischen 1 und 10, ihr Produkt also zwischen 1 und 100: Ist es 3, bleibt für die Hochzahlen 8, ist es 30, bleibt 7",
+        "Beispiele: $5\\cdot10^{-7}\\,\\mathrm m$ und $6\\cdot10^{14}\\,\\mathrm{Hz}$ (Summe 7, Vorfaktoren $30$); $2\\cdot10^{3}\\,\\mathrm m$ und $1{,}5\\cdot10^{5}\\,\\mathrm{Hz}$ (Summe 8, Vorfaktoren $3$)",
+        "nützlich als schnelle Probe für jedes Ergebnis mit $c=\\lambda\\cdot f$"
+       ]
+      },
+      {
+       "id": "g6-g-3-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe schreibt als Ergebnis „$\\lambda=600\\,\\mathrm{nm}=6\\cdot10^{-7}\\,\\mathrm m$“. Beurteilen Sie, ob beide Angaben gleichwertig sind.",
+       "e": [
+        "der Zahlenwert ist gleich, die angedeutete Genauigkeit nicht",
+        "$6\\cdot10^{-7}\\,\\mathrm m$ hat eine gültige Ziffer, also etwa $\\pm50\\,\\mathrm{nm}$",
+        "$600\\,\\mathrm{nm}$ lässt offen, ob die Nullen gemessen sind; gemeint ist meist $\\pm1\\,\\mathrm{nm}$ bis $\\pm10\\,\\mathrm{nm}$",
+        "eindeutig ist die Potenzschreibweise mit passender Ziffernzahl, z. B. $6{,}0\\cdot10^{-7}\\,\\mathrm m$ oder $6{,}00\\cdot10^{-7}\\,\\mathrm m$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Licht als elektromagnetische Welle",
+   "titel": "Entstehung elektromagnetischer Wellen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Bei der Induktion erzeugt ein sich änderndes Magnetfeld eine Spannung in einer Leiterschleife. Erläutern Sie, wie Maxwell diese Beobachtung verallgemeinert hat.",
+       "e": [
+        "ein sich änderndes Magnetfeld erzeugt ein elektrisches Feld – auch ohne Leiterschleife, im leeren Raum",
+        "die Leiterschleife macht dieses Feld nur sichtbar: Es treibt die Elektronen im Draht an",
+        "Maxwell ergänzte die Umkehrung: Ein sich änderndes elektrisches Feld erzeugt ein Magnetfeld",
+        "zusammen erzeugen sich die Felder gegenseitig – Grundlage der elektromagnetischen Welle"
+       ]
+      },
+      {
+       "id": "c1-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum ein geladener Kondensator mit konstantem elektrischem Feld zwischen den Platten keine elektromagnetische Welle abstrahlt.",
+       "e": [
+        "nur zeitlich veränderliche Felder erzeugen das jeweils andere Feld",
+        "ein konstantes elektrisches Feld erzeugt kein Magnetfeld; die Kette der gegenseitigen Erzeugung beginnt gar nicht",
+        "die Energie bleibt im Feld zwischen den Platten",
+        "für eine Welle müssen sich Ladungen bewegen und ihre Bewegung ändern, z. B. hin und her schwingen"
+       ]
+      },
+      {
+       "id": "c1-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man aus einem geschlossenen Schwingkreis einen Hertz’schen Dipol erhält.",
+       "e": [
+        "Kondensatorplatten auseinanderziehen und verkleinern, die Spule zu einem geraden Draht auseinanderbiegen; am Ende bleibt ein gerader Metallstab",
+        "Kapazität und Induktivität werden dabei viel kleiner, die Eigenfrequenz steigt stark",
+        "die Felder sind nicht mehr im Kondensator bzw. in der Spule eingeschlossen, sondern reichen weit in den Raum",
+        "dort lösen sie sich als Welle vom Dipol ab"
+       ]
+      },
+      {
+       "id": "c1-g-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie sich Ladung und Strom in einem schwingenden Hertz’schen Dipol verteilen.",
+       "e": [
+        "die Elektronen schwingen längs des Stabs hin und her",
+        "sind sie maximal zu einem Ende verschoben, sind die Enden entgegengesetzt geladen und der Strom ist null: Die Energie steckt im elektrischen Feld",
+        "eine Viertelperiode später fließt in der Stabmitte der größte Strom, die Enden sind ungeladen: Die Energie steckt im Magnetfeld um den Stab",
+        "wie im Schwingkreis pendelt die Energie zwischen elektrischem und magnetischem Feld; an den Stabenden ist der Strom immer null"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Eine elektromagnetische Welle entsteht, wenn sich Elektronen vom Sender lösen und durch den Raum fliegen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Elektronen schwingen nur im Dipol hin und her und bleiben im Metall",
+        "was sich ausbreitet, sind die sich gegenseitig erzeugenden elektrischen und magnetischen Felder",
+        "die Welle transportiert Energie, aber keine Ladung und keine Materie – wie bei mechanischen Wellen, bei denen die Oszillatoren am Ort bleiben"
+       ],
+       "fv": "Die Welle besteht aus fliegenden Ladungsträgern."
+      },
+      {
+       "id": "c1-g-2-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Bei Hertz’ Sender lud ein Funkeninduktor die beiden Dipolhälften auf, bis ein Funke übersprang. Erläutern Sie die Rolle des Funkens für die Abstrahlung.",
+       "e": [
+        "der Funke macht die Strecke zwischen den Dipolhälften schlagartig leitend",
+        "die getrennten Ladungen gleichen sich aus und schwingen dabei sehr schnell im Dipol hin und her",
+        "erst diese schnelle Änderung von Ladung und Strom erzeugt sich ändernde Felder, die sich als Welle ablösen",
+        "die Schwingung ist gedämpft und klingt nach jedem Funken ab: Es entstehen einzelne Wellenzüge"
+       ]
+      },
+      {
+       "id": "c1-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Schwingkreis aus Kondensator und Spule ist schon ein Sender für elektromagnetische Wellen.“",
+       "e": [
+        "nur sehr eingeschränkt: Er strahlt kaum ab",
+        "die Felder sind weitgehend zwischen den Platten und in der Spule eingeschlossen",
+        "die Frequenz ist klein, die Wellenlänge riesig (bei $1\\,\\mathrm{kHz}$ etwa $300\\,\\mathrm{km}$) im Vergleich zur Größe des Schwingkreises",
+        "wirksam abgestrahlt wird erst, wenn der Kreis zum offenen Dipol aufgebogen wird und seine Abmessungen mit der Wellenlänge vergleichbar sind"
+       ]
+      },
+      {
+       "id": "c1-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "In einem Sendedipol schwingen die Elektronen mit der Frequenz $f$. Sagen Sie begründet voraus, mit welcher Frequenz das elektrische Feld an einem weit entfernten Empfänger schwingt.",
+       "e": [
+        "ebenfalls mit der Frequenz $f$",
+        "die Felder erzeugen sich im Takt der Änderung am Sender gegenseitig neu; die Frequenz wird vom Sender festgelegt",
+        "unterwegs ändern sich nur die Amplitude (sie nimmt mit der Entfernung ab) und der Zeitpunkt: Die Schwingung kommt um $t=\\frac{s}{c}$ verzögert an"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Die Entstehung der Welle wird oft als Kette beschrieben: Ein sich änderndes elektrisches Feld erzeugt ein Magnetfeld, dieses wieder ein elektrisches Feld usw. Beurteilen Sie dieses Bild.",
+       "e": [
+        "hilfreich: Es zeigt die gegenseitige Erzeugung, das Ablösen vom Sender und warum kein Medium nötig ist",
+        "irreführend: Es legt eine zeitliche Abfolge nahe (erst E, dann B); in der laufenden Welle bestehen beide Felder gemeinsam und schwingen im Gleichtakt",
+        "die Felder bedingen sich gegenseitig zur selben Zeit, nicht nacheinander wie Glieder einer Kette",
+        "die Ausbreitungsgeschwindigkeit folgt nicht aus dem Bild, sondern erst aus Maxwells Rechnung"
+       ]
+      },
+      {
+       "id": "c1-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Jede bewegte Ladung strahlt elektromagnetische Wellen ab.“",
+       "e": [
+        "in dieser Allgemeinheit falsch",
+        "Ladungen, die gleichförmig fließen (Gleichstrom), erzeugen ein konstantes Magnetfeld – es ändert sich nichts, keine Welle",
+        "abgestrahlt wird nur, wenn sich die Bewegung der Ladungen ändert, z. B. beim Hin- und Herschwingen im Dipol oder beim schnellen Ausgleich im Funken",
+        "denn nur dann ändern sich die Felder und erzeugen sich gegenseitig neu"
+       ]
+      },
+      {
+       "id": "c1-g-3-3",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Maxwell berechnete 1864 für seine vorhergesagten Wellen eine Geschwindigkeit nahe der gemessenen Lichtgeschwindigkeit und folgerte, Licht sei eine elektromagnetische Welle. Beurteilen Sie, wie tragfähig dieser Schluss damals war.",
+       "e": [
+        "starkes Indiz: Eine zufällige Übereinstimmung mit dem gemessenen Wert ist unwahrscheinlich",
+        "aber kein Beweis: Die Wellen selbst waren noch gar nicht nachgewiesen, verglichen wurde nur eine einzige Größe",
+        "Bestätigung erst durch Hertz (1886/87): Er erzeugte die Wellen, maß ihre Geschwindigkeit und zeigte, dass sie sich wie Licht verhalten",
+        "Theorie liefert eine Hypothese, das Experiment entscheidet"
+       ]
+      },
+      {
+       "id": "c1-g-3-4",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Beurteilen Sie die Analogie zwischen einer Seilwelle aus gekoppelten Oszillatoren und einer elektromagnetischen Welle.",
+       "e": [
+        "gemeinsam: Eine Störung breitet sich aus, Energie wird ohne Materie transportiert, beide sind Transversalwellen, $c=\\lambda\\cdot f$ gilt",
+        "Unterschied Träger: Die Seilwelle braucht das Seil für die Kopplung; bei der elektromagnetischen Welle koppeln sich die Felder selbst, auch im Vakuum",
+        "Unterschied: Beim Seil schwingt die Auslenkung von Seilstücken, bei der elektromagnetischen Welle schwingen Feldstärken",
+        "die Geschwindigkeit hängt beim Seil von Spannkraft und Seil ab; im Vakuum ist sie für alle elektromagnetischen Wellen gleich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Licht als elektromagnetische Welle",
+   "titel": "Eigenschaften elektromagnetischer Wellen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was bei einer elektromagnetischen Welle schwingt und in welche Richtungen.",
+       "e": [
+        "es schwingen die elektrische Feldstärke $\\vec{E}$ und die magnetische Flussdichte $\\vec{B}$, keine Teilchen",
+        "$\\vec{E}$ und $\\vec{B}$ stehen senkrecht aufeinander und beide senkrecht zur Ausbreitungsrichtung: Transversalwelle",
+        "in der laufenden Welle schwingen beide im Gleichtakt; ihre Maxima liegen am selben Ort"
+       ]
+      },
+      {
+       "id": "c2-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Mobilfunknetz sendet mit $800\\,\\mathrm{MHz}$. Bestimmen Sie die Wellenlänge.",
+       "e": [
+        "$\\lambda=\\frac{c}{f}=\\frac{3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}{800\\cdot10^{6}\\,\\mathrm{Hz}}=0{,}375\\,\\mathrm{m}=37{,}5\\,\\mathrm{cm}$",
+        "Dezimeterwellen, zwischen UKW-Radio und Mikrowellen",
+        "die Gleichung $c=\\lambda\\cdot f$ gilt mit der Lichtgeschwindigkeit, weil sich die Welle in Luft praktisch wie im Vakuum ausbreitet"
+       ]
+      },
+      {
+       "id": "c2-g-1-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Licht fällt durch zwei Polarisationsfilter. Dreht man den zweiten Filter um $90^\\circ$, wird es dahinter dunkel. Begründen Sie, warum dieser Versuch zeigt, dass Licht eine Transversalwelle ist.",
+       "e": [
+        "der erste Filter lässt nur Licht mit einer bestimmten Schwingungsrichtung quer zur Ausbreitung durch: Das Licht ist danach polarisiert",
+        "steht der zweite Filter quer dazu, lässt er diese Schwingungsrichtung nicht durch",
+        "das setzt eine Schwingung quer zur Ausbreitungsrichtung voraus",
+        "bei einer Längswelle gäbe es keine Querrichtung; das Drehen des Filters hätte keine Wirkung"
+       ]
+      },
+      {
+       "id": "c2-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Die Sonne ist $1{,}5\\cdot10^{11}\\,\\mathrm{m}$ von der Erde entfernt. Bestimmen Sie, wie lange das Sonnenlicht bis zur Erde braucht.",
+       "e": [
+        "$t=\\frac{s}{c}=\\frac{1{,}5\\cdot10^{11}\\,\\mathrm{m}}{3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}=500\\,\\mathrm{s}\\approx8{,}3\\,\\mathrm{min}$",
+        "wir sehen die Sonne so, wie sie vor gut 8 Minuten war",
+        "das Licht legt den Weg durch das Vakuum zurück; ein Medium ist nicht nötig"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-g-2-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Bei einer elektromagnetischen Welle ist das Magnetfeld dort null, wo das elektrische Feld am größten ist – wie Lage- und Bewegungsenergie beim Pendel.“",
+       "e": [
+        "für die laufende Welle falsch: $\\vec{E}$ und $\\vec{B}$ schwingen im Gleichtakt, ihre Maxima und Nullstellen liegen am selben Ort",
+        "die Verschiebung um eine Viertelperiode gibt es im Schwingkreis und am Dipol selbst, wo die Energie zwischen den Feldern hin- und herpendelt",
+        "die laufende Welle pendelt die Energie nicht hin und her, sondern transportiert sie weg vom Sender"
+       ],
+       "fv": "Das Bild vom Schwingkreis wird auf die laufende Welle übertragen."
+      },
+      {
+       "id": "c2-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Das Licht einer Glühlampe ist unpolarisiert, also ist es keine Transversalwelle.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Unpolarisiert heißt nur, dass die Schwingungsrichtung quer zur Ausbreitung schnell und regellos wechselt",
+        "viele Atome im Glühdraht senden unabhängig voneinander; jede Teilwelle schwingt quer zur Ausbreitung",
+        "ein Polarisationsfilter wählt eine Richtung aus; danach zeigt ein zweiter Filter die Transversalität",
+        "eine Längswelle ließe sich gar nicht polarisieren"
+       ]
+      },
+      {
+       "id": "c2-g-2-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Mit einer polarisierenden Sonnenbrille blicken Sie auf das Display eines Smartphones und drehen das Gerät. In einer Stellung wird das Display fast schwarz. Deuten Sie die Beobachtung.",
+       "e": [
+        "viele Displays senden linear polarisiertes Licht aus (ein Polarisationsfilter ist Teil des Displays)",
+        "die Brille lässt nur eine Schwingungsrichtung durch",
+        "steht die Schwingungsrichtung des Displaylichts senkrecht zur Durchlassrichtung der Brille, kommt kaum Licht durch",
+        "die Beobachtung zeigt, dass Licht eine Transversalwelle ist"
+       ]
+      },
+      {
+       "id": "c2-g-2-4",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Ein Laserpuls wird zu einem Reflektor auf dem Mond geschickt und kommt nach $2{,}56\\,\\mathrm{s}$ zurück. Bestimmen Sie die Entfernung zum Mond.",
+       "e": [
+        "$s=\\frac{c\\cdot t}{2}=\\frac{3{,}00\\cdot10^{8}\\,\\mathrm{m/s}\\cdot2{,}56\\,\\mathrm{s}}{2}\\approx3{,}84\\cdot10^{8}\\,\\mathrm{m}=384\\,000\\,\\mathrm{km}$",
+        "die Zeit gilt für Hin- und Rückweg, deshalb durch 2 teilen",
+        "Modellannahme: Ausbreitung mit $c$ auf dem ganzen Weg; die Verzögerung in der Atmosphäre ist vernachlässigbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-g-3-1",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein GPS-Empfänger bestimmt seine Entfernung zu Satelliten aus der Laufzeit der Signale. Beurteilen Sie, wie genau die Uhren gehen müssen, damit die Entfernung auf etwa $3\\,\\mathrm{m}$ stimmt.",
+       "e": [
+        "auf etwa $10\\,\\mathrm{ns}$ genau: $t=\\frac{3\\,\\mathrm{m}}{3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}=1\\cdot10^{-8}\\,\\mathrm{s}$",
+        "schon ein Uhrenfehler von $1\\,\\mu\\mathrm{s}$ ergäbe $300\\,\\mathrm{m}$ Fehler",
+        "deshalb tragen die Satelliten Atomuhren",
+        "zusätzliche Fehlerquelle: In der Atmosphäre ist das Signal etwas langsamer als im Vakuum"
+       ]
+      },
+      {
+       "id": "c2-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Eine elektromagnetische Welle wird meist als zwei senkrecht zueinander stehende Sinuskurven entlang einer Linie gezeichnet. Beurteilen Sie, was diese Darstellung zeigt und was nicht.",
+       "e": [
+        "sie zeigt: $\\vec{E}\\perp\\vec{B}\\perp$ Ausbreitungsrichtung, Gleichtakt der Felder, Wellenlänge und Amplituden in einer Momentaufnahme",
+        "die Kurven sind Feldpfeile an Punkten der Achse; nichts bewegt sich räumlich seitlich hin und her",
+        "sie zeigt nicht, dass die Welle den Raum ausfüllt und nicht nur auf einer Linie läuft",
+        "auch die Abnahme der Amplitude mit der Entfernung vom Sender ist nicht dargestellt"
+       ],
+       "fv": "Die Sinuskurve wird als Bahn gedeutet, auf der sich etwas bewegt."
+      },
+      {
+       "id": "c2-g-3-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Hertz zeigte, dass seine Wellen reflektiert, gebrochen und von Linsen gebündelt werden. Beurteilen Sie, ob diese Befunde sie von Schallwellen unterscheiden.",
+       "e": [
+        "nein: Reflexion, Brechung und Bündelung zeigt auch Schall; sie belegen nur, dass es Wellen sind",
+        "unterscheidend ist die Polarisierbarkeit: Hertz’ Wellen sind transversal, Schall in Luft longitudinal",
+        "außerdem die Geschwindigkeit nahe $3\\cdot10^{8}\\,\\mathrm{m/s}$ statt etwa $340\\,\\mathrm{m/s}$ und die Ausbreitung ohne Medium",
+        "erst diese Eigenschaften verbinden Hertz’ Wellen mit dem Licht"
+       ]
+      },
+      {
+       "id": "c2-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründen Sie, warum man eine elektromagnetische Welle im Vakuum mit einer einzigen Angabe – Frequenz oder Wellenlänge – eindeutig kennzeichnen kann, eine Schallwelle aber nicht.",
+       "e": [
+        "im Vakuum ist $c$ für alle elektromagnetischen Wellen gleich; mit $c=\\lambda\\cdot f$ legt eine Größe die andere fest",
+        "bei Schall hängt die Ausbreitungsgeschwindigkeit vom Medium und von der Temperatur ab; zur Wellenlänge gehört je nach Medium eine andere Frequenz",
+        "auch elektromagnetische Wellen sind in Materie (Glas, Wasser) langsamer; die Wellenlänge ändert sich dort, die Frequenz nicht",
+        "deshalb gibt man bei Licht meist die Vakuumwellenlänge an"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Doppelspalt und Gitter",
+   "titel": "Interferenz am Doppelspalt",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c3-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was man unter kohärentem Licht versteht.",
+       "e": [
+        "Wellen gleicher Wellenlänge (Frequenz) mit einer festen, zeitlich gleichbleibenden Phasenbeziehung",
+        "nur dann liegen Maxima und Minima an festen Orten und das Interferenzmuster ist zu sehen",
+        "Laserlicht ist kohärent; das Licht zweier Glühlampen nicht, weil ihre Atome unabhängig und regellos senden"
+       ]
+      },
+      {
+       "id": "c3-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie den Aufbau eines Doppelspaltversuchs, wenn statt eines Lasers eine Glühlampe als Lichtquelle dient.",
+       "e": [
+        "Reihenfolge: Glühlampe – Farbfilter – Einzelspalt – Doppelspalt – Schirm in einigen Metern Abstand",
+        "der Farbfilter beschränkt das Licht auf einen schmalen Wellenlängenbereich",
+        "der Einzelspalt dient als schmale gemeinsame Quelle, von der beide Spalte gleichphasig beleuchtet werden",
+        "Raum abdunkeln, denn das Muster ist viel lichtschwächer als beim Laser"
+       ]
+      },
+      {
+       "id": "c3-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum in der Mitte des Schirms, genau hinter dem Steg zwischen den beiden Spalten, ein helles Maximum liegt.",
+       "e": [
+        "jeder Spalt ist Ausgangspunkt einer Elementarwelle, die sich hinter dem Spalt in alle Richtungen ausbreitet (Huygens) – auch hinter den Steg",
+        "die Mitte ist von beiden Spalten gleich weit entfernt: Gangunterschied $\\Delta s=0$",
+        "die Wellen treffen gleichphasig ein und verstärken sich (Maximum 0. Ordnung)",
+        "nach dem Teilchenmodell müsste es genau dort dunkel sein"
+       ]
+      },
+      {
+       "id": "c3-g-1-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Erläutern Sie, warum Youngs Doppelspaltversuch (1801) als Argument gegen Newtons Teilchentheorie des Lichts galt.",
+       "e": [
+        "nach Newton fliegen Lichtteilchen geradlinig durch die Spalte: zwei helle Streifen, sonst dunkel",
+        "Young beobachtete viele helle und dunkle Streifen, auch hinter dem Steg",
+        "dunkle Stellen, an denen Licht aus beiden Spalten zusammentrifft, lassen sich nur mit Wellen erklären: Wellenberg trifft Wellental",
+        "das Ergebnis stützte die Wellentheorie (Huygens, Young)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Eine Gruppe beleuchtet einen Doppelspalt direkt mit einer großen Glühlampe mit Rotfilter, ohne Einzelspalt, und sieht kein Streifenmuster. Ein Gruppenmitglied meint, der Rotfilter sei zu schlecht. Nehmen Sie Stellung.",
+       "e": [
+        "wahrscheinlich liegt es am fehlenden Einzelspalt, nicht am Filter",
+        "die ausgedehnte Glühwendel besteht aus vielen unabhängig leuchtenden Stellen; jede beleuchtet die beiden Spalte mit einem anderen Gangunterschied",
+        "die Muster der einzelnen Stellen sind gegeneinander verschoben und verwischen zu gleichmäßiger Helligkeit",
+        "ein schmaler Einzelspalt vor dem Doppelspalt macht daraus eine schmale Quelle; dann reicht meist auch ein einfacher Filter"
+       ]
+      },
+      {
+       "id": "c3-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "In der Moby-Dick-Aufgabe liefen Wasserwellen durch zwei Lücken einer Inselgruppe. Übertragen Sie die Überlegungen auf den Doppelspaltversuch mit Licht.",
+       "e": [
+        "die beiden Lücken entsprechen den beiden Spalten, die Stelle des Boots einem Punkt auf dem Schirm",
+        "die ruhige Stelle (Auslöschung bei $\\Delta s=(k-\\frac{1}{2})\\cdot\\lambda$) entspricht einem dunklen Streifen, starke Wellen einem hellen Streifen",
+        "Unterschied: Die Wellenlänge von Licht liegt unter $1\\,\\mu\\mathrm{m}$ statt im Meterbereich; Spaltabstände müssen deshalb Bruchteile eines Millimeters sein",
+        "die Wellen selbst sieht man beim Licht nicht, nur das Muster auf dem Schirm"
+       ]
+      },
+      {
+       "id": "c3-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Für Interferenz von Licht braucht man einen Laser.“",
+       "e": [
+        "falsch: Young beobachtete Interferenz 1801 lange vor der Erfindung des Lasers (1960)",
+        "mit Lampe, Farbfilter und Einzelspalt erhält man Licht, das kohärent genug ist",
+        "der Laser macht es nur bequemer: eine Wellenlänge, kohärent über den ganzen Strahlquerschnitt, sehr hell"
+       ]
+      },
+      {
+       "id": "c3-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Einer der beiden Spalte wird schmaler gemacht, sodass durch ihn weniger Licht kommt als durch den anderen. Sagen Sie begründet voraus, wie sich das Interferenzmuster ändert.",
+       "e": [
+        "Maxima und Minima bleiben an derselben Stelle, denn der Gangunterschied hängt nur von Spaltabstand und Richtung ab",
+        "die Minima werden nicht mehr ganz dunkel: Die schwächere Welle kann die stärkere nicht vollständig auslöschen",
+        "der Kontrast zwischen hellen und dunklen Streifen nimmt ab"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Das Interferenzmuster entsteht erst auf dem Schirm.“",
+       "e": [
+        "falsch: Die Wellen beider Spalte überlagern sich überall im Raum hinter dem Doppelspalt",
+        "in den Richtungen mit $\\Delta s=k\\cdot\\lambda$ läuft verstärktes Licht wie ein Fächer heller Bündel vom Doppelspalt weg; in Nebel oder Rauch wird dieser Fächer sichtbar",
+        "der Schirm fängt die Bündel nur auf",
+        "verschiebt man den Schirm, wird das Muster größer oder kleiner, die Winkel bleiben gleich"
+       ]
+      },
+      {
+       "id": "c3-g-3-2",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Ein Anhänger der Teilchentheorie meint, die Streifen hinter dem Doppelspalt entstünden, weil Lichtteilchen an den Spalträndern abgelenkt werden. Beurteilen Sie diesen Erklärungsversuch.",
+       "e": [
+        "die Ablenkung an den Rändern könnte erklären, dass Licht auch seitlich ankommt",
+        "sie erklärt aber nicht die dunklen Streifen: Dort ist es mit einem offenen Spalt hell und wird dunkel, wenn man den zweiten Spalt öffnet",
+        "Teilchen aus zwei Spalten können sich nur addieren; dass mehr Licht weniger Helligkeit ergibt, verlangt Wellen mit Wellenberg und Wellental",
+        "der Erklärungsversuch scheitert also gerade am entscheidenden Merkmal des Musters"
+       ]
+      },
+      {
+       "id": "c3-g-3-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Mit einer weißen LED, einem Grünfilter und einem Einzelspalt ist das Streifenmuster in der Mitte deutlich, wird aber nach außen schnell verwaschen. Mit einem grünen Laser bleibt es über viele Ordnungen scharf. Deuten Sie den Unterschied.",
+       "e": [
+        "der Filter lässt einen ganzen Wellenlängenbereich durch, z. B. von $500\\,\\mathrm{nm}$ bis $560\\,\\mathrm{nm}$",
+        "jede Wellenlänge erzeugt ein Muster mit etwas anderem Streifenabstand; in der Mitte ($\\Delta s=0$) fallen alle Maxima zusammen",
+        "nach außen verschieben sich die Maxima der verschiedenen Wellenlängen immer weiter gegeneinander; schon nach wenigen Ordnungen fallen Maxima der einen auf Minima der anderen",
+        "der Laser hat praktisch nur eine Wellenlänge: Alle Maxima bleiben deckungsgleich und scharf"
+       ]
+      },
+      {
+       "id": "c3-g-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Hinter dem Doppelspalt wird genau in der Mitte eine dünne, undurchsichtige Trennwand bis zum Schirm aufgestellt, sodass das Licht jedes Spalts nur in seine Hälfte gelangt. Beurteilen Sie, was auf dem Schirm zu sehen ist.",
+       "e": [
+        "die Streifen verschwinden: Die Wellen der beiden Spalte können sich nicht mehr überlagern",
+        "auf jeder Hälfte erscheint nur das Licht eines Spalts, ein breiter heller Bereich ohne Interferenzstreifen",
+        "das zeigt: Das Streifenmuster entsteht erst durch die Überlagerung der Wellen aus beiden Spalten, nicht an einem Spalt allein"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c3-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie mit Laser, Doppelspalt und Schirm entscheiden, ob sich Licht wie ein Strom von Teilchen oder wie eine Welle verhält.",
+       "e": [
+        "vorher beide Vorhersagen festhalten: Teilchen ergeben zwei helle Streifen hinter den Spalten, Wellen viele Streifen mit hellem Maximum in der Mitte",
+        "Laserstrahl senkrecht auf den Doppelspalt, Schirm einige Meter entfernt, Raum abdunkeln",
+        "Kontrolle: einen Spalt abdecken – verschwinden die Streifen, entstehen sie durch Überlagerung",
+        "nie in den Laserstrahl oder seine Reflexe blicken"
+       ]
+      },
+      {
+       "id": "c3-g-x-2",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Die Streifen auf dem Schirm liegen so dicht, dass man sie kaum unterscheiden kann. Beschreiben Sie, wie Sie das Muster besser sichtbar machen.",
+       "e": [
+        "Schirmabstand vergrößern: Die Streifenabstände wachsen proportional zum Abstand",
+        "einen Doppelspalt mit kleinerem Spaltabstand wählen",
+        "Raum abdunkeln, weißen, matten Schirm verwenden",
+        "ein Laser mit größerer Wellenlänge (rot statt grün) liefert etwas weitere Abstände"
+       ]
+      },
+      {
+       "id": "c3-g-x-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Beim Versuch mit der Glühlampe ist das Muster nur schwach zu erkennen. Beurteilen Sie, was Sie am Aufbau ändern können.",
+       "e": [
+        "ein schmalerer Einzelspalt macht das Muster deutlicher, aber dunkler",
+        "ein schmalbandiger Filter macht die Streifen schärfer, lässt aber weniger Licht durch",
+        "es gilt also, Deutlichkeit und Helligkeit abzuwägen",
+        "hilfreich: hellere Lampe, Raum ganz abdunkeln, Schirm näher oder das Muster direkt mit einer Lupe oder einer Kamera betrachten"
+       ]
+      },
+      {
+       "id": "c3-g-x-4",
+       "art": "Begründen",
+       "k": "B",
+       "f": "Begründen Sie die Sicherheitsregeln beim Arbeiten mit dem Laser im Doppelspaltversuch.",
+       "e": [
+        "nie in den Strahl blicken: Die Augenlinse bündelt das parallele Licht auf einen winzigen Fleck der Netzhaut und kann sie schädigen",
+        "auch Reflexe an Uhren, Schmuck, Spiegeln oder glänzenden Flächen vermeiden – sie sind ähnlich gefährlich",
+        "Strahl unterhalb der Augenhöhe führen und am Schirm enden lassen",
+        "Laser nur einschalten, wenn gemessen wird"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Doppelspalt und Gitter",
+   "titel": "Maxima und Minima am Doppelspalt berechnen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c4-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Bedeutung der Größen in der Gleichung $\\lambda=\\frac{a_k\\cdot d}{k\\cdot e}$.",
+       "e": [
+        "$a_k$: Abstand des Maximums $k$-ter Ordnung von der Mitte (Maximum 0. Ordnung) auf dem Schirm",
+        "$d$: Spaltabstand (von Spaltmitte zu Spaltmitte), $e$: Abstand Doppelspalt–Schirm, $k$: Ordnung des Maximums",
+        "die Gleichung nutzt die Kleinwinkelnäherung $\\sin\\alpha\\approx\\tan\\alpha=\\frac{a_k}{e}$ und gilt nur für kleine Winkel"
+       ]
+      },
+      {
+       "id": "c4-g-1-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ein grüner Laser ($532\\,\\mathrm{nm}$) beleuchtet einen Doppelspalt mit $d=0{,}20\\,\\mathrm{mm}$; der Schirm steht $3{,}00\\,\\mathrm{m}$ entfernt. Bestimmen Sie den Abstand benachbarter Maxima.",
+       "e": [
+        "$\\Delta a=\\frac{\\lambda\\cdot e}{d}=\\frac{532\\cdot10^{-9}\\,\\mathrm{m}\\cdot3{,}00\\,\\mathrm{m}}{0{,}20\\cdot10^{-3}\\,\\mathrm{m}}\\approx8{,}0\\,\\mathrm{mm}$",
+        "der Winkel zum Maximum 1. Ordnung ist nur etwa $0{,}15^\\circ$: Die Kleinwinkelnäherung ist sehr gut, die Maxima liegen in gleichen Abständen",
+        "mit dem Lineal gut messbar, weil der Schirmabstand im Vergleich zum Spaltabstand riesig ist"
+       ]
+      },
+      {
+       "id": "c4-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Geben Sie die Bedingung für die Lage der Minima am Doppelspalt mit dem Spaltabstand $d$ und dem Winkel $\\alpha_k$ an.",
+       "e": [
+        "$d\\cdot\\sin\\alpha_k=\\left(k-\\frac{1}{2}\\right)\\cdot\\lambda$ mit $k=1,2,3,\\dots$",
+        "der Gangunterschied $\\Delta s=d\\cdot\\sin\\alpha_k$ ist dort ein ungerades Vielfaches von $\\frac{\\lambda}{2}$: Wellenberg trifft Wellental",
+        "das erste Minimum ($k=1$) gehört zu $\\Delta s=\\frac{\\lambda}{2}$"
+       ]
+      },
+      {
+       "id": "c4-g-1-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Rotes Laserlicht ($650\\,\\mathrm{nm}$) erzeugt auf einem $2{,}50\\,\\mathrm{m}$ entfernten Schirm Maxima 1. Ordnung, die links und rechts zusammen $15{,}0\\,\\mathrm{mm}$ auseinanderliegen. Bestimmen Sie den Spaltabstand.",
+       "e": [
+        "$a_1=\\frac{15{,}0\\,\\mathrm{mm}}{2}=7{,}5\\,\\mathrm{mm}$",
+        "$d=\\frac{\\lambda\\cdot e}{a_1}=\\frac{650\\cdot10^{-9}\\,\\mathrm{m}\\cdot2{,}50\\,\\mathrm{m}}{7{,}5\\cdot10^{-3}\\,\\mathrm{m}}\\approx0{,}22\\,\\mathrm{mm}$",
+        "Kleinwinkelnäherung zulässig, weil $a_1$ viel kleiner als $e$ ist"
+       ],
+       "fv": "Die $15{,}0\\,\\mathrm{mm}$ werden direkt als $a_1$ eingesetzt."
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler bestimmt die Lage des 2. Minimums am Doppelspalt mit $d\\cdot\\sin\\alpha=2\\cdot\\lambda$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $d\\cdot\\sin\\alpha=2\\cdot\\lambda$ ist die Bedingung für das Maximum 2. Ordnung",
+        "für ein Minimum muss der Gangunterschied ein ungerades Vielfaches von $\\frac{\\lambda}{2}$ sein: 2. Minimum bei $d\\cdot\\sin\\alpha=1{,}5\\cdot\\lambda$",
+        "es liegt zwischen den Maxima 1. und 2. Ordnung"
+       ]
+      },
+      {
+       "id": "c4-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Verdoppelt man den Abstand zwischen Doppelspalt und Schirm, verdoppeln sich die Abstände der Maxima von der Mitte – die Winkel bleiben gleich.“",
+       "e": [
+        "richtig, und zwar sogar ohne Kleinwinkelnäherung",
+        "die Winkel hängen nach $d\\cdot\\sin\\alpha_k=k\\cdot\\lambda$ nur von $\\lambda$ und $d$ ab, nicht vom Schirm",
+        "mit $a_k=e\\cdot\\tan\\alpha_k$ ist $a_k$ bei festem Winkel proportional zu $e$",
+        "ein großer Schirmabstand macht die Abstände größer und besser messbar, das Muster aber lichtschwächer"
+       ]
+      },
+      {
+       "id": "c4-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Bei einem Doppelspaltversuch wird der rote Laser ($650\\,\\mathrm{nm}$) gegen einen blauen ($450\\,\\mathrm{nm}$) getauscht. Sagen Sie begründet voraus, wie sich das Muster ändert.",
+       "e": [
+        "die Maxima rücken zusammen, ihre Abstände werden um etwa $30\\,\\%$ kleiner",
+        "bei kleinen Winkeln gilt $a_k\\approx\\frac{k\\cdot\\lambda\\cdot e}{d}$, also $a_k\\sim\\lambda$: Faktor $\\frac{450}{650}\\approx0{,}69$",
+        "anschaulich: Bei kürzerer Wellenlänge reicht schon ein kleinerer Winkel für den Gangunterschied $\\lambda$",
+        "das Maximum 0. Ordnung bleibt in der Mitte"
+       ]
+      },
+      {
+       "id": "c4-g-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Vergleichen Sie zwei Wege, aus gemessenem $a_k$ und $e$ die Wellenlänge ohne Kleinwinkelnäherung zu bestimmen.",
+       "e": [
+        "Weg 1: $\\tan\\alpha_k=\\frac{a_k}{e}$ liefert $\\alpha_k$, dann $\\lambda=\\frac{d\\cdot\\sin\\alpha_k}{k}$",
+        "Weg 2: direkt $\\sin\\alpha_k=\\frac{a_k}{\\sqrt{e^2+a_k^2}}$ (Pythagoras im Dreieck aus $e$, $a_k$ und dem Weg zum Schirm), dann wie oben",
+        "beide sind gleichwertig; Weg 2 spart den Umweg über den Winkel",
+        "die Kleinwinkelnäherung ersetzt dagegen $\\sin\\alpha_k$ durch $\\frac{a_k}{e}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Das Laserlicht fällt nicht senkrecht, sondern leicht schräg auf den Doppelspalt. Beurteilen Sie, wo dann das Maximum 0. Ordnung liegt.",
+       "e": [
+        "die beiden Spalte werden nicht mehr gleichphasig beleuchtet: Schon vor dem Spalt gibt es einen Gangunterschied",
+        "das Maximum 0. Ordnung liegt dort, wo der gesamte Gangunterschied null ist: in Verlängerung des einfallenden Strahls, nicht mehr genau hinter der Mitte des Doppelspalts",
+        "das Muster ist als Ganzes zur Seite verschoben; bei kleiner Schrägstellung bleiben die Streifenabstände fast gleich",
+        "wer die Maxima von der Mitte des Doppelspalts aus misst, macht einen systematischen Fehler"
+       ]
+      },
+      {
+       "id": "c4-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Am Doppelspalt kann man beliebig viele Maxima beobachten, man muss den Schirm nur groß genug machen.“",
+       "e": [
+        "falsch: Wegen $\\sin\\alpha_k=\\frac{k\\cdot\\lambda}{d}\\le1$ gibt es höchstens $k=\\frac{d}{\\lambda}$ Ordnungen",
+        "Beispiel: $d=0{,}20\\,\\mathrm{mm}$, $\\lambda=500\\,\\mathrm{nm}$ ergibt höchstens 400 Ordnungen auf jeder Seite",
+        "praktisch sieht man viel weniger: Nach außen wird das Muster immer lichtschwächer, und auf einem ebenen Schirm liegen Maxima unter großen Winkeln sehr weit außen ($a_k=e\\cdot\\tan\\alpha_k$)"
+       ]
+      },
+      {
+       "id": "c4-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Bei der Herleitung von $\\Delta s=d\\cdot\\sin\\alpha$ nimmt man an, dass die Wege von beiden Spalten zu einem Punkt auf dem Schirm parallel verlaufen. Beurteilen Sie diese Annahme.",
+       "e": [
+        "streng genommen falsch: Die Wege treffen sich ja in einem Punkt auf dem Schirm",
+        "der Fehler ist winzig, weil der Schirmabstand (Meter) etwa $10^{4}$-mal so groß ist wie der Spaltabstand (Zehntelmillimeter)",
+        "die Annahme versagt erst, wenn der Schirm sehr nah am Doppelspalt steht, also $e$ nicht mehr viel größer als $d$ ist"
+       ]
+      },
+      {
+       "id": "c4-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Rechnet man mit der Kleinwinkelnäherung, erhält man auf einem ebenen Schirm immer eine zu große Wellenlänge.“",
+       "e": [
+        "richtig: Die Näherung setzt $\\tan\\alpha=\\frac{a_k}{e}$ statt $\\sin\\alpha$ ein, und für $0^\\circ<\\alpha<90^\\circ$ ist $\\tan\\alpha>\\sin\\alpha$",
+        "der Fehler ist systematisch, er hat immer dieselbe Richtung und mittelt sich nicht heraus",
+        "er wächst mit dem Winkel: bei $\\frac{a_k}{e}=0{,}1$ etwa $0{,}5\\,\\%$, bei $\\frac{a_k}{e}=0{,}3$ schon etwa $4\\,\\%$",
+        "beim Doppelspalt mit Winkeln unter $1^\\circ$ ist er vernachlässigbar"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Doppelspalt und Gitter",
+   "titel": "Wellenlänge experimentell bestimmen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c5-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, welche Größen Sie messen oder ablesen, um mit einem optischen Gitter die Wellenlänge eines Lasers zu bestimmen.",
+       "e": [
+        "Gitterkonstante $g$ aus der Linienzahl pro mm (Herstellerangabe)",
+        "Abstand Gitter–Schirm $e$ (Maßband) und Abstand $a_k$ eines Maximums von der Mitte (Lineal), dazu die Ordnung $k$",
+        "Auswertung: $\\tan\\alpha_k=\\frac{a_k}{e}$, dann $\\lambda=\\frac{g\\cdot\\sin\\alpha_k}{k}$",
+        "am Gitter sind die Winkel groß, deshalb ohne Kleinwinkelnäherung rechnen"
+       ]
+      },
+      {
+       "id": "c5-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "EG",
+       "f": "Erläutern Sie am Beispiel der Doppelspaltmessung den Unterschied zwischen zufälligen und systematischen Messabweichungen.",
+       "e": [
+        "zufällig: Die Mitte eines Maximums wird mal etwas zu weit links, mal zu weit rechts abgelesen; Wiederholen und Mitteln verkleinert den Fehler",
+        "systematisch: Der Fehler hat immer dieselbe Richtung, z. B. eine falsche Herstellerangabe für $d$, ein falsch angelegtes Maßband oder die Kleinwinkelnäherung bei großen Winkeln",
+        "systematische Fehler verschwinden durch Mitteln nicht; man muss die Ursache finden"
+       ]
+      },
+      {
+       "id": "c5-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Laser beleuchtet ein Gitter mit 500 Linien pro mm. Auf einem $0{,}80\\,\\mathrm{m}$ entfernten Schirm liegt das Maximum 1. Ordnung $26{,}6\\,\\mathrm{cm}$ neben der Mitte. Bestimmen Sie die Wellenlänge.",
+       "e": [
+        "$g=\\frac{1\\,\\mathrm{mm}}{500}=2{,}0\\,\\mu\\mathrm{m}$",
+        "$\\tan\\alpha_1=\\frac{26{,}6\\,\\mathrm{cm}}{80\\,\\mathrm{cm}}\\approx0{,}333$, also $\\alpha_1\\approx18{,}4^\\circ$",
+        "$\\lambda=g\\cdot\\sin\\alpha_1\\approx2{,}0\\,\\mu\\mathrm{m}\\cdot0{,}316\\approx631\\,\\mathrm{nm}$ (rot)"
+       ],
+       "fv": "Mit der Kleinwinkelnäherung ergäben sich $665\\,\\mathrm{nm}$ – gut $5\\,\\%$ zu viel."
+      },
+      {
+       "id": "c5-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Eine Gruppe bestimmt für ihren roten Laser $\\lambda=646\\,\\mathrm{nm}$; der Hersteller gibt $(650\\pm10)\\,\\mathrm{nm}$ an. Beurteilen Sie das Ergebnis.",
+       "e": [
+        "das Ergebnis passt: Es liegt innerhalb der Herstellerangabe",
+        "die Abweichung vom Nennwert beträgt nur etwa $0{,}6\\,\\%$",
+        "ob die Messung selbst so genau ist, zeigt erst eine Abschätzung ihrer eigenen Unsicherheit"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Bei einer Doppelspaltmessung steht der Laser $30\\,\\mathrm{cm}$ vor dem Doppelspalt, der Schirm $2{,}50\\,\\mathrm{m}$ dahinter. Eine Gruppe setzt für $e$ den Abstand vom Laser zum Schirm ein. Ermitteln Sie die Auswirkung auf das Ergebnis.",
+       "e": [
+        "$e$ ist der Abstand Doppelspalt–Schirm, also $2{,}50\\,\\mathrm{m}$; die Gruppe rechnet mit $2{,}80\\,\\mathrm{m}$",
+        "wegen $\\lambda=\\frac{a_k\\cdot d}{k\\cdot e}$ wird $\\lambda$ um den Faktor $\\frac{2{,}50}{2{,}80}\\approx0{,}89$ zu klein, also etwa $11\\,\\%$",
+        "das ist ein systematischer Fehler; die Lage des Lasers spielt keine Rolle, weil sein Strahl parallel ist"
+       ]
+      },
+      {
+       "id": "c5-g-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Vergleichen Sie zwei Auswertungen einer Doppelspaltmessung: $\\lambda$ für jede Ordnung einzeln berechnen und mitteln oder $a_k$ über $k$ auftragen und die Steigung bestimmen.",
+       "e": [
+        "Mittelwert: einfach und schnell, jeder Messwert geht gleich ein",
+        "Diagramm: Die Punkte sollten auf einer Ursprungsgeraden mit der Steigung $m=\\frac{\\lambda\\cdot e}{d}$ liegen, also $\\lambda=\\frac{m\\cdot d}{e}$",
+        "das Diagramm zeigt Ausreißer und systematische Fehler: Eine falsch gesetzte Mitte verschiebt die Gerade, sie geht dann nicht durch den Ursprung",
+        "die Steigung hängt nicht von einem einzelnen Messwert ab"
+       ]
+      },
+      {
+       "id": "c5-g-2-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Eine Gruppe misst am Doppelspalt ($d=0{,}20\\,\\mathrm{mm}$, $e=3{,}00\\,\\mathrm{m}$) $a_1=9{,}7\\,\\mathrm{mm}$ mit einer Ablesegenauigkeit von $\\pm0{,}5\\,\\mathrm{mm}$ und gibt $\\lambda=646{,}67\\,\\mathrm{nm}$ an. Beurteilen Sie die Angabe.",
+       "e": [
+        "zu viele Stellen: Die Angabe täuscht eine Genauigkeit von $0{,}01\\,\\mathrm{nm}$ vor",
+        "$a_1$ ist nur auf etwa $5\\,\\%$ genau ($\\frac{0{,}5}{9{,}7}$), also auch $\\lambda$: etwa $\\pm30\\,\\mathrm{nm}$",
+        "sinnvoll: $\\lambda\\approx(650\\pm30)\\,\\mathrm{nm}$",
+        "genauer wird es mit Maxima höherer Ordnung oder größerem Schirmabstand"
+       ]
+      },
+      {
+       "id": "c5-g-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Sie wollen mit dem Doppelspaltaufbau aus dem Unterricht ($d=0{,}25\\,\\mathrm{mm}$, $e=2{,}4\\,\\mathrm{m}$) zeigen, dass ein roter ($650\\,\\mathrm{nm}$) und ein oranger Laser ($635\\,\\mathrm{nm}$) verschiedene Wellenlängen haben. Beurteilen Sie, ob das gelingt.",
+       "e": [
+        "der Unterschied beträgt nur gut $2\\,\\%$",
+        "Abstand der Maxima 5. Ordnung links und rechts: etwa $62{,}4\\,\\mathrm{mm}$ gegenüber $61{,}0\\,\\mathrm{mm}$, also nur $1{,}4\\,\\mathrm{mm}$ Unterschied",
+        "bei einer Ablesegenauigkeit von etwa $1\\,\\mathrm{mm}$ ist das knapp",
+        "besser: höhere Ordnungen, größerer Schirmabstand oder beide Laser nacheinander auf demselben Papier markieren und direkt vergleichen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Je größer der Schirmabstand, desto genauer die Wellenlängenmessung.“",
+       "e": [
+        "grundsätzlich richtig: Die Abstände $a_k$ wachsen proportional zu $e$, der Ablesefehler bleibt etwa gleich, der relative Fehler sinkt",
+        "Grenzen: Das Muster wird lichtschwächer, die Maxima werden breiter und ihre Mitte schwerer zu finden",
+        "praktisch begrenzen Raumgröße und Justierung",
+        "ab einem gewissen Abstand bestimmt die Unsicherheit der Herstellerangabe für $d$ die Genauigkeit; daran ändert der Schirmabstand nichts"
+       ]
+      },
+      {
+       "id": "c5-g-3-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Drei Gruppen messen mit demselben Laser, aber mit verschiedenen Doppelspalt-Dias und erhalten $628\\,\\mathrm{nm}$, $631\\,\\mathrm{nm}$ und $655\\,\\mathrm{nm}$. Beurteilen Sie die Ergebnisse.",
+       "e": [
+        "zwei Werte stimmen gut überein, der dritte weicht um etwa $4\\,\\%$ ab",
+        "einfaches Mitteln ($638\\,\\mathrm{nm}$) wäre voreilig: Ein systematischer Fehler einer Gruppe verfälscht den Mittelwert",
+        "mögliche Ursachen: falsche oder ungenaue Angabe von $d$ auf dem Dia, falsch gemessenes $e$, falsch gezählte Ordnung",
+        "prüfen: Dias tauschen oder die Messung mit demselben Dia wiederholen"
+       ]
+      },
+      {
+       "id": "c5-g-3-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Auf einem Doppelspalt-Dia steht $d=0{,}25\\,\\mathrm{mm}$. Planen Sie, wie Sie diese Herstellerangabe überprüfen.",
+       "e": [
+        "Muster mit einem Laser genau bekannter Wellenlänge erzeugen und $d$ daraus berechnen (Umkehrung der Messung)",
+        "oder den Doppelspalt unter einem Mikroskop mit Messskala ausmessen",
+        "Grund: Ein Fehler in $d$ geht mit demselben relativen Anteil in $\\lambda$ ein und verschiebt alle Messwerte gleich – systematisch, Mitteln hilft nicht",
+        "danach kann man mit dem überprüften Dia andere Wellenlängen genauer bestimmen"
+       ]
+      },
+      {
+       "id": "c5-g-3-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Mit dem Doppelspalt misst man Wellenlängen unter einem Mikrometer, obwohl man nur Abstände im Millimeterbereich abliest. Erläutern Sie, warum das gelingt.",
+       "e": [
+        "die Anordnung überträgt den winzigen Gangunterschied $\\lambda$ in einen großen Abstand auf dem Schirm",
+        "Vergrößerungsfaktor etwa $\\frac{e}{d}$: bei $e=3\\,\\mathrm{m}$ und $d=0{,}2\\,\\mathrm{mm}$ etwa $15\\,000$",
+        "man misst also Millimeter und erschließt daraus Bruchteile eines Mikrometers",
+        "die Genauigkeit hängt deshalb entscheidend davon ab, wie genau $d$ und $e$ bekannt sind"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c5-g-x-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Die Maxima auf dem Schirm sind einige Millimeter breite Flecken. Beschreiben Sie, wie Sie ihre Lage möglichst genau bestimmen.",
+       "e": [
+        "jeweils die Mitte eines Flecks markieren, nicht seinen Rand",
+        "Muster auf ein Blatt Papier am Schirm übertragen und erst danach in Ruhe ausmessen",
+        "den Abstand zwischen weit außen liegenden Maxima gleicher Ordnung links und rechts messen und durch die Zahl der dazwischenliegenden Streifenabstände teilen",
+        "Raum abdunkeln, damit auch schwache Maxima zu erkennen sind"
+       ]
+      },
+      {
+       "id": "c5-g-x-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie eine Messreihe, mit der Sie prüfen, ob der Abstand $a_k$ tatsächlich proportional zum Schirmabstand $e$ ist.",
+       "e": [
+        "Laser und Doppelspalt fest lassen, Schirm nacheinander z. B. in $1\\,\\mathrm{m}$, $2\\,\\mathrm{m}$, $3\\,\\mathrm{m}$ und $4\\,\\mathrm{m}$ aufstellen",
+        "für jede Stellung $a_k$ für dieselbe Ordnung messen",
+        "$a_k$ über $e$ auftragen: Proportionalität zeigt sich als Ursprungsgerade",
+        "aus der Steigung $\\frac{k\\cdot\\lambda}{d}$ lässt sich zugleich $\\lambda$ bestimmen"
+       ]
+      },
+      {
+       "id": "c5-g-x-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Gruppe misst die Abstände $a_k$ von der vermuteten Mitte aus. Die daraus berechneten Wellenlängen werden mit steigender Ordnung systematisch kleiner. Deuten Sie das.",
+       "e": [
+        "Hinweis auf einen Nullpunktfehler: Die Mitte des Maximums 0. Ordnung ist falsch markiert, alle Abstände sind um denselben Betrag zu groß",
+        "ein fester Fehler wirkt bei kleinem $a_k$ stark, bei großem $a_k$ kaum – die Werte nähern sich mit wachsender Ordnung dem richtigen Wert",
+        "die Kleinwinkelnäherung würde dagegen mit steigender Ordnung zu größeren Werten führen",
+        "Abhilfe: Abstand zwischen den Maxima $+k$ und $-k$ messen und halbieren"
+       ]
+      },
+      {
+       "id": "c5-g-x-4",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Ein Gruppenmitglied will das Muster mit dem Smartphone fotografieren und die Abstände am Bildschirm ausmessen. Beurteilen Sie diesen Vorschlag.",
+       "e": [
+        "möglich und oft genauer, weil man das Bild vergrößern und die Mitte der Maxima besser finden kann",
+        "Voraussetzung: ein Maßstab (Lineal) in der Schirmebene mit im Bild, um Pixel in Millimeter umzurechnen",
+        "die Kamera muss senkrecht auf den Schirm blicken, sonst ist das Bild verzerrt",
+        "Überbelichtung vermeiden; nicht in den direkten Laserstrahl fotografieren"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Doppelspalt und Gitter",
+   "titel": "Optisches Gitter",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c6-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Auf einem Gitter steht „100 Linien/mm“. Bestimmen Sie die Gitterkonstante dieses Gitters.",
+       "e": [
+        "$g=\\frac{1\\,\\mathrm{mm}}{100}=0{,}01\\,\\mathrm{mm}=10\\,\\mu\\mathrm{m}$",
+        "die Gitterkonstante ist der Abstand benachbarter Spalte (Mitte zu Mitte)",
+        "sie spielt dieselbe Rolle wie der Spaltabstand $d$ beim Doppelspalt"
+       ],
+       "fv": "Die Linienzahl pro mm wird selbst als Gitterkonstante eingesetzt."
+      },
+      {
+       "id": "c6-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum in Richtung eines Hauptmaximums die Wellen aller Spalte des Gitters in Phase sind.",
+       "e": [
+        "für ein Hauptmaximum gilt $g\\cdot\\sin\\alpha_k=k\\cdot\\lambda$: Benachbarte Spalte haben den Gangunterschied $k\\cdot\\lambda$",
+        "zwischen dem ersten und dem $n$-ten Spalt summiert sich das zu einem ganzzahligen Vielfachen von $\\lambda$",
+        "alle Wellen treffen gleichphasig ein und verstärken sich"
+       ]
+      },
+      {
+       "id": "c6-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Grünes Laserlicht ($520\\,\\mathrm{nm}$) fällt auf ein Gitter mit 500 Linien pro mm. Bestimmen Sie, wie viele Hauptmaxima insgesamt auftreten.",
+       "e": [
+        "$g=2{,}0\\,\\mu\\mathrm{m}$; aus $\\sin\\alpha_k=\\frac{k\\cdot\\lambda}{g}\\le1$ folgt $k\\le\\frac{g}{\\lambda}\\approx3{,}8$",
+        "höchste Ordnung $k=3$ auf jeder Seite",
+        "insgesamt $2\\cdot3+1=7$ Hauptmaxima (mit dem Maximum 0. Ordnung)"
+       ]
+      },
+      {
+       "id": "c6-g-1-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ein Laser mit $532\\,\\mathrm{nm}$ erzeugt an einem unbeschrifteten Gitter das Maximum 1. Ordnung unter $18{,}6^\\circ$. Bestimmen Sie die Linienzahl pro mm.",
+       "e": [
+        "$g=\\frac{\\lambda}{\\sin\\alpha_1}=\\frac{532\\,\\mathrm{nm}}{\\sin18{,}6^\\circ}\\approx1{,}67\\,\\mu\\mathrm{m}$",
+        "Linienzahl $\\frac{1\\,\\mathrm{mm}}{1{,}67\\cdot10^{-3}\\,\\mathrm{mm}}\\approx600$ Linien pro mm"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin sagt: „Zwischen zwei Hauptmaxima eines Gitters ist es überall völlig dunkel.“ Nehmen Sie Stellung.",
+       "e": [
+        "fast richtig: Zwischen den Hauptmaxima ist es bei vielen Spalten praktisch dunkel",
+        "genau genommen liegen dort viele Minima und sehr schwache Nebenmaxima",
+        "mit wachsender Spaltzahl werden die Nebenmaxima immer unbedeutender",
+        "beim Doppelspalt dagegen ändert sich die Helligkeit zwischen den Maxima allmählich, es gibt breite helle Bereiche"
+       ]
+      },
+      {
+       "id": "c6-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Doppelspalt wird durch einen Vierfachspalt mit gleichem Spaltabstand ersetzt. Sagen Sie begründet voraus, bei welchem Gangunterschied benachbarter Spalte das erste Minimum neben dem Hauptmaximum liegt.",
+       "e": [
+        "bei $\\Delta s=\\frac{\\lambda}{4}$, beim Doppelspalt erst bei $\\frac{\\lambda}{2}$",
+        "dann haben Spalt 1 und Spalt 3 sowie Spalt 2 und Spalt 4 jeweils den Gangunterschied $\\frac{\\lambda}{2}$ und löschen sich paarweise aus",
+        "das Hauptmaximum ist also nur halb so breit; allgemein liegt das erste Minimum bei $\\Delta s=\\frac{\\lambda}{N}$"
+       ]
+      },
+      {
+       "id": "c6-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein roter Laser ($650\\,\\mathrm{nm}$) beleuchtet ein Gitter; der Schirm steht $1{,}00\\,\\mathrm{m}$ entfernt. Das Gitter mit 100 Linien pro mm wird gegen eines mit 300 Linien pro mm getauscht. Bestimmen Sie, wie sich die Lage des Maximums 1. Ordnung ändert.",
+       "e": [
+        "100 Linien/mm: $\\sin\\alpha_1=\\frac{0{,}65\\,\\mu\\mathrm{m}}{10\\,\\mu\\mathrm{m}}=0{,}065$, $\\alpha_1\\approx3{,}7^\\circ$, $a_1\\approx6{,}5\\,\\mathrm{cm}$",
+        "300 Linien/mm: $\\sin\\alpha_1=0{,}195$, $\\alpha_1\\approx11{,}2^\\circ$, $a_1=1{,}00\\,\\mathrm{m}\\cdot\\tan\\alpha_1\\approx19{,}9\\,\\mathrm{cm}$",
+        "das Maximum wandert etwa dreimal so weit nach außen (genau Faktor $3{,}05$, weil $\\tan\\alpha$ schneller wächst als $\\sin\\alpha$)"
+       ]
+      },
+      {
+       "id": "c6-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Gitter zeigt umso mehr Ordnungen, je mehr Linien pro Millimeter es hat.“",
+       "e": [
+        "falsch, es ist umgekehrt: Mehr Linien pro mm bedeuten eine kleinere Gitterkonstante $g$",
+        "die höchste Ordnung folgt aus $k\\le\\frac{g}{\\lambda}$; kleineres $g$ ergibt weniger Ordnungen unter größeren Winkeln",
+        "die Gesamtzahl der beleuchteten Spalte ändert an der Zahl der Ordnungen nichts, sie macht die Maxima nur schärfer und heller"
+       ],
+       "fv": "„Mehr Linien“ wird mit „mehr Maxima“ gleichgesetzt."
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Die Helligkeit eines Hauptmaximums wächst mit dem Quadrat der Spaltzahl $N$. Beurteilen Sie die Aussage: „Doppelt so viele Spalte liefern viermal so viel Licht – das widerspricht dem Energieerhaltungssatz.“",
+       "e": [
+        "kein Widerspruch: Durch doppelt so viele Spalte kommt nur doppelt so viel Licht",
+        "in der Mitte des Hauptmaximums ist es viermal so hell, das Maximum ist aber nur halb so breit",
+        "insgesamt steckt im Maximum also doppelt so viel Energie – passend zur doppelten Spaltzahl",
+        "Interferenz verteilt die Energie nur um: aus den Bereichen zwischen den Maxima in die schmalen Hauptmaxima"
+       ]
+      },
+      {
+       "id": "c6-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "In der Simulation wurden Doppelspalt, Vierfachspalt und Gitter verglichen. Beurteilen Sie, was man daraus für ein reales Gitter folgern darf, das von einem Laserstrahl beleuchtet wird.",
+       "e": [
+        "der Trend lässt sich übertragen: Lage der Hauptmaxima gleich, mit wachsender Spaltzahl schmalere und hellere Maxima",
+        "entscheidend ist nicht die Linienzahl des ganzen Gitters, sondern die Zahl der beleuchteten Spalte – bei $1\\,\\mathrm{mm}$ Strahldurchmesser und 300 Linien pro mm etwa 300",
+        "die Simulation idealisiert: völlig gleiche Spalte, exakt eine Wellenlänge, ideal kohärentes Licht",
+        "die Maxima eines realen Gitters sind deshalb etwas breiter und weniger scharf als im Modell erwartet"
+       ]
+      },
+      {
+       "id": "c6-g-3-3",
+       "art": "Modelle vergleichen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Ein Gitter ist nichts anderes als ein Doppelspalt, nur heller.“",
+       "e": [
+        "teilweise richtig: Bei $g=d$ liegen die Hauptmaxima an denselben Stellen, und sie sind heller",
+        "es fehlt aber das Wesentliche: Die Maxima des Gitters sind viel schmaler, dazwischen ist es fast dunkel",
+        "deshalb lassen sich Winkel am Gitter genau messen und verschiedene Wellenlängen sauber trennen; beim Doppelspalt verschwimmen sie",
+        "Gitter werden deshalb für Spektren und genaue Wellenlängenmessungen genutzt"
+       ]
+      },
+      {
+       "id": "c6-g-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Licht mit $500\\,\\mathrm{nm}$ fällt auf ein Gitter mit 500 Linien pro mm. Rechnerisch läge das Maximum 4. Ordnung genau bei $\\alpha=90^\\circ$. Beurteilen Sie, ob man es beobachten kann.",
+       "e": [
+        "nein: Bei $90^\\circ$ liefe das Licht parallel zur Gitterebene und träfe einen Schirm hinter dem Gitter nie ($a=e\\cdot\\tan\\alpha$ wird unendlich)",
+        "beobachtbar sind nur Ordnungen mit $k<\\frac{g}{\\lambda}$, hier also bis $k=3$",
+        "geht $\\frac{g}{\\lambda}$ genau auf, ist die höchste sichtbare Ordnung um eins kleiner als der Quotient"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie mit der Simulation überprüfen, dass das erste Minimum neben dem Maximum 0. Ordnung bei einem Gangunterschied benachbarter Spalte von $\\frac{\\lambda}{N}$ liegt.",
+       "e": [
+        "$\\lambda$ und $g$ fest lassen, nacheinander Doppelspalt ($N=2$), Vierfachspalt ($N=4$) und weitere Spaltzahlen wählen",
+        "jeweils den Winkel des ersten Minimums neben der Mitte ablesen",
+        "prüfen, ob $g\\cdot\\sin\\alpha_{\\min}=\\frac{\\lambda}{N}$ gilt, also ob sich der Winkel bei doppelter Spaltzahl etwa halbiert",
+        "immer nur eine Größe ändern"
+       ]
+      },
+      {
+       "id": "c6-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Mit einem Gitter (300 Linien/mm) und einem Schirm in $1{,}20\\,\\mathrm{m}$ Abstand liegt das Maximum 1. Ordnung $23{,}0\\,\\mathrm{cm}$ neben der Mitte, abgelesen auf $\\pm0{,}3\\,\\mathrm{cm}$. Beurteilen Sie die Genauigkeit des Ergebnisses.",
+       "e": [
+        "$\\lambda\\approx627\\,\\mathrm{nm}$ aus $\\tan\\alpha_1=\\frac{23{,}0}{120}$, $\\alpha_1\\approx10{,}9^\\circ$",
+        "$\\pm0{,}3\\,\\mathrm{cm}$ bei $a_1$ ergibt etwa $\\pm8\\,\\mathrm{nm}$ (gut $1\\,\\%$)",
+        "eine Unsicherheit von $\\pm0{,}5\\,\\mathrm{cm}$ bei $e$ wirkt sich mit etwa $\\pm3\\,\\mathrm{nm}$ weniger aus",
+        "die Kleinwinkelnäherung ergäbe $639\\,\\mathrm{nm}$ – ein Fehler, der größer ist als die Messunsicherheit"
+       ]
+      },
+      {
+       "id": "c6-g-x-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Am Gitter mit 600 Linien pro mm liegen die Maxima 1. Ordnung so weit außen, dass sie nicht mehr auf den Schirm passen. Begründen Sie, wie Sie den Aufbau anpassen.",
+       "e": [
+        "Schirm näher an das Gitter stellen: Die Abstände $a_k=e\\cdot\\tan\\alpha_k$ werden kleiner, die Winkel bleiben gleich",
+        "oder eine breite Wand als Schirm nutzen",
+        "oder ein Gitter mit weniger Linien pro mm wählen (größeres $g$, kleinere Winkel)",
+        "in jedem Fall exakt über $\\tan\\alpha_k=\\frac{a_k}{e}$ auswerten, weil die Winkel groß sind"
+       ]
+      },
+      {
+       "id": "c6-g-x-4",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie Sie prüfen, ob das Gitter senkrecht zum Laserstrahl steht.",
+       "e": [
+        "ein schwacher Reflex des Laserstrahls am Gitter muss genau zurück zur Austrittsöffnung des Lasers fallen",
+        "die Maxima gleicher Ordnung müssen links und rechts gleich weit von der Mitte entfernt sein",
+        "steht das Gitter schräg, liegen sie unsymmetrisch und die berechnete Wellenlänge ist verfälscht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Spektren",
+   "titel": "Spektren mit weißem Licht",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c7-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Weißes Licht fällt durch ein Gitter auf einen Schirm. Beschreiben Sie das Schirmbild von der Mitte nach außen.",
+       "e": [
+        "in der Mitte ein weißer Streifen (Maximum 0. Ordnung)",
+        "daneben ein dunkler Bereich, dann auf beiden Seiten das Spektrum 1. Ordnung: innen Violett, über Blau, Grün, Gelb nach außen Rot",
+        "weiter außen die Spektren höherer Ordnung, breiter und lichtschwächer",
+        "ab der 2. und 3. Ordnung überlappen sich die Spektren"
+       ]
+      },
+      {
+       "id": "c7-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Weißes Licht ($400\\,\\mathrm{nm}$ bis $700\\,\\mathrm{nm}$) fällt auf ein Gitter mit 300 Linien pro mm. Bestimmen Sie den Winkelbereich des Spektrums 1. Ordnung.",
+       "e": [
+        "$g=\\frac{1\\,\\mathrm{mm}}{300}\\approx3{,}33\\,\\mu\\mathrm{m}$",
+        "violetter Rand: $\\sin\\alpha=\\frac{0{,}400}{3{,}33}=0{,}12$, $\\alpha\\approx6{,}9^\\circ$",
+        "roter Rand: $\\sin\\alpha=\\frac{0{,}700}{3{,}33}=0{,}21$, $\\alpha\\approx12{,}1^\\circ$",
+        "das Spektrum 1. Ordnung reicht also von etwa $6{,}9^\\circ$ bis $12{,}1^\\circ$"
+       ]
+      },
+      {
+       "id": "c7-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum zwischen dem weißen Maximum 0. Ordnung und dem Spektrum 1. Ordnung ein dunkler Bereich liegt.",
+       "e": [
+        "das Maximum 1. Ordnung der kürzesten sichtbaren Wellenlänge (Violett) liegt schon bei $\\sin\\alpha=\\frac{400\\,\\mathrm{nm}}{g}$",
+        "bei kleineren Winkeln hat keine sichtbare Wellenlänge ein Hauptmaximum",
+        "dort löschen sich die Wellen der vielen Spalte für alle Farben nahezu aus, weil die Gittermaxima sehr schmal sind"
+       ]
+      },
+      {
+       "id": "c7-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, warum das Licht einer Glühlampe am Gitter ein kontinuierliches Spektrum ergibt.",
+       "e": [
+        "das Licht enthält alle Wellenlängen von etwa $400\\,\\mathrm{nm}$ bis $700\\,\\mathrm{nm}$ lückenlos",
+        "nach $g\\cdot\\sin\\alpha_k=k\\cdot\\lambda$ hat jede Wellenlänge ihren eigenen Winkel",
+        "die schmalen Maxima der einzelnen Wellenlängen liegen dicht nebeneinander und bilden ein durchgehendes Farbband"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Das Maximum 0. Ordnung ist weiß, weil das Gitter dort gar nicht wirkt – das Licht geht einfach geradeaus durch.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Richtung stimmt, die Begründung nicht: Auch die Mitte ist ein Interferenzmaximum",
+        "für $\\alpha=0$ ist der Gangunterschied benachbarter Spalte für jede Wellenlänge null; alle Farben verstärken sich dort",
+        "weil alle Farben am selben Ort zusammentreffen, mischen sie sich wieder zu Weiß",
+        "das Gitter wirkt auch hier: Ein Teil des Lichts fehlt in der Mitte, weil er in die höheren Ordnungen gelenkt wird"
+       ]
+      },
+      {
+       "id": "c7-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Weißes Licht fällt statt durch ein Gitter durch einen Doppelspalt mit gleichem Spaltabstand. Sagen Sie begründet voraus, wie sich das Schirmbild vom Gitterspektrum unterscheidet.",
+       "e": [
+        "die Mitte ist ebenfalls weiß, daneben entstehen Streifen mit farbigen Säumen (innen bläulich, außen rötlich)",
+        "die Maxima des Doppelspalts sind breit; die Maxima benachbarter Farben überlappen sich stark",
+        "statt eines klaren Spektrums sieht man blasse Mischfarben, die nach wenigen Ordnungen in gleichmäßiges Weißlich übergehen",
+        "erst die schmalen Maxima des Gitters trennen die Farben sauber"
+       ]
+      },
+      {
+       "id": "c7-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "An der Stelle, an der im Spektrum 2. Ordnung rotes Licht mit $690\\,\\mathrm{nm}$ liegt, trifft auch Licht 3. Ordnung auf. Bestimmen Sie dessen Wellenlänge.",
+       "e": [
+        "gleicher Winkel heißt gleiches $g\\cdot\\sin\\alpha$: $2\\cdot690\\,\\mathrm{nm}=3\\cdot\\lambda$",
+        "$\\lambda=460\\,\\mathrm{nm}$ (blau)",
+        "an dieser Stelle mischen sich Rot und Blau; das Ergebnis gilt für jedes Gitter"
+       ]
+      },
+      {
+       "id": "c7-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Spektren höherer Ordnung sind besser, weil sie breiter auseinandergezogen sind.“",
+       "e": [
+        "teilweise richtig: Höhere Ordnungen ziehen die Farben weiter auseinander, nahe beieinanderliegende Wellenlängen lassen sich besser trennen",
+        "aber sie sind lichtschwächer",
+        "ab der 2. und 3. Ordnung überlappen sie mit Nachbarordnungen; an einer Stelle liegen dann mehrere Wellenlängen",
+        "in hohen Ordnungen fehlt außerdem ein Teil des Spektrums (zuerst Rot), weil $\\sin\\alpha$ nicht größer als 1 werden kann"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Zeigen Sie, dass sich bei weißem Licht ($400\\,\\mathrm{nm}$ bis $700\\,\\mathrm{nm}$) die Spektren 1. und 2. Ordnung bei keinem Gitter überlappen, die Spektren 2. und 3. Ordnung dagegen bei jedem.",
+       "e": [
+        "es genügt, $k\\cdot\\lambda$ zu vergleichen, denn $\\sin\\alpha=\\frac{k\\cdot\\lambda}{g}$ – die Gitterkonstante fällt heraus",
+        "Rand Rot in 1. Ordnung: $1\\cdot700\\,\\mathrm{nm}=700\\,\\mathrm{nm}$; Rand Violett in 2. Ordnung: $2\\cdot400\\,\\mathrm{nm}=800\\,\\mathrm{nm}$ – die 2. Ordnung beginnt erst außerhalb der 1.",
+        "Rand Rot in 2. Ordnung: $1400\\,\\mathrm{nm}$; Rand Violett in 3. Ordnung: $1200\\,\\mathrm{nm}$ – die 3. Ordnung beginnt, bevor die 2. endet",
+        "die Aussage gilt also für jedes Gitter"
+       ]
+      },
+      {
+       "id": "c7-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Weißes Licht fällt auf ein sehr feines Gitter mit $g=0{,}60\\,\\mu\\mathrm{m}$. Beurteilen Sie, welches Spektrum man sieht.",
+       "e": [
+        "in 1. Ordnung erscheinen nur Wellenlängen unter $600\\,\\mathrm{nm}$: Violett bei etwa $42^\\circ$, Grün ($500\\,\\mathrm{nm}$) bei etwa $56^\\circ$",
+        "Orange-Rot fehlt, denn dafür wäre $\\sin\\alpha\\ge1$",
+        "eine 2. Ordnung gibt es nicht ($2\\cdot400\\,\\mathrm{nm}>600\\,\\mathrm{nm}$)",
+        "man sieht also nur ein unvollständiges, stark auseinandergezogenes Spektrum unter großen Winkeln"
+       ]
+      },
+      {
+       "id": "c7-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Gitter erzeugt die Farben; im weißen Licht sind sie gar nicht enthalten.“",
+       "e": [
+        "falsch: Das Gitter lenkt jede Wellenlänge in einen eigenen Winkel und trennt so, was schon im Licht steckt",
+        "im Maximum 0. Ordnung treffen alle Farben wieder zusammen und ergeben Weiß",
+        "das Spektrum hängt von der Lichtquelle ab: Eine Glühlampe ergibt ein lückenloses Band, eine Gasentladungslampe einzelne Linien – bei gleichem Gitter",
+        "würde das Gitter die Farben erzeugen, müsste jede Lichtquelle dasselbe Spektrum liefern"
+       ]
+      },
+      {
+       "id": "c7-g-3-4",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Am Gitter wird Licht umso stärker abgelenkt, je mehr Energie es nach $E=h\\cdot f$ hat.“",
+       "e": [
+        "falsch, es ist umgekehrt: Die Ablenkung wächst mit der Wellenlänge, die Energie sinkt mit der Wellenlänge",
+        "energiereiches violettes Licht wird am wenigsten, energiearmes rotes am stärksten abgelenkt",
+        "die Ablenkung folgt aus der Interferenzbedingung $g\\cdot\\sin\\alpha=k\\cdot\\lambda$, nicht aus der Energie",
+        "beim Prisma wird Violett stärker abgelenkt als Rot – aus einem anderen Grund (Brechung)"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c7-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie einen Aufbau, mit dem Sie das Gitterspektrum einer Glühlampe für den ganzen Kurs gut sichtbar an die Wand werfen.",
+       "e": [
+        "helle Glühlampe – schmaler Spalt – Linse, die den Spalt scharf auf die Wand abbildet – Gitter direkt hinter der Linse – Wand",
+        "ohne Gitter zuerst das Spaltbild scharf stellen",
+        "Gitter mit einigen hundert Linien pro mm, damit das Spektrum 1. Ordnung neben dem weißen Spaltbild auf die Wand passt",
+        "Raum gut abdunkeln"
+       ]
+      },
+      {
+       "id": "c7-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Das Spektrum an der Wand ist zwar hell, aber die Farben gehen breit ineinander über. Beurteilen Sie, woran das liegen kann.",
+       "e": [
+        "der Spalt ist zu breit: Jede Wellenlänge erzeugt ein breites Bild des Spalts, die Bilder benachbarter Farben überlappen",
+        "die Abbildung ist unscharf: Linse oder Abstand nachstellen",
+        "ein schmalerer Spalt trennt die Farben besser, macht das Spektrum aber dunkler",
+        "Helligkeit und Schärfe muss man gegeneinander abwägen"
+       ]
+      },
+      {
+       "id": "c7-g-x-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Mehrere Gruppen messen die Lage des violetten und des roten Endes des Spektrums 1. Ordnung. Die daraus berechneten Grenzwellenlängen schwanken stark. Deuten Sie das.",
+       "e": [
+        "die Enden des Spektrums sind nicht scharf: Die Empfindlichkeit des Auges nimmt zu den Rändern allmählich ab",
+        "wo man das Ende sieht, hängt von Helligkeit der Lampe, Abdunklung und Auge der beobachtenden Person ab",
+        "$400\\,\\mathrm{nm}$ und $700\\,\\mathrm{nm}$ sind übliche Richtwerte, keine scharfen Grenzen",
+        "zur Messung eignen sich klar erkennbare Stellen besser, z. B. mit einem Farbfilter oder einer Linie"
+       ]
+      },
+      {
+       "id": "c7-g-x-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Sie halten nacheinander einen Rot- und einen Grünfilter vor die Glühlampe. Sagen Sie begründet voraus, was vom Spektrum übrig bleibt.",
+       "e": [
+        "in jeder Ordnung bleibt nur der Bereich, den der Filter durchlässt, an derselben Stelle wie zuvor: beim Rotfilter der äußere, beim Grünfilter der mittlere Teil",
+        "das Maximum 0. Ordnung erscheint jetzt rot bzw. grün",
+        "die Breite des übrigen Bands zeigt, welchen Wellenlängenbereich der Filter durchlässt",
+        "der Filter erzeugt keine Farbe, er hält die übrigen Wellenlängen zurück"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Spektren",
+   "titel": "Elektromagnetisches Spektrum",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c8-g-1-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Nennen Sie für Mikrowellen, Infrarot und Röntgenstrahlung jeweils eine typische Quelle und eine Anwendung.",
+       "e": [
+        "Mikrowellen: Magnetron im Mikrowellenherd, Sender von WLAN und Mobilfunk; Anwendungen: Erwärmen von Speisen, Datenübertragung, Radar",
+        "Infrarot: warme und heiße Körper (Heizkörper, Mensch, Glühlampe), IR-Leuchtdioden; Anwendungen: Wärmebildkamera, Fernbedienung, Glasfaser-Datenübertragung",
+        "Röntgenstrahlung: Röntgenröhre (abgebremste schnelle Elektronen); Anwendungen: Durchleuchten in Medizin und Gepäckkontrolle, Materialprüfung"
+       ]
+      },
+      {
+       "id": "c8-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ordnen Sie nach steigender Energie $E=h\\cdot f$: Röntgenstrahlung, UKW-Radio, Mikrowellen, grünes Licht, Wärmestrahlung eines Heizkörpers.",
+       "e": [
+        "UKW-Radio – Mikrowellen – Wärmestrahlung (Infrarot) – grünes Licht – Röntgenstrahlung",
+        "die Energie ist proportional zur Frequenz",
+        "die Wellenlänge nimmt in dieser Reihenfolge ab, denn $\\lambda=\\frac{c}{f}$"
+       ]
+      },
+      {
+       "id": "c8-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Wärmebildkamera registriert Strahlung mit $\\lambda=10\\,\\mu\\mathrm{m}$. Bestimmen Sie Frequenz und Energie $E=h\\cdot f$ dieser Strahlung.",
+       "e": [
+        "$f=\\frac{c}{\\lambda}=\\frac{3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}{10\\cdot10^{-6}\\,\\mathrm{m}}=3{,}0\\cdot10^{13}\\,\\mathrm{Hz}$",
+        "$E=h\\cdot f=6{,}63\\cdot10^{-34}\\,\\mathrm{Js}\\cdot3{,}0\\cdot10^{13}\\,\\mathrm{Hz}\\approx2{,}0\\cdot10^{-20}\\,\\mathrm{J}\\approx0{,}12\\,\\mathrm{eV}$",
+        "Infrarot – die Energie ist etwa 15- bis 25-mal kleiner als bei sichtbarem Licht"
+       ]
+      },
+      {
+       "id": "c8-g-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Cobalt-60 sendet Gammastrahlung mit der Energie $1{,}33\\,\\mathrm{MeV}$ aus. Bestimmen Sie die Wellenlänge.",
+       "e": [
+        "$E=1{,}33\\cdot10^{6}\\cdot1{,}60\\cdot10^{-19}\\,\\mathrm{J}\\approx2{,}13\\cdot10^{-13}\\,\\mathrm{J}$",
+        "$\\lambda=\\frac{h\\cdot c}{E}=\\frac{6{,}63\\cdot10^{-34}\\,\\mathrm{Js}\\cdot3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}{2{,}13\\cdot10^{-13}\\,\\mathrm{J}}\\approx9{,}3\\cdot10^{-13}\\,\\mathrm{m}$",
+        "weniger als ein Tausendstel Nanometer, viel kleiner als ein Atom"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Radiowellen haben die größte Wellenlänge und deshalb auch die größte Energie.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $E=h\\cdot f=\\frac{h\\cdot c}{\\lambda}$, die Energie ist umgekehrt proportional zur Wellenlänge",
+        "Radiowellen haben die kleinste Frequenz und damit die kleinste Energie im Spektrum",
+        "die größte Energie hat Gammastrahlung mit den kürzesten Wellenlängen"
+       ],
+       "fv": "„Größere Welle“ wird mit „mehr Energie“ gleichgesetzt."
+      },
+      {
+       "id": "c8-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Röntgenstrahlung mit $\\lambda=0{,}1\\,\\mathrm{nm}$ fällt auf ein optisches Gitter mit 600 Linien pro mm. Sagen Sie begründet voraus, ob man getrennte Maxima beobachten kann.",
+       "e": [
+        "praktisch nicht: $\\sin\\alpha_1=\\frac{0{,}1\\,\\mathrm{nm}}{1667\\,\\mathrm{nm}}=6\\cdot10^{-5}$, $\\alpha_1\\approx0{,}003^\\circ$",
+        "auf einem Schirm in $1\\,\\mathrm{m}$ Abstand läge das Maximum 1. Ordnung nur $0{,}06\\,\\mathrm{mm}$ neben der Mitte",
+        "die Gitterkonstante ist viel größer als die Wellenlänge",
+        "für Röntgenstrahlung braucht man Gitter mit Abständen im Bereich von $0{,}1\\,\\mathrm{nm}$ – das leisten die regelmäßig angeordneten Atome in Kristallen"
+       ]
+      },
+      {
+       "id": "c8-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Röntgenstrahlung ist etwas grundsätzlich anderes als Licht, denn sie geht durch den Körper hindurch.“",
+       "e": [
+        "falsch: Röntgenstrahlung ist wie Licht eine elektromagnetische Welle, transversal, im Vakuum mit $c$",
+        "sie unterscheidet sich nur durch die viel kleinere Wellenlänge und die viel größere Energie $E=h\\cdot f$",
+        "ob Strahlung einen Stoff durchdringt, hängt von Energie und Stoff ab: Röntgenstrahlung durchdringt Gewebe, wird aber von Knochen stärker absorbiert; Licht durchdringt Glas, Radiowellen Mauern",
+        "der Unterschied ist also eine Frage des Grades, nicht der Art"
+       ]
+      },
+      {
+       "id": "c8-g-2-4",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Ein grüner Laserpointer ($532\\,\\mathrm{nm}$) gibt eine Leistung von $1\\,\\mathrm{mW}$ ab. Bestimmen Sie, wie viele Energieportionen $E=h\\cdot f$ er pro Sekunde aussendet.",
+       "e": [
+        "Energie je Portion: $E=\\frac{h\\cdot c}{\\lambda}=\\frac{6{,}63\\cdot10^{-34}\\,\\mathrm{Js}\\cdot3{,}00\\cdot10^{8}\\,\\mathrm{m/s}}{532\\cdot10^{-9}\\,\\mathrm{m}}\\approx3{,}7\\cdot10^{-19}\\,\\mathrm{J}$",
+        "in einer Sekunde $10^{-3}\\,\\mathrm{J}$, also $\\frac{10^{-3}\\,\\mathrm{J}}{3{,}7\\cdot10^{-19}\\,\\mathrm{J}}\\approx2{,}7\\cdot10^{15}$ Portionen",
+        "so viele, dass man die Portionierung im Alltag nicht bemerkt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Je höher die Frequenz einer Strahlung, desto gefährlicher ist sie.“",
+       "e": [
+        "als Faustregel für die Wirkung einer einzelnen Energieportion richtig: Ab dem Ultravioletten reicht sie, um Moleküle, z. B. im Erbgut, zu schädigen",
+        "unterhalb davon wirkt Strahlung vor allem durch Erwärmung; die Gefahr hängt dann von der Leistung ab, nicht von der Frequenz",
+        "ein starker Mikrowellen- oder Infrarotstrahl kann verbrennen, ein heller sichtbarer Laser das Auge schädigen",
+        "entscheidend sind Frequenz, Intensität und Dauer zusammen"
+       ]
+      },
+      {
+       "id": "c8-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob das elektromagnetische Spektrum nach oben und unten feste Grenzen hat.",
+       "e": [
+        "nein: Grundsätzlich sind beliebig große und kleine Wellenlängen möglich; begrenzt wird das Spektrum nur durch die Quellen",
+        "Beispiel: Das 50-Hz-Wechselfeld einer Stromleitung entspricht einer Wellenlänge von $6000\\,\\mathrm{km}$",
+        "auch die Bereiche haben keine scharfen Grenzen: Sie gehen ineinander über; Röntgen- und Gammastrahlung überlappen sich in der Energie und werden nach ihrer Entstehung benannt",
+        "die Einteilung ist eine Konvention nach Quellen und Anwendungen"
+       ]
+      },
+      {
+       "id": "c8-g-3-3",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Das menschliche Auge ist nur zwischen etwa $400\\,\\mathrm{nm}$ und $700\\,\\mathrm{nm}$ empfindlich. Beurteilen Sie die Aussage: „Das ist reiner Zufall.“",
+       "e": [
+        "kein Zufall: Die Sonne strahlt in diesem Bereich besonders stark",
+        "die Atmosphäre ist dort gut durchlässig; viel UV und Infrarot wird von Ozon, Wasserdampf und Kohlenstoffdioxid absorbiert",
+        "die Energie je Portion ($1{,}8$ bis $3{,}1\\,\\mathrm{eV}$) reicht für die chemische Reaktion im Sehfarbstoff, schädigt aber die Zellen nicht wie UV",
+        "das Auge hat sich im Lauf der Evolution an dieses Angebot angepasst"
+       ]
+      },
+      {
+       "id": "c8-g-3-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Herschel stellte 1800 ein Thermometer neben das rote Ende eines Sonnenspektrums, wo man nichts mehr sieht, und maß dort eine Erwärmung. Beurteilen Sie, was diese Messung zeigt.",
+       "e": [
+        "die Sonne sendet auch unsichtbare Strahlung jenseits des Roten aus: Infrarot",
+        "diese Strahlung transportiert Energie, die bei der Absorption zur Erwärmung führt",
+        "sie wird genauso zerlegt wie Licht, ist also mit dem Licht verwandt; dass sie eine Welle ist, zeigt die Messung allein nicht",
+        "Kontrolle nötig: Das Thermometer daneben im Schatten darf sich nicht genauso erwärmen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Spektren",
+   "titel": "Kontinuierliche, Emissions- und Absorptionsspektren",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c9-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Beschreiben Sie, woran man ein kontinuierliches Spektrum, ein Emissionsspektrum und ein Absorptionsspektrum unterscheidet.",
+       "e": [
+        "kontinuierlich: lückenloses Farbband von Violett bis Rot",
+        "Emissionsspektrum (Linienspektrum): einzelne helle, farbige Linien auf dunklem Untergrund",
+        "Absorptionsspektrum: Farbband mit einzelnen dunklen Linien"
+       ]
+      },
+      {
+       "id": "c9-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Geben Sie begründet an, welche Art von Spektrum eine Glühlampe, eine mit Neon gefüllte Leuchtröhre und die Sonne liefern.",
+       "e": [
+        "Glühlampe: kontinuierliches Spektrum, denn der Glühdraht ist ein dichter, heißer Körper",
+        "Neonröhre: Emissionsspektrum, denn ein dünnes Gas wird durch die elektrische Entladung zum Leuchten gebracht",
+        "Sonne: kontinuierliches Spektrum mit dunklen Linien (Absorptionsspektrum), denn die Gase der Sonnenatmosphäre absorbieren einen Teil des Lichts aus tieferen, dichten Schichten"
+       ]
+      },
+      {
+       "id": "c9-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie man im Labor ein Absorptionsspektrum erzeugt.",
+       "e": [
+        "eine Lichtquelle mit kontinuierlichem Spektrum (Glühlampe) durchstrahlt ein Gas, z. B. eine Flamme mit verdampftem Metallsalz",
+        "dahinter zerlegt ein Gitter das Licht",
+        "im Farbband fehlen die Wellenlängen, die das Gas absorbiert: dunkle Linien",
+        "zum Vergleich ohne Lampe das Emissionsspektrum der Flamme betrachten – die Linien liegen an denselben Stellen"
+       ]
+      },
+      {
+       "id": "c9-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie den Begriff Fraunhofer-Linien.",
+       "e": [
+        "dunkle Linien im sonst kontinuierlichen Spektrum der Sonne, benannt nach Joseph von Fraunhofer (um 1814)",
+        "sie entstehen, weil Gase der Sonnenatmosphäre bestimmte Wellenlängen aus dem Licht darunterliegender Schichten absorbieren",
+        "ihre Lage verrät, welche Stoffe in der Sonnenatmosphäre vorkommen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Das Spektrum einer Glühlampe ist kontinuierlich, weil der Glühdraht aus vielen verschiedenen Metallen besteht, die zusammen alle Farben liefern.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Glühdraht besteht aus einem Metall (Wolfram)",
+        "kontinuierlich ist das Spektrum, weil der Draht ein dichter, heißer Körper ist, dessen Teilchen eng beieinander sind und ständig miteinander wechselwirken",
+        "eine Mischung vieler Gase würde dagegen viele Linien liefern, aber immer noch mit Lücken dazwischen",
+        "das Spektrum eines glühenden Körpers hängt vor allem von der Temperatur ab, kaum vom Material"
+       ]
+      },
+      {
+       "id": "c9-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Kerzenflamme liefert am Gitter ein kontinuierliches Spektrum, obwohl eine Flamme aus heißen Gasen besteht. Deuten Sie die Beobachtung.",
+       "e": [
+        "das Licht der Kerze stammt vor allem von glühenden Rußteilchen, winzigen festen Kohlenstoffteilchen",
+        "sie wirken als dichte, heiße Körper und senden ein kontinuierliches Spektrum aus",
+        "eine rußfreie Gasflamme (blaue Brennerflamme) leuchtet viel schwächer und nicht kontinuierlich",
+        "entscheidend ist also, was leuchtet, nicht nur, dass es eine Flamme ist"
+       ]
+      },
+      {
+       "id": "c9-g-2-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Emissions- und Absorptionsspektrum desselben Gases werden oft als „Positiv und Negativ“ bezeichnet. Erläutern Sie diese Bezeichnung.",
+       "e": [
+        "die dunklen Linien des Absorptionsspektrums liegen genau dort, wo das Emissionsspektrum helle Linien hat",
+        "wo das eine hell ist, ist das andere dunkel – wie Positiv und Negativ eines Fotos",
+        "Grund: Ein Gas absorbiert genau die Wellenlängen, die es auch aussenden kann",
+        "der Vergleich passt für die Lage der Linien; wie stark eine Linie in Absorption erscheint, kann sich von der Emission unterscheiden"
+       ]
+      },
+      {
+       "id": "c9-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Glühlampe mit Orangefilter und eine Neonröhre leuchten für das Auge im gleichen Orangeton. Sagen Sie begründet voraus, wie sich ihre Spektren am Gitter unterscheiden.",
+       "e": [
+        "Glühlampe mit Filter: ein zusammenhängendes Band über einen ganzen Bereich von Gelb bis Rot",
+        "Neonröhre: einzelne helle Linien, vor allem im Gelben, Orangen und Roten, dazwischen dunkel",
+        "das Auge sieht nur die Mischfarbe; erst das Gitter zeigt, ob das Licht aus einem Band oder aus einzelnen Linien besteht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein heißes Gas liefert immer ein Emissionsspektrum, ein kaltes immer ein Absorptionsspektrum.“",
+       "e": [
+        "zu einfach: Entscheidend ist, ob das Gas selbst leuchtet oder vor einer helleren Quelle mit kontinuierlichem Spektrum steht",
+        "die Gase der Sonnenatmosphäre sind mehrere tausend Grad heiß und erzeugen trotzdem dunkle Linien, weil das Licht dahinter aus noch heißeren, dichten Schichten kommt",
+        "das Gas in einer Leuchtröhre ist kaum warm und leuchtet trotzdem, weil die elektrische Entladung es zum Leuchten bringt",
+        "ein kaltes Gas ohne Lichtquelle dahinter zeigt gar kein Spektrum"
+       ]
+      },
+      {
+       "id": "c9-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Regel: „Feste Körper liefern kontinuierliche Spektren, Gase liefern Linienspektren.“",
+       "e": [
+        "als Faustregel für glühende Körper und dünne Gase brauchbar",
+        "Ausnahmen bei Gasen: Gase hoher Dichte (Sonneninneres, Hochdrucklampen) leuchten nahezu kontinuierlich; Moleküle liefern breite Banden statt scharfer Linien",
+        "Ausnahme bei Festkörpern: Eine farbige LED leuchtet nicht kontinuierlich, sondern nur in einem schmalen Bereich – sie glüht nicht",
+        "besser: Dünne Gase aus einzelnen Atomen liefern Linien, dichte, heiße Körper ein kontinuierliches Spektrum"
+       ]
+      },
+      {
+       "id": "c9-g-3-3",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Vergleichen Sie die Entstehung eines Absorptionsspektrums mit der Wirkung eines Farbfilters.",
+       "e": [
+        "gemeinsam: Beide nehmen dem durchgehenden Licht bestimmte Wellenlängen weg; die Energie wird vom Stoff aufgenommen",
+        "Farbfilter: Der Farbstoff in Glas oder Folie (dichter Stoff) schluckt breite Wellenlängenbereiche, es entstehen breite Lücken",
+        "dünnes Gas: Es fehlen nur schmale Linien an festen, für den Stoff typischen Stellen",
+        "deshalb erlaubt das Absorptionsspektrum eines Gases die Bestimmung des Stoffs, ein Filterspektrum kaum"
+       ]
+      },
+      {
+       "id": "c9-g-3-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Im Klassenraum durchläuft das Licht einer Glühlampe einige Meter Luft, und trotzdem zeigt sein Spektrum keine dunklen Linien. Beurteilen Sie, ob das der Regel widerspricht, dass Gase bestimmte Wellenlängen absorbieren.",
+       "e": [
+        "kein Widerspruch",
+        "Stickstoff und Sauerstoff absorbieren im sichtbaren Bereich nur sehr schwach; ihre starken Absorptionen liegen vor allem im Ultravioletten",
+        "auf wenigen Metern Luft ist die schwache Absorption nicht zu bemerken; erst auf sehr langen Wegen, etwa durch die ganze Atmosphäre, zeigen sich einzelne Linien",
+        "ob man Absorptionslinien sieht, hängt also davon ab, wo sie liegen und wie viel Gas das Licht durchläuft"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c9-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie mit Gasentladungsröhren und einem Handspektroskop zeigen, dass verschiedene Gase verschiedene Linienspektren haben.",
+       "e": [
+        "Röhren mit verschiedenen Gasen (z. B. Wasserstoff, Helium, Neon) nacheinander betreiben – die Hochspannung bedient die Lehrkraft",
+        "Raum abdunkeln, Spektroskop auf die leuchtende Röhre richten",
+        "Linien jeweils farbig skizzieren oder fotografieren und vergleichen",
+        "zum Vergleich das kontinuierliche Spektrum einer Glühlampe betrachten"
+       ]
+      },
+      {
+       "id": "c9-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Durch das Handspektroskop sehen Sie bei einer Gasentladungsröhre neben den hellen Linien ein schwaches durchgehendes Farbband. Beurteilen Sie mögliche Ursachen.",
+       "e": [
+        "Streulicht aus dem Raum (Tageslicht, Glühlampen, Bildschirme) gelangt mit ins Spektroskop",
+        "glühende Elektroden oder warmes Glas der Röhre senden etwas kontinuierliches Licht aus",
+        "Moleküle oder Verunreinigungen im Gas können breitere Banden liefern",
+        "Abhilfe: Raum besser abdunkeln, nur auf den dünnen leuchtenden Teil der Röhre zielen"
+       ]
+      },
+      {
+       "id": "c9-g-x-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Eine Flamme mit Lithiumsalz zeigt deutlich eine helle rote Linie. Begründen Sie, warum die zugehörige dunkle Absorptionslinie schwerer zu zeigen ist.",
+       "e": [
+        "für die Absorption braucht man eine kontinuierliche Lichtquelle hinter der Flamme",
+        "die Flamme leuchtet selbst bei genau dieser Wellenlänge und füllt die Lücke wieder auf",
+        "dunkel erscheint die Linie nur, wenn die Lampe dahinter bei dieser Wellenlänge deutlich heller ist als die Flamme",
+        "deshalb: sehr helle Lampe, viel Salz im Lichtweg, Flamme dicht vor der Lampe"
+       ]
+      },
+      {
+       "id": "c9-g-x-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Eine Gruppe sieht im Spektrum einer Neonröhre fast nur gelbe, orange und rote Linien. Ein Gruppenmitglied meint, das Spektroskop sei für Blau defekt. Beurteilen Sie diese Vermutung.",
+       "e": [
+        "wahrscheinlich nicht: Neon hat tatsächlich fast alle hellen Linien im Gelben bis Roten – deshalb leuchtet die Röhre orangerot",
+        "das Spektrum ist typisch für das Gas, nicht für das Gerät",
+        "Prüfung: mit demselben Spektroskop eine Glühlampe oder eine andere Röhre betrachten – erscheint dort Blau, ist das Gerät in Ordnung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Spektren",
+   "titel": "Spektren zur Stoffbestimmung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c10-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie man mit einem Gitter herausfindet, welches Metall in einem Salz die Flamme eines Brenners färbt.",
+       "e": [
+        "etwas Salz mit einem Magnesiastäbchen in die nicht leuchtende Brennerflamme halten",
+        "das Licht der Flamme mit dem Gitter zerlegen und die Lage der hellen Linien bestimmen (Winkel, daraus $\\lambda$)",
+        "die Wellenlängen mit Tabellen oder Vergleichsspektren bekannter Stoffe vergleichen",
+        "möglichst mehrere Linien zuordnen, nicht nur eine"
+       ]
+      },
+      {
+       "id": "c10-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine rot gefärbte Flamme zeigt am Gitter mit 600 Linien pro mm in 1. Ordnung eine helle Linie unter $23{,}7^\\circ$. Bestimmen Sie ihre Wellenlänge.",
+       "e": [
+        "$g=\\frac{1\\,\\mathrm{mm}}{600}\\approx1{,}667\\,\\mu\\mathrm{m}$",
+        "$\\lambda=g\\cdot\\sin\\alpha_1=1667\\,\\mathrm{nm}\\cdot\\sin23{,}7^\\circ\\approx670\\,\\mathrm{nm}$",
+        "das passt zur roten Lithiumlinie ($670{,}8\\,\\mathrm{nm}$)"
+       ]
+      },
+      {
+       "id": "c10-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, wie man aus dem Spektrum eines Sterns auf die Stoffe in seiner Atmosphäre schließt.",
+       "e": [
+        "das Sternlicht wird mit einem Gitter (Spektrograf) zerlegt; man sieht ein kontinuierliches Spektrum mit dunklen Linien",
+        "die Linien entstehen durch Absorption in den Gasen der Sternatmosphäre",
+        "ihre Wellenlängen vergleicht man mit den im Labor gemessenen Linien der Elemente",
+        "jedes Element hat ein typisches Linienmuster; findet man das Muster, ist das Element vorhanden"
+       ]
+      },
+      {
+       "id": "c10-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Der Stern Rigel im Orion leuchtet bläulich-weiß, Beteigeuze rötlich. Erläutern Sie, was die Farben über die Temperaturen der beiden Sterne aussagen.",
+       "e": [
+        "Rigel ist viel heißer als Beteigeuze (etwa $12\\,000\\,\\mathrm{K}$ gegenüber $3500\\,\\mathrm{K}$)",
+        "beide senden ein kontinuierliches Spektrum aus wie ein glühender Körper",
+        "je heißer der Körper, desto stärker ist der kurzwellige, blaue Anteil; bei kühleren Körpern überwiegt der rote Anteil",
+        "wie beim glühenden Eisen: erst dunkelrot, mit steigender Temperatur gelblich bis weißlich"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sieht eine rot gefärbte Flamme und schließt: „Das Salz enthält Lithium.“ Nehmen Sie Stellung.",
+       "e": [
+        "der Schluss ist nicht sicher: Auch Strontium (und Calcium) färben die Flamme rot bzw. orangerot",
+        "das Auge sieht nur die Mischfarbe",
+        "das Spektrum unterscheidet sie: Lithium zeigt vor allem eine starke Linie bei $671\\,\\mathrm{nm}$, Strontium mehrere rote Linien und Banden an anderen Stellen und eine blaue Linie bei $461\\,\\mathrm{nm}$",
+        "erst die Lage der Linien entscheidet, welches Element vorliegt"
+       ]
+      },
+      {
+       "id": "c10-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Das Spektrum einer weißen LED-Lampe zeigt einen schmalen, hellen Bereich im Blauen, dann eine dunklere Lücke im Blaugrünen und ein breites Band von Grün bis Rot. Deuten Sie, was das über die Lampe verrät.",
+       "e": [
+        "die Lampe ist weder ein Glühkörper (kein gleichmäßig verlaufendes Spektrum) noch eine Gasentladung (keine einzelnen Linien)",
+        "der blaue Anteil stammt von einer blauen Leuchtdiode",
+        "ein Leuchtstoff wandelt einen Teil des blauen Lichts in ein breites gelbliches Band um",
+        "Blau und Gelb zusammen wirken auf das Auge weiß, obwohl Wellenlängen fehlen"
+       ]
+      },
+      {
+       "id": "c10-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Glühlampe wird mit einem Dimmer immer schwächer gestellt. Sagen Sie begründet voraus, wie sich ihr Spektrum ändert.",
+       "e": [
+        "es bleibt kontinuierlich, der Glühdraht ist weiterhin ein dichter, heißer Körper",
+        "der Draht wird kühler; das ganze Spektrum wird lichtschwächer",
+        "der blaue und violette Teil nimmt dabei stärker ab als der rote: Das Licht wird rötlicher",
+        "bei sehr kleiner Spannung glüht der Draht nur noch dunkelrot oder gar nicht mehr sichtbar, strahlt aber noch Infrarot ab"
+       ]
+      },
+      {
+       "id": "c10-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Aus den dunklen Linien im Sonnenspektrum kann man ablesen, aus welchen Stoffen das Sonneninnere besteht.“",
+       "e": [
+        "falsch: Die Absorptionslinien entstehen in den äußeren, kühleren Gasschichten der Sonne",
+        "das Innere ist dicht und nicht direkt zu sehen; sein Licht erreicht uns nur als kontinuierliches Spektrum der tieferen Schichten",
+        "das Spektrum zeigt also die Zusammensetzung der Sonnenatmosphäre",
+        "auf das Innere schließt man nur mit zusätzlichen Modellannahmen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-g-3-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Einige dunkle Linien im Sonnenspektrum werden deutlich stärker, wenn die Sonne tief über dem Horizont steht; die meisten anderen ändern sich nicht. Deuten Sie die Beobachtung.",
+       "e": [
+        "diese Linien entstehen nicht auf der Sonne, sondern in der Erdatmosphäre (z. B. durch Sauerstoff und Wasserdampf)",
+        "bei tiefer Sonne durchläuft das Licht einen viel längeren Weg durch die Luft und wird dort stärker absorbiert",
+        "Linien der Sonnenatmosphäre hängen nicht vom Sonnenstand ab",
+        "so lassen sich irdische und solare Linien unterscheiden – wichtig, bevor man auf Stoffe der Sonne schließt"
+       ]
+      },
+      {
+       "id": "c10-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob man mit einem Spektroskop herausfinden kann, ob ein Ring aus massivem Gold oder aus vergoldetem Messing besteht.",
+       "e": [
+        "nicht durch bloßes Betrachten: Ein kalter Ring sendet kein Linienspektrum aus; reflektiertes Licht zeigt nur seine Farbe",
+        "für eine Spektralanalyse müsste man Material verdampfen und zum Leuchten bringen, z. B. mit einem Funken oder Laser",
+        "selbst dann erfasst man nur die Oberfläche, und die ist bei beiden Ringen aus Gold",
+        "man müsste also an einer Stelle unter die Oberfläche gehen und den Ring dabei beschädigen"
+       ]
+      },
+      {
+       "id": "c10-g-3-3",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Für ein leuchtendes Rot und ein leuchtendes Grün im Feuerwerk verwendet man Strontium- und Bariumsalze statt glühender Eisen- oder Kohleteilchen. Beurteilen Sie diese Wahl.",
+       "e": [
+        "sinnvoll: Glühende Teilchen liefern ein kontinuierliches Spektrum; ihre Farbe hängt nur von der Temperatur ab und reicht von Rot über Gelb bis Weiß",
+        "ein reines Grün ist mit glühenden Körpern unmöglich",
+        "verdampfte Metallsalze leuchten als Gas mit Linien an festen Stellen: Strontium vor allem rot, Barium grün",
+        "die Farbe wird also durch den Stoff festgelegt und lässt sich gezielt wählen"
+       ]
+      },
+      {
+       "id": "c10-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Spektroskop-App für das Smartphone wirbt: „Bestimme die Zusammensetzung jeder Lampe.“ Beurteilen Sie dieses Versprechen.",
+       "e": [
+        "nur zum Teil haltbar",
+        "bei Gasentladungslampen lassen sich typische Linien (z. B. von Quecksilber, Natrium, Neon) erkennen, wenn die App kalibriert ist",
+        "bei Glühlampen zeigt das kontinuierliche Spektrum nur etwas über die Temperatur, nicht über das Material",
+        "bei LEDs erkennt man die Bauart, aber keine Elemente; außerdem begrenzen Auflösung der Kamera und ihr Infrarotfilter die Messung"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

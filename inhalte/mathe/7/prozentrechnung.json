@@ -1,0 +1,1572 @@
+{
+ "fach": "mathe",
+ "stufe": "7",
+ "titel": "Prozent- und Zinsrechnung",
+ "quelle": "Lerntheke 7/prozentrechnung (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Brüche kürzen, erweitern, als Dezimalzahl, ordnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel $\\frac{2}{3} = \\frac{8}{12}$, warum sich der Wert eines Bruchs beim Erweitern nicht ändert.",
+       "e": [
+        "Beide Brüche beschreiben dieselbe Menge, nur feiner eingeteilt",
+        "Bild: Eine Pizza in 3 Stücke, davon 2 – zerschneidet man jedes Stück in 4 Teile, sind es 12 Stücke, davon 8",
+        "Zähler und Nenner werden mit derselben Zahl (4) multipliziert: Es gibt viermal so viele Teile, jedes ist aber nur ein Viertel so groß"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $\\frac{24}{60}$ vollständig kürzt.",
+       "e": [
+        "Ergebnis: $\\frac{24}{60} = \\frac{2}{5}$",
+        "Zähler und Nenner durch dieselbe Zahl teilen, am schnellsten durch den größten gemeinsamen Teiler 12",
+        "Auch schrittweise: $\\frac{24}{60} = \\frac{12}{30} = \\frac{6}{15} = \\frac{2}{5}$ (durch 2, durch 2, durch 3)",
+        "Vollständig gekürzt, wenn Zähler und Nenner außer 1 keinen gemeinsamen Teiler mehr haben"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib $\\frac{3}{25}$, $\\frac{9}{50}$ und $\\frac{1}{8}$ als Dezimalzahl an.",
+       "e": [
+        "$\\frac{3}{25} = \\frac{12}{100} = 0{,}12$ (mit 4 erweitern)",
+        "$\\frac{9}{50} = \\frac{18}{100} = 0{,}18$ (mit 2 erweitern)",
+        "$\\frac{1}{8} = \\frac{125}{1000} = 0{,}125$ (mit 125 erweitern oder $1 : 8$ schriftlich teilen)"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne zu rechnen, dass $\\frac{3}{7}$ größer ist als $\\frac{3}{8}$.",
+       "e": [
+        "Beide Brüche haben denselben Zähler: Man nimmt jeweils 3 Teile",
+        "Ein Siebtel ist größer als ein Achtel, weil das Ganze in weniger Teile geteilt wird",
+        "3 große Teile sind mehr als 3 kleine Teile"
+       ],
+       "fv": "„Größerer Nenner, größerer Bruch“ – dabei bedeutet ein größerer Nenner kleinere Teile."
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Lea kürzt $\\frac{16}{64}$, indem sie die beiden Sechsen streicht, und erhält $\\frac{1}{4}$. Nimm Stellung.",
+       "e": [
+        "Das Ergebnis stimmt zufällig: $\\frac{16}{64} = \\frac{1}{4}$ (durch 16 kürzen)",
+        "Das Verfahren ist falsch: Kürzen heißt, Zähler und Nenner durch dieselbe Zahl zu teilen, nicht Ziffern zu streichen",
+        "Gegenbeispiel: In $\\frac{12}{24}$ die Zweien streichen ergibt $\\frac{1}{4}$, richtig ist aber $\\frac{12}{24} = \\frac{1}{2}$"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ordne die Zahlen $0{,}7$, $\\frac{2}{3}$, $\\frac{3}{4}$ und $0{,}69$ der Größe nach.",
+       "e": [
+        "$\\frac{2}{3} < 0{,}69 < 0{,}7 < \\frac{3}{4}$",
+        "Alles als Dezimalzahl: $\\frac{2}{3} = 0{,}666\\ldots$ und $\\frac{3}{4} = 0{,}75$",
+        "$\\frac{2}{3}$ ist kleiner als $0{,}69$, weil $0{,}666\\ldots$ schon an der zweiten Nachkommastelle kleiner ist"
+       ],
+       "fv": "$\\frac{2}{3}$ wird auf $0{,}7$ gerundet und dann für gleich groß wie $0{,}7$ oder größer als $0{,}69$ gehalten."
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Schreibe $0{,}35$ und $0{,}075$ als vollständig gekürzte Brüche.",
+       "e": [
+        "$0{,}35 = \\frac{35}{100} = \\frac{7}{20}$ (durch 5 kürzen)",
+        "$0{,}075 = \\frac{75}{1000} = \\frac{3}{40}$ (durch 25 kürzen)",
+        "Die letzte Nachkommastelle bestimmt den Nenner: Hundertstel bzw. Tausendstel"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Ben sagt: „$-\\frac{3}{4}$ ist größer als $-\\frac{2}{3}$, weil $\\frac{3}{4}$ größer ist als $\\frac{2}{3}$.“ Beurteile Bens Aussage.",
+       "e": [
+        "Falsch: $-\\frac{3}{4} < -\\frac{2}{3}$",
+        "$-\\frac{3}{4} = -0{,}75$ liegt auf der Zahlengeraden weiter links als $-\\frac{2}{3} = -0{,}666\\ldots$",
+        "Bei negativen Zahlen ist die Zahl mit dem größeren Betrag die kleinere"
+       ],
+       "fv": "Die Reihenfolge der Beträge wird ohne Nachdenken auf negative Zahlen übertragen."
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Jeden Bruch kann man als Dezimalzahl schreiben, indem man ihn auf 10, 100 oder 1000 erweitert.“",
+       "e": [
+        "Falsch, das geht nicht immer",
+        "Gegenbeispiel $\\frac{1}{6}$: Kein Vielfaches von 6 ist 10, 100 oder 1000, weil diese Zahlen nicht durch 3 teilbar sind",
+        "Teilen liefert trotzdem eine Dezimalzahl: $1 : 6 = 0{,}1666\\ldots$, sie bricht aber nicht ab",
+        "Erweitern auf 10, 100, 1000 … klappt nur, wenn der vollständig gekürzte Nenner nur die Teiler 2 und 5 enthält (z. B. 4, 8, 20, 25)"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Wenn man zu Zähler und Nenner dieselbe Zahl addiert, bleibt der Wert des Bruchs gleich – wie beim Erweitern.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $\\frac{1}{2}$ wird zu $\\frac{1+1}{2+1} = \\frac{2}{3}$, und $\\frac{2}{3}$ ist größer als $\\frac{1}{2}$",
+        "Beim Erweitern wird multipliziert: Anzahl und Größe der Teile ändern sich passend zueinander",
+        "Nur beim Wert 1 (z. B. $\\frac{3}{3}$ zu $\\frac{5}{5}$) oder beim Addieren von 0 bleibt der Wert gleich"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „In der Reihe $\\frac{1}{2}$, $\\frac{2}{3}$, $\\frac{3}{4}$, $\\frac{4}{5}$, … wird jeder Bruch größer, aber keiner erreicht 1.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Zum Ganzen fehlt jeweils genau ein Teil: $\\frac{1}{2}$, $\\frac{1}{3}$, $\\frac{1}{4}$, $\\frac{1}{5}$, …",
+        "Diese fehlenden Teile werden immer kleiner, also werden die Brüche immer größer",
+        "Es fehlt aber immer ein Teil, deshalb bleibt jeder Bruch kleiner als 1 (z. B. $\\frac{99}{100} = 0{,}99$)"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Auf einem Messbecher sind nur Striche für Viertelliter. Beurteile, wie genau man damit $\\frac{2}{3}$ Liter abmessen kann.",
+       "e": [
+        "Nicht genau, nur ungefähr",
+        "$\\frac{2}{3} = 0{,}666\\ldots$ liegt zwischen den Strichen $\\frac{2}{4} = 0{,}5$ und $\\frac{3}{4} = 0{,}75$",
+        "Am nächsten liegt $\\frac{3}{4}$ Liter, der Unterschied ist $\\frac{1}{12}$ Liter (etwa 83 ml)",
+        "Genau ginge es mit Zwölftel-Strichen, denn $\\frac{2}{3} = \\frac{8}{12}$ und $\\frac{3}{4} = \\frac{9}{12}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Anteile und Bruchteile von Größen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $\\frac{3}{8}$ von 2 kg berechnest.",
+       "e": [
+        "Ergebnis: 750 g (oder 0,75 kg)",
+        "2 kg in Gramm umwandeln: 2000 g",
+        "Erst ein Achtel: $2000 : 8 = 250$, dann drei Achtel: $250 \\cdot 3 = 750$"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Angabe „Zwei Drittel der Klasse kommen mit dem Bus“ über die Klasse aussagt.",
+       "e": [
+        "Teilt man die Klasse in 3 gleich große Gruppen, kommen 2 dieser Gruppen mit dem Bus",
+        "Ein Drittel der Klasse kommt anders zur Schule",
+        "Die Angabe nennt keine Anzahl: Bei 27 Kindern sind es 18, bei 30 Kindern 20"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein Fußballspiel dauert 90 Minuten. Gib an, welcher Anteil des Spiels nach 30 Minuten und nach 75 Minuten vorbei ist.",
+       "e": [
+        "Nach 30 Minuten: $\\frac{30}{90} = \\frac{1}{3}$",
+        "Nach 75 Minuten: $\\frac{75}{90} = \\frac{5}{6}$ (durch 15 kürzen)",
+        "Anteil = Teil geteilt durch das Ganze, beides in derselben Einheit"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Jonas soll $\\frac{3}{4}$ von 60 € berechnen und erhält 80 €. Begründe ohne zu rechnen, dass das nicht stimmen kann.",
+       "e": [
+        "$\\frac{3}{4}$ ist weniger als das Ganze, das Ergebnis muss also kleiner als 60 € sein",
+        "Richtig: $60 : 4 = 15$ und $15 \\cdot 3 = 45$, also 45 €",
+        "Jonas hat vermutlich durch 3 geteilt und mit 4 multipliziert ($60 : 3 \\cdot 4 = 80$)"
+       ],
+       "fv": "Zähler und Nenner werden beim Rechnen vertauscht."
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Lena hat $\\frac{3}{5}$ ihres Buches gelesen, das sind 180 Seiten. Bestimme, wie viele Seiten das Buch hat.",
+       "e": [
+        "Das Buch hat 300 Seiten",
+        "$\\frac{3}{5}$ sind 180 Seiten, also ist $\\frac{1}{5}$ ein Drittel davon: $180 : 3 = 60$ Seiten",
+        "Das Ganze sind $\\frac{5}{5}$: $60 \\cdot 5 = 300$",
+        "Probe: $\\frac{3}{5}$ von 300 sind $300 : 5 \\cdot 3 = 180$"
+       ],
+       "fv": "Es wird $\\frac{3}{5}$ von 180 berechnet (108), obwohl 180 der Teil und nicht das Ganze ist."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mira berechnet den Anteil von 40 cm an 2 m so: $\\frac{40}{2} = 20$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $\\frac{1}{5}$",
+        "Teil und Ganzes müssen in derselben Einheit stehen: 2 m = 200 cm, also $\\frac{40}{200} = \\frac{1}{5}$",
+        "Plausibilität: Ein Teil ist kleiner als das Ganze, der Anteil muss also kleiner als 1 sein – 20 kann nicht stimmen"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Eine 0,75-l-Flasche Schorle besteht zu einem Drittel aus Apfelsaft, eine 1,5-l-Flasche zu einem Viertel. Tim sagt: „In der kleinen Flasche ist mehr Apfelsaft, weil ein Drittel mehr ist als ein Viertel.“ Beurteile Tims Aussage.",
+       "e": [
+        "Falsch: In der großen Flasche ist mehr Apfelsaft",
+        "Klein: $\\frac{1}{3}$ von 0,75 l sind 0,25 l; groß: $\\frac{1}{4}$ von 1,5 l sind 0,375 l",
+        "Ein Anteil sagt nur etwas über die Menge, wenn man weiß, wovon er genommen wird – hier sind die Ganzen verschieden groß"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "In einer Klasse mit 24 Kindern kommt die Hälfte mit dem Rad und ein Drittel zu Fuß, die übrigen mit dem Bus. Bestimme, welcher Anteil der Klasse mit dem Bus kommt.",
+       "e": [
+        "$\\frac{1}{6}$ der Klasse, das sind 4 Kinder",
+        "$\\frac{1}{2} + \\frac{1}{3} = \\frac{3}{6} + \\frac{2}{6} = \\frac{5}{6}$, es bleibt $1 - \\frac{5}{6} = \\frac{1}{6}$",
+        "Auch über Anzahlen: 12 mit dem Rad, 8 zu Fuß, $24 - 20 = 4$ und $\\frac{4}{24} = \\frac{1}{6}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Bruchteil einer Größe ist immer kleiner als die Größe selbst.“",
+       "e": [
+        "Falsch, sie stimmt nur für Brüche kleiner als 1",
+        "Gegenbeispiel: $\\frac{5}{4}$ von 20 € sind $20 : 4 \\cdot 5 = 25$ €, also mehr als 20 €",
+        "$\\frac{4}{4}$ ist genau das Ganze, jeder Bruch über 1 ist mehr als das Ganze"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, welche Bruchteile einer Stunde man in ganzen Minuten angeben kann.",
+       "e": [
+        "Genau die, deren vollständig gekürzter Nenner ein Teiler von 60 ist",
+        "Beispiele: $\\frac{1}{4}$ h = 15 min, $\\frac{2}{3}$ h = 40 min, $\\frac{7}{12}$ h = 35 min",
+        "Gegenbeispiele: $\\frac{3}{8}$ h = 22,5 min, $\\frac{1}{7}$ h sind etwa 8,6 min",
+        "Grund: $\\frac{1}{n}$ Stunde sind $60 : n$ Minuten – das ist nur für Teiler von 60 eine ganze Zahl"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Wenn $\\frac{2}{5}$ eines Kanisters 12 l sind, dann sind $\\frac{4}{10}$ des Kanisters 24 l.“",
+       "e": [
+        "Falsch: $\\frac{4}{10}$ des Kanisters sind ebenfalls 12 l",
+        "$\\frac{4}{10}$ ist $\\frac{2}{5}$ erweitert, beide Brüche haben denselben Wert",
+        "Kontrolle: Der Kanister fasst $12 : 2 \\cdot 5 = 30$ l, und $\\frac{4}{10}$ von 30 l sind $30 : 10 \\cdot 4 = 12$ l"
+       ],
+       "fv": "Beim Erweitern wird der Bruch angeblich „doppelt so groß“, weil Zähler und Nenner größer werden."
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Tom trainiert dreimal pro Woche je 2 Stunden und sagt: „Ein Drittel meiner Freizeit verbringe ich mit Sport.“ Beurteile, ob das stimmen kann.",
+       "e": [
+        "Es kommt darauf an, wie viel Freizeit Tom pro Woche hat – das muss man abschätzen",
+        "Stimmt genau, wenn Tom $3 \\cdot 6 = 18$ Stunden Freizeit pro Woche hat, also etwa zweieinhalb Stunden pro Tag",
+        "Annahme z. B. 3 h an Schultagen und 8 h an Wochenendtagen: $15 + 16 = 31$ h, dann ist Sport nur etwa $\\frac{1}{5}$",
+        "Das Ergebnis hängt auch davon ab, was als Freizeit zählt (Hausaufgaben, Fahrzeiten)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Dezimalzahlen ohne Taschenrechner",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $0{,}3 \\cdot 0{,}4$ ohne Taschenrechner berechnest.",
+       "e": [
+        "Ergebnis: $0{,}12$",
+        "Erst ohne Komma rechnen: $3 \\cdot 4 = 12$",
+        "Die Faktoren haben zusammen zwei Nachkommastellen, also auch das Ergebnis: $0{,}12$",
+        "Kontrolle: Zehntel mal Zehntel ergibt Hundertstel"
+       ],
+       "fv": "$0{,}3 \\cdot 0{,}4 = 1{,}2$ – das Ergebnis wäre dann größer als beide Faktoren."
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum sich beim Multiplizieren mit 100 das Komma um zwei Stellen nach rechts verschiebt.",
+       "e": [
+        "Jede Ziffer wird hundertmal so viel wert und rückt in der Stellenwerttafel zwei Stellen nach links",
+        "Beispiel $0{,}35 \\cdot 100$: 3 Zehntel werden zu 3 Zehnern, 5 Hundertstel zu 5 Einern, also 35",
+        "Die Ziffern bleiben, nur ihr Stellenwert ändert sich – deshalb sieht es aus, als wandere das Komma"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Entscheide mit einem Überschlag, ob $19{,}8 \\cdot 5{,}1$ ungefähr 10, 100 oder 1000 ergibt.",
+       "e": [
+        "Ungefähr 100",
+        "Überschlag: $20 \\cdot 5 = 100$",
+        "Genau: $19{,}8 \\cdot 5{,}1 = 100{,}98$"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel $3{,}075$, welchen Wert die Ziffern nach dem Komma haben.",
+       "e": [
+        "0 Zehntel, 7 Hundertstel, 5 Tausendstel",
+        "$3{,}075 = 3 + \\frac{7}{100} + \\frac{5}{1000} = 3 + \\frac{75}{1000}$",
+        "Die Null ist nötig: Ohne sie stünde $3{,}75$ da, also 7 Zehntel statt 7 Hundertstel"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Finn rechnet $0{,}6 + 0{,}25 = 0{,}31$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $0{,}6 + 0{,}25 = 0{,}85$",
+        "Finn rechnet die Ziffern nach dem Komma wie ganze Zahlen ($6 + 25 = 31$)",
+        "Man muss gleiche Stellenwerte addieren, also Komma unter Komma: $0{,}60 + 0{,}25$",
+        "Überschlag: Schon $0{,}6$ allein ist größer als $0{,}31$"
+       ],
+       "fv": "Die Nachkommastellen werden als eigene ganze Zahl gelesen („null Komma sechs“ wie 6, „null Komma fünfundzwanzig“ wie 25)."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Bestimme ohne Taschenrechner, wie viele 0,15 m lange Streifen man von 4,5 m Klebeband abschneiden kann.",
+       "e": [
+        "30 Streifen",
+        "Gesucht ist $4{,}5 : 0{,}15$",
+        "Beide Zahlen mit 100 multiplizieren, das Ergebnis bleibt gleich: $450 : 15 = 30$",
+        "Probe: $30 \\cdot 0{,}15 = 4{,}5$"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Ein Heft kostet 0,85 €. Lea rechnet für 12 Hefte und erhält 102 €. Prüfe Leas Ergebnis mit einem Überschlag.",
+       "e": [
+        "Das kann nicht stimmen: Jedes Heft kostet weniger als 1 €, 12 Hefte also weniger als 12 €",
+        "Richtig: $12 \\cdot 0{,}85 = 10{,}20$, also 10,20 €",
+        "Lea hat wohl $12 \\cdot 85 = 1020$ gerechnet und nur eine statt zwei Nachkommastellen abgetrennt – ihr Ergebnis ist zehnmal zu groß"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Lena teilt eine Zahl durch 1000, multipliziert das Ergebnis mit 10 und erhält $0{,}36$. Bestimme die Zahl.",
+       "e": [
+        "Die Zahl ist 36",
+        "Rückwärts rechnen: $0{,}36 : 10 = 0{,}036$ und $0{,}036 \\cdot 1000 = 36$",
+        "Kürzer: Durch 1000 und dann mal 10 ist insgesamt durch 100, also $0{,}36 \\cdot 100 = 36$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Regel: „Beim Multiplizieren zweier Dezimalzahlen hat das Ergebnis so viele Nachkommastellen wie beide Faktoren zusammen.“",
+       "e": [
+        "Die Regel stimmt nur, bevor man Endnullen weglässt",
+        "Gegenbeispiel: $0{,}5 \\cdot 0{,}4$: $5 \\cdot 4 = 20$, mit zwei Nachkommastellen $0{,}20 = 0{,}2$ – am Ende nur eine Nachkommastelle",
+        "Ebenso $2{,}5 \\cdot 0{,}4 = 1{,}00 = 1$, gar keine Nachkommastelle",
+        "Richtig: Das Komma zuerst nach der Regel setzen, erst danach Endnullen streichen"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Erkläre, warum man beim Addieren von Dezimalzahlen Komma unter Komma schreibt, beim Multiplizieren aber nicht.",
+       "e": [
+        "Beim Addieren dürfen nur gleiche Stellenwerte zusammengezählt werden (Zehntel zu Zehnteln …), deshalb müssen die Kommas untereinander stehen",
+        "Beim Multiplizieren rechnet man zuerst ohne Komma, die Lage der Ziffern ist dafür egal",
+        "Das Komma ergibt sich danach aus den Stellenwerten: Zehntel mal Hundertstel sind Tausendstel – deshalb zählt man die Nachkommastellen zusammen"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Jan überschlägt $0{,}48 \\cdot 0{,}52$ mit $0 \\cdot 1 = 0$. Beurteile Jans Überschlag.",
+       "e": [
+        "Ungeeignet: Rundet man so kleine Zahlen auf ganze Zahlen, geht fast alles verloren",
+        "Besser auf Zehntel runden: $0{,}5 \\cdot 0{,}5 = 0{,}25$",
+        "Genau: $0{,}48 \\cdot 0{,}52 = 0{,}2496$, also fast $0{,}25$",
+        "Ein Überschlag sollte die Größenordnung erhalten – man rundet auf die erste Stelle, die keine Null ist"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine 1-Cent-Münze ist 1,67 mm dick, der Kölner Dom ist etwa 157 m hoch. Beurteile die Aussage: „Ein Stapel aus 1000 € in 1-Cent-Münzen wäre höher als der Kölner Dom.“",
+       "e": [
+        "Die Aussage stimmt, der Stapel wäre etwa 167 m hoch",
+        "1000 € sind $1000 \\cdot 100 = 100\\,000$ Münzen",
+        "Höhe: $100\\,000 \\cdot 1{,}67$ mm $= 167\\,000$ mm $= 167$ m (durch 1000 für mm in m)",
+        "Annahme: Der Stapel steht gerade und die Münzen liegen ohne Lücken aufeinander"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Dreisatz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "In 100 ml Orangensaft sind 9 g Zucker. Beschreibe, wie du mit dem Dreisatz berechnest, wie viel Zucker in einem 250-ml-Glas ist.",
+       "e": [
+        "Ergebnis: 22,5 g Zucker",
+        "Proportional: doppelt so viel Saft, doppelt so viel Zucker – links und rechts dieselben Rechenzeichen",
+        "Geschickter Zwischenschritt über 50 ml: 100 ml → 9 g, durch 2: 50 ml → 4,5 g, mal 5: 250 ml → 22,5 g",
+        "Auch möglich: 250 ml sind das 2,5-Fache von 100 ml, also $9 \\cdot 2{,}5 = 22{,}5$"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Auf einem Preisschild steht „500 g: 3,20 € (100 g = 0,64 €)“. Erkläre, wozu die Angabe für 100 g dient.",
+       "e": [
+        "Sie zeigt den Preis für eine einheitliche Menge, den Grundpreis",
+        "So kann man Packungen verschiedener Größe vergleichen, ohne selbst zu rechnen",
+        "Berechnet wird sie mit einem Dreisatz-Schritt: 500 g → 3,20 €, durch 5: 100 g → 0,64 €",
+        "Das setzt voraus, dass der Preis proportional zur Menge ist"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für eine Museumsführung zahlt eine Klasse einen festen Preis. Bei 24 Kindern zahlt jedes Kind 5 €. Berechne mit dem Dreisatz, wie viel jedes Kind bei 30 Kindern zahlt.",
+       "e": [
+        "Jedes Kind zahlt 4 €",
+        "Antiproportional: mehr Kinder, weniger pro Kind – rechts steht die Gegenoperation",
+        "24 Kinder → 5 €, durch 4: 6 Kinder → 20 €, mal 5: 30 Kinder → 4 €",
+        "Probe: $24 \\cdot 5 = 120$ und $30 \\cdot 4 = 120$, der Gesamtpreis bleibt 120 €"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "6 Flaschen Wasser kosten 3,90 €. Bestimme mit dem Dreisatz, wie viele Flaschen man für 9,10 € bekommt.",
+       "e": [
+        "14 Flaschen",
+        "Gesucht ist die Anzahl, deshalb steht der Preis links: 3,90 € → 6 Flaschen",
+        "Durch 3: 1,30 € → 2 Flaschen, mal 7: 9,10 € → 14 Flaschen",
+        "Probe: Eine Flasche kostet 0,65 €, und $14 \\cdot 0{,}65 = 9{,}10$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "1,5 kg Äpfel kosten 3 €. Ole rechnet: „1 kg kostet $3 : 1{,}5 = 0{,}5$, also 0,50 €, und 4 kg kosten 2 €.“ Nimm Stellung.",
+       "e": [
+        "Falsch, 1 kg kostet 2 € und 4 kg kosten 8 €",
+        "$3 : 1{,}5 = 30 : 15 = 2$ – Ole hat $1{,}5 : 3 = 0{,}5$ gerechnet",
+        "Plausibilität: 4 kg sind mehr als 1,5 kg und müssen mehr als 3 € kosten",
+        "Auch: 1 kg ist zwei Drittel von 1,5 kg, kostet also zwei Drittel von 3 €"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Umkehrung",
+       "k": "K4",
+       "f": "In je 100 g einer Nussmischung sind 18 g Mandeln. Lisa findet in ihrer Tüte 27 g Mandeln. Bestimme, wie viel die ganze Tüte wiegt.",
+       "e": [
+        "Die Tüte wiegt 150 g",
+        "Gesucht ist das Ganze, deshalb steht die Mandelmenge links: 18 g → 100 g",
+        "Durch 2: 9 g → 50 g, mal 3: 27 g → 150 g",
+        "Plausibilität: Die Tüte muss mehr als 100 g wiegen, weil sie mehr als 18 g Mandeln enthält"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Bei 30 Büchern pro Regalbrett braucht man 8 Bretter. Tom rechnet mit dem Dreisatz, dass man bei 20 Büchern pro Brett $5\\frac{1}{3}$ Bretter braucht. Prüfe Toms Ergebnis mit einer Probe.",
+       "e": [
+        "Falsch, man braucht 12 Bretter",
+        "Probe über die Gesamtzahl der Bücher: $30 \\cdot 8 = 240$, aber $20 \\cdot 5\\frac{1}{3}$ sind nur etwa 107 Bücher",
+        "Die Funktion ist antiproportional: weniger Bücher pro Brett, mehr Bretter – Tom hat wie bei einer proportionalen Funktion gerechnet",
+        "Richtig: $240 : 20 = 12$"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "12 m Stoff kosten 54 €. Berechne mit dem Dreisatz den Preis für 2,5 m.",
+       "e": [
+        "2,5 m kosten 11,25 €",
+        "Proportional: links und rechts dieselben Rechenzeichen",
+        "Über 0,5 m: 12 m → 54 €, durch 24: 0,5 m → 2,25 €, mal 5: 2,5 m → 11,25 €",
+        "Oder über 1 m: $54 : 12 = 4{,}50$ und $4{,}50 \\cdot 2{,}5 = 11{,}25$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Im Dreisatz darf man zwei Zeilen addieren, links und rechts.“",
+       "e": [
+        "Die Aussage stimmt nur bei proportionalen Funktionen",
+        "Proportional: 2 kg → 5 € und 3 kg → 7,50 € ergeben 5 kg → 12,50 € (richtig, 2,50 € pro kg)",
+        "Antiproportional: 2 Helfer → 6 h und 3 Helfer → 4 h würden 5 Helfer → 10 h ergeben – richtig sind 2,4 h",
+        "Grund: Bei proportionalen Funktionen ist der Wert pro Einheit gleich, also gehört zur Summe links die Summe rechts"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "3 gleiche Drucker drucken in 4 Minuten zusammen 360 Seiten. Bestimme, wie viele Seiten 5 dieser Drucker in 6 Minuten drucken.",
+       "e": [
+        "900 Seiten",
+        "Zwei Dreisätze nacheinander, beide proportional",
+        "Erst die Drucker: 1 Drucker druckt in 4 Minuten 120 Seiten, 5 Drucker drucken in 4 Minuten 600 Seiten",
+        "Dann die Zeit: in 1 Minute 150 Seiten, in 6 Minuten 900 Seiten"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Bei einer Verkehrszählung fahren in 10 Minuten 3 Lkw vorbei. Ole rechnet mit dem Dreisatz hoch: „An einem Tag fahren hier 432 Lkw vorbei.“ Beurteile Oles Vorgehen.",
+       "e": [
+        "Gerechnet ist richtig: Ein Tag hat 1440 Minuten, $3 \\cdot 144 = 432$",
+        "Das Modell nimmt an, dass den ganzen Tag gleichmäßig viele Lkw fahren – nachts und am Wochenende sind es aber deutlich weniger",
+        "10 Minuten sind eine sehr kurze Zählung, schon ein Lkw mehr oder weniger ändert das Ergebnis stark",
+        "Besser: länger und zu verschiedenen Tageszeiten zählen und das Ergebnis nur als grobe Schätzung angeben"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Bei einer proportionalen Funktion gehört zu 100 der Wert 60. Untersuche, für welche ganzen Zahlen links im Dreisatz auch rechts eine ganze Zahl steht.",
+       "e": [
+        "Genau für die Vielfachen von 5",
+        "Kleinster geschickter Zwischenschritt: durch 20, also 5 → 3 (100 und 60 sind beide durch 20 teilbar)",
+        "Von 5 → 3 aus erreicht man jedes Vielfache von 5 mit ganzen Zahlen, z. B. 35 → 21",
+        "Andere Werte führen zu Kommazahlen, z. B. 1 → 0,6 oder 7 → 4,2"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Prozentrechnung",
+   "titel": "Bruch, Dezimalzahl und Prozent",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Angabe „35 %“ bedeutet.",
+       "e": [
+        "35 % bedeutet 35 von 100, also 35 Hundertstel: $35\\,\\% = \\frac{35}{100} = 0{,}35$",
+        "„Prozent“ heißt „von Hundert“; 100 % ist das Ganze",
+        "Beispiel: 35 % einer Gruppe – von 100 Kindern wären es 35, von 20 Kindern 7"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib $\\frac{9}{20}$, $\\frac{4}{5}$ und $\\frac{7}{4}$ in Prozent an.",
+       "e": [
+        "$\\frac{9}{20} = \\frac{45}{100} = 45\\,\\%$ (mit 5 erweitern)",
+        "$\\frac{4}{5} = \\frac{80}{100} = 80\\,\\%$ (mit 20 erweitern)",
+        "$\\frac{7}{4} = \\frac{175}{100} = 175\\,\\%$ (mit 25 erweitern) – mehr als ein Ganzes, also über 100 %"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du $0{,}045$ in Prozent und $2{,}5\\,\\%$ in eine Dezimalzahl umwandelst.",
+       "e": [
+        "Dezimalzahl → Prozent: mal 100, das Komma rückt zwei Stellen nach rechts: $0{,}045 = 4{,}5\\,\\%$",
+        "Prozent → Dezimalzahl: durch 100, das Komma rückt zwei Stellen nach links: $2{,}5\\,\\% = 0{,}025$",
+        "Grund: $1\\,\\% = \\frac{1}{100} = 0{,}01$"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Streifen ist in 8 gleich große Teile geteilt, 3 Teile sind gefärbt. Gib den gefärbten Anteil in Prozent an.",
+       "e": [
+        "37,5 %",
+        "ein Achtel ist $100\\,\\% : 8 = 12{,}5\\,\\%$, drei Achtel sind $3 \\cdot 12{,}5\\,\\% = 37{,}5\\,\\%$",
+        "oder: $\\frac{3}{8} = 3 : 8 = 0{,}375 = 37{,}5\\,\\%$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mia schreibt: $0{,}7 = 7\\,\\%$ und $3\\,\\% = 0{,}3$. Nimm Stellung.",
+       "e": [
+        "Beides ist falsch: $0{,}7 = 70\\,\\%$ und $3\\,\\% = 0{,}03$",
+        "Mia verschiebt das Komma nur um eine Stelle statt um zwei",
+        "Probe mit Brüchen: $0{,}7 = \\frac{7}{10} = \\frac{70}{100}$ und $3\\,\\% = \\frac{3}{100}$"
+       ],
+       "fv": "Die Ziffern werden einfach übernommen („0,7 sind 7 %“)."
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Drittel sind 33 %.“",
+       "e": [
+        "Nur ungefähr: $\\frac{1}{3} = 0{,}333\\ldots = 33{,}3\\ldots\\,\\%$",
+        "33 % ist gerundet: Drei Drittel ergeben 100 %, aber $3 \\cdot 33\\,\\% = 99\\,\\%$",
+        "genauer ist $33{,}3\\,\\%$; beim Rechnen ist $\\frac{1}{3}$ am genauesten"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Beim Basketball trifft Ida 22 von 25 Freiwürfen, Ole 35 von 40. Bestimme, wer prozentual besser getroffen hat.",
+       "e": [
+        "Ida, aber nur knapp: 88 % gegen 87,5 %",
+        "Ida: $\\frac{22}{25} = \\frac{88}{100} = 88\\,\\%$ (mit 4 erweitern)",
+        "Ole: $\\frac{35}{40} = \\frac{7}{8} = 87{,}5\\,\\%$",
+        "Prozent machen Anteile mit verschiedenen Ganzen vergleichbar"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Gib zu $0{,}2\\,\\%$ und zu $250\\,\\%$ jeweils einen gekürzten Bruch an.",
+       "e": [
+        "$0{,}2\\,\\% = 0{,}002 = \\frac{2}{1000} = \\frac{1}{500}$",
+        "$250\\,\\% = 2{,}5 = \\frac{250}{100} = \\frac{5}{2}$",
+        "Weg: durch 100 teilen (Komma zwei Stellen nach links), als Bruch schreiben, kürzen",
+        "250 % ist mehr als ein Ganzes: Der Bruch ist größer als 1"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, welche Brüche man als Prozentangabe ohne Komma schreiben kann.",
+       "e": [
+        "Genau die Brüche, die man auf Hundertstel erweitern oder kürzen kann",
+        "der gekürzte Nenner muss in 100 aufgehen: 1, 2, 4, 5, 10, 20, 25, 50 oder 100",
+        "Beispiele: $\\frac{3}{25} = 12\\,\\%$, aber $\\frac{1}{8} = 12{,}5\\,\\%$ und $\\frac{1}{3} = 33{,}3\\ldots\\,\\%$",
+        "erst kürzen: $\\frac{3}{12} = \\frac{1}{4} = 25\\,\\%$ geht, obwohl 12 nicht in 100 aufgeht"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Darstellung wechseln",
+       "k": "K3",
+       "f": "Gib einen Bruch an, der zwischen 12 % und 13 % liegt.",
+       "e": [
+        "z. B. $\\frac{1}{8} = 12{,}5\\,\\%$",
+        "Weg: $12\\,\\% = \\frac{24}{200}$ und $13\\,\\% = \\frac{26}{200}$, dazwischen liegt $\\frac{25}{200} = \\frac{1}{8}$",
+        "ebenso $\\frac{121}{1000} = 12{,}1\\,\\%$ – es gibt unendlich viele solche Brüche"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "In Goldschmuck ist oft „585“ eingestempelt: 585 von 1000 Teilen sind Gold. Erkläre, warum man hier Tausendstel statt Prozent verwendet.",
+       "e": [
+        "In Prozent wäre es eine Kommazahl: $\\frac{585}{1000} = 0{,}585 = 58{,}5\\,\\%$",
+        "Tausendstel sind feiner als Hundertstel: $1\\,\\%$ sind 10 Tausendstel",
+        "so gibt man den Anteil genau und ohne Komma an (ebenso 333 und 750, also 33,3 % und 75 %)",
+        "Tausendstel heißen auch Promille (‰)"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erkläre, warum man Anteile oft in Prozent statt als Bruch angibt.",
+       "e": [
+        "Prozent sind Brüche mit dem festen Nenner 100 – so lassen sich Anteile sofort vergleichen",
+        "Beispiel: $\\frac{11}{20}$ und $\\frac{14}{25}$ sind schwer zu vergleichen, 55 % und 56 % sofort",
+        "Nachteil: Manche Brüche ergeben Kommazahlen und werden gerundet, z. B. $\\frac{1}{7} \\approx 14{,}3\\,\\%$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Prozentrechnung",
+   "titel": "Grundwert, Prozentwert, Prozentsatz erkennen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Von 600 Losen auf dem Schulfest sind 15 % Gewinne, das sind 90 Lose. Erläutere an diesem Beispiel die Begriffe Grundwert, Prozentwert und Prozentsatz.",
+       "e": [
+        "Grundwert $G = 600$ Lose: das Ganze, also 100 %",
+        "Prozentwert $W = 90$ Lose: der Teil, hier die Gewinne",
+        "Prozentsatz $p\\,\\% = 15\\,\\%$: der Anteil des Teils am Ganzen",
+        "Probe: $0{,}15 \\cdot 600 = 90$"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, woran du in einem Aufgabentext erkennst, welcher Wert der Grundwert ist.",
+       "e": [
+        "Der Grundwert ist das Ganze, auf das sich die Prozentangabe bezieht (100 %)",
+        "oft steht er nach „von“: 20 % von 50 €",
+        "bei Änderungen ist es meist der alte Wert, z. B. der Preis vor der Erhöhung",
+        "Kontrolle: Grundwert und Prozentwert haben dieselbe Einheit, der Prozentsatz hat das Prozentzeichen"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum Grundwert und Prozentwert in einer Aufgabe immer dieselbe Einheit haben.",
+       "e": [
+        "Der Prozentwert ist ein Teil des Grundwerts: Ein Teil von Euro sind Euro, ein Teil von Kindern sind Kinder",
+        "der Prozentsatz ist dagegen ein Anteil ohne Einheit, z. B. $25\\,\\% = 0{,}25$",
+        "Beispiel: 25 % von 40 € sind 10 € – $G$ und $W$ in Euro"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Umkehrung",
+       "k": "K4",
+       "f": "Gib eine Sachsituation an, in der 40 € der Grundwert und 10 € der Prozentwert sind.",
+       "e": [
+        "z. B.: Ein Skateboard kostet 40 €, es gibt 10 € Rabatt",
+        "oder: Von 40 € Taschengeld gibt Lea 10 € fürs Kino aus",
+        "die 40 € müssen das Ganze sein, die 10 € ein Teil davon",
+        "der Prozentsatz ist dann $\\frac{10}{40} = \\frac{1}{4} = 25\\,\\%$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "In einer Klasse sind 12 Mädchen und 15 Jungen. Lina berechnet den Anteil der Mädchen mit $\\frac{12}{15} = 80\\,\\%$. Nimm Stellung.",
+       "e": [
+        "Falsch: Der Grundwert ist die ganze Klasse, also $12 + 15 = 27$ Kinder",
+        "richtig: $\\frac{12}{27} = \\frac{4}{9} \\approx 44{,}4\\,\\%$",
+        "Linas 80 % vergleichen die Mädchen mit den Jungen: Es gibt 80 % so viele Mädchen wie Jungen",
+        "Kontrolle: Es sind weniger Mädchen als Jungen, also muss ihr Anteil unter 50 % liegen"
+       ],
+       "fv": "Als Grundwert wird die andere Gruppe genommen statt das Ganze."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Ein Handy-Akku zeigt 30 %. Tom sagt: „30 % ist der Prozentwert.“ Beurteile Toms Aussage.",
+       "e": [
+        "Falsch: 30 % ist der Prozentsatz",
+        "Grundwert ist die Ladung des vollen Akkus (100 %), Prozentwert die Ladung, die noch im Akku ist",
+        "der Prozentwert hat dieselbe Einheit wie der Grundwert und kein Prozentzeichen"
+       ],
+       "fv": "„Prozentwert“ wird als „Wert mit Prozentzeichen“ verstanden."
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "An einer Schule mit 400 Kindern fahren 160 mit dem Rad. Erkläre, wie beide Aussagen stimmen können: „30 % der Kinder tragen einen Fahrradhelm.“ und „75 % der Radfahrer tragen einen Helm.“",
+       "e": [
+        "Beide Aussagen beschreiben dieselben 120 Kinder mit Helm (Prozentwert)",
+        "30 % beziehen sich auf alle 400 Kinder: $0{,}3 \\cdot 400 = 120$",
+        "75 % beziehen sich auf die 160 Radfahrer: $\\frac{120}{160} = \\frac{3}{4} = 75\\,\\%$",
+        "gleicher Prozentwert, verschiedene Grundwerte – deshalb verschiedene Prozentsätze"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Auf einer Müslipackung steht: „Eine Portion (40 g) enthält 6 g Zucker, das sind 12 % der empfohlenen Tagesmenge.“ Gib Grundwert, Prozentwert und Prozentsatz an.",
+       "e": [
+        "Prozentwert $W = 6$ g Zucker, Prozentsatz $p\\,\\% = 12\\,\\%$",
+        "Grundwert ist die empfohlene Tagesmenge Zucker, nicht die Portion von 40 g",
+        "die Tagesmenge beträgt $6 : 0{,}12 = 50$ g",
+        "bezogen auf die Portion wären es $\\frac{6}{40} = 15\\,\\%$ Zucker"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Erläutere, was in einer Sachsituation gilt, wenn der Prozentwert genauso groß ist wie der Grundwert – und was, wenn er größer ist.",
+       "e": [
+        "Gleich groß: Der Prozentsatz ist 100 %, der Teil ist das Ganze (z. B. alle 28 Kinder fahren mit)",
+        "größer: Der Prozentsatz liegt über 100 %",
+        "das geht nur, wenn der Prozentwert kein Teil des Grundwerts ist, sondern mit ihm verglichen wird: 3000 Zuschauer statt 2000 sind $\\frac{3000}{2000} = 150\\,\\%$",
+        "bei echten Anteilen (Kinder einer Klasse mit Brille) sind höchstens 100 % möglich"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Bei der Schülersprecherwahl wurden 250 Stimmzettel abgegeben, 10 davon waren ungültig. Jana bekam 96 Stimmen. Beurteile, ob man für Janas Ergebnis 250 oder 240 als Grundwert nehmen sollte.",
+       "e": [
+        "Rechnerisch geht beides: $\\frac{96}{250} = 38{,}4\\,\\%$ und $\\frac{96}{240} = 40\\,\\%$",
+        "bei Wahlen zählen meist nur die gültigen Stimmen: Jana hat 40 %",
+        "der Grundwert hängt von der Frage ab: Anteil an allen Stimmzetteln oder an den gültigen Stimmen",
+        "man muss dazusagen, worauf sich die Prozente beziehen – sonst sind sie nicht vergleichbar"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "In einem Sportverein sind 40 % der Mitglieder Kinder, und 25 % der Kinder spielen Fußball. Beurteile die Aussage: „10 % aller Mitglieder sind Kinder, die Fußball spielen.“",
+       "e": [
+        "Richtig",
+        "der Grundwert wechselt: erst alle Mitglieder, dann nur die Kinder",
+        "25 % von 40 % ist ein Viertel von 40 %, also 10 %",
+        "Beispiel mit 200 Mitgliedern: 80 Kinder, davon 20 Fußballer; $\\frac{20}{200} = 10\\,\\%$"
+       ],
+       "fv": "Prozentsätze mit verschiedenen Grundwerten werden addiert (65 %) oder subtrahiert (15 %)."
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Lisa merkt sich: „Der Grundwert steht immer hinter dem Wort ‚von‘.“ Beurteile diese Merkregel.",
+       "e": [
+        "Oft hilfreich: „20 % von 50 €“ – 50 € ist der Grundwert",
+        "aber: „ein Rabatt von 15 %“ – hinter „von“ steht der Prozentsatz; „eine Ersparnis von 9 €“ – dort steht der Prozentwert",
+        "„Der Preis steigt um 20 % auf 60 €“ – kein „von“, Grundwert ist der alte Preis (50 €)",
+        "sicherer: fragen, was das Ganze ist, auf das sich die Prozente beziehen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Prozentrechnung",
+   "titel": "Prozentwert, Grundwert und Prozentsatz berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du 35 % von 260 € im Kopf berechnest.",
+       "e": [
+        "91 €",
+        "10 % sind 26 €, also sind 30 % genau 78 €",
+        "5 % sind die Hälfte von 10 %, also 13 €",
+        "$78 + 13 = 91$; Kontrolle: $0{,}35 \\cdot 260 = 91$"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Bei einer Apfellieferung sind 12 % der Äpfel angestoßen, das sind 18 kg. Berechne, wie viel die ganze Lieferung wiegt.",
+       "e": [
+        "150 kg",
+        "gesucht ist der Grundwert: $G = W : p\\,\\% = 18 : 0{,}12 = 1800 : 12 = 150$",
+        "Dreisatz: 12 % – 18 kg; 2 % – 3 kg; 100 % – 150 kg",
+        "Kontrolle: Das Ganze ist größer als der Teil"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum in der Dreisatz-Tabelle bei Prozentaufgaben links und rechts immer dieselben Rechenzeichen stehen.",
+       "e": [
+        "Bei festem Grundwert ist die Funktion Prozentsatz → Prozentwert proportional",
+        "doppelt so viel Prozent – doppelt so viel vom Ganzen",
+        "Beispiel: 10 % von 80 € sind 8 €, 30 % sind dreimal so viel, also 24 €"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Im Formeldreieck steht $W$ oben, $p\\,\\%$ und $G$ stehen unten. Erkläre, wie du daraus die Formel für den Grundwert abliest.",
+       "e": [
+        "Gesuchte Größe zuhalten: $G$",
+        "übrig bleibt $W$ über $p\\,\\%$, also geteilt: $G = W : p\\,\\%$",
+        "ebenso $p\\,\\% = W : G$; nebeneinander heißt mal: $W = p\\,\\% \\cdot G$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jan berechnet 4 % von 75 € so: $75 : 4 = 18{,}75$, also 18,75 €. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig sind 3 €",
+        "$75 : 4$ ergibt ein Viertel, also 25 %, nicht 4 %",
+        "richtig: $0{,}04 \\cdot 75 = 3$, oder: 1 % sind 0,75 €, 4 % sind 3 €",
+        "Überschlag: 4 % sind wenig, das Ergebnis muss klein sein"
+       ],
+       "fv": "Durch die Prozentzahl teilen statt mit dem Prozentsatz multiplizieren."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "64 Kinder sind 16 % aller Kinder einer Schule. Vergleiche, wie man die Anzahl aller Kinder mit dem Dreisatz und mit der Grundformel berechnet.",
+       "e": [
+        "Beide Wege ergeben 400 Kinder",
+        "Dreisatz: 16 % – 64; 1 % – 4; 100 % – 400 (links und rechts $: 16$, dann $\\cdot 100$)",
+        "Grundformel: $G = W : p\\,\\% = 64 : 0{,}16 = 6400 : 16 = 400$",
+        "Dreisatz anschaulich, gut mit geschicktem Zwischenschritt; Grundformel kürzer, verlangt aber das Teilen durch eine Dezimalzahl"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K3",
+       "f": "Überschlage, wie viele Zuschauer 24 % von 1225 Zuschauern sind.",
+       "e": [
+        "Ungefähr 300 (genau 294)",
+        "24 % sind fast 25 %, also etwa ein Viertel",
+        "1225 ist etwa 1200, ein Viertel davon ist 300",
+        "der genaue Wert ist etwas kleiner, weil 24 % weniger als 25 % sind"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Klasse hat für ihre Klassenfahrt schon 1080 € gesammelt, das sind 72 % des Ziels. Berechne, wie viel Geld noch fehlt.",
+       "e": [
+        "420 €",
+        "Dreisatz: 72 % – 1080 €; 1 % – 15 €; 28 % – 420 €",
+        "oder erst das Ziel: $1080 : 0{,}72 = 1500$, dann $1500 - 1080 = 420$",
+        "geschickt: Es fehlen $100\\,\\% - 72\\,\\% = 28\\,\\%$ – so spart man einen Schritt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bleibt der Prozentwert gleich und verdoppelt sich der Grundwert, dann halbiert sich der Prozentsatz.“",
+       "e": [
+        "Richtig: $p\\,\\% = \\frac{W}{G}$ – bei doppeltem Nenner ist der Bruch halb so groß",
+        "Beispiel: 12 von 24 sind 50 %, 12 von 48 sind 25 %",
+        "bei festem Prozentwert ist die Funktion Grundwert → Prozentsatz antiproportional",
+        "bei festem Prozentsatz ist dagegen Grundwert → Prozentwert proportional"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Begründen",
+       "k": "K6",
+       "f": "Begründe, warum 30 % von 50 dasselbe ergeben wie 50 % von 30.",
+       "e": [
+        "Beides ergibt 15",
+        "$0{,}3 \\cdot 50$ und $0{,}5 \\cdot 30$ sind beide gleich $\\frac{30 \\cdot 50}{100}$",
+        "Kommutativgesetz: Die Reihenfolge der Faktoren ist egal",
+        "nützlich beim Kopfrechnen: 8 % von 25 sind 25 % von 8, also 2"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Erkläre, warum man den Grundwert nicht bestimmen kann, wenn man nur weiß: 0 % davon sind 0 €.",
+       "e": [
+        "0 % von jedem Betrag sind 0 € – jeder Grundwert passt",
+        "Grundformel: $G = W : p\\,\\%$ hieße $0 : 0$ – durch 0 kann man nicht teilen",
+        "Dreisatz: Von 0 % kommt man durch Malnehmen oder Teilen nie zu 100 %",
+        "man braucht einen Prozentsatz größer als 0 %"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Nora hat im ersten Test 45 von 60 Punkten. Im zweiten Test gibt es 40 Punkte. Nora sagt: „Für insgesamt 80 % brauche ich im zweiten Test auch 80 %.“ Beurteile Noras Aussage.",
+       "e": [
+        "Falsch: Sie braucht 35 von 40 Punkten, also 87,5 %",
+        "insgesamt gibt es 100 Punkte, 80 % davon sind 80 Punkte",
+        "es fehlen $80 - 45 = 35$ Punkte; $\\frac{35}{40} = 87{,}5\\,\\%$",
+        "der Grundwert wechselt: Im ersten Test hatte sie nur 75 %, das muss der zweite Test ausgleichen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Prozente im Alltag und Zinsen",
+   "titel": "Rabatte, Preiserhöhungen, prozentuale Änderungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Eine Jacke kostet 120 €, es gibt 30 % Rabatt. Beschreibe zwei Wege, den neuen Preis zu berechnen.",
+       "e": [
+        "Neuer Preis: 84 €",
+        "Weg 1: Rabatt berechnen und abziehen: $0{,}3 \\cdot 120 = 36$ und $120 - 36 = 84$",
+        "Weg 2: Man zahlt $100\\,\\% - 30\\,\\% = 70\\,\\%$: $0{,}7 \\cdot 120 = 84$",
+        "Weg 2 spart einen Rechenschritt"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Ein Rucksack kostet 35 € und ist um 20 % reduziert. Erkläre den Unterschied zwischen dem Rabatt und dem reduzierten Preis.",
+       "e": [
+        "Rabatt: der Betrag, den man spart – 20 % von 35 €, also 7 €",
+        "reduzierter Preis: was man bezahlt – 80 % von 35 €, also 28 €",
+        "Rabatt und reduzierter Preis ergeben zusammen den alten Preis (100 %)"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein E-Bike kostete 2000 € und kostet jetzt 2240 €. Berechne, um wie viel Prozent der Preis gestiegen ist.",
+       "e": [
+        "Um 12 %",
+        "Erhöhung: $2240 - 2000 = 240$, also 240 €",
+        "Grundwert ist der alte Preis: $\\frac{240}{2000} = \\frac{12}{100} = 12\\,\\%$",
+        "oder: $\\frac{2240}{2000} = 112\\,\\%$, also 12 % mehr"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib an, mit welcher Zahl man den alten Preis multipliziert, wenn er um 6 % steigt, und wenn er um 40 % sinkt.",
+       "e": [
+        "Steigerung um 6 %: neuer Preis ist $106\\,\\%$ des alten, also mal $1{,}06$",
+        "Senkung um 40 %: neuer Preis ist $60\\,\\%$ des alten, also mal $0{,}6$",
+        "Faktor größer als 1: Zunahme; kleiner als 1: Abnahme"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Spiel kostet nach 10 % Rabatt noch 45 €. Paul rechnet: „45 € plus 10 % sind 49,50 €, das war der alte Preis.“ Nimm Stellung.",
+       "e": [
+        "Falsch, der alte Preis war 50 €",
+        "die 10 % beziehen sich auf den alten Preis, nicht auf 45 €",
+        "45 € sind 90 % des alten Preises: $45 : 0{,}9 = 50$ (Dreisatz: 90 % – 45 €; 10 % – 5 €; 100 % – 50 €)",
+        "Probe für Pauls Preis: 10 % von 49,50 € sind 4,95 €, $49{,}50 - 4{,}95 = 44{,}55$ – nicht 45 €"
+       ],
+       "fv": "Beim Rückwärtsrechnen wird der Prozentsatz auf den neuen statt auf den alten Wert bezogen."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Die Zuschauerzahl eines Vereins stieg von 4000 auf 10 000 pro Spiel. Mia sagt: „Das ist eine Steigerung um 250 %.“ Beurteile Mias Aussage.",
+       "e": [
+        "Falsch: Die Zahl stieg auf 250 %, aber um 150 %",
+        "$\\frac{10\\,000}{4000} = 2{,}5 = 250\\,\\%$ – das ist der neue Wert im Vergleich zum alten",
+        "Zunahme: $10\\,000 - 4000 = 6000$ und $\\frac{6000}{4000} = 1{,}5 = 150\\,\\%$",
+        "„um“ meint die Änderung, „auf“ den neuen Wert"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Vor fünf Jahren kostete eine Kugel Eis 1,20 €, heute 1,80 €. Tims Taschengeld stieg in dieser Zeit von 20 € auf 25 €. Beurteile, ob Tim sich heute mehr oder weniger Eis leisten kann.",
+       "e": [
+        "Weniger: Der Eispreis stieg um 50 %, das Taschengeld nur um 25 %",
+        "Eis: $\\frac{0{,}60}{1{,}20} = 50\\,\\%$; Taschengeld: $\\frac{5}{20} = 25\\,\\%$",
+        "früher reichte das Taschengeld für 16 Kugeln ($20 : 1{,}20 \\approx 16{,}7$), heute für 13 ($25 : 1{,}80 \\approx 13{,}9$)"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Nach einer Preiserhöhung um 25 % kostet ein Monatsticket 40 €. Berechne den alten Preis.",
+       "e": [
+        "32 €",
+        "40 € sind $100\\,\\% + 25\\,\\% = 125\\,\\%$ des alten Preises",
+        "Dreisatz: 125 % – 40 €; 25 % – 8 €; 100 % – 32 €; oder $40 : 1{,}25 = 32$",
+        "Probe: 25 % von 32 € sind 8 €, $32 + 8 = 40$"
+       ],
+       "fv": "25 % von 40 € abziehen (30 €)."
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Ob ein Preis erst um 10 % steigt und dann um 20 % sinkt oder umgekehrt, ist egal – am Ende kommt derselbe Preis heraus.“",
+       "e": [
+        "Richtig",
+        "Beispiel 100 €: erst steigen, dann sinken: $100 \\to 110 \\to 88$; umgekehrt: $100 \\to 80 \\to 88$",
+        "allgemein: $1{,}1 \\cdot 0{,}8 = 0{,}8 \\cdot 1{,}1 = 0{,}88$ – beim Multiplizieren ist die Reihenfolge egal",
+        "insgesamt sinkt der Preis um 12 %, nicht um 10 %"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Preis kann um höchstens 100 % sinken, aber um mehr als 100 % steigen.“",
+       "e": [
+        "Richtig",
+        "Senkung um 100 %: Der neue Preis ist 0 € – eine noch größere Senkung ergäbe einen negativen Preis",
+        "eine Steigerung hat keine Grenze: um 100 % heißt verdoppelt, um 200 % verdreifacht",
+        "Beispiel: Von 2 € auf 6 € ist eine Steigerung um 200 %"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Wintermantel wurde zweimal um 50 % reduziert und kostet jetzt 30 €. Bestimme den ursprünglichen Preis.",
+       "e": [
+        "120 €",
+        "rückwärts: vor der zweiten Reduzierung 60 €, davor 120 €",
+        "30 € sind 50 % von 50 %, also 25 % des ursprünglichen Preises: $30 \\cdot 4 = 120$",
+        "zweimal 50 % sind nicht 100 % Rabatt – der zweite Rabatt bezieht sich auf den schon reduzierten Preis"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Laden bietet entweder 20 % Rabatt oder 15 € Rabatt an. Untersuche, bei welchen Preisen welches Angebot günstiger ist.",
+       "e": [
+        "Gleich gut bei 75 €: 20 % von 75 € sind 15 € ($15 : 0{,}2 = 75$)",
+        "über 75 € bringen die 20 % mehr, unter 75 € die 15 €",
+        "Beispiele: bei 50 € spart man 10 € oder 15 €, bei 100 € spart man 20 € oder 15 €"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Prozente im Alltag und Zinsen",
+   "titel": "Jahreszinsen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Ordne Kapital, Zinssatz und Jahreszinsen den Begriffen Grundwert, Prozentsatz und Prozentwert zu.",
+       "e": [
+        "Kapital $K$ – Grundwert (das Geld auf dem Konto, 100 %)",
+        "Zinssatz $p\\,\\%$ – Prozentsatz",
+        "Jahreszinsen $Z$ – Prozentwert",
+        "deshalb gilt $Z = K \\cdot p\\,\\%$ wie $W = p\\,\\% \\cdot G$"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du das Guthaben nach einem Jahr berechnest, wenn 1600 € mit 2,5 % verzinst werden.",
+       "e": [
+        "1640 €",
+        "Zinsen: $Z = 1600 \\cdot 0{,}025 = 40$ (1 % sind 16 €, 2,5 % sind 40 €)",
+        "Guthaben: $1600 + 40 = 1640$",
+        "in einem Schritt: Das Guthaben ist $102{,}5\\,\\%$ des Kapitals, $1600 \\cdot 1{,}025 = 1640$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Mila legt 250 € für ein Jahr zu 3 % Zinsen an. Berechne die Jahreszinsen.",
+       "e": [
+        "7,50 €",
+        "$Z = K \\cdot p\\,\\% = 250 \\cdot 0{,}03 = 7{,}5$",
+        "im Kopf: 1 % sind 2,50 €, 3 % sind 7,50 €",
+        "Guthaben nach einem Jahr: 257,50 €"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Ole rechnet: „1,5 % Zinsen auf 2000 € sind 300 €.“ Prüfe das Ergebnis mit einem Überschlag.",
+       "e": [
+        "Falsch, richtig sind 30 €",
+        "1 % von 2000 € sind 20 €, also sind 1,5 % etwa 30 €",
+        "300 € wären 15 % – Ole hat mit 0,15 statt mit 0,015 gerechnet"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Lukas bekommt bei 2,5 % Zinsen 20 € Jahreszinsen. Berechne sein Kapital.",
+       "e": [
+        "800 €",
+        "gesucht ist der Grundwert: $K = Z : p\\,\\% = 20 : 0{,}025 = 800$",
+        "Dreisatz: 2,5 % – 20 €; 0,5 % – 4 €; 100 % – 800 €",
+        "Probe: 1 % von 800 € sind 8 €, 2,5 % sind 20 €"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Guthaben wächst in einem Jahr von 500 € auf 520 €. Emma berechnet den Zinssatz mit $\\frac{20}{520}$. Nimm Stellung.",
+       "e": [
+        "Falsch: Der Grundwert ist das Kapital zu Beginn, also 500 €",
+        "richtig: $p\\,\\% = \\frac{Z}{K} = \\frac{20}{500} = \\frac{4}{100} = 4\\,\\%$",
+        "Emmas Bruch ergibt nur etwa 3,8 %",
+        "Probe: 4 % von 500 € sind 20 €"
+       ],
+       "fv": "Das Guthaben am Ende wird als Grundwert genommen."
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Lina zahlt am 1. Juli 600 € auf ein Konto mit 2 % Jahreszinsen ein. Bestimme, wie viele Zinsen sie bis zum Jahresende bekommt.",
+       "e": [
+        "6 €",
+        "für ein ganzes Jahr wären es $600 \\cdot 0{,}02 = 12$, also 12 €",
+        "das Geld liegt nur ein halbes Jahr auf dem Konto: die Hälfte, also 6 €",
+        "Annahme: Die Zinsen wachsen proportional zur Zeit"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ben legt 1000 € zu 3 % an und lässt die Zinsen auf dem Konto. Berechne sein Guthaben nach zwei Jahren.",
+       "e": [
+        "1060,90 €",
+        "1. Jahr: 30 € Zinsen, Guthaben 1030 €",
+        "2. Jahr: Zinsen von 1030 €: $1030 \\cdot 0{,}03 = 30{,}9$, also 30,90 €",
+        "im zweiten Jahr gibt es auch Zinsen auf die Zinsen des ersten Jahres"
+       ],
+       "fv": "Zweimal 30 € Zinsen gerechnet (1060 €)."
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Manche Banken zahlten eine Zeit lang 0 % Zinsen oder verlangten sogar Zinsen von −0,5 %. Erkläre, was beides für ein Guthaben von 10 000 € nach einem Jahr bedeutet.",
+       "e": [
+        "0 %: keine Zinsen, das Guthaben bleibt bei 10 000 €",
+        "−0,5 %: Man zahlt an die Bank, $10\\,000 \\cdot 0{,}005 = 50$ – es bleiben 9950 €",
+        "negative Zinsen machen das Guthaben kleiner: Geld auf dem Konto kostet dann Geld"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Bestimme, wie viel Geld man bei 2 % Jahreszinsen anlegen muss, um im Durchschnitt 10 € Zinsen pro Monat zu bekommen.",
+       "e": [
+        "6000 €",
+        "im Jahr sind das $12 \\cdot 10 = 120$, also 120 € Jahreszinsen",
+        "$K = Z : p\\,\\% = 120 : 0{,}02 = 6000$ (Dreisatz: 2 % – 120 €; 1 % – 60 €; 100 % – 6000 €)"
+       ],
+       "fv": "Mit 10 € statt mit den Jahreszinsen gerechnet (500 €)."
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Sara hat 580 € und möchte ein Fahrrad für 600 € kaufen. Das Geld legt sie ein Jahr zu 3 % an, das Fahrrad wird in dieser Zeit 2 % teurer. Beurteile, ob ihr Plan aufgeht.",
+       "e": [
+        "Nein, es fehlen 14,60 €",
+        "Guthaben: $580 \\cdot 1{,}03 = 597{,}40$; Fahrrad: $600 \\cdot 1{,}02 = 612$",
+        "die Zinsen (17,40 €) sind nur etwas mehr als die Preiserhöhung (12 €): Der Abstand schrumpft nur von 20 € auf 14,60 €",
+        "Grund: Die 3 % beziehen sich auf den kleineren Grundwert 580 €, die 2 % auf 600 €"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei einem doppelt so hohen Zinssatz bekommt man immer mehr Zinsen.“",
+       "e": [
+        "Falsch, es kommt auch auf das Kapital an",
+        "Gegenbeispiel: 1000 € zu 2 % bringen 20 €, 3000 € zu 1 % bringen 30 €",
+        "richtig ist: Bei gleichem Kapital bringt der doppelte Zinssatz die doppelten Zinsen",
+        "die Zinsen hängen von beidem ab: $Z = K \\cdot p\\,\\%$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Prozente im Alltag und Zinsen",
+   "titel": "Prozentangaben in Alltag und Werbung beurteilen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Ein Schild im Schaufenster verspricht „Bis zu 50 % reduziert“. Erkläre, was diese Angabe bedeutet.",
+       "e": [
+        "Höchstens 50 % Rabatt – manche Artikel sind vielleicht nur 10 % billiger oder gar nicht reduziert",
+        "die Prozente beziehen sich auf den alten Preis des jeweiligen Artikels",
+        "das Schild sagt nicht, wie viele Artikel wirklich 50 % billiger sind"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Auf einer Chipstüte steht „30 % weniger Fett“. Gib an, worauf sich die 30 % beziehen.",
+       "e": [
+        "Auf den Fettgehalt vergleichbarer normaler Chips (Grundwert), nicht auf diese Chips selbst",
+        "Beispiel: Normale Chips haben 30 g Fett pro 100 g, diese dann 21 g",
+        "es heißt nicht, dass die Chips nur 30 % Fett enthalten oder fettarm sind"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K3",
+       "f": "Ein Paar Turnschuhe kostete 60 €, jetzt 45 €. Daneben steht „−25 %“. Beschreibe, wie du prüfst, ob die Angabe stimmt.",
+       "e": [
+        "Ersparnis berechnen: $60 - 45 = 15$, also 15 €",
+        "durch den alten Preis teilen: $\\frac{15}{60} = \\frac{1}{4} = 25\\,\\%$ – die Angabe stimmt",
+        "oder umgekehrt: 25 % von 60 € sind 15 €",
+        "nicht durch den neuen Preis teilen ($\\frac{15}{45} \\approx 33\\,\\%$)"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Ein Handy wird angeboten mit „0 % Finanzierung: 12 Raten zu je 25 €“. Erkläre, was das bedeutet.",
+       "e": [
+        "Man zahlt in Raten und zahlt dafür keine Zinsen: Der Zinssatz ist 0 %",
+        "insgesamt zahlt man $12 \\cdot 25 = 300$, also 300 € – so viel wie der Preis",
+        "es lohnt sich nur, wenn das Handy bei Barzahlung nicht billiger ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Der Anteil der Fünftklässler mit eigenem Handy stieg von 40 % auf 50 %. Eine Zeitung schreibt: „10 % mehr Fünftklässler haben ein Handy.“ Beurteile diese Aussage.",
+       "e": [
+        "Ungenau: Der Anteil stieg um 10 Prozentpunkte, nicht um 10 %",
+        "bezogen auf den alten Anteil ist das eine Zunahme um $\\frac{10}{40} = 25\\,\\%$",
+        "Beispiel mit jeweils 200 Fünftklässlern: vorher 80, jetzt 100 Kinder mit Handy – das sind 25 % mehr"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Ein Laden erhöht vor dem Schlussverkauf alle Preise um 25 % und wirbt dann mit „20 % Rabatt auf alles“. Beurteile das Angebot.",
+       "e": [
+        "Man zahlt genau den alten Preis – das Angebot ist kein echter Rabatt",
+        "Beispiel: $80 \\to 100 \\to 80$ (in Euro)",
+        "der Rabatt bezieht sich auf den erhöhten Preis: 20 % von 100 € sind 20 €, genauso viel wie vorher aufgeschlagen",
+        "allgemein: $1{,}25 \\cdot 0{,}8 = 1$"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Laden A wirbt: „Der zweite Artikel kostet nur die Hälfte.“ Laden B: „25 % Rabatt auf alles.“ Vergleiche die Angebote, wenn du zwei T-Shirts zu je 20 € kaufst.",
+       "e": [
+        "Gleich teuer: beide Male 30 €",
+        "A: $20 + 10 = 30$; B: $0{,}75 \\cdot 40 = 30$",
+        "die 50 % bei A beziehen sich auf ein T-Shirt, die 25 % bei B auf beide – 50 % von einem T-Shirt sind 25 % von zwei",
+        "bei nur einem T-Shirt ist B günstiger (15 € statt 20 €)"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Eine Zeitung meldet: „Zahl der Storchenpaare im Dorf um 200 % gestiegen!“ Vorher brütete ein Paar, jetzt brüten drei. Erläutere, warum diese Angabe irreführend sein kann.",
+       "e": [
+        "Rechnerisch stimmt sie: Zunahme 2 Paare, $\\frac{2}{1} = 200\\,\\%$",
+        "der Grundwert ist sehr klein – schon wenige zusätzliche Paare ergeben riesige Prozentsätze",
+        "die Angabe klingt dramatisch; ehrlicher ist es, die Anzahlen zu nennen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein hoher Prozentsatz beim Rabatt bedeutet immer eine hohe Ersparnis.“",
+       "e": [
+        "Falsch: Die Ersparnis hängt auch vom Grundwert ab",
+        "Gegenbeispiel: 50 % auf eine Kinokarte für 8 € sparen 4 €, 5 % auf ein Fahrrad für 400 € sparen 20 €",
+        "ein kleiner Prozentsatz kann bei teuren Dingen viel Geld sein",
+        "außerdem spart man nur, wenn man den Artikel sowieso kaufen wollte"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Die Schülerzeitung schreibt: „80 % der Schüler wollen längere Pausen!“ Befragt wurden 10 Kinder in der Pausenhalle. Beurteile die Aussagekraft dieser Angabe.",
+       "e": [
+        "Gering: Der Grundwert sind nur 10 Befragte, die 80 % sind also 8 Kinder",
+        "die Befragten sind nicht zufällig ausgewählt – wer in der Pausenhalle ist, findet Pausen vielleicht besonders wichtig",
+        "für eine Aussage über alle Schüler braucht man viel mehr und gemischt ausgewählte Befragte",
+        "zu jeder Prozentangabe gehört die Frage: Prozent wovon?"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "In einer Stadt passieren 70 % aller Verkehrsunfälle bei Tageslicht. Jemand folgert: „Im Dunkeln fährt man also sicherer.“ Beurteile diese Folgerung.",
+       "e": [
+        "Die Folgerung ist so nicht zulässig",
+        "die 70 % beziehen sich auf alle Unfälle, nicht auf alle Fahrten",
+        "tagsüber sind viel mehr Menschen unterwegs – deshalb passieren dort auch mehr Unfälle",
+        "für einen Vergleich bräuchte man die Unfälle bezogen auf die Fahrten am Tag und in der Dunkelheit"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Ein Elektronikmarkt wirbt: „Wir schenken dir die Mehrwertsteuer!“ In den Preisen sind 19 % Mehrwertsteuer enthalten. Beurteile, ob man damit 19 % spart.",
+       "e": [
+        "Nein, man spart nur etwa 16 %",
+        "die 19 % beziehen sich auf den Preis ohne Steuer: Ein Fernseher für 1190 € kostet ohne Steuer 1000 €",
+        "man spart 190 € von 1190 €: $\\frac{190}{1190} \\approx 0{,}16 = 16\\,\\%$",
+        "der Grundwert für den Rabatt ist der größere Preis mit Steuer"
+       ],
+       "fv": "Die 19 % werden vom Preis mit Steuer abgezogen (963,90 €)."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

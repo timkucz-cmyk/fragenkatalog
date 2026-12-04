@@ -1,0 +1,3169 @@
+{
+ "fach": "mathe",
+ "stufe": "q1",
+ "titel": "Analysis",
+ "quelle": "Lerntheke q1/analysis (Checkliste)",
+ "niveaus": [
+  "gN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Ganzrationale Funktionen ableiten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g1-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie $f(x)=2x^5-3x^2+7$ ableiten.",
+       "e": [
+        "Ergebnis: $f'(x)=10x^4-6x$",
+        "Summenregel: jeden Summanden einzeln ableiten",
+        "Potenzregel mit Faktorregel: Exponent als Faktor vorziehen, Exponent um 1 verringern, der Vorfaktor bleibt stehen: $2\\cdot5x^4$ und $-3\\cdot2x$",
+        "der konstante Summand $7$ fällt weg"
+       ]
+      },
+      {
+       "id": "g1-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Begründen Sie am Graphen, dass $g(x)=3x^2$ an jeder Stelle die dreifache Steigung von $f(x)=x^2$ hat.",
+       "e": [
+        "der Graph von $g$ entsteht aus dem von $f$ durch Strecken in $y$-Richtung mit dem Faktor $3$",
+        "jeder Höhenunterschied wird verdreifacht, die waagerechte Strecke bleibt gleich: Jedes Steigungsdreieck wird dreimal so hoch",
+        "passt zur Faktorregel: $g'(x)=6x=3\\cdot2x=3\\cdot f'(x)$, z. B. an der Stelle $1$ Steigung $6$ statt $2$"
+       ]
+      },
+      {
+       "id": "g1-g-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie eine ganzrationale Funktion an, deren dritte Ableitung konstant $12$ ist.",
+       "e": [
+        "z. B. $f(x)=2x^3$: $f'(x)=6x^2$, $f''(x)=12x$, $f'''(x)=12$",
+        "allgemein liefert $a\\cdot x^3$ die dritte Ableitung $6a$, also $a=2$",
+        "jede Funktion $f(x)=2x^3+bx^2+cx+d$ passt: Summanden vom Grad 2 und kleiner sind nach dreimaligem Ableiten weg"
+       ]
+      },
+      {
+       "id": "g1-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Die Funktion $s$ gibt den zurückgelegten Weg eines Autos in Abhängigkeit von der Zeit $t$ an. Erläutern Sie die Bedeutung von $s''(t)$.",
+       "e": [
+        "$s'(t)$ ist die momentane Geschwindigkeit, $s''(t)$ deren Änderungsrate: die Beschleunigung",
+        "$s''(t)>0$: Das Auto wird schneller; $s''(t)<0$: Es bremst",
+        "$s''(t)=0$: Die Geschwindigkeit ändert sich in diesem Moment nicht",
+        "Einheiten: $s$ in m, $s'$ in m/s, $s''$ in m/s²"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler soll die Steigung des Graphen von $f(x)=x^3-4x$ an der Stelle $2$ angeben. Er rechnet $f(2)=0$ und sagt: „Die Steigung ist $0$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $f(2)=0$ ist der Funktionswert – der Graph hat bei $x=2$ eine Nullstelle",
+        "die Steigung liefert die Ableitung: $f'(x)=3x^2-4$, also $f'(2)=8$",
+        "Funktionswert und Steigung hängen nicht zusammen: Der Graph schneidet die $x$-Achse dort steil"
+       ],
+       "fv": "$f(x_0)$ und $f'(x_0)$ werden verwechselt."
+      },
+      {
+       "id": "g1-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Ableitung von $f_a(x)=a\\cdot x^3-a^2\\cdot x$, wobei $a$ eine feste Zahl ist.",
+       "e": [
+        "$f_a'(x)=3a\\cdot x^2-a^2$",
+        "abgeleitet wird nach $x$; $a$ wird wie eine Zahl behandelt (Faktorregel)",
+        "$a^2\\cdot x$ ist eine Zahl mal $x$, abgeleitet bleibt $a^2$",
+        "Kontrolle mit $a=2$: $f_2(x)=2x^3-4x$, $f_2'(x)=6x^2-4$"
+       ],
+       "fv": "Den Parameter mit ableiten, z. B. $a^2$ zu $2a$."
+      },
+      {
+       "id": "g1-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Höhe einer Sonnenblume wird in den ersten 10 Wochen durch $h(t)=-0{,}2t^3+3t^2$ beschrieben ($t$ in Wochen, $h$ in cm). Bestimmen Sie, wie schnell die Pflanze nach 4 Wochen wächst.",
+       "e": [
+        "um $14{,}4$ cm pro Woche",
+        "Wachstumsgeschwindigkeit = momentane Änderungsrate: $h'(t)=-0{,}6t^2+6t$",
+        "$h'(4)=-9{,}6+24=14{,}4$",
+        "Kontrolle am Modell: $h'(10)=0$ – nach 10 Wochen ist die Pflanze mit $h(10)=100$ cm ausgewachsen"
+       ]
+      },
+      {
+       "id": "g1-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die Ableitung von $f(x)=x^3\\cdot x^2$ ist $f'(x)=3x^2\\cdot2x$.“",
+       "e": [
+        "falsch: Die Ableitung eines Produkts ist nicht das Produkt der Ableitungen",
+        "erst zusammenfassen: $x^3\\cdot x^2=x^5$, also $f'(x)=5x^4$",
+        "$3x^2\\cdot2x=6x^3$ ist etwas anderes, z. B. an der Stelle $1$: $6$ statt $5$",
+        "für Produkte zweier Funktionsterme gibt es in Q1 die Produktregel"
+       ],
+       "fv": "Faktorweise ableiten wie bei der Summenregel."
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-g-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob die Potenzregel $(x^n)'=n\\cdot x^{n-1}$ auch für $n=1$ und für $n=0$ das richtige Ergebnis liefert.",
+       "e": [
+        "$n=1$: $(x^1)'=1\\cdot x^0=1$ – richtig, die Gerade $y=x$ hat überall die Steigung $1$",
+        "$n=0$: $x^0=1$ ist konstant, die Regel liefert $0\\cdot x^{-1}=0$ – richtig, eine waagerechte Gerade hat die Steigung $0$",
+        "Feinheit: $x^{-1}$ ist bei $x=0$ nicht definiert; die Ableitung der Konstanten ist aber auch dort $0$",
+        "die Regel gilt also für alle natürlichen Exponenten, später auch für negative und rationale"
+       ]
+      },
+      {
+       "id": "g1-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist $f(x_0)>g(x_0)$, dann ist auch $f'(x_0)>g'(x_0)$.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: $f(x)=5$ und $g(x)=x^2$ an der Stelle $x_0=1$: $f(1)=5>1=g(1)$, aber $f'(1)=0<2=g'(1)$",
+        "der Funktionswert gibt an, wie hoch der Graph liegt, die Ableitung, wie steil er ist – beides ist unabhängig voneinander"
+       ]
+      },
+      {
+       "id": "g1-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, wie oft man eine ganzrationale Funktion vom Grad $n$ ableiten muss, bis die Nullfunktion entsteht.",
+       "e": [
+        "$(n+1)$-mal",
+        "jede Ableitung senkt den Grad um 1: Die $n$-te Ableitung ist eine Konstante ungleich null, die nächste ist $0$",
+        "Beispiel Grad 3: $x^3\\to3x^2\\to6x\\to6\\to0$",
+        "Sonderfall: Eine Konstante $f(x)=c\\neq0$ hat Grad 0, schon $f'$ ist die Nullfunktion"
+       ]
+      },
+      {
+       "id": "g1-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Kosten für die Herstellung von $x$ Stück betragen $K(x)=0{,}01x^3-0{,}6x^2+15x+100$ (in Euro), und es gilt $K'(20)=3$. Beurteilen Sie die Aussage: „Das 21. Stück kostet genau 3 Euro mehr.“",
+       "e": [
+        "nicht genau, aber eine gute Näherung",
+        "die Mehrkosten für das 21. Stück sind $K(21)-K(20)=243{,}01-240=3{,}01$ Euro",
+        "$K'(20)$ ist die momentane Änderungsrate (Tangentensteigung), die Differenz die mittlere Änderungsrate auf $[20;\\,21]$",
+        "die Näherung ist gut, weil sich die Steigung zwischen 20 und 21 kaum ändert; Modellgrenze: Stückzahlen sind ganzzahlig, $K$ ist trotzdem für alle $x$ definiert"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Potenzen und Wurzeln umformen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g2-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie $8^{\\frac23}$ ohne Taschenrechner berechnen.",
+       "e": [
+        "Ergebnis: $4$",
+        "Nenner $3$ → dritte Wurzel: $\\sqrt[3]{8}=2$",
+        "Zähler $2$ → quadrieren: $2^2=4$",
+        "die Reihenfolge ist egal, $\\sqrt[3]{8^2}=\\sqrt[3]{64}=4$; erst die Wurzel zu ziehen ist aber bequemer"
+       ]
+      },
+      {
+       "id": "g2-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Schreiben Sie $\\frac{5}{\\sqrt{x}}$ als Vielfaches einer Potenz von $x$.",
+       "e": [
+        "$\\frac{5}{\\sqrt{x}}=5\\cdot x^{-\\frac12}$",
+        "$\\sqrt{x}=x^{\\frac12}$; steht die Potenz im Nenner, wird der Exponent negativ",
+        "der Faktor $5$ bleibt vor der Potenz stehen",
+        "Nutzen: In dieser Form lässt sich der Term mit der Potenzregel ableiten"
+       ],
+       "fv": "Die $5$ mit in die Potenz nehmen, z. B. $(5x)^{-\\frac12}$."
+      },
+      {
+       "id": "g2-g-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass $x^0=1$ für $x\\neq0$ gilt.",
+       "e": [
+        "$\\frac{x^3}{x^3}=1$, nach dem Potenzgesetz für Quotienten aber $x^{3-3}=x^0$",
+        "damit das Potenzgesetz auch hier gilt, muss $x^0=1$ sein",
+        "Muster: $2^3=8$, $2^2=4$, $2^1=2$ – jeder Schritt halbiert, also $2^0=1$",
+        "für $x=0$ ist $\\frac{0^3}{0^3}$ nicht definiert"
+       ]
+      },
+      {
+       "id": "g2-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie $x^{\\frac52}$ mit einer Wurzel statt eines Bruchexponenten an.",
+       "e": [
+        "$x^{\\frac52}=\\sqrt{x^5}$: Nenner $2$ → Quadratwurzel, Zähler $5$ → fünfte Potenz",
+        "vereinfacht: $x^{\\frac52}=x^2\\cdot x^{\\frac12}=x^2\\sqrt{x}$",
+        "definiert für $x\\ge0$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler vereinfacht $\\sqrt{x^2+9}$ zu $x+3$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Wurzel einer Summe ist nicht die Summe der Wurzeln",
+        "Gegenbeispiel $x=4$: $\\sqrt{16+9}=5$, aber $4+3=7$",
+        "Kontrolle durch Quadrieren: $(x+3)^2=x^2+6x+9\\neq x^2+9$",
+        "aufteilen darf man Wurzeln nur bei Produkten und Quotienten, z. B. $\\sqrt{4x}=2\\sqrt{x}$"
+       ],
+       "fv": "Die Wurzel wird wie ein Faktor auf die Summanden verteilt."
+      },
+      {
+       "id": "g2-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Ableitung von $f(x)=\\frac{1}{2x^3}$.",
+       "e": [
+        "$f'(x)=-\\frac{3}{2x^4}$",
+        "als Potenz schreiben: $f(x)=\\frac12\\cdot x^{-3}$ – nur $x^3$ wandert aus dem Nenner, der Faktor $2$ wird zu $\\frac12$",
+        "Potenzregel: $\\frac12\\cdot(-3)\\cdot x^{-4}=-\\frac32x^{-4}$"
+       ],
+       "fv": "$\\frac{1}{2x^3}$ als $2x^{-3}$ schreiben."
+      },
+      {
+       "id": "g2-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „$x^{-\\frac12}$ ist dasselbe wie $-\\sqrt{x}$.“",
+       "e": [
+        "falsch: Ein negativer Exponent bedeutet Kehrwert, kein negatives Vorzeichen",
+        "richtig: $x^{-\\frac12}=\\frac{1}{x^{\\frac12}}=\\frac{1}{\\sqrt{x}}$",
+        "Gegenbeispiel $x=4$: $4^{-\\frac12}=\\frac12$, aber $-\\sqrt4=-2$",
+        "für $x>0$ ist $x^{-\\frac12}$ sogar immer positiv"
+       ],
+       "fv": "Negativer Exponent bedeutet negatives Ergebnis."
+      },
+      {
+       "id": "g2-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Nach dem dritten Keplerschen Gesetz gilt für die Umlaufzeit eines Planeten $T=a^{\\frac32}$ ($T$ in Jahren, Bahnradius $a$ in Astronomischen Einheiten). Bestimmen Sie die Umlaufzeit eines Planeten mit $a=4$.",
+       "e": [
+        "$T=8$ Jahre",
+        "$4^{\\frac32}=\\left(\\sqrt4\\right)^3=2^3=8$",
+        "Deutung: Der vierfache Bahnradius führt zur achtfachen Umlaufzeit, nicht zur vierfachen",
+        "Kontrolle: Für die Erde ($a=1$) ergibt sich $T=1$ Jahr"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Eine Mitschülerin rechnet $(-8)^{\\frac13}=(-8)^{\\frac26}=\\sqrt[6]{(-8)^2}=\\sqrt[6]{64}=2$. Nehmen Sie Stellung.",
+       "e": [
+        "das Ergebnis kann nicht stimmen: $2^3=8$, nicht $-8$",
+        "jeder Schritt sieht aus wie ein Potenzgesetz – für negative Basen gelten diese Gesetze aber nicht",
+        "deshalb sind Potenzen mit rationalen Exponenten nur für Basen $\\ge0$ definiert",
+        "die Gleichung $x^3=-8$ hat trotzdem die Lösung $x=-2$"
+       ]
+      },
+      {
+       "id": "g2-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Wurzelziehen macht eine Zahl kleiner.“",
+       "e": [
+        "nur für Zahlen größer als 1 richtig: $\\sqrt{9}=3<9$",
+        "für $0<x<1$ falsch: $\\sqrt{0{,}25}=0{,}5>0{,}25$",
+        "für $x=0$ und $x=1$ bleibt die Zahl gleich",
+        "am Graphen: $y=\\sqrt{x}$ liegt für $0<x<1$ oberhalb, für $x>1$ unterhalb der Geraden $y=x$"
+       ],
+       "fv": "Die Vorstellung stammt aus Beispielen mit großen Zahlen."
+      },
+      {
+       "id": "g2-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Nach einer Faustregel wächst der Energiebedarf eines Säugetiers mit $m^{\\frac34}$ ($m$: Körpermasse). Beurteilen Sie die Aussage: „Ein 16-mal so schwerer Hund braucht 16-mal so viel Futter.“",
+       "e": [
+        "nach der Faustregel falsch: $16^{\\frac34}=\\left(\\sqrt[4]{16}\\right)^3=2^3=8$, also etwa 8-mal so viel",
+        "pro kg Körpermasse braucht der große Hund damit nur halb so viel",
+        "die Faustregel beschreibt einen Durchschnitt über viele Tiere; Bewegung, Alter und Rasse verändern den Bedarf",
+        "für eine grobe Abschätzung brauchbar, für die Futtermenge eines einzelnen Hundes zu ungenau"
+       ]
+      },
+      {
+       "id": "g2-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, für welche Exponenten $r$ der Graph von $f(x)=x^r$ für $x>0$ steigt.",
+       "e": [
+        "für $r>0$ steigt er, für $r<0$ fällt er, für $r=0$ verläuft er waagerecht",
+        "Begründung: $f'(x)=r\\cdot x^{r-1}$, und $x^{r-1}>0$ für $x>0$ – das Vorzeichen bestimmt $r$",
+        "Beispiele: $\\sqrt{x}=x^{\\frac12}$ steigt, $\\frac{1}{x^2}=x^{-2}$ fällt",
+        "das gilt auch für negative und rationale Exponenten, weil die Potenzregel dafür gilt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Gleichungen lösen: Ausklammern, Nullprodukt, pq-Formel",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g3-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie die Gleichung $x^3-5x^2+6x=0$ lösen.",
+       "e": [
+        "Lösungen: $x_1=0$, $x_2=2$, $x_3=3$",
+        "$x$ ausklammern: $x\\cdot(x^2-5x+6)=0$",
+        "Nullproduktsatz: $x=0$ oder $x^2-5x+6=0$",
+        "pq-Formel mit $p=-5$, $q=6$: $x=2{,}5\\pm\\sqrt{6{,}25-6}=2{,}5\\pm0{,}5$"
+       ]
+      },
+      {
+       "id": "g3-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erläutern Sie den Nullproduktsatz.",
+       "e": [
+        "ein Produkt ist genau dann null, wenn mindestens ein Faktor null ist",
+        "man setzt deshalb jeden Faktor einzeln gleich null und sammelt alle Lösungen",
+        "Voraussetzung: Auf einer Seite steht ein Produkt, auf der anderen $0$",
+        "Beispiel: $(x-1)(x+5)=0$ ergibt $x=1$ oder $x=-5$"
+       ]
+      },
+      {
+       "id": "g3-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Geben Sie die Lösungen der Gleichung $(x+4)\\cdot(2x-1)\\cdot x^2=0$ ohne Ausmultiplizieren an.",
+       "e": [
+        "$x_1=-4$, $x_2=\\frac12$, $x_3=0$",
+        "Nullproduktsatz: jeden Faktor gleich null setzen; $2x-1=0$ ergibt $x=\\frac12$, nicht $x=1$",
+        "$x^2=0$ liefert nur $x=0$ (doppelte Lösung): Der Graph der zugehörigen Funktion berührt dort die $x$-Achse"
+       ]
+      },
+      {
+       "id": "g3-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie eine quadratische Gleichung in Normalform an, die genau die Lösungen $-3$ und $5$ hat.",
+       "e": [
+        "$x^2-2x-15=0$",
+        "Ansatz in Produktform: $(x+3)(x-5)=0$, dann ausmultiplizieren",
+        "Kontrolle mit der pq-Formel: $x=1\\pm\\sqrt{1+15}=1\\pm4$",
+        "auch jedes Vielfache, z. B. $2x^2-4x-30=0$, hat diese Lösungen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler löst $(x-2)\\cdot(x+1)=4$ so: „$x-2=4$ oder $x+1=4$, also $x=6$ oder $x=3$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Nullproduktsatz gilt nur, wenn das Produkt gleich $0$ ist",
+        "Probe: $(6-2)\\cdot(6+1)=28\\neq4$",
+        "richtig: ausmultiplizieren und auf $0$ bringen: $x^2-x-6=0$, pq-Formel: $x_1=3$, $x_2=-2$",
+        "dass $x=3$ trotzdem eine Lösung ist, ist Zufall"
+       ],
+       "fv": "Den Nullproduktsatz auch anwenden, wenn auf der anderen Seite nicht $0$ steht."
+      },
+      {
+       "id": "g3-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Eine Mitschülerin löst $x^3=9x$, indem sie durch $x$ teilt, und erhält $x=3$ und $x=-3$. Beurteilen Sie ihr Vorgehen.",
+       "e": [
+        "unvollständig: Die Lösung $x=0$ geht verloren",
+        "durch $x$ darf man nur teilen, wenn $x\\neq0$ ist – den Fall $x=0$ muss man getrennt prüfen",
+        "sicherer: auf $0$ bringen und ausklammern: $x(x^2-9)=0$, also $x=0$ oder $x=\\pm3$"
+       ],
+       "fv": "Durch die Variable teilen, ohne an den Fall $x=0$ zu denken."
+      },
+      {
+       "id": "g3-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimmen Sie die Schnittpunkte der Graphen von $f(x)=x^3$ und $g(x)=x^2+2x$.",
+       "e": [
+        "$S_1(-1\\mid-1)$, $S_2(0\\mid0)$, $S_3(2\\mid8)$",
+        "gleichsetzen und auf $0$ bringen: $x^3-x^2-2x=0$",
+        "ausklammern: $x(x^2-x-2)=0$; pq-Formel: $x=0{,}5\\pm1{,}5$, also $x=2$ oder $x=-1$",
+        "$y$-Werte durch Einsetzen in $f$ oder $g$"
+       ]
+      },
+      {
+       "id": "g3-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein rechteckiges Beet ist 3 m länger als breit und hat einen Flächeninhalt von 40 m². Bestimmen Sie Länge und Breite.",
+       "e": [
+        "Breite 5 m, Länge 8 m",
+        "Ansatz mit der Breite $x$: $x\\cdot(x+3)=40$, also $x^2+3x-40=0$",
+        "pq-Formel: $x=-1{,}5\\pm\\sqrt{2{,}25+40}=-1{,}5\\pm6{,}5$, also $x=5$ oder $x=-8$",
+        "$x=-8$ entfällt, weil eine Länge nicht negativ ist"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, wovon es abhängt, ob eine Gleichung $x^2+px+q=0$ zwei, eine oder keine Lösung hat.",
+       "e": [
+        "entscheidend ist der Term unter der Wurzel in der pq-Formel: $\\left(\\frac p2\\right)^2-q$",
+        "positiv: zwei Lösungen; null: genau eine; negativ: keine",
+        "am Graphen: Die Parabel $y=x^2+px+q$ schneidet die $x$-Achse, berührt sie oder verfehlt sie",
+        "Beispiel: $x^2+2x+5=0$ hat keine Lösung, denn $1-5=-4<0$"
+       ]
+      },
+      {
+       "id": "g3-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Eine Gleichung 3. Grades hat immer drei Lösungen.“",
+       "e": [
+        "falsch: Sie hat höchstens drei Lösungen",
+        "Gegenbeispiele: $x^3+x=0$, also $x(x^2+1)=0$, hat nur $x=0$; $x^3-x^2=0$ hat nur $0$ und $1$",
+        "mindestens eine Lösung gibt es immer: Der Graph einer Funktion 3. Grades kommt von $-\\infty$ und geht nach $+\\infty$ (oder umgekehrt), er muss die $x$-Achse schneiden"
+       ]
+      },
+      {
+       "id": "g3-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für den Weg eines bremsenden Autos gilt $s(t)=20t-2{,}5t^2$ ($t$ in s, $s$ in m). Die Gleichung $s(t)=30$ hat die Lösungen $t=2$ und $t=6$. Beurteilen Sie die beiden Lösungen.",
+       "e": [
+        "nur $t=2$ ist sinnvoll: Nach 2 s hat das Auto 30 m zurückgelegt",
+        "das Auto steht, wenn die Geschwindigkeit $s'(t)=20-5t$ null ist: bei $t=4$, nach $s(4)=40$ m",
+        "das Modell gilt nur für $0\\le t\\le4$; danach würde die Parabel ein Zurückrollen beschreiben, $t=6$ entfällt",
+        "allgemein: Lösungen immer am Sachzusammenhang und am Definitionsbereich prüfen"
+       ]
+      },
+      {
+       "id": "g3-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Erläutern Sie, warum Ausklammern und Nullproduktsatz bei der Gleichung $x^3-3x+1=0$ nicht weiterhelfen.",
+       "e": [
+        "wegen des Summanden $1$ enthält nicht jeder Summand den Faktor $x$",
+        "$x\\cdot(x^2-3)+1=0$ ist kein Produkt gleich null – der Nullproduktsatz greift nicht",
+        "auch Probieren mit ganzen Zahlen scheitert: Die drei Lösungen sind etwa $-1{,}88$, $0{,}35$ und $1{,}53$",
+        "Ausweg: Näherungslösungen mit dem Taschenrechner oder am Graphen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Graphen von f und f′, Monotonie und Krümmung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g4-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie zum Graphen einer Funktion $f$ den Graphen von $f'$ skizzieren.",
+       "e": [
+        "Stellen mit waagerechter Tangente (Hoch- und Tiefpunkte) → Nullstellen von $f'$",
+        "wo $f$ steigt, verläuft $f'$ oberhalb der $x$-Achse; wo $f$ fällt, unterhalb",
+        "steilste Stellen (Wendestellen) → Extrempunkte von $f'$",
+        "an einigen Stellen die Steigung mit einem Steigungsdreieck schätzen und als Punkt von $f'$ eintragen"
+       ]
+      },
+      {
+       "id": "g4-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von $f$ ist eine nach unten geöffnete Parabel mit dem Scheitel $S(2\\mid5)$. Beschreiben Sie den Graphen von $f'$.",
+       "e": [
+        "eine fallende Gerade mit der Nullstelle $x=2$",
+        "links vom Scheitel steigt $f$, also $f'>0$; rechts davon fällt $f$, also $f'<0$",
+        "eine Gerade, weil die Ableitung einer quadratischen Funktion linear ist",
+        "die $5$ spielt keine Rolle: Die Höhe des Scheitels ist an $f'$ nicht zu sehen"
+       ]
+      },
+      {
+       "id": "g4-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erläutern Sie, was $f''(x)>0$ auf einem Intervall über den Graphen von $f$ aussagt.",
+       "e": [
+        "der Graph ist dort linksgekrümmt",
+        "$f''>0$ heißt: $f'$ wächst, die Steigung von $f$ nimmt zu",
+        "anschaulich: Fährt man den Graphen in $x$-Richtung entlang, fährt man eine Linkskurve",
+        "Beispiel: $f(x)=x^2$ mit $f''(x)=2>0$ ist überall linksgekrümmt"
+       ]
+      },
+      {
+       "id": "g4-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie eine Funktion an, deren Graph für $x<1$ fällt und für $x>1$ steigt.",
+       "e": [
+        "z. B. $f(x)=(x-1)^2=x^2-2x+1$",
+        "Kontrolle: $f'(x)=2x-2$ ist für $x<1$ negativ und für $x>1$ positiv",
+        "jede nach oben geöffnete Parabel mit dem Scheitel bei $x=1$ passt, z. B. auch $3(x-1)^2+4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler sagt: „Wo der Graph von $f$ unterhalb der $x$-Achse liegt, fällt $f$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Ob der Graph oberhalb oder unterhalb der $x$-Achse liegt, entscheidet das Vorzeichen von $f$",
+        "ob $f$ steigt oder fällt, entscheidet das Vorzeichen von $f'$",
+        "Gegenbeispiel: $f(x)=x^2-4$ ist für $0<x<2$ negativ, steigt dort aber, denn $f'(x)=2x>0$"
+       ],
+       "fv": "Lage des Graphen (Vorzeichen von $f$) und Monotonie (Vorzeichen von $f'$) werden verwechselt."
+      },
+      {
+       "id": "g4-g-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Der Graph von $f$ hat einen Hochpunkt bei $x=0$, einen Tiefpunkt bei $x=4$ und dazwischen einen Wendepunkt bei $x=2$. Beschreiben Sie den Graphen von $f'$.",
+       "e": [
+        "Nullstellen von $f'$ bei $x=0$ und $x=4$",
+        "$f'>0$ für $x<0$ und für $x>4$, $f'<0$ zwischen $0$ und $4$",
+        "Tiefpunkt von $f'$ bei $x=2$: Dort fällt $f$ am stärksten",
+        "passend ist z. B. eine nach oben geöffnete Parabel, etwa $f'(x)=3x^2-12x$ zu $f(x)=x^3-6x^2$"
+       ]
+      },
+      {
+       "id": "g4-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Untersuchen Sie das Krümmungsverhalten des Graphen von $f(x)=-x^3+3x^2$.",
+       "e": [
+        "linksgekrümmt für $x<1$, rechtsgekrümmt für $x>1$",
+        "$f'(x)=-3x^2+6x$, $f''(x)=-6x+6$",
+        "$f''(x)>0$ für $x<1$, $f''(x)<0$ für $x>1$",
+        "bei $x=1$ wechselt die Krümmung: Wendestelle"
+       ]
+      },
+      {
+       "id": "g4-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "An einem Sommertag steigt die Temperatur morgens immer schneller, ab Mittag immer langsamer und erreicht um 15 Uhr ihr Maximum. Beschreiben Sie den Graphen der momentanen Änderungsrate der Temperatur.",
+       "e": [
+        "bis 15 Uhr positiv, um 15 Uhr null, danach negativ",
+        "bis Mittag wachsend, danach fallend: Hochpunkt der Änderungsrate am Mittag",
+        "am Mittag hat der Temperaturgraph seine Wendestelle: Dort steigt die Temperatur am stärksten",
+        "wie warm es ist, lässt sich an der Änderungsrate nicht ablesen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist $f$ streng monoton steigend, dann gilt $f'(x)>0$ für alle $x$.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: $f(x)=x^3$ steigt streng monoton, aber $f'(0)=0$",
+        "$f'$ darf an einzelnen Stellen null sein, wenn es dort das Vorzeichen nicht wechselt (Sattelpunkt)",
+        "richtig ist die Umkehrung: Aus $f'(x)>0$ auf einem Intervall folgt, dass $f$ dort streng monoton steigt"
+       ]
+      },
+      {
+       "id": "g4-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ein linksgekrümmter Graph wird immer steiler.“",
+       "e": [
+        "falsch im Allgemeinen: Linkskrümmung heißt $f''>0$, also nimmt die Steigung $f'$ zu",
+        "wo $f$ steigt ($f'>0$), wird der Graph tatsächlich steiler",
+        "wo $f$ fällt ($f'<0$), nähert sich die Steigung der $0$: Der Graph wird flacher",
+        "Beispiel: $f(x)=x^2$ hat bei $x=-2$ die Steigung $-4$, bei $x=-1$ nur noch $-2$"
+       ],
+       "fv": "„Die Steigung nimmt zu“ wird mit „der Graph wird steiler“ gleichgesetzt."
+      },
+      {
+       "id": "g4-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine Fitnessuhr bestimmt die Geschwindigkeit eines Joggers aus GPS-Positionen, die alle 10 Sekunden gemessen werden. Beurteilen Sie dieses Verfahren.",
+       "e": [
+        "die Geschwindigkeit ist die Ableitung des Weges; aus Messpunkten erhält man nur Differenzenquotienten, also mittlere Geschwindigkeiten für je 10 s",
+        "kurze Sprints oder Stopps innerhalb der 10 s gehen verloren",
+        "Messfehler wirken stark: Schon 5 m Abweichung ergeben auf 10 s einen Fehler von $0{,}5$ m/s – bei etwa 3 m/s Laufgeschwindigkeit",
+        "Mitteln über längere Zeit gleicht Fehler aus, dann gehen aber weitere Details verloren"
+       ]
+      },
+      {
+       "id": "g4-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, wie sich Monotonie und Krümmung ändern, wenn man den Graphen von $f$ an der $x$-Achse spiegelt.",
+       "e": [
+        "beides kehrt sich um: Für $g(x)=-f(x)$ gilt $g'(x)=-f'(x)$ und $g''(x)=-f''(x)$",
+        "aus steigend wird fallend und umgekehrt, aus linksgekrümmt wird rechtsgekrümmt",
+        "Hochpunkte werden zu Tiefpunkten; Extrem- und Wendestellen bleiben an denselben Stellen $x$",
+        "Beispiel: $x^2$ ist linksgekrümmt, $-x^2$ rechtsgekrümmt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Extrem- und Wendepunkte",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g5-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie die Extrempunkte einer ganzrationalen Funktion bestimmen.",
+       "e": [
+        "notwendige Bedingung: $f'(x)=0$ lösen – das liefert die Kandidaten $x_E$",
+        "hinreichende Bedingung: $f''(x_E)<0$ → Hochpunkt, $f''(x_E)>0$ → Tiefpunkt",
+        "ist $f''(x_E)=0$, entscheidet der Vorzeichenwechsel von $f'$",
+        "$y$-Koordinate: $x_E$ in $f$ einsetzen, nicht in $f'$"
+       ]
+      },
+      {
+       "id": "g5-g-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Für eine Funktion $f$ gilt $f'(2)=0$ und $f''(2)=-3$. Geben Sie an, was daraus für den Graphen von $f$ an der Stelle $2$ folgt.",
+       "e": [
+        "der Graph hat bei $x=2$ einen Hochpunkt",
+        "$f'(2)=0$: waagerechte Tangente; $f''(2)<0$: rechtsgekrümmt",
+        "die $y$-Koordinate des Hochpunkts folgt daraus nicht, dafür braucht man $f(2)$"
+       ]
+      },
+      {
+       "id": "g5-g-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass an einer Wendestelle $f''(x)=0$ gelten muss.",
+       "e": [
+        "an einer Wendestelle wechselt die Krümmung, also das Vorzeichen von $f''$",
+        "$f''$ hat bei ganzrationalen Funktionen keine Sprünge, beim Vorzeichenwechsel muss es durch $0$ gehen",
+        "andere Sicht: Wendestellen sind Extremstellen von $f'$, und deren notwendige Bedingung ist $(f')'=f''=0$",
+        "umgekehrt reicht $f''=0$ nicht: Hinreichend ist zusätzlich $f'''\\neq0$ oder ein Vorzeichenwechsel von $f''$"
+       ]
+      },
+      {
+       "id": "g5-g-1-4",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Prüfen Sie, ob der Graph von $f(x)=x^3-3x^2+3x$ bei $x=1$ einen Sattelpunkt hat.",
+       "e": [
+        "ja: Sattelpunkt $S(1\\mid1)$",
+        "$f'(x)=3x^2-6x+3=3(x-1)^2$, also $f'(1)=0$: waagerechte Tangente",
+        "$f''(x)=6x-6$, $f''(1)=0$ und $f'''(x)=6\\neq0$: Wendestelle",
+        "Wendepunkt mit waagerechter Tangente ist ein Sattelpunkt; wegen $f'\\ge0$ kein Extrempunkt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Mitschülerin untersucht $f(x)=x^4$: „$f'(0)=0$ und $f''(0)=0$, also hat der Graph bei $x=0$ keinen Extrempunkt.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Bei $f''(0)=0$ entscheidet das $f''$-Kriterium nicht – weder für noch gegen einen Extrempunkt",
+        "Vorzeichenwechsel prüfen: $f'(x)=4x^3$ ist für $x<0$ negativ und für $x>0$ positiv",
+        "also Tiefpunkt $\\mathrm{TP}(0\\mid0)$, wie auch die Form des Graphen zeigt"
+       ],
+       "fv": "$f''(x_E)=0$ als „kein Extrempunkt“ deuten."
+      },
+      {
+       "id": "g5-g-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Geben Sie eine ganzrationale Funktion 3. Grades an, deren Graph bei $x=-1$ einen Hochpunkt und bei $x=1$ einen Tiefpunkt hat.",
+       "e": [
+        "z. B. $f(x)=x^3-3x$",
+        "Ansatz über die Ableitung: $f'$ braucht die Nullstellen $-1$ und $1$, z. B. $f'(x)=3(x+1)(x-1)=3x^2-3$",
+        "Kontrolle: $f''(x)=6x$, $f''(-1)=-6<0$ (Hochpunkt), $f''(1)=6>0$ (Tiefpunkt)",
+        "auch $x^3-3x+c$ und positive Vielfache davon passen"
+       ]
+      },
+      {
+       "id": "g5-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Besucherzahl eines Freibads wird durch $B(t)=-2t^3+24t^2$ beschrieben ($t$ in Stunden nach 9 Uhr, $0\\le t\\le10$). Bestimmen Sie den Zeitpunkt, zu dem die Besucherzahl am stärksten zunimmt.",
+       "e": [
+        "um 13 Uhr ($t=4$)",
+        "gesucht ist das Maximum der Änderungsrate $B'$, also die Wendestelle von $B$",
+        "$B''(t)=-12t+48=0$ ergibt $t=4$; $B'''(t)=-12\\neq0$",
+        "dort kommen $B'(4)=96$ Personen pro Stunde hinzu; die meisten Besucher sind erst um 17 Uhr da ($B(8)=512$)"
+       ]
+      },
+      {
+       "id": "g5-g-2-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „An einem Wendepunkt ist die Tangente waagerecht.“",
+       "e": [
+        "falsch im Allgemeinen",
+        "Gegenbeispiel: $f(x)=x^3+x$ hat bei $x=0$ einen Wendepunkt ($f''(x)=6x$ wechselt das Vorzeichen), aber $f'(0)=1$",
+        "eine waagerechte Tangente hat nur der Sonderfall Sattelpunkt, z. B. $x^3$ bei $x=0$"
+       ],
+       "fv": "Wendepunkt und Sattelpunkt werden gleichgesetzt."
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, wie viele Wendepunkte der Graph einer ganzrationalen Funktion 3. Grades haben kann.",
+       "e": [
+        "immer genau einen",
+        "$f(x)=ax^3+bx^2+cx+d$ mit $a\\neq0$: $f''(x)=6ax+2b$ ist linear und hat genau eine Nullstelle",
+        "$f'''(x)=6a\\neq0$: Die Bedingung ist dort auch hinreichend",
+        "zum Vergleich: Extrempunkte gibt es keine oder zwei, z. B. bei $x^3$ keine, bei $x^3-3x$ zwei"
+       ]
+      },
+      {
+       "id": "g5-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Der Graph einer ganzrationalen Funktion 4. Grades hat zwei Wendepunkte.“",
+       "e": [
+        "falsch: höchstens zwei, es können auch keine sein",
+        "Gegenbeispiel: $f(x)=x^4+x^2$ hat $f''(x)=12x^2+2>0$, ist also überall linksgekrümmt",
+        "zwei Wendepunkte hat z. B. $x^4-6x^2$: $f''(x)=12x^2-12$ wechselt bei $x=\\pm1$ das Vorzeichen",
+        "$f''$ ist quadratisch: zwei, eine oder keine Nullstelle – bei einer doppelten Nullstelle wie bei $x^4$ fehlt der Vorzeichenwechsel"
+       ]
+      },
+      {
+       "id": "g5-g-3-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass zwischen einem Hochpunkt und dem benachbarten Tiefpunkt des Graphen einer ganzrationalen Funktion ein Wendepunkt liegt.",
+       "e": [
+        "in der Nähe des Hochpunkts ist der Graph rechtsgekrümmt, in der Nähe des Tiefpunkts linksgekrümmt",
+        "dazwischen muss die Krümmung wechseln – dort liegt ein Wendepunkt",
+        "mit $f'$: Zwischen den beiden Nullstellen ist $f'$ negativ und hat dort einen Tiefpunkt, also eine Wendestelle von $f$",
+        "anschaulich: die Stelle, an der der Graph zwischen den beiden Punkten am steilsten fällt"
+       ]
+      },
+      {
+       "id": "g5-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Das Profil einer Skipiste wird durch eine ganzrationale Funktion beschrieben. Beurteilen Sie die Aussage: „Am Wendepunkt ist die Piste am steilsten, also ist man dort am schnellsten.“",
+       "e": [
+        "der erste Teil stimmt im Modell: Am Wendepunkt hat $f'$ ein Extremum, die Piste ist dort lokal am steilsten",
+        "der zweite Teil nicht: Am steilsten Stück wird man am stärksten beschleunigt, schneller wird man aber, solange es bergab geht",
+        "ohne Bremsen ist man am Ende des Gefälles am schnellsten, also am Tiefpunkt",
+        "Modellgrenzen: Reibung, Luftwiderstand und Bremsen bestimmen die Geschwindigkeit mit; das Profil ist nur ein Schnitt durch das Gelände"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Exponentielles Wachstum",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g6-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Die Zahl der Nutzer einer App wird durch $N(t)=2000\\cdot1{,}03^t$ beschrieben ($t$ in Wochen). Erläutern Sie die Bedeutung der Zahlen $2000$ und $1{,}03$.",
+       "e": [
+        "$2000$: Anfangswert, die Nutzerzahl zum Zeitpunkt $t=0$",
+        "$1{,}03$: Wachstumsfaktor – die Nutzerzahl wird jede Woche mit $1{,}03$ multipliziert",
+        "das bedeutet eine Zunahme um 3 % pro Woche, bezogen auf den jeweils aktuellen Bestand",
+        "Wachstum, weil der Faktor größer als 1 ist"
+       ]
+      },
+      {
+       "id": "g6-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Geben Sie den Wachstumsfaktor für eine Zunahme um 8 % und für eine Abnahme um 8 % pro Zeitschritt an.",
+       "e": [
+        "Zunahme: $b=1+0{,}08=1{,}08$",
+        "Abnahme: $b=1-0{,}08=0{,}92$",
+        "der Faktor gibt den neuen Bestand in Prozent des alten an: 108 % bzw. 92 %"
+       ],
+       "fv": "Für die Abnahme $b=0{,}08$ oder $b=-0{,}08$ ansetzen."
+      },
+      {
+       "id": "g6-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie die Halbwertszeit bei $f(t)=a\\cdot0{,}8^t$ bestimmen.",
+       "e": [
+        "Ansatz: $0{,}8^t=0{,}5$ – der Anfangswert $a$ spielt keine Rolle",
+        "mit dem Logarithmus lösen: $t=\\log_{0{,}8}(0{,}5)\\approx3{,}1$",
+        "die Halbwertszeit beträgt also etwa $3{,}1$ Zeiteinheiten",
+        "Kontrolle: $0{,}8^3=0{,}512$ – nach 3 Zeitschritten ist noch etwas mehr als die Hälfte da"
+       ]
+      },
+      {
+       "id": "g6-g-1-4",
+       "art": "Modelle vergleichen",
+       "k": "K1",
+       "f": "Ein Bestand von 100 wächst im ersten Zeitschritt um 10. Erläutern Sie den Unterschied zwischen linearem und exponentiellem Weiterwachsen.",
+       "e": [
+        "linear: in jedem Schritt derselbe Summand $+10$: $100$, $110$, $120$, $130$",
+        "exponentiell: in jedem Schritt derselbe Faktor $1{,}1$: $100$, $110$, $121$, $133{,}1$",
+        "linear sind die Differenzen konstant, exponentiell die Quotienten",
+        "langfristig überholt exponentielles Wachstum jedes lineare"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler sagt: „Bei 10 % Zinsen pro Jahr verdoppelt sich ein Guthaben in genau 10 Jahren.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Er rechnet linear, 10-mal 10 % ergibt 100 %",
+        "die Zinsen werden mitverzinst: Faktor nach 10 Jahren $1{,}1^{10}\\approx2{,}59$",
+        "Verdopplungszeit: $1{,}1^t=2$, also $t=\\log_{1{,}1}(2)\\approx7{,}3$ Jahre"
+       ],
+       "fv": "Prozentsätze über mehrere Schritte addieren statt Faktoren multiplizieren."
+      },
+      {
+       "id": "g6-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Bestand wächst in 2 Stunden exponentiell von $400$ auf $625$. Bestimmen Sie den Wachstumsfaktor pro Stunde.",
+       "e": [
+        "$b=1{,}25$, also 25 % Zunahme pro Stunde",
+        "Ansatz: $400\\cdot b^2=625$, also $b^2=1{,}5625$",
+        "$b=\\sqrt{1{,}5625}=1{,}25$; die negative Lösung entfällt",
+        "Kontrolle: $400\\to500\\to625$"
+       ],
+       "fv": "Die Zunahme von 56,25 % in 2 Stunden halbieren."
+      },
+      {
+       "id": "g6-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Iod-131 hat eine Halbwertszeit von 8 Tagen. Bestimmen Sie, welcher Anteil einer Probe nach 4 Tagen noch vorhanden ist.",
+       "e": [
+        "etwa 71 %",
+        "4 Tage sind eine halbe Halbwertszeit: Faktor $\\left(\\frac12\\right)^{\\frac12}=\\frac{1}{\\sqrt2}\\approx0{,}707$",
+        "mit dem Tagesfaktor $b=0{,}5^{\\frac18}\\approx0{,}917$: $b^4\\approx0{,}707$",
+        "Kontrolle: Zweimal 4 Tage ergeben $0{,}707^2\\approx0{,}5$"
+       ],
+       "fv": "Nach der halben Halbwertszeit sei ein Viertel zerfallen, also 75 % übrig."
+      },
+      {
+       "id": "g6-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Steigt ein Preis um 20 % und sinkt danach um 20 %, ist er wieder so hoch wie vorher.“",
+       "e": [
+        "falsch: Er ist dann 4 % niedriger",
+        "Faktoren multiplizieren: $1{,}2\\cdot0{,}8=0{,}96$",
+        "die 20 % Abnahme beziehen sich auf den höheren Preis und sind deshalb mehr als die 20 % Zunahme",
+        "Beispiel: $100\\to120\\to96$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob die Verdopplungszeit eines exponentiellen Wachstums vom Anfangswert oder vom Startzeitpunkt abhängt.",
+       "e": [
+        "weder noch: Sie hängt nur vom Wachstumsfaktor $b$ ab",
+        "Verdopplung von $t$ bis $t+T$: $a\\cdot b^{t+T}=2\\cdot a\\cdot b^t$ ergibt $b^T=2$ – $a$ und $t$ fallen heraus",
+        "Beispiel: Bei 3 % Wachstum pro Woche verdoppelt sich eine Nutzerzahl in etwa $23{,}4$ Wochen – egal ob bei 2000 oder bei 50 000 Nutzern",
+        "anders bei linearem Wachstum: Dort dauert die Verdopplung immer länger, je größer der Bestand ist"
+       ]
+      },
+      {
+       "id": "g6-g-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, welche Werte für den Wachstumsfaktor $b$ in $f(x)=a\\cdot b^x$ sinnvoll sind.",
+       "e": [
+        "$b>1$: Wachstum; $0<b<1$: Abnahme",
+        "$b=1$: Der Bestand bleibt konstant – keine Veränderung",
+        "$b=0$: Der Bestand wäre nach dem ersten Schritt verschwunden",
+        "$b<0$: Die Werte wechseln das Vorzeichen, und $b^x$ ist z. B. für $x=\\frac12$ nicht definiert – deshalb ausgeschlossen"
+       ]
+      },
+      {
+       "id": "g6-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Eine Algenschicht auf einem Teich verdoppelt ihre Fläche täglich und bedeckt nach 30 Tagen den ganzen Teich. Beurteilen Sie die Aussage: „Nach 15 Tagen war der Teich zur Hälfte bedeckt.“",
+       "e": [
+        "falsch: Zur Hälfte bedeckt war der Teich nach 29 Tagen, einen Verdopplungsschritt vor dem Ende",
+        "nach 15 Tagen fehlten noch 15 Verdopplungen: Anteil $\\left(\\frac12\\right)^{15}\\approx0{,}00003$, also etwa 0,003 %",
+        "die Aussage überträgt lineares Denken (halbe Zeit, halbe Fläche) auf exponentielles Wachstum",
+        "Folge: Lange ist kaum etwas zu sehen, am Ende geht es sehr schnell"
+       ]
+      },
+      {
+       "id": "g6-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Ball springt nach jedem Aufprall auf etwa 70 % seiner vorherigen Höhe. Beurteilen Sie das Modell $h(n)=2\\cdot0{,}7^n$ für die Sprunghöhe in m nach $n$ Aufprallen.",
+       "e": [
+        "für die ersten Sprünge brauchbar: Starthöhe 2 m, konstanter Faktor $0{,}7$, z. B. $h(5)\\approx0{,}34$ m",
+        "$n$ ist nur ganzzahlig: Der Graph besteht aus einzelnen Punkten",
+        "das Modell wird nie $0$ – der Ball würde unendlich oft springen; real kommt er nach endlich vielen Sprüngen zur Ruhe",
+        "ob der Faktor konstant ist, muss man messen: Er hängt von Ball, Boden und Aufprallgeschwindigkeit ab"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Ableiten und Graphen",
+   "titel": "Produktregel",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c1-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie $f(x)=(x^2+1)\\cdot(3x-2)$ mit der Produktregel ableiten.",
+       "e": [
+        "Ergebnis: $f'(x)=9x^2-4x+3$",
+        "Faktoren festlegen: $u(x)=x^2+1$, $v(x)=3x-2$; Ableitungen $u'(x)=2x$, $v'(x)=3$",
+        "Produktregel $f'=u'\\cdot v+u\\cdot v'$: $f'(x)=2x\\cdot(3x-2)+(x^2+1)\\cdot3$, dann zusammenfassen",
+        "Kontrolle: Ausmultipliziert ist $f(x)=3x^3-2x^2+3x-2$, das liefert dieselbe Ableitung"
+       ]
+      },
+      {
+       "id": "c1-g-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass man $f(x)=4\\cdot x^5$ ohne Produktregel ableiten kann.",
+       "e": [
+        "die Faktorregel genügt: $f'(x)=4\\cdot5x^4=20x^4$",
+        "der Faktor $4$ ist eine Konstante, keine Funktion von $x$",
+        "die Produktregel liefert dasselbe: $0\\cdot x^5+4\\cdot5x^4$, weil die Ableitung einer Konstanten $0$ ist",
+        "die Produktregel braucht man erst, wenn beide Faktoren von $x$ abhängen"
+       ]
+      },
+      {
+       "id": "c1-g-1-3",
+       "art": "Verfahren vergleichen",
+       "k": "K6",
+       "f": "Leiten Sie $f(x)=x^2\\cdot(x+4)$ einmal mit der Produktregel und einmal nach dem Ausmultiplizieren ab.",
+       "e": [
+        "beide Wege: $f'(x)=3x^2+8x$",
+        "Produktregel: $2x\\cdot(x+4)+x^2\\cdot1=2x^2+8x+x^2$",
+        "Ausmultiplizieren: $f(x)=x^3+4x^2$, dann Potenz- und Summenregel",
+        "hier ist Ausmultiplizieren schneller; die Produktregel lohnt sich, wenn das aufwendig oder unmöglich ist, z. B. bei $x\\cdot(x-1)^6$ oder bei Faktoren mit $e^{x}$"
+       ]
+      },
+      {
+       "id": "c1-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie die Funktion $f$ an, deren Ableitung mit der Produktregel als $f'(x)=1\\cdot(x^2-4)+x\\cdot2x$ notiert wurde.",
+       "e": [
+        "$f(x)=x\\cdot(x^2-4)$",
+        "Muster $u'\\cdot v+u\\cdot v'$: $u(x)=x$ mit $u'(x)=1$ und $v(x)=x^2-4$ mit $v'(x)=2x$",
+        "Kontrolle: $f(x)=x^3-4x$ hat die Ableitung $3x^2-4$, und $x^2-4+2x^2=3x^2-4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler leitet $f(x)=(2x+1)\\cdot(x^2-3)$ ab und schreibt $f'(x)=2\\cdot(x^2-3)+2x+1\\cdot2x$. Nehmen Sie Stellung.",
+       "e": [
+        "der Ansatz $u'\\cdot v+u\\cdot v'$ stimmt, aber die Klammer um $u=2x+1$ fehlt",
+        "so wird nur die $1$ mit $2x$ multipliziert: $2x^2-6+2x+2x=2x^2+4x-6$",
+        "richtig: $f'(x)=2(x^2-3)+(2x+1)\\cdot2x=6x^2+2x-6$"
+       ],
+       "fv": "Klammern beim Einsetzen von $u$ oder $v$ weglassen, weil sie „nur“ einen Faktor markieren."
+      },
+      {
+       "id": "c1-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimmen Sie mit der Produktregel alle Stellen, an denen der Graph von $f(x)=x^2\\cdot(x-5)^2$ eine waagerechte Tangente hat.",
+       "e": [
+        "$x=0$, $x=2{,}5$ und $x=5$",
+        "$f'(x)=2x\\cdot(x-5)^2+x^2\\cdot2(x-5)$",
+        "gemeinsamen Faktor $2x(x-5)$ ausklammern: $f'(x)=2x(x-5)(2x-5)$",
+        "Nullproduktsatz liefert die drei Stellen; Ausklammern statt Ausmultiplizieren erspart eine Gleichung 3. Grades"
+       ]
+      },
+      {
+       "id": "c1-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Café verkauft zurzeit 300 Stück Kuchen pro Woche zu je 2 Euro. Der Preis steigt um 0,10 Euro pro Woche, der Absatz sinkt um 20 Stück pro Woche. Bestimmen Sie, wie sich der Wochenumsatz momentan ändert.",
+       "e": [
+        "der Umsatz sinkt momentan um 10 Euro pro Woche",
+        "Umsatz $U=p\\cdot n$ (Preis mal Absatz), Produktregel: $U'=p'\\cdot n+p\\cdot n'$",
+        "$U'=0{,}10\\cdot300+2\\cdot(-20)=30-40=-10$",
+        "Deutung: Die Preiserhöhung bringt $+30$, der Absatzrückgang kostet $-40$"
+       ]
+      },
+      {
+       "id": "c1-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Hat $u$ an der Stelle $x_0$ eine waagerechte Tangente, dann hat auch $u\\cdot v$ dort eine waagerechte Tangente.“",
+       "e": [
+        "falsch im Allgemeinen",
+        "bei $x_0$ gilt $(u\\cdot v)'(x_0)=0\\cdot v(x_0)+u(x_0)\\cdot v'(x_0)=u(x_0)\\cdot v'(x_0)$",
+        "Gegenbeispiel: $u(x)=x^2+1$, $v(x)=x$; $(x^3+x)'=3x^2+1$ ist bei $x_0=0$ gleich $1$",
+        "richtig nur, wenn zusätzlich $u(x_0)=0$ oder $v'(x_0)=0$ gilt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Sind $u$ und $v$ streng monoton steigend, dann ist auch $u\\cdot v$ streng monoton steigend.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: $u(x)=v(x)=x$ steigen, aber $u\\cdot v=x^2$ fällt für $x<0$",
+        "Grund nach der Produktregel: In $u'\\cdot v+u\\cdot v'$ können die Summanden negativ sein, wenn $u$ oder $v$ negative Werte hat",
+        "richtig, wenn zusätzlich $u>0$ und $v>0$ gelten: Dann sind beide Summanden positiv"
+       ]
+      },
+      {
+       "id": "c1-g-3-2",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Leiten Sie mit der Produktregel eine Regel für die Ableitung von $f(x)=\\big(u(x)\\big)^2$ her.",
+       "e": [
+        "$f'(x)=2\\cdot u(x)\\cdot u'(x)$",
+        "$f=u\\cdot u$, Produktregel: $u'\\cdot u+u\\cdot u'=2u\\cdot u'$",
+        "das passt zur Kettenregel: äußere Ableitung $2u$, innere Ableitung $u'$",
+        "Beispiel: $(x^2+1)^2$ hat die Ableitung $2(x^2+1)\\cdot2x=4x^3+4x$"
+       ]
+      },
+      {
+       "id": "c1-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Ein Rechteck wird verformt: Die Länge $a$ wächst um 2 cm pro Sekunde, die Breite $b$ schrumpft um 2 cm pro Sekunde. Beurteilen Sie die Aussage: „Der Flächeninhalt bleibt gleich, weil sich die Änderungen ausgleichen.“",
+       "e": [
+        "falsch im Allgemeinen",
+        "$A=a\\cdot b$, Produktregel: $A'=a'\\cdot b+a\\cdot b'=2b-2a=2(b-a)$",
+        "ist das Rechteck länger als breit ($a>b$), nimmt der Inhalt ab; z. B. $a=10$, $b=4$: $A'=-12$, also 12 cm² weniger pro Sekunde",
+        "nur in dem Moment, in dem das Rechteck ein Quadrat ist, ändert sich der Inhalt nicht"
+       ]
+      },
+      {
+       "id": "c1-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, welche Steigung $u\\cdot v$ an einer gemeinsamen Nullstelle $x_0$ von $u$ und $v$ hat.",
+       "e": [
+        "Steigung $0$: waagerechte Tangente",
+        "$(u\\cdot v)'(x_0)=u'(x_0)\\cdot0+0\\cdot v'(x_0)=0$",
+        "Beispiel: $(x-2)\\cdot(x^2-4)=(x-2)^2(x+2)$ hat bei $x=2$ eine waagerechte Tangente",
+        "Deutung: mehrfache Nullstelle des Produkts – der Graph berührt dort die $x$-Achse oder hat einen Sattelpunkt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Ableiten und Graphen",
+   "titel": "Kettenregel",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c2-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie $f(x)=(5-2x)^3$ mit der Kettenregel ableiten.",
+       "e": [
+        "Ergebnis: $f'(x)=-6(5-2x)^2$",
+        "innere Funktion $5-2x$, äußere Funktion $z^3$",
+        "äußere Ableitung $3(5-2x)^2$ mit der inneren Ableitung $-2$ multiplizieren",
+        "die Klammer bleibt beim Ableiten stehen, sie wird nicht aufgelöst"
+       ]
+      },
+      {
+       "id": "c2-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Geben Sie für $f(x)=(x^3-2x)^5$ die innere und die äußere Funktion an.",
+       "e": [
+        "innere Funktion $v(x)=x^3-2x$",
+        "äußere Funktion $u(z)=z^5$",
+        "damit: $f'(x)=5(x^3-2x)^4\\cdot(3x^2-2)$"
+       ]
+      },
+      {
+       "id": "c2-g-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie eine Funktion an, deren Ableitung nach der Kettenregel $f'(x)=4(x^2+5)^3\\cdot2x$ lautet.",
+       "e": [
+        "$f(x)=(x^2+5)^4$",
+        "äußere Ableitung $4(\\ldots)^3$ gehört zu $z^4$, innere Ableitung $2x$ zu $x^2+5$",
+        "auch $(x^2+5)^4+c$ ist möglich"
+       ]
+      },
+      {
+       "id": "c2-g-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass man bei $f(x)=(x+7)^4$ ohne Fehler ableitet, auch wenn man die innere Ableitung vergisst.",
+       "e": [
+        "die innere Ableitung von $x+7$ ist $1$: $f'(x)=4(x+7)^3\\cdot1$",
+        "der Faktor $1$ ändert nichts, das Vergessen fällt hier nicht auf",
+        "anschaulich: Der Graph ist der von $x^4$, um 7 nach links verschoben – die Steigungen verschieben sich einfach mit",
+        "bei $(2x+7)^4$ fehlte dagegen der Faktor $2$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Mitschülerin leitet $f(x)=\\sqrt{3x^2+1}$ ab und erhält $f'(x)=\\frac{1}{2\\sqrt{6x}}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Sie hat die innere Funktion abgeleitet und das Ergebnis in die äußere Ableitung eingesetzt",
+        "die äußere Ableitung wird an der inneren Funktion gebildet: $\\frac{1}{2\\sqrt{3x^2+1}}$",
+        "dann mit der inneren Ableitung $6x$ multiplizieren: $f'(x)=\\frac{6x}{2\\sqrt{3x^2+1}}=\\frac{3x}{\\sqrt{3x^2+1}}$"
+       ],
+       "fv": "Die innere Ableitung wird in die äußere Ableitung eingesetzt statt als Faktor dahinter geschrieben."
+      },
+      {
+       "id": "c2-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Ableitung von $f(x)=\\frac{4}{2x-1}$.",
+       "e": [
+        "$f'(x)=-\\frac{8}{(2x-1)^2}$",
+        "als Potenz schreiben: $f(x)=4\\cdot(2x-1)^{-1}$",
+        "Kettenregel: $4\\cdot(-1)\\cdot(2x-1)^{-2}\\cdot2$",
+        "Kontrolle: $f'(x)<0$, der Graph fällt auf beiden Ästen"
+       ]
+      },
+      {
+       "id": "c2-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein kreisförmiger Ölfleck hat nach $t$ Minuten den Radius $r(t)=2t+1$ (in m). Bestimmen Sie, wie schnell seine Fläche nach 2 Minuten wächst.",
+       "e": [
+        "um etwa $62{,}8$ m² pro Minute",
+        "Fläche $A(t)=\\pi\\cdot(2t+1)^2$",
+        "Kettenregel: $A'(t)=\\pi\\cdot2(2t+1)\\cdot2=4\\pi(2t+1)$, also $A'(2)=20\\pi\\approx62{,}8$",
+        "obwohl der Radius gleichmäßig wächst, wächst die Fläche immer schneller"
+       ]
+      },
+      {
+       "id": "c2-g-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Der Graph von $g(x)=f(x-3)$ ist der um 3 nach rechts verschobene Graph von $f$. Begründen Sie mit der Kettenregel, dass $g'(5)=f'(2)$ gilt.",
+       "e": [
+        "innere Funktion $x-3$ mit innerer Ableitung $1$: $g'(x)=f'(x-3)\\cdot1$",
+        "$g'(5)=f'(5-3)=f'(2)$",
+        "anschaulich: Beim Verschieben wandert jeder Punkt samt seiner Tangente mit, die Steigung bleibt gleich"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-g-3-1",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Der Graph von $g(x)=f(2x)$ entsteht aus dem Graphen von $f$ durch Stauchen in $x$-Richtung mit dem Faktor $\\frac12$. Erläutern Sie mit der Kettenregel, wie sich dabei die Steigungen ändern.",
+       "e": [
+        "$g'(x)=2\\cdot f'(2x)$: An der zugehörigen Stelle ist die Steigung doppelt so groß",
+        "Beispiel: Hat $f$ bei $x=4$ die Steigung $1$, hat $g$ bei $x=2$ die Steigung $2$",
+        "anschaulich: gleicher Höhenunterschied auf halber waagerechter Strecke",
+        "waagerechte Tangenten bleiben waagerecht, liegen aber bei der halben Stelle"
+       ]
+      },
+      {
+       "id": "c2-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Untersuchen Sie, an welchen Stellen die Kettenregel für $f(x)=\\sqrt{4-x^2}$ keine Ableitung liefert.",
+       "e": [
+        "bei $x=-2$ und $x=2$",
+        "$f'(x)=\\frac{1}{2\\sqrt{4-x^2}}\\cdot(-2x)=-\\frac{x}{\\sqrt{4-x^2}}$, an den Rändern wird der Nenner null",
+        "der Graph ist ein Halbkreis mit Radius 2: Dort verläuft die Tangente senkrecht, eine Steigung gibt es nicht",
+        "Grund: Die äußere Funktion $\\sqrt z$ ist bei $z=0$ nicht differenzierbar"
+       ]
+      },
+      {
+       "id": "c2-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründen Sie, dass $f(x)=(x^2-6x+10)^3$ an derselben Stelle einen Tiefpunkt hat wie die innere Funktion $v(x)=x^2-6x+10$.",
+       "e": [
+        "$f'(x)=3(x^2-6x+10)^2\\cdot(2x-6)$",
+        "der erste Faktor ist positiv, denn $x^2-6x+10=(x-3)^2+1\\ge1$",
+        "also hat $f'$ dasselbe Vorzeichen wie $v'(x)=2x-6$: Wechsel von $-$ nach $+$ bei $x=3$, Tiefpunkt $(3\\mid1)$",
+        "allgemein: Eine streng monoton steigende äußere Funktion wie $z^3$ erhält die Extremstellen der inneren Funktion"
+       ]
+      },
+      {
+       "id": "c2-g-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Wetterballon steigt mit 5 m pro Sekunde, die Temperatur sinkt um 0,0065 °C pro Meter Höhe. Erläutern Sie, warum man die Temperaturänderung pro Sekunde mit dem Produkt $-0{,}0065\\cdot5$ erhält.",
+       "e": [
+        "Ergebnis: $-0{,}0325$ °C pro Sekunde, also knapp 2 °C kälter pro Minute",
+        "die Temperatur hängt von der Höhe ab, die Höhe von der Zeit: $T(t)=T_H(h(t))$ ist eine Verkettung",
+        "Kettenregel: $T'(t)=T_H'(h(t))\\cdot h'(t)$ – äußere Änderungsrate (pro Meter) mal innere (Meter pro Sekunde)",
+        "Annahmen: gleichmäßiger Temperaturabfall mit der Höhe und konstante Steiggeschwindigkeit"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Ableiten und Graphen",
+   "titel": "Tangente und Normale",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c3-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie die Gleichung der Tangente an den Graphen von $f$ im Punkt $P(x_0\\mid f(x_0))$ bestimmen.",
+       "e": [
+        "Steigung $m=f'(x_0)$ berechnen",
+        "Ansatz $t(x)=m\\cdot x+b$, Koordinaten von $P$ einsetzen und $b$ bestimmen",
+        "oder direkt: $t(x)=f'(x_0)\\cdot(x-x_0)+f(x_0)$",
+        "Kontrolle: $t(x_0)=f(x_0)$"
+       ]
+      },
+      {
+       "id": "c3-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie, was man unter der Normalen an einen Graphen in einem Punkt $P$ versteht.",
+       "e": [
+        "Gerade durch $P$, die senkrecht auf der Tangente in $P$ steht",
+        "Steigung $m_n=-\\frac{1}{m_t}$, weil $m_t\\cdot m_n=-1$ gilt",
+        "Beispiel: Tangentensteigung $3$ → Normalensteigung $-\\frac13$"
+       ]
+      },
+      {
+       "id": "c3-g-1-3",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Die Tangente an den Graphen von $f$ an der Stelle $x_0=1$ lautet $t(x)=-2x+5$. Geben Sie $f(1)$ und $f'(1)$ an.",
+       "e": [
+        "$f'(1)=-2$, die Steigung der Tangente",
+        "$f(1)=t(1)=3$ – Graph und Tangente haben den Berührpunkt gemeinsam",
+        "der Graph von $f$ fällt an der Stelle $1$"
+       ]
+      },
+      {
+       "id": "c3-g-1-4",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Prüfen Sie, ob $t(x)=10x-16$ die Tangente an den Graphen von $f(x)=x^3-2x$ im Punkt $P(2\\mid4)$ ist.",
+       "e": [
+        "ja",
+        "Steigung: $f'(x)=3x^2-2$, $f'(2)=10$ – stimmt mit der Steigung von $t$ überein",
+        "Punkt: $t(2)=20-16=4=f(2)$",
+        "beide Bedingungen sind nötig: gleiche Steigung und gemeinsamer Punkt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler bestimmt die Tangente an $f(x)=x^2$ im Punkt $P(3\\mid9)$ und schreibt $t(x)=6x+9$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Steigung $6$ stimmt, aber $f(3)=9$ ist nicht der $y$-Achsenabschnitt",
+        "Kontrolle: $t(3)=27\\neq9$, die Gerade geht nicht durch $P$",
+        "richtig: $9=6\\cdot3+b$, also $b=-9$ und $t(x)=6x-9$"
+       ],
+       "fv": "Der Funktionswert im Berührpunkt wird als $y$-Achsenabschnitt der Tangente genommen."
+      },
+      {
+       "id": "c3-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimmen Sie den Punkt, in dem die Tangente an den Graphen von $f(x)=x^2-4x$ parallel zur Geraden $y=2x+1$ verläuft.",
+       "e": [
+        "$P(3\\mid-3)$",
+        "parallel heißt gleiche Steigung: $f'(x)=2x-4=2$, also $x=3$",
+        "$f(3)=9-12=-3$; die Tangente lautet $t(x)=2x-9$"
+       ]
+      },
+      {
+       "id": "c3-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Skaterrampe hat das Profil $f(x)=0{,}25x^2$ ($x$ und $f(x)$ in m) und endet bei $x=2$. Bestimmen Sie den Winkel, unter dem ein Skater die Rampe verlässt.",
+       "e": [
+        "$45^\\circ$ gegen die Waagerechte",
+        "Absprungrichtung = Richtung der Tangente am Rampenende",
+        "$f'(x)=0{,}5x$, $f'(2)=1$, also $\\tan\\alpha=1$",
+        "Tangente: $t(x)=x-1$"
+       ]
+      },
+      {
+       "id": "c3-g-2-4",
+       "art": "Begründen",
+       "k": "K6",
+       "f": "Zeigen Sie, dass die Normale an den Graphen von $f(x)=\\frac{4}{x}$ im Punkt $P(2\\mid2)$ durch den Ursprung verläuft.",
+       "e": [
+        "$f'(x)=-\\frac{4}{x^2}$, also $f'(2)=-1$",
+        "Normalensteigung $m_n=-\\frac{1}{-1}=1$",
+        "$n(x)=1\\cdot(x-2)+2=x$, und $n(0)=0$",
+        "anschaulich: Der Graph ist symmetrisch zur Geraden $y=x$, die Normale in $P$ ist genau diese Symmetrieachse"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Eine Tangente hat mit dem Graphen genau einen gemeinsamen Punkt.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: Die Tangente $t(x)=3x-2$ an $f(x)=x^3$ in $P(1\\mid1)$ schneidet den Graphen noch bei $x=-2$",
+        "Kontrolle: $x^3-3x+2=(x-1)^2(x+2)$",
+        "eine Tangente ist durch Punkt und Steigung im Berührpunkt festgelegt, nicht durch die Anzahl gemeinsamer Punkte; bei Parabeln stimmt die Aussage"
+       ],
+       "fv": "Tangente als Gerade, die den Graphen „nur berührt“ – übertragen vom Kreis."
+      },
+      {
+       "id": "c3-g-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, welche Normale ein Graph in einem Punkt mit waagerechter Tangente hat.",
+       "e": [
+        "eine senkrechte Gerade $x=x_0$",
+        "die Formel $m_n=-\\frac{1}{m_t}$ versagt für $m_t=0$",
+        "eine senkrechte Gerade ist kein Graph einer Funktion, man notiert sie als $x=x_0$",
+        "Beispiel: Im Scheitel von $f(x)=x^2$ ist die Normale die $y$-Achse"
+       ]
+      },
+      {
+       "id": "c3-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Auto rutscht bei Glätte in einer Kurve, die als Graph einer Funktion modelliert ist, von der Straße. Beurteilen Sie die Annahme, dass es sich danach entlang der Tangente weiterbewegt.",
+       "e": [
+        "als erste Näherung sinnvoll: Ohne Haftung behält das Auto seine momentane Fahrtrichtung bei",
+        "die momentane Fahrtrichtung ist die Richtung der Tangente im Punkt, an dem es abrutscht",
+        "Grenzen: Restreibung bremst und lenkt ab, das Auto kann sich drehen, das Gelände ist nicht eben",
+        "das Auto ist kein Punkt, die Straße keine Linie"
+       ]
+      },
+      {
+       "id": "c3-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Durch jeden Punkt der Ebene geht mindestens eine Tangente an die Normalparabel $f(x)=x^2$.“",
+       "e": [
+        "falsch",
+        "Tangente an der Stelle $u$: $t(x)=2u\\cdot x-u^2$; die Parabel ist linksgekrümmt, alle Tangenten verlaufen unterhalb des Graphen",
+        "durch einen Punkt oberhalb, z. B. $(0\\mid1)$, geht keine: $t(0)=-u^2\\le0$",
+        "durch Punkte unterhalb gehen zwei, z. B. durch $(0\\mid-1)$ mit $u=\\pm1$; durch Punkte auf der Parabel genau eine"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Ableiten und Graphen",
+   "titel": "Stetigkeit und Differenzierbarkeit",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c4-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie am Beispiel zweier Straßenstücke, die aneinandergesetzt werden, was „sprungfrei“ und „knickfrei“ bedeuten.",
+       "e": [
+        "sprungfrei: Die Stücke treffen ohne Lücke oder Stufe aufeinander",
+        "knickfrei: Sie haben am Übergang zusätzlich dieselbe Richtung, man muss nicht abrupt lenken",
+        "mathematisch: gleiche Funktionswerte (stetig) bzw. zusätzlich gleiche Ableitungswerte (differenzierbar) an der Nahtstelle"
+       ]
+      },
+      {
+       "id": "c4-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine Funktion ist für $x<1$ durch $y=x$ und für $x\\ge1$ durch $y=1$ gegeben. Geben Sie an, ob sie bei $x=1$ sprungfrei und ob sie knickfrei ist.",
+       "e": [
+        "sprungfrei: Beide Teile liefern bei $x=1$ den Wert $1$",
+        "nicht knickfrei: Steigung links $1$, rechts $0$",
+        "der Graph hat bei $(1\\mid1)$ eine Ecke"
+       ]
+      },
+      {
+       "id": "c4-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie prüfen, ob eine aus $g$ (links) und $h$ (rechts) zusammengesetzte Funktion an der Nahtstelle $x_0$ differenzierbar ist.",
+       "e": [
+        "Werte vergleichen: $g(x_0)=h(x_0)$ → sprungfrei",
+        "Ableitungen bilden und vergleichen: $g'(x_0)=h'(x_0)$ → knickfrei",
+        "differenzierbar nur, wenn beides gilt",
+        "sind schon die Werte verschieden, ist die Funktion dort nicht differenzierbar"
+       ]
+      },
+      {
+       "id": "c4-g-1-4",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Ein Mitschüler behauptet: „Die Funktion mit $f(x)=\\sqrt{x}$ für $0\\le x<4$ und $f(x)=0{,}25x+1$ für $x\\ge4$ hat bei $x=4$ einen Knick.“ Prüfen Sie die Behauptung.",
+       "e": [
+        "falsch: Der Übergang ist sprung- und knickfrei",
+        "Werte: $\\sqrt4=2$ und $0{,}25\\cdot4+1=2$",
+        "Steigungen: $(\\sqrt x)'=\\frac{1}{2\\sqrt x}$ ergibt bei $x=4$ den Wert $\\frac14$, die Gerade hat die Steigung $0{,}25$",
+        "die Gerade ist die Tangente an den Wurzelgraphen in $(4\\mid2)$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Mitschülerin untersucht $f$ mit $f(x)=x^2$ für $x<1$ und $f(x)=2x+1$ für $x\\ge1$: „Beide Steigungen sind bei $x=1$ gleich $2$, also ist $f$ dort differenzierbar.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Sie hat die Sprungfreiheit nicht geprüft",
+        "$1^2=1$, aber $2\\cdot1+1=3$: Der Graph springt bei $x=1$",
+        "ohne Sprungfreiheit keine Differenzierbarkeit, auch bei gleichen Steigungen",
+        "die Gerade ist parallel zur Tangente $y=2x-1$, aber um $2$ nach oben versetzt"
+       ],
+       "fv": "Gleiche Steigungen an der Nahtstelle reichen für Differenzierbarkeit."
+      },
+      {
+       "id": "c4-g-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Der Graph von $f'$ hat bei $x=3$ einen Sprung. Erläutern Sie, was das für den Graphen von $f$ bedeutet.",
+       "e": [
+        "der Graph von $f$ hat bei $x=3$ einen Knick (oder einen Sprung)",
+        "die Steigungen von links und von rechts sind verschieden, $f$ ist dort nicht differenzierbar",
+        "ob $f$ selbst springt, ist aus $f'$ nicht abzulesen",
+        "Beispiel: Steigung links $1$, rechts $-1$ ergibt eine Spitze wie bei einem Dach"
+       ]
+      },
+      {
+       "id": "c4-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Weg verläuft für $x<2$ geradlinig auf $y=0{,}5x$ und soll bei $x=2$ knickfrei in den Bogen $y=-0{,}25x^2+bx+c$ übergehen. Bestimmen Sie $b$ und $c$.",
+       "e": [
+        "$b=1{,}5$ und $c=-1$",
+        "knickfrei: $-0{,}5\\cdot2+b=0{,}5$, also $b=1{,}5$",
+        "sprungfrei: $-0{,}25\\cdot4+1{,}5\\cdot2+c=0{,}5\\cdot2$, also $2+c=1$ und $c=-1$",
+        "zwei Bedingungen für zwei Unbekannte"
+       ]
+      },
+      {
+       "id": "c4-g-2-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass die Funktion mit $f(x)=x^2$ für $x<0$ und $f(x)=x^3$ für $x\\ge0$ bei $x=0$ knickfrei ist.",
+       "e": [
+        "sprungfrei: Beide Teile gehen durch $(0\\mid0)$",
+        "knickfrei: $2x$ und $3x^2$ sind bei $x=0$ beide $0$",
+        "anschaulich: Beide Graphen haben im Ursprung die $x$-Achse als waagerechte Tangente"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Bei einer Achterbahn geht eine gerade Abfahrt knickfrei in einen Parabelbogen über. Beurteilen Sie, ob „knickfrei“ für eine angenehme Fahrt genügt.",
+       "e": [
+        "nein: Knickfrei verhindert einen Richtungssprung, aber nicht einen Sprung der Krümmung",
+        "auf der Geraden ist $f''=0$, im Bogen $f''\\neq0$: Die Krümmung setzt schlagartig ein, man spürt einen Ruck",
+        "Beispiel: $y=-x+4$ und $y=0{,}5x^2-3x+6$ treffen sich bei $x=2$ knickfrei, aber $f''$ springt von $0$ auf $1$",
+        "in der Praxis nutzt man Übergangsbögen, deren Krümmung allmählich zunimmt"
+       ]
+      },
+      {
+       "id": "c4-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Knicke gibt es nur bei Funktionen, die aus mehreren Teilen zusammengesetzt sind.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: $f(x)=\\sqrt{x^2}$ ist ein einziger Term, hat aber bei $x=0$ einen Knick",
+        "es gilt $\\sqrt{x^2}=x$ für $x\\ge0$ und $\\sqrt{x^2}=-x$ für $x<0$: Steigung rechts $1$, links $-1$",
+        "richtig ist: Ganzrationale Funktionen und $e$-Funktionen haben keine Knicke"
+       ]
+      },
+      {
+       "id": "c4-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuchen Sie, ob man $a$ so wählen kann, dass die Funktion mit $f(x)=ax^2$ für $x<1$ und $f(x)=x+1$ für $x\\ge1$ bei $x=1$ knickfrei ist.",
+       "e": [
+        "nein, das ist unmöglich",
+        "sprungfrei verlangt $a=2$, knickfrei verlangt $2a=1$, also $a=0{,}5$ – beides zugleich geht nicht",
+        "mit $a=2$ gibt es einen Knick (Steigungen $4$ und $1$), mit $a=0{,}5$ einen Sprung",
+        "allgemein: Für sprung- und knickfrei braucht man zwei Bedingungen, also in der Regel zwei freie Parameter"
+       ]
+      },
+      {
+       "id": "c4-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist eine zusammengesetzte Funktion an der Nahtstelle knickfrei mit waagerechter Tangente, dann hat sie dort einen Extrempunkt.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: $f(x)=x^2$ für $x\\le0$ und $f(x)=-x^2$ für $x>0$ ist bei $x=0$ sprung- und knickfrei mit Steigung $0$",
+        "$f$ fällt links und rechts von $0$: kein Extrempunkt, sondern ein Sattelpunkt",
+        "eine waagerechte Tangente ist nur notwendig; entscheidend ist der Vorzeichenwechsel von $f'$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Ableiten und Graphen",
+   "titel": "Vom Graphen der Ableitung zur Funktion",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c5-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie aus dem Graphen von $f'$ einen möglichen Graphen von $f$ skizzieren.",
+       "e": [
+        "wo $f'>0$ ist, steigt $f$; wo $f'<0$ ist, fällt $f$",
+        "Nullstellen von $f'$ mit Vorzeichenwechsel → Extremstellen von $f$ (von $+$ nach $-$: Hochpunkt, von $-$ nach $+$: Tiefpunkt)",
+        "Extremstellen von $f'$ → Wendestellen von $f$",
+        "die Höhe ist frei: einen Startpunkt wählen und mit passenden Steigungen weiterzeichnen"
+       ]
+      },
+      {
+       "id": "c5-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von $f'$ ist eine nach unten geöffnete Parabel mit den Nullstellen $-1$ und $3$. Geben Sie die Extremstellen von $f$ mit ihrer Art an.",
+       "e": [
+        "Tiefpunkt bei $x=-1$: $f'$ wechselt dort von $-$ nach $+$",
+        "Hochpunkt bei $x=3$: $f'$ wechselt dort von $+$ nach $-$",
+        "die $y$-Werte der Extrempunkte sind aus $f'$ nicht ablesbar"
+       ]
+      },
+      {
+       "id": "c5-g-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie eine Funktion $f$ mit der Ableitung $f'(x)=2x-4$ an.",
+       "e": [
+        "z. B. $f(x)=x^2-4x$",
+        "ebenso $f(x)=x^2-4x+c$ für jede Zahl $c$",
+        "der Graph ist eine nach oben geöffnete Parabel mit Tiefpunkt bei $x=2$, wo $f'$ von $-$ nach $+$ wechselt"
+       ]
+      },
+      {
+       "id": "c5-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Der Graph von $f'$ hat bei $x=2$ einen Tiefpunkt unterhalb der $x$-Achse. Erläutern Sie, was das für den Graphen von $f$ bei $x=2$ bedeutet.",
+       "e": [
+        "$f$ hat bei $x=2$ eine Wendestelle",
+        "$f'(2)<0$: $f$ fällt dort, und zwar am stärksten",
+        "die Krümmung von $f$ wechselt von rechts- zu linksgekrümmt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Mitschülerin zeichnet den Graphen von $f$ so, dass er die $x$-Achse an denselben Stellen schneidet wie der Graph von $f'$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Nullstellen von $f'$ sind Stellen mit waagerechter Tangente von $f$, keine Nullstellen von $f$",
+        "mit Vorzeichenwechsel liegen dort Extrempunkte von $f$",
+        "wo $f$ die $x$-Achse schneidet, ist aus $f'$ nicht ablesbar – der Graph lässt sich in $y$-Richtung verschieben"
+       ],
+       "fv": "Eigenschaften von $f'$ werden direkt auf $f$ übertragen."
+      },
+      {
+       "id": "c5-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Der Graph von $f'$ ist eine Gerade durch $(0\\mid-2)$ mit der Steigung $1$, außerdem gilt $f(0)=1$. Bestimmen Sie $f(x)$.",
+       "e": [
+        "$f(x)=0{,}5x^2-2x+1$",
+        "$f'(x)=x-2$; eine Stammfunktion ist $0{,}5x^2-2x$",
+        "$f(0)=1$ legt die Konstante fest: $c=1$",
+        "Kontrolle: Tiefpunkt bei $x=2$, wo $f'$ von $-$ nach $+$ wechselt"
+       ]
+      },
+      {
+       "id": "c5-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Geschwindigkeit $v$ eines Fahrstuhls ist die Ableitung seiner Höhe $h$. Der Graph von $v$ ist zunächst positiv, dann eine Weile null und danach negativ. Beschreiben Sie einen passenden Graphen von $h$.",
+       "e": [
+        "$h$ steigt, solange $v>0$ ist",
+        "solange $v=0$ ist, verläuft $h$ waagerecht: Der Fahrstuhl hält",
+        "danach fällt $h$",
+        "die Starthöhe ist aus $v$ nicht ablesbar; die Höhenänderung entspricht der orientierten Fläche unter dem $v$-Graphen"
+       ]
+      },
+      {
+       "id": "c5-g-2-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Der Graph von $f'$ verläuft zwischen $x=1$ und $x=4$ oberhalb der $x$-Achse. Begründen Sie, dass $f(4)>f(1)$ gilt.",
+       "e": [
+        "$f'>0$ auf $]1;\\,4[$: $f$ steigt dort streng monoton, also $f(4)>f(1)$",
+        "Verbindung zur Integralrechnung: $f(4)-f(1)=\\int_1^4 f'(x)\\,\\mathrm{d}x$, die Fläche unter dem Graphen von $f'$ ist positiv",
+        "der Unterschied $f(4)-f(1)$ ist aus $f'$ bestimmbar, die Werte $f(1)$ und $f(4)$ selbst nicht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist $f'(x)>0$ für alle $x$, dann hat der Graph von $f$ genau eine Nullstelle.“",
+       "e": [
+        "falsch: höchstens eine, weil $f$ streng monoton steigt",
+        "Gegenbeispiel: $f(x)=e^{x}$ hat $f'(x)=e^{x}>0$, aber keine Nullstelle",
+        "$f'$ legt $f$ nur bis auf eine Verschiebung in $y$-Richtung fest – damit können Nullstellen verschwinden",
+        "bei ganzrationalen Funktionen mit $f'>0$ gibt es dagegen immer genau eine Nullstelle"
+       ]
+      },
+      {
+       "id": "c5-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Der Graph von $f'$ ist punktsymmetrisch zum Ursprung. Untersuchen Sie, welche Symmetrie der Graph von $f$ hat.",
+       "e": [
+        "der Graph von $f$ ist achsensymmetrisch zur $y$-Achse",
+        "Beispiele: $f'(x)=x$ → $f(x)=\\frac12x^2+c$; $f'(x)=x^3$ → $f(x)=\\frac14x^4+c$",
+        "anschaulich: An gespiegelten Stellen $x$ und $-x$ hat $f$ entgegengesetzte Steigungen – genau das zeigt ein punktsymmetrischer Graph von $f'$",
+        "die Konstante $c$ stört die Achsensymmetrie nicht"
+       ]
+      },
+      {
+       "id": "c5-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Fahrtenschreiber zeichnet bei einem Lkw nur die Geschwindigkeit auf. Beurteilen Sie, was man daraus über den Ort des Lkw sagen kann.",
+       "e": [
+        "die zurückgelegte Strecke ja: Sie ergibt sich aus der Fläche unter dem Geschwindigkeits-Graphen",
+        "den Ort nicht: Der Startpunkt fehlt, wie die Konstante bei einer Stammfunktion",
+        "die Richtung fehlt: Der Tacho misst nur den Betrag, Kurven und Wenden sind nicht erkennbar",
+        "Messabweichungen summieren sich beim Rekonstruieren auf"
+       ]
+      },
+      {
+       "id": "c5-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Hat der Graph von $f'$ drei Nullstellen, dann hat der Graph von $f$ drei Extrempunkte.“",
+       "e": [
+        "falsch: Extremstellen gibt es nur dort, wo $f'$ das Vorzeichen wechselt",
+        "berührt der Graph von $f'$ die $x$-Achse, hat $f$ dort einen Sattelpunkt",
+        "Beispiel: $f'(x)=x(x-1)^2(x-2)$: Hochpunkt bei $0$, Sattelpunkt bei $1$, Tiefpunkt bei $2$",
+        "richtig ist: höchstens drei Extrempunkte"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Exponentialfunktionen",
+   "titel": "e-Funktion ableiten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c6-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie, was es anschaulich bedeutet, dass $f(x)=e^{x}$ ihre eigene Ableitung ist.",
+       "e": [
+        "an jeder Stelle ist die Steigung gleich dem Funktionswert",
+        "Beispiel: Im Punkt $(0\\mid1)$ ist die Steigung $1$, im Punkt $(1\\mid e)$ etwa $2{,}72$",
+        "weil $e^{x}>0$ ist, ist die Steigung überall positiv: Der Graph steigt überall",
+        "je höher der Graph, desto steiler"
+       ]
+      },
+      {
+       "id": "c6-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie $f(x)=(2x+3)\\cdot e^{-x}$ ableiten.",
+       "e": [
+        "Ergebnis: $f'(x)=-(2x+1)\\,e^{-x}$",
+        "Produktregel mit $u=2x+3$, $v=e^{-x}$; nach der Kettenregel ist $v'=-e^{-x}$",
+        "$f'(x)=2e^{-x}+(2x+3)\\cdot(-e^{-x})$",
+        "$e^{-x}$ ausklammern: $(2-2x-3)\\,e^{-x}$"
+       ]
+      },
+      {
+       "id": "c6-g-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie eine Funktion an, deren Ableitung $f'(x)=-6e^{-2x}$ ist.",
+       "e": [
+        "z. B. $f(x)=3e^{-2x}$",
+        "Kontrolle mit der Kettenregel: $3\\cdot(-2)\\,e^{-2x}=-6e^{-2x}$",
+        "ebenso $3e^{-2x}+c$ für jede Zahl $c$"
+       ]
+      },
+      {
+       "id": "c6-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Geben Sie an, wie die Graphen von $g(x)=e^{x}+2$ und $g'$ zueinander liegen.",
+       "e": [
+        "$g'(x)=e^{x}$, der Summand $2$ fällt beim Ableiten weg",
+        "der Graph von $g$ liegt um $2$ höher als der von $g'$",
+        "$g$ hat dieselben Steigungen wie $e^{x}$, ist aber nicht ihre eigene Ableitung"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler leitet $f(x)=x^2+e^{2}$ ab und erhält $f'(x)=2x+e^{2}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $e^{2}\\approx7{,}39$ ist eine Konstante, ihre Ableitung ist $0$",
+        "richtig: $f'(x)=2x$",
+        "nur $e^{x}$, mit der Variablen im Exponenten, ist ihre eigene Ableitung"
+       ],
+       "fv": "$e$ wird wie eine Variable behandelt, „weil $e$ beim Ableiten bleibt“."
+      },
+      {
+       "id": "c6-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Steigung des Graphen von $f(x)=e^{x^2-4x}$ an der Stelle $x=4$.",
+       "e": [
+        "Steigung $4$",
+        "Kettenregel: $f'(x)=(2x-4)\\,e^{x^2-4x}$",
+        "$f'(4)=4\\cdot e^{0}=4$"
+       ]
+      },
+      {
+       "id": "c6-g-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass der Graph von $f(x)=e^{x}$ überall linksgekrümmt ist.",
+       "e": [
+        "$f''(x)=e^{x}>0$ für alle $x$",
+        "$f''>0$ bedeutet Linkskrümmung",
+        "anschaulich: Die Steigung $f'(x)=e^{x}$ wächst ständig"
+       ]
+      },
+      {
+       "id": "c6-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Der Luftdruck in der Höhe $h$ (in km) beträgt näherungsweise $p(h)=1013\\cdot e^{-0{,}125h}$ (in hPa). Bestimmen Sie, wie stark der Druck auf Meereshöhe pro Kilometer abnimmt.",
+       "e": [
+        "um etwa $127$ hPa pro km",
+        "$p'(h)=1013\\cdot(-0{,}125)\\,e^{-0{,}125h}\\approx-126{,}6\\,e^{-0{,}125h}$",
+        "$p'(0)\\approx-126{,}6$; das Minus zeigt die Abnahme",
+        "in größerer Höhe nimmt der Druck langsamer ab, weil $p'$ proportional zu $p$ ist"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Nur $e^{x}$ ist ihre eigene Ableitung.“",
+       "e": [
+        "falsch",
+        "jedes Vielfache $c\\cdot e^{x}$ erfüllt $f'=f$, z. B. $3e^{x}$",
+        "auch die Nullfunktion $f(x)=0$",
+        "nicht aber $e^{x}+c$ mit $c\\neq0$: Dort ist $f'(x)=e^{x}\\neq f(x)$"
+       ]
+      },
+      {
+       "id": "c6-g-3-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Untersuchen Sie mit einem Differenzenquotienten, ob $g(x)=2^x$ ihre eigene Ableitung sein kann.",
+       "e": [
+        "nein",
+        "Steigung bei $0$ näherungsweise: $\\frac{2^{0{,}001}-1}{0{,}001}\\approx0{,}69$, aber $g(0)=1$",
+        "für $3^x$ ergibt sich etwa $1{,}10$ – die Basis mit Steigung $1$ im Punkt $(0\\mid1)$ liegt dazwischen: $e\\approx2{,}718$",
+        "deshalb ist $e$ die besondere Basis"
+       ]
+      },
+      {
+       "id": "c6-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Untersuchen Sie, wie der Graph der Ableitung von $f(x)=e^{kx}$ je nach $k$ zum Graphen von $f$ liegt.",
+       "e": [
+        "$f'(x)=k\\cdot e^{kx}=k\\cdot f(x)$: Der Graph von $f'$ entsteht durch Strecken mit dem Faktor $k$",
+        "$k>1$: oberhalb von $f$; $k=1$: identisch; $0<k<1$: unterhalb von $f$, aber oberhalb der $x$-Achse",
+        "$k<0$: unterhalb der $x$-Achse, $f$ fällt",
+        "Sonderfall $k=0$: $f(x)=1$ und $f'(x)=0$"
+       ]
+      },
+      {
+       "id": "c6-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die Ableitung jeder Funktion $f(x)=(ax+b)\\cdot e^{x}$ hat wieder diese Form.“",
+       "e": [
+        "richtig",
+        "Produktregel: $f'(x)=a\\,e^{x}+(ax+b)\\,e^{x}=(ax+a+b)\\,e^{x}$",
+        "der lineare Faktor ändert nur das Absolutglied (um $a$), der Faktor $e^{x}$ bleibt",
+        "Beispiel: $(2x+1)\\,e^{x}$ → $(2x+3)\\,e^{x}$ → $(2x+5)\\,e^{x}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Exponentialfunktionen",
+   "titel": "Exponentialfunktionen: Monotonie, Grenzverhalten, Parameter",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c7-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Geben Sie das Verhalten von $f(x)=3-2e^{-x}$ für $x\\to+\\infty$ und für $x\\to-\\infty$ an.",
+       "e": [
+        "$x\\to+\\infty$: $e^{-x}\\to0$, also $f(x)\\to3$ – waagerechte Asymptote $y=3$",
+        "$x\\to-\\infty$: $e^{-x}\\to+\\infty$, also $f(x)\\to-\\infty$",
+        "der Graph steigt überall und nähert sich von unten der Geraden $y=3$"
+       ]
+      },
+      {
+       "id": "c7-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie den Einfluss der Parameter $a$ und $d$ auf den Graphen von $f(x)=a\\cdot e^{x}+d$.",
+       "e": [
+        "$d$ verschiebt in $y$-Richtung: Asymptote $y=d$ für $x\\to-\\infty$",
+        "$a$ streckt in $y$-Richtung; $a>0$: Graph oberhalb der Asymptote und steigend, $a<0$: unterhalb und fallend",
+        "Schnittpunkt mit der $y$-Achse: $(0\\mid a+d)$"
+       ]
+      },
+      {
+       "id": "c7-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie mit der Ableitung zeigen, dass $f(x)=4e^{-0{,}5x}+1$ streng monoton fällt.",
+       "e": [
+        "$f'(x)=4\\cdot(-0{,}5)\\,e^{-0{,}5x}=-2e^{-0{,}5x}$",
+        "$e^{-0{,}5x}>0$ für alle $x$, also $f'(x)<0$",
+        "$f'<0$ überall → streng monoton fallend",
+        "der Summand $1$ spielt für die Monotonie keine Rolle"
+       ]
+      },
+      {
+       "id": "c7-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie eine Exponentialfunktion an, deren Graph steigt und sich für $x\\to-\\infty$ der Geraden $y=1$ nähert.",
+       "e": [
+        "z. B. $f(x)=e^{x}+1$",
+        "$e^{x}\\to0$ für $x\\to-\\infty$, also $f(x)\\to1$",
+        "$f'(x)=e^{x}>0$: Der Graph steigt",
+        "allgemein $a\\cdot e^{kx}+1$ mit $a>0$ und $k>0$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler sagt: „$f(x)=-2e^{-x}$ fällt, denn der Faktor $-2$ und der Exponent $-x$ sind beide negativ.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $f$ steigt",
+        "$f'(x)=-2\\cdot(-1)\\,e^{-x}=2e^{-x}>0$",
+        "anschaulich: $e^{-x}$ fällt, das Minuszeichen spiegelt an der $x$-Achse – aus fallend wird steigend",
+        "Regel: $a\\cdot e^{kx}$ steigt, wenn $a\\cdot k>0$ ist"
+       ],
+       "fv": "Jedes Minuszeichen wird als „fallend“ gelesen."
+      },
+      {
+       "id": "c7-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimmen Sie $a$ und $d$ so, dass der Graph von $f(x)=a\\cdot e^{-x}+d$ durch $(0\\mid5)$ geht und die Asymptote $y=2$ hat.",
+       "e": [
+        "$a=3$ und $d=2$",
+        "für $x\\to+\\infty$ geht $e^{-x}\\to0$, also $f(x)\\to d$: $d=2$",
+        "$f(0)=a+d=5$, also $a=3$",
+        "$f(x)=3e^{-x}+2$ fällt und nähert sich von oben der Geraden $y=2$"
+       ]
+      },
+      {
+       "id": "c7-g-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Bei einer Infusion steigt die Wirkstoffkonzentration im Blut nach $c(t)=8-8e^{-0{,}5t}$ ($c$ in mg/l, $t$ in h). Erläutern Sie das Langzeitverhalten im Sachzusammenhang.",
+       "e": [
+        "$c(t)\\to8$ für $t\\to+\\infty$: Die Konzentration nähert sich 8 mg/l, ohne den Wert zu erreichen",
+        "$c'(t)=4e^{-0{,}5t}>0$: Sie steigt ständig, aber immer langsamer",
+        "$c(0)=0$: Zu Beginn ist kein Wirkstoff im Blut",
+        "Deutung: Zufuhr und Abbau gleichen sich mit der Zeit aus"
+       ]
+      },
+      {
+       "id": "c7-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Der Graph von $f(x)=2e^{x}-6$ hat keine Nullstelle, weil $e^{x}$ nie null wird.“",
+       "e": [
+        "falsch: Wegen des Summanden $-6$ gibt es eine Nullstelle",
+        "$2e^{x}=6$, also $e^{x}=3$ und $x=\\ln3\\approx1{,}10$ (oder mit dem WTR)",
+        "über das Grenzverhalten: $f\\to-6$ für $x\\to-\\infty$, $f\\to+\\infty$ für $x\\to+\\infty$, und $f$ steigt",
+        "das Argument „$e^{x}\\neq0$“ gilt nur für $a\\cdot e^{kx}$ ohne Summanden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, wie viele Nullstellen eine Funktion $f(x)=a\\cdot e^{kx}+d$ mit $a\\neq0$ und $k\\neq0$ haben kann.",
+       "e": [
+        "höchstens eine, weil $f$ streng monoton ist",
+        "genau eine, wenn $a$ und $d$ verschiedene Vorzeichen haben: Dann ist $e^{kx}=-\\frac{d}{a}>0$ lösbar",
+        "keine, wenn $a$ und $d$ dasselbe Vorzeichen haben oder $d=0$ ist",
+        "anschaulich: Der Graph liegt ganz auf einer Seite seiner Asymptote $y=d$"
+       ]
+      },
+      {
+       "id": "c7-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die e-Funktion wächst schneller als jede Potenzfunktion, also gilt $e^{x}>x^{10}$ für alle $x>0$.“",
+       "e": [
+        "falsch: Für $x=2$ ist $e^{2}\\approx7{,}4$, aber $2^{10}=1024$",
+        "richtig ist nur das Verhalten für große $x$: $e^{x}$ überholt jede Potenz, hier ab etwa $x\\approx35{,}8$",
+        "„wächst schneller“ beschreibt das Grenzverhalten für $x\\to+\\infty$, nicht jeden einzelnen Wert"
+       ]
+      },
+      {
+       "id": "c7-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Tee kühlt nach $T(t)=20+60e^{-0{,}1t}$ ab ($T$ in °C, $t$ in min). Beurteilen Sie die Aussage: „Nach diesem Modell erreicht der Tee nie Zimmertemperatur.“",
+       "e": [
+        "mathematisch richtig: $e^{-0{,}1t}>0$, also $T(t)>20$ für alle $t$",
+        "praktisch bedeutungslos: Nach einer Stunde ist $T(60)=20+60e^{-6}\\approx20{,}15$ °C, kein messbarer Unterschied",
+        "die Asymptote $T=20$ beschreibt das Langzeitverhalten",
+        "Modellgrenze: Die Zimmertemperatur schwankt, Thermometer messen nur auf etwa 0,1 °C genau"
+       ]
+      },
+      {
+       "id": "c7-g-3-4",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Untersuchen Sie, wie sich der Graph von $f(x)=2e^{kx}$ verändert, wenn $k$ gegen $0$ geht.",
+       "e": [
+        "alle Graphen gehen durch $(0\\mid2)$",
+        "$f'(0)=2k$: Je kleiner $|k|$, desto flacher der Graph",
+        "für $k=0$: $f(x)=2$, eine waagerechte Gerade ohne Wachstum oder Abnahme",
+        "$k>0$ steigend, $k<0$ fallend; $k=0$ trennt die beiden Fälle"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Exponentialfunktionen",
+   "titel": "Wachstum modellieren, Modell prüfen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c8-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Der Bestand an Wildkaninchen auf einer Insel wird durch $N(t)=500\\cdot e^{0{,}2t}$ beschrieben ($t$ in Jahren). Erläutern Sie die Bedeutung der Zahlen 500 und 0,2 im Sachzusammenhang.",
+       "e": [
+        "500: Anzahl der Kaninchen zu Beobachtungsbeginn, $N(0)=500$",
+        "0,2: Wachstumskonstante $k>0$, der Bestand wächst",
+        "Wachstumsfaktor pro Jahr $e^{0{,}2}\\approx1{,}221$, also etwa 22,1 % Zunahme pro Jahr",
+        "$N'(t)=0{,}2\\cdot N(t)$: Die momentane Zunahme beträgt 20 % des aktuellen Bestands pro Jahr"
+       ],
+       "fv": "„0,2 bedeutet 20 % Zunahme pro Jahr“ – tatsächlich sind es etwa 22,1 %."
+      },
+      {
+       "id": "c8-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Schreiben Sie $f(t)=200\\cdot0{,}9^{t}$ in der Form $f(t)=200\\cdot e^{kt}$.",
+       "e": [
+        "$e^{k}=0{,}9$, also $k=\\ln(0{,}9)\\approx-0{,}105$",
+        "$f(t)\\approx200\\cdot e^{-0{,}105t}$",
+        "$k<0$ passt zur Abnahme um 10 % pro Zeiteinheit"
+       ]
+      },
+      {
+       "id": "c8-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie aus $f(0)=4$ und $f(5)=10$ eine Funktion $f(t)=a\\cdot e^{kt}$ bestimmen.",
+       "e": [
+        "$f(0)=a$, also $a=4$",
+        "$4\\cdot e^{5k}=10$, also $e^{5k}=2{,}5$",
+        "mit dem Logarithmus oder dem WTR (SOLVE): $k=\\frac{\\ln(2{,}5)}{5}\\approx0{,}183$",
+        "Ergebnis $f(t)=4\\cdot e^{0{,}183t}$, Probe mit $f(5)$"
+       ]
+      },
+      {
+       "id": "c8-g-1-4",
+       "art": "Modellieren",
+       "k": "K3",
+       "f": "Die Aktivität einer Probe des radioaktiven Iod-131 halbiert sich alle 8 Tage. Bestimmen Sie die Konstante $k$ für ein Modell $A(t)=A_0\\cdot e^{kt}$ ($t$ in Tagen).",
+       "e": [
+        "Ansatz $e^{8k}=0{,}5$",
+        "$k=\\frac{\\ln(0{,}5)}{8}=-\\frac{\\ln2}{8}\\approx-0{,}0866$",
+        "Kontrolle: nach 30 Tagen $e^{-0{,}0866\\cdot30}\\approx0{,}074$, also noch etwa 7,4 % der Aktivität",
+        "$A_0$ spielt keine Rolle: Die Halbwertszeit hängt nicht vom Anfangswert ab"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Population wächst um 5 % pro Jahr. Ein Mitschüler modelliert das mit $P(t)=P_0\\cdot e^{0{,}05t}$. Nehmen Sie Stellung.",
+       "e": [
+        "nicht genau: $e^{0{,}05}\\approx1{,}0513$, das Modell beschreibt etwa 5,13 % pro Jahr",
+        "richtig: $e^{k}=1{,}05$, also $k=\\ln(1{,}05)\\approx0{,}0488$",
+        "kurzfristig kaum Unterschied, langfristig wächst er: nach 50 Jahren Faktor $e^{2{,}5}\\approx12{,}2$ statt $1{,}05^{50}\\approx11{,}5$"
+       ],
+       "fv": "Prozentsatz und Wachstumskonstante $k$ werden gleichgesetzt."
+      },
+      {
+       "id": "c8-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Ein fallen gelassener Ball erreicht nacheinander die Sprunghöhen 80 cm, 60 cm und 45 cm. Untersuchen Sie, ob sich die Sprunghöhen durch $h(n)=80\\cdot e^{kn}$ beschreiben lassen ($n=0,1,2,\\ldots$ Nummer des Sprungs).",
+       "e": [
+        "Quotienten aufeinanderfolgender Werte: $\\frac{60}{80}=\\frac{45}{60}=0{,}75$ – konstant, also exponentielle Abnahme",
+        "$e^{k}=0{,}75$, also $k=\\ln(0{,}75)\\approx-0{,}288$ und $h(n)=80\\cdot e^{-0{,}288n}$",
+        "die Differenzen 20 und 15 sind nicht konstant: Ein lineares Modell passt nicht; geprüft sind allerdings nur drei Werte"
+       ]
+      },
+      {
+       "id": "c8-g-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für eine Bakterienkultur gilt $N(t)=1000\\cdot e^{0{,}3t}$ ($t$ in Stunden) und $N'(2)\\approx547$. Deuten Sie diesen Wert im Sachzusammenhang.",
+       "e": [
+        "nach 2 Stunden wächst die Kultur momentan um etwa 547 Bakterien pro Stunde",
+        "$N'(2)=0{,}3\\cdot N(2)\\approx0{,}3\\cdot1822$: 30 % des aktuellen Bestands",
+        "nicht die tatsächliche Zunahme in der dritten Stunde: $N(3)-N(2)\\approx637$, weil die Rate weiter steigt"
+       ],
+       "fv": "$N'(2)$ wird als Anzahl der Bakterien nach 2 Stunden oder als Zunahme in der folgenden Stunde gelesen."
+      },
+      {
+       "id": "c8-g-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Eine Hefekultur wird durch $H(t)=50\\cdot e^{0{,}4t}$ beschrieben ($H$ in Tausend Zellen, $t$ in Stunden). Bestimmen Sie den Zeitpunkt, ab dem die Kultur um mehr als 100 Tausend Zellen pro Stunde wächst.",
+       "e": [
+        "$H'(t)=20\\cdot e^{0{,}4t}$",
+        "$20\\cdot e^{0{,}4t}=100$, also $e^{0{,}4t}=5$ und $t=\\frac{\\ln5}{0{,}4}\\approx4{,}02$",
+        "ab etwa 4 Stunden, denn $H'$ steigt streng monoton",
+        "Kontrolle mit $H'(t)=0{,}4\\cdot H(t)$: Die Rate 100 gehört zum Bestand $H=250$ Tausend"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Weltbevölkerung (2023 etwa 8 Milliarden, Wachstum etwa 0,9 % pro Jahr) wird mit $B(t)=8\\cdot e^{0{,}009t}$ modelliert ($t$ in Jahren ab 2023, $B$ in Milliarden). Beurteilen Sie, ob das Modell für eine Prognose bis 2100 geeignet ist.",
+       "e": [
+        "das Modell liefert $B(77)\\approx16$ Milliarden – eine Verdopplung bis 2100",
+        "Annahme: gleichbleibende Wachstumsrate; tatsächlich sinkt sie seit Jahrzehnten (weniger Geburten pro Frau)",
+        "Prognosen der UN erwarten einen Höchststand um 10 Milliarden in den 2080er-Jahren",
+        "kurzfristig brauchbar, langfristig ungeeignet: Ein Modell mit sinkender Rate oder Sättigung passt besser"
+       ]
+      },
+      {
+       "id": "c8-g-3-2",
+       "art": "Modelle vergleichen",
+       "k": "K4",
+       "f": "Für die Höhe einer Sonnenblume ($t$ in Tagen, Höhe in cm) werden die Modelle $H_1(t)=10\\cdot e^{0{,}05t}$ und $H_2(t)=250-240\\cdot e^{-0{,}02t}$ vorgeschlagen. Vergleichen Sie die beiden Modelle.",
+       "e": [
+        "beide starten bei 10 cm",
+        "$H_1$ wächst unbegrenzt: $H_1(100)\\approx1484$ cm – unsinnig; für die ersten Wochen aber plausibel, weil junge Pflanzen langsam starten",
+        "$H_2$ nähert sich 250 cm, wächst aber am Anfang am schnellsten ($H_2'(0)=4{,}8$ cm pro Tag gegenüber $H_1'(0)=0{,}5$ cm pro Tag)",
+        "keines passt über die ganze Zeit: anfangs $H_1$, später $H_2$; ein S-förmiges Modell verbindet beides"
+       ]
+      },
+      {
+       "id": "c8-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründen Sie, dass sich bei $f(t)=a\\cdot e^{kt}$ der Bestand in gleich langen Zeitabschnitten immer mit demselben Faktor ändert.",
+       "e": [
+        "Zeitabschnitt der Länge $h$: $\\frac{f(t+h)}{f(t)}=\\frac{a\\cdot e^{kt}\\cdot e^{kh}}{a\\cdot e^{kt}}=e^{kh}$",
+        "der Faktor $e^{kh}$ hängt nur von $h$ ab, nicht vom Zeitpunkt $t$",
+        "daraus folgen konstante Verdopplungs- bzw. Halbwertszeiten",
+        "umgekehrt ist das der Test für Messwerte: gleiche Abstände, gleiche Quotienten"
+       ]
+      },
+      {
+       "id": "c8-g-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Zu den Messwerten $f(0)=50$, $f(1)=61$ und $f(5)=160$ bestimmt eine Schülerin $k$ aus den ersten beiden Werten ($k\\approx0{,}20$), ein Schüler aus dem ersten und dem letzten Wert ($k\\approx0{,}23$). Deuten Sie den Unterschied.",
+       "e": [
+        "bei exakt exponentiellem Verlauf liefern alle Wertepaare dasselbe $k$",
+        "die Messwerte folgen also nur näherungsweise einem Modell $f(t)=a\\cdot e^{kt}$ (Messabweichungen oder anderer Verlauf)",
+        "mit $k\\approx0{,}20$ ergibt sich $f(5)\\approx135$ statt 160: Ein einzelner kurzer Abschnitt kann täuschen",
+        "besser: $k$ aus weit auseinanderliegenden Werten bestimmen und mit weiteren Werten prüfen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Exponentialfunktionen",
+   "titel": "Extrempunkte bei e-Funktionen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c9-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie den Extrempunkt von $f(x)=(3-x)\\cdot e^{x}$ bestimmen.",
+       "e": [
+        "Produktregel: $f'(x)=-e^{x}+(3-x)\\cdot e^{x}=(2-x)\\cdot e^{x}$",
+        "$e^{x}>0$, also $f'(x)=0$ nur für $x=2$",
+        "$2-x$ wechselt bei $x=2$ das Vorzeichen von $+$ nach $-$: Hochpunkt",
+        "$f(2)=e^{2}\\approx7{,}39$, also $\\mathrm{HP}(2\\mid e^{2})$"
+       ]
+      },
+      {
+       "id": "c9-g-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, warum Sie bei $f'(x)=(4-2x)\\cdot e^{0{,}5x}=0$ nur die Gleichung $4-2x=0$ lösen müssen.",
+       "e": [
+        "Satz vom Nullprodukt: Ein Produkt ist null, wenn ein Faktor null ist",
+        "$e^{0{,}5x}>0$ für alle $x$, dieser Faktor wird nie null",
+        "also nur $4-2x=0$, $x=2$",
+        "zusätzlich hat $f'$ überall das Vorzeichen von $4-2x$ – das liefert gleich die Art des Extremums"
+       ]
+      },
+      {
+       "id": "c9-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Für eine Funktion $f$ gilt $f'(x)=(x+1)\\cdot e^{2x}$. Geben Sie die Art des Extrempunkts bei $x=-1$ an.",
+       "e": [
+        "Tiefpunkt",
+        "$e^{2x}>0$: $f'$ hat das Vorzeichen von $x+1$",
+        "für $x<-1$ ist $f'(x)<0$, für $x>-1$ ist $f'(x)>0$: Vorzeichenwechsel von $-$ nach $+$"
+       ]
+      },
+      {
+       "id": "c9-g-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie den Extrempunkt von $f(x)=e^{2x}-2x$.",
+       "e": [
+        "$f'(x)=2e^{2x}-2$ (Kettenregel)",
+        "$f'(x)=0$: $e^{2x}=1$, also $x=0$",
+        "$f''(x)=4e^{2x}>0$: Tiefpunkt $\\mathrm{TP}(0\\mid1)$",
+        "hier gibt es keinen e-Faktor zum Ausklammern, die Gleichung $e^{2x}=1$ löst man direkt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler berechnet für $f(x)=x^4\\cdot e^{x}$ die Werte $f'(0)=0$ und $f''(0)=0$ und folgert: „Bei $x=0$ liegt kein Extrempunkt.“ Nehmen Sie Stellung.",
+       "e": [
+        "Folgerung falsch: $f''(0)=0$ heißt nur, dass das Kriterium mit $f''$ nicht entscheidet",
+        "Vorzeichenwechsel prüfen: $f'(x)=x^3\\cdot(x+4)\\cdot e^{x}$",
+        "bei $x=0$ wechselt $x^3$ von $-$ nach $+$, $x+4$ und $e^{x}$ sind dort positiv: Tiefpunkt $\\mathrm{TP}(0\\mid0)$",
+        "passt zur Anschauung: $f(x)\\geq0$ für alle $x$, also ist $f(0)=0$ der kleinste Wert"
+       ],
+       "fv": "$f''(x_0)=0$ wird als „kein Extrempunkt“ gelesen."
+      },
+      {
+       "id": "c9-g-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bestimmen Sie $c$ so, dass $f(x)=(x+c)\\cdot e^{x}$ bei $x=3$ einen Tiefpunkt hat.",
+       "e": [
+        "$f'(x)=(x+c+1)\\cdot e^{x}$",
+        "$f'(3)=0$: $4+c=0$, also $c=-4$",
+        "$f(x)=(x-4)\\cdot e^{x}$ mit $f'(x)=(x-3)\\cdot e^{x}$: Vorzeichenwechsel von $-$ nach $+$, Tiefpunkt $\\mathrm{TP}(3\\mid-e^{3})$",
+        "allgemein liegt der Tiefpunkt bei $x=-c-1$"
+       ]
+      },
+      {
+       "id": "c9-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Konzentration eines Medikaments im Blut wird durch $c(t)=6t\\cdot e^{-0{,}2t}$ beschrieben ($t$ in Stunden, $c$ in mg/l). Bestimmen Sie den Zeitpunkt der höchsten Konzentration.",
+       "e": [
+        "$c'(t)=6e^{-0{,}2t}+6t\\cdot(-0{,}2)\\cdot e^{-0{,}2t}=(6-1{,}2t)\\cdot e^{-0{,}2t}$",
+        "$c'(t)=0$ für $t=5$; $6-1{,}2t$ wechselt von $+$ nach $-$: Maximum",
+        "nach 5 Stunden, $c(5)=30\\cdot e^{-1}\\approx11{,}0$ mg/l",
+        "einziger Kandidat, $c(0)=0$ und $c(t)\\to0$ für $t\\to\\infty$: globales Maximum"
+       ]
+      },
+      {
+       "id": "c9-g-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Für $f(x)=(x^2-8)\\cdot e^{x}$ gilt $f'(x)=(x+4)(x-2)\\cdot e^{x}$. Vergleichen Sie, ob Sie die Art der Extrempunkte besser mit $f''$ oder mit dem Vorzeichenwechsel von $f'$ bestimmen.",
+       "e": [
+        "Vorzeichenwechsel: wegen $e^{x}>0$ nur $(x+4)(x-2)$ betrachten – bei $-4$ von $+$ nach $-$ (Hochpunkt), bei 2 von $-$ nach $+$ (Tiefpunkt)",
+        "mit $f''$: erneut Produktregel, $f''(x)=(x^2+4x-6)\\cdot e^{x}$, $f''(-4)=-6e^{-4}<0$ und $f''(2)=6e^{2}>0$",
+        "beide liefern dasselbe; der Vorzeichenwechsel ist hier schneller, weil $f'$ schon faktorisiert ist",
+        "$f''$ lohnt sich, wenn man es ohnehin braucht (Wendepunkte)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Eine Funktion $f(x)=p(x)\\cdot e^{x}$ mit einem Polynom $p$ hat genauso viele Extremstellen wie $p$.“",
+       "e": [
+        "falsch",
+        "$f'(x)=\\left(p(x)+p'(x)\\right)\\cdot e^{x}$: Es kommt auf die Nullstellen von $p+p'$ an, nicht auf die von $p'$",
+        "Gegenbeispiel: $p(x)=x$ hat keine Extremstelle, $f(x)=x\\cdot e^{x}$ hat einen Tiefpunkt bei $x=-1$",
+        "ebenso $p(x)=x^2$: eine Extremstelle, $x^2\\cdot e^{x}$ hat zwei ($x=0$ und $x=-2$)"
+       ]
+      },
+      {
+       "id": "c9-g-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuchen Sie, für welche Werte von $c$ die Funktion $f(x)=(x^2+c)\\cdot e^{x}$ Extrempunkte hat.",
+       "e": [
+        "$f'(x)=(x^2+2x+c)\\cdot e^{x}$, Extremstellen nur an Nullstellen von $x^2+2x+c$ mit Vorzeichenwechsel",
+        "pq-Formel: $x=-1\\pm\\sqrt{1-c}$",
+        "$c<1$: zwei Extrempunkte (ein Hoch- und ein Tiefpunkt)",
+        "$c=1$: $f'(x)=(x+1)^2\\cdot e^{x}$ ohne Vorzeichenwechsel, Sattelpunkt; $c>1$: $f'(x)>0$, $f$ steigt überall"
+       ]
+      },
+      {
+       "id": "c9-g-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Geben Sie eine Funktion mit e-Anteil an, deren Ableitung eine Nullstelle hat, an der kein Extrempunkt liegt.",
+       "e": [
+        "z. B. $f(x)=x^3\\cdot e^{x}$",
+        "$f'(x)=x^2\\cdot(x+3)\\cdot e^{x}$, also $f'(0)=0$",
+        "$x^2$ wechselt bei 0 das Vorzeichen nicht, $x+3$ und $e^{x}$ sind dort positiv: Sattelpunkt $(0\\mid0)$",
+        "Idee: ein Faktor mit doppelter Nullstelle in $f'$"
+       ]
+      },
+      {
+       "id": "c9-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Für eine Funktion $f$ gilt $f'(x)=g(x)\\cdot e^{x}$. Erläutern Sie, wie Sie am Graphen von $g$ die Extremstellen von $f$ und ihre Art ablesen.",
+       "e": [
+        "$e^{x}>0$: $f'$ hat überall dasselbe Vorzeichen wie $g$",
+        "Extremstellen von $f$: Nullstellen, an denen der Graph von $g$ die x-Achse schneidet",
+        "$g$ wechselt von $+$ nach $-$: Hochpunkt; von $-$ nach $+$: Tiefpunkt",
+        "berührt der Graph von $g$ die x-Achse nur, liegt kein Extrempunkt vor"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Funktionsuntersuchung und Optimierung",
+   "titel": "Funktionsuntersuchung mit e-Anteil",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c10-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, welche Schritte zu einer vollständigen Untersuchung von $f(x)=(x+2)\\cdot e^{-x}$ gehören.",
+       "e": [
+        "Nullstelle (wegen $e^{-x}>0$): $x=-2$; Schnittpunkt mit der y-Achse $(0\\mid2)$",
+        "Grenzverhalten: $f(x)\\to0$ für $x\\to\\infty$, $f(x)\\to-\\infty$ für $x\\to-\\infty$",
+        "Extrempunkt: $f'(x)=-(x+1)\\cdot e^{-x}$, $\\mathrm{HP}(-1\\mid e)$",
+        "Wendepunkt: $f''(x)=x\\cdot e^{-x}$, $\\mathrm{WP}(0\\mid2)$",
+        "zum Schluss Graph skizzieren und die Ergebnisse auf Widersprüche prüfen"
+       ]
+      },
+      {
+       "id": "c10-g-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass $f(x)=x^2\\cdot e^{-x}$ für $x\\to\\infty$ gegen 0 geht, für $x\\to-\\infty$ aber nicht.",
+       "e": [
+        "$x\\to\\infty$: $f(x)=\\frac{x^2}{e^{x}}$, die e-Funktion wächst schneller als jede Potenz, also $f(x)\\to0$",
+        "$x\\to-\\infty$: $x^2\\to\\infty$ und $e^{-x}\\to\\infty$, beide Faktoren werden groß, also $f(x)\\to\\infty$",
+        "die x-Achse ist nur für $x\\to\\infty$ Asymptote"
+       ]
+      },
+      {
+       "id": "c10-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Eine Funktion hat die Nullstelle $x=1$, den Hochpunkt $H(2\\mid1{,}5)$ und den Wendepunkt $W(3\\mid1{,}1)$; für $x\\to\\infty$ geht $f(x)\\to0$, für $x\\to-\\infty$ geht $f(x)\\to-\\infty$. Skizzieren Sie den Graphen.",
+       "e": [
+        "von links unten steigend, schneidet die x-Achse bei 1",
+        "steigt bis zum Hochpunkt $(2\\mid1{,}5)$ und fällt danach",
+        "bis $x=3$ rechtsgekrümmt, danach linksgekrümmt",
+        "nähert sich für große $x$ von oben der x-Achse, ohne sie zu schneiden",
+        "passend z. B. $f(x)=1{,}5\\cdot(x-1)\\cdot e^{2-x}$"
+       ]
+      },
+      {
+       "id": "c10-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K6",
+       "f": "Für eine Funktion gilt $f''(x)=(x-3)\\cdot e^{-x}$. Erläutern Sie, warum ohne weitere Rechnung feststeht, dass $f$ bei $x=3$ eine Wendestelle hat.",
+       "e": [
+        "$e^{-x}>0$: $f''$ hat das Vorzeichen von $x-3$",
+        "$x-3$ wechselt bei 3 von $-$ nach $+$, also auch $f''$",
+        "Krümmungswechsel von rechts- zu linksgekrümmt: Wendestelle",
+        "$f'''$ wird nicht gebraucht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler schreibt: „$f(x)=(x-1)\\cdot e^{x}$ geht für $x\\to-\\infty$ gegen $-\\infty$, weil $x-1$ gegen $-\\infty$ geht.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Faktor $e^{x}$ geht gegen 0, und zwar schneller, als $|x-1|$ wächst",
+        "$f(x)\\to0$ für $x\\to-\\infty$; wegen $x-1<0$ nähert sich der Graph von unten der x-Achse",
+        "bei Produkten aus Polynom und e-Funktion setzt sich die e-Funktion durch"
+       ],
+       "fv": "Nur einen Faktor betrachten und den anderen übersehen."
+      },
+      {
+       "id": "c10-g-2-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Bestimmen Sie die Wertemenge von $f(x)=x^2\\cdot e^{x}$.",
+       "e": [
+        "$f(x)\\geq0$ für alle $x$ und $f(0)=0$: kleinster Wert 0 im Tiefpunkt $(0\\mid0)$",
+        "für $x\\to\\infty$ geht $f(x)\\to\\infty$",
+        "der Hochpunkt $(-2\\mid4e^{-2})$ mit $4e^{-2}\\approx0{,}54$ ist nur lokal; für $x\\to-\\infty$ geht $f(x)\\to0$",
+        "Wertemenge $[0;\\infty[$"
+       ]
+      },
+      {
+       "id": "c10-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie den Wendepunkt von $f(x)=(2-x)\\cdot e^{x}$.",
+       "e": [
+        "$f'(x)=(1-x)\\cdot e^{x}$, $f''(x)=-x\\cdot e^{x}$",
+        "$f''(x)=0$ für $x=0$, dort wechselt $-x$ das Vorzeichen",
+        "$f(0)=2$: $\\mathrm{WP}(0\\mid2)$",
+        "Wechsel von links- zu rechtsgekrümmt"
+       ]
+      },
+      {
+       "id": "c10-g-2-4",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Begründen Sie ohne Ableitung, dass der Graph von $g(x)=(x-3)\\cdot e^{-x}$ einen Hochpunkt hat.",
+       "e": [
+        "$g(3)=0$ und $g(x)>0$ für $x>3$",
+        "für $x\\to\\infty$ geht $g(x)\\to0$",
+        "der Graph steigt hinter 3 über die x-Achse und kehrt zu ihr zurück: Dazwischen liegt ein höchster Punkt",
+        "Kontrolle: $g'(x)=(4-x)\\cdot e^{-x}$, $\\mathrm{HP}(4\\mid e^{-4})$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Beurteilen Sie die Aussage: „Für jedes Polynom $p$ ist die x-Achse für $x\\to\\infty$ Asymptote des Graphen von $f(x)=p(x)\\cdot e^{-x}$.“",
+       "e": [
+        "richtig, der Grad von $p$ spielt keine Rolle",
+        "$f(x)=\\frac{p(x)}{e^{x}}$, die e-Funktion wächst schneller als jede Potenz",
+        "das Vorzeichen von $p$ für große $x$ entscheidet nur, ob sich der Graph von oben oder von unten nähert",
+        "für $x\\to-\\infty$ gilt das nicht: Dort wird $|f(x)|$ beliebig groß"
+       ]
+      },
+      {
+       "id": "c10-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Untersuchen Sie, wie viele Wendepunkte eine Funktion $f(x)=(ax+b)\\cdot e^{x}$ mit $a\\neq0$ haben kann.",
+       "e": [
+        "$f'(x)=(ax+a+b)\\cdot e^{x}$, $f''(x)=(ax+2a+b)\\cdot e^{x}$",
+        "$ax+2a+b$ ist linear mit $a\\neq0$: genau eine Nullstelle $x=-2-\\frac{b}{a}$ mit Vorzeichenwechsel",
+        "also immer genau ein Wendepunkt, unabhängig von $a$ und $b$",
+        "ebenso genau ein Extrempunkt bei $x=-1-\\frac{b}{a}$"
+       ]
+      },
+      {
+       "id": "c10-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Geschwindigkeit eines Sprinters wird durch $v(t)=11\\cdot(1-e^{-0{,}9t})$ beschrieben ($t$ in s, $v$ in m/s). Beurteilen Sie das Modell für einen 100-m-Lauf.",
+       "e": [
+        "passend: Start mit $v(0)=0$, $v'(t)=9{,}9\\cdot e^{-0{,}9t}>0$ – die Geschwindigkeit nimmt ständig zu",
+        "$v''(t)<0$: Die Beschleunigung ist am Start am größten und nimmt ab, $v$ nähert sich 11 m/s",
+        "Grenzen: Reale Sprinter werden auf den letzten Metern wieder langsamer, das Modell kennt keine Abnahme",
+        "Reaktionszeit und Wind fehlen; für die Beschleunigungsphase brauchbar"
+       ]
+      },
+      {
+       "id": "c10-g-3-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Der Graph von $f(x)=p(x)\\cdot e^{x}$ mit einem Polynom $p$ hat genau drei Nullstellen. Begründen Sie, dass $f$ mindestens zwei Extremstellen hat.",
+       "e": [
+        "die Nullstellen von $f$ sind die von $p$, also hat $p$ mindestens den Grad 3",
+        "zwischen zwei benachbarten Nullstellen ist $f$ durchgehend positiv oder durchgehend negativ und kehrt zur x-Achse zurück",
+        "dort liegt jeweils ein höchster bzw. tiefster Punkt",
+        "also mindestens zwei Extremstellen, außerhalb können weitere liegen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Funktionsuntersuchung und Optimierung",
+   "titel": "Wendetangenten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c11-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie die Gleichung der Wendetangente einer Funktion $f$ bestimmen.",
+       "e": [
+        "Wendestelle: $f''(x)=0$ lösen und Vorzeichenwechsel von $f''$ (oder $f'''(x_W)\\neq0$) prüfen",
+        "y-Wert $f(x_W)$ des Wendepunkts berechnen",
+        "Steigung $m=f'(x_W)$",
+        "Tangentengleichung $t(x)=f'(x_W)\\cdot(x-x_W)+f(x_W)$"
+       ]
+      },
+      {
+       "id": "c11-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Gleichung der Wendetangente von $f(x)=x^3+3x^2-2$.",
+       "e": [
+        "$f''(x)=6x+6=0$ für $x=-1$, mit Vorzeichenwechsel",
+        "$f(-1)=0$: $\\mathrm{WP}(-1\\mid0)$",
+        "$f'(x)=3x^2+6x$, $f'(-1)=-3$",
+        "$t(x)=-3(x+1)=-3x-3$"
+       ]
+      },
+      {
+       "id": "c11-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von $f'$ hat einen Tiefpunkt bei $(2\\mid-3)$. Geben Sie an, was Sie daraus über die Wendetangente von $f$ wissen.",
+       "e": [
+        "$f'$ hat bei 2 ein Extremum, also hat $f$ bei $x=2$ eine Wendestelle",
+        "die Wendetangente hat die Steigung $f'(2)=-3$",
+        "es ist die Tangente mit der kleinsten Steigung in der Umgebung",
+        "für die Gleichung fehlt noch der Funktionswert $f(2)$"
+       ]
+      },
+      {
+       "id": "c11-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Das Höhenprofil einer Passstraße hat einen Wendepunkt, die Wendetangente hat dort die Steigung 0,12. Erläutern Sie die Bedeutung im Sachzusammenhang.",
+       "e": [
+        "im Wendepunkt ist die Straße am steilsten: 12 % Steigung",
+        "davor nimmt die Steigung zu, danach ab",
+        "gilt für die Umgebung des Wendepunkts; am Rand des betrachteten Abschnitts kann die Straße steiler sein"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler sagt: „Im Wendepunkt ist $f''=0$, also ist die Wendetangente waagerecht.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Steigung der Tangente ist $f'(x_W)$, nicht $f''(x_W)$",
+        "Beispiel $f(x)=x^3-6x^2+5$: $\\mathrm{WP}(2\\mid-11)$, $f'(2)=-12$, Wendetangente $t(x)=-12x+13$",
+        "waagerecht nur, wenn zusätzlich $f'(x_W)=0$ gilt (Sattelpunkt)"
+       ],
+       "fv": "$f'$ und $f''$ werden verwechselt."
+      },
+      {
+       "id": "c11-g-2-2",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Wendetangente von $f(x)=(x+1)\\cdot e^{-x}$.",
+       "e": [
+        "$f'(x)=-x\\cdot e^{-x}$, $f''(x)=(x-1)\\cdot e^{-x}$",
+        "Wendestelle $x=1$ (Vorzeichenwechsel von $x-1$), $f(1)=2e^{-1}\\approx0{,}74$",
+        "Steigung $f'(1)=-e^{-1}\\approx-0{,}37$",
+        "$t(x)=-e^{-1}\\cdot(x-1)+2e^{-1}=e^{-1}\\cdot(3-x)\\approx-0{,}37x+1{,}10$"
+       ]
+      },
+      {
+       "id": "c11-g-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Für $f(x)=x^3-3x^2+3x$ ergibt sich die Wendetangente $t(x)=1$. Deuten Sie das Ergebnis.",
+       "e": [
+        "waagerechte Wendetangente: $f'(1)=0$ im Wendepunkt $(1\\mid1)$, also ein Sattelpunkt",
+        "$f'(x)=3(x-1)^2\\geq0$: $f$ steigt überall und hat keinen Extrempunkt",
+        "trotz $f'(1)=0$ kein Extremum, weil $f'$ das Vorzeichen nicht wechselt"
+       ]
+      },
+      {
+       "id": "c11-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Nutzerzahl einer App hat nach 6 Monaten einen Wendepunkt mit 5000 Nutzern und wächst dort um 900 Nutzer pro Monat. Bestimmen Sie mit der Wendetangente eine Prognose für den 10. Monat.",
+       "e": [
+        "Wendetangente $t(x)=900\\cdot(x-6)+5000$ ($x$ in Monaten)",
+        "$t(10)=900\\cdot4+5000=8600$ Nutzer",
+        "Annahme: Das Wachstum bleibt nach dem Wendepunkt so stark wie dort"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Unternehmen setzt die Wendetangente im Wendepunkt einer S-förmigen Nutzerkurve als Prognose für die nächsten Jahre fort. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "rechts vom Wendepunkt ist eine S-Kurve rechtsgekrümmt, die Tangente liegt dort über dem Graphen",
+        "die Prognose ist zu optimistisch, umso mehr, je weiter sie reicht",
+        "eine Gerade wächst unbegrenzt, die Nutzerzahl ist aber begrenzt (Sättigung)",
+        "brauchbar nur kurz nach dem Wendepunkt, wo die Wachstumsrate noch fast maximal ist"
+       ]
+      },
+      {
+       "id": "c11-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Begründen Sie, dass der Graph im Wendepunkt von einer Seite der Wendetangente auf die andere wechselt.",
+       "e": [
+        "auf der rechtsgekrümmten Seite liegt der Graph in der Nähe des Wendepunkts unter der Tangente, auf der linksgekrümmten über ihr",
+        "im Wendepunkt wechselt die Krümmung, also wechselt der Graph die Seite: Die Wendetangente durchsetzt den Graphen",
+        "Beispiel $f(x)=x^3$: Wendetangente $t(x)=0$, für $x<0$ ist $f(x)<0$, für $x>0$ ist $f(x)>0$",
+        "bei einer gewöhnlichen Tangente liegt der Graph in der Nähe ganz auf einer Seite"
+       ]
+      },
+      {
+       "id": "c11-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die Wendetangente ist die steilste Tangente an den Graphen.“",
+       "e": [
+        "falsch: Im Wendepunkt hat $f'$ nur ein lokales Extremum",
+        "Beispiel $f(x)=x^3-3x^2$: $f'(x)=3x^2-6x$ hat im Wendepunkt bei $x=1$ den kleinsten Wert $-3$, aber $f'(3)=9$",
+        "richtig: Die Wendetangente hat in ihrer Umgebung die größte bzw. kleinste Steigung",
+        "auf einem Intervall zusätzlich die Ränder prüfen"
+       ]
+      },
+      {
+       "id": "c11-g-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Geben Sie eine ganzrationale Funktion dritten Grades an, deren Wendetangente die Gleichung $t(x)=2x$ hat.",
+       "e": [
+        "z. B. $f(x)=x^3+2x$",
+        "$f''(x)=6x$: Wendestelle 0 mit Vorzeichenwechsel, $f(0)=0$",
+        "$f'(0)=2$, also Wendetangente $t(x)=2x$",
+        "ebenso jede Funktion $f(x)=ax^3+2x$ mit $a\\neq0$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c12",
+   "phase": "Funktionsuntersuchung und Optimierung",
+   "titel": "Lokale, globale und Randextrema",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c12-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie den Unterschied zwischen einem lokalen und einem globalen Maximum.",
+       "e": [
+        "lokal: größter Funktionswert in einer Umgebung der Stelle",
+        "global: größter Funktionswert im ganzen Definitionsbereich",
+        "ein globales Maximum im Inneren ist auch lokal, aber nicht umgekehrt",
+        "ein globales Maximum kann auch am Rand liegen (Randmaximum), ganz ohne Hochpunkt"
+       ]
+      },
+      {
+       "id": "c12-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K3",
+       "f": "Beschreiben Sie, wie Sie das globale Minimum einer Funktion $f$ auf einem Intervall $[a;b]$ bestimmen.",
+       "e": [
+        "lokale Extremstellen im Inneren mit $f'(x)=0$ und Vorzeichenwechsel bestimmen",
+        "die Funktionswerte an diesen Stellen berechnen",
+        "die Randwerte $f(a)$ und $f(b)$ berechnen",
+        "der kleinste dieser Werte ist das globale Minimum"
+       ]
+      },
+      {
+       "id": "c12-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine Funktion $f$ auf $[0;5]$ hat den Hochpunkt $H(1\\mid4)$ und den Tiefpunkt $T(3\\mid1)$, außerdem gilt $f(0)=2$ und $f(5)=6$. Geben Sie das globale Maximum und das globale Minimum an.",
+       "e": [
+        "globales Maximum 6 bei $x=5$ (Randmaximum)",
+        "globales Minimum 1 bei $x=3$ (Tiefpunkt)",
+        "der Hochpunkt $H(1\\mid4)$ ist nur ein lokales Maximum"
+       ]
+      },
+      {
+       "id": "c12-g-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie das globale Maximum von $f(x)=x^2-4x$ auf $[0;5]$.",
+       "e": [
+        "$f'(x)=2x-4=0$ für $x=2$: Tiefpunkt $(2\\mid-4)$, kein Hochpunkt im Inneren",
+        "Randwerte $f(0)=0$ und $f(5)=5$",
+        "globales Maximum 5 am Rand $x=5$",
+        "globales Minimum $-4$ im Tiefpunkt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c12-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Mitschülerin soll den größten Wert von $f(x)=x^3-6x^2+9x$ auf $[0;5]$ bestimmen. Sie findet $H(1\\mid4)$ und antwortet: „Der größte Wert ist 4.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Randwerte fehlen: $f(0)=0$ und $f(5)=20$",
+        "globales Maximum 20 am Rand $x=5$",
+        "$H(1\\mid4)$ ist nur ein lokales Maximum",
+        "globales Minimum 0, angenommen bei $x=0$ und im Tiefpunkt $(3\\mid0)$"
+       ],
+       "fv": "Hochpunkt und größter Wert werden gleichgesetzt."
+      },
+      {
+       "id": "c12-g-2-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Bestimmen Sie den größten und den kleinsten Wert von $f(x)=-x^2+4x$ auf $[3;5]$.",
+       "e": [
+        "$f'(x)=-2x+4=0$ für $x=2$ – außerhalb des Intervalls",
+        "auf $[3;5]$ ist $f'(x)<0$, $f$ fällt",
+        "größter Wert $f(3)=3$, kleinster Wert $f(5)=-5$, beide am Rand"
+       ],
+       "fv": "Den Scheitelpunkt $(2\\mid4)$ als Maximum angeben, obwohl er nicht im Intervall liegt."
+      },
+      {
+       "id": "c12-g-2-3",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Bestimmen Sie das globale Maximum und das globale Minimum von $f(x)=x^2\\cdot e^{-x}$ auf $[-1;4]$.",
+       "e": [
+        "$f'(x)=x\\cdot(2-x)\\cdot e^{-x}$: Tiefpunkt $(0\\mid0)$, Hochpunkt $(2\\mid4e^{-2})$ mit $4e^{-2}\\approx0{,}54$",
+        "Randwerte $f(-1)=e\\approx2{,}72$ und $f(4)=16e^{-4}\\approx0{,}29$",
+        "globales Maximum $e$ am Rand $x=-1$, nicht im Hochpunkt",
+        "globales Minimum 0 im Tiefpunkt"
+       ]
+      },
+      {
+       "id": "c12-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Betrieb kann höchstens 500 Teile pro Tag herstellen. Die Stückkosten $k(x)$ haben ihr einziges lokales Minimum bei $x=650$. Deuten Sie das für die günstigste Produktionsmenge.",
+       "e": [
+        "$x=650$ liegt außerhalb des Definitionsbereichs $]0;500]$",
+        "links vom Minimum fällt $k$, also auf dem ganzen Definitionsbereich",
+        "geringste Stückkosten am Rand: bei voller Auslastung mit 500 Teilen",
+        "Randminimum statt Tiefpunkt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c12-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Jede Funktion hat auf ihrem Definitionsbereich einen größten Wert.“",
+       "e": [
+        "im Allgemeinen falsch",
+        "auf $\\mathbb{R}$: $f(x)=x^3$ wird beliebig groß, es gibt kein globales Maximum",
+        "auf einem offenen Intervall: $f(x)=x$ auf $]0;2[$ kommt dem Wert 2 beliebig nahe, erreicht ihn aber nicht",
+        "richtig für Funktionen ohne Sprünge auf einem abgeschlossenen Intervall $[a;b]$: Der Vergleich von Randwerten und lokalen Extrema liefert den größten Wert"
+       ]
+      },
+      {
+       "id": "c12-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Modell für die Anzahl der Störche in einem Gebiet ab 2010 ($t=0$) hat seinen einzigen Tiefpunkt bei $t=-4$. Beurteilen Sie, was das für den kleinsten Bestand seit 2010 bedeutet.",
+       "e": [
+        "der Tiefpunkt liegt vor Beobachtungsbeginn, außerhalb des Definitionsbereichs $t\\geq0$",
+        "ab $t=-4$ steigt die Funktion, auf $t\\geq0$ hat sie kein lokales Minimum",
+        "kleinster Bestand seit 2010 am Rand $t=0$ (Randminimum)",
+        "ob es vor 2010 wirklich ein Minimum gab, sagt das Modell nicht – es ist nur an den Beobachtungszeitraum angepasst"
+       ]
+      },
+      {
+       "id": "c12-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründen Sie, dass eine ganzrationale Funktion dritten Grades auf $\\mathbb{R}$ weder ein globales Maximum noch ein globales Minimum hat.",
+       "e": [
+        "für große $|x|$ bestimmt der Summand $ax^3$ den Verlauf",
+        "$a>0$: $f(x)\\to\\infty$ für $x\\to\\infty$ und $f(x)\\to-\\infty$ für $x\\to-\\infty$ (für $a<0$ umgekehrt)",
+        "jeder Wert wird über- und unterschritten: Hoch- und Tiefpunkte sind nur lokal",
+        "anders bei geradem Grad: z. B. hat $f(x)=x^4-2x^2$ das globale Minimum $-1$"
+       ]
+      },
+      {
+       "id": "c12-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Beurteilen Sie die Aussage: „An der Stelle eines globalen Maximums gilt immer $f'(x)=0$.“",
+       "e": [
+        "falsch für Randmaxima",
+        "Beispiel: $f(x)=x$ auf $[0;1]$ hat das globale Maximum 1 bei $x=1$, aber $f'(1)=1$",
+        "$f'(x)=0$ ist nur für Extremstellen im Inneren des Definitionsbereichs notwendig",
+        "deshalb immer auch die Randwerte prüfen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c13",
+   "phase": "Funktionsuntersuchung und Optimierung",
+   "titel": "Ortskurven",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c13-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie aus den Wendepunkten $W_a(-a\\mid a^3)$ einer Funktionenschar die Ortskurve bestimmen.",
+       "e": [
+        "$x=-a$ nach dem Parameter auflösen: $a=-x$",
+        "in $y=a^3$ einsetzen: $y=(-x)^3=-x^3$",
+        "Ortskurve $y=-x^3$: Auf ihr liegen alle Wendepunkte",
+        "Probe, z. B. mit $a=1$: $W_1(-1\\mid1)$ liegt auf $y=-x^3$"
+       ]
+      },
+      {
+       "id": "c13-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erläutern Sie, was die Ortskurve der Tiefpunkte einer Funktionenschar anschaulich beschreibt.",
+       "e": [
+        "die Kurve, auf der die Tiefpunkte aller Funktionen der Schar liegen",
+        "verändert man den Parameter, wandert der Tiefpunkt auf dieser Kurve",
+        "die Gleichung der Ortskurve enthält den Parameter nicht mehr",
+        "sie ist in der Regel selbst kein Graph der Schar"
+       ]
+      },
+      {
+       "id": "c13-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Bestimmen Sie die Ortskurve der Punkte $P_a(a+1\\mid2a)$.",
+       "e": [
+        "$x=a+1$, also $a=x-1$",
+        "$y=2(x-1)=2x-2$",
+        "die Punkte liegen auf der Geraden $y=2x-2$"
+       ]
+      },
+      {
+       "id": "c13-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Für eine Funktionenschar ergibt sich als Ortskurve der Wendepunkte die Gerade $y=3$. Deuten Sie das Ergebnis.",
+       "e": [
+        "alle Wendepunkte liegen auf derselben Höhe 3",
+        "mit dem Parameter verschieben sie sich nur waagerecht",
+        "Beispiel: $f_a(x)=(x-a)^3+3$ mit $W_a(a\\mid3)$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c13-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler bestimmt die Ortskurve der Hochpunkte $H_a(2a\\mid a^2)$, indem er $a$ durch $x$ ersetzt: $y=x^2$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Es gilt $x=2a$, nicht $x=a$",
+        "richtig: $a=\\frac{x}{2}$, also $y=\\left(\\frac{x}{2}\\right)^2=\\frac{x^2}{4}$",
+        "Probe: $a=1$ liefert $H_1(2\\mid1)$, der Punkt liegt auf $y=\\frac{x^2}{4}$, aber nicht auf $y=x^2$"
+       ],
+       "fv": "Den Parameter direkt durch $x$ ersetzen, ohne die x-Koordinate nach dem Parameter aufzulösen."
+      },
+      {
+       "id": "c13-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Ortskurve der Hochpunkte von $f_a(x)=x\\cdot e^{-ax}$ mit $a>0$.",
+       "e": [
+        "$f_a'(x)=(1-ax)\\cdot e^{-ax}=0$ für $x=\\frac1a$, Vorzeichenwechsel von $+$ nach $-$",
+        "$H_a\\left(\\frac1a\\mid\\frac1a\\cdot e^{-1}\\right)$",
+        "$a=\\frac1x$ einsetzen: $y=x\\cdot e^{-1}=\\frac{x}{e}$",
+        "Ortskurve $y=\\frac{x}{e}$ für $x>0$"
+       ]
+      },
+      {
+       "id": "c13-g-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Die Tiefpunkte von $f_a(x)=x^2-2ax$ liegen auf $y=-x^2$. Untersuchen Sie, ob $P(3\\mid-9)$ und $Q(3\\mid-8)$ Tiefpunkte einer Funktion der Schar sind.",
+       "e": [
+        "Tiefpunkt $T_a(a\\mid-a^2)$",
+        "$P$ liegt auf der Ortskurve: Tiefpunkt von $f_3$, denn $f_3(3)=9-18=-9$",
+        "$Q$ liegt nicht auf $y=-x^2$, also ist $Q$ kein Tiefpunkt einer Funktion der Schar",
+        "nur Punkte auf der Ortskurve kommen in Frage"
+       ]
+      },
+      {
+       "id": "c13-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Wasserstrahlen eines Springbrunnens werden durch $f_a(x)=-ax^2+x$ mit $a>0$ beschrieben. Bestimmen Sie die Ortskurve der höchsten Punkte der Strahlen.",
+       "e": [
+        "$f_a'(x)=-2ax+1=0$ für $x=\\frac{1}{2a}$",
+        "$f_a\\left(\\frac{1}{2a}\\right)=\\frac{1}{4a}$, Scheitel $S_a\\left(\\frac{1}{2a}\\mid\\frac{1}{4a}\\right)$",
+        "$a=\\frac{1}{2x}$ einsetzen: $y=\\frac{x}{2}$",
+        "alle höchsten Punkte liegen auf einer Geraden durch die Düse im Ursprung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c13-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die Ortskurve der Tiefpunkte einer Schar ist selbst ein Graph der Schar.“",
+       "e": [
+        "im Allgemeinen falsch",
+        "Beispiel $f_a(x)=x^2-2ax$: Die Ortskurve $y=-x^2$ ist nach unten geöffnet, alle Graphen der Schar nach oben",
+        "die Ortskurve beschreibt, wo die Tiefpunkte liegen, nicht die Form der Graphen",
+        "in Sonderfällen möglich: $f_a(x)=(x-a)^2+a^2$ hat $T_a(a\\mid a^2)$, die Ortskurve $y=x^2$ ist der Graph von $f_0$"
+       ]
+      },
+      {
+       "id": "c13-g-3-2",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Untersuchen Sie die Ortskurve der Tiefpunkte von $f_a(x)=x^2+a$.",
+       "e": [
+        "$T_a(0\\mid a)$: Die x-Koordinate hängt nicht von $a$ ab",
+        "$x=0$ lässt sich nicht nach $a$ auflösen",
+        "alle Tiefpunkte liegen auf der y-Achse, also auf der Geraden $x=0$",
+        "diese Ortskurve ist kein Graph einer Funktion"
+       ]
+      },
+      {
+       "id": "c13-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Die Hochpunkte von $f_a(x)=x^3-3a^2x$ mit $a>0$ liegen auf $y=-2x^3$. Beurteilen Sie die Aussage: „Jeder Punkt dieser Kurve ist Hochpunkt einer Funktion der Schar.“",
+       "e": [
+        "falsch",
+        "$H_a(-a\\mid2a^3)$: wegen $a>0$ nur Punkte mit $x<0$",
+        "Punkte mit $x>0$ wie $(1\\mid-2)$ sind Tiefpunkte: $T_a(a\\mid-2a^3)$ liegt auf derselben Kurve",
+        "zur Ortskurve gehört der passende Definitionsbereich, hier $x<0$"
+       ]
+      },
+      {
+       "id": "c13-g-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Geben Sie eine Funktionenschar an, deren Tiefpunkte alle auf der Geraden $y=2$ liegen.",
+       "e": [
+        "z. B. $f_a(x)=(x-a)^2+2$",
+        "Tiefpunkt $T_a(a\\mid2)$, also Ortskurve $y=2$",
+        "Idee: Der Parameter verschiebt nur in x-Richtung, die Höhe bleibt fest"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c14",
+   "phase": "Funktionsuntersuchung und Optimierung",
+   "titel": "Optimierung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c14-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie die Schritte beim Lösen einer Optimierungsaufgabe.",
+       "e": [
+        "die Zielgröße als Funktion aufstellen (Hauptbedingung)",
+        "mit der Nebenbedingung auf eine Variable reduzieren und den Definitionsbereich angeben",
+        "Extremstellen mit $f'(x)=0$ und Vorzeichenwechsel bestimmen, Randwerte vergleichen",
+        "das Ergebnis im Sachzusammenhang angeben (alle gesuchten Größen)"
+       ]
+      },
+      {
+       "id": "c14-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein rechteckiges Beet soll mit 20 m Zaun eingefasst werden. Bestimmen Sie die Maße mit dem größten Flächeninhalt.",
+       "e": [
+        "Nebenbedingung $2x+2y=20$, also $y=10-x$",
+        "Zielfunktion $A(x)=x\\cdot(10-x)=10x-x^2$ mit $0<x<10$",
+        "$A'(x)=10-2x=0$ für $x=5$, $A''(x)=-2<0$: Maximum",
+        "Quadrat 5 m × 5 m mit 25 m²"
+       ]
+      },
+      {
+       "id": "c14-g-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Aus einem quadratischen Karton mit 12 cm Seitenlänge entsteht eine oben offene Schachtel, indem an den Ecken Quadrate der Seitenlänge $x$ ausgeschnitten werden. Geben Sie das Volumen $V(x)$ an.",
+       "e": [
+        "Grundfläche: Quadrat mit der Seitenlänge $12-2x$",
+        "Höhe $x$ (die Ränder werden hochgeklappt)",
+        "$V(x)=x\\cdot(12-2x)^2$"
+       ]
+      },
+      {
+       "id": "c14-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erläutern Sie, warum für das Schachtelvolumen $V(x)=x\\cdot(12-2x)^2$ nur $0<x<6$ sinnvoll ist.",
+       "e": [
+        "$x>0$: Es muss etwas ausgeschnitten werden, sonst hat die Schachtel keine Höhe",
+        "$12-2x>0$: Die Grundseite muss positiv sein, also $x<6$",
+        "an den Rändern $x=0$ und $x=6$ ist das Volumen 0",
+        "das Maximum liegt deshalb im Inneren: $x=2$ mit $V(2)=128$ cm³"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c14-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K4",
+       "f": "An einem Fluss soll eine rechteckige Weide mit 100 m Zaun eingezäunt werden, die Flussseite braucht keinen Zaun. Ein Mitschüler sagt: „Am besten ist ein Quadrat mit 25 m Seitenlänge.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Nebenbedingung ist $2x+y=100$, nicht $2x+2y=100$",
+        "$A(x)=x\\cdot(100-2x)$, $A'(x)=100-4x=0$ für $x=25$",
+        "Weide 25 m × 50 m (lange Seite am Fluss) mit 1250 m² statt 625 m²",
+        "ohne Zaun an einer Seite ist das Quadrat nicht mehr optimal"
+       ],
+       "fv": "Das Ergebnis einer bekannten Aufgabe übertragen, ohne die neue Nebenbedingung aufzustellen."
+      },
+      {
+       "id": "c14-g-2-2",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Stelle $x$ im Intervall $[0;3]$, an der der senkrechte Abstand zwischen den Graphen von $f(x)=e^{x}$ und $g(x)=2x$ am kleinsten ist.",
+       "e": [
+        "Abstand $d(x)=e^{x}-2x$ (der Graph von $f$ liegt überall über dem von $g$)",
+        "$d'(x)=e^{x}-2=0$ für $x=\\ln2\\approx0{,}69$, $d''(x)=e^{x}>0$: Minimum",
+        "$d(\\ln2)=2-2\\ln2\\approx0{,}61$",
+        "die Randwerte $d(0)=1$ und $d(3)\\approx14{,}1$ sind größer"
+       ]
+      },
+      {
+       "id": "c14-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine zylinderförmige Dose soll 1 Liter fassen. Stellen Sie die Oberfläche als Funktion des Radius $r$ (in cm) auf.",
+       "e": [
+        "Volumen $\\pi r^2h=1000$ (in cm³), also $h=\\frac{1000}{\\pi r^2}$",
+        "Oberfläche $O=2\\pi r^2+2\\pi rh$",
+        "$O(r)=2\\pi r^2+\\frac{2000}{r}$ mit $r>0$",
+        "Minimum bei $r\\approx5{,}42$ cm und $h\\approx10{,}84$ cm (Höhe gleich Durchmesser)"
+       ]
+      },
+      {
+       "id": "c14-g-2-4",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Beim Beet mit 20 m Zaun darf eine Seite wegen eines Weges höchstens 4 m lang sein. Bestimmen Sie die Maße mit dem größten Flächeninhalt.",
+       "e": [
+        "$A(x)=x\\cdot(10-x)$, jetzt nur $0<x\\leq4$",
+        "$A'(x)=10-2x>0$ auf diesem Intervall: $A$ steigt",
+        "Randmaximum bei $x=4$: Beet 4 m × 6 m mit 24 m²",
+        "die Stelle $x=5$ liegt außerhalb des Definitionsbereichs"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c14-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Nach der Rechnung ist eine Dose mit möglichst wenig Material so hoch wie breit, Getränkedosen sind aber deutlich schlanker. Beurteilen Sie das Modell.",
+       "e": [
+        "das Modell minimiert nur die Blechfläche bei festem Volumen",
+        "Deckel und Boden sind dicker und teurer als der Mantel – das spricht für einen kleineren Radius",
+        "weitere Ziele: gut in der Hand liegen, stapeln und verpacken, schnell kühlen",
+        "mathematisch richtig, aber „wenig Blech“ ist nicht das einzige Kriterium"
+       ]
+      },
+      {
+       "id": "c14-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründen Sie, dass unter allen Rechtecken mit gleichem Umfang $U$ das Quadrat den größten Flächeninhalt hat.",
+       "e": [
+        "Seiten $x$ und $\\frac{U}{2}-x$, also $A(x)=x\\cdot\\left(\\frac{U}{2}-x\\right)$",
+        "$A'(x)=\\frac{U}{2}-2x=0$ für $x=\\frac{U}{4}$, $A''(x)=-2<0$: Maximum",
+        "die andere Seite ist dann $\\frac{U}{2}-\\frac{U}{4}=\\frac{U}{4}$: ein Quadrat",
+        "das gilt für jeden Umfang, das Beet mit 20 m ist ein Spezialfall"
+       ]
+      },
+      {
+       "id": "c14-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Beurteilen Sie die Aussage: „Mit 20 m Zaun schließt ein Quadrat die größte mögliche Fläche ein.“",
+       "e": [
+        "nur unter allen Rechtecken richtig (25 m²)",
+        "ein Kreis mit 20 m Umfang hat $r=\\frac{10}{\\pi}$ und die Fläche $\\frac{100}{\\pi}\\approx31{,}8$ m²",
+        "die Antwort hängt davon ab, welche Formen im Modell zugelassen sind",
+        "das Rechteck ist trotzdem oft sinnvoll (Beete, Gebäude, Pflanzreihen)"
+       ]
+      },
+      {
+       "id": "c14-g-3-4",
+       "art": "Vorhersage begründen",
+       "k": "K1",
+       "f": "Bei der Schachtel aus einem 12-cm-Karton ist $x=2$ cm optimal mit $V=128$ cm³. Begründen Sie, wie sich die optimale Schnittlänge und das größte Volumen ändern, wenn die Seitenlänge des Kartons verdoppelt wird.",
+       "e": [
+        "alle Längen verdoppeln sich: optimale Schnittlänge 4 cm",
+        "das Volumen enthält drei Längen als Faktoren: $2^3=8$-fach, also 1024 cm³",
+        "Kontrolle: $V(x)=x\\cdot(24-2x)^2$, $V'(x)=12(x-4)(x-12)$, Maximum bei $x=4$ mit $V(4)=1024$",
+        "allgemein ist bei Kartonseite $s$ die Schnittlänge $\\frac{s}{6}$ optimal"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

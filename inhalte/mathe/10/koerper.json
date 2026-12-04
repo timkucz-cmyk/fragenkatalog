@@ -1,0 +1,2507 @@
+{
+ "fach": "mathe",
+ "stufe": "10",
+ "titel": "Körper",
+ "quelle": "Lerntheke 10/koerper (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Pythagoras im Raum",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erkläre, was man bei einem Quader unter einer Raumdiagonale versteht.",
+       "e": [
+        "Strecke zwischen zwei gegenüberliegenden Ecken, die auf keiner gemeinsamen Seitenfläche liegen",
+        "sie verläuft durch das Innere des Quaders",
+        "ein Quader hat vier Raumdiagonalen, sie sind gleich lang und schneiden sich im Mittelpunkt",
+        "Abgrenzung: Eine Flächendiagonale liegt in einer Seitenfläche"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Raumdiagonale eines Quaders mit den Kantenlängen $a$, $b$ und $c$ berechnest.",
+       "e": [
+        "zuerst die Diagonale der Grundfläche: $d^2=a^2+b^2$",
+        "die Kante $c$ steht senkrecht auf der Grundfläche, also auch senkrecht auf $d$",
+        "im rechtwinkligen Dreieck aus $d$, $c$ und der Raumdiagonale $e$ ist $e$ die Hypotenuse: $e^2=d^2+c^2$",
+        "zusammen: $e=\\sqrt{a^2+b^2+c^2}$"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Quader ist $12\\,\\mathrm{cm}$ lang und $9\\,\\mathrm{cm}$ breit, seine Raumdiagonale ist $17\\,\\mathrm{cm}$ lang. Berechne seine Höhe.",
+       "e": [
+        "Höhe $8\\,\\mathrm{cm}$",
+        "$17^2=12^2+9^2+c^2$, also $289=225+c^2$ und $c^2=64$",
+        "oder schrittweise: Grundflächendiagonale $15\\,\\mathrm{cm}$, dann $c=\\sqrt{17^2-15^2}=8$"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Quader hat die Kantenlängen $2\\,\\mathrm{cm}$, $3\\,\\mathrm{cm}$ und $6\\,\\mathrm{cm}$. Berechne die Länge seiner Raumdiagonale.",
+       "e": [
+        "$e=7\\,\\mathrm{cm}$",
+        "$e^2=2^2+3^2+6^2=4+9+36=49$",
+        "schrittweise z. B. erst $d=\\sqrt{13}\\approx 3{,}61\\,\\mathrm{cm}$, dann $e=\\sqrt{13+36}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Lena berechnet die Raumdiagonale eines Quaders mit den Kanten $6\\,\\mathrm{cm}$, $8\\,\\mathrm{cm}$ und $24\\,\\mathrm{cm}$. Als Grundflächendiagonale erhält sie $d=10\\,\\mathrm{cm}$, dann rechnet sie $e=10\\,\\mathrm{cm}+24\\,\\mathrm{cm}=34\\,\\mathrm{cm}$. Erkläre ihren Fehler.",
+       "e": [
+        "$d$ und die Höhe sind Katheten eines rechtwinkligen Dreiecks, ihre Längen darf man nicht addieren",
+        "auch im zweiten Schritt Pythagoras: $e=\\sqrt{10^2+24^2}=\\sqrt{676}=26\\,\\mathrm{cm}$",
+        "Plausibilität: Der Umweg über $d$ und die Kante ist länger als der direkte Weg"
+       ],
+       "fv": "Im zweiten Schritt werden die Längen addiert statt der Quadrate."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Umzugskarton ist innen $60\\,\\mathrm{cm}$ lang, $40\\,\\mathrm{cm}$ breit und $45\\,\\mathrm{cm}$ hoch. Beurteile, ob ein $80\\,\\mathrm{cm}$ langer Besenstiel bei geschlossenem Deckel hineinpasst.",
+       "e": [
+        "ja, aber nur schräg entlang der Raumdiagonale",
+        "Raumdiagonale: $\\sqrt{60^2+40^2+45^2}=\\sqrt{7225}=85\\,\\mathrm{cm}>80\\,\\mathrm{cm}$",
+        "auf dem Boden passt er nicht (Bodendiagonale $\\approx 72{,}1\\,\\mathrm{cm}$), auch nicht an der langen Seitenwand ($75\\,\\mathrm{cm}$)",
+        "die Dicke des Stiels kostet etwas Platz, $5\\,\\mathrm{cm}$ Spielraum reichen aber"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Mia sagt: „Die Raumdiagonale eines Quaders ist immer länger als jede Diagonale seiner Seitenflächen.“ Beurteile ihre Aussage.",
+       "e": [
+        "die Aussage stimmt",
+        "jede Flächendiagonale bildet mit der Kante, die senkrecht auf dieser Fläche steht, ein rechtwinkliges Dreieck mit der Raumdiagonale als Hypotenuse",
+        "die Hypotenuse ist die längste Seite",
+        "rechnerisch: $a^2+b^2+c^2>a^2+b^2$, weil $c>0$"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Zelt hat die Form eines liegenden Dreiecksprismas. Der Boden ist $2{,}4\\,\\mathrm{m}$ breit, jede der beiden Dachflächen ist vom Boden bis zum First $2\\,\\mathrm{m}$ breit. Berechne, wie hoch das Zelt in der Mitte ist.",
+       "e": [
+        "$1{,}6\\,\\mathrm{m}$",
+        "Querschnitt: gleichschenkliges Dreieck, die Höhe halbiert den Boden in zweimal $1{,}2\\,\\mathrm{m}$",
+        "$h=\\sqrt{2^2-1{,}2^2}=\\sqrt{2{,}56}=1{,}6\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Eine Ameise krabbelt auf der Oberfläche eines Würfels mit $10\\,\\mathrm{cm}$ Kantenlänge von einer Ecke zur gegenüberliegenden Ecke. Ben sagt: „Der kürzeste Weg führt über eine Flächendiagonale und dann eine Kante entlang, das sind etwa $24{,}1\\,\\mathrm{cm}$.“ Beurteile seine Aussage.",
+       "e": [
+        "Bens Weg ist nicht der kürzeste",
+        "zwei benachbarte Flächen im Netz aufklappen: Rechteck $20\\,\\mathrm{cm}$ mal $10\\,\\mathrm{cm}$",
+        "gerade Strecke darin: $\\sqrt{20^2+10^2}=\\sqrt{500}\\approx 22{,}4\\,\\mathrm{cm}$, sie kreuzt die gemeinsame Kante in der Mitte",
+        "die Raumdiagonale ($\\approx 17{,}3\\,\\mathrm{cm}$) wäre kürzer, führt aber durch das Innere"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass bei jedem Würfel die Raumdiagonale etwa $1{,}73$-mal so lang ist wie eine Kante.",
+       "e": [
+        "Kantenlänge $a$: $e^2=a^2+a^2+a^2=3a^2$",
+        "also $e=\\sqrt{3}\\cdot a\\approx 1{,}73\\cdot a$",
+        "der Faktor $\\sqrt{3}$ hängt nicht von $a$ ab (alle Würfel sind ähnlich)",
+        "entsprechend Flächendiagonale $\\sqrt{2}\\cdot a\\approx 1{,}41\\cdot a$"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Lisa sagt: „Zwei Quader mit gleich langer Raumdiagonale haben auch das gleiche Volumen.“ Beurteile ihre Aussage.",
+       "e": [
+        "die Aussage ist falsch",
+        "Gegenbeispiel: Quader mit $1$, $4$, $8\\,\\mathrm{cm}$ und mit $4$, $4$, $7\\,\\mathrm{cm}$ haben beide $e=9\\,\\mathrm{cm}$ ($1+16+64=16+16+49=81$)",
+        "Volumen $32\\,\\mathrm{cm^3}$ bzw. $112\\,\\mathrm{cm^3}$",
+        "die Raumdiagonale legt nur $a^2+b^2+c^2$ fest; ein sehr flacher Quader hat fast kein Volumen"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Ein Quader ist $12\\,\\mathrm{cm}$ lang und $5\\,\\mathrm{cm}$ breit. Seine Höhe wird immer kleiner, bis er ganz flach ist. Beschreibe, was mit seiner Raumdiagonale passiert.",
+       "e": [
+        "sie wird kürzer und nähert sich $13\\,\\mathrm{cm}$, der Diagonale des Rechtecks $12\\,\\mathrm{cm}$ mal $5\\,\\mathrm{cm}$",
+        "$e=\\sqrt{169+c^2}$, z. B. $c=5$: $e\\approx 13{,}9\\,\\mathrm{cm}$; $c=1$: $e\\approx 13{,}04\\,\\mathrm{cm}$",
+        "solange der Quader eine Höhe hat, bleibt $e>13\\,\\mathrm{cm}$",
+        "bei $c=0$ wird aus Pythagoras im Raum der Satz des Pythagoras in der Ebene"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Kreisumfang und Kreisfläche",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Zahl $\\pi$ über jeden Kreis aussagt.",
+       "e": [
+        "bei jedem Kreis ist der Umfang $\\pi$-mal so lang wie der Durchmesser: $u=\\pi\\cdot d$",
+        "$\\pi\\approx 3{,}14$: Der Umfang ist etwas mehr als dreimal so lang wie der Durchmesser",
+        "das Verhältnis $u:d$ ist für große und kleine Kreise gleich",
+        "$\\pi$ steckt auch in der Flächenformel $A=\\pi\\cdot r^2$"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine runde Säule hat $60\\,\\mathrm{cm}$ Durchmesser. Berechne ihre Querschnittsfläche.",
+       "e": [
+        "$A\\approx 2827\\,\\mathrm{cm^2}\\approx 0{,}28\\,\\mathrm{m^2}$",
+        "Radius $r=30\\,\\mathrm{cm}$, nicht den Durchmesser einsetzen",
+        "$A=\\pi\\cdot 30^2=900\\pi$"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Radius eines Kreises berechnest, wenn sein Flächeninhalt gegeben ist.",
+       "e": [
+        "Ansatz $A=\\pi\\cdot r^2$",
+        "durch $\\pi$ teilen: $r^2=\\frac{A}{\\pi}$",
+        "Wurzel ziehen (nur die positive, $r$ ist eine Länge): $r=\\sqrt{\\frac{A}{\\pi}}$",
+        "Probe: $\\pi\\cdot r^2$ ergibt wieder $A$"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Um ein zylinderförmiges Fass mit $58\\,\\mathrm{cm}$ Durchmesser wird ein Metallring gelegt. Berechne, wie lang der Ring sein muss.",
+       "e": [
+        "etwa $182\\,\\mathrm{cm}$",
+        "die Länge des Rings ist der Umfang des Grundkreises",
+        "$u=\\pi\\cdot d=\\pi\\cdot 58\\,\\mathrm{cm}\\approx 182{,}2\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Für einen Kreis mit dem Flächeninhalt $78{,}5\\,\\mathrm{cm^2}$ rechnet Jonas $r=78{,}5:\\pi\\approx 25\\,\\mathrm{cm}$. Erkläre seinen Fehler.",
+       "e": [
+        "$78{,}5:\\pi\\approx 25$ ist erst $r^2$",
+        "er muss noch die Wurzel ziehen: $r=\\sqrt{25}=5\\,\\mathrm{cm}$",
+        "Probe: $\\pi\\cdot 25^2\\approx 1963\\,\\mathrm{cm^2}$ passt nicht, $\\pi\\cdot 5^2\\approx 78{,}5\\,\\mathrm{cm^2}$ passt",
+        "auch die Einheit zeigt es: $\\mathrm{cm^2}:\\pi$ ergibt $\\mathrm{cm^2}$"
+       ],
+       "fv": "Beim Rückwärtsrechnen wird das Quadrat in $r^2$ vergessen."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Eine Litfaßsäule hat einen Umfang von $4{,}4\\,\\mathrm{m}$. Bestimme, wie viel Bodenfläche sie einnimmt.",
+       "e": [
+        "etwa $1{,}54\\,\\mathrm{m^2}$",
+        "erst den Radius aus dem Umfang: $r=\\frac{4{,}4\\,\\mathrm{m}}{2\\cdot\\pi}\\approx 0{,}70\\,\\mathrm{m}$",
+        "dann $A=\\pi\\cdot r^2\\approx\\pi\\cdot 0{,}49\\,\\mathrm{m^2}\\approx 1{,}54\\,\\mathrm{m^2}$"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Lisa rollt ein DIN-A4-Blatt ($29{,}7\\,\\mathrm{cm}$ mal $21\\,\\mathrm{cm}$) zu einer Röhre, einmal bildet die lange Seite den Umfang, einmal die kurze. Lisa sagt: „Die Grundkreise der beiden Röhren sind gleich groß, es ist ja dasselbe Blatt.“ Beurteile ihre Aussage.",
+       "e": [
+        "die Aussage ist falsch",
+        "lange Seite als Umfang: $r=\\frac{29{,}7}{2\\pi}\\approx 4{,}73\\,\\mathrm{cm}$, $A\\approx 70{,}2\\,\\mathrm{cm^2}$",
+        "kurze Seite als Umfang: $r=\\frac{21}{2\\pi}\\approx 3{,}34\\,\\mathrm{cm}$, $A\\approx 35{,}1\\,\\mathrm{cm^2}$",
+        "die Fläche wächst mit dem Quadrat des Umfangs: $\\left(\\frac{29{,}7}{21}\\right)^2\\approx 2$, also etwa doppelt so groß"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine zylinderförmige Regentonne hat eine Grundfläche von $0{,}4\\,\\mathrm{m^2}$. Beurteile, ob sie auf eine quadratische Platte mit $80\\,\\mathrm{cm}$ Seitenlänge passt.",
+       "e": [
+        "ja, sie passt",
+        "$r=\\sqrt{\\frac{0{,}4\\,\\mathrm{m^2}}{\\pi}}\\approx 0{,}357\\,\\mathrm{m}$, also Durchmesser $\\approx 71\\,\\mathrm{cm}$",
+        "$71\\,\\mathrm{cm}<80\\,\\mathrm{cm}$: rundum etwa $4\\,\\mathrm{cm}$ Rand",
+        "Vergleich der Flächen ($0{,}4\\,\\mathrm{m^2}<0{,}64\\,\\mathrm{m^2}$) reicht allein nicht, es kommt auf den Durchmesser an"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Um einen Ball und um die Erde am Äquator wird je ein Seil straff gelegt. Beide Seile werden um $1\\,\\mathrm{m}$ verlängert und rundherum gleichmäßig angehoben. Untersuche, wo das Seil weiter absteht.",
+       "e": [
+        "bei beiden gleich weit: etwa $16\\,\\mathrm{cm}$",
+        "$u=2\\cdot\\pi\\cdot r$: Wird $u$ um $1\\,\\mathrm{m}$ größer, wächst $r$ um $\\frac{1\\,\\mathrm{m}}{2\\pi}\\approx 0{,}159\\,\\mathrm{m}$",
+        "der Zuwachs des Radius hängt nicht vom Radius ab, weil $u$ und $r$ proportional sind",
+        "überraschend, weil $1\\,\\mathrm{m}$ bei der Erde winzig im Vergleich zum Umfang ist"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Förster misst mit einem Maßband den Umfang eines Baumstamms und berechnet daraus die Querschnittsfläche, als wäre sie ein Kreis. Beurteile dieses Verfahren.",
+       "e": [
+        "brauchbare Näherung, der Umfang ist leicht zu messen",
+        "echte Stämme sind nicht genau kreisrund, sondern eher oval oder unregelmäßig",
+        "bei gleichem Umfang hat der Kreis die größte Fläche (z. B. Umfang $100\\,\\mathrm{cm}$: Kreis $\\approx 796\\,\\mathrm{cm^2}$, Quadrat $625\\,\\mathrm{cm^2}$)",
+        "das Verfahren überschätzt die Fläche also eher; die Rinde zählt außerdem mit"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Umkehrung",
+       "k": "K4",
+       "f": "Ein Abflussrohr mit $10\\,\\mathrm{cm}$ Innendurchmesser ist zu klein. Das neue Rohr soll die doppelte Querschnittsfläche haben. Ole bestellt ein Rohr mit $20\\,\\mathrm{cm}$ Innendurchmesser. Beurteile seine Wahl.",
+       "e": [
+        "das Rohr ist viel größer als nötig",
+        "doppelter Durchmesser ergibt die vierfache Fläche ($\\approx 314\\,\\mathrm{cm^2}$ statt $\\approx 78{,}5\\,\\mathrm{cm^2}$)",
+        "für die doppelte Fläche muss der Durchmesser mit $\\sqrt{2}$ multipliziert werden: $d\\approx 14{,}1\\,\\mathrm{cm}$",
+        "ein Rohr mit etwa $15\\,\\mathrm{cm}$ Innendurchmesser reicht"
+       ],
+       "fv": "Doppelte Fläche bedeute doppelter Durchmesser."
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Taschenrechner, dass ein Kreis mit $10\\,\\mathrm{cm}$ Durchmesser mehr als $50\\,\\mathrm{cm^2}$, aber weniger als $100\\,\\mathrm{cm^2}$ Flächeninhalt hat.",
+       "e": [
+        "der Kreis passt in ein Quadrat mit $10\\,\\mathrm{cm}$ Seitenlänge, also $A<100\\,\\mathrm{cm^2}$",
+        "in den Kreis passt ein Quadrat, dessen Diagonalen Durchmesser sind",
+        "dieses innere Quadrat hat $\\frac{10\\cdot 10}{2}=50\\,\\mathrm{cm^2}$ (Flächenformel mit den Diagonalen), also $A>50\\,\\mathrm{cm^2}$",
+        "tatsächlich: $A=25\\pi\\approx 78{,}5\\,\\mathrm{cm^2}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Prismen und Zylinder",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, woraus sich die Formel $O=2\\cdot\\pi\\cdot r^2+2\\cdot\\pi\\cdot r\\cdot H$ für den Oberflächeninhalt eines Zylinders zusammensetzt.",
+       "e": [
+        "$2\\cdot\\pi\\cdot r^2$: Grund- und Deckfläche, zwei gleiche Kreise",
+        "$2\\cdot\\pi\\cdot r\\cdot H$: Mantelfläche",
+        "im Netz ist der Mantel ein Rechteck: eine Seite ist die Höhe $H$, die andere der Umfang $2\\cdot\\pi\\cdot r$ des Grundkreises",
+        "also $O=2\\cdot G+M$"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Erkläre, warum man das Volumen von Prismen und Zylindern mit derselben Formel $V=G\\cdot H$ berechnen kann.",
+       "e": [
+        "beide haben zwei deckungsgleiche, parallele Flächen (Grund- und Deckfläche), die senkrecht übereinander liegen",
+        "jeder Schnitt parallel zur Grundfläche ist so groß wie $G$",
+        "man kann sich den Körper aus dünnen Schichten der Größe $G$ gestapelt denken, $H$ gibt die Stapelhöhe an",
+        "beim Zylinder ist $G=\\pi\\cdot r^2$, beim Prisma ein Vieleck"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Ein Graben hat einen trapezförmigen Querschnitt: oben $3\\,\\mathrm{m}$ breit, unten $1\\,\\mathrm{m}$ breit und $1{,}5\\,\\mathrm{m}$ tief. Er ist $40\\,\\mathrm{m}$ lang. Berechne, wie viel Erde ausgehoben wurde.",
+       "e": [
+        "$120\\,\\mathrm{m^3}$",
+        "der Graben ist ein liegendes Prisma mit dem Trapez als Grundfläche",
+        "$G=\\frac{3+1}{2}\\cdot 1{,}5=3\\,\\mathrm{m^2}$",
+        "$V=G\\cdot H=3\\,\\mathrm{m^2}\\cdot 40\\,\\mathrm{m}=120\\,\\mathrm{m^3}$; die Länge des Grabens spielt die Rolle von $H$"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Netz besteht aus zwei gleichseitigen Dreiecken mit $4\\,\\mathrm{cm}$ Seitenlänge und drei Rechtecken mit $4\\,\\mathrm{cm}$ mal $9\\,\\mathrm{cm}$. Berechne die Mantelfläche des gefalteten Körpers.",
+       "e": [
+        "$M=108\\,\\mathrm{cm^2}$",
+        "der Körper ist ein Dreiecksprisma, die drei Rechtecke bilden den Mantel",
+        "$M=3\\cdot 4\\cdot 9=108$",
+        "die Dreiecke sind Grund- und Deckfläche und gehören nicht zum Mantel"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Dose hat $8\\,\\mathrm{cm}$ Durchmesser und ist $11\\,\\mathrm{cm}$ hoch. Paul berechnet die Fläche des Etiketts als $M=\\pi\\cdot 4\\cdot 11\\approx 138\\,\\mathrm{cm^2}$. Erkläre seinen Fehler.",
+       "e": [
+        "die Breite des Etiketts ist der Umfang $2\\cdot\\pi\\cdot r$, nicht $\\pi\\cdot r$",
+        "richtig: $M=2\\cdot\\pi\\cdot 4\\cdot 11=\\pi\\cdot 8\\cdot 11\\approx 276\\,\\mathrm{cm^2}$",
+        "sein Ergebnis ist genau halb so groß"
+       ],
+       "fv": "Die Formel des Kegelmantels $\\pi\\cdot r\\cdot s$ wird mit dem Zylindermantel verwechselt."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Ein Prisma mit dreieckiger Grundfläche wird von der Grundfläche auf eine rechteckige Seitenfläche gelegt. Lena sagt: „Jetzt ist es niedriger, also hat es ein kleineres Volumen.“ Beurteile ihre Aussage.",
+       "e": [
+        "die Aussage ist falsch: Das Volumen ändert sich durch Hinlegen nicht",
+        "$H$ ist der Abstand zwischen Grund- und Deckfläche, nicht die Höhe über dem Tisch",
+        "auch liegend gilt $V=G\\cdot H$ mit dem Dreieck als $G$ und der Länge des Prismas als $H$"
+       ],
+       "fv": "Die Höhe $H$ sei immer die Höhe über dem Boden."
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Bleistift ohne Spitze ist ein $17{,}5\\,\\mathrm{cm}$ langes Prisma. Seine Grundfläche ist ein regelmäßiges Sechseck aus sechs gleichseitigen Dreiecken mit $4\\,\\mathrm{mm}$ Seitenlänge. Berechne sein Volumen.",
+       "e": [
+        "etwa $7{,}3\\,\\mathrm{cm^3}$",
+        "Höhe eines Dreiecks mit Pythagoras: $h=\\sqrt{4^2-2^2}=\\sqrt{12}\\approx 3{,}46\\,\\mathrm{mm}$",
+        "$G=6\\cdot\\frac{1}{2}\\cdot 4\\cdot 3{,}46\\approx 41{,}6\\,\\mathrm{mm^2}$",
+        "$V=41{,}6\\,\\mathrm{mm^2}\\cdot 175\\,\\mathrm{mm}\\approx 7270\\,\\mathrm{mm^3}$"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein rundes Aufstellbecken hat $3{,}66\\,\\mathrm{m}$ Durchmesser und ist $76\\,\\mathrm{cm}$ hoch. Es wird bis $10\\,\\mathrm{cm}$ unter den Rand gefüllt. Bestimme, wie viele Liter Wasser man braucht.",
+       "e": [
+        "etwa $6900$ Liter",
+        "Zylinder mit $r=1{,}83\\,\\mathrm{m}$ und Wasserhöhe $H=0{,}66\\,\\mathrm{m}$",
+        "$V=\\pi\\cdot 1{,}83^2\\cdot 0{,}66\\approx 6{,}94\\,\\mathrm{m^3}$",
+        "$1\\,\\mathrm{m^3}=1000$ Liter"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Rechteck mit den Seiten $4\\,\\mathrm{cm}$ und $6\\,\\mathrm{cm}$ dreht sich einmal um die lange und einmal um die kurze Seite. Mia sagt: „Dabei entstehen zwei Zylinder mit gleichem Volumen und gleicher Mantelfläche.“ Beurteile ihre Aussage.",
+       "e": [
+        "stimmt nur für die Mantelfläche",
+        "um die lange Seite: $r=4$, $H=6$; um die kurze Seite: $r=6$, $H=4$",
+        "Mantel beide Male $2\\cdot\\pi\\cdot 4\\cdot 6=48\\pi\\approx 151\\,\\mathrm{cm^2}$",
+        "Volumen $96\\pi\\approx 302\\,\\mathrm{cm^3}$ bzw. $144\\pi\\approx 452\\,\\mathrm{cm^3}$: Der Radius geht im Quadrat ein, die Höhe nur einfach"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Ben sagt: „Eine zylinderförmige Dose mit $1$ Liter Inhalt braucht umso weniger Blech, je flacher sie ist.“ Beurteile seine Aussage.",
+       "e": [
+        "die Aussage ist falsch",
+        "sehr flach: Grund- und Deckfläche werden riesig, z. B. $r=20\\,\\mathrm{cm}$: $H\\approx 0{,}8\\,\\mathrm{cm}$, $O\\approx 2613\\,\\mathrm{cm^2}$",
+        "sehr hoch und dünn: der Mantel wird riesig, z. B. $r=2\\,\\mathrm{cm}$: $H\\approx 79{,}6\\,\\mathrm{cm}$, $O\\approx 1025\\,\\mathrm{cm^2}$",
+        "dazwischen gibt es ein Minimum: bei $r=5\\,\\mathrm{cm}$ ist $O\\approx 557\\,\\mathrm{cm^2}$ (am kleinsten etwa bei $H=d$)"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K4",
+       "f": "Ein Heizöltank ist ein liegender Zylinder. Paul sagt: „Steht das Öl ein Viertel des Durchmessers hoch, ist der Tank zu einem Viertel voll.“ Beurteile seine Aussage.",
+       "e": [
+        "die Aussage ist falsch: Es ist weniger als ein Viertel (etwa $20\\,\\%$)",
+        "liegend ist der Querschnitt ein Kreis, der unten schmal und in der Mitte am breitesten ist",
+        "die untere Schicht enthält deshalb weniger Öl als eine gleich dicke Schicht in der Mitte",
+        "Volumen proportional zur Füllhöhe gilt nur, wenn der Querschnitt in jeder Höhe gleich groß ist (stehender Zylinder, Prisma)"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Begründe, dass man die Mantelfläche jedes geraden Prismas und jedes Zylinders als „Umfang der Grundfläche mal Höhe“ berechnen kann.",
+       "e": [
+        "beim geraden Prisma ist jede Seitenfläche ein Rechteck mit einer Seite der Grundfläche als Breite und $H$ als Höhe",
+        "nebeneinandergelegt bilden sie ein Rechteck der Breite $u$ (Summe der Seiten) und der Höhe $H$",
+        "beim Zylinder ist der abgerollte Mantel ein Rechteck mit $u=2\\cdot\\pi\\cdot r$ und $H$",
+        "also $M=u\\cdot H$ für alle diese Körper"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Formeln umstellen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Formel $O=2\\cdot\\pi\\cdot r^2+2\\cdot\\pi\\cdot r\\cdot H$ nach $H$ umstellst.",
+       "e": [
+        "zuerst auf beiden Seiten $2\\cdot\\pi\\cdot r^2$ subtrahieren: $O-2\\cdot\\pi\\cdot r^2=2\\cdot\\pi\\cdot r\\cdot H$",
+        "dann durch $2\\cdot\\pi\\cdot r$ teilen: $H=\\frac{O-2\\cdot\\pi\\cdot r^2}{2\\cdot\\pi\\cdot r}$",
+        "Reihenfolge: erst den Summanden, dann den Faktor rückgängig machen",
+        "vereinfacht auch $H=\\frac{O}{2\\cdot\\pi\\cdot r}-r$"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Gib an, wie du aus $u=4\\cdot a$, aus $A=a^2$ und aus $V=a^3$ jeweils die Länge $a$ berechnest.",
+       "e": [
+        "$a=u:4$ (Teilen macht Malnehmen rückgängig)",
+        "$a=\\sqrt{A}$ (Quadratwurzel macht Quadrieren rückgängig)",
+        "$a=\\sqrt[3]{V}$ (dritte Wurzel macht „hoch 3“ rückgängig, eigene Taste am Taschenrechner)"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Würfel hat das Volumen $200\\,\\mathrm{cm^3}$. Berechne seine Kantenlänge.",
+       "e": [
+        "$a\\approx 5{,}85\\,\\mathrm{cm}$",
+        "$a=\\sqrt[3]{200}$",
+        "Überschlag: $5^3=125$ und $6^3=216$, also liegt $a$ knapp unter $6$",
+        "Probe: $5{,}85^3\\approx 200{,}2$"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Erläutere, was man mit der Formel $H=\\frac{V}{\\pi\\cdot r^2}$ berechnet.",
+       "e": [
+        "die Höhe eines Zylinders aus seinem Volumen und seinem Radius",
+        "sie entsteht aus $V=\\pi\\cdot r^2\\cdot H$ durch Teilen durch $\\pi\\cdot r^2$",
+        "der Nenner ist die Grundfläche $G$, also $H=\\frac{V}{G}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Nina stellt $V=\\pi\\cdot r^2\\cdot H$ nach $r$ um und schreibt $r=\\frac{\\sqrt{V}}{\\pi\\cdot H}$. Erkläre ihren Fehler.",
+       "e": [
+        "die Wurzel muss über dem ganzen Bruch stehen: $r=\\sqrt{\\frac{V}{\\pi\\cdot H}}$",
+        "zuerst durch $\\pi\\cdot H$ teilen, dann erst die Wurzel ziehen (umgekehrte Reihenfolge wie beim Ausrechnen)",
+        "Probe mit $r=2$, $H=5$: $V=20\\pi\\approx 62{,}8$; Ninas Formel liefert $\\approx 0{,}50$ statt $2$"
+       ],
+       "fv": "Die Wurzel wird nur aus $V$ gezogen."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K3",
+       "f": "Ein Zylinder hat die Mantelfläche $300\\,\\mathrm{cm^2}$ und die Höhe $12\\,\\mathrm{cm}$. Ali setzt zuerst die Zahlen in $M=2\\cdot\\pi\\cdot r\\cdot H$ ein und löst dann nach $r$ auf, Ben stellt zuerst die Formel um. Vergleiche die beiden Wege.",
+       "e": [
+        "beide erhalten $r\\approx 3{,}98\\,\\mathrm{cm}$",
+        "Ali: $300=24\\pi\\cdot r$, also $r=\\frac{300}{24\\pi}$",
+        "Ben: $r=\\frac{M}{2\\cdot\\pi\\cdot H}$, dann einsetzen",
+        "gleiche Rechenschritte; Bens Formel kann man für andere Werte wiederverwenden, Alis Weg ist mit Zahlen oft übersichtlicher"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein zylinderförmiger Messbecher soll bei $15\\,\\mathrm{cm}$ Füllhöhe genau $1$ Liter anzeigen. Bestimme seinen Innendurchmesser.",
+       "e": [
+        "etwa $9{,}2\\,\\mathrm{cm}$",
+        "$1$ Liter $=1000\\,\\mathrm{cm^3}$",
+        "$r=\\sqrt{\\frac{1000}{\\pi\\cdot 15}}\\approx 4{,}61\\,\\mathrm{cm}$",
+        "Durchmesser $d=2\\cdot r\\approx 9{,}21\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Ein Würfel hat den Oberflächeninhalt $150\\,\\mathrm{cm^2}$. Bestimme sein Volumen.",
+       "e": [
+        "$V=125\\,\\mathrm{cm^3}$",
+        "$O=6\\cdot a^2=150$, also $a^2=25$ und $a=5\\,\\mathrm{cm}$",
+        "$V=a^3=5^3=125$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Untersuche, ob man die Formel $O=2\\cdot\\pi\\cdot r^2+2\\cdot\\pi\\cdot r\\cdot H$ wie gewohnt nach $r$ umstellen kann.",
+       "e": [
+        "nicht mit den üblichen Umkehrschritten",
+        "$r$ kommt zweimal vor, einmal als $r^2$ und einmal als $r$; Wurzelziehen geht nicht, weil der zweite Summand stört",
+        "mit Zahlen entsteht eine quadratische Gleichung, z. B. $O=150\\pi$, $H=10$: $r^2+10r-75=0$, also $r=5$ (die Lösung $-15$ entfällt)",
+        "nach $H$ geht es dagegen problemlos, weil $H$ nur einmal vorkommt"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Ein Zylinder behält sein Volumen, sein Radius wird aber immer kleiner. Beschreibe mit der Formel $H=\\frac{V}{\\pi\\cdot r^2}$, was mit seiner Höhe passiert.",
+       "e": [
+        "$H$ wächst immer schneller",
+        "$r$ steht im Quadrat im Nenner: halber Radius ergibt die vierfache Höhe",
+        "der Zylinder wird zu einem langen, dünnen Draht",
+        "$r=0$ ist nicht erlaubt (Teilen durch $0$), dann gibt es keinen Zylinder mehr"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Die Gleichung $x^2=25$ hat zwei Lösungen, die Gleichung $x^3=125$ aber nur eine.“",
+       "e": [
+        "die Aussage stimmt",
+        "$x^2=25$: $x=5$ oder $x=-5$, weil $(-5)^2=25$",
+        "$x^3=125$: nur $x=5$, denn $(-5)^3=-125$",
+        "bei Längen in Körpern zählt ohnehin nur die positive Lösung; beim Würfel ist die dritte Wurzel sowieso eindeutig"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Lena stellt das Kegelvolumen $V=\\frac{1}{3}\\cdot\\pi\\cdot r^2\\cdot H$ nach $H$ um und erhält $H=\\frac{3\\cdot V}{\\pi\\cdot r^2}$. Lena folgert: „Ein Kegel ist bei gleichem Volumen und gleichem Radius dreimal so hoch wie ein Zylinder.“ Beurteile ihre Folgerung.",
+       "e": [
+        "die Folgerung stimmt",
+        "Zylinder: $H=\\frac{V}{\\pi\\cdot r^2}$, Kegel: $H=\\frac{3\\cdot V}{\\pi\\cdot r^2}$, also genau das Dreifache",
+        "Grund: Bei gleicher Höhe hat der Kegel nur ein Drittel des Zylindervolumens",
+        "man liest das an der umgestellten Formel ab, ohne Zahlen einzusetzen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Einheiten umrechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum $1\\,\\mathrm{ml}=1\\,\\mathrm{cm^3}$ gilt.",
+       "e": [
+        "$1$ Liter ist festgelegt als $1\\,\\mathrm{dm^3}$, ein Würfel mit $10\\,\\mathrm{cm}$ Kantenlänge",
+        "$1\\,\\mathrm{dm^3}=10\\cdot 10\\cdot 10\\,\\mathrm{cm^3}=1000\\,\\mathrm{cm^3}$",
+        "$1$ Liter $=1000\\,\\mathrm{ml}$, also ist ein Milliliter ein Tausendstel Liter",
+        "daher passen in $1\\,\\mathrm{cm^3}$ genau $1\\,\\mathrm{ml}$"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib $4{,}2\\,\\mathrm{m^3}$, $750\\,\\mathrm{cm^3}$ und $0{,}06\\,\\mathrm{dm^3}$ in Litern an.",
+       "e": [
+        "$4{,}2\\,\\mathrm{m^3}=4200$ Liter, weil $1\\,\\mathrm{m^3}=1000$ Liter",
+        "$750\\,\\mathrm{cm^3}=0{,}75$ Liter, weil $1000\\,\\mathrm{cm^3}=1$ Liter",
+        "$0{,}06\\,\\mathrm{dm^3}=0{,}06$ Liter, weil $1\\,\\mathrm{dm^3}=1$ Liter"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Ein Klassenraum ist $9\\,\\mathrm{m}$ lang, $7\\,\\mathrm{m}$ breit und $3\\,\\mathrm{m}$ hoch. Gib an, wie viele Liter Luft er enthält.",
+       "e": [
+        "$189\\,000$ Liter",
+        "$V=9\\cdot 7\\cdot 3=189\\,\\mathrm{m^3}$",
+        "$1\\,\\mathrm{m^3}=1000\\,\\mathrm{dm^3}=1000$ Liter"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Ein Würfel hat $20\\,\\mathrm{cm}$ Kantenlänge. Gib seinen Oberflächeninhalt in $\\mathrm{cm^2}$ und in $\\mathrm{m^2}$ an.",
+       "e": [
+        "$O=2400\\,\\mathrm{cm^2}=0{,}24\\,\\mathrm{m^2}$",
+        "$O=6\\cdot 20^2=6\\cdot 400$",
+        "$1\\,\\mathrm{m^2}=100\\cdot 100\\,\\mathrm{cm^2}=10\\,000\\,\\mathrm{cm^2}$; oder vorher umrechnen: $6\\cdot 0{,}2^2=0{,}24$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Zylinder hat den Radius $20\\,\\mathrm{cm}$ und die Höhe $1{,}5\\,\\mathrm{m}$. Paula rechnet $V=\\pi\\cdot 20^2\\cdot 1{,}5\\approx 1885$ und schreibt $1885\\,\\mathrm{cm^3}$. Erkläre ihren Fehler.",
+       "e": [
+        "sie hat Zentimeter und Meter gemischt",
+        "vor dem Einsetzen in eine Einheit umrechnen: $H=150\\,\\mathrm{cm}$",
+        "$V=\\pi\\cdot 20^2\\cdot 150\\approx 188\\,500\\,\\mathrm{cm^3}\\approx 188{,}5$ Liter (in Metern: $\\approx 0{,}19\\,\\mathrm{m^3}$)",
+        "ihr Wert ist 100-mal zu klein"
+       ],
+       "fv": "Zahlen werden eingesetzt, ohne die Einheiten anzugleichen."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ole sagt: „Bei Volumeneinheiten ist die Umrechnungszahl 1000, also ist $1\\,\\mathrm{m^3}=1000\\,\\mathrm{cm^3}$.“ Beurteile seine Aussage.",
+       "e": [
+        "die Aussage ist falsch",
+        "die Zahl 1000 gilt nur zwischen benachbarten Einheiten: $\\mathrm{cm^3}\\to\\mathrm{dm^3}\\to\\mathrm{m^3}$",
+        "$1\\,\\mathrm{m^3}=1000\\,\\mathrm{dm^3}=1\\,000\\,000\\,\\mathrm{cm^3}$",
+        "Kontrolle über die Kanten: $100\\cdot 100\\cdot 100=1\\,000\\,000$"
+       ],
+       "fv": "Die Umrechnungszahl 1000 wird auch über eine Einheit hinweg verwendet."
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Automotor hat vier Zylinder mit zusammen $1{,}6$ Litern Hubraum, das ist das Volumen, das die Kolben beim Auf- und Abbewegen überstreichen. Jeder Zylinder hat $80\\,\\mathrm{mm}$ Durchmesser. Bestimme, wie weit sich ein Kolben bewegt.",
+       "e": [
+        "etwa $80\\,\\mathrm{mm}$ (genauer $\\approx 79{,}6\\,\\mathrm{mm}$)",
+        "je Zylinder $0{,}4$ Liter $=400\\,\\mathrm{cm^3}$, Radius $4\\,\\mathrm{cm}$",
+        "$H=\\frac{400\\,\\mathrm{cm^3}}{\\pi\\cdot 16\\,\\mathrm{cm^2}}\\approx 7{,}96\\,\\mathrm{cm}$",
+        "wichtig: Liter in $\\mathrm{cm^3}$ und $\\mathrm{mm}$ in $\\mathrm{cm}$ umrechnen"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Gartenschlauch ist $50\\,\\mathrm{m}$ lang und hat $13\\,\\mathrm{mm}$ Innendurchmesser. Bestimme, wie viele Liter Wasser im gefüllten Schlauch stehen.",
+       "e": [
+        "etwa $6{,}6$ Liter",
+        "Zylinder mit $r=0{,}65\\,\\mathrm{cm}$ und $H=5000\\,\\mathrm{cm}$",
+        "$V=\\pi\\cdot 0{,}65^2\\cdot 5000\\approx 6637\\,\\mathrm{cm^3}$",
+        "auch in $\\mathrm{dm}$ möglich: $\\pi\\cdot 0{,}065^2\\cdot 500\\approx 6{,}6\\,\\mathrm{dm^3}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Hochbeet ist innen $1{,}2\\,\\mathrm{m}$ lang, $0{,}8\\,\\mathrm{m}$ breit und $0{,}5\\,\\mathrm{m}$ hoch. Paul kauft 12 Säcke Erde mit je $40$ Litern. Beurteile seinen Einkauf.",
+       "e": [
+        "rechnerisch passt es genau: $V=0{,}48\\,\\mathrm{m^3}=480$ Liter $=12\\cdot 40$ Liter",
+        "Erde sackt beim Gießen zusammen, lose im Sack ist sie lockerer – eher reicht es nicht ganz",
+        "füllt man unten Äste oder Laub ein, braucht man weniger Erde",
+        "ohne Puffer ist der Einkauf knapp; das Modell „Quader innen“ ist sonst passend"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Ein Liter wiegt immer ein Kilogramm.“",
+       "e": [
+        "die Aussage ist falsch, sie gilt nur (ungefähr) für Wasser",
+        "Liter ist eine Einheit für das Volumen, Kilogramm für die Masse",
+        "Beispiele: $1$ Liter Speiseöl $\\approx 0{,}9\\,\\mathrm{kg}$, $1$ Liter Honig $\\approx 1{,}4\\,\\mathrm{kg}$, $1$ Liter Luft $\\approx 1{,}2\\,\\mathrm{g}$",
+        "die Masse hängt vom Stoff ab (Dichte)"
+       ],
+       "fv": "Liter und Kilogramm seien zwei Namen für dieselbe Menge."
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Ein Kubikmeter wird in Würfel mit $1\\,\\mathrm{cm}$ Kantenlänge zerlegt, die man zu einem Turm aufeinanderstapelt. Beurteile die Aussage: „Der Turm wäre etwa so hoch wie ein Kirchturm.“",
+       "e": [
+        "die Aussage ist falsch, der Turm wäre $10\\,\\mathrm{km}$ hoch",
+        "$1\\,\\mathrm{m^3}=100\\cdot 100\\cdot 100\\,\\mathrm{cm^3}$, also $1\\,000\\,000$ Würfel",
+        "$1\\,000\\,000\\,\\mathrm{cm}=10\\,000\\,\\mathrm{m}=10\\,\\mathrm{km}$",
+        "das ist höher als der Mount Everest (knapp $8{,}9\\,\\mathrm{km}$)"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Jonas misst eine Wasserflasche aus und modelliert sie als Zylinder mit $8{,}5\\,\\mathrm{cm}$ Durchmesser und $30\\,\\mathrm{cm}$ Höhe. Auf dem Etikett stehen $1{,}5$ Liter. Jonas sagt: „Die Angabe ist falsch, es passen $1{,}7$ Liter hinein.“ Beurteile seine Aussage.",
+       "e": [
+        "seine Rechnung stimmt: $\\pi\\cdot 4{,}25^2\\cdot 30\\approx 1702\\,\\mathrm{cm^3}\\approx 1{,}7$ Liter",
+        "daraus folgt aber nicht, dass die Angabe falsch ist",
+        "er hat außen gemessen, Hals und gewölbter Boden sind kleiner als der Zylinder",
+        "das Etikett nennt die Füllmenge, die Flasche wird nicht bis oben gefüllt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Trigonometrie im rechtwinkligen Dreieck",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g6-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Beschreibe das rechtwinklige Dreieck, mit dem du in einem Quader den Winkel zwischen einer Raumdiagonale und der Grundfläche berechnest.",
+       "e": [
+        "Seiten: Diagonale $d$ der Grundfläche, die senkrechte Kante $c$ und die Raumdiagonale $e$",
+        "der rechte Winkel liegt zwischen $d$ und $c$ (die Kante steht senkrecht auf der Grundfläche)",
+        "der gesuchte Winkel $\\alpha$ liegt zwischen $d$ und $e$: $c$ ist Gegenkathete, $d$ Ankathete, $e$ Hypotenuse",
+        "z. B. $\\tan\\alpha=\\frac{c}{d}$"
+       ]
+      },
+      {
+       "id": "g6-a-1-2",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Ein Strohhalm steht schräg in einem zylinderförmigen Glas mit $6\\,\\mathrm{cm}$ Innendurchmesser und $12\\,\\mathrm{cm}$ Höhe. Er berührt unten den Rand des Bodens und oben den gegenüberliegenden Rand der Öffnung. Berechne seinen Winkel gegen den Boden.",
+       "e": [
+        "$\\alpha\\approx 63{,}4°$",
+        "Schnitt durch die Achse des Glases: Rechteck $6\\,\\mathrm{cm}$ mal $12\\,\\mathrm{cm}$, der Strohhalm ist seine Diagonale",
+        "$\\tan\\alpha=\\frac{12}{6}=2$, also $\\alpha=\\arctan(2)\\approx 63{,}4°$"
+       ]
+      },
+      {
+       "id": "g6-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Türkeil hat die Form eines Dreiecksprismas. Seine Unterseite ist $12\\,\\mathrm{cm}$ lang, die Oberseite steigt unter $10°$ an. Berechne, wie hoch der Keil am dicken Ende ist.",
+       "e": [
+        "etwa $2{,}1\\,\\mathrm{cm}$",
+        "Querschnitt: rechtwinkliges Dreieck, die Unterseite ist Ankathete, die gesuchte Höhe Gegenkathete des $10°$-Winkels",
+        "$h=12\\,\\mathrm{cm}\\cdot\\tan(10°)\\approx 2{,}12\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "g6-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass in einem Würfel jede Flächendiagonale mit den Kanten ihrer Fläche einen Winkel von $45°$ bildet.",
+       "e": [
+        "die Diagonale teilt das Quadrat in zwei gleichschenklig-rechtwinklige Dreiecke",
+        "die beiden spitzen Winkel sind gleich groß und ergeben zusammen $90°$, also je $45°$",
+        "oder: $\\tan\\alpha=\\frac{a}{a}=1$, also $\\alpha=45°$",
+        "das gilt unabhängig von der Kantenlänge"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Quader ist $8\\,\\mathrm{cm}$ lang, $6\\,\\mathrm{cm}$ breit und $5\\,\\mathrm{cm}$ hoch. Jan berechnet den Winkel zwischen Raumdiagonale und Grundfläche mit $\\tan\\alpha=\\frac{5}{8}$, also $\\alpha\\approx 32°$. Erkläre seinen Fehler.",
+       "e": [
+        "Ankathete ist die Diagonale der Grundfläche, nicht die Kante",
+        "$d=\\sqrt{8^2+6^2}=10\\,\\mathrm{cm}$",
+        "$\\tan\\alpha=\\frac{5}{10}$, also $\\alpha\\approx 26{,}6°$",
+        "Jans Winkel gehört zur Diagonale der Seitenfläche $8\\,\\mathrm{cm}$ mal $5\\,\\mathrm{cm}$"
+       ],
+       "fv": "Das Hilfsdreieck wird in einer Seitenfläche gesucht statt im Inneren des Quaders."
+      },
+      {
+       "id": "g6-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Finn sagt: „In einem Würfel ist die Raumdiagonale um $45°$ gegen die Grundfläche geneigt, weil alle Kanten gleich lang sind.“ Beurteile seine Aussage.",
+       "e": [
+        "die Aussage ist falsch: etwa $35{,}3°$",
+        "im Hilfsdreieck ist die Gegenkathete eine Kante $a$, die Ankathete aber die Flächendiagonale $\\sqrt{2}\\cdot a$",
+        "$\\tan\\alpha=\\frac{a}{\\sqrt{2}\\cdot a}=\\frac{1}{\\sqrt{2}}\\approx 0{,}707$, also $\\alpha\\approx 35{,}3°$",
+        "$45°$ gilt für die Flächendiagonale gegen eine Kante, dort sind beide Katheten gleich lang"
+       ]
+      },
+      {
+       "id": "g6-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Dachboden hat als Querschnitt ein gleichschenkliges Dreieck mit $10\\,\\mathrm{m}$ Grundseite und $40°$ Dachneigung. Bestimme, wie breit der Dachboden in $2\\,\\mathrm{m}$ Höhe ist.",
+       "e": [
+        "etwa $5{,}2\\,\\mathrm{m}$",
+        "an jeder Seite ist der Raum in $2\\,\\mathrm{m}$ Höhe um $x$ schmaler: $\\tan(40°)=\\frac{2}{x}$, also $x=\\frac{2}{\\tan(40°)}\\approx 2{,}38\\,\\mathrm{m}$",
+        "Breite: $10-2\\cdot 2{,}38\\approx 5{,}23\\,\\mathrm{m}$",
+        "Kontrolle: Der First liegt $5\\cdot\\tan(40°)\\approx 4{,}2\\,\\mathrm{m}$ hoch"
+       ]
+      },
+      {
+       "id": "g6-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Prisma ist $10\\,\\mathrm{cm}$ lang. Seine Grundfläche ist ein gleichschenkliges Dreieck mit $6\\,\\mathrm{cm}$ Basis und $50°$ Basiswinkeln. Berechne das Volumen des Prismas.",
+       "e": [
+        "$V\\approx 107\\,\\mathrm{cm^3}$",
+        "die Höhe teilt das Dreieck in zwei rechtwinklige Dreiecke mit $3\\,\\mathrm{cm}$ Ankathete: $h=3\\cdot\\tan(50°)\\approx 3{,}58\\,\\mathrm{cm}$",
+        "$G=\\frac{1}{2}\\cdot 6\\cdot 3{,}58\\approx 10{,}7\\,\\mathrm{cm^2}$",
+        "$V=G\\cdot H\\approx 10{,}7\\,\\mathrm{cm^2}\\cdot 10\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Mit Sinus, Kosinus und Tangens kann ich in jedem Körper jeden Winkel berechnen.“",
+       "e": [
+        "so nicht richtig: Sinus, Kosinus und Tangens als Seitenverhältnisse gelten nur im rechtwinkligen Dreieck",
+        "im Körper muss man ein rechtwinkliges Hilfsdreieck finden, meist mit einer Kante oder Höhe, die senkrecht auf einer Fläche steht",
+        "liegt der Winkel in keinem rechtwinkligen Dreieck, muss man eines durch eine Höhe erzeugen oder den Sinus- oder Kosinussatz nutzen",
+        "Beispiel: Winkel zwischen zwei Raumdiagonalen eines Würfels"
+       ]
+      },
+      {
+       "id": "g6-a-3-2",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Um ein Rohr mit $10\\,\\mathrm{cm}$ Durchmesser wird ein Klebeband so gewickelt, dass es bei jeder Umdrehung $5\\,\\mathrm{cm}$ höher kommt. Bestimme, unter welchem Winkel das Band gegen die Waagerechte ansteigt.",
+       "e": [
+        "etwa $9°$",
+        "den Mantel abwickeln: Eine Windung wird zur Diagonale in einem Rechteck",
+        "waagerecht: Umfang $\\pi\\cdot 10\\,\\mathrm{cm}\\approx 31{,}4\\,\\mathrm{cm}$, senkrecht: $5\\,\\mathrm{cm}$",
+        "$\\tan\\alpha=\\frac{5}{31{,}4}\\approx 0{,}159$, also $\\alpha\\approx 9{,}0°$"
+       ]
+      },
+      {
+       "id": "g6-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ben sagt: „In jedem Quader ist die Raumdiagonale flacher gegen die Grundfläche geneigt als die Diagonalen der senkrechten Seitenflächen.“ Beurteile seine Aussage.",
+       "e": [
+        "die Aussage stimmt",
+        "in allen diesen Dreiecken ist die Höhe $c$ die Gegenkathete",
+        "Ankathete ist bei der Raumdiagonale die Grundflächendiagonale $d$, bei den Seitenflächen nur eine Kante $a$ oder $b$; $d$ ist länger als beide",
+        "also ist $\\tan\\alpha$ und damit $\\alpha$ kleiner; Beispiel $8\\times 6\\times 5$: $26{,}6°$ gegenüber $32{,}0°$ und $39{,}8°$"
+       ]
+      },
+      {
+       "id": "g6-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Quader hat eine quadratische Grundfläche mit $4\\,\\mathrm{cm}$ Kantenlänge. Untersuche, wie hoch er sein muss, damit seine Raumdiagonale genau um $45°$ gegen die Grundfläche geneigt ist.",
+       "e": [
+        "etwa $5{,}66\\,\\mathrm{cm}$",
+        "$\\tan(45°)=1$: Die Höhe muss so lang sein wie die Grundflächendiagonale",
+        "$d=\\sqrt{4^2+4^2}=\\sqrt{32}=4\\cdot\\sqrt{2}\\approx 5{,}66\\,\\mathrm{cm}$",
+        "der Quader ist also höher als breit, ein Würfel reicht nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Pyramide",
+   "titel": "Körper ordnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen der Höhe $H$ und der Seitenhöhe $h_s$ einer quadratischen Pyramide.",
+       "e": [
+        "$H$ führt von der Spitze $S$ senkrecht auf die Grundfläche, bei der geraden Pyramide auf ihren Mittelpunkt; sie liegt im Inneren",
+        "$h_s$ führt von $S$ senkrecht auf die Mitte einer Grundkante und liegt in einer Seitenfläche",
+        "$H$ braucht man für das Volumen, $h_s$ für die Seitenflächen"
+       ],
+       "fv": "Höhe und Seitenhöhe werden für dieselbe Strecke gehalten."
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Erkläre, warum im Schrägbild einer Pyramide einige Kanten und die Höhe gestrichelt gezeichnet sind.",
+       "e": [
+        "gestrichelt sind Strecken, die man von vorn nicht sehen kann",
+        "hintere Kanten werden von den vorderen Seitenflächen verdeckt",
+        "die Höhe $H$ liegt im Inneren der Pyramide",
+        "so erkennt man im flachen Bild, welche Teile vorne und hinten liegen"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Eine Pyramide hat eine dreieckige Grundfläche, alle ihre Kanten sind gleich lang. Beschreibe ihr Netz.",
+       "e": [
+        "vier gleichseitige Dreiecke mit gleicher Seitenlänge",
+        "z. B. ein großes gleichseitiges Dreieck, in das die Verbindungen der Seitenmitten eingezeichnet sind",
+        "das mittlere Dreieck ist die Grundfläche, die drei äußeren werden hochgeklappt und treffen sich in $S$"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Erkläre, warum Pyramide und Kegel zu den spitzen Körpern zählen, Prisma und Zylinder dagegen nicht.",
+       "e": [
+        "Pyramide und Kegel laufen von der Grundfläche zu einer Spitze $S$ zusammen",
+        "Prisma und Zylinder haben zwei gleiche, parallele Grund- und Deckflächen",
+        "parallele Schnitte zur Grundfläche bleiben beim Prisma gleich groß, beim spitzen Körper werden sie nach oben kleiner",
+        "deshalb gilt für spitze Körper $V=\\frac{1}{3}\\cdot G\\cdot H$ statt $V=G\\cdot H$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Mia sagt: „Ein Körper mit genau einer ebenen und einer gekrümmten Fläche ist immer ein Kegel.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Die Halbkugel hat eine ebene Kreisfläche und eine gekrümmte Fläche",
+        "die Halbkugel ist stumpf, der Kegel spitz – das Merkmal „spitz“ fehlt in Mias Beschreibung"
+       ]
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Im Schrägbild einer Pyramide misst Tom die vordere Grundkante mit $4\\,\\mathrm{cm}$ und die nach hinten laufende mit $2\\,\\mathrm{cm}$. Er schließt: „Die Grundfläche ist ein Rechteck mit $4\\,\\mathrm{cm}$ mal $2\\,\\mathrm{cm}$.“ Erkläre seinen Fehler.",
+       "e": [
+        "Im Schrägbild werden nach hinten laufende Kanten verkürzt gezeichnet, meist auf die Hälfte",
+        "die hintere Kante ist in Wirklichkeit $4\\,\\mathrm{cm}$ lang, die Grundfläche ist ein Quadrat",
+        "auch rechte Winkel erscheinen im Schrägbild nicht als rechte Winkel; nur Frontkanten haben die wahre Länge"
+       ],
+       "fv": "Längen im Schrägbild werden wie in einer maßstäblichen Zeichnung abgelesen."
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Begründen",
+       "k": "K3",
+       "f": "Im Netz einer geraden Pyramide mit rechteckiger Grundfläche $6\\,\\mathrm{cm}$ mal $4\\,\\mathrm{cm}$ sind die vier Dreiecke nicht gleich hoch. Begründe, an welchen Rechteckseiten die höheren Dreiecke liegen.",
+       "e": [
+        "An den kurzen Seiten ($4\\,\\mathrm{cm}$)",
+        "alle vier Seitenkanten sind gleich lang, sonst passen die Dreiecke beim Falten nicht zusammen",
+        "in jedem Dreieck gilt $h^2=s^2-\\left(\\frac{\\text{Grundseite}}{2}\\right)^2$",
+        "je kürzer die Grundseite, desto weniger wird abgezogen, desto höher das Dreieck"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Kletterpyramide auf dem Spielplatz besteht aus einem senkrechten Mast in der Mitte und sechs Seilen, die von der Mastspitze schräg zu Bodenankern laufen. Beschreibe, welchen Teilen einer Pyramide Mast, Seile und Bodenanker entsprechen.",
+       "e": [
+        "Mast: Höhe $H$, Mastspitze: Spitze $S$",
+        "Seile: Seitenkanten",
+        "Bodenanker: Ecken der Grundfläche (ein Sechseck)",
+        "Grundkanten und Seitenhöhen gibt es nicht als Seile – sie sind nur gedachte Strecken"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "An ein regelmäßiges Sechseck mit $5\\,\\mathrm{cm}$ Seitenlänge werden sechs gleichseitige Dreiecke mit $5\\,\\mathrm{cm}$ Seitenlänge angesetzt. Untersuche, ob sich daraus eine Pyramide falten lässt.",
+       "e": [
+        "Nein, die Spitze müsste genau in der Mitte des Sechsecks liegen, die Höhe wäre 0",
+        "das Sechseck besteht selbst aus sechs gleichseitigen Dreiecken: Jede Ecke ist $5\\,\\mathrm{cm}$ vom Mittelpunkt entfernt",
+        "die Seitenkanten ($5\\,\\mathrm{cm}$) müssten länger sein als dieser Abstand",
+        "beim Fünfeck (Abstand etwa $4{,}25\\,\\mathrm{cm}$) oder Quadrat (etwa $3{,}54\\,\\mathrm{cm}$) klappt es"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Kegel ist eine Pyramide mit unendlich vielen Seitenflächen.“",
+       "e": [
+        "Als Vorstellung sinnvoll, streng genommen falsch",
+        "Pyramiden mit regelmäßigem $n$-Eck als Grundfläche sehen mit wachsendem $n$ immer kegelähnlicher aus",
+        "das erklärt, warum für beide $V=\\frac{1}{3}\\cdot G\\cdot H$ gilt",
+        "aber: Der Kegel hat einen Kreis als Grundfläche und eine gekrümmte Mantelfläche, keine Kanten – er ist keine Pyramide"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Begründe, dass jede Pyramide gleich viele Ecken wie Flächen hat.",
+       "e": [
+        "Bei $n$-eckiger Grundfläche: $n+1$ Ecken ($n$ Grundecken und die Spitze)",
+        "und $n+1$ Flächen ($n$ Seitenflächen und die Grundfläche)",
+        "zu jeder Grundkante gehört genau eine Seitenfläche, so wie zu jeder Grundecke genau eine Seitenkante",
+        "Kanten: $2\\cdot n$, z. B. 8 bei der quadratischen Pyramide"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Untersuche, ob es eine Pyramide geben kann, bei der die Höhe genauso lang ist wie eine Seitenhöhe.",
+       "e": [
+        "Bei einer geraden Pyramide nicht: Dort ist $h_s$ die Hypotenuse im Dreieck aus $H$, halber Grundkante und $h_s$",
+        "bei einer schiefen Pyramide schon: Liegt der Fußpunkt der Höhe auf einer Grundkante, fällt die Seitenhöhe dieser Seite mit $H$ zusammen",
+        "Beispiel: Spitze genau über der Mitte einer Grundkante, die Seitenfläche steht dann senkrecht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Pyramide",
+   "titel": "Hilfsdreiecke in Pyramide und Kegel",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe die drei rechtwinkligen Hilfsdreiecke in einer geraden quadratischen Pyramide.",
+       "e": [
+        "$H$, $\\frac{a}{2}$ und $h_s$: rechter Winkel am Fußpunkt der Höhe, $h_s$ ist Hypotenuse",
+        "$H$, halbe Diagonale $\\frac{d}{2}$ und $s$: rechter Winkel am Fußpunkt der Höhe, $s$ ist Hypotenuse",
+        "in der Seitenfläche $h_s$, $\\frac{a}{2}$ und $s$: rechter Winkel an der Mitte der Grundkante, $s$ ist Hypotenuse"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine quadratische Pyramide hat die Grundkante $a=40\\,\\mathrm{cm}$ und die Höhe $H=21\\,\\mathrm{cm}$. Berechne ihre Seitenhöhe.",
+       "e": [
+        "$h_s=29\\,\\mathrm{cm}$",
+        "Hilfsdreieck aus $H$, $\\frac{a}{2}=20\\,\\mathrm{cm}$ und $h_s$",
+        "$h_s^2=21^2+20^2=441+400=841$"
+       ],
+       "fv": "Mit der ganzen statt der halben Grundkante gerechnet."
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Kegel hat den Radius $9\\,\\mathrm{cm}$ und die Mantellinie $41\\,\\mathrm{cm}$. Berechne seine Höhe.",
+       "e": [
+        "$H=40\\,\\mathrm{cm}$",
+        "im Hilfsdreieck aus $r$, $H$ und $s$ ist die Mantellinie $s$ die Hypotenuse",
+        "$H^2=41^2-9^2=1681-81=1600$"
+       ],
+       "fv": "Die Quadrate werden addiert, obwohl eine Kathete gesucht ist."
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum im Hilfsdreieck aus $H$, $\\frac{a}{2}$ und $h_s$ der rechte Winkel am Fußpunkt der Höhe liegt.",
+       "e": [
+        "$H$ steht senkrecht auf der Grundfläche",
+        "damit steht $H$ senkrecht auf jeder Strecke in der Grundfläche, die durch den Fußpunkt geht",
+        "die Strecke vom Fußpunkt zur Mitte der Grundkante ($\\frac{a}{2}$) liegt in der Grundfläche"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Jonas berechnet die Seitenkante einer quadratischen Pyramide mit $a=8\\,\\mathrm{cm}$ und $H=6\\,\\mathrm{cm}$ so: $s=\\sqrt{6^2+4^2}\\approx 7{,}21\\,\\mathrm{cm}$. Erkläre seinen Fehler.",
+       "e": [
+        "Er hat die Seitenhöhe $h_s$ berechnet, nicht die Seitenkante",
+        "die Seitenkante endet an einer Ecke: Im Hilfsdreieck mit $H$ steht die halbe Diagonale $\\frac{d}{2}=4\\cdot\\sqrt{2}\\approx 5{,}66\\,\\mathrm{cm}$",
+        "richtig: $s=\\sqrt{36+32}=\\sqrt{68}\\approx 8{,}25\\,\\mathrm{cm}$",
+        "auch möglich: $s=\\sqrt{h_s^2+4^2}=\\sqrt{52+16}$"
+       ]
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Kirchturmdach hat die Form einer quadratischen Pyramide mit $6\\,\\mathrm{m}$ Grundkante und $15\\,\\mathrm{m}$ Höhe. Berechne, unter welchem Winkel die Dachflächen gegen die Waagerechte geneigt sind.",
+       "e": [
+        "etwa $78{,}7°$",
+        "Hilfsdreieck aus $H=15\\,\\mathrm{m}$, $\\frac{a}{2}=3\\,\\mathrm{m}$ und $h_s$, Winkel am Fuß von $h_s$",
+        "$\\tan(\\beta)=\\frac{15}{3}=5$",
+        "ein sehr steiles Dach, typisch für Kirchtürme"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Lea sagt: „Bei einer quadratischen Pyramide sind die Seitenkanten genauso steil wie die Seitenflächen.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch, die Seitenkanten sind flacher",
+        "beide Hilfsdreiecke haben dieselbe Gegenkathete $H$, aber die Ankathete $\\frac{d}{2}$ ist länger als $\\frac{a}{2}$",
+        "also ist $\\tan(\\varepsilon)=\\frac{H}{d/2}$ kleiner als $\\tan(\\beta)=\\frac{H}{a/2}$",
+        "Beispiel $a=10\\,\\mathrm{cm}$, $H=6\\,\\mathrm{cm}$: Seitenfläche $\\beta\\approx 50{,}2°$, Seitenkante $\\varepsilon\\approx 40{,}3°$"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein kegelförmiger Partyhut ist $15\\,\\mathrm{cm}$ hoch und hat unten einen Durchmesser von $10\\,\\mathrm{cm}$. Berechne den Winkel an der Spitze zwischen zwei gegenüberliegenden Mantellinien.",
+       "e": [
+        "etwa $36{,}9°$",
+        "der Schnitt durch die Achse ist ein gleichschenkliges Dreieck; die Höhe teilt es in zwei Hilfsdreiecke",
+        "halber Winkel: $\\tan(\\gamma)=\\frac{5}{15}$, also $\\gamma\\approx 18{,}4°$",
+        "Winkel an der Spitze: $2\\cdot 18{,}4°\\approx 36{,}9°$"
+       ],
+       "fv": "Mit dem Durchmesser statt dem Radius gerechnet."
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Bei einer quadratischen Pyramide bleibt die Grundkante gleich, die Höhe wird immer größer. Beschreibe, wie sich der Neigungswinkel der Seitenflächen verändert.",
+       "e": [
+        "Er wird immer größer und nähert sich $90°$, erreicht ihn aber nie",
+        "$\\tan(\\beta)=\\frac{H}{a/2}$ wächst mit $H$ ohne Grenze",
+        "umgekehrt: Geht $H$ gegen 0, geht der Winkel gegen $0°$, die Pyramide wird flach und $h_s$ nähert sich $\\frac{a}{2}$"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Zeige, dass bei jeder quadratischen Pyramide, deren Seitenflächen gleichseitige Dreiecke sind, die Seitenflächen um etwa $54{,}7°$ gegen die Grundfläche geneigt sind.",
+       "e": [
+        "Seitenhöhe im gleichseitigen Dreieck: $h_s=\\frac{\\sqrt{3}}{2}\\cdot a$",
+        "im Hilfsdreieck: $\\cos(\\beta)=\\frac{a/2}{h_s}=\\frac{1}{\\sqrt{3}}\\approx 0{,}577$, also $\\beta\\approx 54{,}7°$",
+        "$a$ kürzt sich heraus, der Winkel hängt nicht von der Größe ab",
+        "anders gesagt: Alle diese Pyramiden sind ähnlich, ähnliche Körper haben gleiche Winkel"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Ben sagt: „In der Pyramide gibt es drei verschiedene Hilfsdreiecke, im Kegel nur eins.“ Beurteile seine Aussage.",
+       "e": [
+        "Richtig im Kern: Im Kegel genügt das Dreieck aus $r$, $H$ und $s$",
+        "Seitenhöhe und Seitenkante fallen beim Kegel zur Mantellinie zusammen",
+        "halbe Grundkante und halbe Diagonale fallen zum Radius zusammen, weil jeder Randpunkt des Kreises gleich weit vom Mittelpunkt entfernt ist",
+        "genauer: Es gibt unendlich viele solcher Dreiecke, aber alle sind gleich (kongruent)"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Jan will die Höhe eines kegelförmigen Kieshaufens bestimmen: Er misst den Umfang am Boden ($25\\,\\mathrm{m}$) und mit dem Maßband über den Kies vom Rand bis zur Spitze ($5\\,\\mathrm{m}$). Beurteile sein Verfahren.",
+       "e": [
+        "Rechnung möglich: $r=\\frac{25}{2\\pi}\\approx 3{,}98\\,\\mathrm{m}$, $H=\\sqrt{5^2-r^2}\\approx 3{,}0\\,\\mathrm{m}$",
+        "aber empfindlich: Misst er $5{,}2\\,\\mathrm{m}$ statt $5\\,\\mathrm{m}$ (4 % mehr), ergibt sich $H\\approx 3{,}3\\,\\mathrm{m}$ (gut 10 % mehr)",
+        "das Maßband liegt auf Unebenheiten auf, die Spitze ist abgerundet, der Rand unscharf",
+        "das Ergebnis taugt als Schätzung, nicht als genauer Wert"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Pyramide",
+   "titel": "Pyramiden: Oberfläche und Volumen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du den Oberflächeninhalt einer quadratischen Pyramide berechnest, wenn die Grundkante $a$ und die Höhe $H$ gegeben sind.",
+       "e": [
+        "zuerst die Seitenhöhe über das Hilfsdreieck: $h_s^2=H^2+\\left(\\frac{a}{2}\\right)^2$",
+        "Mantel aus vier Dreiecken: $M=4\\cdot\\frac{1}{2}\\cdot a\\cdot h_s$",
+        "Grundfläche $G=a^2$, dann $O=G+M$"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erkläre, warum man für das Volumen einer Pyramide die Höhe $H$ und nicht die Seitenhöhe $h_s$ braucht.",
+       "e": [
+        "Das Volumen hängt davon ab, wie weit die Spitze senkrecht über der Grundfläche liegt – das ist $H$",
+        "$h_s$ verläuft schräg in einer Seitenfläche und ist länger als $H$",
+        "$h_s$ braucht man nur für den Flächeninhalt der Seitenflächen"
+       ],
+       "fv": "In $V=\\frac{1}{3}\\cdot G\\cdot H$ wird die Seitenhöhe eingesetzt."
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Das Netz einer quadratischen Pyramide besteht aus einem Quadrat mit $10\\,\\mathrm{cm}$ Seitenlänge und vier Dreiecken mit der Höhe $12\\,\\mathrm{cm}$. Berechne den Oberflächeninhalt der Pyramide.",
+       "e": [
+        "$O=340\\,\\mathrm{cm^2}$",
+        "Grundfläche $G=100\\,\\mathrm{cm^2}$",
+        "Mantel: $4\\cdot\\frac{1}{2}\\cdot 10\\cdot 12=240$, also $M=240\\,\\mathrm{cm^2}$",
+        "die Dreieckshöhe im Netz ist die Seitenhöhe – man braucht kein Hilfsdreieck"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Ein Quader und eine Pyramide haben dieselbe rechteckige Grundfläche $12\\,\\mathrm{cm}$ mal $5\\,\\mathrm{cm}$ und dieselbe Höhe $9\\,\\mathrm{cm}$. Gib die Volumen beider Körper an.",
+       "e": [
+        "Quader: $V=12\\cdot 5\\cdot 9=540$, also $540\\,\\mathrm{cm^3}$",
+        "Pyramide: $V=\\frac{1}{3}\\cdot 60\\cdot 9=180$, also $180\\,\\mathrm{cm^3}$",
+        "die Pyramide hat ein Drittel des Quadervolumens"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Noah berechnet die Mantelfläche einer quadratischen Pyramide mit $a=5\\,\\mathrm{cm}$ und $h_s=8\\,\\mathrm{cm}$ als $M=4\\cdot 5\\cdot 8=160\\,\\mathrm{cm^2}$. Erkläre seinen Fehler.",
+       "e": [
+        "Er hat den Faktor $\\frac{1}{2}$ für die Dreiecke vergessen",
+        "er hat vier Rechtecke statt vier Dreiecke gerechnet",
+        "richtig: $M=4\\cdot\\frac{1}{2}\\cdot 5\\cdot 8=80\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine Pyramide hat eine rechteckige Grundfläche $8\\,\\mathrm{cm}$ mal $6\\,\\mathrm{cm}$ und die Höhe $4\\,\\mathrm{cm}$. Berechne ihre Mantelfläche.",
+       "e": [
+        "$M\\approx 73{,}9\\,\\mathrm{cm^2}$",
+        "zwei verschiedene Seitenhöhen: über der 8-cm-Kante $\\sqrt{4^2+3^2}=5\\,\\mathrm{cm}$, über der 6-cm-Kante $\\sqrt{4^2+4^2}\\approx 5{,}66\\,\\mathrm{cm}$",
+        "$M=2\\cdot\\frac{1}{2}\\cdot 8\\cdot 5+2\\cdot\\frac{1}{2}\\cdot 6\\cdot 5{,}66\\approx 40+33{,}9$"
+       ],
+       "fv": "Beide Seitenhöhen werden gleich groß angenommen."
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Pavillon hat ein Dach in Form einer quadratischen Pyramide mit $3\\,\\mathrm{m}$ Grundkante und $1\\,\\mathrm{m}$ Höhe. Bestimme, wie viel Stoff man für das Dach mindestens braucht.",
+       "e": [
+        "etwa $10{,}8\\,\\mathrm{m^2}$",
+        "Seitenhöhe: $h_s=\\sqrt{1^2+1{,}5^2}\\approx 1{,}80\\,\\mathrm{m}$",
+        "nur der Mantel: $M=4\\cdot\\frac{1}{2}\\cdot 3\\cdot 1{,}80\\approx 10{,}8\\,\\mathrm{m^2}$ (die Grundfläche ist offen)",
+        "für Nähte und Überstand braucht man in Wirklichkeit mehr"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Eine quadratische Pyramide mit $a=12\\,\\mathrm{cm}$ und $H=8\\,\\mathrm{cm}$ hat $V=384\\,\\mathrm{cm^3}$ und $O=384\\,\\mathrm{cm^2}$. Ben sagt: „Bei dieser Pyramide sind Volumen und Oberfläche gleich groß.“ Beurteile seine Aussage.",
+       "e": [
+        "Die Aussage ist sinnlos: Volumen und Flächeninhalt sind verschiedene Größen",
+        "die Gleichheit der Zahlen hängt von der Einheit ab",
+        "in Millimetern: $V=384\\,000\\,\\mathrm{mm^3}$, aber $O=38\\,400\\,\\mathrm{mm^2}$",
+        "Nachrechnen: $h_s=10\\,\\mathrm{cm}$, $O=144+240=384$, $V=\\frac{1}{3}\\cdot 144\\cdot 8=384$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Eine schiefe Pyramide hat bei gleicher Grundfläche und gleicher Höhe ein größeres Volumen als eine gerade.“",
+       "e": [
+        "Falsch, beide haben dasselbe Volumen",
+        "schneidet man beide in gleicher Höhe parallel zur Grundfläche, sind die Schnittflächen gleich groß – nur verschoben",
+        "Vorstellung: ein Stapel Bierdeckel, den man schräg schiebt, behält sein Volumen",
+        "die Oberfläche der schiefen Pyramide ist dagegen größer"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Lara sagt: „Zwei quadratische Pyramiden mit gleichem Volumen haben auch die gleiche Mantelfläche.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $a=6\\,\\mathrm{cm}$, $H=12\\,\\mathrm{cm}$ und $a=12\\,\\mathrm{cm}$, $H=3\\,\\mathrm{cm}$ haben beide $V=144\\,\\mathrm{cm^3}$",
+        "Mantelflächen: etwa $148\\,\\mathrm{cm^2}$ bzw. etwa $161\\,\\mathrm{cm^2}$",
+        "das Volumen legt nur $a^2\\cdot H$ fest, die Form bleibt offen"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Cheops-Pyramide hatte etwa $230\\,\\mathrm{m}$ Grundkante und $147\\,\\mathrm{m}$ Höhe und soll aus etwa 2,3 Millionen Steinblöcken bestehen. Beurteile, ob diese Angaben zusammenpassen.",
+       "e": [
+        "Sie passen: $V=\\frac{1}{3}\\cdot 230^2\\cdot 147\\approx 2{,}6$ Millionen $\\mathrm{m^3}$",
+        "das sind gut $1\\,\\mathrm{m^3}$ je Block – eine plausible Blockgröße",
+        "Modellgrenzen: Im Inneren gibt es Gänge, Kammern und vermutlich einen Felskern, die Blöcke sind unterschiedlich groß",
+        "die Rechnung prüft nur die Größenordnung"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile, ob man die Mantelfläche jeder Pyramide mit $M=\\frac{1}{2}\\cdot u\\cdot h_s$ berechnen kann, wobei $u$ der Umfang der Grundfläche ist.",
+       "e": [
+        "Nur wenn alle Seitenflächen dieselbe Seitenhöhe haben, z. B. bei der geraden quadratischen Pyramide",
+        "dann ist $M=\\frac{1}{2}\\cdot a_1\\cdot h_s+\\frac{1}{2}\\cdot a_2\\cdot h_s+\\ldots=\\frac{1}{2}\\cdot u\\cdot h_s$; quadratisch: $\\frac{1}{2}\\cdot 4a\\cdot h_s=2\\cdot a\\cdot h_s$",
+        "bei der rechteckigen Pyramide gibt es zwei verschiedene Seitenhöhen, die Formel versagt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Pyramide",
+   "titel": "Fehlende Längen rückwärts berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du die Grundkante einer quadratischen Pyramide berechnest, wenn Volumen und Höhe bekannt sind.",
+       "e": [
+        "$V=\\frac{1}{3}\\cdot a^2\\cdot H$ nach der Grundfläche umstellen: $a^2=\\frac{3\\cdot V}{H}$",
+        "dann die Wurzel ziehen: $a=\\sqrt{a^2}$",
+        "Probe: Mit dem Ergebnis das Volumen nachrechnen"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Eine quadratische Pyramide ist $6\\,\\mathrm{cm}$ hoch und hat das Volumen $98\\,\\mathrm{cm^3}$. Berechne ihre Grundkante.",
+       "e": [
+        "$a=7\\,\\mathrm{cm}$",
+        "$a^2=\\frac{3\\cdot 98}{6}=49$",
+        "Probe: $\\frac{1}{3}\\cdot 49\\cdot 6=98$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Eine Pyramide mit rechteckiger Grundfläche ist $6\\,\\mathrm{cm}$ hoch und hat das Volumen $160\\,\\mathrm{cm^3}$. Eine Seite der Grundfläche ist $10\\,\\mathrm{cm}$ lang. Berechne die andere.",
+       "e": [
+        "$8\\,\\mathrm{cm}$",
+        "Grundfläche: $G=\\frac{3\\cdot 160}{6}=80$, also $G=80\\,\\mathrm{cm^2}$",
+        "$10\\cdot b=80$, also $b=8\\,\\mathrm{cm}$"
+       ],
+       "fv": "Der Faktor 3 beim Umstellen wird vergessen."
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Im Netz einer quadratischen Pyramide hat das Quadrat den Flächeninhalt $64\\,\\mathrm{cm^2}$, die vier Dreiecke haben zusammen $112\\,\\mathrm{cm^2}$. Bestimme die Seitenhöhe der Pyramide.",
+       "e": [
+        "$h_s=7\\,\\mathrm{cm}$",
+        "Grundkante: $a=\\sqrt{64}=8\\,\\mathrm{cm}$",
+        "ein Dreieck: $112:4=28$, also $\\frac{1}{2}\\cdot 8\\cdot h_s=28$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ella berechnet die Höhe einer quadratischen Pyramide mit $a=9\\,\\mathrm{cm}$ und $V=243\\,\\mathrm{cm^3}$ so: $H=243:81=3\\,\\mathrm{cm}$. Erkläre ihren Fehler.",
+       "e": [
+        "Sie hat wie beim Prisma gerechnet und den Faktor $\\frac{1}{3}$ nicht beachtet",
+        "richtig: $H=\\frac{3\\cdot V}{a^2}=\\frac{729}{81}=9\\,\\mathrm{cm}$",
+        "Probe: $\\frac{1}{3}\\cdot 81\\cdot 3=81\\neq 243$ – ihr Ergebnis passt nicht"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Eine quadratische Pyramide hat die Grundkante $24\\,\\mathrm{cm}$ und die Mantelfläche $960\\,\\mathrm{cm^2}$. Berechne ihre Höhe.",
+       "e": [
+        "$H=16\\,\\mathrm{cm}$",
+        "aus $M=2\\cdot a\\cdot h_s$: $h_s=\\frac{960}{48}=20\\,\\mathrm{cm}$",
+        "Hilfsdreieck: $H^2=20^2-12^2=256$"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein kegelförmiges Glas soll randvoll $0{,}2$ Liter fassen und oben einen Innendurchmesser von $8\\,\\mathrm{cm}$ haben. Berechne, wie tief es innen sein muss.",
+       "e": [
+        "etwa $12\\,\\mathrm{cm}$",
+        "$0{,}2\\,\\mathrm{l}=200\\,\\mathrm{cm^3}$, $r=4\\,\\mathrm{cm}$",
+        "$H=\\frac{3\\cdot V}{\\pi\\cdot r^2}=\\frac{600}{16\\cdot\\pi}\\approx 11{,}9\\,\\mathrm{cm}$",
+        "randvoll füllt man nie – das Glas sollte etwas tiefer sein"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ben sagt: „Kenne ich Volumen und Höhe einer quadratischen Pyramide, kann ich auch ihren Oberflächeninhalt berechnen.“ Beurteile seine Aussage.",
+       "e": [
+        "Richtig",
+        "aus $V$ und $H$ folgt $a=\\sqrt{\\frac{3\\cdot V}{H}}$",
+        "aus $H$ und $\\frac{a}{2}$ folgt $h_s$ im Hilfsdreieck",
+        "damit $O=a^2+2\\cdot a\\cdot h_s$; mit dem Volumen allein ginge es nicht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Eine quadratische Pyramide soll das Volumen $72\\,\\mathrm{cm^3}$ haben und genauso hoch sein, wie ihre Grundkante lang ist. Berechne die Grundkante.",
+       "e": [
+        "$a=6\\,\\mathrm{cm}$",
+        "mit $H=a$: $\\frac{1}{3}\\cdot a^2\\cdot a=72$, also $a^3=216$",
+        "dritte Wurzel: $a=\\sqrt[3]{216}=6$"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Eine quadratische Pyramide mit $a=10\\,\\mathrm{cm}$ soll den Oberflächeninhalt $180\\,\\mathrm{cm^2}$ haben. Beurteile, ob das möglich ist.",
+       "e": [
+        "Nicht möglich",
+        "Mantel: $180-100=80$, also $h_s=\\frac{80}{2\\cdot 10}=4\\,\\mathrm{cm}$",
+        "die Seitenhöhe muss länger als $\\frac{a}{2}=5\\,\\mathrm{cm}$ sein, sonst wäre $H^2=4^2-5^2$ negativ",
+        "allgemein: Der Mantel ist immer größer als die Grundfläche, also $O>200\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Zelt in Form einer quadratischen Pyramide soll $4\\,\\mathrm{m^3}$ Innenraum haben und in der Mitte $2\\,\\mathrm{m}$ hoch sein. Beurteile, ob vier Personen darin schlafen können.",
+       "e": [
+        "Grundkante: $a^2=\\frac{3\\cdot 4}{2}=6$, also $a\\approx 2{,}45\\,\\mathrm{m}$",
+        "Bodenfläche $6\\,\\mathrm{m^2}$; vier Liegeplätze brauchen etwa $4\\cdot 2\\,\\mathrm{m}\\cdot 0{,}6\\,\\mathrm{m}\\approx 4{,}8\\,\\mathrm{m^2}$",
+        "rechnerisch knapp möglich, aber am Rand ist das Zelt sehr niedrig und Gepäck hat keinen Platz",
+        "das Volumen allein sagt wenig über die nutzbare Fläche"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Eine quadratische Pyramide soll bei gleichem Volumen doppelt so hoch werden. Untersuche, mit welchem Faktor sich ihre Grundkante ändert.",
+       "e": [
+        "Faktor $\\frac{1}{\\sqrt{2}}\\approx 0{,}71$",
+        "bei gleichem $V$ muss $a^2\\cdot H$ gleich bleiben",
+        "doppeltes $H$ verlangt halbes $a^2$",
+        "die Grundkante wird also nicht halbiert, sondern nur um etwa 29 % kürzer"
+       ],
+       "fv": "Doppelte Höhe heißt halbe Grundkante."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Kegel und Kugel",
+   "titel": "Kegelmantel als Kreisausschnitt",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, welche Längen des Kegels dem Radius und der Bogenlänge seines abgewickelten Mantels entsprechen.",
+       "e": [
+        "Der Radius des Kreisausschnitts ist die Mantellinie $s$ des Kegels",
+        "die Bogenlänge ist der Umfang des Grundkreises: $b=2\\cdot\\pi\\cdot r$",
+        "der Mittelpunkt des Kreisausschnitts wird zur Spitze $S$"
+       ],
+       "fv": "Der Radius des Kreisausschnitts wird mit dem Radius des Kegels verwechselt."
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Kreisausschnitt hat den Radius $9\\,\\mathrm{cm}$ und den Mittelpunktswinkel $80°$. Berechne seinen Flächeninhalt.",
+       "e": [
+        "$A=18\\pi\\,\\mathrm{cm^2}\\approx 56{,}55\\,\\mathrm{cm^2}$",
+        "Anteil am Vollkreis: $\\frac{80°}{360°}=\\frac{2}{9}$",
+        "$A=\\frac{2}{9}\\cdot\\pi\\cdot 81=18\\pi$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Ein Kegel hat den Radius $4\\,\\mathrm{cm}$ und die Mantellinie $10\\,\\mathrm{cm}$. Berechne die Bogenlänge seines abgewickelten Mantels.",
+       "e": [
+        "$b=8\\pi\\,\\mathrm{cm}\\approx 25{,}13\\,\\mathrm{cm}$",
+        "die Bogenlänge ist der Umfang des Grundkreises: $2\\cdot\\pi\\cdot 4$",
+        "die Mantellinie braucht man dafür nicht – sie ist der Radius des Ausschnitts"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der abgewickelte Mantel eines Kegels ist ein Halbkreis mit dem Radius $10\\,\\mathrm{cm}$. Gib die Mantellinie und den Radius des Kegels an.",
+       "e": [
+        "$s=10\\,\\mathrm{cm}$, $r=5\\,\\mathrm{cm}$",
+        "Bogenlänge des Halbkreises: $\\frac{1}{2}\\cdot 2\\cdot\\pi\\cdot 10=10\\pi$",
+        "$2\\cdot\\pi\\cdot r=10\\pi$, also $r=5\\,\\mathrm{cm}$ – halb so groß wie $s$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Jana berechnet den Mittelpunktswinkel des Mantels für einen Kegel mit $r=12\\,\\mathrm{cm}$ und $H=5\\,\\mathrm{cm}$ und erhält $864°$. Beurteile ihr Ergebnis.",
+       "e": [
+        "Unmöglich: Ein Kreisausschnitt hat höchstens $360°$",
+        "sie hat $360°\\cdot\\frac{12}{5}$ gerechnet, also die Höhe statt der Mantellinie eingesetzt",
+        "richtig: $s=\\sqrt{12^2+5^2}=13\\,\\mathrm{cm}$, $\\alpha=360°\\cdot\\frac{12}{13}\\approx 332°$",
+        "ein flacher Kegel – der Mantel ist fast ein ganzer Kreis"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Aus einem Kreisausschnitt mit dem Radius $20\\,\\mathrm{cm}$ und dem Mittelpunktswinkel $216°$ wird ein Kegelmantel gebogen. Berechne die Höhe des Kegels.",
+       "e": [
+        "$H=16\\,\\mathrm{cm}$",
+        "Bogenlänge $=$ Umfang: $\\frac{216°}{360°}\\cdot 2\\cdot\\pi\\cdot 20=2\\cdot\\pi\\cdot r$, also $r=12\\,\\mathrm{cm}$",
+        "$s=20\\,\\mathrm{cm}$, Hilfsdreieck: $H=\\sqrt{20^2-12^2}=16$"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Schultüte ist $70\\,\\mathrm{cm}$ lang (gemessen entlang der Seite) und hat oben einen Durchmesser von $20\\,\\mathrm{cm}$. Bestimme den Mittelpunktswinkel des Kreisausschnitts, den man aus Pappe ausschneiden muss.",
+       "e": [
+        "etwa $51°$",
+        "Radius des Ausschnitts $s=70\\,\\mathrm{cm}$, Bogenlänge $=$ Umfang der Öffnung $=20\\pi\\,\\mathrm{cm}$",
+        "$\\alpha=360°\\cdot\\frac{r}{s}=360°\\cdot\\frac{10}{70}\\approx 51{,}4°$",
+        "dazu kommt ein Streifen als Klebelasche"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Lukas schneidet für einen Kegel einen Kreisausschnitt mit dem Radius $15\\,\\mathrm{cm}$ und dem Mittelpunktswinkel $120°$ aus und als Boden einen Kreis mit dem Radius $6\\,\\mathrm{cm}$. Untersuche, ob die Teile zusammenpassen.",
+       "e": [
+        "Nein, der Boden ist zu groß",
+        "Bogenlänge: $\\frac{1}{3}\\cdot 2\\cdot\\pi\\cdot 15=10\\pi\\approx 31{,}4\\,\\mathrm{cm}$",
+        "Umfang des Bodens: $12\\pi\\approx 37{,}7\\,\\mathrm{cm}$",
+        "passend wäre ein Boden mit $r=5\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass alle Kegel, deren Mantellinie gleich steil gegen die Grundfläche geneigt ist, denselben Mittelpunktswinkel im abgewickelten Mantel haben.",
+       "e": [
+        "Im Hilfsdreieck gilt $\\cos(\\beta)=\\frac{r}{s}$ für den Neigungswinkel $\\beta$",
+        "der Mittelpunktswinkel ist $\\alpha=360°\\cdot\\frac{r}{s}=360°\\cdot\\cos(\\beta)$",
+        "er hängt also nur von der Neigung ab, nicht von der Größe des Kegels",
+        "Beispiel: Neigung $45°$ ergibt $\\alpha\\approx 255°$"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Begründe mit dem Kreisausschnitt die Formel $M=\\pi\\cdot r\\cdot s$ für die Mantelfläche des Kegels.",
+       "e": [
+        "Der Mantel ist ein Kreisausschnitt mit Radius $s$: $M=\\frac{\\alpha}{360°}\\cdot\\pi\\cdot s^2$",
+        "der Anteil am Vollkreis ist Bogenlänge durch Kreisumfang: $\\frac{\\alpha}{360°}=\\frac{2\\cdot\\pi\\cdot r}{2\\cdot\\pi\\cdot s}=\\frac{r}{s}$",
+        "eingesetzt: $M=\\frac{r}{s}\\cdot\\pi\\cdot s^2=\\pi\\cdot r\\cdot s$"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Mia sagt: „Je größer der Mittelpunktswinkel des Kreisausschnitts, desto größer das Volumen des Kegels, den ich daraus forme.“ Beurteile ihre Aussage für einen Ausschnitt mit $10\\,\\mathrm{cm}$ Radius.",
+       "e": [
+        "Falsch",
+        "$288°$: $r=8\\,\\mathrm{cm}$, $H=6\\,\\mathrm{cm}$, $V=128\\pi\\approx 402\\,\\mathrm{cm^3}$",
+        "$345{,}6°$: $r=9{,}6\\,\\mathrm{cm}$, $H=2{,}8\\,\\mathrm{cm}$, $V\\approx 270\\,\\mathrm{cm^3}$",
+        "mit wachsendem Winkel wird der Kegel breiter, aber flacher; bei $360°$ ist $H=0$ und $V=0$",
+        "das größte Volumen ergibt sich bei etwa $294°$"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein Kreis mit dem Radius $10\\,\\mathrm{cm}$ wird in zwei Kreisausschnitte zerschnitten, aus beiden wird ein Kegelmantel geformt. Begründe, dass die Radien der beiden Kegel zusammen immer $10\\,\\mathrm{cm}$ ergeben.",
+       "e": [
+        "Beide Kegel haben die Mantellinie $s=10\\,\\mathrm{cm}$",
+        "die Bogenlängen ergeben zusammen den ganzen Kreisumfang $2\\cdot\\pi\\cdot 10$",
+        "jede Bogenlänge ist $2\\cdot\\pi\\cdot r$, also $2\\pi r_1+2\\pi r_2=2\\pi\\cdot 10$",
+        "geteilt durch $2\\pi$: $r_1+r_2=10\\,\\mathrm{cm}$, egal wie man schneidet"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Kegel und Kugel",
+   "titel": "Kegel: Oberfläche und Volumen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Für das Volumen eines Kegels mit $r=6\\,\\mathrm{cm}$ und $H=10\\,\\mathrm{cm}$ gibt Lisa $120\\pi\\,\\mathrm{cm^3}$ an, Mehmet $377\\,\\mathrm{cm^3}$. Erkläre, dass beide recht haben.",
+       "e": [
+        "$V=\\frac{1}{3}\\cdot\\pi\\cdot 36\\cdot 10=120\\pi$ – das ist der exakte Wert",
+        "$120\\pi\\approx 376{,}99$, gerundet $377\\,\\mathrm{cm^3}$",
+        "Lisa gibt den Wert mit $\\pi$ an (ohne Taschenrechner üblich), Mehmet als gerundete Dezimalzahl"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du den Oberflächeninhalt eines Kegels berechnest, wenn Radius und Höhe gegeben sind.",
+       "e": [
+        "Mantellinie im Hilfsdreieck: $s=\\sqrt{r^2+H^2}$",
+        "Mantelfläche $M=\\pi\\cdot r\\cdot s$",
+        "Grundfläche $G=\\pi\\cdot r^2$, dann $O=G+M$"
+       ],
+       "fv": "In $M=\\pi\\cdot r\\cdot s$ wird die Höhe statt der Mantellinie eingesetzt."
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein zylinderförmiges Gefäß fasst $1{,}5$ Liter. Ein kegelförmiges Gefäß hat denselben Radius und dieselbe Höhe. Gib an, wie viel es fasst.",
+       "e": [
+        "$0{,}5$ Liter",
+        "für Kegel und Zylinder gilt $V=\\frac{1}{3}\\cdot G\\cdot H$ bzw. $V=G\\cdot H$",
+        "bei gleichem $G$ und $H$ hat der Kegel ein Drittel des Zylindervolumens"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Kegel hat den Durchmesser $14\\,\\mathrm{cm}$ und die Mantellinie $20\\,\\mathrm{cm}$. Berechne seinen Oberflächeninhalt.",
+       "e": [
+        "$O=189\\pi\\,\\mathrm{cm^2}\\approx 593{,}8\\,\\mathrm{cm^2}$",
+        "$r=7\\,\\mathrm{cm}$",
+        "$G=\\pi\\cdot 49$, $M=\\pi\\cdot 7\\cdot 20=140\\pi$, zusammen $189\\pi$"
+       ],
+       "fv": "Mit dem Durchmesser statt dem Radius gerechnet."
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Felix berechnet den Oberflächeninhalt eines Kegels mit $r=4\\,\\mathrm{cm}$ und $s=9\\,\\mathrm{cm}$ als $O=\\pi\\cdot 4\\cdot 9\\approx 113\\,\\mathrm{cm^2}$. Erkläre seinen Fehler.",
+       "e": [
+        "Er hat nur die Mantelfläche berechnet",
+        "die Grundfläche $\\pi\\cdot 4^2=16\\pi$ fehlt",
+        "richtig: $O=16\\pi+36\\pi=52\\pi\\approx 163{,}4\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Begründe, dass bei jedem Kegel die Mantelfläche größer ist als die Grundfläche.",
+       "e": [
+        "$M=\\pi\\cdot r\\cdot s$ und $G=\\pi\\cdot r\\cdot r$",
+        "im Hilfsdreieck ist $s$ die Hypotenuse, also $s>r$",
+        "damit ist $\\pi\\cdot r\\cdot s>\\pi\\cdot r\\cdot r$",
+        "nur bei einem ganz flachen Kegel ($H$ nahe 0) sind beide fast gleich"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Tipi hat am Boden einen Durchmesser von $5\\,\\mathrm{m}$ und ist $4\\,\\mathrm{m}$ hoch. Bestimme, wie viel Zeltplane man mindestens braucht.",
+       "e": [
+        "etwa $37\\,\\mathrm{m^2}$",
+        "Modell: Kegelmantel ohne Boden, $r=2{,}5\\,\\mathrm{m}$",
+        "$s=\\sqrt{2{,}5^2+4^2}\\approx 4{,}72\\,\\mathrm{m}$, $M=\\pi\\cdot 2{,}5\\cdot 4{,}72\\approx 37{,}0\\,\\mathrm{m^2}$",
+        "Eingang, Rauchöffnung und Überlappungen ändern den Bedarf"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Kegel steht genau in einer quadratischen Pyramide: Beide sind gleich hoch, und sein Grundkreis berührt die vier Seiten der quadratischen Grundfläche. Gib an, welchen Anteil des Pyramidenvolumens der Kegel einnimmt.",
+       "e": [
+        "$\\frac{\\pi}{4}\\approx 78{,}5\\,\\%$",
+        "Grundkante der Pyramide $a=2\\cdot r$, also $G_P=4\\cdot r^2$, $G_K=\\pi\\cdot r^2$",
+        "beide haben den Faktor $\\frac{1}{3}$ und dieselbe Höhe, es zählt nur das Verhältnis der Grundflächen",
+        "gilt für jede Höhe"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Kegel hat immer eine kleinere Oberfläche als der Zylinder mit gleichem Radius und gleicher Höhe.“",
+       "e": [
+        "Richtig",
+        "Zylinder: $O_Z=2\\pi r^2+2\\pi r H$; Kegel: $O_K=\\pi r^2+\\pi r s$",
+        "im Hilfsdreieck ist $s<r+H$ (Hypotenuse kürzer als beide Katheten zusammen)",
+        "also $O_K<\\pi r^2+\\pi r(r+H)=2\\pi r^2+\\pi r H<O_Z$"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Untersuche, bei welchen Kegeln die Mantelfläche genau doppelt so groß ist wie die Grundfläche.",
+       "e": [
+        "Bei allen Kegeln mit $s=2\\cdot r$",
+        "$\\pi\\cdot r\\cdot s=2\\cdot\\pi\\cdot r^2$ ergibt $s=2r$",
+        "dann ist der Schnitt durch die Achse ein gleichseitiges Dreieck, die Mantellinie ist um $60°$ geneigt",
+        "der abgewickelte Mantel ist ein Halbkreis"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile, ob die Formel $M=\\pi\\cdot r\\cdot s$ auch für einen schiefen Kegel gilt, dessen Spitze nicht über dem Mittelpunkt liegt.",
+       "e": [
+        "Nein",
+        "beim schiefen Kegel sind die Mantellinien verschieden lang, es gibt kein einheitliches $s$",
+        "die Abwicklung ist dann kein Kreisausschnitt",
+        "die Volumenformel $V=\\frac{1}{3}\\cdot\\pi\\cdot r^2\\cdot H$ gilt dagegen weiter"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Vulkan wird als Kegel modelliert, dessen Mantellinie vom Gipfel bis zum Fuß des Berges reicht. Seine Hänge werden nach unten hin flacher. Beurteile, ob das Modell sein Volumen eher über- oder unterschätzt.",
+       "e": [
+        "Es überschätzt das Volumen",
+        "die Hänge sind nach innen gewölbt: Der Berg liegt unterhalb der geraden Mantellinie",
+        "der Kegel enthält also Luft, die nicht zum Berg gehört",
+        "außerdem: Krater an der Spitze, unregelmäßige Grundfläche"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Kegel und Kugel",
+   "titel": "Kugel",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Fußball hat einen Durchmesser von $22\\,\\mathrm{cm}$. Berechne sein Volumen.",
+       "e": [
+        "$V\\approx 5575\\,\\mathrm{cm^3}$, also etwa $5{,}6$ Liter",
+        "$r=11\\,\\mathrm{cm}$",
+        "$V=\\frac{4}{3}\\cdot\\pi\\cdot 11^3=\\frac{4}{3}\\cdot\\pi\\cdot 1331$"
+       ],
+       "fv": "Der Durchmesser wird als Radius eingesetzt (Ergebnis 8-mal zu groß)."
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Eine Kugel hat den Oberflächeninhalt $400\\,\\mathrm{cm^2}$. Berechne ihren Radius.",
+       "e": [
+        "$r\\approx 5{,}64\\,\\mathrm{cm}$",
+        "$4\\cdot\\pi\\cdot r^2=400$, also $r^2=\\frac{400}{4\\pi}\\approx 31{,}83$",
+        "Wurzel ziehen"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du den Radius einer Kugel aus ihrem Volumen berechnest.",
+       "e": [
+        "$V=\\frac{4}{3}\\cdot\\pi\\cdot r^3$ nach $r^3$ umstellen: $r^3=\\frac{3\\cdot V}{4\\cdot\\pi}$",
+        "dann die dritte Wurzel ziehen",
+        "anders als bei der Oberfläche (Quadratwurzel), weil $r$ hier in der dritten Potenz steht"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Eine Orange wird halbiert, ihre Schale wird in kleine Stücke zerlegt. Gib an, wie viele Kreise von der Größe der Schnittfläche man mit der Schale etwa auslegen kann.",
+       "e": [
+        "Etwa 4",
+        "Schnittfläche durch den Mittelpunkt: $\\pi\\cdot r^2$",
+        "Kugeloberfläche: $O=4\\cdot\\pi\\cdot r^2$, also viermal so groß",
+        "die Schale ist etwas dick, deshalb klappt es nur ungefähr"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Mira rechnet für die Oberfläche einer Kugel mit $r=4\\,\\mathrm{cm}$: $O=4\\cdot\\pi\\cdot 4^3\\approx 804\\,\\mathrm{cm^2}$. Erkläre ihren Fehler.",
+       "e": [
+        "Im Oberflächeninhalt steht $r^2$, nicht $r^3$",
+        "Hinweis über die Einheit: Eine Fläche entsteht aus Länge mal Länge",
+        "richtig: $O=4\\cdot\\pi\\cdot 16=64\\pi\\approx 201\\,\\mathrm{cm^2}$"
+       ],
+       "fv": "Die Formeln für Volumen und Oberfläche werden vermischt."
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Eine Kugel passt genau in einen Würfel mit $10\\,\\mathrm{cm}$ Kantenlänge. Bestimme, wie viel Prozent des Würfels sie ausfüllt.",
+       "e": [
+        "etwa $52\\,\\%$",
+        "$r=5\\,\\mathrm{cm}$, $V_K=\\frac{4}{3}\\cdot\\pi\\cdot 125\\approx 523{,}6\\,\\mathrm{cm^3}$",
+        "$V_W=1000\\,\\mathrm{cm^3}$",
+        "genau $\\frac{\\pi}{6}$ – unabhängig von der Würfelgröße"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Erde hat einen Radius von etwa $6370\\,\\mathrm{km}$, etwa 71 % ihrer Oberfläche sind mit Wasser bedeckt. Bestimme die Wasserfläche.",
+       "e": [
+        "etwa 362 Millionen $\\mathrm{km^2}$",
+        "Modell Kugel: $O=4\\cdot\\pi\\cdot 6370^2\\approx 510$ Millionen $\\mathrm{km^2}$",
+        "71 % davon: $0{,}71\\cdot 510\\approx 362$",
+        "Berge und Täler vergrößern die echte Fläche nur unwesentlich"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ben sagt: „Eine Halbkugel hat die halbe Oberfläche der ganzen Kugel.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch",
+        "zur gekrümmten Fläche $2\\cdot\\pi\\cdot r^2$ kommt die ebene Schnittfläche $\\pi\\cdot r^2$",
+        "$O_{Halbkugel}=3\\cdot\\pi\\cdot r^2$, das sind $\\frac{3}{4}$ der Kugeloberfläche",
+        "richtig wäre: Die gekrümmte Fläche ist halb so groß"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Eine Kugel passt genau in einen Zylinder: Er hat ihren Radius $r$ und die Höhe $2r$. Begründe, dass die Kugeloberfläche genauso groß ist wie die Mantelfläche des Zylinders.",
+       "e": [
+        "Zylindermantel: $M=2\\cdot\\pi\\cdot r\\cdot H=2\\cdot\\pi\\cdot r\\cdot 2r=4\\cdot\\pi\\cdot r^2$",
+        "Kugel: $O=4\\cdot\\pi\\cdot r^2$",
+        "diese Entdeckung geht auf Archimedes zurück"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Paul sagt: „Von allen Körpern mit 8 Litern Volumen hat die Kugel die kleinste Oberfläche.“ Beurteile seine Aussage.",
+       "e": [
+        "Die Aussage stimmt, beweisen kann man sie in Klasse 10 aber nicht",
+        "Prüfung am Würfel: Kante $20\\,\\mathrm{cm}$, $O=2400\\,\\mathrm{cm^2}$",
+        "Kugel: $r=\\sqrt[3]{\\frac{3\\cdot 8000}{4\\pi}}\\approx 12{,}4\\,\\mathrm{cm}$, $O\\approx 1934\\,\\mathrm{cm^2}$",
+        "Beispiele stützen die Aussage nur; die Natur nutzt das bei Tropfen und Seifenblasen"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Würfel passt genau in eine Kugel: Seine Ecken liegen auf der Kugeloberfläche. Untersuche, welchen Anteil des Kugelvolumens der Würfel ausfüllt.",
+       "e": [
+        "etwa $37\\,\\%$",
+        "die Raumdiagonale des Würfels ist der Kugeldurchmesser: $a\\cdot\\sqrt{3}=2r$",
+        "Zahlenbeispiel $a=2\\,\\mathrm{cm}$: $r=\\sqrt{3}\\approx 1{,}73\\,\\mathrm{cm}$, $V_K\\approx 21{,}8\\,\\mathrm{cm^3}$, $V_W=8\\,\\mathrm{cm^3}$",
+        "zum Vergleich: Eine Kugel im Würfel füllt etwa $52\\,\\%$"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Ein Kegel, eine Halbkugel und ein Zylinder haben denselben Radius $r$ und dieselbe Höhe $r$. Begründe, dass ihre Volumen im Verhältnis $1:2:3$ stehen.",
+       "e": [
+        "Kegel: $\\frac{1}{3}\\cdot\\pi\\cdot r^2\\cdot r=\\frac{1}{3}\\pi r^3$",
+        "Halbkugel: $\\frac{1}{2}\\cdot\\frac{4}{3}\\cdot\\pi\\cdot r^3=\\frac{2}{3}\\pi r^3$",
+        "Zylinder: $\\pi\\cdot r^2\\cdot r=\\pi r^3=\\frac{3}{3}\\pi r^3$",
+        "also: Halbkugel $=$ Zylinder minus Kegel"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Kegel und Kugel",
+   "titel": "Änderung von Volumen und Oberfläche",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum sich das Volumen eines Würfels verachtfacht, wenn man seine Kantenlänge verdoppelt.",
+       "e": [
+        "Länge, Breite und Höhe werden je doppelt so groß: $2\\cdot 2\\cdot 2=8$",
+        "$(2a)^3=8\\cdot a^3$",
+        "anschaulich: Aus 8 Würfeln der alten Größe kann man den neuen bauen"
+       ],
+       "fv": "Doppelte Kantenlänge heißt doppeltes Volumen."
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Alle Längen einer Pyramide werden verdreifacht. Gib an, wie sich Mantelfläche und Volumen ändern.",
+       "e": [
+        "Mantelfläche: 9-mal so groß ($3^2$)",
+        "Volumen: 27-mal so groß ($3^3$)",
+        "Flächen enthalten zwei Längenfaktoren, Volumen drei"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Körper wird maßstabsgetreu vergrößert, sein Volumen wird dabei 64-mal so groß. Gib an, mit welchem Faktor seine Längen und seine Oberfläche wachsen.",
+       "e": [
+        "Längen: Faktor 4, denn $4^3=64$",
+        "Oberfläche: Faktor $4^2=16$",
+        "nicht Faktor 64 oder 8 für die Längen"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Beschreibe den Graphen, der das Volumen $V$ einer Kugel in Abhängigkeit von ihrem Radius $r$ zeigt.",
+       "e": [
+        "Er beginnt im Ursprung und steigt immer steiler an – keine Gerade",
+        "doppelter Radius ergibt achtfaches Volumen, nicht doppeltes",
+        "Funktionsgleichung $V=\\frac{4}{3}\\cdot\\pi\\cdot r^3$, nur für $r>0$ sinnvoll"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Flasche fasst $0{,}5$ Liter. Nele meint, eine maßstabsgetreu doppelt so hohe Flasche fasst 1 Liter. Erkläre ihren Fehler.",
+       "e": [
+        "Maßstabsgetreu heißt: Auch Breite und Tiefe verdoppeln sich",
+        "das Volumen wird $2^3=8$-mal so groß",
+        "richtig: 4 Liter"
+       ]
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Das Modell eines kugelförmigen Gasspeichers im Maßstab $1:100$ fasst 2 Liter. Bestimme das Fassungsvermögen des echten Speichers.",
+       "e": [
+        "$2000\\,\\mathrm{m^3}$",
+        "Längen mal 100, Volumen mal $100^3=1\\,000\\,000$",
+        "$2\\,\\mathrm{l}\\cdot 1\\,000\\,000=2\\,000\\,000\\,\\mathrm{l}=2000\\,\\mathrm{m^3}$"
+       ],
+       "fv": "Das Volumen wird nur mit 100 multipliziert."
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Lisa sagt: „Verdreifacht man die Höhe eines Kegels, wird sein Volumen 27-mal so groß.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch, es wird nur 3-mal so groß",
+        "in $V=\\frac{1}{3}\\cdot\\pi\\cdot r^2\\cdot H$ ändert sich nur $H$",
+        "der Faktor $3^3$ gilt nur, wenn alle Längen verdreifacht werden, also auch der Radius",
+        "der neue Kegel ist dem alten nicht ähnlich, sondern schlanker"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Eine Kugel wird so vergrößert, dass ihre Oberfläche doppelt so groß wird. Bestimme, mit welchem Faktor ihr Volumen wächst.",
+       "e": [
+        "etwa Faktor $2{,}83$",
+        "Oberfläche mal 2 heißt $k^2=2$, also Radius mal $k=\\sqrt{2}\\approx 1{,}41$",
+        "Volumen mal $k^3=\\sqrt{2}^3=2\\cdot\\sqrt{2}\\approx 2{,}83$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein hohler Schokoladenhase ist $15\\,\\mathrm{cm}$ hoch und wiegt $100\\,\\mathrm{g}$. Ein maßstabsgetreuer Hase ist $30\\,\\mathrm{cm}$ hoch und hat dieselbe Wandstärke. Beurteile die Aussage: „Der große Hase wiegt $800\\,\\mathrm{g}$.“",
+       "e": [
+        "Falsch, eher etwa $400\\,\\mathrm{g}$",
+        "die Schokolade ist eine dünne Schicht: Ihre Menge hängt von der Oberfläche und der Wandstärke ab",
+        "Oberfläche mal $2^2=4$, Wandstärke gleich, also etwa die vierfache Schokolade",
+        "$800\\,\\mathrm{g}$ ($2^3$) gälte, wenn auch die Wand doppelt so dick wäre oder der Hase massiv"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass bei einer Kugel das Verhältnis von Oberfläche zu Volumen umso kleiner ist, je größer die Kugel ist.",
+       "e": [
+        "$\\frac{O}{V}=\\frac{4\\pi r^2}{\\frac{4}{3}\\pi r^3}=\\frac{3}{r}$ wird mit wachsendem $r$ kleiner",
+        "beim Vergrößern wächst die Oberfläche mit $k^2$, das Volumen schneller mit $k^3$",
+        "Folge: Große Tiere kühlen langsamer aus, kleine Tropfen verdunsten schneller"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Mia sagt: „Hat ein Körper das größere Volumen, hat er auch die größere Oberfläche.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Würfel mit $3\\,\\mathrm{cm}$ Kante: $V=27\\,\\mathrm{cm^3}$, $O=54\\,\\mathrm{cm^2}$",
+        "Stab $1\\,\\mathrm{cm}$ mal $1\\,\\mathrm{cm}$ mal $16\\,\\mathrm{cm}$: $V=16\\,\\mathrm{cm^3}$, $O=66\\,\\mathrm{cm^2}$",
+        "die Aussage stimmt nur für ähnliche Körper, also beim maßstabsgetreuen Vergrößern"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Lea misst den Durchmesser einer Kugel um 2 % zu groß. Beurteile, um wie viel Prozent das berechnete Volumen dann zu groß ist.",
+       "e": [
+        "um etwa 6 %",
+        "Radius mal $1{,}02$, Volumen mal $1{,}02^3\\approx 1{,}061$",
+        "der Messfehler wirkt sich beim Volumen etwa dreifach aus",
+        "bei der Oberfläche etwa doppelt: $1{,}02^2\\approx 1{,}04$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Zusammengesetzte Körper",
+   "titel": "Zusammengesetzte und ausgehöhlte Körper",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man beim Zusammensetzen zweier Körper die Volumen einfach addieren darf, die Oberflächeninhalte aber nicht.",
+       "e": [
+        "Die Körper überlappen nicht, jeder Raumteil wird genau einmal gezählt",
+        "die Kontaktfläche liegt nach dem Zusammensetzen innen und gehört nicht mehr zur Oberfläche",
+        "sie fällt bei beiden Körpern weg, wird also zweimal abgezogen"
+       ],
+       "fv": "Die Kontaktfläche wird nur einmal abgezogen."
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Auf einen Würfel mit $6\\,\\mathrm{cm}$ Kantenlänge wird eine quadratische Pyramide mit derselben Grundfläche und $9\\,\\mathrm{cm}$ Höhe gesetzt. Berechne das Volumen des Körpers.",
+       "e": [
+        "$V=324\\,\\mathrm{cm^3}$",
+        "Würfel: $6^3=216$",
+        "Pyramide: $\\frac{1}{3}\\cdot 36\\cdot 9=108$"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Körper besteht aus einem Zylinder, auf dem eine Halbkugel mit demselben Radius sitzt. Gib an, aus welchen Teilflächen seine Oberfläche besteht.",
+       "e": [
+        "Grundkreis des Zylinders: $\\pi\\cdot r^2$",
+        "Mantel des Zylinders: $2\\cdot\\pi\\cdot r\\cdot H$",
+        "gekrümmte Fläche der Halbkugel: $2\\cdot\\pi\\cdot r^2$",
+        "der obere Zylinderkreis und die Schnittfläche der Halbkugel liegen innen und fallen weg"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Durch einen Holzwürfel mit $10\\,\\mathrm{cm}$ Kantenlänge wird senkrecht von einer Fläche zur gegenüberliegenden ein Loch mit $4\\,\\mathrm{cm}$ Durchmesser gebohrt. Berechne das Restvolumen.",
+       "e": [
+        "etwa $874\\,\\mathrm{cm^3}$",
+        "das Loch ist ein Zylinder mit $r=2\\,\\mathrm{cm}$ und $H=10\\,\\mathrm{cm}$: $\\pi\\cdot 4\\cdot 10\\approx 125{,}7\\,\\mathrm{cm^3}$",
+        "$1000-125{,}7\\approx 874{,}3$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Auf einen Würfel mit $4\\,\\mathrm{cm}$ Kantenlänge ist eine quadratische Pyramide mit derselben Grundfläche und $h_s=2{,}5\\,\\mathrm{cm}$ gesetzt. Jakob rechnet $O=96+36=132\\,\\mathrm{cm^2}$, also Würfeloberfläche plus Pyramidenoberfläche. Erkläre seinen Fehler.",
+       "e": [
+        "Er hat die Kontaktfläche ($16\\,\\mathrm{cm^2}$) zweimal mitgezählt",
+        "weg fallen die Deckfläche des Würfels und die Grundfläche der Pyramide",
+        "richtig: $132-2\\cdot 16=100\\,\\mathrm{cm^2}$",
+        "Probe: fünf Würfelflächen $80\\,\\mathrm{cm^2}$ plus Pyramidenmantel $2\\cdot 4\\cdot 2{,}5=20\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Durch einen Würfel mit $5\\,\\mathrm{cm}$ Kantenlänge wird mittig ein Loch mit $2\\,\\mathrm{cm}$ Durchmesser von einer Fläche zur gegenüberliegenden gebohrt. Lisa sagt: „Die Oberfläche wird dadurch kleiner.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch, sie wird größer",
+        "es fallen zwei Kreise weg: $2\\cdot\\pi\\cdot 1^2=2\\pi$",
+        "dazu kommt die Innenwand des Lochs: $2\\cdot\\pi\\cdot 1\\cdot 5=10\\pi$",
+        "$O=150+8\\pi\\approx 175{,}1\\,\\mathrm{cm^2}$ statt $150\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Stahlrohr ist $2\\,\\mathrm{m}$ lang, hat außen $10\\,\\mathrm{cm}$ und innen $8\\,\\mathrm{cm}$ Durchmesser. Berechne das Volumen des Stahls.",
+       "e": [
+        "etwa $5655\\,\\mathrm{cm^3}$ (gut $5{,}6\\,\\mathrm{dm^3}$)",
+        "großer Zylinder minus Hohlraum: $\\pi\\cdot 5^2\\cdot 200-\\pi\\cdot 4^2\\cdot 200$",
+        "$=\\pi\\cdot 9\\cdot 200=1800\\pi$"
+       ],
+       "fv": "Es wird $\\pi\\cdot(5-4)^2\\cdot 200$ gerechnet, also mit der Differenz der Radien."
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K3",
+       "f": "Eine Medikamentenkapsel ist insgesamt $2\\,\\mathrm{cm}$ lang und $0{,}6\\,\\mathrm{cm}$ dick, ihre Enden sind Halbkugeln. Berechne ihr Volumen.",
+       "e": [
+        "etwa $0{,}51\\,\\mathrm{cm^3}$",
+        "$r=0{,}3\\,\\mathrm{cm}$; der Zylinder ist nur $2-0{,}6=1{,}4\\,\\mathrm{cm}$ lang",
+        "Zylinder: $\\pi\\cdot 0{,}09\\cdot 1{,}4\\approx 0{,}396$; zwei Halbkugeln ergeben eine Kugel: $\\frac{4}{3}\\cdot\\pi\\cdot 0{,}3^3\\approx 0{,}113$"
+       ],
+       "fv": "Der Zylinder wird mit der ganzen Länge von 2 cm gerechnet."
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Setzt man zwei Körper zusammen, ist die Oberfläche des neuen Körpers immer kleiner als die Summe der beiden Oberflächen.“",
+       "e": [
+        "Fast immer richtig: Berühren sich die Körper in einer Fläche, fällt diese zweimal weg",
+        "Randfall: Berühren sie sich nur in einem Punkt oder entlang einer Kante (z. B. Kugel auf einem Würfel, zwei Würfel Ecke an Ecke), bleibt die Summe gleich",
+        "genauer also: „kleiner oder gleich“"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Aus einem Würfel wird an jeder der acht Ecken ein kleiner Würfel herausgeschnitten. Begründe, dass sich der Oberflächeninhalt dabei nicht ändert.",
+       "e": [
+        "An jeder Ecke fallen drei kleine Quadrate der Außenfläche weg",
+        "dafür werden drei gleich große Quadrate im Inneren der Ecke frei",
+        "Wegfall und Zuwachs heben sich auf, das Volumen sinkt dagegen um acht kleine Würfel"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K3",
+       "f": "Eine hohle Glaskugel hat außen $6\\,\\mathrm{cm}$ Durchmesser und eine $2\\,\\mathrm{mm}$ dicke Wand. Lea schätzt das Glasvolumen als „Oberfläche mal Wandstärke“. Beurteile ihre Näherung.",
+       "e": [
+        "Gute Näherung, sie ist etwas zu groß",
+        "genau: $\\frac{4}{3}\\cdot\\pi\\cdot(3^3-2{,}8^3)\\approx 21{,}1\\,\\mathrm{cm^3}$",
+        "Lea: $4\\cdot\\pi\\cdot 3^2\\cdot 0{,}2\\approx 22{,}6\\,\\mathrm{cm^3}$ – mit der Außenfläche gerechnet, innen ist die Fläche kleiner",
+        "bei dünnen Wänden ist die Näherung gut; mit dem mittleren Radius $2{,}9\\,\\mathrm{cm}$ fast exakt"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Aus einem Zylinder ($r=3\\,\\mathrm{cm}$, $H=6\\,\\mathrm{cm}$) werden von oben und von unten je ein Kegel mit dem Grundkreis des Zylinders herausgebohrt, ihre Spitzen berühren sich innen. Begründe, dass das Restvolumen immer zwei Drittel des Zylinders beträgt, egal wie tief die einzelnen Kegel sind.",
+       "e": [
+        "Die Kegelhöhen ergeben zusammen $H=6\\,\\mathrm{cm}$: $H_1+H_2=6$",
+        "beide Kegel zusammen: $\\frac{1}{3}\\cdot\\pi\\cdot 9\\cdot H_1+\\frac{1}{3}\\cdot\\pi\\cdot 9\\cdot H_2=\\frac{1}{3}\\cdot\\pi\\cdot 9\\cdot 6=18\\pi$",
+        "das ist ein Drittel des Zylinders ($54\\pi$), Rest $36\\pi\\approx 113\\,\\mathrm{cm^3}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Zusammengesetzte Körper",
+   "titel": "Sachprobleme mit Körpern",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Eine Kugel für das Kugelstoßen der Männer hat etwa $12\\,\\mathrm{cm}$ Durchmesser und besteht aus Eisen ($7{,}9\\,\\mathrm{g}$ pro $\\mathrm{cm^3}$). Berechne ihre Masse.",
+       "e": [
+        "etwa $7{,}1\\,\\mathrm{kg}$",
+        "$V=\\frac{4}{3}\\cdot\\pi\\cdot 6^3\\approx 904{,}8\\,\\mathrm{cm^3}$",
+        "$m\\approx 904{,}8\\cdot 7{,}9\\,\\mathrm{g}\\approx 7148\\,\\mathrm{g}$ (vorgeschrieben sind $7{,}26\\,\\mathrm{kg}$)"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Gib an, mit welchem Körper du jeweils das Volumen modellieren würdest: einen frisch aufgeschütteten Getreidehaufen, ein Ölfass und ein spitzes, vierseitiges Turmdach.",
+       "e": [
+        "Getreidehaufen: Kegel",
+        "Ölfass: Zylinder",
+        "Turmdach: quadratische Pyramide",
+        "die Modelle sind Vereinfachungen, echte Körper weichen ab"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Eine Schöpfkelle hat innen die Form einer Halbkugel mit $4\\,\\mathrm{cm}$ Radius. Berechne, wie viele Milliliter sie fasst.",
+       "e": [
+        "etwa $134\\,\\mathrm{ml}$",
+        "$V=\\frac{1}{2}\\cdot\\frac{4}{3}\\cdot\\pi\\cdot 4^3=\\frac{2}{3}\\cdot\\pi\\cdot 64\\approx 134{,}0\\,\\mathrm{cm^3}$",
+        "$1\\,\\mathrm{cm^3}=1\\,\\mathrm{ml}$"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Die Kugel auf einer Kirchturmspitze hat $60\\,\\mathrm{cm}$ Durchmesser und soll vergoldet werden; der Preis ist je Quadratmeter angegeben. Beschreibe, wie du die Kosten bestimmst.",
+       "e": [
+        "Oberfläche berechnen: $O=4\\cdot\\pi\\cdot r^2$ mit $r=30\\,\\mathrm{cm}$",
+        "in $\\mathrm{m^2}$ umrechnen ($10\\,000\\,\\mathrm{cm^2}=1\\,\\mathrm{m^2}$), hier etwa $1{,}13\\,\\mathrm{m^2}$",
+        "mit dem Preis je $\\mathrm{m^2}$ multiplizieren, Zuschlag für Verschnitt einplanen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Brunnenbecken hat die Form einer auf der Spitze stehenden quadratischen Pyramide: oben $2\\,\\mathrm{m}$ mal $2\\,\\mathrm{m}$ groß, $0{,}9\\,\\mathrm{m}$ tief. Es wird mit 20 Litern pro Minute gefüllt. Berechne, wie lange das Füllen dauert.",
+       "e": [
+        "60 Minuten",
+        "$V=\\frac{1}{3}\\cdot 4\\cdot 0{,}9=1{,}2\\,\\mathrm{m^3}=1200\\,\\mathrm{l}$",
+        "$1200:20=60$",
+        "dass die Pyramide auf der Spitze steht, ändert das Volumen nicht"
+       ]
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Betonkugeln als Poller haben $50\\,\\mathrm{cm}$ Durchmesser, Beton wiegt $2{,}4\\,\\mathrm{t}$ pro $\\mathrm{m^3}$. Ein Anhänger darf $750\\,\\mathrm{kg}$ laden. Bestimme, wie viele Kugeln er auf einmal transportieren darf.",
+       "e": [
+        "4 Kugeln",
+        "$V=\\frac{4}{3}\\cdot\\pi\\cdot 0{,}25^3\\approx 0{,}0654\\,\\mathrm{m^3}$, $m\\approx 157\\,\\mathrm{kg}$",
+        "$750:157\\approx 4{,}8$ – abrunden, weil die Grenze nicht überschritten werden darf",
+        "4 Kugeln wiegen etwa $628\\,\\mathrm{kg}$, 5 Kugeln schon $785\\,\\mathrm{kg}$"
+       ],
+       "fv": "Es wird auf 5 aufgerundet."
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine Geschenkschachtel hat die Form einer quadratischen Pyramide mit $8\\,\\mathrm{cm}$ Grundkante und $10\\,\\mathrm{cm}$ Höhe. Für Klebelaschen kommen 15 % Karton dazu. Bestimme den Kartonbedarf für 50 Schachteln.",
+       "e": [
+        "etwa $13\\,600\\,\\mathrm{cm^2}$, also etwa $1{,}36\\,\\mathrm{m^2}$",
+        "$h_s=\\sqrt{10^2+4^2}\\approx 10{,}77\\,\\mathrm{cm}$, $O=64+2\\cdot 8\\cdot 10{,}77\\approx 236{,}3\\,\\mathrm{cm^2}$",
+        "mit Laschen: $236{,}3\\cdot 1{,}15\\approx 271{,}8\\,\\mathrm{cm^2}$, mal 50"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Eine Eiswaffel ist innen ein Kegel mit $2{,}5\\,\\mathrm{cm}$ Radius und $10\\,\\mathrm{cm}$ Tiefe. Der Eisverkäufer sagt: „Eine Kugel Eis mit $5\\,\\mathrm{cm}$ Durchmesser füllt die Waffel genau, wenn sie schmilzt.“ Beurteile seine Aussage.",
+       "e": [
+        "Richtig (wenn das Eis beim Schmelzen sein Volumen behält)",
+        "Kugel: $\\frac{4}{3}\\cdot\\pi\\cdot 2{,}5^3\\approx 65{,}4\\,\\mathrm{cm^3}$",
+        "Kegel: $\\frac{1}{3}\\cdot\\pi\\cdot 2{,}5^2\\cdot 10\\approx 65{,}4\\,\\mathrm{cm^3}$",
+        "allgemein gleich, wenn die Waffel viermal so tief ist wie ihr Radius"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Förster schätzt das Holzvolumen eines Baumstamms ($40\\,\\mathrm{cm}$ Durchmesser unten, $20\\,\\mathrm{m}$ hoch) mit einem Kegel. Beurteile dieses Modell.",
+       "e": [
+        "Kegel: $\\frac{1}{3}\\cdot\\pi\\cdot 0{,}2^2\\cdot 20\\approx 0{,}84\\,\\mathrm{m^3}$, Zylinder wäre $\\approx 2{,}51\\,\\mathrm{m^3}$",
+        "ein Stamm wird nach oben dünner, aber nicht gleichmäßig bis zur Spitze: Er ist voller als ein Kegel",
+        "der Kegel unterschätzt, der Zylinder überschätzt – der wahre Wert liegt dazwischen",
+        "Äste, Rinde und unrunder Querschnitt kommen hinzu"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Modellieren",
+       "k": "K3",
+       "f": "Beim Ausheben einer Baugrube fallen $240\\,\\mathrm{m^3}$ Erde an, die zu einem kegelförmigen Haufen mit $35°$ Böschungswinkel geschüttet wird. Bestimme, wie hoch der Haufen etwa wird.",
+       "e": [
+        "etwa $4{,}8\\,\\mathrm{m}$",
+        "Hilfsdreieck: $H=r\\cdot\\tan(35°)$, also $V=\\frac{1}{3}\\cdot\\pi\\cdot r^3\\cdot\\tan(35°)=240$",
+        "$r^3\\approx 327$, $r\\approx 6{,}9\\,\\mathrm{m}$, $H\\approx 4{,}8\\,\\mathrm{m}$",
+        "ausgehobene Erde lockert auf und nimmt mehr Platz ein; mit 25 % mehr Volumen wären es etwa $5{,}2\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Händler bietet eine Kugel aus massivem Gold mit $10\\,\\mathrm{cm}$ Durchmesser für 5000 Euro an. Beurteile das Angebot (Gold: $19{,}3\\,\\mathrm{g}$ pro $\\mathrm{cm^3}$, etwa 100 Euro pro Gramm).",
+       "e": [
+        "Unglaubwürdig – die Kugel ist sicher nicht aus massivem Gold",
+        "$V=\\frac{4}{3}\\cdot\\pi\\cdot 5^3\\approx 524\\,\\mathrm{cm^3}$, Masse etwa $10\\,\\mathrm{kg}$",
+        "Goldwert etwa 1 Million Euro, also 200-mal so viel wie der Preis",
+        "vermutlich vergoldet oder hohl"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ben rechnet: Ein Kofferraum fasst 400 Liter, ein Tennisball ($6{,}7\\,\\mathrm{cm}$ Durchmesser) hat etwa $157\\,\\mathrm{cm^3}$, also passen etwa 2500 Bälle hinein. Beurteile sein Ergebnis.",
+       "e": [
+        "Zu hoch",
+        "zwischen Kugeln bleiben Lücken, sie füllen den Raum nicht aus",
+        "jeder Ball braucht mindestens einen Würfel mit $6{,}7\\,\\mathrm{cm}$ Kante, wenn man sie in Reihen stapelt: $400\\,000:6{,}7^3\\approx 1330$",
+        "geschickt versetzt gestapelt nutzt man höchstens etwa 74 % des Raums: knapp 1900; realistisch eher 1500 bis 1800"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2606 @@
+{
+ "fach": "physik",
+ "stufe": "e",
+ "titel": "Kreisbewegung",
+ "quelle": "Lerntheke e/kreisbewegung (Checkliste)",
+ "niveaus": [
+  "gN",
+  "eN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Geschwindigkeit, km/h und m/s",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g1-e-1-1",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Die Flügelspitzen einer großen Windkraftanlage bewegen sich mit etwa $80\\,\\mathrm{m/s}$. Ordnen Sie diesen Wert ein, indem Sie ihn in $\\mathrm{km/h}$ umrechnen.",
+       "e": [
+        "$80\\,\\mathrm{m/s}\\cdot3{,}6=288\\,\\mathrm{km/h}$",
+        "Faktor $3{,}6$: $1\\,\\mathrm{m/s}=\\frac{0{,}001\\,\\mathrm{km}}{\\frac{1}{3600}\\,\\mathrm{h}}=3{,}6\\,\\mathrm{km/h}$",
+        "so schnell wie ein ICE in voller Fahrt, obwohl sich der Rotor scheinbar gemächlich dreht",
+        "Grund: großer Radius – die Spitze legt bei jeder Umdrehung einen sehr langen Weg zurück (Ausblick Bahngeschwindigkeit)"
+       ]
+      },
+      {
+       "id": "g1-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Für einen Sitz eines Kettenkarussells ist der zurückgelegte Weg über der Zeit aufgetragen. Nach dem Anlaufen steigt der Graph gleichmäßig um $150\\,\\mathrm{m}$ pro Minute. Geben Sie die Geschwindigkeit des Sitzes in $\\mathrm{m/s}$ und in $\\mathrm{km/h}$ an.",
+       "e": [
+        "$v=\\frac{150\\,\\mathrm{m}}{60\\,\\mathrm{s}}=2{,}5\\,\\mathrm{m/s}=9{,}0\\,\\mathrm{km/h}$",
+        "die Steigung im Diagramm Weg über Zeit ist der Betrag der Geschwindigkeit",
+        "der Weg wird längs der Kreisbahn gemessen; gleichmäßige Steigung heißt konstanter Betrag, über die Richtung sagt das Diagramm nichts"
+       ]
+      },
+      {
+       "id": "g1-e-1-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Abschnittskontrolle misst, dass ein Auto für die $2{,}2\\,\\mathrm{km}$ lange Strecke $66\\,\\mathrm{s}$ gebraucht hat; erlaubt sind $130\\,\\mathrm{km/h}$. Beurteilen Sie die Aussage des Fahrers: „Damit ist bewiesen, dass ich nirgends zu schnell war.“",
+       "e": [
+        "nicht bewiesen: gemessen ist nur die Durchschnittsgeschwindigkeit $v=\\frac{2200\\,\\mathrm{m}}{66\\,\\mathrm{s}}\\approx33{,}3\\,\\mathrm{m/s}=120\\,\\mathrm{km/h}$",
+        "die Momentangeschwindigkeit kann zwischendurch über $130\\,\\mathrm{km/h}$ gelegen haben, wenn er an anderer Stelle langsamer war",
+        "ein Blitzer misst dagegen die Momentangeschwindigkeit an einer Stelle"
+       ]
+      },
+      {
+       "id": "g1-e-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Ein Fahrradcomputer zeigt beim Durchfahren eines Kreisverkehrs ständig $18\\,\\mathrm{km/h}$ an. Erläutern Sie, welche Information über die Geschwindigkeit des Fahrrads diese Anzeige enthält und welche nicht.",
+       "e": [
+        "die Anzeige gibt nur den Betrag (das Tempo) an: $18\\,\\mathrm{km/h}=5{,}0\\,\\mathrm{m/s}$",
+        "die Geschwindigkeit ist eine gerichtete Größe mit Betrag und Richtung; die Richtung zeigt jeweils tangential zur Bahn",
+        "im Kreisverkehr ändert sich die Richtung ständig, also ist die Geschwindigkeit nicht konstant, obwohl die Anzeige konstant ist"
+       ],
+       "fv": "Konstante Tachoanzeige bedeutet konstante Geschwindigkeit."
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet die Bewegungsenergie eines Autos ($1000\\,\\mathrm{kg}$, $72\\,\\mathrm{km/h}$), indem er die Geschwindigkeit in $\\mathrm{km/h}$ einsetzt und das Ergebnis am Ende durch $3{,}6$ teilt. Er erhält $720\\,\\mathrm{kJ}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig sind $200\\,\\mathrm{kJ}$: $v=20\\,\\mathrm{m/s}$, $E=\\frac12\\cdot1000\\,\\mathrm{kg}\\cdot(20\\,\\mathrm{m/s})^2=200\\,\\mathrm{kJ}$",
+        "die Geschwindigkeit steht quadriert in der Formel, also auch der Umrechnungsfaktor: Man müsste durch $3{,}6^2\\approx12{,}96$ teilen",
+        "sicherer: vor dem Einsetzen in SI-Einheiten umrechnen; dasselbe gilt für alle Formeln mit $v^2$"
+       ]
+      },
+      {
+       "id": "g1-e-2-2",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Ein Förderband transportiert $1200$ Pakete pro Stunde, die im Abstand von $0{,}90\\,\\mathrm{m}$ hintereinander liegen. Bestimmen Sie die Geschwindigkeit des Bandes.",
+       "e": [
+        "$v=0{,}30\\,\\mathrm{m/s}$ (gut $1\\,\\mathrm{km/h}$)",
+        "in einer Stunde läuft das Band um $1200\\cdot0{,}90\\,\\mathrm{m}=1080\\,\\mathrm{m}$ weiter",
+        "$v=\\frac{1080\\,\\mathrm{m}}{3600\\,\\mathrm{s}}=0{,}30\\,\\mathrm{m/s}$; allgemein: Geschwindigkeit gleich Abstand mal Anzahl pro Zeit"
+       ]
+      },
+      {
+       "id": "g1-e-2-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ein Spielzeugzug braucht für $10$ Runden auf einem $2{,}4\\,\\mathrm{m}$ langen Gleiskreis – mit der Handstoppuhr gemessen – $31{,}6\\,\\mathrm{s}$. Eine Schülerin gibt $v=0{,}759494\\,\\mathrm{m/s}$ an. Beurteilen Sie die Angabe.",
+       "e": [
+        "Rechnung stimmt ($24\\,\\mathrm{m}$ in $31{,}6\\,\\mathrm{s}$), aber viel zu viele Stellen; sinnvoll ist $v\\approx0{,}76\\,\\mathrm{m/s}$",
+        "Handstoppuhr: Reaktionszeit etwa $0{,}2\\,\\mathrm{s}$, das sind rund $0{,}6\\,\\%$ von $31{,}6\\,\\mathrm{s}$",
+        "zehn Runden statt einer verkleinern den relativen Fehler der Zeitmessung",
+        "das Ergebnis ist eine mittlere Geschwindigkeit; Schwankungen innerhalb einer Runde erfasst die Messung nicht"
+       ]
+      },
+      {
+       "id": "g1-e-2-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Die Durchschnittsgeschwindigkeit ist der Mittelwert aus Anfangs- und Endgeschwindigkeit.“",
+       "e": [
+        "gilt nur bei gleichmäßig beschleunigter Bewegung (Geschwindigkeit wächst linear mit der Zeit)",
+        "Gegenbeispiel: Ein Auto beschleunigt in $10\\,\\mathrm{s}$ gleichmäßig von $0$ auf $20\\,\\mathrm{m/s}$ ($100\\,\\mathrm{m}$) und fährt dann $10\\,\\mathrm{s}$ mit $20\\,\\mathrm{m/s}$ ($200\\,\\mathrm{m}$)",
+        "Durchschnitt $\\frac{300\\,\\mathrm{m}}{20\\,\\mathrm{s}}=15\\,\\mathrm{m/s}$, Mittelwert der Randwerte nur $10\\,\\mathrm{m/s}$",
+        "allgemein gilt immer: Durchschnittsgeschwindigkeit gleich Weg durch Zeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-e-3-1",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ein GPS-Logger speichert beim Kreisen eines Segelflugzeugs in der Thermik ($r\\approx60\\,\\mathrm{m}$, $v\\approx25\\,\\mathrm{m/s}$) alle $4\\,\\mathrm{s}$ die Position; die Software verbindet die Punkte geradlinig und berechnet daraus Strecke und Geschwindigkeit. Beurteilen Sie dieses Verfahren.",
+       "e": [
+        "beim Kreisen ergeben sich zu kleine Werte, weil statt des Bogens die kürzere Sehne gemessen wird",
+        "in $4\\,\\mathrm{s}$ legt das Flugzeug $100\\,\\mathrm{m}$ auf dem Bogen zurück, das ist ein Winkel von $\\frac{100\\,\\mathrm{m}}{60\\,\\mathrm{m}}\\approx1{,}67$ (etwa $95^\\circ$)",
+        "Sehne $2\\cdot60\\,\\mathrm{m}\\cdot\\sin(47{,}7^\\circ)\\approx89\\,\\mathrm{m}$, also rund $11\\,\\%$ zu wenig",
+        "im Geradeausflug kein Fehler; ein kürzeres Speicherintervall hilft (bei $1\\,\\mathrm{s}$ unter $1\\,\\%$)"
+       ]
+      },
+      {
+       "id": "g1-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Eine Läuferin läuft mit konstant $4{,}0\\,\\mathrm{m/s}$ genau eine Runde und kommt wieder am Start an. Ein Mitschüler sagt: „Ihre Durchschnittsgeschwindigkeit war null.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "hängt davon ab, was gemittelt wird; beide Antworten lassen sich begründen",
+        "Weg durch Zeit (mittleres Tempo): $4{,}0\\,\\mathrm{m/s}$",
+        "Ortsänderung durch Zeit (mittlere Geschwindigkeit als Pfeil): Start und Ziel fallen zusammen, also null",
+        "bei geradlinigen Bewegungen ohne Umkehr fällt beides zusammen; bei Kreisbewegungen muss man klar sagen, welche Größe gemeint ist"
+       ]
+      },
+      {
+       "id": "g1-e-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründen Sie, dass die Durchschnittsgeschwindigkeit einer Fahrt stets zwischen der kleinsten und der größten Momentangeschwindigkeit liegt.",
+       "e": [
+        "ist das Tempo nie größer als $v_{max}$, ist der Weg in der Zeit $\\Delta t$ höchstens $v_{max}\\cdot\\Delta t$, also $\\bar v\\le v_{max}$",
+        "ebenso ist der Weg mindestens $v_{min}\\cdot\\Delta t$, also $\\bar v\\ge v_{min}$",
+        "Gleichheit nur bei konstantem Tempo",
+        "Folge: Liegt der Durchschnitt über einem Tempolimit, wurde das Limit sicher irgendwo überschritten (Abschnittskontrolle)"
+       ]
+      },
+      {
+       "id": "g1-e-3-4",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Wer auf einer $80\\,\\mathrm{km}$ langen Autobahnstrecke $160\\,\\mathrm{km/h}$ statt $130\\,\\mathrm{km/h}$ fährt, ist fast eine Viertelstunde früher am Ziel.“",
+       "e": [
+        "deutlich übertrieben: höchstens etwa $7\\,\\mathrm{min}$ Zeitgewinn",
+        "$t_1=\\frac{80\\,\\mathrm{km}}{130\\,\\mathrm{km/h}}\\approx36{,}9\\,\\mathrm{min}$, $t_2=\\frac{80\\,\\mathrm{km}}{160\\,\\mathrm{km/h}}=30\\,\\mathrm{min}$",
+        "$23\\,\\%$ mehr Tempo sparen nur knapp $19\\,\\%$ Zeit, weil die Fahrzeit antiproportional zur Geschwindigkeit ist",
+        "real noch weniger: Verkehr, Baustellen und Tempolimits verhindern durchgehend $160\\,\\mathrm{km/h}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Kreisumfang, Bogenlänge, Bogenmaß",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g2-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was ein Winkel von $1$ im Bogenmaß anschaulich bedeutet.",
+       "e": [
+        "zum Mittelpunktswinkel $\\varphi=1$ gehört ein Kreisbogen, der genau so lang ist wie der Radius",
+        "das Bogenmaß ist das Verhältnis $\\varphi=\\frac{s}{r}$ aus Bogenlänge und Radius",
+        "$1\\mathrel{\\hat{=}}\\frac{180^\\circ}{\\pi}\\approx57{,}3^\\circ$; der Vollkreis hat $2\\pi\\approx6{,}28$, weil der Umfang gut sechs Radien lang ist"
+       ]
+      },
+      {
+       "id": "g2-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Entscheiden Sie ohne Taschenrechner, ob der Winkel $\\varphi=2$ (im Bogenmaß) spitz, recht oder stumpf ist.",
+       "e": [
+        "stumpf",
+        "ein rechter Winkel ist $\\frac{\\pi}{2}\\approx1{,}57$, ein gestreckter Winkel $\\pi\\approx3{,}14$",
+        "$2$ liegt dazwischen; genauer $2\\cdot57{,}3^\\circ\\approx115^\\circ$"
+       ]
+      },
+      {
+       "id": "g2-e-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Der Minutenzeiger einer Kirchturmuhr ist $2{,}0\\,\\mathrm{m}$ lang. Bestimmen Sie den Weg, den seine Spitze in $20\\,\\mathrm{min}$ zurücklegt.",
+       "e": [
+        "$s\\approx4{,}2\\,\\mathrm{m}$",
+        "in $20\\,\\mathrm{min}$ dreht sich der Zeiger um ein Drittel des Vollkreises: $\\varphi=\\frac{2\\pi}{3}\\approx2{,}09$ bzw. $120^\\circ$",
+        "$s=\\varphi\\cdot r=\\frac{2\\pi}{3}\\cdot2{,}0\\,\\mathrm{m}\\approx4{,}19\\,\\mathrm{m}$ (ebenso ein Drittel des Umfangs $2\\pi\\cdot2{,}0\\,\\mathrm{m}$)"
+       ]
+      },
+      {
+       "id": "g2-e-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Taschenrechner zeigt für $\\sin(30)$ den Wert $-0{,}988$ an. Erläutern Sie das Ergebnis.",
+       "e": [
+        "der Rechner steht im Bogenmaß-Modus (RAD) und deutet $30$ als Bogenmaß, also etwa $1719^\\circ$",
+        "im Gradmaß (DEG) ergäbe sich $\\sin(30^\\circ)=0{,}5$",
+        "vor jeder Rechnung mit Winkeln den Modus prüfen; Plausibilität: Für Winkel zwischen $0^\\circ$ und $90^\\circ$ ist der Sinus nie negativ"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet die Bogenlänge zu einem Mittelpunktswinkel von $60^\\circ$ bei $r=0{,}50\\,\\mathrm{m}$ als $s=\\varphi\\cdot r=60\\cdot0{,}50\\,\\mathrm{m}=30\\,\\mathrm{m}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $s\\approx0{,}52\\,\\mathrm{m}$",
+        "$s=\\varphi\\cdot r$ gilt nur mit dem Winkel im Bogenmaß: $\\varphi=\\frac{\\pi}{3}\\approx1{,}05$",
+        "das Ergebnis ist offensichtlich unmöglich: Der ganze Umfang ist nur $2\\pi\\cdot0{,}50\\,\\mathrm{m}\\approx3{,}1\\,\\mathrm{m}$",
+        "mit Grad eingesetzt wird die Bogenlänge um den Faktor $\\frac{180}{\\pi}\\approx57$ zu groß"
+       ]
+      },
+      {
+       "id": "g2-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Die Seemeile ist als Länge des Bogens festgelegt, der auf dem Erdumfang zu einer Winkelminute ($\\frac{1}{60}$ Grad) gehört. Prüfen Sie mit dem Erdumfang von etwa $40\\,000\\,\\mathrm{km}$ den Wert $1\\,\\mathrm{sm}=1852\\,\\mathrm{m}$.",
+       "e": [
+        "passt: $\\frac{40\\,000\\,\\mathrm{km}}{360\\cdot60}\\approx1{,}852\\,\\mathrm{km}$",
+        "der Vollkreis hat $360\\cdot60=21\\,600$ Winkelminuten; die Bogenlänge ist proportional zum Winkel",
+        "praktisch für die Navigation: Ein Breitenunterschied von einer Winkelminute entspricht in Nord-Süd-Richtung genau einer Seemeile"
+       ]
+      },
+      {
+       "id": "g2-e-2-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Autobahnkurve ist ein Kreisbogen von $600\\,\\mathrm{m}$ Länge, auf dem sich die Fahrtrichtung um $40^\\circ$ ändert. Bestimmen Sie den Kurvenradius.",
+       "e": [
+        "$r\\approx860\\,\\mathrm{m}$",
+        "die Fahrtrichtung steht stets senkrecht zum Radius; sie dreht sich deshalb um denselben Winkel wie der Radius, $40^\\circ$ ist also der Mittelpunktswinkel",
+        "$\\varphi=\\frac{40^\\circ}{360^\\circ}\\cdot2\\pi\\approx0{,}698$, $r=\\frac{s}{\\varphi}=\\frac{600\\,\\mathrm{m}}{0{,}698}\\approx859\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "g2-e-2-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie mit einem Maßband möglichst genau den Durchmesser eines dicken Baumstamms bestimmen.",
+       "e": [
+        "Umfang messen und $d=\\frac{u}{\\pi}$ berechnen, z. B. ergibt $u=1{,}88\\,\\mathrm{m}$ den Durchmesser $d\\approx0{,}60\\,\\mathrm{m}$",
+        "Maßband straff und waagerecht in einer festgelegten Höhe anlegen (Förster: $1{,}3\\,\\mathrm{m}$)",
+        "ein Fehler im Umfang wird durch $\\pi$ geteilt: $1\\,\\mathrm{cm}$ im Umfang sind nur etwa $3\\,\\mathrm{mm}$ im Durchmesser",
+        "der Stamm ist nicht genau kreisrund, das Ergebnis ist ein mittlerer Durchmesser; Förster nutzen Maßbänder mit einer Teilung in Schritten von $\\pi\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Kart fährt eine Runde auf einer kreisförmigen, $8\\,\\mathrm{m}$ breiten Bahn ganz außen statt ganz innen. Beurteilen Sie die Aussage: „Auf einer großen Bahn macht dieser Umweg weniger aus als auf einer kleinen.“",
+       "e": [
+        "absolut falsch, relativ richtig",
+        "Umweg $2\\pi\\cdot(r+8\\,\\mathrm{m})-2\\pi\\cdot r=2\\pi\\cdot8\\,\\mathrm{m}\\approx50\\,\\mathrm{m}$, unabhängig vom Radius",
+        "relativ: bei $r=30\\,\\mathrm{m}$ rund $27\\,\\%$ mehr Weg, bei $r=300\\,\\mathrm{m}$ nur knapp $3\\,\\%$",
+        "Grund: Der Umfang wächst linear mit dem Radius, gleiches $\\Delta r$ gibt gleiches $\\Delta u$"
+       ]
+      },
+      {
+       "id": "g2-e-3-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Ein Winkel wird im Bogenmaß als $\\varphi=\\frac{s}{r}$ festgelegt. Begründen Sie, dass das Ergebnis nicht davon abhängt, wie groß man den Kreis um den Scheitelpunkt zeichnet.",
+       "e": [
+        "Kreisbögen zum selben Mittelpunktswinkel sind ähnlich: Verdoppelt man den Radius, verdoppelt sich auch die Bogenlänge",
+        "$s$ ist proportional zu $r$, der Quotient $\\frac{s}{r}$ ist also für jeden Kreis gleich",
+        "deshalb ist das Bogenmaß eine reine Zahl (Meter durch Meter) und kennzeichnet nur den Winkel",
+        "dieselbe Überlegung wie beim Umfang: $\\frac{u}{r}=2\\pi$ für jeden Kreis"
+       ]
+      },
+      {
+       "id": "g2-e-3-3",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Eratosthenes beobachtete: Mittags stand die Sonne in Syene genau senkrecht, im $800\\,\\mathrm{km}$ nördlich gelegenen Alexandria wich sie um $7{,}2^\\circ$ von der Senkrechten ab. Bestimmen Sie daraus unter der Annahme paralleler Sonnenstrahlen den Erdumfang.",
+       "e": [
+        "$u\\approx40\\,000\\,\\mathrm{km}$",
+        "bei parallelen Strahlen ist der Winkel zwischen den beiden Senkrechten, also am Erdmittelpunkt, ebenfalls $7{,}2^\\circ$ (Wechselwinkel)",
+        "$7{,}2^\\circ$ sind $\\frac{1}{50}$ des Vollkreises, also $u=50\\cdot800\\,\\mathrm{km}$",
+        "Annahmen: Erde als Kugel, beide Orte genau nördlich voneinander, Sonne so weit entfernt, dass die Strahlen parallel sind"
+       ]
+      },
+      {
+       "id": "g2-e-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Der Mond erscheint unter einem Winkel von $0{,}52^\\circ$ und ist etwa $384\\,000\\,\\mathrm{km}$ entfernt. Beurteilen Sie, ob man seinen Durchmesser als Bogenlänge $s=\\varphi\\cdot r$ berechnen darf, obwohl er eigentlich eine gerade Strecke ist.",
+       "e": [
+        "ja, der Fehler ist völlig vernachlässigbar",
+        "$\\varphi=0{,}52^\\circ\\approx0{,}00908$, $d\\approx0{,}00908\\cdot384\\,000\\,\\mathrm{km}\\approx3490\\,\\mathrm{km}$ (Literatur $3474\\,\\mathrm{km}$)",
+        "bei so kleinen Winkeln fallen Bogen und Sehne praktisch zusammen, der Unterschied beträgt hier nur wenige Millionstel",
+        "die größere Fehlerquelle ist die Winkelmessung: $0{,}01^\\circ$ Abweichung ändern das Ergebnis um rund $2\\,\\%$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Sinus, Kosinus, Tangens",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g3-e-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, dass $\\sin(35^\\circ)$ in jedem rechtwinkligen Dreieck mit einem $35^\\circ$-Winkel denselben Wert hat, egal wie groß das Dreieck ist.",
+       "e": [
+        "alle rechtwinkligen Dreiecke mit einem $35^\\circ$-Winkel stimmen in allen Winkeln überein und sind deshalb ähnlich",
+        "in ähnlichen Dreiecken sind die Seitenverhältnisse gleich, also auch $\\frac{\\text{Gegenkathete}}{\\text{Hypotenuse}}$",
+        "deshalb hängt der Sinus nur vom Winkel ab und kann vom Taschenrechner geliefert werden: $\\sin(35^\\circ)\\approx0{,}574$"
+       ]
+      },
+      {
+       "id": "g3-e-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie entscheiden, ob Sie für die Berechnung eines Winkels im rechtwinkligen Dreieck Sinus, Kosinus oder Tangens verwenden.",
+       "e": [
+        "zuerst die Seiten aus Sicht des gesuchten Winkels benennen: Gegenkathete, Ankathete, Hypotenuse (gegenüber dem rechten Winkel)",
+        "dann die Funktion wählen, die genau die beiden bekannten Seiten verbindet: Gegenkathete und Hypotenuse – Sinus; Ankathete und Hypotenuse – Kosinus; Gegenkathete und Ankathete – Tangens",
+        "den Winkel mit der Umkehrfunktion bestimmen, z. B. $\\alpha=\\tan^{-1}\\left(\\frac{\\text{GK}}{\\text{AK}}\\right)$; Taschenrechner im Gradmodus"
+       ]
+      },
+      {
+       "id": "g3-e-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Flugzeug steigt nach dem Start mit $80\\,\\mathrm{m/s}$ unter $15^\\circ$ gegen die Waagerechte. Bestimmen Sie, wie schnell es an Höhe gewinnt.",
+       "e": [
+        "$v_y\\approx21\\,\\mathrm{m/s}$",
+        "die Geschwindigkeit ist die Hypotenuse, ihre senkrechte Komponente die Gegenkathete: $v_y=80\\,\\mathrm{m/s}\\cdot\\sin(15^\\circ)\\approx20{,}7\\,\\mathrm{m/s}$",
+        "waagerecht $v_x=80\\,\\mathrm{m/s}\\cdot\\cos(15^\\circ)\\approx77{,}3\\,\\mathrm{m/s}$; Geschwindigkeiten lassen sich wie Kräfte in Komponenten zerlegen"
+       ]
+      },
+      {
+       "id": "g3-e-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei der Berechnung eines Winkels meldet der Taschenrechner für $\\cos^{-1}(1{,}2)$ einen Fehler. Erläutern Sie die Meldung.",
+       "e": [
+        "im rechtwinkligen Dreieck ist die Ankathete immer kürzer als die Hypotenuse, also gilt $0<\\cos(\\alpha)<1$",
+        "zum Wert $1{,}2$ gibt es keinen Winkel",
+        "Hinweis auf einen Fehler davor: z. B. Ankathete und Hypotenuse vertauscht oder eine falsche Seite eingesetzt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Pendel ($l=1{,}2\\,\\mathrm{m}$) wird um $25^\\circ$ gegen die Senkrechte ausgelenkt. Ein Schüler berechnet die Höhe des Pendelkörpers über dem tiefsten Punkt als $h=1{,}2\\,\\mathrm{m}\\cdot\\sin(25^\\circ)\\approx0{,}51\\,\\mathrm{m}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $h\\approx0{,}11\\,\\mathrm{m}$",
+        "$l\\cdot\\sin(25^\\circ)$ ist die waagerechte Auslenkung, nicht die Höhe",
+        "senkrecht liegt der Körper $l\\cdot\\cos(25^\\circ)\\approx1{,}09\\,\\mathrm{m}$ unter dem Aufhängepunkt, also $h=l\\cdot(1-\\cos(25^\\circ))\\approx0{,}112\\,\\mathrm{m}$",
+        "Plausibilität: Bei $25^\\circ$ hebt sich der Körper nur wenig; $0{,}51\\,\\mathrm{m}$ wären fast eine halbe Fadenlänge"
+       ]
+      },
+      {
+       "id": "g3-e-2-2",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Radargerät misst nur den Anteil der Geschwindigkeit, der in Richtung des Geräts zeigt. Beurteilen Sie, ob ein Gerät, das unter $20^\\circ$ schräg zur Fahrbahn auf die Autos zielt, ohne Korrektur zu hohe oder zu niedrige Werte liefert.",
+       "e": [
+        "zu niedrige Werte",
+        "gemessen wird die Komponente $v\\cdot\\cos(20^\\circ)\\approx0{,}94\\cdot v$",
+        "ein Auto mit $100\\,\\mathrm{km/h}$ erschiene mit etwa $94\\,\\mathrm{km/h}$; der Fehler fällt zugunsten der Fahrer aus",
+        "reale Geräte werden unter einem festen Winkel aufgestellt und rechnen ihn heraus; stimmt der Winkel nicht, entsteht ein systematischer Fehler"
+       ]
+      },
+      {
+       "id": "g3-e-2-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Verdoppelt man einen Winkel, verdoppelt sich auch sein Sinus.“",
+       "e": [
+        "falsch; Gegenbeispiel: $\\sin(30^\\circ)=0{,}5$, aber $\\sin(60^\\circ)\\approx0{,}87$ statt $1$",
+        "der Sinus ist nicht proportional zum Winkel; er wächst immer langsamer und erreicht bei $90^\\circ$ höchstens $1$",
+        "nur für kleine Winkel gilt näherungsweise Proportionalität ($\\sin(\\alpha)\\approx\\alpha$ im Bogenmaß)"
+       ]
+      },
+      {
+       "id": "g3-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Eine Straße mit $100\\,\\%$ Steigung führt senkrecht nach oben.“",
+       "e": [
+        "falsch: $100\\,\\%$ Steigung heißt $100\\,\\mathrm{m}$ Höhe auf $100\\,\\mathrm{m}$ waagerechte Strecke",
+        "$\\tan(\\alpha)=1$, also $\\alpha=45^\\circ$",
+        "eine senkrechte Wand hätte eine unendlich große Steigung, denn $\\tan(\\alpha)$ wächst für $\\alpha\\to90^\\circ$ über alle Grenzen",
+        "die Prozentangabe ist der Tangens des Neigungswinkels, kein Anteil von $90^\\circ$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-e-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Für kleine Winkel rechnet man oft mit $\\sin(\\alpha)\\approx\\tan(\\alpha)$. Untersuchen Sie, bis zu welchem Winkel sich die beiden Werte um weniger als $1\\,\\%$ unterscheiden.",
+       "e": [
+        "bis etwa $8^\\circ$",
+        "$\\frac{\\tan(\\alpha)}{\\sin(\\alpha)}=\\frac{1}{\\cos(\\alpha)}$, der Unterschied hängt also nur vom Kosinus ab",
+        "$\\frac{1}{\\cos(\\alpha)}<1{,}01$ heißt $\\cos(\\alpha)>0{,}990$, also $\\alpha<8{,}1^\\circ$",
+        "Anwendung: Bei flachen Rampen und Straßen kann man die Steigung in Prozent und $\\sin(\\alpha)$ praktisch gleichsetzen"
+       ]
+      },
+      {
+       "id": "g3-e-3-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ein Winkel lässt sich auf $\\pm1^\\circ$ genau messen. Untersuchen Sie, wie genau sich daraus $\\tan(\\alpha)$ für $\\alpha=10^\\circ$, $45^\\circ$ und $80^\\circ$ ergibt.",
+       "e": [
+        "am genauesten bei $45^\\circ$: etwa $\\pm3{,}5\\,\\%$",
+        "bei $10^\\circ$ etwa $\\pm10\\,\\%$, weil $1^\\circ$ ein großer Anteil eines kleinen Winkels ist",
+        "bei $80^\\circ$ etwa $-9\\,\\%$ bis $+11\\,\\%$, weil der Tangens nahe $90^\\circ$ sehr steil ansteigt",
+        "Folge für Experimente: Größen, die über den Tangens eines Winkels bestimmt werden, möglichst bei mittleren Winkeln messen"
+       ]
+      },
+      {
+       "id": "g3-e-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Routenplaner berechnet die Länge einer Bergstraße aus der Karte, also aus ihrer waagerechten Projektion. Beurteilen Sie den Fehler bei $10\\,\\%$ Steigung.",
+       "e": [
+        "vernachlässigbar: Die Straße ist nur etwa $0{,}5\\,\\%$ länger als ihre Projektion",
+        "$\\tan(\\alpha)=0{,}10$, $\\alpha\\approx5{,}7^\\circ$; wahre Länge $=\\frac{\\text{Kartenlänge}}{\\cos(\\alpha)}$",
+        "$\\frac{1}{\\cos(5{,}7^\\circ)}\\approx1{,}005$; erst bei sehr steilen Wegen spürbar (bei $30\\,\\%$ rund $4\\,\\%$)",
+        "Grund: Bei kleinen Winkeln ist $\\cos(\\alpha)$ fast $1$ und ändert sich kaum"
+       ]
+      },
+      {
+       "id": "g3-e-3-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie den Neigungswinkel einer Fahrbahn von etwa $2^\\circ$ mit Maßband und Lineal möglichst genau bestimmen.",
+       "e": [
+        "Höhenunterschied $\\Delta h$ zweier weit auseinanderliegender Punkte und ihren Abstand $l$ längs der Bahn messen, dann $\\sin(\\alpha)=\\frac{\\Delta h}{l}$",
+        "große Länge wählen: Bei $l=2{,}00\\,\\mathrm{m}$ ist $\\Delta h\\approx7\\,\\mathrm{cm}$",
+        "der Höhenunterschied ist die kritische Größe: $\\pm1\\,\\mathrm{mm}$ sind schon $\\pm1{,}4\\,\\%$ bzw. etwa $\\pm0{,}03^\\circ$",
+        "Höhen senkrecht von der Tischplatte aus messen und den Tisch vorher mit der Wasserwaage prüfen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Newton’sche Axiome",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g4-e-1-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Ball wird waagerecht von einem Balkon geworfen. Geben Sie für den Moment direkt nach dem Abwurf die Richtungen von Geschwindigkeit, Beschleunigung und resultierender Kraft an.",
+       "e": [
+        "Geschwindigkeit waagerecht; Beschleunigung und resultierende Kraft senkrecht nach unten (Gewichtskraft, Luftreibung vernachlässigt)",
+        "Beschleunigung und resultierende Kraft haben immer dieselbe Richtung, die Geschwindigkeit nicht unbedingt",
+        "hier stehen Kraft und Geschwindigkeit senkrecht aufeinander: Die Kraft ändert zunächst nur die Bewegungsrichtung"
+       ],
+       "fv": "Die Kraft zeigt immer in Bewegungsrichtung."
+      },
+      {
+       "id": "g4-e-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Sprinter ($75\\,\\mathrm{kg}$) erreicht beim Start nach $0{,}50\\,\\mathrm{s}$ die Geschwindigkeit $5{,}0\\,\\mathrm{m/s}$. Bestimmen Sie die mittlere waagerechte Kraft, die Startblock und Bahn dabei auf ihn ausüben.",
+       "e": [
+        "$F\\approx750\\,\\mathrm{N}$",
+        "$a=\\frac{\\Delta v}{\\Delta t}=\\frac{5{,}0\\,\\mathrm{m/s}}{0{,}50\\,\\mathrm{s}}=10\\,\\mathrm{m/s^2}$, $F=m\\cdot a=75\\,\\mathrm{kg}\\cdot10\\,\\mathrm{m/s^2}$",
+        "der Sprinter drückt mit gleich großer Kraft nach hinten gegen Block und Bahn (Wechselwirkungsprinzip); ohne diesen äußeren Partner käme er nicht in Gang",
+        "Luftwiderstand vernachlässigt; real ist die Kraft anfangs größer und nimmt dann ab"
+       ]
+      },
+      {
+       "id": "g4-e-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, warum man das Aktionsprinzip $F=m\\cdot a$ als Beziehung zwischen Pfeilen (Vektoren) lesen muss.",
+       "e": [
+        "die resultierende Kraft legt Betrag und Richtung der Beschleunigung fest: $\\vec a$ zeigt immer in Richtung von $\\vec F_{ges}$",
+        "die Beschleunigung ist die Geschwindigkeitsänderung pro Zeit; auch eine reine Richtungsänderung ist eine Geschwindigkeitsänderung",
+        "wirkt die Kraft schräg oder quer zur Bewegung, ändert sich die Bewegungsrichtung; nur bei Kräften längs der Bahn reicht das Rechnen mit Vorzeichen"
+       ]
+      },
+      {
+       "id": "g4-e-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Kraftmesser zwischen Traktor und Anhänger ($3{,}0\\,\\mathrm{t}$) zeigt bei konstanter Fahrt $1{,}5\\,\\mathrm{kN}$, beim Anfahren $4{,}5\\,\\mathrm{kN}$. Deuten Sie die beiden Messwerte.",
+       "e": [
+        "bei konstanter Fahrt ist die resultierende Kraft auf den Anhänger null (Trägheitsprinzip): Die $1{,}5\\,\\mathrm{kN}$ gleichen seine Fahrwiderstände aus",
+        "beim Anfahren bleiben bei gleichen Widerständen $3{,}0\\,\\mathrm{kN}$ als resultierende Kraft",
+        "$a=\\frac{3{,}0\\,\\mathrm{kN}}{3000\\,\\mathrm{kg}}=1{,}0\\,\\mathrm{m/s^2}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Puck gleitet reibungsfrei mit $6{,}0\\,\\mathrm{m/s}$ nach Osten. Ein kurzer Schlag quer dazu gibt ihm zusätzlich $2{,}0\\,\\mathrm{m/s}$ nach Norden. Beurteilen Sie die Aussage: „Danach ist der Puck langsamer, weil ein Teil seiner Bewegung jetzt nach Norden geht.“",
+       "e": [
+        "falsch: Der Puck wird insgesamt schneller, $v=\\sqrt{(6{,}0\\,\\mathrm{m/s})^2+(2{,}0\\,\\mathrm{m/s})^2}\\approx6{,}3\\,\\mathrm{m/s}$",
+        "die Kraft des Schlags wirkt nur nach Norden; in Ost-Richtung wirkt keine Kraft, dort bleibt es bei $6{,}0\\,\\mathrm{m/s}$ (das Aktionsprinzip gilt für jede Richtung einzeln)",
+        "die Bewegungsrichtung dreht sich um etwa $18^\\circ$ nach Norden",
+        "nur eine Kraft, die ständig genau quer zur momentanen Bewegung wirkt, ändert allein die Richtung (Ausblick Kreisbewegung)"
+       ]
+      },
+      {
+       "id": "g4-e-2-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Apfel ($100\\,\\mathrm{g}$) fällt vom Baum. Begründen Sie, warum man nur den Apfel fallen sieht, obwohl er die Erde genauso stark anzieht wie sie ihn.",
+       "e": [
+        "beide Kräfte sind gleich groß, etwa $0{,}98\\,\\mathrm{N}$ (Wechselwirkungsprinzip)",
+        "gleiche Kraft, aber sehr verschiedene Massen: $a=\\frac{F}{m}$",
+        "Apfel $a\\approx9{,}8\\,\\mathrm{m/s^2}$, Erde ($6\\cdot10^{24}\\,\\mathrm{kg}$) nur $a\\approx1{,}6\\cdot10^{-25}\\,\\mathrm{m/s^2}$ – unmessbar klein"
+       ]
+      },
+      {
+       "id": "g4-e-2-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ein Wagen ($0{,}50\\,\\mathrm{kg}$) wird mit einem Federkraftmesser über die waagerechte Fahrbahn gezogen, der während der Fahrt etwa $0{,}40\\,\\mathrm{N}$ anzeigt; die Abstandssonde liefert $a=0{,}64\\,\\mathrm{m/s^2}$. Beurteilen Sie die Messung.",
+       "e": [
+        "ohne Reibung wären $a=\\frac{0{,}40\\,\\mathrm{N}}{0{,}50\\,\\mathrm{kg}}=0{,}80\\,\\mathrm{m/s^2}$ zu erwarten, gemessen sind $20\\,\\%$ weniger",
+        "aus der Messung folgt $F_{ges}=0{,}50\\,\\mathrm{kg}\\cdot0{,}64\\,\\mathrm{m/s^2}=0{,}32\\,\\mathrm{N}$; die fehlenden $0{,}08\\,\\mathrm{N}$ müssten Reibung sein – für einen Fahrbahnwagen recht viel",
+        "wahrscheinlicher sind Ablesefehler: Mit der Hand zieht man nicht gleichmäßig, die Anzeige schwankt während der Fahrt",
+        "Verbesserung: Reibung durch Neigen ausgleichen, Zugkraft gleichmäßig über Umlenkrolle und Massestück erzeugen"
+       ]
+      },
+      {
+       "id": "g4-e-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin nennt als Wechselwirkungspartner der Gewichtskraft eines Buchs, das auf dem Tisch liegt, die Kraft des Tisches auf das Buch. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Beide Kräfte wirken auf denselben Körper, das Buch, und bilden ein Kräftegleichgewicht",
+        "Wechselwirkungspartner wirken immer auf zwei verschiedene Körper",
+        "Partner der Gewichtskraft (die Erde zieht das Buch): Das Buch zieht die Erde mit gleich großer Kraft an",
+        "Partner der Kraft des Tisches auf das Buch: Das Buch drückt mit gleich großer Kraft auf den Tisch"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Güterzug aus einer Lok und $20$ gleichen Wagen fährt gleichmäßig beschleunigt an. Untersuchen Sie, wie stark die einzelnen Kupplungen belastet sind (Fahrwiderstände vernachlässigt).",
+       "e": [
+        "die Kupplung direkt hinter der Lok ist am stärksten belastet, die letzte am schwächsten",
+        "jede Kupplung muss alle Wagen dahinter beschleunigen: Hinter dem $k$-ten Wagen wirkt $F_k=(20-k)\\cdot m\\cdot a$",
+        "erste Kupplung $20\\cdot m\\cdot a$, letzte nur $m\\cdot a$; die Belastung nimmt nach hinten gleichmäßig ab",
+        "mit Fahrwiderständen proportional zur Masse bleibt die Verteilung gleich"
+       ]
+      },
+      {
+       "id": "g4-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Hubschrauber könnte auf dem Mond sogar leichter fliegen als auf der Erde, weil dort die Gewichtskraft kleiner ist.“",
+       "e": [
+        "falsch: Ohne Luft kann ein Hubschrauber gar nicht fliegen",
+        "der Rotor drückt Luft nach unten, nach dem Wechselwirkungsprinzip drückt die Luft den Rotor nach oben; auf dem Mond fehlt dieser Wechselwirkungspartner",
+        "die kleinere Gewichtskraft hilft deshalb nichts",
+        "Raketentriebwerke funktionieren dort, weil sie ihren Partner, das ausgestoßene Gas, selbst mitführen; der Mars-Hubschrauber Ingenuity brauchte wegen der sehr dünnen Atmosphäre große, sehr schnell drehende Rotoren"
+       ]
+      },
+      {
+       "id": "g4-e-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Wirkt auf einen Körper eine resultierende Kraft mit konstantem Betrag, so ist auch seine Beschleunigung konstant.“",
+       "e": [
+        "nur der Betrag der Beschleunigung ist konstant ($a=\\frac{F}{m}$), nicht unbedingt die Beschleunigung selbst",
+        "ändert die Kraft ihre Richtung, ändert sich auch die Richtung der Beschleunigung",
+        "Gegenbeispiel: ein Stein an einer Schnur, die ihn mit gleich großer Kraft stets zur Hand zieht, während er herumläuft",
+        "konstante Beschleunigung (wie beim freien Fall) braucht eine Kraft mit konstantem Betrag und konstanter Richtung"
+       ]
+      },
+      {
+       "id": "g4-e-3-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie ein Experiment mit Fahrbahn und Abstandssonde, das zeigt, dass die Beschleunigung eines Körpers in Richtung der resultierenden Kraft zeigt, auch wenn er sich gerade in die Gegenrichtung bewegt.",
+       "e": [
+        "Fahrbahn neigen, Wagen von unten bergauf anstoßen; die Sonde zeichnet Aufwärts- und Abwärtsfahrt auf",
+        "die resultierende Kraft (im Wesentlichen die Hangabtriebskraft) zeigt die ganze Zeit hangabwärts",
+        "Erwartung im t-v-Diagramm: eine Gerade mit negativer Steigung beim Hinauf- und Hinunterrollen, auch durch den Umkehrpunkt mit $v=0$ hindurch",
+        "Reibung wirkt jeweils gegen die Bewegung und macht die Steigung beim Hinauffahren etwas größer; reibungsarmen Wagen verwenden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Kräfte addieren und zerlegen, Reibung",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g5-e-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man zwei Kräfte, die unter einem Winkel am selben Punkt angreifen, zeichnerisch addiert.",
+       "e": [
+        "Maßstab wählen (z. B. $1\\,\\mathrm{cm}\\mathrel{\\hat{=}}10\\,\\mathrm{N}$) und beide Kraftpfeile mit der richtigen Richtung vom Angriffspunkt aus zeichnen",
+        "zum Kräfteparallelogramm ergänzen oder den zweiten Pfeil an die Spitze des ersten hängen",
+        "die Diagonale vom Angriffspunkt aus ist die resultierende Kraft: Länge messen und mit dem Maßstab umrechnen, Richtung mit dem Geodreieck bestimmen"
+       ]
+      },
+      {
+       "id": "g5-e-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Rollkoffer wird mit $50\\,\\mathrm{N}$ am Griff gezogen, der um $50^\\circ$ gegen die Waagerechte geneigt ist. Bestimmen Sie die waagerechte und die senkrechte Komponente der Zugkraft.",
+       "e": [
+        "waagerecht etwa $32\\,\\mathrm{N}$, senkrecht etwa $38\\,\\mathrm{N}$",
+        "$F_x=50\\,\\mathrm{N}\\cdot\\cos(50^\\circ)\\approx32{,}1\\,\\mathrm{N}$ bringt den Koffer voran",
+        "$F_y=50\\,\\mathrm{N}\\cdot\\sin(50^\\circ)\\approx38{,}3\\,\\mathrm{N}$ hebt ihn teilweise an und entlastet die Rollen",
+        "Probe: $\\sqrt{F_x^2+F_y^2}=50\\,\\mathrm{N}$, nicht $F_x+F_y$"
+       ]
+      },
+      {
+       "id": "g5-e-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Knoten wird von drei Seilen in Ruhe gehalten. Begründen Sie, dass die drei Kraftpfeile aneinandergehängt ein geschlossenes Dreieck bilden.",
+       "e": [
+        "der Knoten ruht, also ist die resultierende Kraft null (Trägheitsprinzip)",
+        "hängt man Kraftpfeile aneinander, reicht die Resultierende vom Anfang des ersten bis zur Spitze des letzten Pfeils",
+        "Resultierende null heißt: Die letzte Spitze trifft wieder den Anfang, das Dreieck ist geschlossen",
+        "so lässt sich eine unbekannte dritte Kraft zeichnerisch bestimmen"
+       ]
+      },
+      {
+       "id": "g5-e-1-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Eine Münze auf einem Buchdeckel beginnt zu rutschen, wenn der Deckel um $17^\\circ$ geneigt ist. Bestimmen Sie die Haftreibungszahl.",
+       "e": [
+        "$\\mu_H=\\tan(17^\\circ)\\approx0{,}31$",
+        "kurz vor dem Rutschen ist die Hangabtriebskraft gleich der größten Haftreibungskraft: $F_G\\cdot\\sin(\\alpha)=\\mu_H\\cdot F_G\\cdot\\cos(\\alpha)$",
+        "die Gewichtskraft kürzt sich, die Masse der Münze spielt keine Rolle"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Zwei Kräfte von $40\\,\\mathrm{N}$ und $30\\,\\mathrm{N}$ ziehen unter einem Winkel von $60^\\circ$ an einem Haken. Eine Schülerin berechnet die resultierende Kraft mit dem Satz des Pythagoras zu $50\\,\\mathrm{N}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig sind etwa $61\\,\\mathrm{N}$",
+        "der Satz des Pythagoras gilt nur für senkrecht aufeinander stehende Kräfte; bei $60^\\circ$ ist das Kräfteparallelogramm kein Rechteck",
+        "über Komponenten: $F_x=40\\,\\mathrm{N}+30\\,\\mathrm{N}\\cdot\\cos(60^\\circ)=55\\,\\mathrm{N}$, $F_y=30\\,\\mathrm{N}\\cdot\\sin(60^\\circ)\\approx26\\,\\mathrm{N}$, $F_{ges}=\\sqrt{F_x^2+F_y^2}\\approx60{,}8\\,\\mathrm{N}$",
+        "Plausibilität: Bei einem kleineren Winkel als $90^\\circ$ muss die Resultierende größer als $50\\,\\mathrm{N}$ sein"
+       ]
+      },
+      {
+       "id": "g5-e-2-2",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Zwei Schlepper ziehen ein Schiff mit je $50\\,\\mathrm{kN}$; ihre Leinen bilden einen Winkel von $50^\\circ$. Beurteilen Sie die Aussage: „Zusammen ziehen sie mit $100\\,\\mathrm{kN}$.“",
+       "e": [
+        "nicht ganz: Die resultierende Kraft beträgt etwa $91\\,\\mathrm{kN}$",
+        "jede Leine ist um $25^\\circ$ gegen die Zugrichtung geneigt; nur $50\\,\\mathrm{kN}\\cdot\\cos(25^\\circ)\\approx45{,}3\\,\\mathrm{kN}$ ziehen je Schlepper nach vorn",
+        "die Querkomponenten heben sich auf; rund $9\\,\\%$ der Zugkraft gehen für den Vortrieb verloren",
+        "je kleiner der Winkel zwischen den Leinen, desto näher kommt man an $100\\,\\mathrm{kN}$"
+       ]
+      },
+      {
+       "id": "g5-e-2-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie ein Experiment mit drei Federkraftmessern, mit dem Sie zeigen, dass sich Kräfte wie Pfeile addieren.",
+       "e": [
+        "drei Kraftmesser an einem Ring einhängen und auf dem Tisch in verschiedene Richtungen ziehen, bis der Ring ruht",
+        "Beträge ablesen und Richtungen auf einem untergelegten Blatt markieren",
+        "maßstäblich zeichnen: Die Resultierende zweier Kräfte muss so groß wie die dritte sein und ihr genau entgegen zeigen",
+        "Kraftmesser waagerecht halten und den Nullpunkt in dieser Lage einstellen; mehrere Winkel ausprobieren"
+       ]
+      },
+      {
+       "id": "g5-e-2-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Klotz ($F_G=10\\,\\mathrm{N}$, $\\mu_H=0{,}50$) liegt auf einem waagerechten Tisch. Man zieht gleichzeitig mit $3{,}5\\,\\mathrm{N}$ nach Osten und mit $4{,}0\\,\\mathrm{N}$ nach Norden. Untersuchen Sie, ob der Klotz rutscht.",
+       "e": [
+        "er rutscht, obwohl jede der beiden Kräfte allein ihn nicht bewegen würde",
+        "größte Haftreibungskraft: $\\mu_H\\cdot F_N=0{,}50\\cdot10\\,\\mathrm{N}=5{,}0\\,\\mathrm{N}$",
+        "die Haftreibung muss die Resultierende der Zugkräfte ausgleichen: $\\sqrt{(3{,}5\\,\\mathrm{N})^2+(4{,}0\\,\\mathrm{N})^2}\\approx5{,}3\\,\\mathrm{N}>5{,}0\\,\\mathrm{N}$",
+        "die Haftreibung kann in jede Richtung wirken, ihr Höchstwert gilt aber für die gesamte Kraft; ebenso teilen sich bei Autoreifen Brems- und Lenkkräfte dieselbe Haftung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Untersuchen Sie, für welche Winkel zwischen zwei gleich großen Kräften $F$ die resultierende Kraft größer, gleich groß oder kleiner als $F$ ist.",
+       "e": [
+        "aus Symmetriegründen liegt die Resultierende auf der Winkelhalbierenden: $F_{ges}=2\\cdot F\\cdot\\cos\\left(\\frac{\\theta}{2}\\right)$ für den Winkel $\\theta$ zwischen den Kräften",
+        "gleich $F$ bei $\\theta=120^\\circ$; dann bilden die beiden Pfeile mit der Resultierenden ein gleichseitiges Dreieck",
+        "größer für $\\theta<120^\\circ$ (bis $2F$ bei $0^\\circ$), kleiner für $\\theta>120^\\circ$ (bis $0$ bei $180^\\circ$)",
+        "Folge: Drei gleich große Kräfte unter je $120^\\circ$ sind im Gleichgewicht"
+       ]
+      },
+      {
+       "id": "g5-e-3-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum sich ein Auto mit blockierten Rädern nicht mehr lenken lässt.",
+       "e": [
+        "rollende Räder haften an der Aufstandsfläche: Die Haftreibung kann in jede Richtung bis $\\mu_H\\cdot F_N$ wirken, beim Einlenken auch quer zum Auto",
+        "blockierte Räder rutschen; die Gleitreibung wirkt stets gegen die Rutschrichtung, egal wie die Räder stehen",
+        "das Auto rutscht deshalb nach dem Trägheitsprinzip geradeaus weiter, Einlenken ändert daran nichts",
+        "ein Antiblockiersystem hält die Räder an der Haftgrenze, sodass Bremsen und Lenken gleichzeitig möglich bleiben"
+       ]
+      },
+      {
+       "id": "g5-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Normalkraft ist die Komponente der Gewichtskraft senkrecht zur Unterlage.“",
+       "e": [
+        "falsch als Definition: Die Normalkraft ist eine eigene Kraft, die die Unterlage auf den Körper ausübt",
+        "sie stellt sich so ein, dass der Körper nicht in die Unterlage eindringt; nur wenn sonst keine Kräfte quer zur Unterlage wirken und der Körper in dieser Richtung nicht beschleunigt wird, ist sie gleich groß wie diese Komponente",
+        "Gegenbeispiele: Buch, auf das man von oben drückt (größer); Koffer, den man schräg nach oben zieht (kleiner); Fahrzeug in einer Senke oder auf einer Kuppe",
+        "sie ist auch nicht der Wechselwirkungspartner der Gewichtskraft"
+       ]
+      },
+      {
+       "id": "g5-e-3-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Drei Federkraftmesser halten einen Ring in Ruhe. Zwei zeigen je $2{,}0\\,\\mathrm{N}$ und schließen einen Winkel von $80^\\circ$ ein, der dritte zeigt $3{,}0\\,\\mathrm{N}$. Beurteilen Sie die Messung.",
+       "e": [
+        "stimmt im Rahmen der Messgenauigkeit",
+        "Resultierende der beiden gleichen Kräfte: $2\\cdot2{,}0\\,\\mathrm{N}\\cdot\\cos(40^\\circ)\\approx3{,}06\\,\\mathrm{N}$, also nur rund $2\\,\\%$ Abweichung",
+        "umgekehrt gehört zu $3{,}0\\,\\mathrm{N}$ ein Winkel von etwa $83^\\circ$; $3^\\circ$ Ablesefehler beim Winkel sind realistisch",
+        "die Ablesegenauigkeit der Kraftmesser (oft $0{,}05\\,\\mathrm{N}$ bis $0{,}1\\,\\mathrm{N}$) und Reibung im Gehäuse liegen in derselben Größenordnung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Impuls und Impulserhaltung",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g6-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Zwei gleiche Autos fahren mit $50\\,\\mathrm{km/h}$, eines nach Norden, eines nach Osten. Erläutern Sie an diesem Beispiel, warum der Impuls eine gerichtete Größe ist, die Bewegungsenergie aber nicht.",
+       "e": [
+        "beide haben gleich große Impulse und gleich viel Bewegungsenergie, die Impulse unterscheiden sich aber in der Richtung",
+        "der Impuls $\\vec p=m\\cdot\\vec v$ hat die Richtung der Geschwindigkeit; der Gesamtimpuls ergibt sich durch Pfeiladdition: Betrag $\\sqrt2\\cdot m\\cdot v$ nach Nordosten, nicht $2\\cdot m\\cdot v$",
+        "die Bewegungsenergie $E=\\frac12\\cdot m\\cdot v^2$ hat keine Richtung; die Energien addieren sich einfach"
+       ]
+      },
+      {
+       "id": "g6-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "In der Excel-Auswertung eines Stoßes steht für Wagen 2 nach dem Stoß $p_2'=-0{,}12\\,\\mathrm{N\\,s}$. Deuten Sie das Vorzeichen.",
+       "e": [
+        "Wagen 2 bewegt sich nach dem Stoß entgegen der gewählten positiven Richtung, z. B. weil er zurückprallt",
+        "das Vorzeichen gibt die Richtung an, der Betrag des Impulses ist $0{,}12\\,\\mathrm{N\\,s}$",
+        "in der Impulsbilanz muss das Vorzeichen mitgerechnet werden; die positive Richtung ist frei wählbar, muss aber für alle Körper dieselbe sein"
+       ]
+      },
+      {
+       "id": "g6-e-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Kind ($25\\,\\mathrm{kg}$) springt mit $3{,}0\\,\\mathrm{m/s}$ von hinten auf einen ruhenden Schlitten ($5{,}0\\,\\mathrm{kg}$) auf ebenem Eis. Bestimmen Sie die Geschwindigkeit danach.",
+       "e": [
+        "$v'=2{,}5\\,\\mathrm{m/s}$",
+        "Impulserhaltung, danach bewegen sich beide gemeinsam: $25\\,\\mathrm{kg}\\cdot3{,}0\\,\\mathrm{m/s}=30\\,\\mathrm{kg}\\cdot v'$",
+        "es zählt nur die waagerechte Komponente; senkrecht nimmt der Boden Impuls auf, die Reibung auf dem Eis ist vernachlässigt"
+       ]
+      },
+      {
+       "id": "g6-e-1-4",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Ein Fußball ($0{,}45\\,\\mathrm{kg}$) fliegt mit $20\\,\\mathrm{m/s}$ unter $30^\\circ$ schräg nach oben. Geben Sie die waagerechte und die senkrechte Komponente seines Impulses an.",
+       "e": [
+        "$p=0{,}45\\,\\mathrm{kg}\\cdot20\\,\\mathrm{m/s}=9{,}0\\,\\mathrm{N\\,s}$ in Flugrichtung",
+        "waagerecht $p_x=9{,}0\\,\\mathrm{N\\,s}\\cdot\\cos(30^\\circ)\\approx7{,}8\\,\\mathrm{N\\,s}$, senkrecht $p_y=9{,}0\\,\\mathrm{N\\,s}\\cdot\\sin(30^\\circ)=4{,}5\\,\\mathrm{N\\,s}$",
+        "der Impuls wird wie die Geschwindigkeit zerlegt; die Komponenten ergeben zusammen nach Pythagoras wieder $9{,}0\\,\\mathrm{N\\,s}$, nicht ihre Summe"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-e-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Ball ($0{,}40\\,\\mathrm{kg}$) trifft mit $10\\,\\mathrm{m/s}$ schräg auf eine Wand, unter $30^\\circ$ gegen die Senkrechte zur Wand, und prallt unter demselben Winkel mit gleich großer Geschwindigkeit ab. Bestimmen Sie Betrag und Richtung der Impulsänderung.",
+       "e": [
+        "$\\Delta p\\approx6{,}9\\,\\mathrm{N\\,s}$, senkrecht von der Wand weg",
+        "parallel zur Wand ändert sich die Impulskomponente nicht",
+        "senkrecht zur Wand kehrt sie sich um, von $-m\\cdot v\\cdot\\cos(30^\\circ)$ auf $+m\\cdot v\\cdot\\cos(30^\\circ)$: $\\Delta p=2\\cdot0{,}40\\,\\mathrm{kg}\\cdot10\\,\\mathrm{m/s}\\cdot\\cos(30^\\circ)\\approx6{,}93\\,\\mathrm{N\\,s}$",
+        "der Impuls ändert sich, obwohl der Betrag der Geschwindigkeit gleich bleibt; die Wand übt nur eine Kraft senkrecht zu sich aus"
+       ]
+      },
+      {
+       "id": "g6-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Wagen ($0{,}40\\,\\mathrm{kg}$, $0{,}80\\,\\mathrm{m/s}$) koppelt an einen ruhenden, gleich schweren Wagen an; beide fahren mit $0{,}40\\,\\mathrm{m/s}$ weiter. Ein Schüler folgert: „Die Geschwindigkeit hat sich halbiert, also auch der Impuls – die Impulserhaltung ist verletzt.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Impuls bleibt erhalten, $0{,}40\\,\\mathrm{kg}\\cdot0{,}80\\,\\mathrm{m/s}=0{,}80\\,\\mathrm{kg}\\cdot0{,}40\\,\\mathrm{m/s}=0{,}32\\,\\mathrm{N\\,s}$",
+        "übersehen: Nach dem Ankoppeln bewegt sich die doppelte Masse",
+        "halbiert hat sich die Bewegungsenergie, von $0{,}128\\,\\mathrm{J}$ auf $0{,}064\\,\\mathrm{J}$ (unelastischer Stoß)"
+       ]
+      },
+      {
+       "id": "g6-e-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Spielzeugzug fährt mit konstantem Tempo auf einem kreisförmigen Gleis, das auf dem Tisch liegt. Beurteilen Sie die Aussage: „Der Impuls des Zuges ändert sich ständig, also gilt hier die Impulserhaltung nicht.“",
+       "e": [
+        "der Impuls des Zuges ändert sich tatsächlich (Richtung), aber der Zug allein ist kein abgeschlossenes System",
+        "das Gleis übt eine Kraft auf den Zug aus, der Zug die Gegenkraft auf das Gleis; der Gegenimpuls geht über Tisch und Boden auf die Erde über",
+        "im System Zug, Gleis und Erde bleibt der Gesamtimpuls erhalten",
+        "läge das Gleis reibungsfrei auf (z. B. auf einer Luftkissenplatte), würde es sich sichtbar gegenläufig hin und her bewegen"
+       ]
+      },
+      {
+       "id": "g6-e-2-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Zwei Wagen auf der Fahrbahn werden durch eine gespannte Feder auseinandergestoßen. Planen Sie, wie Sie damit die Impulserhaltung prüfen, ohne Geschwindigkeiten zu messen.",
+       "e": [
+        "vorher ruhen beide, der Gesamtimpuls ist null; also muss danach $m_1\\cdot v_1=m_2\\cdot v_2$ gelten",
+        "Wagen mit verschiedenen Massen (z. B. $1:2$) verwenden und Prellböcke in den Abständen $s_1$, $s_2$ mit $\\frac{s_1}{s_2}=\\frac{m_2}{m_1}$ aufstellen",
+        "bei Impulserhaltung schlagen beide Wagen gleichzeitig an (nur ein Klacken), denn in gleichen Zeiten gilt $\\frac{s_1}{s_2}=\\frac{v_1}{v_2}$",
+        "waagerechte Fahrbahn, reibungsarme Wagen; Feder mit einem Faden gespannt halten und den Faden durchtrennen, damit niemand einen Wagen anstößt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-e-3-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein ruhender Körper zerfällt in genau drei Teile. Begründen Sie, dass die drei Teile in einer Ebene auseinanderfliegen.",
+       "e": [
+        "vorher ist der Gesamtimpuls null, also gilt danach $\\vec p_1+\\vec p_2+\\vec p_3=\\vec 0$",
+        "damit ist $\\vec p_3=-(\\vec p_1+\\vec p_2)$; die Summe zweier Pfeile liegt in der Ebene, die diese beiden aufspannen",
+        "also liegen alle drei Impulse und damit alle drei Geschwindigkeiten in einer Ebene; aneinandergehängt bilden die Impulspfeile ein geschlossenes Dreieck",
+        "entsprechend fliegen bei zwei Teilen beide auf einer Geraden in entgegengesetzte Richtungen"
+       ]
+      },
+      {
+       "id": "g6-e-3-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Für einen Stoß zweier Wagen wird die Fahrbahn zum Reibungsausgleich leicht geneigt. Beurteilen Sie dieses Vorgehen für einen Stoß, bei dem ein Wagen zurückprallt.",
+       "e": [
+        "ungeeignet für den zurückprallenden Wagen: Der Ausgleich wirkt nur bei Fahrt hangabwärts",
+        "hangabwärts gleicht die Hangabtriebskraft die Reibung aus; hangaufwärts wirken beide gegen die Bewegung, der Wagen wird etwa doppelt so stark gebremst wie auf waagerechter Bahn",
+        "die gemessene Geschwindigkeit des zurückprallenden Wagens hängt dann stark vom Messzeitpunkt ab, die Impulsbilanz wird verfälscht",
+        "besser: waagerechte Bahn und die Geschwindigkeiten unmittelbar vor und nach dem Stoß bestimmen"
+       ]
+      },
+      {
+       "id": "g6-e-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Zwei Körper mit gleich großem Impuls haben auch gleich viel Bewegungsenergie.“",
+       "e": [
+        "falsch: Bei gleichem Impuls hat der leichtere Körper mehr Bewegungsenergie",
+        "aus $p=m\\cdot v$ und $E=\\frac12\\cdot m\\cdot v^2$ folgt $E=\\frac{p^2}{2\\cdot m}$",
+        "Beispiel $p=10\\,\\mathrm{N\\,s}$: $1\\,\\mathrm{kg}$ hat $50\\,\\mathrm{J}$, $10\\,\\mathrm{kg}$ nur $5\\,\\mathrm{J}$",
+        "deshalb erhält beim Schuss das leichte Geschoss fast die ganze Energie, obwohl Geschoss und Gewehr gleich große Impulse bekommen"
+       ]
+      },
+      {
+       "id": "g6-e-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler sagt: „Die Impulserhaltung ist nur eine andere Form des Wechselwirkungsprinzips, man braucht sie eigentlich nicht.“ Nehmen Sie Stellung.",
+       "e": [
+        "für zwei wechselwirkende Körper richtig: Aus gleich großen, entgegengesetzten Kräften folgen entgegengesetzt gleiche Impulsänderungen",
+        "trotzdem nützlich: Man muss den Kraftverlauf während des Stoßes nicht kennen, nur die Zustände vorher und nachher",
+        "bei vielen beteiligten Körpern (Explosion, Gas) ist die Bilanz viel einfacher als das Verfolgen aller Kräfte",
+        "Ausblick: Die Impulserhaltung gilt auch dort, wo das Wechselwirkungsprinzip in der einfachen Form nicht mehr ausreicht, z. B. wenn Felder oder Licht Impuls transportieren"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Kreisbewegung beschreiben",
+   "titel": "Grundgrößen der Kreisbewegung",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c1-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Auf dem Typenschild eines Elektromotors steht „$n=1500\\,\\mathrm{min^{-1}}$“. Erläutern Sie, was diese Angabe über Umlaufdauer, Frequenz und Winkelgeschwindigkeit der Motorwelle aussagt.",
+       "e": [
+        "$n$ ist die Drehzahl, eine Frequenz in Umdrehungen pro Minute: $f=\\frac{1500}{60\\,\\mathrm{s}}=25\\,\\mathrm{Hz}$",
+        "Umlaufdauer $T=\\frac{1}{f}=0{,}040\\,\\mathrm{s}=40\\,\\mathrm{ms}$ für eine Umdrehung",
+        "Winkelgeschwindigkeit $\\omega=2\\pi\\cdot f\\approx157\\,\\frac{1}{\\mathrm{s}}$: In jeder Sekunde überstreicht die Welle $25$ volle Winkel $2\\pi$",
+        "die Angabe gilt für die ganze Welle; für eine Bahngeschwindigkeit braucht man zusätzlich den Radius"
+       ]
+      },
+      {
+       "id": "c1-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Eine Lichtsonde registriert bei jedem Durchgang einer Markierung am Drehteller einen Helligkeitspeak. Zwischen dem 1. und dem 11. Peak liegen $6{,}4\\,\\mathrm{s}$. Bestimmen Sie Umlaufdauer, Frequenz und Winkelgeschwindigkeit.",
+       "e": [
+        "zwischen dem 1. und dem 11. Peak liegen 10 Umläufe: $T=\\frac{6{,}4\\,\\mathrm{s}}{10}=0{,}64\\,\\mathrm{s}$",
+        "$f=\\frac{1}{T}\\approx1{,}56\\,\\mathrm{Hz}$",
+        "$\\omega=\\frac{2\\pi}{T}\\approx9{,}8\\,\\frac{1}{\\mathrm{s}}$"
+       ],
+       "fv": "„11 Peaks, also 11 Umläufe“ – gezählt werden die Abstände zwischen den Peaks, nicht die Peaks."
+      },
+      {
+       "id": "c1-e-1-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, warum man die Winkelgeschwindigkeit in $\\frac{1}{\\mathrm{s}}$ angibt und nicht in $^\\circ/\\mathrm{s}$.",
+       "e": [
+        "gerechnet wird im Bogenmaß: Der Winkel $\\varphi=\\frac{b}{r}$ ist ein Verhältnis zweier Längen und hat keine Einheit, ein voller Umlauf ist $2\\pi$",
+        "damit bleibt bei $\\omega=\\frac{\\varphi}{t}$ nur $\\frac{1}{\\mathrm{s}}$ übrig",
+        "nur im Bogenmaß gilt $v=\\omega\\cdot r$ ohne Umrechnungsfaktor; mit Grad bräuchte man $v=\\frac{\\pi}{180^\\circ}\\cdot\\omega\\cdot r$",
+        "$\\frac{1}{\\mathrm{s}}$ allein verrät nicht, ob $f$ oder $\\omega$ gemeint ist – deshalb schreibt man $f$ meist in $\\mathrm{Hz}$"
+       ]
+      },
+      {
+       "id": "c1-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Frequenz und Winkelgeschwindigkeit sind dasselbe, beide haben die Einheit $\\frac{1}{\\mathrm{s}}$.“",
+       "e": [
+        "falsch: Gleiche Einheit heißt nicht gleiche Größe",
+        "$f$ zählt Umläufe pro Zeit, $\\omega$ misst den überstrichenen Winkel pro Zeit; je Umlauf sind das $2\\pi$, also $\\omega=2\\pi\\cdot f$",
+        "Beispiel: $f=1\\,\\mathrm{Hz}$ bedeutet $\\omega\\approx6{,}28\\,\\frac{1}{\\mathrm{s}}$",
+        "zur Unterscheidung schreibt man $f$ in $\\mathrm{Hz}$, $\\omega$ in $\\frac{1}{\\mathrm{s}}$"
+       ],
+       "fv": "$\\omega$ und $f$ gleichsetzen – die Ergebnisse sind dann um den Faktor $2\\pi$ falsch."
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet für ein Rad mit $f=4{,}0\\,\\mathrm{Hz}$: $\\omega=\\frac{2\\pi}{f}\\approx1{,}57\\,\\frac{1}{\\mathrm{s}}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: richtig ist $\\omega=2\\pi\\cdot f=\\frac{2\\pi}{T}\\approx25{,}1\\,\\frac{1}{\\mathrm{s}}$",
+        "er hat $f$ und $T$ verwechselt ($T=0{,}25\\,\\mathrm{s}$)",
+        "die Einheitenprobe deckt es auf: $\\frac{2\\pi}{f}$ hat die Einheit $\\mathrm{s}$, nicht $\\frac{1}{\\mathrm{s}}$",
+        "Plausibilität: 4 Umläufe pro Sekunde sind $4\\cdot2\\pi\\approx25$ im Bogenmaß; $1{,}57$ wäre nur ein Viertelumlauf pro Sekunde"
+       ]
+      },
+      {
+       "id": "c1-e-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein ICE fährt mit $300\\,\\mathrm{km/h}$, seine Räder haben einen Durchmesser von $92\\,\\mathrm{cm}$. Bestimmen Sie die Drehzahl der Räder.",
+       "e": [
+        "rund $1730$ Umdrehungen pro Minute ($f\\approx28{,}8\\,\\mathrm{Hz}$)",
+        "Annahme: Das Rad rollt ohne Schlupf – die Bahngeschwindigkeit des Radrands um die Achse ist gleich der Fahrgeschwindigkeit $v\\approx83{,}3\\,\\mathrm{m/s}$",
+        "$f=\\frac{v}{\\pi\\cdot d}=\\frac{83{,}3\\,\\mathrm{m/s}}{\\pi\\cdot0{,}92\\,\\mathrm{m}}\\approx28{,}8\\,\\mathrm{Hz}$, $\\omega\\approx181\\,\\frac{1}{\\mathrm{s}}$",
+        "abgefahrene Räder mit kleinerem Durchmesser drehen bei gleichem Tempo schneller"
+       ]
+      },
+      {
+       "id": "c1-e-2-3",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Eine Schülerin berechnet für den Mond ($r=384\\,400\\,\\mathrm{km}$, $T=27{,}3\\,\\mathrm{d}$) die Bahngeschwindigkeit $v\\approx1{,}0\\,\\mathrm{m/s}$. Beurteilen Sie das Ergebnis.",
+       "e": [
+        "unplausibel: Mit Schrittgeschwindigkeit käme der Mond in 27 Tagen nur etwa $2400\\,\\mathrm{km}$ weit, sein Bahnumfang beträgt aber rund $2{,}4\\cdot10^6\\,\\mathrm{km}$",
+        "Ursache: $r$ in $\\mathrm{km}$, $T$ in $\\mathrm{s}$ eingesetzt – Faktor $1000$",
+        "richtig: $v=\\frac{2\\pi\\cdot3{,}844\\cdot10^8\\,\\mathrm{m}}{2{,}36\\cdot10^6\\,\\mathrm{s}}\\approx1{,}0\\,\\mathrm{km/s}$",
+        "eine Abschätzung der Größenordnung vor dem Rechnen fängt solche Fehler ab"
+       ]
+      },
+      {
+       "id": "c1-e-2-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Eine Lichtsonde zeigt jedes Mal einen Helligkeitseinbruch, wenn einer der drei Flügel eines Ventilators sie abschattet. Die Einbrüche folgen im Abstand von $0{,}020\\,\\mathrm{s}$. Bestimmen Sie die Drehzahl des Ventilators.",
+       "e": [
+        "$1000$ Umdrehungen pro Minute",
+        "drei Flügel, also drei Einbrüche je Umlauf: $T=3\\cdot0{,}020\\,\\mathrm{s}=0{,}060\\,\\mathrm{s}$",
+        "$f=\\frac{1}{T}\\approx16{,}7\\,\\mathrm{Hz}$, $\\omega\\approx105\\,\\frac{1}{\\mathrm{s}}$",
+        "Kontrolle: einen Flügel markieren – nur dessen Signale liefern direkt $T$"
+       ],
+       "fv": "„Abstand der Signale = Umlaufdauer“ – das gilt nur bei einer Markierung je Umlauf."
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-e-3-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Scheibe mit einer Markierung wird mit einem Stroboskop beleuchtet, das $25$-mal pro Sekunde blitzt; die Markierung scheint stillzustehen. Beurteilen Sie die Folgerung: „Die Scheibe dreht sich mit $25\\,\\mathrm{Hz}$.“",
+       "e": [
+        "nicht eindeutig: Die Markierung steht still, wenn die Scheibe zwischen zwei Blitzen eine ganze Zahl von Umläufen macht – $f=25\\,\\mathrm{Hz}$, $50\\,\\mathrm{Hz}$, $75\\,\\mathrm{Hz}$ … (oder sie steht)",
+        "bei $f=12{,}5\\,\\mathrm{Hz}$ sähe man dagegen zwei gegenüberliegende Markierungen",
+        "Entscheidung: Die Blitzfrequenz von oben her verringern – die höchste Blitzfrequenz, bei der genau eine ruhende Markierung erscheint, ist die Drehfrequenz",
+        "derselbe Effekt: Speichenräder scheinen im Film stillzustehen oder rückwärts zu laufen"
+       ]
+      },
+      {
+       "id": "c1-e-3-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Um 12:00 Uhr stehen Stunden- und Minutenzeiger übereinander. Bestimmen Sie, wann das zum nächsten Mal geschieht.",
+       "e": [
+        "nach $\\frac{12}{11}\\,\\mathrm{h}\\approx1\\,\\mathrm{h}\\,5\\,\\mathrm{min}\\,27\\,\\mathrm{s}$, also gegen 13:05:27 Uhr",
+        "Winkelgeschwindigkeiten: Minutenzeiger $\\omega_M=\\frac{2\\pi}{1\\,\\mathrm{h}}$, Stundenzeiger $\\omega_S=\\frac{2\\pi}{12\\,\\mathrm{h}}$",
+        "wie beim Einholen in der Kinematik: Der Minutenzeiger muss eine volle Runde Vorsprung herausholen, $(\\omega_M-\\omega_S)\\cdot t=2\\pi$",
+        "$t=\\frac{2\\pi}{\\omega_M-\\omega_S}=\\frac{1}{1-\\frac{1}{12}}\\,\\mathrm{h}=\\frac{12}{11}\\,\\mathrm{h}$"
+       ]
+      },
+      {
+       "id": "c1-e-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie das Modell: „Die Erde bewegt sich gleichförmig auf einem Kreis um die Sonne, $T=365\\,\\mathrm{d}$.“",
+       "e": [
+        "für die meisten Rechnungen sehr gut: mittlere Bahngeschwindigkeit $v=\\frac{2\\pi r}{T}\\approx29{,}8\\,\\mathrm{km/s}$",
+        "die Bahn ist eine schwach gestreckte Ellipse: Abstand zur Sonne zwischen $147$ und $152$ Millionen km, $v$ zwischen etwa $29{,}3$ und $30{,}3\\,\\mathrm{km/s}$ – Abweichungen unter $2\\,\\%$",
+        "im Modell sind $T$, $f$ und $\\omega$ konstant; in Wirklichkeit schwankt $\\omega$ im Lauf des Jahres leicht",
+        "$T$ ist genauer $365{,}25\\,\\mathrm{d}$ (Schaltjahre); die Sonne wird als ruhend angenommen"
+       ]
+      },
+      {
+       "id": "c1-e-3-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Lampe beleuchtet einen gleichförmig drehenden Teller von der Seite; ein Stift am Tellerrand wirft einen Schatten auf die Wand. Beschreiben Sie die Bewegung des Schattens.",
+       "e": [
+        "der Schatten bewegt sich auf einer Strecke der Länge $2r$ hin und her, mit der Umlaufdauer $T$ des Tellers",
+        "Ort des Schattens: $x(t)=r\\cdot\\cos(\\omega\\cdot t)$ (Start am Rand)",
+        "in der Mitte ist er am schnellsten, dort mit der Bahngeschwindigkeit $v=\\omega\\cdot r$; an den Umkehrpunkten ruht er kurz",
+        "die Kreisbewegung erscheint in der Projektion als Schwingung (Ausblick)"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c1-e-x-1",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Beurteilen Sie, ob Sie die Umlaufdauer des Drehtellers besser mit der Handstoppuhr oder mit der Lichtsonde messen.",
+       "e": [
+        "Lichtsonde: Zeitpunkte objektiv aus den Peaks, Genauigkeit durch die Abtastrate begrenzt; viele Umläufe auswertbar",
+        "Stoppuhr: Reaktionszeit beim Starten und Stoppen schwankt um etwa $0{,}1$ bis $0{,}2\\,\\mathrm{s}$ – bei 10 Umläufen zu je $0{,}5\\,\\mathrm{s}$ schon einige Prozent",
+        "bei der Stoppuhr helfen viele Umläufe und mehrere Messungen; bei schneller Drehung kann man nicht mehr mitzählen",
+        "Alternative Magnetfeldsonde mit Magnet am Rand: unabhängig vom Raumlicht, aber störanfällig durch den Elektromotor des Tellers"
+       ]
+      },
+      {
+       "id": "c1-e-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Die Lichtsonde misst mit $50\\,\\mathrm{Hz}$. Sie bestimmen die Umlaufdauer aus dem Abstand zweier benachbarter Peaks zu $0{,}20\\,\\mathrm{s}$. Beurteilen Sie die Genauigkeit.",
+       "e": [
+        "ungenau: Jeder Peak ist nur auf einen Messabstand $\\frac{1}{50\\,\\mathrm{Hz}}=0{,}02\\,\\mathrm{s}$ festgelegt, $T$ also nur auf etwa $\\pm0{,}02\\,\\mathrm{s}$, d. h. $\\pm10\\,\\%$",
+        "$f$ und $\\omega$ übernehmen diese Unsicherheit",
+        "besser: Zeit vom ersten bis zum letzten von vielen Peaks, z. B. über 25 Umläufe ($5\\,\\mathrm{s}$) – dieselben $0{,}02\\,\\mathrm{s}$ machen dann nur $0{,}4\\,\\%$ aus",
+        "zusätzlich eine höhere Abtastrate wählen"
+       ]
+      },
+      {
+       "id": "c1-e-x-3",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Bei langsamer Drehung erfasst die Lichtsonde jeden Durchgang der Markierung, bei schneller Drehung fehlen immer wieder Peaks. Erläutern Sie die Ursache.",
+       "e": [
+        "die Markierung ist nur kurz vor der Sonde; bei schneller Drehung fällt dieser Moment oft zwischen zwei Messpunkte",
+        "Beispiel: Marke $1\\,\\mathrm{cm}$ breit, $r=15\\,\\mathrm{cm}$, $T=0{,}5\\,\\mathrm{s}$: $v=\\frac{2\\pi r}{T}\\approx1{,}9\\,\\mathrm{m/s}$, Durchgang in etwa $5\\,\\mathrm{ms}$ – bei $50\\,\\mathrm{Hz}$ liegen $20\\,\\mathrm{ms}$ zwischen zwei Messpunkten",
+        "Abhilfe: Abtastrate erhöhen, Marke verbreitern oder näher an die Achse setzen – dort ist die Bahngeschwindigkeit kleiner, die Umlaufdauer dieselbe"
+       ]
+      },
+      {
+       "id": "c1-e-x-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Nach dem Einschalten des Drehtellers werden die Abstände der Peaks zunächst kleiner und bleiben dann gleich. Erläutern Sie, was das für die Auswertung bedeutet.",
+       "e": [
+        "zuerst läuft der Teller hoch: Die Drehung ist noch nicht gleichförmig, jeder Umlauf dauert kürzer als der vorige",
+        "Umlaufdauer, Frequenz und Winkelgeschwindigkeit sind als feste Werte nur für die gleichförmige Kreisbewegung definiert – nur den Abschnitt mit gleichen Abständen auswerten",
+        "für den Hochlauf lässt sich je Umlauf nur eine mittlere Winkelgeschwindigkeit angeben",
+        "Ausblick: Die Änderung von $\\omega$ pro Zeit heißt Winkelbeschleunigung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Kreisbewegung beschreiben",
+   "titel": "Bahn- und Winkelgeschwindigkeit",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c2-e-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Ein $4\\,\\mathrm{m}$ langer Schlagbaum öffnet sich gleichmäßig in $6\\,\\mathrm{s}$ um $90^\\circ$. Erläutern Sie an diesem Beispiel den Unterschied zwischen Bahn- und Winkelgeschwindigkeit.",
+       "e": [
+        "Winkelgeschwindigkeit: Winkel pro Zeit, für den ganzen Baum gleich: $\\omega=\\frac{\\pi/2}{6\\,\\mathrm{s}}\\approx0{,}26\\,\\frac{1}{\\mathrm{s}}$",
+        "Bahngeschwindigkeit: Weg pro Zeit eines einzelnen Punkts, $v=\\omega\\cdot r$ – je weiter außen, desto größer",
+        "Spitze ($r=4\\,\\mathrm{m}$): $v\\approx1{,}05\\,\\mathrm{m/s}$; Punkt bei $1\\,\\mathrm{m}$: $v\\approx0{,}26\\,\\mathrm{m/s}$; an der Achse $v=0$"
+       ]
+      },
+      {
+       "id": "c2-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Zeichnen Sie für drei Punkte, die auf einer Speiche eines drehenden Rades bei $r$, $2r$ und $3r$ liegen, die Geschwindigkeitspfeile.",
+       "e": [
+        "alle Pfeile tangential, also senkrecht zur Speiche, alle in Drehrichtung",
+        "Längen im Verhältnis $1:2:3$, weil $v=\\omega\\cdot r$ und $\\omega$ für alle Punkte gleich ist",
+        "die Pfeilspitzen liegen auf einer Geraden durch die Achse"
+       ]
+      },
+      {
+       "id": "c2-e-1-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Am Äquator dreht sich die Erde schneller als in Hamburg.“",
+       "e": [
+        "mehrdeutig: Die Winkelgeschwindigkeit ist überall gleich, $\\omega=\\frac{2\\pi}{1\\,\\mathrm{d}}\\approx7{,}3\\cdot10^{-5}\\,\\frac{1}{\\mathrm{s}}$",
+        "die Bahngeschwindigkeit ist am Äquator am größten, weil dort der Abstand zur Erdachse am größten ist: etwa $465\\,\\mathrm{m/s}$",
+        "Hamburg ($53{,}5^\\circ$ nördlich) hat nur den Abstand $R\\cdot\\cos(53{,}5^\\circ)$ zur Achse: rund $280\\,\\mathrm{m/s}$",
+        "richtig wäre: Am Äquator bewegt man sich schneller, die Erde dreht sich überall gleich schnell"
+       ]
+      },
+      {
+       "id": "c2-e-1-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Für Punkte auf einem Hubschrauber-Rotorblatt ist die Bahngeschwindigkeit über dem Abstand zur Achse aufgetragen. Die Punkte liegen auf einer Ursprungsgeraden mit der Steigung $40\\,\\frac{1}{\\mathrm{s}}$. Deuten Sie die Darstellung.",
+       "e": [
+        "Ursprungsgerade: $v\\sim r$ – alle Punkte des starren Blatts haben dieselbe Winkelgeschwindigkeit",
+        "die Steigung ist die Winkelgeschwindigkeit $\\omega=40\\,\\frac{1}{\\mathrm{s}}$, also $f\\approx6{,}4\\,\\mathrm{Hz}$ (rund 380 Umdrehungen pro Minute)",
+        "Blattspitze bei $5{,}5\\,\\mathrm{m}$: $v=220\\,\\mathrm{m/s}$, fast zwei Drittel der Schallgeschwindigkeit",
+        "ein $r$-$\\omega$-Diagramm wäre eine waagerechte Linie"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-e-2-1",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "In der Kurve einer 400-m-Bahn laufen zwei Sprinterinnen auf Bahn 1 ($r\\approx36{,}8\\,\\mathrm{m}$) und Bahn 8 ($r\\approx45{,}2\\,\\mathrm{m}$) genau nebeneinander. Bestimmen Sie, um wie viel Prozent die äußere schneller sein muss.",
+       "e": [
+        "um etwa $23\\,\\%$",
+        "nebeneinander heißt: Beide überstreichen in derselben Zeit denselben Winkel um den Kurvenmittelpunkt – gleiche Winkelgeschwindigkeit",
+        "$v=\\omega\\cdot r$: $\\frac{v_8}{v_1}=\\frac{45{,}2\\,\\mathrm{m}}{36{,}8\\,\\mathrm{m}}\\approx1{,}23$",
+        "gleich schnelle Läuferinnen bleiben deshalb nicht nebeneinander – daher die versetzten Startpositionen"
+       ]
+      },
+      {
+       "id": "c2-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin montiert den Magneten ihres Fahrradtachos an einer Speiche nahe der Nabe ($r=10\\,\\mathrm{cm}$) statt am Felgenrand und gibt deshalb im Tacho den Umfang des Kreises ein, auf dem der Magnet läuft. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Tacho misst nur die Zeit zwischen zwei Magnetdurchgängen, also die Umlaufdauer $T$ – und die ist für jeden Punkt des Rades gleich",
+        "die Fahrgeschwindigkeit ist die Bahngeschwindigkeit des Reifens um die Achse (Rollen ohne Rutschen): $v=\\frac{u_{Reifen}}{T}$",
+        "mit dem kleinen Umfang zeigt der Tacho bei einem Rad mit $r\\approx35\\,\\mathrm{cm}$ nur etwa $29\\,\\%$ des wahren Werts an, z. B. $5{,}7$ statt $20\\,\\mathrm{km/h}$",
+        "die Lage des Magneten ist egal; einzugeben ist der Abrollumfang des Reifens"
+       ]
+      },
+      {
+       "id": "c2-e-2-3",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "In der Videoanalyse eines drehenden Rades legt ein Punkt im Abstand $12\\,\\mathrm{cm}$ von der Achse in $0{,}20\\,\\mathrm{s}$ einen Bogen von $30\\,\\mathrm{cm}$ zurück, ein zweiter Punkt in derselben Zeit $45\\,\\mathrm{cm}$. Bestimmen Sie den Abstand des zweiten Punkts von der Achse.",
+       "e": [
+        "$r_2=18\\,\\mathrm{cm}$",
+        "beide Punkte haben dieselbe Winkelgeschwindigkeit, also gilt Bogen $\\sim r$: $r_2=12\\,\\mathrm{cm}\\cdot\\frac{45}{30}$",
+        "ausführlich: $\\omega=\\frac{0{,}30\\,\\mathrm{m}}{0{,}12\\,\\mathrm{m}\\cdot0{,}20\\,\\mathrm{s}}=12{,}5\\,\\frac{1}{\\mathrm{s}}$, $v_2=2{,}25\\,\\mathrm{m/s}$, $r_2=\\frac{v_2}{\\omega}$",
+        "Voraussetzung: starres Rad, beide Punkte auf demselben Körper"
+       ]
+      },
+      {
+       "id": "c2-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Kreissägeblatt mit $250\\,\\mathrm{mm}$ Durchmesser ist für höchstens $5000$ Umdrehungen pro Minute zugelassen. Beurteilen Sie die Aussage: „Ein gleichartiges Blatt mit $350\\,\\mathrm{mm}$ Durchmesser darf dann ebenfalls mit $5000$ Umdrehungen pro Minute laufen.“",
+       "e": [
+        "nicht zulässig: Belastet wird das Blatt durch die Randgeschwindigkeit, und die ist bei gleicher Drehzahl proportional zum Durchmesser, $v=\\pi\\cdot d\\cdot f$",
+        "$250\\,\\mathrm{mm}$: $v\\approx65\\,\\mathrm{m/s}$; $350\\,\\mathrm{mm}$: $v\\approx92\\,\\mathrm{m/s}$, also $40\\,\\%$ mehr",
+        "für dieselbe Randgeschwindigkeit höchstens etwa $3600$ Umdrehungen pro Minute",
+        "deshalb trägt jedes Sägeblatt seine eigene Höchstdrehzahl"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-e-3-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Am Fahrrad treibt ein Kettenblatt mit $44$ Zähnen über die Kette ein Ritzel mit $11$ Zähnen an. Begründen Sie, wie sich die Winkelgeschwindigkeiten von Kettenblatt und Ritzel zueinander verhalten.",
+       "e": [
+        "das Ritzel dreht sich viermal so schnell: $\\omega_R=4\\cdot\\omega_K$",
+        "die Kette läuft überall gleich schnell: Kettenblatt und Ritzel haben am Zahnkranz dieselbe Bahngeschwindigkeit – hier gleiches $v$, verschiedenes $\\omega$",
+        "$v=\\omega\\cdot r$, und bei gleichem Zahnabstand ist $r$ proportional zur Zähnezahl: $\\frac{\\omega_R}{\\omega_K}=\\frac{r_K}{r_R}=\\frac{44}{11}$",
+        "bei 90 Kurbelumdrehungen pro Minute dreht das Hinterrad 360-mal pro Minute; mit $70\\,\\mathrm{cm}$ Raddurchmesser sind das etwa $47\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "c2-e-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Bei einer Kreisbewegung ist ein Körper weiter außen immer schneller.“",
+       "e": [
+        "gilt nur für Punkte eines starren Körpers mit gemeinsamem $\\omega$: dann $v=\\omega\\cdot r$",
+        "Gegenbeispiel Planeten: Die Erde umläuft die Sonne mit etwa $30\\,\\mathrm{km/s}$, der weit äußere Neptun nur mit etwa $5\\,\\mathrm{km/s}$",
+        "die Planeten bilden keinen starren Körper; jeder hat seine eigene, nach außen stark abnehmende Winkelgeschwindigkeit (Neptun: $T\\approx165$ Jahre)",
+        "$v=\\omega\\cdot r$ gilt für jeden einzelnen Körper weiterhin, nur ist $\\omega$ nicht für alle gleich"
+       ]
+      },
+      {
+       "id": "c2-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Fahrrad fährt mit $5\\,\\mathrm{m/s}$. Beurteilen Sie die Aussage: „Alle Punkte auf dem Reifen bewegen sich gleich schnell.“",
+       "e": [
+        "gilt nur gegenüber der Radachse: Dort hat jeder Punkt des Reifens die Bahngeschwindigkeit $5\\,\\mathrm{m/s}$",
+        "gegenüber der Straße kommt die Fahrgeschwindigkeit hinzu (Geschwindigkeiten vektoriell addieren)",
+        "oberster Punkt: $5\\,\\mathrm{m/s}+5\\,\\mathrm{m/s}=10\\,\\mathrm{m/s}$; unterster Punkt: $5\\,\\mathrm{m/s}-5\\,\\mathrm{m/s}=0$ – er ruht kurz auf der Straße",
+        "deshalb wirkt am rollenden Rad Haftreibung, nicht Gleitreibung; auf Fotos verschwimmen die Speichen oben, unten sind sie scharf"
+       ]
+      },
+      {
+       "id": "c2-e-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Eine Festplatte dreht sich mit konstanter Winkelgeschwindigkeit, eine Musik-CD wird dagegen mit konstanter Bahngeschwindigkeit ($1{,}3\\,\\mathrm{m/s}$) unter dem Laser gelesen. Vergleichen Sie beide Verfahren.",
+       "e": [
+        "Festplatte: Drehzahl fest, $v=\\omega\\cdot r$ wächst nach außen – außen laufen mehr Daten pro Sekunde unter dem Kopf durch",
+        "CD: $v$ fest, also $f=\\frac{v}{2\\pi r}\\sim\\frac{1}{r}$: innen ($r=25\\,\\mathrm{mm}$) rund $500$, außen ($r=58\\,\\mathrm{mm}$) rund $210$ Umdrehungen pro Minute",
+        "Vorteil CD: gleichmäßiger Datenstrom für die Musik; Nachteil: Der Motor muss ständig nachregeln, Sprünge brauchen Zeit",
+        "Vorteil Festplatte: kein Nachregeln, schneller Zugriff; dafür hängt die Datenrate von der Spur ab"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c2-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie mit Drehteller und Lichtsonde ein Experiment, das zeigt, dass zwei Punkte des Tellers dieselbe Winkelgeschwindigkeit, aber verschiedene Bahngeschwindigkeiten haben.",
+       "e": [
+        "zwei gleich breite Reflexmarken bei verschiedenen Radien, z. B. $5\\,\\mathrm{cm}$ und $15\\,\\mathrm{cm}$; zwei Sonden oder nacheinander bei unveränderter Motoreinstellung",
+        "gleiche Peakabstände: gleiche Umlaufdauer, also gleiches $\\omega$",
+        "Peakbreite: Die Marke braucht zum Vorbeilaufen $\\Delta t=\\frac{b}{v}$ – außen kürzere Peaks, also größeres $v$",
+        "Auswertung: $v=\\frac{b}{\\Delta t}$ mit $\\omega\\cdot r$ vergleichen; dafür hohe Abtastrate wählen"
+       ]
+      },
+      {
+       "id": "c2-e-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Sie bestimmen die Bahngeschwindigkeit einer $2{,}0\\,\\mathrm{cm}$ breiten Marke bei $r=15\\,\\mathrm{cm}$ aus der Peakbreite von $40\\,\\mathrm{ms}$ zu $0{,}50\\,\\mathrm{m/s}$; die Umlaufdauer beträgt $1{,}2\\,\\mathrm{s}$. Beurteilen Sie das Ergebnis.",
+       "e": [
+        "deutlich zu klein: $v=\\frac{2\\pi r}{T}\\approx0{,}79\\,\\mathrm{m/s}$, die Peakbreite liefert über $35\\,\\%$ weniger",
+        "die Sonde erfasst einen Lichtfleck endlicher Breite: Der Peak beginnt, bevor die Marke genau vor der Sonde ist, und endet danach – wirksam sind hier etwa $3\\,\\mathrm{cm}$ statt $2\\,\\mathrm{cm}$",
+        "dazu die Abtastrate: Bei $50\\,\\mathrm{Hz}$ besteht ein Peak von $40\\,\\mathrm{ms}$ aus nur zwei bis drei Messpunkten, seine Breite ist auf etwa $\\pm20\\,\\mathrm{ms}$ unsicher",
+        "Abhilfe: Sonde dicht an die Marke, höhere Abtastrate, breitere Marke – oder $v$ aus $T$ und $r$ bestimmen"
+       ]
+      },
+      {
+       "id": "c2-e-x-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie Sie mit einer Videoanalyse die Bahngeschwindigkeit eines Punkts am Rand eines drehenden Rades bestimmen.",
+       "e": [
+        "Kamera auf dem Stativ, Blickrichtung senkrecht zur Radebene; Maßstab in der Radebene (z. B. bekannter Durchmesser)",
+        "Punkt Bild für Bild markieren; aus der Zahl der Bilder für einen Umlauf $T$ bestimmen, dann $v=\\frac{2\\pi r}{T}$",
+        "oder direkt: Weg zwischen zwei Bildern durch die Zeit zwischen den Bildern – bei kleinen Winkeln ist die Sehne fast so lang wie der Bogen",
+        "hohe Bildrate und kurze Belichtungszeit gegen Bewegungsunschärfe"
+       ]
+      },
+      {
+       "id": "c2-e-x-4",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Die Lichtsonde liefert $\\omega=5{,}2\\,\\frac{1}{\\mathrm{s}}$, die Videoanalyse für einen Punkt bei $r=15\\,\\mathrm{cm}$ die Bahngeschwindigkeit $0{,}70\\,\\mathrm{m/s}$. Beurteilen Sie die Übereinstimmung.",
+       "e": [
+        "$\\omega\\cdot r\\approx0{,}78\\,\\mathrm{m/s}$: Das Video liefert etwa $10\\,\\%$ weniger – mehr als zufällige Streuung",
+        "Sehne statt Bogen erklärt das nicht: Bei 25 Bildern pro Sekunde dreht sich das Rad zwischen zwei Bildern um etwa $12^\\circ$, die Sehne ist nur $0{,}2\\,\\%$ kürzer",
+        "wahrscheinlicher: Maßstab nicht in der Radebene oder schräger Blickwinkel, sodass Strecken verkürzt erscheinen; auch $r$ bis zur Mitte der Marke prüfen",
+        "Abhilfe: Maßstab direkt am Rad anbringen, Kamera senkrecht ausrichten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Zentripetalkraft",
+   "titel": "Warum eine Zentripetalkraft nötig ist",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c3-e-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Körper bewegt sich mit konstantem Betrag der Geschwindigkeit auf einer Kreisbahn. Begründen Sie, dass er trotzdem beschleunigt wird.",
+       "e": [
+        "die Geschwindigkeit ist eine gerichtete Größe; auf der Kreisbahn ändert sich ihre Richtung ständig (sie zeigt immer tangential)",
+        "Beschleunigung ist jede Änderung der Geschwindigkeit pro Zeit – auch eine reine Richtungsänderung",
+        "nach dem Trägheitsprinzip bewegt sich ein Körper ohne resultierende Kraft geradlinig; die Kreisbahn braucht also eine resultierende Kraft, die Zentripetalkraft"
+       ],
+       "fv": "„Konstantes Tempo, also keine Beschleunigung.“"
+      },
+      {
+       "id": "c3-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Konstruieren Sie für einen Körper auf einer Kreisbahn aus den Geschwindigkeitspfeilen an zwei nahe benachbarten Punkten die Geschwindigkeitsänderung $\\Delta\\vec v$.",
+       "e": [
+        "beide Pfeile gleich lang, tangential, um den überstrichenen Winkel gegeneinander gedreht",
+        "beide Pfeile mit dem Anfang in denselben Punkt verschieben; $\\Delta\\vec v$ zeigt von der Spitze von $\\vec v_1$ zur Spitze von $\\vec v_2$",
+        "für nahe Punkte steht $\\Delta\\vec v$ fast senkrecht auf $\\vec v$ und zeigt zum Kreismittelpunkt",
+        "Beschleunigung und resultierende Kraft haben die Richtung von $\\Delta\\vec v$: zur Mitte"
+       ]
+      },
+      {
+       "id": "c3-e-1-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Beim Trennschleifen fliegt eine Funkengarbe von der rotierenden Scheibe weg. Begründen Sie, in welche Richtung die Funken fliegen.",
+       "e": [
+        "tangential zur Scheibe an der Stelle, an der sie sich lösen (an der Schnittstelle), in Drehrichtung",
+        "solange ein Teilchen mitgeführt wird, zwingt eine Kraft zur Mitte es auf die Kreisbahn; nach dem Ablösen fehlt sie",
+        "nach dem Trägheitsprinzip fliegt es mit seiner momentanen Geschwindigkeit geradeaus weiter – nicht radial nach außen",
+        "deshalb stellt man die Schutzhaube so ein, dass die Garbe vom Körper weg zeigt"
+       ]
+      },
+      {
+       "id": "c3-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Fahrgast sagt: „Wenn der Bus durch eine Kurve fährt, werde ich nach außen gedrückt – also wirkt auf mich eine Kraft nach außen.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "im Bezugssystem der Straße falsch: Kein Körper drückt oder zieht den Fahrgast nach außen",
+        "der Fahrgast bewegt sich nach dem Trägheitsprinzip geradeaus weiter, während der Bus abbiegt – gegenüber dem Bus rutscht er nach außen",
+        "erst wenn Sitz, Seitenwand oder Haltestange ihn nach innen drücken, folgt er der Kurve; diese Kraft nach innen spürt er",
+        "„Fliehkraft“ beschreibt dieses Gefühl, ist im ruhenden System aber keine Kraft"
+       ],
+       "fv": "„Die Fliehkraft zieht nach außen.“"
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin zeichnet für einen Stein, der an einer Schnur waagerecht im Kreis geschleudert wird, die Schnurkraft nach innen und eine gleich große Zentrifugalkraft nach außen ein, „damit der Stein im Gleichgewicht ist“. Nehmen Sie Stellung.",
+       "e": [
+        "Widerspruch: Im Kräftegleichgewicht bewegte sich der Stein nach dem Trägheitsprinzip geradlinig weiter, nicht auf dem Kreis",
+        "für die Kreisbahn braucht er eine resultierende Kraft zur Mitte; auf ihn wirken nur die Schnurkraft und die Gewichtskraft",
+        "eine Kraft nach außen gibt es am Stein nicht; nach außen zieht der Stein an der Schnur und damit an der Hand (Wechselwirkungsprinzip)"
+       ],
+       "fv": "„Kreisbewegung ist ein Gleichgewicht aus Zentripetal- und Zentrifugalkraft.“"
+      },
+      {
+       "id": "c3-e-2-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Eine Kugel rollt auf einer glatten, waagerechten Tischplatte. Beschreiben Sie, wie Sie sie durch Pusten mit einem Strohhalm auf eine Kreisbahn zwingen könnten.",
+       "e": [
+        "ständig pusten, und zwar immer senkrecht zur momentanen Bewegungsrichtung, zum Mittelpunkt des gewünschten Kreises",
+        "gleichmäßig stark pusten: Dann bleibt das Tempo gleich, nur die Richtung ändert sich",
+        "Pusten mit einer Komponente in Bewegungsrichtung macht die Kugel schneller; einmaliges Pusten knickt die Bahn nur ab, danach rollt sie wieder geradeaus",
+        "zeigt: Die Kreisbahn braucht eine ständig wirkende Kraft zur Mitte, keine Kraft in Bewegungsrichtung"
+       ]
+      },
+      {
+       "id": "c3-e-2-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Begründen Sie mit dem Begriff der Arbeit, dass die Zentripetalkraft den Betrag der Geschwindigkeit nicht ändert.",
+       "e": [
+        "die Zentripetalkraft steht in jedem Moment senkrecht zur Bewegungsrichtung",
+        "Arbeit verrichtet nur die Kraftkomponente in Wegrichtung; die ist hier null, also $W=0$",
+        "ohne Arbeit ändert sich die kinetische Energie nicht, also auch nicht der Betrag $v$ – nur die Richtung",
+        "zeigt eine Kraft schräg, zerlegt man sie: Die tangentiale Komponente ändert den Betrag, die radiale die Richtung"
+       ]
+      },
+      {
+       "id": "c3-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Zug fährt mit konstant $80\\,\\mathrm{km/h}$ durch eine Kurve. Beurteilen Sie die Aussage: „Der Tacho zeigt einen festen Wert, also ist die resultierende Kraft auf den Zug null.“",
+       "e": [
+        "falsch: Der Tacho zeigt nur den Betrag der Geschwindigkeit",
+        "in der Kurve ändert sich die Richtung ständig, der Zug wird also beschleunigt – zum Kurvenmittelpunkt",
+        "dafür ist eine resultierende Kraft zur Mitte nötig; sie kommt von den Schienen",
+        "null ist die resultierende Kraft nur auf gerader Strecke bei konstantem Tempo"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-e-3-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie mithilfe zweier ähnlicher Dreiecke – eines aus zwei Radien, eines aus zwei Geschwindigkeitspfeilen –, dass für die Zentripetalbeschleunigung $a_Z=\\frac{v^2}{r}$ gilt.",
+       "e": [
+        "in der kurzen Zeit $\\Delta t$ überstreicht der Körper den Winkel $\\Delta\\varphi$ und legt etwa die Strecke $\\Delta s=v\\cdot\\Delta t$ zurück",
+        "Radiendreieck: Schenkel $r$, Basis $\\Delta s$; Geschwindigkeitsdreieck: Schenkel $v$, Basis $|\\Delta\\vec v|$ – beide gleichschenklig mit demselben Winkel $\\Delta\\varphi$ (die Pfeile stehen senkrecht auf den Radien), also ähnlich",
+        "daraus $\\frac{|\\Delta\\vec v|}{v}=\\frac{\\Delta s}{r}=\\frac{v\\cdot\\Delta t}{r}$, also $a_Z=\\frac{|\\Delta\\vec v|}{\\Delta t}=\\frac{v^2}{r}$",
+        "die Näherung „Sehne gleich Bogen“ wird umso genauer, je kleiner $\\Delta t$ ist"
+       ]
+      },
+      {
+       "id": "c3-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Ball an einer Schnur wird über dem Kopf immer schneller im Kreis geschwungen. Beurteilen Sie die Aussage: „Die Schnur zeigt dabei immer genau zum Drehzentrum.“",
+       "e": [
+        "nicht haltbar: Um schneller zu werden, braucht der Ball eine Kraftkomponente in Bewegungsrichtung",
+        "die Schnurkraft hat deshalb zwei Komponenten: zur Mitte (Zentripetalkraft, ändert die Richtung) und tangential nach vorn (ändert den Betrag)",
+        "die Schnur zeigt also etwas vor das Drehzentrum; der Ball läuft der Hand hinterher",
+        "nur bei gleichförmiger Drehung zeigt die Kraft genau zur Mitte (Gewichtskraft und Luftwiderstand vernachlässigt)"
+       ]
+      },
+      {
+       "id": "c3-e-3-3",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Beim waagerechten Wurf und bei der Kreisbewegung wirkt eine Kraft quer zur Anfangsgeschwindigkeit. Begründen Sie, warum das eine Mal eine Parabel, das andere Mal ein Kreis entsteht.",
+       "e": [
+        "Wurf: Die Gewichtskraft behält ihre Richtung; sobald der Körper fällt, hat sie eine Komponente in Bewegungsrichtung – der Betrag von $v$ wächst, die Bahn wird immer steiler",
+        "Kreis: Die Kraft dreht sich mit und bleibt stets senkrecht zu $\\vec v$ – nur die Richtung ändert sich, Tempo und Krümmung bleiben gleich",
+        "am Anfang sind beide Bahnen kaum zu unterscheiden: Im Scheitel passt sich der Parabel ein Kreis mit $r=\\frac{v^2}{g}$ an",
+        "beim Kreis hat die Beschleunigung einen konstanten Betrag, aber wechselnde Richtung – die Formeln der gleichmäßig beschleunigten Bewegung gelten nicht"
+       ]
+      },
+      {
+       "id": "c3-e-3-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Newton beschrieb die Mondbahn als Fall: Der Mond fällt ständig auf die Erde zu und verfehlt sie dabei. Erläutern Sie diese Vorstellung.",
+       "e": [
+        "ohne Kraft liefe der Mond tangential geradeaus weiter und entfernte sich von der Erde",
+        "die Gravitationskraft beschleunigt ihn zur Erde: In jedem kurzen Zeitabschnitt „fällt“ er ein Stück von dieser Geraden weg zur Erde hin",
+        "Vorbeifliegen und Fallen passen gerade so zusammen, dass der Abstand gleich bleibt – die Kreisbahn",
+        "Größenordnung: $a_Z=\\frac{v^2}{r}\\approx2{,}7\\cdot10^{-3}\\,\\mathrm{m/s^2}$, in einer Sekunde nur $\\frac{1}{2}\\cdot a_Z\\cdot t^2\\approx1{,}4\\,\\mathrm{mm}$ Fall"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c3-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Eine Murmel rollt innen an einem Ring mit Lücke entlang. Planen Sie, wie Sie die Richtung, in der sie die Lücke verlässt, zuverlässig festhalten und mit Ihrer Vorhersage vergleichen.",
+       "e": [
+        "vorher auf einem untergelegten Blatt Tangente und Radius am Beginn der Lücke einzeichnen und die eigene Vorhersage markieren",
+        "Bahn festhalten: Zeitlupenvideo senkrecht von oben, oder die Murmel über Kohlepapier rollen lassen",
+        "mehrere Durchläufe mit verschiedenem Tempo: Die Richtung sollte jedes Mal tangential sein, unabhängig vom Tempo",
+        "Lücke an eine andere Stelle drehen: Die Austrittsrichtung dreht sich mit"
+       ]
+      },
+      {
+       "id": "c3-e-x-2",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Im Zeitlupenvideo weicht die Bahn der Murmel nach der Lücke um einige Grad von der eingezeichneten Tangente nach außen ab. Ein Mitschüler sieht darin einen Beleg für die Fliehkraft. Beurteilen Sie seine Deutung.",
+       "e": [
+        "kein Beleg: Eine Kraft nach außen würde die Bahn nach außen krümmen – beobachtet wird eine Gerade mit leicht anderer Richtung",
+        "die Fliehkraft-Vorstellung sagt radial nach außen voraus, also $90^\\circ$ neben der Tangente; einige Grad sind eine Messabweichung",
+        "mögliche Ursachen: Austrittspunkt unsicher (wo verlässt die Murmel die Wand?), schräger Kamerablick, Tisch nicht waagerecht, Ringende nicht exakt rund",
+        "ob die Bahn gerade ist, lässt sich mit der Videoanalyse prüfen"
+       ]
+      },
+      {
+       "id": "c3-e-x-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie Sie mit einer Videoanalyse prüfen, dass sich die Murmel nach der Lücke geradlinig und gleichförmig weiterbewegt.",
+       "e": [
+        "Video senkrecht von oben mit Maßstab in Tischhöhe; die Murmel nach der Lücke Bild für Bild markieren",
+        "geradlinig: Die markierten Punkte liegen auf einer Geraden",
+        "gleichförmig: gleiche Abstände aufeinanderfolgender Punkte, $x(t)$ und $y(t)$ sind näherungsweise Geraden (Rollreibung bremst etwas)",
+        "die Richtung der Geraden mit der Tangente am Austrittspunkt vergleichen (senkrecht zum Radius)"
+       ]
+      },
+      {
+       "id": "c3-e-x-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Mitschüler hält den Murmelversuch für überflüssig: „Dass die Murmel nach außen wegfliegt, sieht man doch.“ Nehmen Sie Stellung.",
+       "e": [
+        "„nach außen“ ist zu ungenau: Auch entlang der Tangente wächst der Abstand zur Mitte – deshalb wirkt die tangentiale Bahn wie „nach außen weg“",
+        "der Versuch entscheidet zwischen zwei Vorhersagen: tangential (Trägheitsprinzip) oder radial (Fliehkraft-Vorstellung)",
+        "dazu müssen Vorhersage und Austrittsrichtung genau festgehalten werden, grobes Hinsehen reicht nicht",
+        "Vorhersagen vorher notieren – sonst passt man die Erinnerung unbemerkt an das Ergebnis an"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Zentripetalkraft",
+   "titel": "Zentripetalkraft und -beschleunigung berechnen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c4-e-1-1",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Eine Hammerwerferin beschleunigt den $4{,}0\\,\\mathrm{kg}$ schweren Hammer auf einem Kreis mit $r=1{,}9\\,\\mathrm{m}$ auf $29\\,\\mathrm{m/s}$. Vergleichen Sie die nötige Zentripetalkraft beim Abwurf mit der Gewichtskraft des Hammers.",
+       "e": [
+        "$F_Z=\\frac{m\\cdot v^2}{r}=\\frac{4{,}0\\,\\mathrm{kg}\\cdot(29\\,\\mathrm{m/s})^2}{1{,}9\\,\\mathrm{m}}\\approx1{,}8\\,\\mathrm{kN}$ (Kreis vereinfacht waagerecht)",
+        "$F_G\\approx39\\,\\mathrm{N}$: Die Zentripetalkraft ist etwa 45-mal so groß",
+        "diese Kraft muss die Werferin über das Seil aufbringen – entsprechend groß ist der Zug an ihren Armen"
+       ]
+      },
+      {
+       "id": "c4-e-1-2",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Prüfen Sie mit einer Einheitenbetrachtung, ob die Formel $F_Z=\\frac{m\\cdot v}{r}$ richtig sein kann.",
+       "e": [
+        "nein: $\\frac{\\mathrm{kg}\\cdot\\mathrm{m/s}}{\\mathrm{m}}=\\mathrm{kg/s}$ ist keine Krafteinheit",
+        "mit $v^2$: $\\frac{\\mathrm{kg}\\cdot\\mathrm{m^2/s^2}}{\\mathrm{m}}=\\mathrm{kg\\cdot m/s^2}=\\mathrm{N}$",
+        "die Einheitenprobe findet fehlende Quadrate, aber keine fehlenden Zahlenfaktoren wie $2\\pi$"
+       ]
+      },
+      {
+       "id": "c4-e-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "In einer ringförmigen Raumstation ($r=100\\,\\mathrm{m}$) soll am Außenring eine Zentripetalbeschleunigung von $g$ herrschen. Bestimmen Sie die nötige Umlaufdauer.",
+       "e": [
+        "$T\\approx20\\,\\mathrm{s}$",
+        "$a_Z=\\omega^2\\cdot r=g\\Rightarrow\\omega=\\sqrt{\\frac{g}{r}}\\approx0{,}31\\,\\frac{1}{\\mathrm{s}}$, $T=\\frac{2\\pi}{\\omega}$",
+        "der Boden muss die Bewohner mit $F_N=m\\cdot g$ zur Mitte drücken – das fühlt sich an wie Stehen auf der Erde („künstliche Schwerkraft“)"
+       ]
+      },
+      {
+       "id": "c4-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Hersteller wirbt: „Unsere Salatschleuder ($r=12\\,\\mathrm{cm}$) erreicht bei $300$ Umdrehungen pro Minute die 50-fache Erdbeschleunigung.“ Beurteilen Sie die Angabe.",
+       "e": [
+        "übertrieben: $\\omega=2\\pi\\cdot5\\,\\mathrm{Hz}\\approx31{,}4\\,\\frac{1}{\\mathrm{s}}$, $a_Z=\\omega^2\\cdot r\\approx118\\,\\mathrm{m/s^2}$, also etwa $12\\,g$",
+        "für $50\\,g$ bräuchte man rund $610$ Umdrehungen pro Minute – wegen $a_Z\\sim f^2$ etwa die doppelte Drehzahl",
+        "auch dann gälte der Wert nur am äußersten Rand; weiter innen ist $a_Z$ kleiner"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Kind ($25\\,\\mathrm{kg}$) sitzt $1{,}5\\,\\mathrm{m}$ von der Achse auf einem Karussell, das sich alle $4{,}0\\,\\mathrm{s}$ einmal dreht. Ein Schüler rechnet $F_Z=m\\cdot f^2\\cdot r\\approx2{,}3\\,\\mathrm{N}$ und folgert, das Kind müsse sich kaum festhalten. Nehmen Sie Stellung.",
+       "e": [
+        "Fehler: In die Formel gehört die Winkelgeschwindigkeit $\\omega=2\\pi\\cdot f$, nicht $f$ – das Ergebnis ist um den Faktor $4\\pi^2\\approx39{,}5$ zu klein",
+        "richtig: $\\omega=\\frac{2\\pi}{4{,}0\\,\\mathrm{s}}\\approx1{,}57\\,\\frac{1}{\\mathrm{s}}$, $F_Z=m\\cdot\\omega^2\\cdot r\\approx93\\,\\mathrm{N}$",
+        "das ist gut ein Drittel der Gewichtskraft von $245\\,\\mathrm{N}$ – Festhalten ist sinnvoll",
+        "Plausibilität: $2{,}3\\,\\mathrm{N}$ entsprächen der Gewichtskraft von knapp $240\\,\\mathrm{g}$"
+       ]
+      },
+      {
+       "id": "c4-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Körper läuft gleichförmig mit $v=4{,}0\\,\\mathrm{m/s}$ auf einem Kreis mit $r=2{,}0\\,\\mathrm{m}$. Vergleichen Sie seine mittlere Beschleunigung während einer Viertelumdrehung mit der Zentripetalbeschleunigung.",
+       "e": [
+        "Viertelumdrehung: Die Geschwindigkeit dreht sich um $90^\\circ$, $|\\Delta\\vec v|=\\sqrt{2}\\cdot v\\approx5{,}66\\,\\mathrm{m/s}$",
+        "Dauer $\\Delta t=\\frac{\\pi\\cdot r}{2\\cdot v}\\approx0{,}785\\,\\mathrm{s}$, mittlere Beschleunigung $\\frac{|\\Delta\\vec v|}{\\Delta t}\\approx7{,}2\\,\\mathrm{m/s^2}$",
+        "$a_Z=\\frac{v^2}{r}=8{,}0\\,\\mathrm{m/s^2}$: Der Mittelwert erreicht nur $90\\,\\%$ davon",
+        "Grund: Über eine Viertelumdrehung zeigen die Beschleunigungen in verschiedene Richtungen; je kürzer das Zeitintervall, desto näher kommt man an $a_Z$ (halbe Umdrehung: nur $64\\,\\%$)"
+       ]
+      },
+      {
+       "id": "c4-e-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Schätzen Sie ab, um wie viel die Erddrehung die Anzeige einer Personenwaage am Äquator für eine Person mit $70\\,\\mathrm{kg}$ verringert.",
+       "e": [
+        "um etwa $0{,}24\\,\\mathrm{kg}$, also rund $0{,}35\\,\\%$",
+        "am Äquator läuft die Person auf einem Kreis mit $R\\approx6378\\,\\mathrm{km}$ und $T\\approx1\\,\\mathrm{d}$: $a_Z=\\omega^2\\cdot R\\approx0{,}034\\,\\mathrm{m/s^2}$",
+        "die Waage zeigt die Normalkraft an; für die Kreisbahn muss die Gewichtskraft die Normalkraft um $F_Z$ übertreffen: $F_G-F_N=m\\cdot a_Z\\approx2{,}4\\,\\mathrm{N}$",
+        "an den Polen entfällt der Effekt; die Abplattung der Erde verstärkt den Unterschied noch"
+       ]
+      },
+      {
+       "id": "c4-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Die ISS umkreist die Erde in $92{,}7\\,\\mathrm{min}$ im Abstand von $6771\\,\\mathrm{km}$ vom Erdmittelpunkt. Beurteilen Sie mithilfe ihrer Zentripetalbeschleunigung die Aussage: „In der ISS gibt es keine Schwerkraft.“",
+       "e": [
+        "$\\omega=\\frac{2\\pi}{92{,}7\\cdot60\\,\\mathrm{s}}\\approx1{,}13\\cdot10^{-3}\\,\\frac{1}{\\mathrm{s}}$, $a_Z=\\omega^2\\cdot r\\approx8{,}6\\,\\mathrm{m/s^2}$ – fast $90\\,\\%$ von $g$",
+        "diese Beschleunigung bewirkt die Gravitationskraft der Erde; sie ist in $400\\,\\mathrm{km}$ Höhe also nur wenig schwächer als am Boden",
+        "die Aussage ist falsch: Die ISS und alles darin werden von der Gravitation ständig auf die Kreisbahn gezwungen",
+        "„schwerelos“ heißt nur: Alles in der ISS erfährt dieselbe Beschleunigung, nichts drückt auf eine Unterlage"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-e-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Untersuchen Sie die Randfälle $r\\to0$ und $r\\to\\infty$ für die beiden Formeln $F_Z=\\frac{m\\cdot v^2}{r}$ und $F_Z=m\\cdot\\omega^2\\cdot r$.",
+       "e": [
+        "beide Formeln sind gleichwertig ($v=\\omega\\cdot r$); die Randfälle unterscheiden sich, weil jeweils eine andere Größe festgehalten wird",
+        "feste Bahngeschwindigkeit: $F_Z\\sim\\frac{1}{r}$; $r\\to0$ hieße, mit vollem Tempo auf der Stelle zu wenden – unbegrenzt große Kraft; $r\\to\\infty$ ist die Gerade, $F_Z\\to0$",
+        "feste Winkelgeschwindigkeit (Punkte einer Scheibe): $F_Z\\sim r$; an der Achse ruht der Punkt, $F_Z=0$; nach außen wächst $F_Z$ ohne Grenze",
+        "Folgerung: „$F_Z$ wird bei größerem $r$ kleiner“ ist ohne Angabe der festgehaltenen Größe weder richtig noch falsch"
+       ]
+      },
+      {
+       "id": "c4-e-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "In einer Forschungszentrifuge liegt eine Person mit dem Kopf zur Achse ($r=4\\,\\mathrm{m}$) und den Füßen außen ($r=6\\,\\mathrm{m}$); $T=2{,}5\\,\\mathrm{s}$. Beurteilen Sie das Modell, die Person als Massenpunkt bei $5\\,\\mathrm{m}$ zu behandeln.",
+       "e": [
+        "für die gesamte nötige Zentripetalkraft brauchbar (genau, wenn man den Schwerpunkt nimmt): $a_Z\\approx32\\,\\mathrm{m/s^2}\\approx3{,}2\\,g$",
+        "aber $a_Z=\\omega^2\\cdot r$ ändert sich über den Körper stark: am Kopf etwa $2{,}6\\,g$, an den Füßen etwa $3{,}9\\,g$ – dort $50\\,\\%$ mehr",
+        "für Wirkungen im Körper (Blut sackt in die Beine) ist das Massenpunktmodell ungeeignet",
+        "das Modell passt, wenn die Ausdehnung klein gegen den Radius ist – deshalb haben große Zentrifugen lange Arme"
+       ]
+      },
+      {
+       "id": "c4-e-3-3",
+       "art": "Bedeutung erläutern",
+       "k": "B",
+       "f": "Auf einer Laborzentrifuge steht „max. $15\\,000\\,\\mathrm{min^{-1}}$ / $21\\,000\\times g$“. Erläutern Sie, warum Laborvorschriften die Zentrifugation in Vielfachen von $g$ angeben und nicht in Umdrehungen pro Minute.",
+       "e": [
+        "für die Trennung entscheidend ist die Beschleunigung der Probe $a_Z=\\omega^2\\cdot r$, nicht die Drehzahl allein",
+        "aus den Angaben: $r=\\frac{a_Z}{\\omega^2}=\\frac{21\\,000\\cdot9{,}81\\,\\mathrm{m/s^2}}{(2\\pi\\cdot250\\,\\mathrm{Hz})^2}\\approx8{,}3\\,\\mathrm{cm}$",
+        "ein Rotor mit $r=5\\,\\mathrm{cm}$ erreicht bei derselben Drehzahl nur etwa $12\\,600\\times g$",
+        "die Angabe in Vielfachen von $g$ macht eine Vorschrift auf Geräte mit anderem Rotor übertragbar"
+       ]
+      },
+      {
+       "id": "c4-e-3-4",
+       "art": "Modellieren",
+       "k": "K",
+       "f": "Schätzen Sie ab, welche Zentripetalkraft ein Eisschnellläufer in der Kurve aufbringen muss.",
+       "e": [
+        "Annahmen offenlegen: $m\\approx75\\,\\mathrm{kg}$, $v\\approx50\\,\\mathrm{km/h}\\approx13{,}9\\,\\mathrm{m/s}$, Kurvenradius der Innenbahn etwa $26\\,\\mathrm{m}$",
+        "$F_Z=\\frac{m\\cdot v^2}{r}\\approx560\\,\\mathrm{N}$, etwa drei Viertel der Gewichtskraft",
+        "die Kraft kommt vom Eis über die Kufen",
+        "Unsicherheit: $v$ geht quadratisch ein – $10\\,\\%$ mehr Tempo bedeuten gut $20\\,\\%$ mehr Kraft"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c4-e-x-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine 3-achsige Beschleunigungssonde liegt flach auf dem gleichmäßig drehenden Teller, ihre $x$-Achse zeigt zur Drehachse. Geben Sie an, was die drei Achsen anzeigen.",
+       "e": [
+        "$x$ (radial): einen konstanten Wert $a_Z=\\omega^2\\cdot r$ – die Beschleunigung zur Mitte",
+        "$y$ (tangential): etwa null, solange die Drehzahl konstant ist; beim Hochfahren nicht",
+        "$z$ (senkrecht): wie in Ruhe, je nach Einstellung „mit $g$“ etwa $9{,}81\\,\\mathrm{m/s^2}$ oder „ohne $g$“ null – die Drehung ändert daran nichts",
+        "kleine Schwankungen durch Unwucht und Motorvibrationen"
+       ]
+      },
+      {
+       "id": "c4-e-x-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Auf einem Drehteller ist ein Wagen über einen Federkraftmesser mit der Drehachse verbunden. Planen Sie, wie Sie die angezeigte Kraft mit $F_Z=m\\cdot\\omega^2\\cdot r$ vergleichen.",
+       "e": [
+        "Masse des Wagens wiegen, Umlaufdauer mit der Lichtsonde über viele Umläufe messen",
+        "$r$ während der Drehung bestimmen (bis zum Schwerpunkt des Wagens): Die Feder dehnt sich, der Radius wird größer als in Ruhe",
+        "den mitdrehenden Kraftmesser per Zeitlupenvideo ablesen",
+        "Reibung des Wagens klein halten, sonst liefert sie einen Teil der Zentripetalkraft"
+       ]
+      },
+      {
+       "id": "c4-e-x-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Sie prüfen $a_Z=\\frac{4\\pi^2\\cdot r}{T^2}$ mit Beschleunigungssonde, Maßband und Stoppuhr. Beurteilen Sie, welche Größe Sie am genauesten messen müssen.",
+       "e": [
+        "die Umlaufdauer: Sie geht quadratisch ein – $2\\,\\%$ Fehler in $T$ ergeben etwa $4\\,\\%$ Fehler in $a_Z$",
+        "$r$ geht nur linear ein, ist aber oft unsicher, weil die Lage des Sensors im Gehäuse unbekannt ist",
+        "$T$ deshalb über viele Umläufe messen, besser mit der Lichtsonde als mit der Stoppuhr"
+       ]
+      },
+      {
+       "id": "c4-e-x-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Zwei Gruppen messen bei gleicher Drehzahl und gleichem Radius; eine klebt auf ihre Sonde zusätzlich $200\\,\\mathrm{g}$. Sagen Sie begründet voraus, wie sich die angezeigten Beschleunigungen unterscheiden.",
+       "e": [
+        "gar nicht: $a_Z=\\omega^2\\cdot r$ hängt nicht von der Masse ab",
+        "die nötige Zentripetalkraft wächst dagegen mit der Masse: Die Befestigung muss die schwerere Sonde stärker halten",
+        "läuft der Motor unter der Last langsamer, sinkt $a_Z$ – deshalb $T$ in beiden Fällen messen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Zentripetalkraft",
+   "titel": "Welche Kräfte die Zentripetalkraft liefern",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c5-e-1-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Geben Sie jeweils an, welche Kraft die Zentripetalkraft liefert: bei der Roulettekugel, die außen am Kessel entlangläuft, bei einer Läuferin in der Stadionkurve und bei einem Ball, der an einer Schnur im Kreis geschleudert wird.",
+       "e": [
+        "Roulettekugel: die Normalkraft der Kesselwand, die die Kugel nach innen drückt",
+        "Läuferin: die Haftreibungskraft des Bodens auf die Schuhe, zur Kurvenmitte",
+        "Ball: die Schnurkraft (genauer die Resultierende aus Schnur- und Gewichtskraft)",
+        "jedes Mal eine bekannte Kraft – „Zentripetalkraft“ benennt ihre Rolle, keine neue Kraftart"
+       ]
+      },
+      {
+       "id": "c5-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Kind sitzt, ohne sich festzuhalten, auf einer gleichmäßig drehenden Drehscheibe. Zeichnen Sie alle Kräfte ein, die auf das Kind wirken.",
+       "e": [
+        "Gewichtskraft $F_G$ senkrecht nach unten, Normalkraft $F_N$ der Scheibe senkrecht nach oben, gleich groß",
+        "Haftreibungskraft der Scheibe waagerecht zur Drehachse",
+        "Resultierende = Haftreibungskraft = Zentripetalkraft; kein zusätzlicher Pfeil $F_Z$, keine Kraft nach außen",
+        "das Kind rutscht, sobald $m\\cdot\\omega^2\\cdot r>\\mu_H\\cdot m\\cdot g$"
+       ]
+      },
+      {
+       "id": "c5-e-1-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Ein Wagen ist über eine Schraubenfeder mit der Achse eines Drehtellers verbunden. Sagen Sie begründet voraus, was mit der Feder geschieht, wenn der Teller schneller dreht.",
+       "e": [
+        "die Feder wird länger",
+        "die Federkraft liefert die Zentripetalkraft $F_Z=m\\cdot\\omega^2\\cdot r$; größeres $\\omega$ verlangt eine größere Kraft, also eine stärkere Dehnung",
+        "dadurch wächst auch $r$ – die nötige Kraft steigt noch etwas mehr",
+        "die Feder wirkt so als Kraftmesser für die Zentripetalkraft"
+       ]
+      },
+      {
+       "id": "c5-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Auf einen Satelliten wirken die Gravitationskraft und die Zentripetalkraft.“",
+       "e": [
+        "falsch: Auf den Satelliten wirkt nur die Gravitationskraft der Erde",
+        "sie ist die Zentripetalkraft – „Zentripetalkraft“ ist die Rolle, die sie hier spielt",
+        "addiert man beide, zählt man dieselbe Kraft doppelt"
+       ],
+       "fv": "Die Zentripetalkraft als zusätzliche Kraft neben den wirklich wirkenden Kräften einzeichnen."
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-e-2-1",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Ein Klotz ($0{,}20\\,\\mathrm{kg}$) liegt $25\\,\\mathrm{cm}$ von der Achse auf einem Drehteller und ist mit einem gespannten Gummiband an der Achse befestigt, das ihn mit $0{,}30\\,\\mathrm{N}$ nach innen zieht ($\\mu_H=0{,}40$). Bestimmen Sie die größte Winkelgeschwindigkeit, bei der er nicht rutscht.",
+       "e": [
+        "$\\omega_{max}\\approx4{,}7\\,\\frac{1}{\\mathrm{s}}$",
+        "Gummiband und Haftreibung ziehen beide zur Mitte und liefern zusammen die Zentripetalkraft: $F_{Gummi}+\\mu_H\\cdot m\\cdot g=m\\cdot\\omega_{max}^2\\cdot r$",
+        "$0{,}30\\,\\mathrm{N}+0{,}78\\,\\mathrm{N}\\approx1{,}08\\,\\mathrm{N}$, $\\omega_{max}=\\sqrt{\\frac{1{,}08\\,\\mathrm{N}}{0{,}20\\,\\mathrm{kg}\\cdot0{,}25\\,\\mathrm{m}}}$",
+        "ohne Gummiband wären es nur etwa $4{,}0\\,\\frac{1}{\\mathrm{s}}$; das Gummiband behält seine Kraft, solange der Klotz nicht rutscht"
+       ]
+      },
+      {
+       "id": "c5-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für einen Achterbahnwagen auf einer Kuppe ($r=20\\,\\mathrm{m}$, $v=12\\,\\mathrm{m/s}$) rechnet ein Schüler $F_N=F_G+F_Z$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Auf der Kuppe liegt der Kreismittelpunkt unten, die Resultierende muss nach unten zeigen: $F_G-F_N=F_Z$",
+        "also $F_N=m\\cdot\\left(g-\\frac{v^2}{r}\\right)=m\\cdot(9{,}81-7{,}2)\\,\\mathrm{m/s^2}$, nur etwa $27\\,\\%$ der Gewichtskraft – man fühlt sich fast schwerelos",
+        "die Formel des Schülers gilt in einer Senke, wo der Mittelpunkt oben liegt",
+        "ab $v=\\sqrt{g\\cdot r}\\approx14\\,\\mathrm{m/s}$ wäre $F_N=0$; schneller hebt der Wagen ab, wenn die Schiene ihn nicht von oben hält"
+       ]
+      },
+      {
+       "id": "c5-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Ein Kegelpendel mit $0{,}50\\,\\mathrm{m}$ Fadenlänge läuft so, dass der Faden um $30^\\circ$ gegen die Senkrechte geneigt ist. Bestimmen Sie die Umlaufdauer.",
+       "e": [
+        "$T\\approx1{,}32\\,\\mathrm{s}$",
+        "nur Gewichtskraft und Fadenkraft wirken; ihre Resultierende zeigt waagerecht zur Mitte: $\\tan(\\alpha)=\\frac{F_Z}{F_G}=\\frac{\\omega^2\\cdot r}{g}$",
+        "Bahnradius $r=l\\cdot\\sin(\\alpha)=0{,}25\\,\\mathrm{m}$, $\\omega=\\sqrt{\\frac{g\\cdot\\tan(\\alpha)}{r}}\\approx4{,}76\\,\\frac{1}{\\mathrm{s}}$, $T=\\frac{2\\pi}{\\omega}$",
+        "die Masse kürzt sich; zusammengefasst $T=2\\pi\\cdot\\sqrt{\\frac{l\\cdot\\cos(\\alpha)}{g}}$"
+       ]
+      },
+      {
+       "id": "c5-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Eimer Wasser wird auf einem senkrechten Kreis mit $r\\approx1{,}0\\,\\mathrm{m}$ geschwungen. Beurteilen Sie die Erklärung: „Oben bleibt das Wasser im Eimer, weil die Fliehkraft es hineindrückt.“",
+       "e": [
+        "keine Kraft nach außen: Oben wirken auf das Wasser die Gewichtskraft und gegebenenfalls die Kraft des Eimerbodens, beide nach unten zur Mitte",
+        "ihre Summe ist die Zentripetalkraft: $F_G+F_{Boden}=\\frac{m\\cdot v^2}{r}$; ist $\\frac{m\\cdot v^2}{r}\\ge F_G$, reicht die Gewichtskraft allein nicht, der Boden drückt zusätzlich – das Wasser bleibt im Eimer",
+        "Mindestgeschwindigkeit $v=\\sqrt{g\\cdot r}\\approx3{,}1\\,\\mathrm{m/s}$, also höchstens etwa $2\\,\\mathrm{s}$ pro Umlauf",
+        "ist der Eimer langsamer, krümmt die Gewichtskraft die Bahn des Wassers stärker als die Kreisbahn: Es fällt heraus"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Schüler argumentiert: „Der Hammerwerfer muss sich nach hinten lehnen, weil der Hammer ihn nach außen zieht. Also gibt es doch eine Zentrifugalkraft.“ Beurteilen Sie die Argumentation.",
+       "e": [
+        "die Beobachtung stimmt: Über das Seil zieht der Hammer den Werfer nach außen",
+        "diese Kraft wirkt aber auf den Werfer, nicht auf den Hammer; sie ist der Wechselwirkungspartner der Seilkraft, die den Hammer zur Mitte zieht",
+        "auf den Hammer wirkt keine Kraft nach außen – er läuft im Kreis, weil das Seil ihn ständig nach innen zieht",
+        "„Zentrifugalkraft“ meint im Alltag oft genau diese Kraft auf den Haltenden; als Kraft auf den kreisenden Körper gibt es sie im ruhenden System nicht"
+       ]
+      },
+      {
+       "id": "c5-e-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Stein wird an einer Schnur auf einem senkrechten Kreis geschleudert. Zeigen Sie, dass die Schnurkraft im tiefsten Punkt unabhängig vom Tempo um $6\\cdot F_G$ größer ist als im höchsten Punkt (ohne Luftreibung).",
+       "e": [
+        "oben zeigen Schnurkraft und Gewichtskraft zur Mitte: $F_o+m\\cdot g=\\frac{m\\cdot v_o^2}{r}$",
+        "unten zeigt nur die Schnurkraft zur Mitte: $F_u-m\\cdot g=\\frac{m\\cdot v_u^2}{r}$",
+        "Energieerhaltung über die Höhe $2r$: $v_u^2=v_o^2+4\\cdot g\\cdot r$",
+        "Differenz: $F_u-F_o=2\\cdot m\\cdot g+\\frac{m\\cdot4\\cdot g\\cdot r}{r}=6\\cdot m\\cdot g$ – reißt die Schnur, dann im tiefsten Punkt"
+       ]
+      },
+      {
+       "id": "c5-e-3-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Bei einem Doppelstern umkreisen zwei Sterne ihren gemeinsamen Schwerpunkt; Stern A läuft auf einem dreimal so großen Kreis wie Stern B. Begründen Sie, was daraus für die Massen folgt.",
+       "e": [
+        "Stern B hat die dreifache Masse von Stern A",
+        "die Sterne stehen einander stets gegenüber, haben also dieselbe Winkelgeschwindigkeit",
+        "ihre Gravitationskräfte aufeinander sind nach dem Wechselwirkungsprinzip gleich groß und liefern jeweils die Zentripetalkraft: $m_A\\cdot\\omega^2\\cdot r_A=m_B\\cdot\\omega^2\\cdot r_B$, also $m_A\\cdot r_A=m_B\\cdot r_B$",
+        "ebenso Erde und Mond: Ihr gemeinsamer Drehpunkt liegt etwa $4700\\,\\mathrm{km}$ vom Erdmittelpunkt entfernt, noch im Erdinneren"
+       ]
+      },
+      {
+       "id": "c5-e-3-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Fahrgast sitzt in der Gondel eines gleichmäßig drehenden Riesenrads ($r=25\\,\\mathrm{m}$, $T=40\\,\\mathrm{s}$). Skizzieren Sie die Kraft des Sitzes auf den Fahrgast im höchsten Punkt, im tiefsten Punkt und auf halber Höhe.",
+       "e": [
+        "$a_Z=\\omega^2\\cdot r\\approx0{,}62\\,\\mathrm{m/s^2}$, gut $6\\,\\%$ von $g$",
+        "oben: Sitzkraft senkrecht nach oben, um $F_Z$ kleiner als $F_G$ (etwa $0{,}94\\cdot F_G$); unten: um $F_Z$ größer (etwa $1{,}06\\cdot F_G$)",
+        "auf halber Höhe: Der Sitz trägt $F_G$ und liefert zusätzlich $F_Z$ waagerecht zur Radmitte (Lehne, Haftreibung) – die Sitzkraft zeigt um etwa $4^\\circ$ schräg nach innen oben",
+        "in jedem Punkt ergibt die Summe aus Gewichts- und Sitzkraft dieselbe Zentripetalkraft zur Radmitte"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c5-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie an einem Kegelpendel prüfen, ob die Resultierende aus Gewichts- und Fadenkraft gerade die nötige Zentripetalkraft liefert.",
+       "e": [
+        "messen: Fadenlänge $l$ bis zur Mitte des Pendelkörpers, Fadenwinkel $\\alpha$ (Foto von der Seite mit Lot), Umlaufdauer $T$ über viele Umläufe",
+        "Bahnradius $r=l\\cdot\\sin(\\alpha)$ berechnen oder von oben direkt messen",
+        "vergleichen: $\\tan(\\alpha)$ mit $\\frac{\\omega^2\\cdot r}{g}$ – oder das vorhergesagte $T$ mit dem gemessenen",
+        "Pendel ruhig anwerfen, sodass der Kreis waagerecht und rund ist; messen, bevor die Luftreibung den Winkel merklich verkleinert"
+       ]
+      },
+      {
+       "id": "c5-e-x-2",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Ihre Rechnung sagt für ein Kegelpendel ($l=0{,}80\\,\\mathrm{m}$, $\\alpha=35^\\circ$) die Umlaufdauer $1{,}62\\,\\mathrm{s}$ voraus, gemessen haben Sie $1{,}70\\,\\mathrm{s}$. Beurteilen Sie die Abweichung.",
+       "e": [
+        "etwa $5\\,\\%$ zu lang – mehr als die Stoppungenauigkeit über viele Umläufe",
+        "Luftreibung: Der Winkel nimmt während der Messung ab; nach $T=2\\pi\\cdot\\sqrt{\\frac{l\\cdot\\cos(\\alpha)}{g}}$ wird $T$ dann länger (bei $30^\\circ$ schon $1{,}67\\,\\mathrm{s}$)",
+        "Winkel schwer abzulesen (Blickrichtung); Länge bis zum Knoten statt bis zur Körpermitte gemessen: $3\\,\\mathrm{cm}$ mehr ergeben $1{,}65\\,\\mathrm{s}$",
+        "Abhilfe: Winkel per Foto zu Beginn und am Ende bestimmen, kurze Messdauer, $l$ bis zur Körpermitte messen"
+       ]
+      },
+      {
+       "id": "c5-e-x-3",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie Sie mit Münzen auf dem Drehteller die Haftreibungszahl zwischen Münze und Teller bestimmen.",
+       "e": [
+        "Münze im Abstand $r$ auflegen, Drehzahl langsam steigern, bis sie gerade rutscht; die Umlaufdauer in diesem Moment messen (Lichtsonde, Video)",
+        "an der Grenze liefert die größte Haftreibungskraft die Zentripetalkraft: $\\mu_H\\cdot m\\cdot g=m\\cdot\\omega^2\\cdot r$, also $\\mu_H=\\frac{\\omega^2\\cdot r}{g}$ – die Masse kürzt sich",
+        "mehrere Radien und Wiederholungen, Mittelwert bilden",
+        "Kontrolle mit dem Grenzwinkel auf der geneigten Ebene: $\\mu_H=\\tan(\\alpha)$"
+       ]
+      },
+      {
+       "id": "c5-e-x-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Der Faden eines Kegelpendels hängt an einem Federkraftmesser. Sagen Sie begründet voraus, wie sich die Anzeige ändert, wenn das Pendel schneller umläuft.",
+       "e": [
+        "die Anzeige steigt: Der Fadenwinkel $\\alpha$ wird größer, und die senkrechte Komponente der Fadenkraft muss weiterhin $F_G$ tragen",
+        "$F_{Faden}\\cdot\\cos(\\alpha)=F_G$, also $F_{Faden}=\\frac{F_G}{\\cos(\\alpha)}$: bei $45^\\circ$ etwa $1{,}4\\cdot F_G$, bei $60^\\circ$ das Doppelte",
+        "der Faden wird nie waagerecht, sonst könnte er $F_G$ nicht tragen",
+        "sobald das Pendel kreist, zeigt der Kraftmesser mehr als $F_G$ – Hinweis auf die zusätzliche waagerechte Komponente"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Zentripetalkraft",
+   "titel": "Zusammenhang aus Messdaten bestimmen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c7-e-1-1",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Bei fester Drehzahl liegen die Messpunkte im Diagramm $a_Z$ über $r$ auf einer Ursprungsgeraden mit der Steigung $39{,}5\\,\\frac{1}{\\mathrm{s^2}}$. Bestimmen Sie die Umlaufdauer des Drehtellers.",
+       "e": [
+        "$T\\approx1{,}0\\,\\mathrm{s}$",
+        "nach $a_Z=\\omega^2\\cdot r$ ist die Steigung $\\omega^2$: $\\omega=\\sqrt{39{,}5}\\,\\frac{1}{\\mathrm{s}}\\approx6{,}28\\,\\frac{1}{\\mathrm{s}}$",
+        "$T=\\frac{2\\pi}{\\omega}\\approx1{,}00\\,\\mathrm{s}$, also eine Umdrehung pro Sekunde"
+       ],
+       "fv": "Die Steigung als $\\omega$ lesen – sie ist $\\omega^2$, erkennbar an der Einheit $\\frac{1}{\\mathrm{s^2}}$."
+      },
+      {
+       "id": "c7-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei $r=15\\,\\mathrm{cm}$ misst eine Gruppe für $\\omega=4{,}0\\,\\frac{1}{\\mathrm{s}}$ die Beschleunigung $2{,}45\\,\\mathrm{m/s^2}$ und für $\\omega=8{,}0\\,\\frac{1}{\\mathrm{s}}$ den Wert $9{,}70\\,\\mathrm{m/s^2}$. Deuten Sie die Messwerte.",
+       "e": [
+        "doppelte Winkelgeschwindigkeit, etwa vierfache Beschleunigung ($\\frac{9{,}70}{2{,}45}\\approx3{,}96$): passt zu $a_Z\\sim\\omega^2$",
+        "$\\frac{a_Z}{\\omega^2}$ ergibt beide Male etwa $0{,}15\\,\\mathrm{m}$ – den Radius, wie es $a_Z=\\omega^2\\cdot r$ verlangt",
+        "zwei Messpunkte zeigen nur eine Tendenz; belastbar wird der Zusammenhang erst mit einer Messreihe über mehrere Drehzahlen"
+       ]
+      },
+      {
+       "id": "c7-e-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "In einem Versuch wird für jeden Radius die Drehzahl so eingestellt, dass die Bahngeschwindigkeit immer $0{,}80\\,\\mathrm{m/s}$ beträgt. Beschreiben Sie, wie Sie die Messwerte darstellen, um $a_Z\\sim\\frac{1}{r}$ zu prüfen.",
+       "e": [
+        "$a_Z$ über $\\frac{1}{r}$ auftragen: Erwartet ist eine Ursprungsgerade",
+        "nach $a_Z=\\frac{v^2}{r}$ ist die Steigung $v^2=0{,}64\\,\\mathrm{m^2/s^2}$ – daran lässt sich das Ergebnis prüfen",
+        "über $r$ aufgetragen ergäbe sich eine fallende Kurve (Hyperbel), die man kaum von anderen fallenden Kurven unterscheiden kann",
+        "zum Einstellen: $\\omega=\\frac{v}{r}$, innen also schneller drehen als außen"
+       ]
+      },
+      {
+       "id": "c7-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Messpunkte im Diagramm $a_Z$ über $\\omega^2$ liegen mit $R^2=0{,}998$ auf einer Geraden – damit ist $a_Z=\\omega^2\\cdot r$ bewiesen.“",
+       "e": [
+        "zu weitgehend: $R^2$ nahe $1$ zeigt nur, dass die Punkte gut auf einer Geraden liegen",
+        "für das Gesetz muss die Gerade außerdem durch den Ursprung gehen und ihre Steigung zum gemessenen Radius passen",
+        "eine Messung stützt ein Gesetz nur im gemessenen Bereich und im Rahmen der Messgenauigkeit – beweisen kann sie es nicht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "EG",
+       "f": "Bei fester Lage der Sonde misst eine Gruppe für $T=1{,}0\\,\\mathrm{s}$ die Beschleunigung $5{,}9\\,\\mathrm{m/s^2}$, für $T=2{,}0\\,\\mathrm{s}$ nur $1{,}5\\,\\mathrm{m/s^2}$. Sie folgert: „$a_Z$ ist antiproportional zu $T$.“ Beurteilen Sie die Folgerung.",
+       "e": [
+        "falsch: Bei doppelter Umlaufdauer sinkt $a_Z$ auf etwa ein Viertel, nicht auf die Hälfte",
+        "Prüfung über Produkte: $a_Z\\cdot T$ ergibt $5{,}9\\,\\mathrm{m/s}$ und $3{,}0\\,\\mathrm{m/s}$ (nicht konstant), $a_Z\\cdot T^2$ ergibt $5{,}9\\,\\mathrm{m}$ und $6{,}0\\,\\mathrm{m}$ (konstant) – also $a_Z\\sim\\frac{1}{T^2}$",
+        "passt zum Modell $a_Z=\\omega^2\\cdot r=\\frac{4\\pi^2\\cdot r}{T^2}$; daraus $r=\\frac{5{,}9\\,\\mathrm{m}}{4\\pi^2}\\approx0{,}15\\,\\mathrm{m}$",
+        "zur Kontrolle $a_Z$ über $\\frac{1}{T^2}$ auftragen: Ursprungsgerade"
+       ],
+       "fv": "„Fällt, also antiproportional“ – eine fallende Kurve kann ebenso zu $\\frac{1}{T^2}$ oder einer anderen Potenz gehören."
+      },
+      {
+       "id": "c7-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Wagen wird auf dem Drehteller von einem Federkraftmesser auf der Kreisbahn gehalten. Für $F$ über $\\omega^2$ ergibt sich bei $r=0{,}10\\,\\mathrm{m}$ eine Ursprungsgerade mit der Steigung $0{,}041\\,\\mathrm{kg\\,m}$, bei $r=0{,}20\\,\\mathrm{m}$ mit $0{,}079\\,\\mathrm{kg\\,m}$. Bestimmen Sie daraus die Masse des Wagens.",
+       "e": [
+        "$m\\approx0{,}40\\,\\mathrm{kg}$",
+        "nach $F_Z=m\\cdot\\omega^2\\cdot r$ ist die Steigung $m\\cdot r$: $\\frac{0{,}041\\,\\mathrm{kg\\,m}}{0{,}10\\,\\mathrm{m}}=0{,}41\\,\\mathrm{kg}$ und $\\frac{0{,}079\\,\\mathrm{kg\\,m}}{0{,}20\\,\\mathrm{m}}\\approx0{,}40\\,\\mathrm{kg}$",
+        "beim doppelten Radius ist die Steigung fast doppelt so groß ($1{,}93$-fach): Das stützt zusätzlich $F_Z\\sim r$",
+        "Kontrolle mit der Waage; den Radius bis zum Schwerpunkt des Wagens messen"
+       ]
+      },
+      {
+       "id": "c7-e-2-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "In der Messreihe $a_Z$ über $\\omega^2$ liegt der Punkt bei der höchsten Drehzahl deutlich unter der Geraden. Ein Schüler löscht ihn, „weil $R^2$ dann besser wird“. Beurteilen Sie das Vorgehen.",
+       "e": [
+        "so nicht zulässig: Ein Messpunkt darf nur mit einem erkennbaren Grund aus der Auswertung genommen werden, nicht weil er stört",
+        "Rohdaten prüfen: War die Drehzahl in dieser Stufe konstant? Hat der Motor die Drehzahl gehalten, ist die Sonde an die Grenze ihres Messbereichs gekommen?",
+        "ein solcher Effekt bei hoher Drehzahl wäre selbst ein Ergebnis: Er zeigt die Grenze des Aufbaus",
+        "findet sich kein Fehler: Punkt behalten oder Messung wiederholen; einen gestrichenen Punkt im Protokoll begründen"
+       ]
+      },
+      {
+       "id": "c7-e-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Gruppe trägt $a_Z$ über $f^2$ auf, erhält eine Ursprungsgerade mit der Steigung $7{,}9\\,\\mathrm{m}$ und schreibt: „Radius der Sonde: $7{,}9\\,\\mathrm{m}$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch und schon unplausibel: Kein Drehteller hat fast $8\\,\\mathrm{m}$ Radius",
+        "mit $\\omega=2\\pi\\cdot f$ gilt $a_Z=4\\pi^2\\cdot r\\cdot f^2$: Die Steigung ist $4\\pi^2\\cdot r$",
+        "$r=\\frac{7{,}9\\,\\mathrm{m}}{4\\pi^2}\\approx0{,}20\\,\\mathrm{m}$",
+        "die Auftragung über $f^2$ ist richtig, nur die Steigung wurde falsch gedeutet"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-e-3-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Newton verglich die Zentripetalbeschleunigung des Mondes ($r\\approx384\\,000\\,\\mathrm{km}$, etwa 60 Erdradien; $T=27{,}3\\,\\mathrm{d}$) mit der Fallbeschleunigung $g$ an der Erdoberfläche. Bestimmen Sie daraus, wie die Wirkung der Erde mit dem Abstand abnimmt.",
+       "e": [
+        "$a_Z=\\frac{4\\pi^2\\cdot r}{T^2}=\\frac{4\\pi^2\\cdot3{,}84\\cdot10^8\\,\\mathrm{m}}{(2{,}36\\cdot10^6\\,\\mathrm{s})^2}\\approx2{,}7\\cdot10^{-3}\\,\\mathrm{m/s^2}$",
+        "$\\frac{g}{a_Z}\\approx3600=60^2$: beim 60-fachen Abstand nur noch $\\frac{1}{3600}$",
+        "Folgerung: Die Beschleunigung durch die Erde nimmt mit $\\frac{1}{r^2}$ ab – Newtons Weg zum Gravitationsgesetz",
+        "Voraussetzung: Dieselbe Ursache, die Anziehung der Erde, lässt den Apfel fallen und hält den Mond auf seiner Bahn"
+       ]
+      },
+      {
+       "id": "c7-e-3-2",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Eine Gruppe lässt Excel eine Potenz-Trendlinie durch ihre Messwerte $a_Z$ über $T$ legen und erhält $a_Z=5{,}8\\cdot T^{-1{,}94}$ ($a_Z$ in $\\mathrm{m/s^2}$, $T$ in $\\mathrm{s}$). Beurteilen Sie das Ergebnis.",
+       "e": [
+        "der Exponent liegt nahe bei $-2$ und passt zu $a_Z=\\frac{4\\pi^2\\cdot r}{T^2}$; mit $-2$ folgt aus dem Faktor $r=\\frac{5{,}8}{4\\pi^2}\\,\\mathrm{m}\\approx0{,}15\\,\\mathrm{m}$",
+        "ob die Abweichung von $-2$ zufällig ist, zeigt die Trendlinie nicht; über $T=0{,}5$ bis $2\\,\\mathrm{s}$ macht sie immerhin etwa $9\\,\\%$ aus ($4^{0{,}06}\\approx1{,}09$)",
+        "schon ein kleiner Nullpunktversatz der Sonde verbiegt die Kurve und verfälscht den Exponenten",
+        "besser: mit dem erwarteten Exponenten linearisieren, also $a_Z$ über $\\frac{1}{T^2}$ – Ursprung, Steigung und Abweichungen lassen sich dann direkt prüfen"
+       ]
+      },
+      {
+       "id": "c7-e-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Im Diagramm $a_Z$ über $\\omega^2$ liegen die Punkte bei großen Drehzahlen systematisch immer weiter über der Ausgleichsgeraden. Beurteilen Sie, ob damit $a_Z=\\omega^2\\cdot r$ widerlegt ist.",
+       "e": [
+        "nicht unbedingt: Die Auswertung setzt einen festen Radius voraus",
+        "gibt die Halterung (Klettband, Gummiunterlage) nach, wandert die Sonde bei großer Drehzahl nach außen: $r$ wächst mit $\\omega$, $a_Z$ steigt stärker als proportional zu $\\omega^2$",
+        "Prüfung: Lage der Sonde im Video kontrollieren, starr befestigen und wiederholen – liegen die Punkte dann auf der Geraden, ist das Modell gestützt",
+        "ein Nullpunktversatz oder ein falsch gemessener Radius verschiebt bzw. kippt die Gerade, erzeugt aber keine Krümmung"
+       ]
+      },
+      {
+       "id": "c7-e-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Um den Radius zu bestimmen, mittelt Gruppe A die Quotienten $\\frac{a_Z}{\\omega^2}$ aller Messpunkte, Gruppe B nimmt die Steigung der Ausgleichsgeraden $a_Z$ über $\\omega^2$. Vergleichen Sie beide Verfahren.",
+       "e": [
+        "ohne systematische Fehler liefern beide etwa denselben Wert",
+        "hat die Sonde einen Nullpunktversatz $b$, ist jeder Quotient $r+\\frac{b}{\\omega^2}$ – bei kleinen Drehzahlen stark verfälscht",
+        "Beispiel $r=0{,}150\\,\\mathrm{m}$, $b=0{,}30\\,\\mathrm{m/s^2}$, $\\omega^2=10$; $30$; $50$; $70$; $90\\,\\frac{1}{\\mathrm{s^2}}$: Quotienten von $0{,}180$ bis $0{,}153\\,\\mathrm{m}$, Mittelwert $0{,}161\\,\\mathrm{m}$ (gut $7\\,\\%$ zu groß)",
+        "die Ausgleichsgerade trennt Versatz (Achsenabschnitt) und Radius (Steigung), liefert hier genau $0{,}150\\,\\mathrm{m}$ und zeigt zudem, ob die Punkte überhaupt auf einer Geraden liegen"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c7-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie die Drehzahlstufen für eine Messreihe, mit der Sie bei $r=15\\,\\mathrm{cm}$ den Zusammenhang zwischen $a_Z$ und $\\omega$ untersuchen.",
+       "e": [
+        "fünf bis sechs Stufen über einen möglichst großen Bereich; günstig sind Stufen mit gleichmäßig verteiltem $\\omega^2$, weil über $\\omega^2$ ausgewertet wird",
+        "z. B. $\\omega^2=20$; $40$; $60$; $80$; $100\\,\\frac{1}{\\mathrm{s^2}}$, also $T\\approx1{,}40$; $0{,}99$; $0{,}81$; $0{,}70$; $0{,}63\\,\\mathrm{s}$",
+        "je Stufe warten, bis die Drehzahl konstant ist, dann $T$ mit der Lichtsonde über viele Umläufe messen",
+        "die höchste Stufe begrenzen Halterung und Messbereich der Sonde: Bei $100\\,\\frac{1}{\\mathrm{s^2}}$ sind es schon $15\\,\\mathrm{m/s^2}$"
+       ]
+      },
+      {
+       "id": "c7-e-x-2",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Aus der Steigung im Diagramm $a_Z$ über $r$ erhalten Sie $\\omega=6{,}6\\,\\frac{1}{\\mathrm{s}}$, die Lichtsonde liefert $6{,}3\\,\\frac{1}{\\mathrm{s}}$. Beurteilen Sie die Abweichung.",
+       "e": [
+        "knapp $5\\,\\%$ in $\\omega$, aber fast $10\\,\\%$ in der gemessenen Steigung $\\omega^2$ ($43{,}6$ statt $39{,}7\\,\\frac{1}{\\mathrm{s^2}}$) – mehr als die übliche Streuung",
+        "naheliegend: Die Drehzahl war nicht bei allen Radien gleich bzw. nicht gleichzeitig mit der Lichtsonde gemessen – Motoren laufen je nach Last und Erwärmung verschieden schnell",
+        "ein konstanter Fehler im Radius (Lage des Chips) verschiebt nur den Achsenabschnitt, nicht die Steigung; ein Kalibrierfehler der Sonde ändert dagegen die Steigung",
+        "Abhilfe: die Lichtsonde bei jedem Radius mitlaufen lassen, die Sonde in Ruhe an $g$ prüfen"
+       ]
+      },
+      {
+       "id": "c7-e-x-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Die radiale Komponente der Beschleunigungssonde schwankt während der Messung um etwa $\\pm0{,}2\\,\\mathrm{m/s^2}$, und zwar genau im Takt der Umlaufdauer. Erläutern Sie eine mögliche Ursache und die Folge für die Auswertung.",
+       "e": [
+        "der Drehteller steht nicht ganz waagerecht: Die radiale Achse zeigt einmal pro Umlauf leicht bergab und leicht bergauf und erfasst dabei einen Anteil von $g$",
+        "schon $1^\\circ$ Neigung ergibt $g\\cdot\\sin(1^\\circ)\\approx0{,}17\\,\\mathrm{m/s^2}$",
+        "über ganze Umläufe gemittelt hebt sich dieser Anteil heraus – deshalb über eine ganze Zahl von Umläufen mitteln, keine Einzelwerte ablesen",
+        "Abhilfe: Teller mit der Wasserwaage ausrichten; auch eine Unwucht kann im Takt des Umlaufs stören"
+       ]
+      },
+      {
+       "id": "c7-e-x-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Gruppe A misst $a_Z$ bei $r=14$, $15$ und $16\\,\\mathrm{cm}$, Gruppe B bei $5$, $10$, $15$ und $20\\,\\mathrm{cm}$. Beurteilen Sie, welche Gruppe die Steigung $\\omega^2$ zuverlässiger bestimmt.",
+       "e": [
+        "Gruppe B: Bei gleicher Unsicherheit der Einzelwerte wird eine Steigung über einen großen Bereich viel genauer",
+        "Beispiel $\\omega^2=40\\,\\frac{1}{\\mathrm{s^2}}$, je Punkt $\\pm0{,}1\\,\\mathrm{m/s^2}$: Bei A ändern sich die Werte über $2\\,\\mathrm{cm}$ nur um $0{,}8\\,\\mathrm{m/s^2}$, die Steigung kann um bis zu $25\\,\\%$ falsch sein; bei B um $6\\,\\mathrm{m/s^2}$ über $15\\,\\mathrm{cm}$, höchstens etwa $3\\,\\%$",
+        "B prüft außerdem, ob die Gerade durch den Ursprung geht – bei A ist das kaum zu erkennen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Kurven im Straßenverkehr",
+   "titel": "Kurven im Straßenverkehr",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c6-e-1-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Auto rollt langsam auf eine spiegelglatte, ebene Eisfläche ($\\mu_H\\approx0$), der Fahrer schlägt das Lenkrad ein. Begründen Sie, warum das Auto trotzdem keine Kurve fährt.",
+       "e": [
+        "das Auto rutscht geradeaus weiter, egal wie langsam es ist",
+        "für die Kurve braucht es eine Kraft zum Kurvenmittelpunkt; quer zur Fahrtrichtung kann sie nur die Haftreibung der Straße auf die Reifen liefern",
+        "eingeschlagene Räder ändern ohne Haftreibung nichts: Nach dem Trägheitsprinzip behält das Auto Betrag und Richtung seiner Geschwindigkeit",
+        "Randfall der Formel $v_{max}=\\sqrt{\\mu_H\\cdot g\\cdot r}$: Für $\\mu_H\\to0$ geht $v_{max}\\to0$ – jede Geschwindigkeit ist zu hoch"
+       ],
+       "fv": "„Ganz langsam kommt man immer um die Kurve“ – ohne Haftreibung fehlt die Zentripetalkraft bei jeder Geschwindigkeit."
+      },
+      {
+       "id": "c6-e-1-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Wer $20\\,\\%$ schneller als empfohlen in die Kurve fährt, braucht auch nur $20\\,\\%$ mehr Haftung.“",
+       "e": [
+        "falsch: $F_Z=\\frac{m\\cdot v^2}{r}$ wächst mit dem Quadrat der Geschwindigkeit, $1{,}2^2=1{,}44$ – nötig sind $44\\,\\%$ mehr Haftreibungskraft",
+        "Beispiel: Wer mit $85\\,\\%$ von $v_{max}$ fährt, nutzt schon etwa $72\\,\\%$ der möglichen Haftreibung; mit $20\\,\\%$ mehr Tempo bräuchte er $104\\,\\%$ – das Auto rutscht",
+        "die Haftreserve schrumpft also viel schneller, als das Tempo steigt"
+       ],
+       "fv": "„Doppelt so schnell, doppelt so viel Kraft“ – die Zentripetalkraft wächst quadratisch mit $v$."
+      },
+      {
+       "id": "c6-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie, wie die Höchstgeschwindigkeit in einer ebenen Kurve bei festem $\\mu_H$ vom Kurvenradius abhängt.",
+       "e": [
+        "Wurzelfunktion durch den Ursprung, die immer flacher steigt: $v_{max}=\\sqrt{\\mu_H\\cdot g\\cdot r}\\sim\\sqrt{r}$",
+        "doppelter Radius ergibt nur das $\\sqrt2\\approx1{,}41$-Fache; erst der vierfache Radius verdoppelt $v_{max}$",
+        "Beispiel $\\mu_H=0{,}8$: bei $r=25\\,\\mathrm{m}$ etwa $50\\,\\mathrm{km/h}$, bei $r=100\\,\\mathrm{m}$ etwa $101\\,\\mathrm{km/h}$",
+        "deshalb brauchen schnelle Straßen sehr große Kurvenradien"
+       ]
+      },
+      {
+       "id": "c6-e-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "An einer Autobahnausfahrt ($r=45\\,\\mathrm{m}$) empfiehlt ein Schild $40\\,\\mathrm{km/h}$. Bestimmen Sie die Haftreibungszahl, die bei diesem Tempo mindestens nötig ist.",
+       "e": [
+        "$\\mu_H\\ge0{,}28$",
+        "Grenzfall $\\mu_H\\cdot m\\cdot g=\\frac{m\\cdot v^2}{r}$, also $\\mu_H=\\frac{v^2}{g\\cdot r}=\\frac{(11{,}1\\,\\mathrm{m/s})^2}{9{,}81\\,\\mathrm{m/s^2}\\cdot45\\,\\mathrm{m}}\\approx0{,}28$",
+        "trocken ($\\mu_H\\approx0{,}8$) und nass ($\\approx0{,}5$) bleibt Reserve, auf Schnee ($\\approx0{,}2$) nicht – dann muss man langsamer fahren"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-e-2-1",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Auf der Rennstrecke nutzt ein Fahrer die ganze Fahrbahnbreite und vergrößert so den Radius seiner Bahn in einer Kurve von $40\\,\\mathrm{m}$ auf $55\\,\\mathrm{m}$. Bestimmen Sie, um wie viel Prozent er dadurch schneller fahren kann.",
+       "e": [
+        "um etwa $17\\,\\%$",
+        "$v_{max}=\\sqrt{\\mu_H\\cdot g\\cdot r}$; bei gleichem $\\mu_H$ zählt nur das Verhältnis der Radien: $\\sqrt{\\frac{55}{40}}\\approx1{,}17$",
+        "z. B. mit $\\mu_H=1{,}0$: von etwa $71\\,\\mathrm{km/h}$ auf $84\\,\\mathrm{km/h}$",
+        "das ist die Idee der Ideallinie; im Straßenverkehr verbietet das Rechtsfahrgebot das „Kurvenschneiden“"
+       ]
+      },
+      {
+       "id": "c6-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Auto ($1200\\,\\mathrm{kg}$) fährt mit $36\\,\\mathrm{km/h}$ durch eine Kurve ($r=50\\,\\mathrm{m}$, $\\mu_H=0{,}80$). Ein Schüler rechnet: „Die Haftreibungskraft beträgt $\\mu_H\\cdot m\\cdot g\\approx9{,}4\\,\\mathrm{kN}$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $\\mu_H\\cdot m\\cdot g$ ist nur der Höchstwert der Haftreibungskraft",
+        "tatsächlich ist die Haftreibungskraft so groß wie die nötige Zentripetalkraft: $F_H=\\frac{m\\cdot v^2}{r}=\\frac{1200\\,\\mathrm{kg}\\cdot(10\\,\\mathrm{m/s})^2}{50\\,\\mathrm{m}}=2{,}4\\,\\mathrm{kN}$",
+        "das ist gut ein Viertel des Höchstwerts – das Auto hat viel Reserve",
+        "wäre die Haftreibungskraft wirklich $9{,}4\\,\\mathrm{kN}$, führe das Auto einen viel engeren Kreis ($r\\approx13\\,\\mathrm{m}$)"
+       ],
+       "fv": "„Die Haftreibungskraft ist immer $\\mu_H\\cdot F_N$“ – sie stellt sich bis zu diesem Höchstwert auf die benötigte Kraft ein."
+      },
+      {
+       "id": "c6-e-2-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Auto fährt mit $100\\,\\mathrm{km/h}$ auf eine Kurve mit $r=80\\,\\mathrm{m}$ zu ($\\mu_H=0{,}70$). Bestimmen Sie, wie lang die Strecke vor der Kurve mindestens sein muss, auf der es mit $5{,}0\\,\\mathrm{m/s^2}$ abbremst.",
+       "e": [
+        "mindestens etwa $22\\,\\mathrm{m}$",
+        "Höchstgeschwindigkeit in der Kurve: $v_{max}=\\sqrt{0{,}70\\cdot9{,}81\\,\\mathrm{m/s^2}\\cdot80\\,\\mathrm{m}}\\approx23{,}4\\,\\mathrm{m/s}\\approx84\\,\\mathrm{km/h}$",
+        "Bremsweg von $27{,}8\\,\\mathrm{m/s}$ auf $23{,}4\\,\\mathrm{m/s}$: $s=\\frac{v_0^2-v_{max}^2}{2\\cdot a}=\\frac{(27{,}8\\,\\mathrm{m/s})^2-(23{,}4\\,\\mathrm{m/s})^2}{2\\cdot5{,}0\\,\\mathrm{m/s^2}}\\approx22\\,\\mathrm{m}$",
+        "vor der Kurve bremsen, nicht in ihr: Dort wird die Haftreibung schon für die Zentripetalkraft gebraucht"
+       ]
+      },
+      {
+       "id": "c6-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Auto ist in einer trockenen Kurve ($r=120\\,\\mathrm{m}$) von der Fahrbahn abgekommen. Ein Gutachter rechnet mit $\\mu_H=0{,}75$ und folgert: „Das Auto war schneller als $107\\,\\mathrm{km/h}$.“ Beurteilen Sie die Folgerung.",
+       "e": [
+        "die Rechnung stimmt: $v_{max}=\\sqrt{0{,}75\\cdot9{,}81\\,\\mathrm{m/s^2}\\cdot120\\,\\mathrm{m}}\\approx29{,}7\\,\\mathrm{m/s}\\approx107\\,\\mathrm{km/h}$",
+        "die Folgerung gilt aber nur, wenn das Auto wegen des Tempos ins Rutschen kam und die Haftung wirklich so groß war",
+        "andere Ursachen sind möglich: Lenkfehler, Bremsen in der Kurve, abgefahrene Reifen, Laub oder Öl – dann war das Auto langsamer",
+        "$v_{max}\\sim\\sqrt{\\mu_H}$: Mit $\\mu_H=0{,}60$ wären es nur etwa $96\\,\\mathrm{km/h}$; ein Gutachten braucht deshalb Spuren und Messungen, nicht nur diese Rechnung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-e-3-1",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Formel-1-Wagen erreichen in schnellen Kurven Querbeschleunigungen von etwa $5\\,g$, ihre Reifen haften mit etwa $\\mu_H=1{,}7$. Beurteilen Sie, ob das zur Regel $a_{max}=\\mu_H\\cdot g$ passt.",
+       "e": [
+        "nicht mit $F_N=m\\cdot g$: Die Regel ließe höchstens etwa $1{,}7\\,g$ zu",
+        "Flügel und Unterboden erzeugen Abtrieb $F_A$, der das Auto zusätzlich auf die Straße drückt: $\\mu_H\\cdot(m\\cdot g+F_A)=m\\cdot5\\,g$ verlangt $F_A\\approx1{,}9\\cdot m\\cdot g$, rund das Doppelte der Gewichtskraft",
+        "der Abtrieb wächst etwa mit $v^2$ – in langsamen Kurven ist die Querbeschleunigung deutlich kleiner",
+        "die Regel setzt $F_N=m\\cdot g$ voraus; mit Abtrieb kürzt sich auch die Masse nicht mehr heraus – ein leichteres Auto profitiert vom selben Abtrieb stärker"
+       ]
+      },
+      {
+       "id": "c6-e-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Eine Kurve ($r=200\\,\\mathrm{m}$) ist mit $7\\,\\%$ Querneigung nach innen gebaut ($\\tan(\\beta)=0{,}07$), bei Blitzeis ist $\\mu_H\\approx0{,}05$. Beurteilen Sie die Aussage: „Bei Glätte ist man in dieser Kurve umso sicherer, je langsamer man fährt.“",
+       "e": [
+        "nicht uneingeschränkt: Ganz langsam ist die Kurve eine schiefe Ebene – wegen $\\tan(\\beta)=0{,}07>\\mu_H$ rutscht sogar ein stehendes Auto nach innen hangabwärts",
+        "bei $v=\\sqrt{g\\cdot r\\cdot\\tan(\\beta)}\\approx11{,}7\\,\\mathrm{m/s}\\approx42\\,\\mathrm{km/h}$ liefern Gewichts- und Normalkraft allein die Zentripetalkraft, Haftreibung ist gar nicht nötig",
+        "mit der Haftreibung (nach innen oder außen) ergibt sich ein sicherer Bereich von etwa $23$ bis $55\\,\\mathrm{km/h}$; darüber rutscht das Auto nach außen",
+        "„langsamer ist sicherer“ gilt hier also nur oberhalb der idealen Geschwindigkeit; auf griffiger Straße ($\\mu_H>0{,}07$) spielt der Randfall keine Rolle"
+       ]
+      },
+      {
+       "id": "c6-e-3-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Straßenplaner setzen zwischen eine Gerade und einen Kreisbogen ein Übergangsstück, dessen Krümmung allmählich zunimmt (Klothoide). Begründen Sie, warum ein direkter Übergang von der Geraden in den Kreisbogen ungünstig wäre.",
+       "e": [
+        "auf der Geraden ist $a_Z=0$, im Kreisbogen $a_Z=\\frac{v^2}{r}$ – beim direkten Übergang spränge die Querbeschleunigung schlagartig, z. B. bei $90\\,\\mathrm{km/h}$ und $r=200\\,\\mathrm{m}$ von $0$ auf $3{,}1\\,\\mathrm{m/s^2}$",
+        "die nötige Seitenkraft müsste sofort voll da sein: Der Fahrer müsste das Lenkrad ruckartig einschlagen, Insassen und Ladung würden zur Seite gerissen",
+        "in der Klothoide wächst $\\frac{1}{r}$ gleichmäßig mit der Strecke, bei konstantem Tempo also auch $a_Z$ – man lenkt gleichmäßig ein",
+        "dasselbe Prinzip nutzen Bahngleise und Achterbahnen"
+       ]
+      },
+      {
+       "id": "c6-e-3-4",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Eine Landstraße führt über eine Kuppe (Krümmungsradius in der Senkrechten $200\\,\\mathrm{m}$) und biegt dort zugleich in eine Kurve. Begründen Sie, warum diese Stelle bei $72\\,\\mathrm{km/h}$ gefährlicher ist als dieselbe Kurve in der Ebene.",
+       "e": [
+        "auf der Kuppe ist die Normalkraft kleiner als $m\\cdot g$: Die Resultierende muss nach unten zum Mittelpunkt der Kuppe zeigen, $F_N=m\\cdot\\left(g-\\frac{v^2}{R}\\right)$",
+        "mit $v=20\\,\\mathrm{m/s}$: $\\frac{v^2}{R}=2{,}0\\,\\mathrm{m/s^2}$, also $F_N\\approx0{,}80\\cdot m\\cdot g$",
+        "die größte Haftreibungskraft $\\mu_H\\cdot F_N$ sinkt um $20\\,\\%$, die nötige Zentripetalkraft für die Kurve bleibt gleich – die Grenzgeschwindigkeit sinkt um gut $10\\,\\%$",
+        "in einer Senke ist es umgekehrt: größere Normalkraft, mehr Haftung"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie auf dem Schulhof mit einem Bollerwagen und der Beschleunigungssonde prüfen, ob bei einer Kurvenfahrt $a_Z=\\frac{v^2}{r}$ gilt.",
+       "e": [
+        "Kreis mit Kreide und Maßband markieren (z. B. $r=5\\,\\mathrm{m}$), Sonde fest auf dem Wagen, eine Achse quer zur Fahrtrichtung, also zur Kreismitte",
+        "den Kreis mit mehreren gleichmäßigen Geschwindigkeiten fahren, je Fahrt mehrere Runden; Umlaufdauer mit der Stoppuhr über alle Runden, $v=\\frac{2\\pi\\cdot r}{T}$",
+        "Querbeschleunigung über ganze Runden mitteln, Anfahren und Abbremsen weglassen",
+        "$a_Z$ über $v^2$ auftragen: erwartet ist eine Ursprungsgerade mit der Steigung $\\frac{1}{r}$"
+       ]
+      },
+      {
+       "id": "c6-e-x-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Eine Gruppe nimmt statt des Bollerwagens ein Fahrrad, die Sonde ist fest am Rahmen. In der Kurve zeigt die Querachse fast null, die Hochachse etwa $10{,}2\\,\\mathrm{m/s^2}$ statt $9{,}81\\,\\mathrm{m/s^2}$. Erläutern Sie den Befund.",
+       "e": [
+        "das Fahrrad neigt sich in die Kurve, die Sonde neigt sich mit",
+        "die Sonde zeigt (Einstellung „mit $g$“) die Wirkung der Kraft, mit der der Rahmen sie hält: in Ruhe $9{,}81\\,\\mathrm{m/s^2}$ nach oben, in der Kurve zusätzlich $a_Z$ zur Mitte",
+        "diese Summe zeigt schräg nach innen oben, etwa entlang der geneigten Radebene – deshalb fällt sie fast ganz auf die Hochachse: $\\sqrt{g^2+a_Z^2}$",
+        "auswertbar bleibt es trotzdem: $a_Z=\\sqrt{a^2-g^2}\\approx\\sqrt{10{,}2^2-9{,}81^2}\\,\\mathrm{m/s^2}\\approx2{,}8\\,\\mathrm{m/s^2}$; einfacher ist der Bollerwagen, der sich nicht neigt"
+       ]
+      },
+      {
+       "id": "c6-e-x-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Ein Bollerwagen wird auf einem Kreidekreis mit $r=4{,}0\\,\\mathrm{m}$ gezogen; für 5 Runden braucht er $42\\,\\mathrm{s}$, die Sonde zeigt im Mittel $a_Z=2{,}1\\,\\mathrm{m/s^2}$. Beurteilen Sie die Übereinstimmung mit dem Modell.",
+       "e": [
+        "$T=8{,}4\\,\\mathrm{s}$, $v=\\frac{2\\pi\\cdot4{,}0\\,\\mathrm{m}}{8{,}4\\,\\mathrm{s}}\\approx3{,}0\\,\\mathrm{m/s}$, erwartet $a_Z=\\frac{v^2}{r}\\approx2{,}24\\,\\mathrm{m/s^2}$; gemessen etwa $6\\,\\%$ weniger",
+        "die Stoppuhr ist über 5 Runden genau ($0{,}2\\,\\mathrm{s}$ von $42\\,\\mathrm{s}$); unsicher ist vor allem der Radius, $a_Z=\\omega^2\\cdot r$ hängt linear davon ab",
+        "läuft die ziehende Person auf der Kreidelinie, folgt der Wagen an der Deichsel auf einem kleineren Kreis (bei $1{,}2\\,\\mathrm{m}$ Abstand etwa $3{,}8\\,\\mathrm{m}$) – das erklärt die Abweichung fast ganz",
+        "Abhilfe: den Wagen selbst auf der Linie führen oder seine Spur markieren und deren Radius verwenden"
+       ]
+      },
+      {
+       "id": "c6-e-x-4",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Beurteilen Sie, ob Sie für die Kurvenfahrt auf dem Schulhof besser einen Kreis mit $r=3\\,\\mathrm{m}$ oder mit $r=10\\,\\mathrm{m}$ wählen.",
+       "e": [
+        "für ein gut messbares $a_Z\\approx3\\,\\mathrm{m/s^2}$ braucht man bei $r=3\\,\\mathrm{m}$ nur $3\\,\\mathrm{m/s}$, bei $r=10\\,\\mathrm{m}$ schon $5{,}5\\,\\mathrm{m/s}$ (fast $20\\,\\mathrm{km/h}$) – mit dem Bollerwagen kaum sicher machbar",
+        "bei großem Radius und Gehtempo ist $a_Z$ sehr klein ($1{,}5\\,\\mathrm{m/s}$ bei $r=10\\,\\mathrm{m}$: $0{,}23\\,\\mathrm{m/s^2}$) und geht im Rütteln des Wagens unter",
+        "beim kleinen Radius wiegt dafür eine Abweichung von der Linie schwerer: $20\\,\\mathrm{cm}$ sind bei $3\\,\\mathrm{m}$ fast $7\\,\\%$, bei $10\\,\\mathrm{m}$ nur $2\\,\\%$",
+        "sinnvoll ist ein mittlerer Radius (etwa $4$ bis $6\\,\\mathrm{m}$) mit mehreren Tempostufen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Drehimpuls",
+   "titel": "Drehimpulserhaltung",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c8-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, inwiefern der Drehimpuls $L=J\\cdot\\omega$ dem Impuls $p=m\\cdot v$ entspricht.",
+       "e": [
+        "$\\omega$ übernimmt die Rolle von $v$, das Trägheitsmoment $J$ die Rolle der Masse: Es gibt an, wie schwer sich die Drehung eines Körpers ändern lässt",
+        "anders als die Masse hängt $J=\\sum m_i\\cdot r_i^2$ von der Verteilung der Masse um die Achse ab – ein Körper kann sein $J$ selbst ändern, seine Masse nicht",
+        "Erhaltung: $p$ bleibt ohne äußere Kraft erhalten, $L$ ohne äußere Einwirkung, die die Drehung beschleunigt oder bremst",
+        "Einheiten: $\\mathrm{kg\\cdot m/s}$ bzw. $\\mathrm{kg\\,m^2/s}$"
+       ]
+      },
+      {
+       "id": "c8-e-1-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Bei einer Quadrocopter-Drohne drehen sich zwei Rotoren rechts- und zwei linksherum. Begründen Sie diese Bauweise.",
+       "e": [
+        "Rumpf und Rotoren bilden ein System, auf das beim Hochdrehen kaum etwas von außen einwirkt; der Gesamtdrehimpuls bleibt null",
+        "drehten alle Rotoren gleich herum, müsste sich der Rumpf mit gleich großem Drehimpuls entgegengesetzt drehen",
+        "bei je zwei gegenläufigen Rotoren heben sich die Drehimpulse auf, der Rumpf bleibt ruhig",
+        "zum Drehen um die Hochachse lässt die Steuerung ein Paar schneller laufen – der Rumpf dreht sich dann entgegengesetzt"
+       ]
+      },
+      {
+       "id": "c8-e-1-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Drehimpulserhaltung gilt nur für starre Körper, deren Form sich nicht ändert.“",
+       "e": [
+        "falsch: $L=J\\cdot\\omega$ bleibt auch erhalten, wenn ein Körper seine Form ändert – Voraussetzung ist nur, dass von außen nichts die Drehung beschleunigt oder bremst",
+        "gerade bei veränderlicher Form zeigt sie sich: Wird $J$ kleiner, wird $\\omega$ größer",
+        "für einen starren Körper heißt sie nur, dass $\\omega$ konstant bleibt – wie das Trägheitsprinzip für die Drehung",
+        "sie gilt sogar für Systeme aus getrennten Körpern, etwa Rotor und Rumpf"
+       ]
+      },
+      {
+       "id": "c8-e-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Die Lichtsonde misst am Drehschemel vor dem Anziehen der Arme die Umlaufdauer $2{,}0\\,\\mathrm{s}$, danach $0{,}80\\,\\mathrm{s}$. Bestimmen Sie, auf welchen Bruchteil das Trägheitsmoment gesunken ist.",
+       "e": [
+        "auf $40\\,\\%$",
+        "$J_1\\cdot\\omega_1=J_2\\cdot\\omega_2$ und $\\omega=\\frac{2\\pi}{T}$, also $\\frac{J_2}{J_1}=\\frac{\\omega_1}{\\omega_2}=\\frac{T_2}{T_1}=\\frac{0{,}80\\,\\mathrm{s}}{2{,}0\\,\\mathrm{s}}=0{,}40$",
+        "Voraussetzung: Die Lagerreibung während des Anziehens ist vernachlässigbar",
+        "mit Reibung wäre $\\omega_2$ etwas kleiner, das so bestimmte $J_2$ also zu groß"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Kind ($30\\,\\mathrm{kg}$) geht auf einer frei drehenden Spielplatz-Drehscheibe ($J=120\\,\\mathrm{kg\\,m^2}$) vom Rand ($r=1{,}5\\,\\mathrm{m}$) zur Mitte. Ein Schüler setzt für das Kind am Rand $J=m\\cdot r=45$ an und erhält, dass sich die Scheibe danach $1{,}38$-mal so schnell dreht. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Für einen Massenpunkt gilt $J=m\\cdot r^2=30\\,\\mathrm{kg}\\cdot(1{,}5\\,\\mathrm{m})^2=67{,}5\\,\\mathrm{kg\\,m^2}$",
+        "die Einheitenprobe zeigt es: $m\\cdot r$ hat die Einheit $\\mathrm{kg\\cdot m}$, kein Trägheitsmoment",
+        "richtig: $\\frac{\\omega_2}{\\omega_1}=\\frac{120+67{,}5}{120}\\approx1{,}56$ – die Scheibe dreht sich gut anderthalbmal so schnell",
+        "Annahmen: Das Kind in der Mitte trägt kaum noch zu $J$ bei, die Lagerreibung ist vernachlässigt"
+       ]
+      },
+      {
+       "id": "c8-e-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Satellit ($J=40\\,\\mathrm{kg\\,m^2}$ ohne Zusatzmassen) dreht sich nach dem Start zu schnell. Zwei Massen von je $1{,}5\\,\\mathrm{kg}$, anfangs $0{,}80\\,\\mathrm{m}$ von der Achse, werden an Seilen nach außen gelassen. Bestimmen Sie den Abstand, bei dem die Winkelgeschwindigkeit auf ein Zehntel gesunken ist.",
+       "e": [
+        "etwa $11\\,\\mathrm{m}$",
+        "Drehimpulserhaltung: $\\omega$ auf ein Zehntel verlangt das zehnfache Trägheitsmoment",
+        "$J_1=40\\,\\mathrm{kg\\,m^2}+2\\cdot1{,}5\\,\\mathrm{kg}\\cdot(0{,}80\\,\\mathrm{m})^2\\approx41{,}9\\,\\mathrm{kg\\,m^2}$; aus $40\\,\\mathrm{kg\\,m^2}+3{,}0\\,\\mathrm{kg}\\cdot r^2=419\\,\\mathrm{kg\\,m^2}$ folgt $r\\approx11{,}2\\,\\mathrm{m}$",
+        "werden die Seile dann gekappt, fliegen die Massen tangential davon und nehmen ihren Drehimpuls mit; der Satellit behält die kleine Winkelgeschwindigkeit (Prinzip „Jo-Jo-Despin“)"
+       ]
+      },
+      {
+       "id": "c8-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Der Halleysche Komet ist im sonnennächsten Punkt $0{,}59\\,\\mathrm{AE}$, im sonnenfernsten $35\\,\\mathrm{AE}$ von der Sonne entfernt. Bestimmen Sie das Verhältnis seiner Geschwindigkeiten in diesen beiden Punkten.",
+       "e": [
+        "in Sonnennähe etwa 59-mal so schnell",
+        "die Gravitationskraft zeigt stets genau zur Sonne und ändert den Drehimpuls um die Sonne nicht – wie ein Seil, das zur Achse zieht",
+        "in den beiden Punkten steht $v$ senkrecht zur Verbindungslinie, also gilt $m\\cdot r_1\\cdot v_1=m\\cdot r_2\\cdot v_2$: $\\frac{v_1}{v_2}=\\frac{35}{0{,}59}\\approx59$",
+        "gemessen: etwa $55\\,\\mathrm{km/s}$ und $0{,}9\\,\\mathrm{km/s}$"
+       ]
+      },
+      {
+       "id": "c8-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "In einem Zeitungsartikel steht: „Schmelzende Polkappen verlängern den Tag.“ Ein Leser schreibt: „Unsinn, die Masse der Erde ändert sich dadurch nicht.“ Beurteilen Sie den Leserbrief.",
+       "e": [
+        "der Leser irrt: Für die Drehung zählt nicht nur die Masse, sondern ihre Verteilung, $J=\\sum m_i\\cdot r_i^2$",
+        "Schmelzwasser von den Polen (nahe der Erdachse) verteilt sich über die Meere, auch zum Äquator – Masse rückt nach außen, $J$ wächst",
+        "der Drehimpuls der Erde bleibt erhalten, also sinkt $\\omega$: Der Tag wird länger",
+        "der Effekt ist winzig (Größenordnung Millisekunden pro Jahrhundert), aber mit Atomuhren messbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Person sitzt ruhend auf einem reibungsfrei gelagerten Drehschemel und lässt einen Arm waagerecht über dem Kopf kreisen. Beurteilen Sie die Aussage: „Wegen der Drehimpulserhaltung kann sie sich so nicht drehen.“",
+       "e": [
+        "nur zum Teil richtig: Der Gesamtdrehimpuls bleibt null, die Person kann aber ihre Ausrichtung ändern",
+        "solange der Arm kreist, dreht sich der übrige Körper samt Schemel langsam entgegengesetzt, sodass $J_{Arm}\\cdot\\omega_{Arm}+J_{Rest}\\cdot\\omega_{Rest}=0$",
+        "hält der Arm an, steht auch der Körper still – aber um einen Winkel gedreht; mit weiteren Armkreisen kommt sie beliebig weit herum",
+        "richtig ist nur: Eine bleibende Drehung des ganzen Körpers kann sie so nicht erzeugen (ebenso dreht sich eine fallende Katze auf die Füße)"
+       ]
+      },
+      {
+       "id": "c8-e-3-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Person sitzt ruhend auf einem Drehschemel (mit Person $J=3{,}0\\,\\mathrm{kg\\,m^2}$) und hält ein Fahrradrad mit senkrechter Achse, das sich mit $\\omega=20\\,\\frac{1}{\\mathrm{s}}$ dreht ($J=0{,}15\\,\\mathrm{kg\\,m^2}$). Sagen Sie begründet voraus, was geschieht, wenn sie das Rad umdreht.",
+       "e": [
+        "die Person dreht sich in der ursprünglichen Drehrichtung des Rades, mit etwa $2{,}0\\,\\frac{1}{\\mathrm{s}}$",
+        "Drehimpuls mit Vorzeichen wie beim Impuls: Vorher hat nur das Rad Drehimpuls, $L=0{,}15\\,\\mathrm{kg\\,m^2}\\cdot20\\,\\frac{1}{\\mathrm{s}}=3{,}0\\,\\mathrm{kg\\,m^2/s}$",
+        "umgedreht hat das Rad $-3{,}0\\,\\mathrm{kg\\,m^2/s}$; damit die Summe gleich bleibt, braucht die Person $+6{,}0\\,\\mathrm{kg\\,m^2/s}$: $\\omega=\\frac{6{,}0\\,\\mathrm{kg\\,m^2/s}}{3{,}0\\,\\mathrm{kg\\,m^2}}=2{,}0\\,\\frac{1}{\\mathrm{s}}$",
+        "dreht sie die Radachse nur in die Waagerechte, erhält sie halb so viel"
+       ]
+      },
+      {
+       "id": "c8-e-3-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Stern mit dem Radius der Sonne ($7{,}0\\cdot10^5\\,\\mathrm{km}$), der sich in $25\\,\\mathrm{d}$ einmal dreht, stürzt zu einem Neutronenstern mit $12\\,\\mathrm{km}$ Radius zusammen. Schätzen Sie dessen Umlaufdauer ab.",
+       "e": [
+        "etwa $0{,}6\\,\\mathrm{ms}$, also über tausend Umdrehungen pro Sekunde",
+        "Annahmen: Weder Masse noch Drehimpuls gehen verloren, die Masse ist vorher und nachher gleich verteilt – dann gilt $J\\sim r^2$",
+        "$\\omega_2=\\omega_1\\cdot\\left(\\frac{r_1}{r_2}\\right)^2$ mit $\\frac{r_1}{r_2}\\approx5{,}8\\cdot10^4$, also $T_2=\\frac{25\\cdot86\\,400\\,\\mathrm{s}}{3{,}4\\cdot10^9}\\approx0{,}6\\,\\mathrm{ms}$",
+        "beobachtete Pulsare drehen langsamer (der schnellste mit etwa $1{,}4\\,\\mathrm{ms}$): Beim Kollaps wird Masse abgestoßen, nur der Kern stürzt zusammen, Magnetfelder bremsen – die Größenordnung schneller Pulsare erklärt das Modell aber"
+       ]
+      },
+      {
+       "id": "c8-e-3-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Durch die Gezeitenreibung dreht sich die Erde langsamer, zugleich entfernt sich der Mond jedes Jahr um etwa $3{,}8\\,\\mathrm{cm}$ von der Erde. Erläutern Sie den Zusammenhang mit der Drehimpulserhaltung.",
+       "e": [
+        "Erde und Mond bilden ein System, auf das von außen kaum etwas einwirkt: Drehimpuls der Erddrehung plus Bahndrehimpuls des Mondes bleibt erhalten",
+        "die Gezeitenreibung bremst die Erddrehung; der Drehimpuls geht dabei nicht verloren, sondern über die Anziehung der Flutberge auf den Mond über",
+        "der Mond erhält mehr Bahndrehimpuls $m\\cdot r\\cdot v$; den hat er auf einer weiteren Bahn – er wird dort zwar langsamer, aber $r$ wächst stärker",
+        "Folge: Der Tag wird länger (etwa $2\\,\\mathrm{ms}$ pro Jahrhundert), der Mond wandert nach außen"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c8-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Das Trägheitsmoment von Person und Drehschemel ist unbekannt. Planen Sie, wie Sie trotzdem mit Hanteln und Lichtsonde prüfen, ob der Drehimpuls erhalten bleibt.",
+       "e": [
+        "während einer Drehung die Hanteln nacheinander in mehrere markierte Abstände bringen (z. B. $0{,}2$ bis $0{,}7\\,\\mathrm{m}$) und jeweils $T$ aus den Peakabständen bestimmen",
+        "bei Drehimpulserhaltung gilt $T=\\frac{2\\pi}{L}\\cdot(J_P+2\\cdot m\\cdot r^2)$: $T$ über $r^2$ ergibt eine Gerade",
+        "liegen die Punkte auf einer Geraden, ist die Erhaltung gestützt; aus Achsenabschnitt und Steigung folgt sogar $J_P=2\\cdot m\\cdot\\frac{\\text{Achsenabschnitt}}{\\text{Steigung}}$",
+        "zügig messen, damit die Lagerreibung wenig Drehimpuls kostet"
+       ]
+      },
+      {
+       "id": "c8-e-x-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Schon bevor die Arme angezogen werden, werden die Peakabstände von Umlauf zu Umlauf etwas größer. Erläutern Sie, wie Sie damit in der Auswertung umgehen.",
+       "e": [
+        "Lagerreibung und Luftwiderstand bremsen: Der Drehimpuls nimmt langsam ab, das System ist nicht ideal abgeschlossen",
+        "für den Vergleich nur die Umläufe direkt vor und direkt nach dem Anziehen verwenden, das Anziehen zügig ausführen",
+        "noch besser: den Verlauf von $T$ vor und nach dem Anziehen jeweils bis zum Zeitpunkt des Anziehens fortsetzen (extrapolieren)",
+        "die Zunahme pro Umlauf zeigt, wie groß die Abweichung durch Reibung höchstens sein kann"
+       ]
+      },
+      {
+       "id": "c8-e-x-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Mit dem geschätzten $J_P=2{,}0\\,\\mathrm{kg\\,m^2}$ und zwei Hanteln zu je $2{,}0\\,\\mathrm{kg}$ (von $0{,}70\\,\\mathrm{m}$ auf $0{,}25\\,\\mathrm{m}$) sagen Sie $\\frac{f_2}{f_1}=1{,}76$ voraus, gemessen ist $1{,}64$. Beurteilen Sie, ob das der Drehimpulserhaltung widerspricht.",
+       "e": [
+        "nicht sicher: Die Abweichung von $7\\,\\%$ liegt etwa im Rahmen der Unsicherheit der Vorhersage",
+        "die Vorhersage hängt stark vom geschätzten $J_P$ ab: Mit $1{,}7$ bzw. $2{,}3\\,\\mathrm{kg\\,m^2}$ ergeben sich $1{,}88$ bzw. $1{,}67$",
+        "dazu kommen Reibung (verkleinert $f_2$) und die mitbewegten Arme (vergrößern $f_2$)",
+        "aussagekräftiger: $J_P$ selbst messen (Messreihe $T$ über $r^2$) statt schätzen"
+       ]
+      },
+      {
+       "id": "c8-e-x-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Statt der Lichtsonde wird eine Beschleunigungssonde $20\\,\\mathrm{cm}$ von der Achse auf den Drehschemel geklebt. Vergleichen Sie beide Verfahren für dieses Experiment.",
+       "e": [
+        "Beschleunigungssonde: $\\omega=\\sqrt{\\frac{a_Z}{r}}$ laufend, auch während des Anziehens; die tangentiale Achse zeigt, wann sich $\\omega$ ändert",
+        "aber $a_Z$ ist bei langsamer Drehung klein: bei $\\omega=1{,}5\\,\\frac{1}{\\mathrm{s}}$ nur $0{,}45\\,\\mathrm{m/s^2}$ – Rütteln und Neigung des Schemels stören stark",
+        "Lichtsonde: nur ein Wert je Umlauf, dafür robust und genau, wenn über mehrere Umläufe gemessen wird",
+        "sinnvoll: beide gleichzeitig – Lichtsonde für die Werte vorher und nachher, Beschleunigungssonde für den Verlauf"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

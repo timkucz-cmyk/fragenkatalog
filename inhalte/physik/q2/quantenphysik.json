@@ -1,0 +1,3270 @@
+{
+ "fach": "physik",
+ "stufe": "q2",
+ "titel": "Quantenphysik",
+ "quelle": "Lerntheke q2/quantenphysik (Checkliste)",
+ "niveaus": [
+  "gN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Licht als Welle",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Eine Lampe wird heller gedreht, ihre Farbe bleibt gleich. Erläutern Sie im Wellenmodell, welche Größe der Lichtwelle sich dabei ändert und welche nicht.",
+       "e": [
+        "die Amplitude der elektrischen Feldstärke wird größer; die Intensität wächst mit dem Quadrat der Amplitude",
+        "Frequenz und Wellenlänge bleiben gleich – sie legen die Farbe fest",
+        "im Wellenmodell transportiert die hellere Welle mehr Energie pro Sekunde und Fläche, unabhängig von ihrer Frequenz"
+       ],
+       "fv": "Helleres Licht habe eine höhere Frequenz oder eine kürzere Wellenlänge."
+      },
+      {
+       "id": "g1-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Photozelle spricht nur auf Licht mit einer Frequenz über $5{,}4\\cdot10^{14}\\,\\mathrm{Hz}$ an. Bestimmen Sie, welche Farben des sichtbaren Lichts einen Photostrom auslösen.",
+       "e": [
+        "Grün, Blau und Violett (und UV), nicht Gelb, Orange und Rot",
+        "Grenzwellenlänge: $\\lambda=\\frac{c}{f}=\\frac{2{,}998\\cdot10^{8}\\,\\mathrm{m/s}}{5{,}4\\cdot10^{14}\\,\\mathrm{Hz}}\\approx555\\,\\mathrm{nm}$ (Grün)",
+        "höhere Frequenz bedeutet kürzere Wellenlänge: wirksam ist Licht unter etwa $555\\,\\mathrm{nm}$"
+       ]
+      },
+      {
+       "id": "g1-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man im Wellenmodell erklärt, dass Licht Elektronen aus einer Metallplatte herauslösen kann.",
+       "e": [
+        "Licht ist eine elektromagnetische Welle; ihr elektrisches Feld ändert mit der Frequenz $f$ ständig seine Richtung",
+        "das Feld übt Kräfte auf die Elektronen im Metall aus und regt sie zu Schwingungen an",
+        "die Elektronen nehmen dabei nach und nach Energie aus der Welle auf; reicht sie für die Austrittsarbeit, verlassen sie das Metall",
+        "daraus folgt: größere Intensität bedeutet mehr Energie je Elektron, bei schwachem Licht dauert das Herauslösen länger"
+       ]
+      },
+      {
+       "id": "g1-g-1-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Nennen Sie zwei Beobachtungen, die sich mit dem Wellenmodell des Lichts erklären lassen, mit einem Strom klassischer Teilchen aber nicht.",
+       "e": [
+        "Interferenz am Doppelspalt und am Gitter: viele helle und dunkle Streifen",
+        "an den dunklen Stellen löscht das Licht aus dem zweiten Spalt das Licht aus dem ersten aus – zusätzliche klassische Teilchen könnten das nicht",
+        "klassische Teilchen ergäben nur zwei helle Streifen hinter den Spalten",
+        "Beugung: Hinter einem schmalen Spalt gelangt Licht auch in den geometrischen Schatten"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler sagt: „Blaues Licht ist energiereicher als rotes, weil die blaue Lichtwelle eine größere Amplitude hat.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Farbe hängt von der Frequenz bzw. Wellenlänge ab, nicht von der Amplitude",
+        "die Amplitude bestimmt die Helligkeit; rotes wie blaues Licht kann jede Amplitude haben",
+        "im Wellenmodell hängt die transportierte Energie nur von der Intensität ab, nicht von der Farbe",
+        "„blau ist energiereicher“ stimmt nur für das einzelne Photon: $E=h\\cdot f$"
+       ]
+      },
+      {
+       "id": "g1-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Sagen Sie mit dem Wellenmodell voraus, wie beim Photoeffekt die Bewegungsenergie der ausgelösten Elektronen von der Intensität und von der Frequenz des Lichts abhängen müsste.",
+       "e": [
+        "größere Intensität (Amplitude) → stärkere Anregung → größere Bewegungsenergie",
+        "die Frequenz spielt im Wellenmodell dafür keine Rolle: Auch rotes Licht müsste bei genügend Intensität oder Bestrahlungsdauer Elektronen auslösen",
+        "bei sehr schwachem Licht müssten die Elektronen erst nach einer Wartezeit austreten",
+        "die Messungen zeigen das Gegenteil: $E_{kin,max}$ hängt nur von $f$ ab, die Intensität bestimmt nur die Anzahl der Elektronen"
+       ]
+      },
+      {
+       "id": "g1-g-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie im selben Maßstab je ein Momentbild einer roten ($700\\,\\mathrm{nm}$) und einer violetten Lichtwelle ($400\\,\\mathrm{nm}$) gleicher Intensität.",
+       "e": [
+        "Sinuskurven der elektrischen Feldstärke über dem Ort, beide mit gleicher Amplitude (gleiche Intensität)",
+        "die violette Welle ist enger: Auf $2{,}8\\,\\mu\\mathrm{m}$ passen 4 rote und 7 violette Wellenlängen",
+        "im Wellenmodell transportieren beide gleich viel Energie",
+        "erst im Photonenmodell unterscheiden sie sich: violettes Licht besteht aus weniger, aber energiereicheren Photonen"
+       ]
+      },
+      {
+       "id": "g1-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine UV-Taschenlampe mit der Angabe „$395\\,\\mathrm{nm}$“ leuchtet sichtbar violett. Beurteilen Sie, ob die Herstellerangabe falsch sein muss.",
+       "e": [
+        "nein: $395\\,\\mathrm{nm}$ liegt an der Grenze zwischen Violett und UV-A",
+        "die Grenze ist eine Konvention (oft $380\\,\\mathrm{nm}$, für UV-A bis $400\\,\\mathrm{nm}$); das Auge wird dort allmählich unempfindlich, nicht schlagartig",
+        "eine LED sendet keine einzelne Wellenlänge, sondern ein Band um den Hauptwert; der langwellige Teil ist sichtbar",
+        "die Angabe ist vertretbar; Photonen von $395\\,\\mathrm{nm}$ haben etwa $3{,}1\\,\\mathrm{eV}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Durch die Interferenz am Doppelspalt ist bewiesen, dass Licht eine Welle ist.“",
+       "e": [
+        "Interferenz zeigt, dass sich Licht bei der Ausbreitung wie eine Welle verhält – ein starkes Argument gegen klassische Teilchen",
+        "„bewiesen“ ist zu stark: Ein Experiment kann ein Modell stützen oder widerlegen, aber nicht endgültig beweisen",
+        "Photoeffekt und einzelne Photonen am Doppelspalt zeigen Energieportionen und punktförmige Nachweise, die das Wellenmodell nicht erklärt",
+        "heute: Licht ist ein Quantenobjekt; die Welle beschreibt die Nachweiswahrscheinlichkeit"
+       ]
+      },
+      {
+       "id": "g1-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob die Gleichung $c=\\lambda\\cdot f$ auch für ein einzelnes Photon sinnvoll ist.",
+       "e": [
+        "ja: Jedem Photon sind eine Frequenz und eine Wellenlänge zugeordnet, verknüpft durch $c=\\lambda\\cdot f$",
+        "die Frequenz zeigt sich am einzelnen Photon über seine Energie $E=h\\cdot f$, z. B. beim Photoeffekt",
+        "die Wellenlänge zeigt sich erst in der Verteilung vieler Photonen, etwa im Interferenzmuster",
+        "$\\lambda$ und $f$ beschreiben also keine Schwingung eines Kügelchens, sondern sind Kenngrößen des Quantenobjekts"
+       ]
+      },
+      {
+       "id": "g1-g-3-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Hertz beobachtete 1887 bei seinen Versuchen zu elektromagnetischen Wellen, dass Funken leichter überspringen, wenn UV-Licht auf die Elektroden fällt. Beurteilen Sie, ob diese Beobachtung schon gegen das Wellenmodell des Lichts sprach.",
+       "e": [
+        "nein: Dass Licht Energie auf Elektronen überträgt und sie freisetzt, ist auch im Wellenmodell erklärbar",
+        "ein Widerspruch ergibt sich erst aus quantitativen Befunden: Grenzfrequenz unabhängig von der Intensität, $E_{kin,max}$ nur von $f$ abhängig, keine Verzögerung",
+        "diese Befunde lieferten erst spätere Messungen (Lenard 1902, Millikan 1916)",
+        "eine einzelne qualitative Beobachtung entscheidet selten zwischen Modellen; dazu braucht man gezielte Messreihen"
+       ]
+      },
+      {
+       "id": "g1-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Ob Strahlung Atome ionisieren kann, hängt nur von ihrer Intensität ab – sehr helles sichtbares Licht ionisiert auch.“",
+       "e": [
+        "falsch: Ionisieren erfordert je Atom eine Mindestenergie, für Luft und Gewebe rund $10\\,\\mathrm{eV}$ und mehr",
+        "diese Energie muss ein einzelnes Photon liefern: $\\lambda=\\frac{h\\cdot c}{E}\\approx\\frac{1{,}99\\cdot10^{-25}\\,\\mathrm{J\\,m}}{1{,}6\\cdot10^{-18}\\,\\mathrm{J}}\\approx124\\,\\mathrm{nm}$ oder kürzer (fernes UV, Röntgen)",
+        "sichtbare Photonen haben nur etwa $1{,}6$ bis $3{,}3\\,\\mathrm{eV}$; mehr Intensität bedeutet nur mehr Photonen",
+        "deshalb trennt man ionisierende und nicht ionisierende Strahlung nach der Wellenlänge – das Wellenmodell ließe eine Grenze bei einer Intensität erwarten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Interferenz an Doppelspalt und Gitter",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g2-g-1-1",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Erläutern Sie, warum hinter einem Doppelspalt nicht nur zwei helle Streifen entstehen, sondern viele.",
+       "e": [
+        "von beiden Spalten gehen Wellen aus, die sich hinter dem Doppelspalt überlagern",
+        "hell, wo der Gangunterschied ein ganzzahliges Vielfaches von $\\lambda$ ist: $d\\cdot\\sin\\alpha=k\\cdot\\lambda$",
+        "dunkel, wo er ein ungerades Vielfaches von $\\frac{\\lambda}{2}$ ist: Wellenberg trifft auf Wellental",
+        "der Gangunterschied wächst zur Seite hin stetig, deshalb wechseln sich helle und dunkle Streifen viele Male ab"
+       ]
+      },
+      {
+       "id": "g2-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "In einem Versuch mit einzelnen Photonen ($\\lambda=700\\,\\mathrm{nm}$) steht die Kamera $1{,}0\\,\\mathrm{m}$ hinter einem Doppelspalt mit dem Spaltabstand $0{,}50\\,\\mathrm{mm}$. Bestimmen Sie den Abstand benachbarter Streifen im Trefferbild.",
+       "e": [
+        "$\\Delta x\\approx1{,}4\\,\\mathrm{mm}$",
+        "Kleinwinkelnäherung: $\\Delta x=\\frac{\\lambda\\cdot a}{d}=\\frac{700\\cdot10^{-9}\\,\\mathrm{m}\\cdot1{,}0\\,\\mathrm{m}}{0{,}50\\cdot10^{-3}\\,\\mathrm{m}}=1{,}4\\cdot10^{-3}\\,\\mathrm{m}$",
+        "das Trefferbild einzelner Photonen hat dieselbe Geometrie wie das Muster bei hellem Laserlicht"
+       ]
+      },
+      {
+       "id": "g2-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Hinter einem Doppelspalt liegen die Maxima 1. Ordnung eines roten Lasers ($650\\,\\mathrm{nm}$) auf einem $2{,}0\\,\\mathrm{m}$ entfernten Schirm je $5{,}2\\,\\mathrm{mm}$ neben der Mitte. Geben Sie den Gangunterschied der beiden Wellen an diesen Stellen an.",
+       "e": [
+        "$\\Delta s=\\lambda=650\\,\\mathrm{nm}$",
+        "Maximum 1. Ordnung heißt: Die Wege von den beiden Spalten unterscheiden sich um genau eine Wellenlänge ($k=1$)",
+        "Schirmabstand und Lage der Maxima werden dafür nicht gebraucht"
+       ]
+      },
+      {
+       "id": "g2-g-1-4",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Hinter einem Gitter mit 800 Linien pro mm werden einzelne Photonen eines violetten Lasers ($405\\,\\mathrm{nm}$) nachgewiesen. Bestimmen Sie, unter welchen Winkeln sich die Treffer häufen.",
+       "e": [
+        "Gitterkonstante: $d=\\frac{1\\,\\mathrm{mm}}{800}=1{,}25\\,\\mu\\mathrm{m}$",
+        "Maxima bei $\\sin\\alpha=\\frac{k\\cdot\\lambda}{d}$: $0^\\circ$, $\\pm18{,}9^\\circ$, $\\pm40{,}4^\\circ$, $\\pm76{,}4^\\circ$",
+        "für $k=4$ wäre $\\sin\\alpha=1{,}30>1$: keine 4. Ordnung",
+        "in diesen Richtungen häufen sich die Treffer; wo das einzelne Photon landet, ist zufällig"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-g-2-1",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Elektronen mit der Wellenlänge $5\\,\\mathrm{pm}$ sollen hinter einem Doppelspalt auf einem $1\\,\\mathrm{m}$ entfernten Schirm Streifen im Abstand von $1\\,\\mathrm{mm}$ erzeugen. Bestimmen Sie den nötigen Spaltabstand.",
+       "e": [
+        "$d=\\frac{\\lambda\\cdot a}{\\Delta x}=\\frac{5\\cdot10^{-12}\\,\\mathrm{m}\\cdot1\\,\\mathrm{m}}{1\\cdot10^{-3}\\,\\mathrm{m}}=5\\cdot10^{-9}\\,\\mathrm{m}=5\\,\\mathrm{nm}$",
+        "das sind nur etwa 20 bis 50 Atomabstände – ein solcher Doppelspalt ist kaum herstellbar",
+        "Auswege: Kristalle mit Atomabständen um $0{,}1\\,\\mathrm{nm}$ als natürliches Gitter (Elektronenbeugungsröhre) oder ein größerer Spaltabstand mit elektronenoptischer Vergrößerung des Musters (Jönsson)"
+       ]
+      },
+      {
+       "id": "g2-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Am Ort des Maximums 3. Ordnung ist der Gangunterschied $3\\cdot\\lambda$ – also ist der Weg vom einen Spalt dreimal so lang wie der vom anderen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Gangunterschied ist die Differenz der beiden Wege, nicht ihr Verhältnis",
+        "bei rotem Licht ist $3\\cdot\\lambda\\approx2\\,\\mu\\mathrm{m}$, die Wege selbst sind etwa $1$ bis $2\\,\\mathrm{m}$ lang",
+        "die beiden Wege unterscheiden sich also nur um rund ein Millionstel ihrer Länge"
+       ]
+      },
+      {
+       "id": "g2-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Vor einen der beiden Spalte eines Doppelspalts wird eine dünne Glasplatte gestellt, die das Licht um genau eine halbe Wellenlänge verzögert. Sagen Sie begründet voraus, wie sich das Muster auf dem Schirm ändert.",
+       "e": [
+        "das Muster verschiebt sich um einen halben Streifenabstand: Wo vorher Maxima lagen, liegen jetzt Minima und umgekehrt",
+        "in der Mitte ist es nun dunkel: Dort beträgt der Gangunterschied jetzt $\\frac{\\lambda}{2}$",
+        "der Streifenabstand bleibt gleich, da $\\lambda$, $d$ und $a$ unverändert sind"
+       ]
+      },
+      {
+       "id": "g2-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Für Interferenz am Doppelspalt müssen die Spalte schmaler sein als die Wellenlänge.“",
+       "e": [
+        "falsch: Im Einzelphotonenversuch von Aspden waren die Spalte $0{,}1\\,\\mathrm{mm}$ breit, mehr als hundertmal die Wellenlänge",
+        "nötig ist, dass sich das gebeugte Licht beider Spalte auf dem Schirm überlappt; dafür reichen Spalte von einigen bis einigen hundert Wellenlängen",
+        "der Spaltabstand darf nicht zu groß sein, sonst liegen die Streifen zu dicht: $\\Delta x=\\frac{\\lambda\\cdot a}{d}$",
+        "breitere Spalte verringern nur die Zahl der gut sichtbaren Streifen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Die Bedingung $d\\cdot\\sin\\alpha=k\\cdot\\lambda$ wird hergeleitet, indem man zwei Wellen von den beiden Spalten überlagert. Beurteilen Sie, ob man sie auch für einzelne Photonen verwenden darf.",
+       "e": [
+        "ja: Einzelne Photonen häufen sich genau dort, wo die Herleitung Maxima liefert; das Trefferbild vieler Photonen gleicht dem Muster bei hellem Licht",
+        "die beiden Wellen sind dann keine Hälften eines geteilten Photons, sondern stehen für die zwei ununterscheidbaren Möglichkeiten (Superposition)",
+        "die Herleitung liefert die Nachweiswahrscheinlichkeit, nicht den Ort eines einzelnen Treffers"
+       ]
+      },
+      {
+       "id": "g2-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Gitter erzeugt viel schmalere Maxima als ein Doppelspalt mit gleichem Spaltabstand. Beurteilen Sie, was das für den Nachweis einzelner Photonen hinter einem Gitter bedeutet.",
+       "e": [
+        "die Photonen werden fast nur in wenigen, scharf begrenzten Richtungen nachgewiesen; dazwischen ist die Nachweiswahrscheinlichkeit nahezu null",
+        "beim Doppelspalt landen Photonen dagegen auch zwischen den Maxima mit merklicher Wahrscheinlichkeit",
+        "die Richtungen hängen nur von $\\lambda$ und $d$ ab, nicht von der Zahl der Photonen; man braucht aber viele Treffer, um sie zu erkennen",
+        "deshalb eignet sich das Gitter gut, um die Wellenlänge auch sehr schwachen Lichts zu bestimmen"
+       ]
+      },
+      {
+       "id": "g2-g-3-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ihnen wird ein Foto eines Doppelspaltmusters ohne weitere Angaben gezeigt. Beurteilen Sie, ob man daran erkennen kann, ob es mit Licht oder mit Elektronen aufgenommen wurde.",
+       "e": [
+        "nicht am Muster selbst: Für beide gilt dieselbe Interferenzbedingung $d\\cdot\\sin\\alpha=k\\cdot\\lambda$",
+        "auch der Aufbau aus einzelnen Punkten sieht bei geringer Intensität gleich aus",
+        "erst mit bekannten Größen $d$ und $a$ ließe sich $\\lambda$ bestimmen: Elektronen haben typisch Wellenlängen im pm-Bereich, Licht im nm-Bereich",
+        "eindeutig entscheidet erst ein weiterer Versuch, z. B. die Ablenkung im Magnetfeld"
+       ]
+      },
+      {
+       "id": "g2-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Spektrometer zerlegt Licht mit einem Gitter. Beurteilen Sie die Aussage: „Das Gitter sortiert die Photonen nach ihrer Energie.“",
+       "e": [
+        "teilweise richtig: In jeder Ordnung $k\\geq1$ gehört zu jedem Winkel eine Wellenlänge und damit eine Photonenenergie $E=\\frac{h\\cdot c}{\\lambda}$",
+        "im Maximum 0. Ordnung landen Photonen aller Energien am selben Ort – dort wird nichts sortiert",
+        "ein einzelnes Photon wird nicht in eine feste Richtung gelenkt: Ob es in der 0., 1. oder 2. Ordnung nachgewiesen wird, ist zufällig",
+        "überlappen sich höhere Ordnungen, treffen an derselben Stelle Photonen verschiedener Energie ein"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Joule und Elektronenvolt",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g3-g-1-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Die Austrittsarbeit von Zink beträgt $4{,}30\\,\\mathrm{eV}$. Geben Sie sie in Joule an.",
+       "e": [
+        "$W_A=4{,}30\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{J}\\approx6{,}89\\cdot10^{-19}\\,\\mathrm{J}$",
+        "Umrechnung: $1\\,\\mathrm{eV}=1{,}602\\cdot10^{-19}\\,\\mathrm{J}$, also mit diesem Faktor multiplizieren",
+        "so viel Energie muss ein einzelnes Photon mindestens liefern, um ein Elektron aus Zink zu lösen"
+       ]
+      },
+      {
+       "id": "g3-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "EG",
+       "f": "Bei einer Photozelle verschwindet der Photostrom ab einer Gegenspannung von $1{,}6\\,\\mathrm{V}$. Geben Sie die maximale Bewegungsenergie der Photoelektronen in eV und in Joule an.",
+       "e": [
+        "$E_{kin,max}=1{,}6\\,\\mathrm{eV}\\approx2{,}6\\cdot10^{-19}\\,\\mathrm{J}$",
+        "Begründung: $E_{kin,max}=e\\cdot U_G$; im Gegenfeld von $1{,}6\\,\\mathrm{V}$ verliert ein Elektron genau $1{,}6\\,\\mathrm{eV}$",
+        "der Zahlenwert in eV ist gleich der Spannung in V – ein Grund, warum man in der Quantenphysik gern in eV rechnet"
+       ]
+      },
+      {
+       "id": "g3-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum $1\\,\\mathrm{eV}$ genau $1{,}602\\cdot10^{-19}\\,\\mathrm{J}$ entspricht.",
+       "e": [
+        "$1\\,\\mathrm{eV}$ ist die Energie, die ein Teilchen mit der Elementarladung $e$ beim Durchlaufen der Spannung $1\\,\\mathrm{V}$ aufnimmt",
+        "$W=q\\cdot U=1{,}602\\cdot10^{-19}\\,\\mathrm{C}\\cdot1\\,\\mathrm{V}=1{,}602\\cdot10^{-19}\\,\\mathrm{J}$",
+        "wegen $1\\,\\mathrm{V}=1\\,\\mathrm{J/C}$ ist $1\\,\\mathrm{C}\\cdot1\\,\\mathrm{V}=1\\,\\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "g3-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ordnen Sie die Energien $3{,}0\\cdot10^{-19}\\,\\mathrm{J}$, $2{,}5\\,\\mathrm{eV}$ und $5{,}0\\cdot10^{-20}\\,\\mathrm{J}$ der Größe nach.",
+       "e": [
+        "$5{,}0\\cdot10^{-20}\\,\\mathrm{J}<3{,}0\\cdot10^{-19}\\,\\mathrm{J}<2{,}5\\,\\mathrm{eV}$",
+        "in eV umgerechnet: $0{,}31\\,\\mathrm{eV}$, $1{,}87\\,\\mathrm{eV}$, $2{,}5\\,\\mathrm{eV}$",
+        "Faustwert: $10^{-19}\\,\\mathrm{J}$ sind gut $0{,}6\\,\\mathrm{eV}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler rechnet die Energie eines Photons von $400\\,\\mathrm{nm}$ in eV um: $4{,}97\\cdot10^{-19}\\cdot1{,}602\\cdot10^{-19}=7{,}96\\cdot10^{-38}\\,\\mathrm{eV}$. Nehmen Sie Stellung.",
+       "e": [
+        "richtig ist $E=\\frac{4{,}97\\cdot10^{-19}\\,\\mathrm{J}}{1{,}602\\cdot10^{-19}\\,\\mathrm{J/eV}}\\approx3{,}10\\,\\mathrm{eV}$",
+        "Fehler: mit dem Umrechnungsfaktor multipliziert statt dividiert",
+        "Plausibilität: Photonen des sichtbaren Lichts haben einige eV; $10^{-38}\\,\\mathrm{eV}$ ist absurd klein",
+        "Einheitenkontrolle: $\\mathrm{J}$ geteilt durch $\\mathrm{J/eV}$ ergibt $\\mathrm{eV}$"
+       ]
+      },
+      {
+       "id": "g3-g-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Für $E_{kin,max}=h\\cdot f-W_A$ mit $f=7{,}0\\cdot10^{14}\\,\\mathrm{Hz}$ und $W_A=2{,}28\\,\\mathrm{eV}$ rechnet Anna alles in Joule, Ben alles in eV. Vergleichen Sie die beiden Wege.",
+       "e": [
+        "beide erhalten dasselbe Ergebnis: $E_{kin,max}\\approx0{,}62\\,\\mathrm{eV}\\approx9{,}9\\cdot10^{-20}\\,\\mathrm{J}$",
+        "Anna: $h\\cdot f=4{,}64\\cdot10^{-19}\\,\\mathrm{J}$ und $W_A=3{,}65\\cdot10^{-19}\\,\\mathrm{J}$",
+        "Ben: $h\\cdot f=2{,}90\\,\\mathrm{eV}$, dann $2{,}90\\,\\mathrm{eV}-2{,}28\\,\\mathrm{eV}$ – übersichtlichere Zahlen ohne Zehnerpotenzen",
+        "entscheidend ist, die Einheiten nicht zu mischen"
+       ]
+      },
+      {
+       "id": "g3-g-2-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Bei Zimmertemperatur haben Teilchen im Mittel eine Bewegungsenergie von etwa $6\\cdot10^{-21}\\,\\mathrm{J}$. Begründen Sie, warum Elektronen eine Zinkplatte bei Zimmertemperatur nicht von selbst verlassen.",
+       "e": [
+        "$6\\cdot10^{-21}\\,\\mathrm{J}\\approx0{,}04\\,\\mathrm{eV}$",
+        "die Austrittsarbeit von Zink beträgt $4{,}3\\,\\mathrm{eV}$, also rund hundertmal mehr",
+        "die Wärmebewegung reicht praktisch nie aus; erst ein Photon mit mindestens $4{,}3\\,\\mathrm{eV}$ (UV) liefert die Energie auf einmal",
+        "erst bei sehr hohen Temperaturen treten merklich Elektronen aus (Glühkathode)"
+       ]
+      },
+      {
+       "id": "g3-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Energie eines Photons in Elektronenvolt anzugeben ist unsinnig, denn ein Photon hat keine Ladung und durchläuft keine Spannung.“",
+       "e": [
+        "falsch: Das Elektronenvolt ist eine Energieeinheit wie das Joule, $1\\,\\mathrm{eV}=1{,}602\\cdot10^{-19}\\,\\mathrm{J}$",
+        "die Definition über Ladung und Spannung legt nur die Größe der Einheit fest; verwenden darf man sie für jede Energie",
+        "beim Photoeffekt ist sie besonders praktisch: Photonenenergie, Austrittsarbeit und $e\\cdot U_G$ stehen in einer Gleichung"
+       ],
+       "fv": "Das Elektronenvolt sei eine Einheit nur für Elektronen."
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Proton im Teilchenbeschleuniger LHC hat die Bewegungsenergie $6{,}8\\,\\mathrm{TeV}$. Beurteilen Sie die Aussage: „Das ist gar nicht viel – eine fliegende Mücke hat ungefähr gleich viel Bewegungsenergie.“",
+       "e": [
+        "der Zahlenvergleich stimmt: $6{,}8\\cdot10^{12}\\,\\mathrm{eV}\\approx1{,}1\\cdot10^{-6}\\,\\mathrm{J}$; eine Mücke ($2\\,\\mathrm{mg}$, $1\\,\\mathrm{m/s}$) hat etwa $1\\cdot10^{-6}\\,\\mathrm{J}$",
+        "die Folgerung nicht: Bei der Mücke verteilt sich die Energie auf rund $10^{21}$ Nukleonen, je Teilchen nur etwa $5\\cdot10^{-9}\\,\\mathrm{eV}$",
+        "beim Proton steckt die ganze Energie in einem Teilchen – entscheidend für Stöße, in denen neue Teilchen entstehen",
+        "wie beim Photoeffekt zählt die Energie je Teilchen, nicht die Gesamtenergie"
+       ]
+      },
+      {
+       "id": "g3-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Schüler merkt sich: „Energie in eV gleich Spannung in V.“ Beurteilen Sie diese Merkregel.",
+       "e": [
+        "sie gilt für die Energieänderung eines Teilchens mit der Elementarladung $e$ (Elektron, Proton) beim Durchlaufen der Spannung $U$: $W=e\\cdot U$",
+        "bei mehrfacher Ladung nicht: Ein Heliumkern ($2e$) gewinnt bei $1\\,\\mathrm{kV}$ schon $2\\,\\mathrm{keV}$",
+        "eine Anfangsenergie kommt hinzu, z. B. beim Photoelektron, das zusätzlich beschleunigt wird",
+        "für Photonenenergie oder Austrittsarbeit gibt es keine zugehörige Spannung – die Einheit eV gilt trotzdem"
+       ]
+      },
+      {
+       "id": "g3-g-3-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei der Gegenfeldmethode trägt man $U_G$ in V über $f$ in Hz auf. Begründen Sie, warum die Steigung der Geraden zahlenmäßig gleich $h$ in $\\mathrm{eV\\,s}$ ist.",
+       "e": [
+        "aus $e\\cdot U_G=h\\cdot f-W_A$ folgt $U_G=\\frac{h}{e}\\cdot f-\\frac{W_A}{e}$; die Steigung ist $\\frac{h}{e}\\approx4{,}14\\cdot10^{-15}\\,\\mathrm{V\\,s}$",
+        "rechnet man $h$ von $\\mathrm{J\\,s}$ in $\\mathrm{eV\\,s}$ um, teilt man ebenfalls durch $1{,}602\\cdot10^{-19}$: $h\\approx4{,}14\\cdot10^{-15}\\,\\mathrm{eV\\,s}$",
+        "ebenso ist der Achsenabschnitt in V zahlenmäßig die Austrittsarbeit in eV (mit negativem Vorzeichen)"
+       ]
+      },
+      {
+       "id": "g3-g-3-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin sagt: „Elektronenvolt und Elementarladung sind im Grunde dasselbe, beide haben den Zahlenwert $1{,}602\\cdot10^{-19}$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $e=1{,}602\\cdot10^{-19}\\,\\mathrm{C}$ ist eine Ladung, $1\\,\\mathrm{eV}=1{,}602\\cdot10^{-19}\\,\\mathrm{J}$ eine Energie",
+        "der gleiche Zahlenwert ist kein Zufall: $1\\,\\mathrm{eV}=e\\cdot1\\,\\mathrm{V}$",
+        "die Verwechslung führt zu Fehlern: $W=e\\cdot U$ mit $e$ in eV ergäbe die sinnlose Einheit $\\mathrm{eV\\cdot V}$",
+        "richtig: $W=e\\cdot U$ mit $e$ in C liefert Joule; in eV ist dieselbe Energie zahlenmäßig $U$ in V"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Energie von Ladungen im elektrischen Feld",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g4-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Gleichung $W=q\\cdot U$ am Beispiel der Elektronen in der Elektronenbeugungsröhre.",
+       "e": [
+        "die Elektronen verlassen die Glühkathode fast ohne Bewegungsenergie",
+        "zwischen Kathode und Anode durchlaufen sie die Beschleunigungsspannung $U$; das Feld verrichtet an ihnen die Arbeit $W=e\\cdot U$",
+        "diese Energie haben sie danach als Bewegungsenergie, bei $U=4{,}0\\,\\mathrm{kV}$ also $4{,}0\\,\\mathrm{keV}$",
+        "die Energie hängt nur von der Spannung ab, nicht vom Abstand der Elektroden"
+       ]
+      },
+      {
+       "id": "g4-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "In einem Photomultiplier wird ein Elektron zwischen zwei Elektroden mit der Spannung $100\\,\\mathrm{V}$ beschleunigt. Geben Sie die Energie an, die es dabei aufnimmt.",
+       "e": [
+        "$W=e\\cdot U=100\\,\\mathrm{eV}=100\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{J}\\approx1{,}6\\cdot10^{-17}\\,\\mathrm{J}$",
+        "das ist ein Vielfaches einer Austrittsarbeit (einige eV): Beim Aufprall kann das Elektron mehrere weitere Elektronen herauslösen",
+        "so entsteht Stufe für Stufe aus einem einzigen Photoelektron ein messbarer Strompuls"
+       ]
+      },
+      {
+       "id": "g4-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie, wie sich Bewegungsenergie und potentielle Energie eines Elektrons auf dem Weg von der Kathode zur Anode ($U=150\\,\\mathrm{V}$) ändern.",
+       "e": [
+        "die Bewegungsenergie steigt von etwa $0$ auf $150\\,\\mathrm{eV}$, im homogenen Feld linear mit dem Weg",
+        "die potentielle Energie sinkt im gleichen Maß um $150\\,\\mathrm{eV}$",
+        "die Summe bleibt konstant (Energieerhaltung); wo die potentielle Energie null ist, darf man frei wählen"
+       ]
+      },
+      {
+       "id": "g4-g-1-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, wie die Spannung zwischen Kathode und Anode einer Photozelle gepolt sein muss, damit sie die Photoelektronen bremst.",
+       "e": [
+        "Anode negativ gegenüber der Kathode",
+        "die negativ geladenen Elektronen werden von der Anode abgestoßen und zur positiven Kathode zurückgezogen",
+        "auf dem Weg zur Anode verlieren sie die Energie $e\\cdot U$; nur Elektronen mit $E_{kin}>e\\cdot U$ kommen an"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler rechnet für ein Elektron, das aus der Ruhe $200\\,\\mathrm{V}$ durchläuft: $E_{kin}=q\\cdot U=-1{,}602\\cdot10^{-19}\\,\\mathrm{C}\\cdot200\\,\\mathrm{V}=-3{,}2\\cdot10^{-17}\\,\\mathrm{J}$. Nehmen Sie Stellung.",
+       "e": [
+        "Ergebnis falsch: Eine Bewegungsenergie kann nicht negativ sein; richtig ist $E_{kin}\\approx3{,}2\\cdot10^{-17}\\,\\mathrm{J}=200\\,\\mathrm{eV}$",
+        "$q\\cdot U$ mit Vorzeichen ist die Änderung der potentiellen Energie: Sie nimmt um $3{,}2\\cdot10^{-17}\\,\\mathrm{J}$ ab",
+        "die Bewegungsenergie wächst um denselben Betrag (Energieerhaltung)",
+        "praktisch: mit Beträgen rechnen und an der Polung entscheiden, ob das Elektron beschleunigt oder gebremst wird"
+       ]
+      },
+      {
+       "id": "g4-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Die Beschleunigungsspannung einer Elektronenquelle wird von $2{,}0\\,\\mathrm{kV}$ auf $8{,}0\\,\\mathrm{kV}$ erhöht. Sagen Sie begründet voraus, wie sich Bewegungsenergie und Geschwindigkeit der Elektronen ändern.",
+       "e": [
+        "Bewegungsenergie vervierfacht: von $2{,}0\\,\\mathrm{keV}$ auf $8{,}0\\,\\mathrm{keV}$, da $E_{kin}=e\\cdot U$",
+        "Geschwindigkeit nur verdoppelt: $v=\\sqrt{\\frac{2\\cdot e\\cdot U}{m_e}}$, also $v\\sim\\sqrt{U}$",
+        "Zahlen: $v\\approx2{,}7\\cdot10^{7}\\,\\mathrm{m/s}$ bzw. $5{,}3\\cdot10^{7}\\,\\mathrm{m/s}$, bei $8\\,\\mathrm{kV}$ schon knapp $18\\,\\%$ der Lichtgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "g4-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Mit der Gegenfeldmethode misst man die Geschwindigkeit der Photoelektronen.“",
+       "e": [
+        "nur indirekt: Gemessen wird die Gegenspannung $U_G$, bei der der Photostrom verschwindet",
+        "sie liefert die maximale Bewegungsenergie $E_{kin,max}=e\\cdot U_G$, nicht die Geschwindigkeit aller Elektronen",
+        "daraus lässt sich die größte Geschwindigkeit berechnen: $v_{max}=\\sqrt{\\frac{2\\cdot e\\cdot U_G}{m_e}}$, z. B. $5{,}9\\cdot10^{5}\\,\\mathrm{m/s}$ bei $U_G=1{,}0\\,\\mathrm{V}$",
+        "für die Energiebilanz $h\\cdot f-W_A$ ist ohnehin die Energie die entscheidende Größe"
+       ]
+      },
+      {
+       "id": "g4-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Im Hallwachs-Versuch entlädt UV-Licht eine negativ geladene Zinkplatte, eine positiv geladene dagegen nicht. Erklären Sie mit einer Energiebilanz, warum sich die positive Platte nicht entlädt, obwohl auch dort Photoelektronen ausgelöst werden.",
+       "e": [
+        "die positiv geladene Platte zieht ausgelöste Elektronen zurück: Zwischen Platte und Umgebung wirkt ein Gegenfeld",
+        "um zu entkommen, bräuchte ein Elektron mehr Bewegungsenergie als $e\\cdot U$, wobei $U$ die Spannung der Platte gegenüber der Umgebung ist (meist Hunderte Volt)",
+        "die Photoelektronen haben nur wenige eV; sie kehren um und landen wieder auf der Platte",
+        "die Ladung bleibt erhalten, obwohl der Photoeffekt stattfindet"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Zwischen zwei parallelen, ebenen Elektroden liegt eine Gegenspannung von $0{,}8\\,\\mathrm{V}$. Ein Photoelektron mit $1{,}0\\,\\mathrm{eV}$ verlässt die Kathode schräg. Beurteilen Sie, ob es die Anode sicher erreicht.",
+       "e": [
+        "nicht sicher: Das Gegenfeld bremst nur die Bewegung senkrecht zu den Platten",
+        "die Bewegung parallel zu den Platten bleibt unverändert; ihr Energieanteil hilft nicht gegen das Feld",
+        "das Elektron kommt nur an, wenn der Energieanteil der Bewegung senkrecht zu den Platten mehr als $0{,}8\\,\\mathrm{eV}$ beträgt – bei steilem Austritt ja (bis etwa $27^\\circ$ gegen die Senkrechte), bei flachem nicht",
+        "die Grenzspannung wird daher von den schnellsten, senkrecht austretenden Elektronen bestimmt"
+       ]
+      },
+      {
+       "id": "g4-g-3-2",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Eine Gruppe schlägt vor, die Bewegungsenergie der Photoelektronen statt mit einer Gegenspannung mit einer beschleunigenden Spannung zu messen. Beurteilen Sie den Vorschlag.",
+       "e": [
+        "ungeeignet: Eine beschleunigende Spannung bringt alle Elektronen zur Anode, gleich mit welcher Anfangsenergie",
+        "der Strom zeigt dann nur die Anzahl der Elektronen pro Sekunde, nicht ihre Energie",
+        "erst ein Gegenfeld trennt nach der Energie: Nur Elektronen mit $E_{kin}>e\\cdot U$ kommen an",
+        "nützlich ist die beschleunigende Spannung, um alle Photoelektronen zu erfassen (Sättigungsstrom)"
+       ]
+      },
+      {
+       "id": "g4-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "In einem Buch steht: „Das Elektron fällt durch eine Spannung von $100\\,\\mathrm{V}$.“ Beurteilen Sie diese Formulierung.",
+       "e": [
+        "ein Bild aus der Mechanik: Wie ein fallender Körper verliert das Elektron potentielle Energie und gewinnt Bewegungsenergie, hier $100\\,\\mathrm{eV}$",
+        "passend: Wie bei der Fallhöhe zählt nur die Spannung zwischen Start und Ziel, nicht der Weg",
+        "irreführend: Das Elektron „fällt“ zur Plusseite, also zum höheren Potential – wegen seiner negativen Ladung ist dort energetisch „unten“",
+        "auch „eine Spannung durchlaufen“ ist nur eine Kurzform für „sich zwischen zwei Punkten mit der Spannung $U$ bewegen“"
+       ]
+      },
+      {
+       "id": "g4-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Elektronen verlassen eine Glühkathode mit Bewegungsenergien von einigen Zehntel eV. Beurteilen Sie, ob man diese Anfangsenergie bei der Rechnung mit $E_{kin}=e\\cdot U$ berücksichtigen muss.",
+       "e": [
+        "das hängt von der Spannung ab",
+        "Elektronenbeugungsröhre mit $U=4\\,\\mathrm{kV}$: $0{,}3\\,\\mathrm{eV}$ von $4000\\,\\mathrm{eV}$ sind weniger als $0{,}01\\,\\%$ – vernachlässigbar",
+        "bei Spannungen um $1\\,\\mathrm{V}$, wie bei der Gegenfeldmethode, wäre derselbe Beitrag rund $30\\,\\%$ – dort darf man Anfangsenergien nicht weglassen",
+        "allgemein gilt $E_{kin}=E_{kin,0}+e\\cdot U$; die Näherung $E_{kin,0}=0$ ist nur bei großen Spannungen gut"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Impuls",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g5-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Ein Elektron wird an einer Oberfläche senkrecht zurückgestreut, ohne Energie zu verlieren. Erläutern Sie, warum sich sein Impuls trotzdem ändert.",
+       "e": [
+        "der Impuls $\\vec p=m\\cdot\\vec v$ ist ein Vektor: Er hat eine Richtung, die sich hier umkehrt",
+        "Impulsänderung: von $+p$ auf $-p$, also $\\Delta p=2\\cdot p$",
+        "die Bewegungsenergie hängt nur vom Betrag der Geschwindigkeit ab und bleibt deshalb gleich",
+        "die Oberfläche übt dabei eine Kraft aus und nimmt selbst den Impuls $2\\cdot p$ auf"
+       ]
+      },
+      {
+       "id": "g5-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie die Beziehung $p=\\sqrt{2\\cdot m\\cdot E_{kin}}$.",
+       "e": [
+        "aus $E_{kin}=\\frac12\\cdot m\\cdot v^2$ und $p=m\\cdot v$ folgt $E_{kin}=\\frac{p^2}{2\\cdot m}$",
+        "nach $p$ aufgelöst: $p^2=2\\cdot m\\cdot E_{kin}$, also $p=\\sqrt{2\\cdot m\\cdot E_{kin}}$",
+        "nützlich, wenn die Energie bekannt ist, z. B. $E_{kin}=e\\cdot U$ nach einer Beschleunigungsspannung",
+        "gilt nur für Teilchen mit Masse und für $v\\ll c$, nicht für Photonen"
+       ]
+      },
+      {
+       "id": "g5-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man die mittlere Kraft bestimmt, die ein Strahl vieler gleicher Teilchen auf eine Wand ausübt.",
+       "e": [
+        "Impulsänderung je Teilchen bestimmen: $p$, wenn es steckenbleibt, $2\\cdot p$, wenn es senkrecht zurückprallt",
+        "Anzahl der Teilchen pro Sekunde $\\frac{N}{\\Delta t}$ bestimmen",
+        "$F=\\frac{\\Delta p_{ges}}{\\Delta t}=\\frac{N}{\\Delta t}\\cdot\\Delta p$",
+        "nach dem Wechselwirkungsprinzip wirkt auf die Wand dieselbe Kraft wie auf den Strahl, nur entgegengesetzt"
+       ]
+      },
+      {
+       "id": "g5-g-1-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Ein ruhender Atomkern sendet ein Alphateilchen nach rechts aus. Geben Sie begründet an, was mit dem Restkern geschieht.",
+       "e": [
+        "er bewegt sich nach links (Rückstoß)",
+        "Impulserhaltung: Vorher ist der Gesamtimpuls null, also auch danach; Restkern und Alphateilchen haben gleich große, entgegengesetzte Impulse",
+        "da der Restkern viel schwerer ist, ist seine Geschwindigkeit entsprechend kleiner"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet den Impuls eines Elektrons mit der Bewegungsenergie $100\\,\\mathrm{eV}$ mit $p=\\frac{E}{c}$ und erhält $5{,}3\\cdot10^{-26}\\,\\mathrm{kg\\,m/s}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $p=\\frac{E}{c}$ gilt nur für Photonen",
+        "für das Elektron gilt $p=\\sqrt{2\\cdot m_e\\cdot E_{kin}}=\\sqrt{2\\cdot9{,}109\\cdot10^{-31}\\,\\mathrm{kg}\\cdot1{,}602\\cdot10^{-17}\\,\\mathrm{J}}\\approx5{,}4\\cdot10^{-24}\\,\\mathrm{kg\\,m/s}$",
+        "das Ergebnis des Schülers ist rund hundertmal zu klein",
+        "bei gleicher Energie hat ein langsames Elektron viel mehr Impuls als ein Photon"
+       ]
+      },
+      {
+       "id": "g5-g-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Elektronenstrahl ($U=10\\,\\mathrm{kV}$, $I=0{,}50\\,\\mathrm{mA}$) trifft senkrecht auf einen Auffänger und bleibt darin stecken. Bestimmen Sie die Kraft auf den Auffänger.",
+       "e": [
+        "$F\\approx1{,}7\\cdot10^{-7}\\,\\mathrm{N}$",
+        "Elektronen pro Sekunde: $\\frac{N}{\\Delta t}=\\frac{I}{e}=\\frac{0{,}50\\cdot10^{-3}\\,\\mathrm{A}}{1{,}602\\cdot10^{-19}\\,\\mathrm{C}}\\approx3{,}1\\cdot10^{15}\\,\\mathrm{s^{-1}}$",
+        "Impuls je Elektron: $p=\\sqrt{2\\cdot m_e\\cdot e\\cdot U}\\approx5{,}4\\cdot10^{-23}\\,\\mathrm{kg\\,m/s}$",
+        "$F=\\frac{N}{\\Delta t}\\cdot p$; die Kraft ist winzig, die abgegebene Wärmeleistung ($5\\,\\mathrm{W}$) dagegen merklich"
+       ]
+      },
+      {
+       "id": "g5-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei jedem Stoß zwischen einem Elektron und einem Atom bleibt die gesamte Bewegungsenergie erhalten, der Gesamtimpuls aber nicht unbedingt.“",
+       "e": [
+        "genau umgekehrt: Der Gesamtimpuls bleibt bei jedem Stoß erhalten, solange keine äußeren Kräfte wirken",
+        "die Bewegungsenergie bleibt nur beim elastischen Stoß erhalten",
+        "beim unelastischen Stoß wird ein Teil in andere Energieformen umgewandelt, z. B. in Anregungsenergie des Atoms",
+        "die Gesamtenergie bleibt immer erhalten"
+       ]
+      },
+      {
+       "id": "g5-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Elektron stößt zentral und elastisch auf ein ruhendes, rund $370\\,000$-mal schwereres Quecksilberatom. Sagen Sie begründet voraus, wie viel Bewegungsenergie das Elektron dabei verliert.",
+       "e": [
+        "fast keine: nur etwa $4\\cdot\\frac{m_e}{m_{Hg}}\\approx10^{-5}$ seiner Energie",
+        "wie ein Ball an einer schweren Wand prallt es mit nahezu gleicher Geschwindigkeit zurück",
+        "das Atom übernimmt dabei fast den doppelten Impuls des Elektrons, bewegt sich wegen seiner großen Masse aber kaum",
+        "großer Impulsübertrag bedeutet also nicht großen Energieübertrag"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-g-3-1",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Impuls ist im Grunde dasselbe wie Bewegungsenergie, beides beschreibt den Schwung eines Körpers.“",
+       "e": [
+        "falsch: Der Impuls $p=m\\cdot v$ ist ein Vektor, die Bewegungsenergie $\\frac12\\cdot m\\cdot v^2$ eine Zahl ohne Richtung",
+        "Gegenbeispiel: Zwei gleiche Körper fliegen mit gleicher Geschwindigkeit auseinander – Gesamtimpuls null, Bewegungsenergie nicht null",
+        "der Impuls bleibt bei jedem Stoß erhalten, die Bewegungsenergie nicht",
+        "die Abhängigkeit ist verschieden: Doppelte Geschwindigkeit verdoppelt den Impuls, vervierfacht aber die Energie"
+       ]
+      },
+      {
+       "id": "g5-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Teilchenstrahl übt nur dann eine Kraft aus, wenn die Teilchen abgebremst werden.“",
+       "e": [
+        "falsch: Kraft ist Impulsänderung pro Zeit, und dazu zählt auch eine reine Richtungsänderung",
+        "Beispiel Fadenstrahlrohr: Das Magnetfeld lenkt die Elektronen auf eine Kreisbahn, der Betrag ihrer Geschwindigkeit bleibt gleich, der Impuls ändert ständig die Richtung",
+        "nach dem Wechselwirkungsprinzip wirkt dabei eine Gegenkraft auf die felderzeugenden Spulen",
+        "auch beim Zurückprallen ist die Kraft größer als beim bloßen Abbremsen ($2\\cdot p$ statt $p$)"
+       ]
+      },
+      {
+       "id": "g5-g-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Elektron fliegt in ein Gegenfeld und kehrt um. Beurteilen Sie die Aussage: „Im Umkehrpunkt ist sein Impuls null, also wirkt dort auch keine Kraft.“",
+       "e": [
+        "der erste Teil stimmt: Im Umkehrpunkt ist der Impuls für einen Moment null",
+        "der Schluss ist falsch: Die Kraft gibt die Änderung des Impulses an, nicht den Impuls selbst",
+        "das Feld übt überall dieselbe Kraft $F=e\\cdot E$ aus, auch im Umkehrpunkt – deshalb kehrt das Elektron ja um",
+        "vergleichbar mit dem höchsten Punkt eines senkrechten Wurfs: $v=0$, aber die Gewichtskraft wirkt weiter"
+       ],
+       "fv": "Wo der Impuls null ist, wirke keine Kraft."
+      },
+      {
+       "id": "g5-g-3-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Beim Photoeffekt hat ein Photon ($3{,}0\\,\\mathrm{eV}$) den Impuls $1{,}6\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$, das ausgelöste Elektron ($1{,}0\\,\\mathrm{eV}$) aber $5{,}4\\cdot10^{-25}\\,\\mathrm{kg\\,m/s}$. Beurteilen Sie, ob das gegen die Impulserhaltung verstößt.",
+       "e": [
+        "nein: Das Elektron ist kein freies Teilchen, sondern an das Metall gebunden",
+        "das Metall nimmt den fehlenden Impuls auf; der Gesamtimpuls von Photon, Elektron und Metall bleibt erhalten",
+        "wegen der großen Masse des Metalls bewegt es sich dabei praktisch nicht und nimmt kaum Energie auf",
+        "die Energiebilanz $h\\cdot f=W_A+E_{kin}$ wird dadurch nicht gestört"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Wahrscheinlichkeiten berechnen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g6-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wann man im Baumdiagramm Wahrscheinlichkeiten multipliziert und wann man sie addiert.",
+       "e": [
+        "Produktregel: Entlang eines Pfades (nacheinander, „und“) werden die Wahrscheinlichkeiten multipliziert",
+        "Summenregel: Führen mehrere Pfade zum selben Ergebnis („oder“), werden ihre Wahrscheinlichkeiten addiert",
+        "Beispiel: Strahlteiler 50 : 50, dahinter ein Detektor, der $80\\,\\%$ nachweist: $P=0{,}5\\cdot0{,}8=0{,}4$",
+        "Vorsicht: Werden zwei Wege ununterscheidbar wieder zusammengeführt (Doppelspalt), versagt die Summenregel – es tritt Interferenz auf"
+       ]
+      },
+      {
+       "id": "g6-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Detektor weist ein ankommendes Photon mit $80\\,\\%$ Wahrscheinlichkeit nach. Bestimmen Sie die Wahrscheinlichkeit, dass von zwei Photonen genau eines nachgewiesen wird.",
+       "e": [
+        "$P=0{,}32$",
+        "zwei Pfade: erst ja, dann nein: $0{,}8\\cdot0{,}2=0{,}16$; erst nein, dann ja: $0{,}2\\cdot0{,}8=0{,}16$",
+        "Summe beider Pfade: $0{,}16+0{,}16=0{,}32$",
+        "Voraussetzung: Die beiden Nachweise sind unabhängig voneinander"
+       ]
+      },
+      {
+       "id": "g6-g-1-3",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Hinter einem Strahlteiler steht ein Detektor, der ein ankommendes Photon mit $90\\,\\%$ Wahrscheinlichkeit nachweist. Von $2\\,000$ Photonen zählt er $540$. Bestimmen Sie, mit welcher Wahrscheinlichkeit der Strahlteiler ein Photon zu diesem Detektor lenkt.",
+       "e": [
+        "$p\\approx0{,}30$",
+        "Pfadregel: $P(\\text{gezählt})=p\\cdot0{,}9$",
+        "relative Häufigkeit als Schätzwert: $\\frac{540}{2\\,000}=0{,}27$, also $p=\\frac{0{,}27}{0{,}9}=0{,}30$",
+        "wegen zufälliger Schwankungen ist das nur ein Schätzwert"
+       ]
+      },
+      {
+       "id": "g6-g-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Eine Lampe sendet Photonen mit $2{,}0\\,\\mathrm{eV}$ (Anteil $70\\,\\%$) und mit $3{,}0\\,\\mathrm{eV}$ (Anteil $30\\,\\%$) aus. Bestimmen Sie die mittlere Photonenenergie.",
+       "e": [
+        "$\\bar E=2{,}3\\,\\mathrm{eV}$",
+        "Erwartungswert: Summe aus Wert mal Wahrscheinlichkeit, $0{,}7\\cdot2{,}0\\,\\mathrm{eV}+0{,}3\\cdot3{,}0\\,\\mathrm{eV}$",
+        "kein einzelnes Photon hat $2{,}3\\,\\mathrm{eV}$; der Wert gilt für den Durchschnitt vieler Photonen",
+        "nützlich für Bilanzen: $N$ Photonen tragen zusammen etwa $N\\cdot2{,}3\\,\\mathrm{eV}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Mitschüler meint, ein Quantenzufallsgenerator liefere die Folge 0 1 1 0 1 0 0 1 eher als die Folge 0 0 0 0 0 0 0 0. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Bei unabhängigen Bits mit $P=0{,}5$ hat jede bestimmte Folge aus 8 Bits die Wahrscheinlichkeit $0{,}5^8=\\frac{1}{256}\\approx0{,}0039$",
+        "„gemischt“ aussehende Folgen sind nur in der Überzahl: Folgen mit genau vier Einsen gibt es 70, zusammen $\\frac{70}{256}\\approx27\\,\\%$",
+        "die einzelne „unordentliche“ Folge ist aber nicht wahrscheinlicher als die „ordentliche“"
+       ],
+       "fv": "Regelmäßig aussehende Folgen seien beim Zufall seltener als jede einzelne unregelmäßige."
+      },
+      {
+       "id": "g6-g-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Photon trifft auf einen Strahlteiler (50 : 50); in beiden Wegen steht ein Detektor, der ein ankommendes Photon mit $70\\,\\%$ Wahrscheinlichkeit nachweist. Bestimmen Sie die Wahrscheinlichkeit, dass das Photon überhaupt nicht nachgewiesen wird.",
+       "e": [
+        "$P=0{,}30$",
+        "Pfade: über Weg A $0{,}5\\cdot0{,}3=0{,}15$, über Weg B ebenso $0{,}15$; Summe $0{,}30$",
+        "kürzer: Auf jedem Weg ist die Nachweiswahrscheinlichkeit $0{,}7$, also $1-0{,}7=0{,}3$",
+        "es fehlen also rund $30\\,\\%$ der Photonen, das Verhältnis der Zählraten von A und B bleibt trotzdem $1:1$"
+       ]
+      },
+      {
+       "id": "g6-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Bei 7 Photonen an einem Strahlteiler (50 : 50) ist der Erwartungswert für die Treffer an Detektor A gleich $3{,}5$. Beurteilen Sie die Aussage: „Der Erwartungswert ist das wahrscheinlichste Ergebnis.“",
+       "e": [
+        "falsch: $3{,}5$ Treffer sind gar nicht möglich",
+        "am wahrscheinlichsten sind 3 oder 4 Treffer, je mit $\\frac{35}{128}\\approx0{,}27$",
+        "der Erwartungswert ist der Mittelwert der Trefferzahl über viele Wiederholungen der 7-Photonen-Serie"
+       ]
+      },
+      {
+       "id": "g6-g-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Ein Photon wird an Detektor A mit $P=0{,}3$ nachgewiesen. Für die Wahrscheinlichkeit, dass von 4 Photonen mindestens eines an A nachgewiesen wird, zeichnet Anna das vollständige Baumdiagramm, Ben nutzt das Gegenereignis. Vergleichen Sie die beiden Wege.",
+       "e": [
+        "beide erhalten $P=1-0{,}7^4\\approx0{,}76$",
+        "Anna: 16 Pfade, davon 15 günstige, deren Produkte sie addieren muss – aufwendig und fehleranfällig",
+        "Ben: nur ein Pfad „viermal nicht A“ mit $0{,}7^4\\approx0{,}24$, dann $1-0{,}24$",
+        "bei „mindestens eins“ lohnt sich das Gegenereignis fast immer"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Anbieter wirbt: „Unser Quantenzufallsgenerator liefert in jedem Block von 100 Bits genau 50 Einsen.“ Beurteilen Sie dieses Versprechen.",
+       "e": [
+        "kein Qualitätsmerkmal, sondern ein Hinweis auf fehlenden Zufall",
+        "bei echtem Zufall mit $P(1)=0{,}5$ ist der Erwartungswert 50, genau 50 Einsen kommen aber nur in etwa $8\\,\\%$ der Blöcke vor",
+        "wäre die Zahl erzwungen, ließe sich das letzte Bit jedes Blocks aus den 99 anderen vorhersagen – die Bits wären nicht unabhängig",
+        "sinnvoll wäre das Versprechen: Im Mittel vieler Blöcke liegt der Anteil der Einsen bei $50\\,\\%$"
+       ]
+      },
+      {
+       "id": "g6-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründen Sie, warum die Nachweiswahrscheinlichkeiten aller Bereiche des Schirms hinter einem Doppelspalt zusammen 1 ergeben müssen.",
+       "e": [
+        "jedes Photon, das den Doppelspalt passiert, wird irgendwo auf dem Schirm nachgewiesen – „irgendwo“ ist das sichere Ereignis",
+        "die Bereiche schließen sich gegenseitig aus, deshalb addieren sich ihre Wahrscheinlichkeiten zu 1",
+        "Folge: Wo Interferenz die Wahrscheinlichkeit erhöht (Maxima), muss sie an anderer Stelle sinken (Minima)",
+        "Voraussetzung: Der Schirm erfasst alle Photonen und weist sie sicher nach, sonst bezieht man die Wahrscheinlichkeiten auf die nachgewiesenen"
+       ]
+      },
+      {
+       "id": "g6-g-3-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie man prüft, ob die Bits eines Quantenzufallsgenerators unabhängig voneinander sind.",
+       "e": [
+        "viele Bits aufzeichnen (z. B. eine Million) und benachbarte Paare auszählen: 00, 01, 10, 11",
+        "bei Unabhängigkeit und $P(1)=0{,}5$ erwartet man nach der Produktregel jedes Paar mit dem Anteil $0{,}25$",
+        "ebenso vergleichen: Anteil der Einsen direkt nach einer 1 und Anteil der Einsen insgesamt",
+        "kleine Abweichungen sind zufällig; erst deutliche, bei Wiederholung stabile Abweichungen zeigen eine Abhängigkeit, z. B. durch die Totzeit eines Detektors"
+       ]
+      },
+      {
+       "id": "g6-g-3-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin sagt: „Ein Detektor weist jedes Photon mit $P=0{,}1$ nach. Der Erwartungswert bei 10 Photonen ist 1, also wird nach 10 Photonen sicher eines nachgewiesen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $P(\\text{mindestens eines})=1-0{,}9^{10}\\approx0{,}65$; in rund $35\\,\\%$ der Fälle wird keines nachgewiesen",
+        "der Erwartungswert 1 ist der Mittelwert über viele Wiederholungen: mal 0, mal 1, mal 2 oder mehr Nachweise",
+        "auch nach 100 Photonen ist ein Nachweis nicht sicher, nur sehr wahrscheinlich: $1-0{,}9^{100}\\approx0{,}99997$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Licht als Teilchen",
+   "titel": "Photoeffekt",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c11-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie den Hallwachs-Versuch mit einer negativ geladenen Zinkplatte und seine Beobachtungen.",
+       "e": [
+        "Zinkplatte auf einem Elektroskop, negativ geladen (Elektronenüberschuss), wird mit dem UV-haltigen Licht einer Quecksilberdampflampe beleuchtet",
+        "Beobachtung: Der Zeigerausschlag geht zurück, die Platte entlädt sich",
+        "Deutung: Das Licht löst Elektronen aus der Metalloberfläche (äußerer Photoeffekt)",
+        "mit einer Glasscheibe zwischen Lampe und Platte: keine Entladung, auch nicht, wenn die Lampe näher rückt"
+       ]
+      },
+      {
+       "id": "c11-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was die Gegenspannung $U_G$ angibt, bei der der Photostrom einer Photozelle gerade verschwindet.",
+       "e": [
+        "bei $U_G$ erreichen auch die schnellsten Photoelektronen die Anode nicht mehr",
+        "das Gegenfeld nimmt ihnen die Energie $e\\cdot U_G$ ab, also gilt $e\\cdot U_G=E_{kin,max}$",
+        "Beispiel: $U_G=1{,}2\\,\\mathrm{V}$ bedeutet $E_{kin,max}=1{,}2\\,\\mathrm{eV}$",
+        "so misst man die Energie unsichtbarer Elektronen berührungsfrei (Gegenfeldmethode)"
+       ]
+      },
+      {
+       "id": "c11-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Im $U_G$-$f$-Diagramm einer Photozelle mit Natriumkathode schneidet die verlängerte Gerade die $U_G$-Achse bei $-2{,}28\\,\\mathrm{V}$. Geben Sie die Austrittsarbeit und die Grenzfrequenz an.",
+       "e": [
+        "$W_A=2{,}28\\,\\mathrm{eV}\\approx3{,}65\\cdot10^{-19}\\,\\mathrm{J}$",
+        "$f_G=\\frac{W_A}{h}=\\frac{3{,}65\\cdot10^{-19}\\,\\mathrm{J}}{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}\\approx5{,}5\\cdot10^{14}\\,\\mathrm{Hz}$",
+        "Begründung: $U_G=\\frac{h}{e}\\cdot f-\\frac{W_A}{e}$, der Achsenabschnitt ist $-\\frac{W_A}{e}$; $f_G$ ist der Schnittpunkt mit der $f$-Achse",
+        "das entspricht $\\lambda_G\\approx544\\,\\mathrm{nm}$ (grün)"
+       ]
+      },
+      {
+       "id": "c11-g-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum bei hellerem Licht gleicher Farbe der Photostrom zunimmt, die Gegenspannung $U_G$ aber gleich bleibt.",
+       "e": [
+        "helleres Licht gleicher Farbe: mehr Photonen pro Sekunde, Energie je Photon $h\\cdot f$ unverändert",
+        "jedes Photon löst höchstens ein Elektron aus, also mehr Elektronen pro Sekunde: größerer Strom",
+        "$E_{kin,max}=h\\cdot f-W_A$ hängt nicht von der Photonenzahl ab, damit bleibt $U_G$ gleich",
+        "im Wellenmodell würde man bei größerer Intensität schnellere Elektronen erwarten"
+       ],
+       "fv": "„Helleres Licht gibt den Elektronen mehr Energie.“"
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt die Glasscheibe im Hallwachs-Versuch so: „Das Glas schwächt das Licht nur ab. Rückt man die Lampe näher, entlädt sich die Platte wieder.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Auch mit der Lampe dicht an der Platte bleibt die Entladung aus, mehr Intensität hilft nicht",
+        "das Glas absorbiert gerade die UV-Photonen, nur sie haben genug Energie für Zink ($W_A=4{,}3\\,\\mathrm{eV}$)",
+        "die durchgelassenen Photonen haben einzeln weniger als $4{,}3\\,\\mathrm{eV}$; jedes Photon gibt seine Energie an genau ein Elektron ab, Energien verschiedener Photonen addieren sich nicht",
+        "die Erklärung des Schülers passt zum Wellenmodell, das hier versagt"
+       ]
+      },
+      {
+       "id": "c11-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Mit der Gegenfeldmethode misst eine Gruppe für die grüne Quecksilberlinie ($f=5{,}49\\cdot10^{14}\\,\\mathrm{Hz}$) $U_G=0{,}40\\,\\mathrm{V}$ und für die violette ($f=7{,}41\\cdot10^{14}\\,\\mathrm{Hz}$) $U_G=1{,}20\\,\\mathrm{V}$. Bestimmen Sie daraus $h$.",
+       "e": [
+        "$h\\approx6{,}7\\cdot10^{-34}\\,\\mathrm{J\\,s}$",
+        "Steigung der Geraden: $\\frac{\\Delta U_G}{\\Delta f}=\\frac{0{,}80\\,\\mathrm{V}}{1{,}92\\cdot10^{14}\\,\\mathrm{Hz}}\\approx4{,}17\\cdot10^{-15}\\,\\mathrm{V\\,s}$",
+        "aus $e\\cdot U_G=h\\cdot f-W_A$ folgt Steigung $=\\frac{h}{e}$, also $h=1{,}602\\cdot10^{-19}\\,\\mathrm{C}\\cdot4{,}17\\cdot10^{-15}\\,\\mathrm{V\\,s}$",
+        "Abweichung vom Literaturwert $6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}$ unter $1\\,\\%$; mit nur zwei Punkten ist die Linearität aber nicht geprüft"
+       ]
+      },
+      {
+       "id": "c11-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Photozelle mit Natriumkathode ($W_A=2{,}28\\,\\mathrm{eV}$) zeigt bei UV-Licht die Gegenspannung $U_G=3{,}92\\,\\mathrm{V}$. Sagen Sie $U_G$ für eine Zinkkathode ($W_A=4{,}30\\,\\mathrm{eV}$) bei demselben Licht voraus.",
+       "e": [
+        "$U_G\\approx1{,}90\\,\\mathrm{V}$",
+        "gleiches Licht: gleiche Photonenenergie $h\\cdot f$; Zink braucht $4{,}30\\,\\mathrm{eV}-2{,}28\\,\\mathrm{eV}=2{,}02\\,\\mathrm{eV}$ mehr Austrittsarbeit",
+        "$E_{kin,max}$ sinkt um $2{,}02\\,\\mathrm{eV}$, also $U_G=3{,}92\\,\\mathrm{V}-2{,}02\\,\\mathrm{V}$",
+        "im $U_G$-$f$-Diagramm: Zinkgerade parallel zur Natriumgerade, um $2{,}02\\,\\mathrm{V}$ nach unten verschoben"
+       ]
+      },
+      {
+       "id": "c11-g-2-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Millikan wollte Einsteins Lichtquantenhypothese widerlegen. Geben Sie zwei Messergebnisse der Gegenfeldmethode an, die sie widerlegt hätten.",
+       "e": [
+        "$U_G$ steigt, wenn man die Lampe bei gleicher Farbe heller macht",
+        "die Messpunkte im $U_G$-$f$-Diagramm liegen nicht auf einer Geraden",
+        "die Steigung ist für verschiedene Kathodenmaterialien verschieden (sie muss immer $\\frac{h}{e}$ sein)",
+        "unterhalb der Grenzfrequenz fließt bei großer Intensität nach einer Weile doch ein Photostrom",
+        "Millikan fand jedes Mal das Gegenteil und bestätigte damit Einstein"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Im Wellenmodell verteilt sich die Lichtenergie gleichmäßig über die Platte. Beurteilen Sie damit den Befund, dass der Photostrom auch bei sehr schwachem Licht ohne messbare Verzögerung einsetzt.",
+       "e": [
+        "das Wellenmodell sagt eine Verzögerung voraus: Ein Elektron müsste erst genug Energie sammeln",
+        "Abschätzung für Zink bei $0{,}01\\,\\mathrm{W/m^2}$ auf der Fläche eines Atoms ($\\approx10^{-20}\\,\\mathrm{m^2}$): $t=\\frac{6{,}9\\cdot10^{-19}\\,\\mathrm{J}}{10^{-22}\\,\\mathrm{W}}\\approx7\\cdot10^{3}\\,\\mathrm{s}$, also rund $2\\,\\mathrm{h}$",
+        "beobachtet wird ein sofortiger Einsatz: Das Wellenmodell versagt beim Energieübertrag",
+        "Photonenmodell: Schon das erste Photon mit $h\\cdot f\\ge W_A$ löst sofort ein Elektron aus; schwaches Licht bedeutet nur wenige Photonen pro Sekunde, also einen kleinen Strom"
+       ]
+      },
+      {
+       "id": "c11-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Polt man die Spannung an der Photozelle um und erhöht sie weiter, kann man den Photostrom beliebig steigern.“",
+       "e": [
+        "falsch: Der Strom steigt nur, bis alle ausgelösten Elektronen die Anode erreichen (Sättigung)",
+        "die Zahl der Elektronen pro Sekunde legt das Licht fest: höchstens ein Elektron je Photon",
+        "größerer Sättigungsstrom nur mit mehr Photonen pro Sekunde, also helleres Licht",
+        "die Spannung sammelt die Elektronen nur ein, sie löst keine zusätzlichen aus"
+       ]
+      },
+      {
+       "id": "c11-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Zink wäre für die Photozelle besser als Kalium, weil Zink nicht auf Störlicht reagiert.“",
+       "e": [
+        "für die Bestimmung von $h$ ungeeignet: $\\lambda_G=\\frac{h\\cdot c}{W_A}\\approx290\\,\\mathrm{nm}$ liegt im UV, die sichtbaren Quecksilberlinien (etwa $405\\,\\mathrm{nm}$ bis $578\\,\\mathrm{nm}$) lösen aus Zink keine Elektronen",
+        "Kalium hat eine besonders kleine Austrittsarbeit, deshalb liefern alle sichtbaren Linien Messwerte",
+        "richtig ist: Eine Zinkkathode reagiert nicht auf sichtbares Raumlicht, sie eignet sich als reiner UV-Detektor",
+        "Urteil: Welches Material besser ist, hängt vom Zweck ab"
+       ]
+      },
+      {
+       "id": "c11-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Im Unterricht wurde die Austrittsarbeit mit der Hubarbeit verglichen, die man braucht, um einen Ball aus einem Brunnen zu holen. Beurteilen Sie diesen Vergleich.",
+       "e": [
+        "passt: Es gibt eine Mindestenergie zum Herauskommen; was darüber hinausgeht, bleibt als Bewegungsenergie übrig ($E_{kin,max}=h\\cdot f-W_A$)",
+        "passt auch: Elektronen tiefer im Metall brauchen mehr Energie und kommen langsamer heraus, nur die am schwächsten gebundenen erreichen $E_{kin,max}$",
+        "versagt: Den Ball kann man mit vielen kleinen Stößen nach und nach hochheben, ein Elektron nimmt die Energie nur als ganze Portion eines Photons auf",
+        "ein Photon mit $h\\cdot f<W_A$ hebt das Elektron nicht „ein Stück“ an, seine Energie geht als Wärme verloren"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c11-g-x-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Beim langsamen Hochregeln der Gegenspannung wird der Photostrom nicht schlagartig null, sondern nimmt allmählich ab. Erläutern Sie diese Beobachtung.",
+       "e": [
+        "die Photoelektronen haben verschiedene Bewegungsenergien zwischen null und $E_{kin,max}$",
+        "mit wachsender Gegenspannung kommen immer weniger an, zuletzt nur noch die schnellsten",
+        "kurz vor $U_G$ ist der Strom winzig (Größenordnung $10^{-11}\\,\\mathrm{A}$), deshalb braucht man einen Messverstärker",
+        "$U_G$ ist die Spannung, ab der kein Strom mehr messbar ist; sorgfältig ablesen, im Zweifel mehrfach messen"
+       ]
+      },
+      {
+       "id": "c11-g-x-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Bei der Messung mit der gelben Quecksilberlinie fällt etwas Streulicht der violetten Linie auf die Kathode. Sagen Sie voraus, wie sich das auf $U_G$ auswirkt.",
+       "e": [
+        "$U_G$ wird zu groß gemessen",
+        "die violetten Photonen lösen schnellere Elektronen aus; der Strom verschwindet erst, wenn auch diese gebremst sind",
+        "bei der violetten Linie stört gelbes Streulicht dagegen nicht, ihre Elektronen sind ohnehin langsamer",
+        "Folge: Messpunkte bei kleinen Frequenzen liegen zu hoch, die Gerade wird zu flach, $h$ zu klein; Abhilfe: Raum abdunkeln, Optik sauber halten"
+       ]
+      },
+      {
+       "id": "c11-g-x-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Gruppe trägt ihre Gegenspannungen über der Wellenlänge statt über der Frequenz auf. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "ungeeignet für die Auswertung: $U_G=\\frac{h\\cdot c}{e\\cdot\\lambda}-\\frac{W_A}{e}$ ist keine Gerade in $\\lambda$",
+        "die Punkte liegen auf einer fallenden Kurve, eine Steigung $\\frac{h}{e}$ lässt sich nicht ablesen",
+        "richtig: jede Wellenlänge mit $f=\\frac{c}{\\lambda}$ umrechnen und $U_G$ über $f$ auftragen",
+        "nur im $U_G$-$f$-Diagramm prüft man den linearen Zusammenhang, den Einstein vorhersagt"
+       ]
+      },
+      {
+       "id": "c11-g-x-4",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Ihre Gruppe erhält mit der Gegenfeldmethode $h=5{,}9\\cdot10^{-34}\\,\\mathrm{J\\,s}$. Beurteilen Sie dieses Ergebnis.",
+       "e": [
+        "Größenordnung stimmt; Abweichung vom Literaturwert etwa $-11\\,\\%$, etwas mehr als bei sorgfältiger Messung üblich (unter $10\\,\\%$)",
+        "systematisch zu klein: passt zu Streulicht oder Tageslicht, das die Werte bei kleinen Frequenzen anhebt und die Gerade abflacht",
+        "weitere Quellen: Ablesen des Nullstroms bei winzigen Strömen, Kriechströme, verschmutzte Photozelle",
+        "die Messung bestätigt trotzdem den linearen Zusammenhang; zur Prüfung abdunkeln und die Punkte bei kleinen Frequenzen wiederholen"
+       ]
+      },
+      {
+       "id": "c11-g-x-5",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Begründen Sie, warum man beim Hallwachs-Versuch die geladene Zinkplatte zuerst eine Weile ohne Beleuchtung beobachtet.",
+       "e": [
+        "Kontrollversuch: Ein Elektroskop verliert auch von selbst langsam Ladung (feuchte Luft, Halterung)",
+        "nur wenn sich die Platte ohne Licht kaum entlädt, mit UV-Licht aber deutlich schneller, ist das Licht die Ursache",
+        "ebenso die Glasscheibe als zweiter Kontrollversuch: Sichtbares Licht und Wärme der Lampe kommen weiter an, die Entladung bleibt trotzdem aus",
+        "Prinzip: nur eine Größe ändern, alles andere gleich lassen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c12",
+   "phase": "Licht als Teilchen",
+   "titel": "Licht als Teilchen: Photonen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c12-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, welche Teilcheneigenschaften das Photonenmodell dem Licht zuschreibt.",
+       "e": [
+        "Licht gibt Energie nur in Portionen ab und nimmt sie nur so auf: $E=h\\cdot f$ je Photon",
+        "jedes Photon trägt einen Impuls $p=\\frac{h}{\\lambda}$",
+        "Photonen haben keine Masse und bewegen sich im Vakuum immer mit $c$",
+        "ein Photon ist unteilbar: Es wird immer als Ganzes an genau einer Stelle nachgewiesen",
+        "die Helligkeit (Intensität) entspricht der Zahl der Photonen pro Zeit und Fläche"
+       ]
+      },
+      {
+       "id": "c12-g-1-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Einzelne Photonen treffen auf einen Strahlteiler mit je einem Detektor in beiden Wegen. Beide Detektoren zählen je etwa $5\\,000$ Photonen, gleichzeitig sprechen sie nur $2$-mal an. Deuten Sie das Ergebnis.",
+       "e": [
+        "jedes Photon wird ungeteilt an genau einem Detektor nachgewiesen",
+        "die wenigen gleichzeitigen Ereignisse sind Zufall (Rauschen, zwei Photonen kurz nacheinander)",
+        "eine klassische Welle würde geteilt, beide Detektoren müssten jedes Mal gleichzeitig ansprechen",
+        "Befund: Teilcheneigenschaft „unteilbare Portion“"
+       ]
+      },
+      {
+       "id": "c12-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beschreiben Sie den Strahl eines grünen Laserpointers ($532\\,\\mathrm{nm}$, $1{,}0\\,\\mathrm{mW}$) im Photonenmodell.",
+       "e": [
+        "ein Strom gleichartiger Photonen, je $E=\\frac{h\\cdot c}{\\lambda}\\approx3{,}7\\cdot10^{-19}\\,\\mathrm{J}\\approx2{,}3\\,\\mathrm{eV}$",
+        "Anzahl pro Sekunde: $N=\\frac{P}{E}=\\frac{1{,}0\\cdot10^{-3}\\,\\mathrm{W}}{3{,}7\\cdot10^{-19}\\,\\mathrm{J}}\\approx2{,}7\\cdot10^{15}$",
+        "jedes Photon trägt den Impuls $p=\\frac{h}{\\lambda}\\approx1{,}2\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$ und bewegt sich mit $c$",
+        "die Leistung steckt in der Zahl der Photonen, die Farbe in der Energie je Photon"
+       ]
+      },
+      {
+       "id": "c12-g-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Nennen Sie zwei Beobachtungen aus dem Unterricht, die sich mit dem Teilchenmodell des Lichts erklären lassen, mit dem Wellenmodell aber nicht.",
+       "e": [
+        "Photoeffekt: Die Energie der Elektronen hängt nur von der Frequenz ab, nicht von der Intensität; unterhalb der Grenzfrequenz kein Effekt",
+        "Hallwachs-Versuch: Hinter der Glasscheibe keine Entladung, auch nicht bei größerer Intensität",
+        "Strahlteiler: Ein Photon wird nie in beiden Detektoren zugleich nachgewiesen",
+        "Doppelspalt mit einzelnen Photonen: punktförmige, einzelne Treffer statt gleichmäßig schwacher Aufhellung"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c12-g-2-1",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Das Sonnensegel von LightSail 2 ($32\\,\\mathrm{m^2}$) reflektiert Sonnenlicht ($1{,}36\\,\\mathrm{kW/m^2}$), das senkrecht auftrifft. Bestimmen Sie die Kraft auf das Segel.",
+       "e": [
+        "$F\\approx2{,}9\\cdot10^{-4}\\,\\mathrm{N}$",
+        "auftreffende Leistung $P=1{,}36\\,\\mathrm{kW/m^2}\\cdot32\\,\\mathrm{m^2}\\approx43{,}5\\,\\mathrm{kW}$",
+        "jedes reflektierte Photon ändert seinen Impuls um $2p$; pro Sekunde ergibt das $F=\\frac{2P}{c}=\\frac{2\\cdot43{,}5\\cdot10^{3}\\,\\mathrm{W}}{3{,}0\\cdot10^{8}\\,\\mathrm{m/s}}$",
+        "winzig, wirkt aber dauernd und ohne Treibstoff: bei $5\\,\\mathrm{kg}$ Masse etwa $6\\cdot10^{-5}\\,\\mathrm{m/s^2}$, nach einem Tag rund $5\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c12-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Photonendetektor vor einer stark abgeschwächten Lampe liefert einzelne, gleich große Pulse in unregelmäßigen Abständen. Schwächt man das Licht weiter ab, werden die Pulse seltener, aber nicht kleiner. Deuten Sie die Beobachtung.",
+       "e": [
+        "jeder Puls ist ein einzelnes Photon",
+        "gleich große Pulse: Bei gleicher Farbe hat jedes Photon dieselbe Energie $h\\cdot f$",
+        "Abschwächen verringert nur die Zahl der Photonen pro Sekunde, nicht die Portion",
+        "unregelmäßige Abstände: Wann das nächste Photon nachgewiesen wird, ist zufällig"
+       ],
+       "fv": "„Bei schwachem Licht sind die Photonen kleiner.“"
+      },
+      {
+       "id": "c12-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Einzelne Photonen treffen auf einen Strahlteiler (50 : 50) mit zwei Detektoren. In einen Weg wird ein Graufilter gestellt, der die Hälfte des Lichts durchlässt. Sagen Sie die Zählraten der Detektoren voraus.",
+       "e": [
+        "Detektor ohne Filter: weiterhin etwa $50\\,\\%$ der Photonen",
+        "Detektor hinter dem Filter: etwa $25\\,\\%$; die übrigen $25\\,\\%$ werden im Filter absorbiert",
+        "der Filter teilt keine Photonen: Jedes wird ganz absorbiert oder ganz durchgelassen",
+        "die nachgewiesenen Photonen haben unverändert die Energie $h\\cdot f$"
+       ]
+      },
+      {
+       "id": "c12-g-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Rote Photonen haben weniger Energie als blaue, weil sie langsamer sind.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Alle Photonen bewegen sich im Vakuum mit derselben Geschwindigkeit $c$",
+        "die Energie hängt von der Frequenz ab: $E=h\\cdot f$; rotes Licht hat die kleinere Frequenz",
+        "der Schüler überträgt $E_{kin}=\\frac{1}{2}m\\cdot v^2$ auf Photonen, die keine Masse haben"
+       ],
+       "fv": "Photonen verhalten sich wie kleine Kugeln, deren Energie von der Geschwindigkeit abhängt."
+      }
+     ],
+     "III": [
+      {
+       "id": "c12-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Schüler argumentiert: „Hätten Photonen einen Impuls, müsste eine Taschenlampe beim Einschalten einen Rückstoß spüren. Das merkt niemand, also stimmt das Photonenmodell nicht.“ Beurteilen Sie die Argumentation.",
+       "e": [
+        "der Rückstoß existiert, die Folgerung ist falsch",
+        "Abschätzung für $1\\,\\mathrm{W}$ Lichtleistung: $F=\\frac{P}{c}=\\frac{1\\,\\mathrm{W}}{3\\cdot10^{8}\\,\\mathrm{m/s}}\\approx3\\cdot10^{-9}\\,\\mathrm{N}$",
+        "das ist weit unter jeder Kraft, die man in der Hand spürt",
+        "„nicht spürbar“ heißt nicht „nicht vorhanden“; mit empfindlichen Messungen (Torsionswaage im Vakuum, Sonnensegel im All) ist der Lichtimpuls nachweisbar"
+       ]
+      },
+      {
+       "id": "c12-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Bei extrem schwachem Licht registriert ein Detektor im Mittel $0{,}5$ Photonen pro Sekunde. Beurteilen Sie die Aussage: „Dann kommt jede Sekunde ein halbes Photon an.“",
+       "e": [
+        "falsch: Es werden nur ganze Photonen nachgewiesen",
+        "in manchen Sekunden kommt keines, in manchen eines, selten zwei oder mehr",
+        "$0{,}5$ ist ein Mittelwert über viele Sekunden, keine Angabe über eine einzelne Sekunde",
+        "wann genau ein Photon kommt, ist zufällig"
+       ]
+      },
+      {
+       "id": "c12-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Erläutern Sie, warum man bei einer gewöhnlichen Lampe im Alltag nichts davon bemerkt, dass Licht aus Portionen besteht.",
+       "e": [
+        "die Portionen sind winzig: ein Photon des sichtbaren Lichts trägt nur etwa $2$ bis $3\\,\\mathrm{eV}\\approx4\\cdot10^{-19}\\,\\mathrm{J}$",
+        "die Anzahl ist riesig: $1\\,\\mathrm{W}$ sichtbares Licht sind rund $3\\cdot10^{18}$ Photonen pro Sekunde",
+        "die zufälligen Schwankungen der Photonenzahl fallen bei so vielen Photonen relativ kaum ins Gewicht",
+        "erst bei sehr schwachem Licht und empfindlichen Detektoren werden einzelne Photonen sichtbar; die Körnigkeit ist dann eindeutig"
+       ]
+      },
+      {
+       "id": "c12-g-3-4",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Eine Lampe beleuchtet einen Schirm. In doppelter Entfernung ist die Beleuchtung nur noch ein Viertel so stark. Vergleichen Sie die Erklärungen im Wellen- und im Photonenmodell.",
+       "e": [
+        "Wellenmodell: Die Energie verteilt sich auf die vierfache Kugelfläche ($A=4\\pi r^2$), die Intensität sinkt auf ein Viertel",
+        "Photonenmodell: Dieselbe Zahl von Photonen pro Sekunde verteilt sich auf die vierfache Fläche, je Quadratmeter kommt nur ein Viertel an",
+        "die Energie jedes einzelnen Photons bleibt dabei gleich; das Licht wird nicht „schwächer“, sondern dünner",
+        "beide Modelle erklären den Befund; Intensität im Wellenmodell entspricht der Photonenzahl pro Zeit und Fläche"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c13",
+   "phase": "Licht als Teilchen",
+   "titel": "Energie, Impuls, Frequenz und Wellenlänge",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c13-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie man aus der Wellenlänge eines Photons seinen Impuls und seine Energie berechnet.",
+       "e": [
+        "Impuls: $p=\\frac{h}{\\lambda}$",
+        "Energie: $E=\\frac{h\\cdot c}{\\lambda}$ oder $E=p\\cdot c$; bei Bedarf durch $e$ teilen, um eV zu erhalten",
+        "$\\lambda$ in Metern einsetzen, z. B. $500\\,\\mathrm{nm}=5{,}00\\cdot10^{-7}\\,\\mathrm{m}$",
+        "Ergebnis für $500\\,\\mathrm{nm}$: $p\\approx1{,}33\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$, $E\\approx3{,}97\\cdot10^{-19}\\,\\mathrm{J}\\approx2{,}48\\,\\mathrm{eV}$"
+       ]
+      },
+      {
+       "id": "c13-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Röntgenphoton hat die Frequenz $3{,}0\\cdot10^{18}\\,\\mathrm{Hz}$. Bestimmen Sie seine Energie in keV.",
+       "e": [
+        "$E\\approx12\\,\\mathrm{keV}$",
+        "$E=h\\cdot f=6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}\\cdot3{,}0\\cdot10^{18}\\,\\mathrm{Hz}\\approx1{,}99\\cdot10^{-15}\\,\\mathrm{J}$",
+        "$\\frac{1{,}99\\cdot10^{-15}\\,\\mathrm{J}}{1{,}602\\cdot10^{-19}\\,\\mathrm{J/eV}}\\approx1{,}24\\cdot10^{4}\\,\\mathrm{eV}$",
+        "rund $5\\,000$-mal so viel wie ein Photon des sichtbaren Lichts"
+       ]
+      },
+      {
+       "id": "c13-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, dass für Photonen $E=p\\cdot c$ gilt.",
+       "e": [
+        "$E=h\\cdot f$ und $c=\\lambda\\cdot f$ ergeben $E=\\frac{h\\cdot c}{\\lambda}$",
+        "mit $p=\\frac{h}{\\lambda}$ folgt $E=p\\cdot c$",
+        "Energie und Impuls eines Photons sind also fest verknüpft: Kennt man eine Größe, kennt man alle vier ($E$, $p$, $f$, $\\lambda$)"
+       ]
+      },
+      {
+       "id": "c13-g-1-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Geben Sie an, wie sich Frequenz, Energie und Impuls eines Photons ändern, wenn seine Wellenlänge halbiert wird.",
+       "e": [
+        "alle drei verdoppeln sich",
+        "$f=\\frac{c}{\\lambda}$, $E=\\frac{h\\cdot c}{\\lambda}$ und $p=\\frac{h}{\\lambda}$ sind antiproportional zu $\\lambda$",
+        "die Geschwindigkeit bleibt $c$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c13-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler schreibt: „Photonen haben keine Masse. Wegen $p=m\\cdot v$ ist ihr Impuls null.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $p=m\\cdot v$ gilt für Körper mit Masse, nicht für Photonen",
+        "für Photonen gilt $p=\\frac{h}{\\lambda}$, z. B. $1{,}3\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$ bei $500\\,\\mathrm{nm}$",
+        "Beleg: Licht übt beim Auftreffen eine Kraft aus (Lichtdruck, Sonnensegel)"
+       ],
+       "fv": "Impuls gibt es nur mit Masse."
+      },
+      {
+       "id": "c13-g-2-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Photon hat den Impuls $1{,}5\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$. Bestimmen Sie seine Wellenlänge und geben Sie die Farbe an.",
+       "e": [
+        "$\\lambda=\\frac{h}{p}=\\frac{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}{1{,}5\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}}\\approx4{,}4\\cdot10^{-7}\\,\\mathrm{m}=442\\,\\mathrm{nm}$",
+        "blaues Licht",
+        "zur Kontrolle: $E=p\\cdot c\\approx4{,}5\\cdot10^{-19}\\,\\mathrm{J}\\approx2{,}8\\,\\mathrm{eV}$ passt zu Blau"
+       ]
+      },
+      {
+       "id": "c13-g-2-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Eine blaue LED ($450\\,\\mathrm{nm}$) wird mit $3{,}0\\,\\mathrm{V}$ betrieben. Vergleichen Sie die Energie eines ausgesandten Photons mit der Energie, die ein Elektron in der LED abgibt.",
+       "e": [
+        "Photon: $E=\\frac{h\\cdot c}{\\lambda}\\approx4{,}41\\cdot10^{-19}\\,\\mathrm{J}\\approx2{,}76\\,\\mathrm{eV}$",
+        "Elektron: $E=e\\cdot U=3{,}0\\,\\mathrm{eV}$",
+        "ein Elektron kann höchstens ein Photon erzeugen; die übrigen $0{,}24\\,\\mathrm{eV}$ (etwa $8\\,\\%$) werden zu Wärme",
+        "deshalb braucht eine blaue LED mehr Spannung als eine rote: Ihre Photonen tragen mehr Energie"
+       ]
+      },
+      {
+       "id": "c13-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Photon mit doppelter Frequenz hat den doppelten Impuls und die vierfache Energie.“",
+       "e": [
+        "Impuls: richtig, $p=\\frac{h}{\\lambda}=\\frac{h\\cdot f}{c}$ verdoppelt sich",
+        "Energie: falsch, $E=h\\cdot f$ ist proportional zu $f$, sie verdoppelt sich nur",
+        "Ursache des Fehlers: Übertragung von $E_{kin}=\\frac{1}{2}m\\cdot v^2$ (doppelte Geschwindigkeit, vierfache Energie)",
+        "für Photonen gilt $E=p\\cdot c$: Energie und Impuls ändern sich immer im selben Verhältnis"
+       ],
+       "fv": "Energie wächst immer quadratisch."
+      }
+     ],
+     "III": [
+      {
+       "id": "c13-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Eine rote und eine blaue Lampe strahlen dieselbe Lichtleistung auf einen Spiegel. Zeigen Sie, dass beide denselben Lichtdruck erzeugen, obwohl blaue Photonen mehr Impuls tragen.",
+       "e": [
+        "Zahl der Photonen pro Sekunde: $N=\\frac{P}{E}$, bei Blau kleiner, weil $E$ größer ist",
+        "Impuls je Photon: $p=\\frac{E}{c}$, bei Blau größer",
+        "pro Sekunde übertragener Impuls: $N\\cdot2p=\\frac{P}{E}\\cdot\\frac{2E}{c}=\\frac{2P}{c}$, unabhängig von der Farbe",
+        "weniger, aber „stärkere“ Photonen gleichen sich genau aus"
+       ]
+      },
+      {
+       "id": "c13-g-3-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein ruhendes Natriumatom ($m=3{,}8\\cdot10^{-26}\\,\\mathrm{kg}$) sendet ein Photon mit $589\\,\\mathrm{nm}$ aus. Beurteilen Sie die Aussage: „Das Atom bleibt in Ruhe, weil Photonen keine Masse haben.“",
+       "e": [
+        "falsch: Der Impulserhaltungssatz gilt auch hier, das Atom erhält einen Rückstoß",
+        "Impuls des Photons: $p=\\frac{h}{\\lambda}\\approx1{,}12\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$",
+        "Rückstoßgeschwindigkeit: $v=\\frac{p}{m}\\approx\\frac{1{,}12\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}}{3{,}8\\cdot10^{-26}\\,\\mathrm{kg}}\\approx0{,}03\\,\\mathrm{m/s}$",
+        "klein, aber für ein einzelnes Atom deutlich; Masse ist für einen Impuls nicht nötig"
+       ]
+      },
+      {
+       "id": "c13-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Hersteller wirbt: „Unsere UV-C-LED ($265\\,\\mathrm{nm}$) tötet Keime, weil ihre Photonen besonders viel Impuls haben.“ Beurteilen Sie die Begründung.",
+       "e": [
+        "Begründung falsch, Wirkung richtig",
+        "der Impuls ($p\\approx2{,}5\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$) ist viel zu klein, um etwas zu bewirken",
+        "entscheidend ist die Energie je Photon: $E=\\frac{h\\cdot c}{\\lambda}\\approx4{,}7\\,\\mathrm{eV}$, genug, um Bindungen im Erbgut der Keime aufzubrechen",
+        "zwar wachsen $E$ und $p$ gemeinsam ($E=p\\cdot c$), die Wirkung beruht aber auf dem Energieübertrag an einzelne Moleküle"
+       ]
+      },
+      {
+       "id": "c13-g-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Photon ($500\\,\\mathrm{nm}$) wird an einem frei hängenden Spiegel ($1\\,\\mathrm{g}$) senkrecht reflektiert und überträgt dabei Impuls. Beurteilen Sie, ob das reflektierte Photon dieselbe Energie hat wie vorher.",
+       "e": [
+        "streng genommen nicht: Der Spiegel erhält den Impuls $2p\\approx2{,}7\\cdot10^{-27}\\,\\mathrm{kg\\,m/s}$ und damit Bewegungsenergie",
+        "Energieerhaltung: Diese Energie fehlt dem Photon, es hat danach eine etwas kleinere Frequenz",
+        "Größenordnung: $E_{kin}=\\frac{(2p)^2}{2m}\\approx3{,}5\\cdot10^{-51}\\,\\mathrm{J}$, also rund $10^{-32}$ der Photonenenergie",
+        "praktisch unmessbar; deshalb rechnet man beim Lichtdruck mit unveränderter Photonenenergie"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Quantenobjekte und Wahrscheinlichkeit",
+   "titel": "Interferenz und Superposition bei Quantenobjekten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie den Begriff Superposition am Doppelspalt mit einzelnen Photonen.",
+       "e": [
+        "das Photon hat zwei Möglichkeiten, zum Schirm zu gelangen (Spalt 1, Spalt 2), und keine davon ist festgelegt",
+        "beide Möglichkeiten werden überlagert: $\\psi=\\psi_1+\\psi_2$",
+        "erst die Summe wird quadriert: $|\\psi|^2$ gibt die Nachweiswahrscheinlichkeit, mit Maxima und Minima",
+        "überlagert werden Möglichkeiten, nicht zwei Teile eines Photons"
+       ]
+      },
+      {
+       "id": "c2-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man zeigt, dass am Doppelspalt auch einzelne Photonen ein Interferenzmuster erzeugen.",
+       "e": [
+        "Licht so stark abschwächen, dass praktisch immer nur ein Photon in der Apparatur ist (Taylor 1909), oder eine Einzelphotonenquelle verwenden (Aspden 2016: Photonenpaare, ein Partner meldet das andere an)",
+        "hinter dem Doppelspalt eine empfindliche Kamera, die einzelne Treffer registriert",
+        "Beobachtung: zunächst regellose, punktförmige Treffer; nach vielen Treffern entsteht das bekannte Streifenmuster",
+        "das Muster ist dasselbe wie bei hellem Licht, nur seine Entstehung dauert länger"
+       ]
+      },
+      {
+       "id": "c2-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Taylor belichtete bei extrem schwachem Licht monatelang eine Fotoplatte und erhielt dasselbe Muster wie bei hellem Licht. Deuten Sie das Ergebnis.",
+       "e": [
+        "das Muster hängt nicht davon ab, wie viele Photonen gleichzeitig unterwegs sind",
+        "Interferenz entsteht also nicht durch Stöße oder Überlagerung verschiedener Photonen",
+        "jedes Photon trägt einzeln zum Muster bei: „Jedes Photon interferiert mit sich selbst.“",
+        "damit war Vorhersage A („Muster verschwindet bei Verdünnung“) widerlegt"
+       ]
+      },
+      {
+       "id": "c2-g-1-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Geben Sie an, wie sich das Trefferbild einzelner Photonen ändert, wenn einer der beiden Spalte geschlossen wird.",
+       "e": [
+        "die Streifen des Doppelspalts verschwinden, es bleibt die breite Verteilung eines Einzelspalts",
+        "nur noch eine Möglichkeit: $P\\sim|\\psi_1|^2$, kein Interferenzterm",
+        "an Stellen, die vorher dunkel waren (Minima), kommen jetzt Photonen an"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Am Doppelspalt teilt sich das Photon in zwei halbe Photonen, die dahinter miteinander interferieren.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Nachgewiesen wird immer ein ganzes Photon an einem Punkt, mit der vollen Energie $h\\cdot f$",
+        "ein halbes Photon wurde nie beobachtet (Strahlteiler: nie zwei gleichzeitige Nachweise)",
+        "überlagert werden die beiden Möglichkeiten $\\psi_1$ und $\\psi_2$, nicht Teile des Photons",
+        "Ergebnis der Überlagerung ist eine Wahrscheinlichkeitsverteilung, kein Zusammentreffen von Bruchstücken"
+       ],
+       "fv": "„Bei Interferenz müssen sich zwei Dinge treffen.“"
+      },
+      {
+       "id": "c2-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Öffnet man zusätzlich den zweiten Spalt, kommen an jeder Stelle des Schirms mindestens so viele Photonen an wie vorher.“",
+       "e": [
+        "falsch: An den Minima sinkt die Zahl der Treffer auf null",
+        "klassisch würden sich Wahrscheinlichkeiten addieren: mehr Wege, mehr Treffer",
+        "quantenphysikalisch werden erst $\\psi_1$ und $\\psi_2$ addiert, dann quadriert; der Interferenzterm kann negativ sein",
+        "„mehr Wege, weniger Treffer“ ist klassisch undenkbar und zeigt die Superposition"
+       ]
+      },
+      {
+       "id": "c2-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "An einer Stelle des Schirms ist die Nachweiswahrscheinlichkeit mit nur Spalt 1 offen $P_1$, mit nur Spalt 2 offen ebenfalls $P_1$. Bestimmen Sie sie mit beiden Spalten für ein Maximum und für ein Minimum.",
+       "e": [
+        "Maximum: $\\psi=\\psi_1+\\psi_2=2\\psi_1$, also $P=4P_1$",
+        "Minimum: $\\psi_2=-\\psi_1$, also $\\psi=0$ und $P=0$",
+        "klassisch erwartet wäre überall $2P_1$",
+        "im Mittel über das Muster bleibt es bei $2P_1$: Die Treffer werden nur umverteilt"
+       ]
+      },
+      {
+       "id": "c2-g-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "In einem Einzelphotonenversuch kommen $10^{6}$ Photonen pro Sekunde an, die Apparatur ist $1{,}5\\,\\mathrm{m}$ lang. Prüfen Sie, ob sich darin zwei Photonen begegnen können.",
+       "e": [
+        "Flugzeit durch die Apparatur: $t=\\frac{1{,}5\\,\\mathrm{m}}{3{,}0\\cdot10^{8}\\,\\mathrm{m/s}}=5\\cdot10^{-9}\\,\\mathrm{s}$",
+        "mittlerer Abstand zwischen zwei Photonen: $\\frac{1}{10^{6}}\\,\\mathrm{s}=10^{-6}\\,\\mathrm{s}$",
+        "die Apparatur ist im Mittel rund $200$-mal länger leer, als ein Photon zum Durchfliegen braucht",
+        "zwei Photonen gleichzeitig sind die große Ausnahme; das Muster kann nicht durch Begegnungen entstehen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Erläutern Sie, dass Superposition nicht nur am Doppelspalt auftritt, sondern immer, wenn ein Quantenobjekt mehrere Möglichkeiten hat.",
+       "e": [
+        "Bedingung: mehrere Möglichkeiten, zum selben Nachweisort zu gelangen, ohne dass feststellbar ist, welche verwirklicht wurde",
+        "Gitter: viele Spalte, viele überlagerte Möglichkeiten, schärfere Maxima",
+        "Interferometer: zwei Wege über Strahlteiler, die wieder zusammengeführt werden",
+        "Elektronen am Kristall: Möglichkeiten über verschiedene Netzebenen",
+        "jeweils gilt: erst die Möglichkeiten überlagern, dann quadrieren"
+       ]
+      },
+      {
+       "id": "c2-g-3-2",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Die Spalte eines Doppelspalts sind verschieden breit: Durch Spalt 1 allein kämen an einer Stelle viermal so viele Photonen an wie durch Spalt 2 allein. Beurteilen Sie, ob es dann noch Stellen gibt, an denen kein Photon ankommt.",
+       "e": [
+        "nein, die Minima werden nicht mehr ganz dunkel",
+        "$P_1=4P_2$ heißt $|\\psi_1|=2|\\psi_2|$; im Minimum bleibt $|\\psi|=|\\psi_1|-|\\psi_2|=|\\psi_2|$, also $P=P_2$",
+        "im Maximum: $|\\psi|=3|\\psi_2|$, also $P=9P_2$",
+        "Interferenz bleibt sichtbar, aber mit geringerem Kontrast; vollständige Auslöschung braucht gleich große Beiträge"
+       ]
+      },
+      {
+       "id": "c2-g-3-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Bei Aspden wird ein Treffer nur gezählt, wenn das Partnerphoton gleichzeitig gemeldet wurde. Beurteilen Sie, warum das für die Aussage „einzelne Photonen interferieren“ wichtig ist.",
+       "e": [
+        "die Meldung zeigt an, dass in diesem Moment genau ein Photon unterwegs ist",
+        "bei bloß abgeschwächtem Licht kommen die Photonen zufällig; gelegentlich sind doch zwei gleichzeitig da, ein Skeptiker könnte damit argumentieren",
+        "die Kamera ist nur $5\\,\\mathrm{ns}$ offen, Rauschen und Streulicht werden fast vollständig unterdrückt",
+        "Urteil: Erst so ist das Muster eindeutig auf einzelne Photonen zurückzuführen"
+       ]
+      },
+      {
+       "id": "c2-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Photonen verschiedener Farbe können nicht miteinander interferieren, also entsteht bei weißem Licht am Doppelspalt kein Muster.“",
+       "e": [
+        "Folgerung falsch: Jedes Photon interferiert mit sich selbst, dazu braucht es keinen Partner gleicher Farbe",
+        "jede Farbe erzeugt ihr eigenes Muster, der Streifenabstand ist proportional zu $\\lambda$",
+        "die Muster überlagern sich: in der Mitte weiß, daneben farbige Streifen, innen blau, außen rot",
+        "richtig ist nur: Weißes Licht gibt kein Muster mit scharfen schwarzen Minima"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Quantenobjekte und Wahrscheinlichkeit",
+   "titel": "Determiniertheit der Zufallsverteilung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c3-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie am Doppelspalt mit einzelnen Photonen den Satz: „Vorhersagbar ist die Verteilung, nicht das einzelne Ereignis.“",
+       "e": [
+        "wo ein einzelnes Photon nachgewiesen wird, ist zufällig, und zwar prinzipiell, nicht aus Unwissen",
+        "mit welcher Wahrscheinlichkeit es an einer Stelle nachgewiesen wird, liegt genau fest",
+        "nach vielen Photonen ergibt sich deshalb jedes Mal dasselbe Interferenzmuster",
+        "die Verteilung ist determiniert, das Einzelereignis nicht"
+       ]
+      },
+      {
+       "id": "c3-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, wodurch die Verteilung der Treffer am Doppelspalt festgelegt ist.",
+       "e": [
+        "durch den Aufbau: Wellenlänge des Lichts, Spaltabstand, Spaltbreite, Abstand zum Schirm",
+        "z. B. liegen die Maxima im Abstand $\\Delta x=\\frac{\\lambda\\cdot a}{d}$",
+        "nicht durch das einzelne Photon: Alle Photonen haben dieselbe Wahrscheinlichkeitsverteilung",
+        "ändert man den Aufbau, ändert sich die Verteilung vorhersagbar"
+       ]
+      },
+      {
+       "id": "c3-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Zwei Gruppen führen denselben Einzelphotonenversuch durch. Nach je $50\\,000$ Treffern decken sich ihre Muster, die Reihenfolge der Treffer ist aber völlig verschieden. Deuten Sie das Ergebnis.",
+       "e": [
+        "gleiche Muster: Die Verteilung ist durch den Aufbau festgelegt (determiniert)",
+        "verschiedene Reihenfolge: Jeder einzelne Treffer ist zufällig",
+        "kleine Unterschiede zwischen den Mustern sind statistische Schwankungen, sie werden mit mehr Treffern relativ kleiner"
+       ]
+      },
+      {
+       "id": "c3-g-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie ein Quantenzufallsgenerator mit einem Strahlteiler Zufallszahlen erzeugt.",
+       "e": [
+        "einzelne Photonen treffen auf einen halbdurchlässigen Spiegel, dahinter in beiden Wegen ein Detektor",
+        "spricht der eine Detektor an, wird eine 1 notiert, beim anderen eine 0",
+        "welcher Detektor anspricht, ist für jedes Photon prinzipiell nicht vorhersagbar",
+        "vorhersagbar ist nur die Verteilung: auf lange Sicht etwa gleich viele Nullen und Einsen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Quantenzufallsgenerator liefert unter $10\\,000$ Bits $5\\,800$ Einsen. Ein Mitarbeiter meint: „Kein Problem, jedes Bit ist doch zufällig.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Bits sind zufällig, aber nicht gleich verteilt; das ist für Zufallszahlen ein Fehler",
+        "erwartet: $5\\,000$ Einsen mit typischen Schwankungen von etwa $\\pm50$ ($\\sigma=\\sqrt{n\\cdot p\\cdot(1-p)}=50$)",
+        "$800$ zu viel sind rund $16\\sigma$, also kein Zufall: Der Strahlteiler teilt etwa $58:42$ oder ein Detektor ist empfindlicher",
+        "die Verteilung ist durch das Gerät festgelegt, deshalb lässt sie sich prüfen und justieren"
+       ]
+      },
+      {
+       "id": "c3-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Einzelphotonenversuch am Doppelspalt läuft einmal $10\\,\\mathrm{s}$ lang mit $1\\,000$ Photonen pro Sekunde, einmal $1\\,000\\,\\mathrm{s}$ lang mit $10$ Photonen pro Sekunde. Sagen Sie voraus, wie sich die Trefferbilder unterscheiden.",
+       "e": [
+        "praktisch nicht: Beide Male sind es $10\\,000$ Treffer mit derselben Verteilung",
+        "die Photonen beeinflussen sich nicht, die Rate spielt keine Rolle",
+        "unterschiedlich ist nur die Lage der einzelnen Treffer, das ist Zufall",
+        "entscheidend für die Deutlichkeit des Musters ist die Gesamtzahl der Treffer"
+       ]
+      },
+      {
+       "id": "c3-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Der Strahlteiler eines Zufallsgenerators wird durch einen mit $80:20$ ersetzt. Ein Schüler sagt: „Jetzt ist das Ergebnis zu $80\\,\\%$ determiniert.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "falsch formuliert: Das einzelne Ergebnis ist weiterhin nicht festgelegt",
+        "festgelegt ist die neue Verteilung: $80\\,\\%$ und $20\\,\\%$",
+        "man kann jetzt öfter richtig raten (immer auf den häufigen Detektor setzen: in $80\\,\\%$ der Fälle richtig), das ist aber keine Vorhersage des Einzelfalls",
+        "„determiniert“ bezieht sich auf die Wahrscheinlichkeiten, nicht auf das Ereignis"
+       ]
+      },
+      {
+       "id": "c3-g-2-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Das Trefferbild eines Einzelphotonenversuchs zeigt nach $30$ Photonen noch kein Muster. Beurteilen Sie, ob die Verteilung in diesem Moment schon festliegt.",
+       "e": [
+        "ja: Die Wahrscheinlichkeiten sind vom ersten Photon an durch den Aufbau festgelegt",
+        "$30$ Treffer reichen nur nicht, um die Verteilung zu erkennen; die Schwankungen sind noch zu groß",
+        "auch die ersten $30$ Treffer folgen der Verteilung: In den Minima liegt keiner",
+        "das Muster wird nicht „aufgebaut“, es wird mit vielen Treffern sichtbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob das Ergebnis an einem Strahlteiler auch dann zufällig ist, wenn er $100\\,\\%$ des Lichts durchlässt.",
+       "e": [
+        "nein: Mit der Wahrscheinlichkeit $1$ spricht jedes Mal derselbe Detektor an, das Ergebnis ist sicher",
+        "Grenzfall, in dem die Verteilung das Einzelergebnis vollständig festlegt",
+        "ebenso sicher ist am Doppelspalt: In einem Minimum ($P=0$) wird nie ein Photon nachgewiesen",
+        "Zufall gibt es nur, wenn mindestens zwei Ergebnisse eine Wahrscheinlichkeit größer als null haben"
+       ]
+      },
+      {
+       "id": "c3-g-3-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Quantenzufallsgenerator hat fünfmal hintereinander eine $0$ geliefert. Ein Spieler meint: „Jetzt muss bald eine $1$ kommen, die Verteilung muss ja wieder stimmen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Für das nächste Photon ist $P(1)=0{,}5$, unabhängig von den vorherigen",
+        "die Photonen sind unabhängig, der Strahlteiler hat kein Gedächtnis",
+        "die Verteilung stellt sich nicht durch Ausgleich ein, sondern weil wenige Ausreißer bei sehr vielen Bits kaum ins Gewicht fallen",
+        "fünf Nullen in Folge sind nicht ungewöhnlich: $0{,}5^5\\approx3\\,\\%$"
+       ],
+       "fv": "„Der Zufall gleicht Abweichungen aktiv aus.“"
+      },
+      {
+       "id": "c3-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteilen Sie, ob man aus einem einzigen Treffer am Doppelspalt etwas über die Wellenlänge des Lichts erfahren kann.",
+       "e": [
+        "praktisch nein: Ein Treffer kann fast überall liegen, wo die Wahrscheinlichkeit nicht null ist",
+        "er schließt nur Wellenlängen aus, bei denen genau an dieser Stelle ein Minimum läge",
+        "die Information über $\\lambda$ steckt in der Verteilung, also im Abstand der Maxima vieler Treffer",
+        "je mehr Treffer, desto genauer lässt sich $\\lambda$ bestimmen"
+       ]
+      },
+      {
+       "id": "c3-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Weil das Einzelereignis zufällig ist, lassen sich Experimente der Quantenphysik nicht reproduzieren.“",
+       "e": [
+        "falsch: Reproduzierbar sind die Verteilungen, also Wahrscheinlichkeiten, Zählraten und Muster",
+        "genau diese Größen vergleicht man mit der Theorie, und sie stimmen sehr genau überein",
+        "auch in der klassischen Physik wiederholt man nie exakt dasselbe Einzelereignis, sondern prüft Gesetzmäßigkeiten",
+        "der Zufall betrifft das Einzelereignis, nicht die Gesetzmäßigkeit"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Quantenobjekte und Wahrscheinlichkeit",
+   "titel": "Stochastische Vorhersagen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c5-g-1-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Die Nachweiswahrscheinlichkeit für den Bereich des Hauptmaximums hinter einem Doppelspalt beträgt $0{,}40$. Geben Sie an, wie viele von $2\\,000$ Photonen dort zu erwarten sind.",
+       "e": [
+        "Erwartungswert: $2\\,000\\cdot0{,}40=800$",
+        "tatsächlich werden es meist etwas mehr oder weniger sein (typisch etwa $\\pm20$)",
+        "für ein einzelnes Photon lässt sich nur die Wahrscheinlichkeit $0{,}40$ angeben"
+       ]
+      },
+      {
+       "id": "c5-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, was die Angabe „Nachweiswahrscheinlichkeit $0{,}2$“ für einen Bereich des Schirms bedeutet.",
+       "e": [
+        "für ein einzelnes Photon: In $20\\,\\%$ vergleichbarer Fälle wird es in diesem Bereich nachgewiesen",
+        "für viele Photonen: Die relative Häufigkeit der Treffer dort nähert sich $0{,}2$",
+        "nicht gemeint: $20\\,\\%$ eines Photons landen dort; nachgewiesen wird immer ein ganzes Photon",
+        "die Wahrscheinlichkeit ergibt sich aus $|\\psi|^2$ bzw. der Intensität der Welle in diesem Bereich"
+       ]
+      },
+      {
+       "id": "c5-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie man die Nachweiswahrscheinlichkeit für einen Bereich des Schirms experimentell bestimmt.",
+       "e": [
+        "sehr viele Photonen einzeln durch den Aufbau schicken und alle Treffer registrieren",
+        "Treffer im Bereich zählen und durch die Gesamtzahl teilen: relative Häufigkeit",
+        "die relative Häufigkeit ist ein Schätzwert für die Wahrscheinlichkeit; je mehr Photonen, desto genauer"
+       ]
+      },
+      {
+       "id": "c5-g-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Von $5\\,000$ Photonen werden $1\\,150$ in einem bestimmten Streifen nachgewiesen. Geben Sie die Nachweiswahrscheinlichkeit für diesen Streifen an.",
+       "e": [
+        "$P\\approx\\frac{1\\,150}{5\\,000}=0{,}23$",
+        "das ist ein Schätzwert aus der relativen Häufigkeit; eine Wiederholung liefert einen etwas anderen Wert",
+        "für das nächste Photon heißt das: mit etwa $23\\,\\%$ Wahrscheinlichkeit in diesem Streifen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-g-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein schmaler Bereich am Rand des Musters hat die Nachweiswahrscheinlichkeit $0{,}05$. Prüfen Sie, ob $50$ Photonen genügen, damit mit mindestens $90\\,\\%$ Wahrscheinlichkeit mindestens eines dort nachgewiesen wird.",
+       "e": [
+        "ja, knapp: $P\\approx0{,}92$",
+        "Gegenereignis „keines der 50 Photonen im Bereich“: $0{,}95^{50}\\approx0{,}077$",
+        "$P(\\text{mindestens eines})=1-0{,}95^{50}\\approx0{,}923$",
+        "Voraussetzung: Die Photonen sind unabhängig voneinander"
+       ]
+      },
+      {
+       "id": "c5-g-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Photon trifft auf einen Strahlteiler (50 : 50). Hinter dem durchgelassenen Weg steht ein zweiter Strahlteiler (50 : 50), insgesamt gibt es drei Detektoren und keine Wege, die wieder zusammengeführt werden. Bestimmen Sie die Nachweiswahrscheinlichkeiten.",
+       "e": [
+        "Detektor im reflektierten Weg des ersten Teilers: $0{,}5$",
+        "die beiden Detektoren hinter dem zweiten Teiler: je $0{,}5\\cdot0{,}5=0{,}25$",
+        "Pfadregel: Wahrscheinlichkeiten entlang eines Pfades multiplizieren; Summe $0{,}5+0{,}25+0{,}25=1$",
+        "ohne Zusammenführung der Wege gibt es keine Interferenz, deshalb gilt das klassische Baumdiagramm"
+       ]
+      },
+      {
+       "id": "c5-g-2-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler rechnet: „Die Wahrscheinlichkeit, dass zwei aufeinanderfolgende Photonen beide im Hauptmaximum ($P=0{,}40$) landen, ist $0{,}40+0{,}40=0{,}80$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Für „beide“ wird bei unabhängigen Photonen multipliziert: $0{,}40\\cdot0{,}40=0{,}16$",
+        "addiert wird nur bei sich ausschließenden Möglichkeiten für dasselbe Photon (z. B. Hauptmaximum oder erstes Nebenmaximum)",
+        "Plausibilitätsprüfung: „beide“ muss seltener sein als „eines“, also unter $0{,}40$"
+       ]
+      },
+      {
+       "id": "c5-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Bei $100$ Photonen erwartet man im Hauptmaximum ($P=0{,}40$) genau $40$ Treffer. Beurteilen Sie die Aussage: „Bei der Messung landen dort genau $40$ Photonen.“",
+       "e": [
+        "falsch: $40$ ist der Erwartungswert, nicht das sichere Ergebnis",
+        "typische Schwankung $\\sigma=\\sqrt{100\\cdot0{,}4\\cdot0{,}6}\\approx5$, Werte zwischen etwa $35$ und $45$ sind normal",
+        "genau $40$ tritt nur mit etwa $8\\,\\%$ Wahrscheinlichkeit ein",
+        "bei vielen Wiederholungen liegt der Mittelwert der Trefferzahlen nahe bei $40$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Die Kamera eines Einzelphotonenversuchs weist nur $60\\,\\%$ der ankommenden Photonen nach. Beurteilen Sie, wie sich das auf die gemessene Verteilung auswirkt.",
+       "e": [
+        "die Gesamtzahl der Treffer sinkt auf etwa $60\\,\\%$, man muss länger messen",
+        "die Form der Verteilung bleibt gleich, wenn die Kamera überall gleich empfindlich ist: Die relativen Häufigkeiten ändern sich nicht",
+        "ist die Empfindlichkeit an verschiedenen Stellen verschieden, wird die Verteilung verzerrt; dann muss man die Kamera kalibrieren",
+        "Wahrscheinlichkeitsaussagen beziehen sich immer auf die nachgewiesenen Photonen"
+       ]
+      },
+      {
+       "id": "c5-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Strahlteilerversuch ($P=0{,}5$) wird $n$-mal wiederholt. Erläutern Sie, warum die relative Häufigkeit mit wachsendem $n$ immer genauer bei $0{,}5$ liegt, obwohl die Abweichung der Trefferzahl von $\\frac{n}{2}$ wächst.",
+       "e": [
+        "die typische Abweichung der Trefferzahl wächst nur mit $\\sqrt{n}$: $\\sigma=\\sqrt{n\\cdot0{,}25}=\\frac{\\sqrt{n}}{2}$",
+        "Beispiel: $n=100$: etwa $\\pm5$, also $\\pm5\\,\\%$; $n=10\\,000$: etwa $\\pm50$, also nur $\\pm0{,}5\\,\\%$",
+        "die relative Abweichung $\\frac{\\sqrt{n}/2}{n}$ sinkt mit $\\frac{1}{\\sqrt{n}}$",
+        "deshalb werden Wahrscheinlichkeiten mit vielen Wiederholungen immer genauer bestimmbar"
+       ]
+      },
+      {
+       "id": "c5-g-3-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Bei sehr wenig Licht treffen auf jedes Pixel einer Kamera im Mittel nur $4$ Photonen. Erläutern Sie, warum das Bild einer gleichmäßig hellen Wand körnig aussieht.",
+       "e": [
+        "die Zahl der Photonen je Pixel schwankt zufällig um den Mittelwert, typisch um etwa $\\sqrt{4}=2$",
+        "benachbarte Pixel zeigen deshalb z. B. $2$, $4$ oder $6$ Treffer: Helligkeitsunterschiede von rund $50\\,\\%$",
+        "bei $400$ Photonen je Pixel schwankt es nur um etwa $20$, also $5\\,\\%$: Das Bild wirkt glatt",
+        "das Rauschen kommt also nicht von der Kamera allein, sondern vom Zufall der Photonen"
+       ]
+      },
+      {
+       "id": "c5-g-3-4",
+       "art": "Randfall",
+       "k": "K",
+       "f": "Am Doppelspalt hat ein Bereich nahe einem Minimum die Nachweiswahrscheinlichkeit $0{,}001$, das Minimum selbst $0$. Beurteilen Sie die Aussage: „In beiden Bereichen kommt praktisch nie ein Photon an.“",
+       "e": [
+        "im Minimum ($P=0$): richtig, dort wird nie ein Photon nachgewiesen",
+        "bei $P=0{,}001$ hängt es von der Photonenzahl ab: Bei $10^{6}$ Photonen sind etwa $1\\,000$ Treffer zu erwarten",
+        "„sehr unwahrscheinlich“ heißt nicht „unmöglich“; bei genügend vielen Versuchen tritt es praktisch sicher auf",
+        "Wahrscheinlichkeit $0$ und „sehr klein“ unterscheiden sich grundsätzlich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Quantenobjekte und Wahrscheinlichkeit",
+   "titel": "Welle-Teilchen-Dualismus",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c6-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, wie Wellen- und Teilchenaspekt des Lichts über Wahrscheinlichkeiten verbunden werden.",
+       "e": [
+        "Teilchenaspekt: Nachgewiesen wird immer ein ganzes Photon an einem Punkt, mit Energie $h\\cdot f$ und Impuls $\\frac{h}{\\lambda}$",
+        "Wellenaspekt: Die Ausbreitung mit Interferenz legt fest, wie die Nachweise verteilt sind",
+        "Verbindung: Die Intensität der Welle (Amplitude zum Quadrat) ist proportional zur Nachweiswahrscheinlichkeit, $P\\sim|\\psi|^2$",
+        "Maximum der Welle: große Wahrscheinlichkeit, Minimum: Wahrscheinlichkeit null"
+       ]
+      },
+      {
+       "id": "c6-g-1-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Hinter einem Doppelspalt ist die Intensität der Lichtwelle an Stelle A doppelt so groß wie an Stelle B. Deuten Sie das für einzelne Photonen.",
+       "e": [
+        "ein Photon wird in einem gleich großen Bereich bei A doppelt so wahrscheinlich nachgewiesen wie bei B",
+        "wo das nächste Photon landet, bleibt zufällig",
+        "bei vielen Photonen zählt man bei A etwa doppelt so viele Treffer wie bei B"
+       ]
+      },
+      {
+       "id": "c6-g-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Ordnen Sie die Beobachtungen beim Doppelspalt mit einzelnen Photonen dem Teilchen- und dem Wellenaspekt zu.",
+       "e": [
+        "Teilchenaspekt: punktförmige, einzelne Treffer; jeder Treffer an genau einer Stelle; volle Energie je Treffer",
+        "Wellenaspekt: die Verteilung vieler Treffer bildet Streifen; ihr Abstand hängt von $\\lambda$ und vom Spaltabstand ab",
+        "beide Aspekte zeigen sich im selben Experiment"
+       ]
+      },
+      {
+       "id": "c6-g-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum Einstein für den Photoeffekt das Teilchenmodell brauchte, obwohl Licht am Doppelspalt Interferenz zeigt.",
+       "e": [
+        "beim Photoeffekt wird Energie portionsweise an einzelne Elektronen übertragen: $E_{kin,max}=h\\cdot f-W_A$, unabhängig von der Intensität",
+        "das kann das Wellenmodell nicht erklären, das Teilchenmodell schon",
+        "Interferenz am Doppelspalt erklärt dagegen nur das Wellenmodell",
+        "Folgerung (Dualismus): Licht hat Wellen- und Teilchenaspekte; welches Modell passt, entscheidet die Fragestellung"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Licht ist mal Welle und mal Teilchen, je nachdem, welches Experiment man macht.“ Nehmen Sie Stellung.",
+       "e": [
+        "ungenau: Im selben Experiment (Doppelspalt mit einzelnen Photonen) zeigen sich beide Aspekte gleichzeitig",
+        "punktförmige Treffer (Teilchenaspekt), verteilt nach dem Interferenzmuster (Wellenaspekt)",
+        "Licht „wechselt“ nicht: Welle und Teilchen sind Modelle für verschiedene Seiten desselben Quantenobjekts",
+        "die Welle beschreibt die Wahrscheinlichkeit, das Teilchenbild den Nachweis"
+       ],
+       "fv": "„Das Photon verwandelt sich je nach Experiment.“"
+      },
+      {
+       "id": "c6-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Mit hellem Licht misst man hinter einem Strahlteiler $70\\,\\%$ der Intensität im einen und $30\\,\\%$ im anderen Weg. Geben Sie an, was daraus für einzelne Photonen folgt.",
+       "e": [
+        "jedes Photon wird ungeteilt in einem der beiden Wege nachgewiesen",
+        "Wahrscheinlichkeiten: $0{,}7$ und $0{,}3$, übernommen aus den Intensitätsanteilen der Welle",
+        "welcher Weg es im Einzelfall ist, lässt sich nicht vorhersagen",
+        "bei $1\\,000$ Photonen etwa $700$ zu $300$"
+       ]
+      },
+      {
+       "id": "c6-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "An Stelle A des Schirms ist die Amplitude der Lichtwelle doppelt so groß wie an Stelle B. Bei B werden $500$ Photonen gezählt. Sagen Sie die Trefferzahl bei A voraus.",
+       "e": [
+        "etwa $2\\,000$ Treffer (gleich große Bereiche vorausgesetzt)",
+        "die Wahrscheinlichkeit ist proportional zum Quadrat der Amplitude: $2^2=4$",
+        "nicht $1\\,000$: Die Amplitude selbst ist keine Wahrscheinlichkeit",
+        "wegen des Zufalls wird es nicht genau $2\\,000$ sein"
+       ],
+       "fv": "„Doppelte Amplitude, doppelt so viele Treffer.“"
+      },
+      {
+       "id": "c6-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „In den dunklen Streifen des Interferenzmusters wird die Energie der Photonen vernichtet.“",
+       "e": [
+        "falsch: In den Minima ist die Nachweiswahrscheinlichkeit null, dort kommen gar keine Photonen an",
+        "die Photonen werden nur umverteilt: In den hellen Streifen kommen entsprechend mehr an",
+        "die Gesamtzahl der Photonen und damit die Energie bleibt erhalten",
+        "die Welle bestimmt, wo Photonen nachgewiesen werden, sie löscht keine Photonen aus"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Im Unterricht hieß es: „Ein Photon trägt Energie und Impuls in Portionen wie ein Teilchen und breitet sich im Raum aus wie eine Welle.“ Beurteilen Sie, ob dieser Satz den Dualismus vollständig beschreibt.",
+       "e": [
+        "im Kern zutreffend: Er nennt Teilchenaspekt (Portionen) und Wellenaspekt (Ausbreitung, Interferenz)",
+        "es fehlt die Verbindung: Die Welle bestimmt nur die Wahrscheinlichkeit, wo das Photon nachgewiesen wird",
+        "es fehlt der Zufall: Wo das einzelne Photon landet, ist nicht vorhersagbar",
+        "Urteil: Als Merksatz brauchbar, mit der Wahrscheinlichkeitsdeutung vollständiger"
+       ]
+      },
+      {
+       "id": "c6-g-3-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Erläutern Sie, wie die Gleichungen $E=h\\cdot f$ und $p=\\frac{h}{\\lambda}$ den Welle-Teilchen-Dualismus ausdrücken.",
+       "e": [
+        "links stehen Teilchengrößen (Energie- und Impulsportion), rechts Wellengrößen (Frequenz, Wellenlänge)",
+        "die Konstante $h$ verbindet beide Beschreibungen",
+        "Beispiel: Die Wellenlänge, die man am Gitter misst, legt die Energie fest, die ein einzelnes Photon beim Photoeffekt überträgt",
+        "jede Gleichung enthält beide Aspekte: Ein Quantenobjekt lässt sich nicht nur mit einem beschreiben"
+       ]
+      },
+      {
+       "id": "c6-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Lehrbuch formuliert: „Die Intensität einer Lichtwelle ist die Wahrscheinlichkeit, dort ein Photon nachzuweisen.“ Beurteilen Sie die Formulierung.",
+       "e": [
+        "im Kern richtig, aber ungenau: Die Intensität ist proportional zur Nachweiswahrscheinlichkeit, nicht gleich",
+        "Intensität hat die Einheit $\\mathrm{W/m^2}$, eine Wahrscheinlichkeit ist eine Zahl zwischen $0$ und $1$",
+        "die Wahrscheinlichkeit bezieht sich auf einen Bereich und ein einzelnes Photon; die Intensität ergibt sich aus vielen Photonen",
+        "besser: „Die Intensität ist proportional zur Wahrscheinlichkeit, ein Photon in einem kleinen Bereich nachzuweisen.“"
+       ]
+      },
+      {
+       "id": "c6-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Beim Photoeffekt spielt nur der Teilchenaspekt des Lichts eine Rolle.“",
+       "e": [
+        "nicht ganz: Die Energie je Photon $h\\cdot f$ enthält die Frequenz, eine Wellengröße",
+        "die Frequenzen der Quecksilberlinien stammen aus Wellenmessungen (Gitter); im Versuch trennt das Prisma die Farben",
+        "wo auf der Kathode Elektronen ausgelöst werden, bestimmt die Intensitätsverteilung des Lichts, also die Wahrscheinlichkeit",
+        "der Teilchenaspekt erklärt den Energieübertrag, der Wellenaspekt bleibt im Hintergrund wirksam"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Deutung der Quantenphysik",
+   "titel": "Grundlegende Aspekte der Quantentheorie",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Geben Sie die vier Wesenszüge an, die das Verhalten von Quantenobjekten kennzeichnen.",
+       "e": [
+        "statistisches Verhalten: Das einzelne Ergebnis ist zufällig, die Verteilung vieler Ergebnisse ist vorhersagbar",
+        "Interferenz: Auch ein einzelnes Quantenobjekt kann Interferenz zeigen, wenn mehrere Möglichkeiten offen sind (z. B. zwei Spalte)",
+        "eindeutige Messergebnisse: Jede Messung liefert ein eindeutiges Ergebnis – ein Treffer, ein Ort, ein Detektor",
+        "Komplementarität: Weginformation und Interferenzmuster schließen sich aus"
+       ]
+      },
+      {
+       "id": "c1-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Ein Video zeigt, wie sich am Doppelspalt aus einzelnen Lichtpunkten nach und nach ein Streifenmuster aufbaut, obwohl immer nur ein Photon in der Apparatur ist. Ordnen Sie die Beobachtung den Wesenszügen von Quantenobjekten zu.",
+       "e": [
+        "einzelne, punktförmige Lichtpunkte: eindeutige Messergebnisse – jedes Photon wird ganz an genau einer Stelle nachgewiesen",
+        "Lage des einzelnen Punktes unvorhersagbar, Muster nach vielen Treffern immer gleich: statistisches Verhalten",
+        "Streifen, obwohl die Photonen einzeln kommen: Interferenz eines einzelnen Quantenobjekts, nicht der Photonen untereinander",
+        "Komplementarität zeigt sich hier nicht direkt; dafür braucht man einen Versuch mit Weginformation"
+       ]
+      },
+      {
+       "id": "c1-g-1-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein einzelnes Photon trifft auf einen Polarisationsfilter, der von dem Licht, aus dem es stammt, genau die Hälfte der Intensität durchlässt. Geben Sie an, was mit dem Photon geschehen kann.",
+       "e": [
+        "entweder wird das Photon ganz durchgelassen oder ganz absorbiert – ein halbes Photon gibt es nicht (eindeutiges Messergebnis)",
+        "ein durchgelassenes Photon hat weiterhin die volle Energie $E_{Ph}=h\\cdot f$",
+        "welcher Fall eintritt, ist zufällig; die Wahrscheinlichkeit für den Durchgang beträgt $50\\,\\%$ (statistisches Verhalten)",
+        "bei vielen Photonen kommt etwa die Hälfte durch – das ist die halbierte Intensität"
+       ],
+       "fv": "Hinter dem Filter fliegt ein Photon mit halber Energie weiter."
+      },
+      {
+       "id": "c1-g-1-4",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Erläutern Sie, was man unter einem Quantenobjekt versteht.",
+       "e": [
+        "Objekte wie Photonen und Elektronen (auch Neutronen, Atome, Moleküle), die weder klassische Teilchen noch klassische Wellen sind",
+        "sie werden punktförmig und ungeteilt nachgewiesen wie Teilchen, die Verteilung vieler Nachweise zeigt Interferenz wie bei Wellen",
+        "ihr Verhalten lässt sich nur über Wahrscheinlichkeiten beschreiben: Wellenfunktion $\\psi$, Nachweiswahrscheinlichkeit $P\\sim|\\psi|^2$",
+        "sie zeigen die vier Wesenszüge: statistisches Verhalten, Interferenz, eindeutige Messergebnisse, Komplementarität"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-g-2-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Die vier Wesenszüge wurden im Unterricht vor allem an Photonen erarbeitet. Begründen Sie, dass sie auch für Elektronen gelten.",
+       "e": [
+        "eindeutige Messergebnisse: Einzelne Elektronen erzeugen punktförmige Leuchtpunkte auf dem Schirm",
+        "Interferenz: Elektronenbeugung am Graphitkristall und Doppelspaltversuche mit Elektronen zeigen Interferenzmuster mit der de-Broglie-Wellenlänge",
+        "statistisches Verhalten: Wo ein einzelnes Elektron auftrifft, ist zufällig; die Ring- bzw. Streifenverteilung ist reproduzierbar",
+        "Komplementarität: Auch bei Elektronen verschwindet das Muster, sobald der Weg prinzipiell feststellbar ist"
+       ]
+      },
+      {
+       "id": "c1-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin folgert: „Wenn ein Photon vor der Messung keinen festgelegten Ort hat, kann auch die Messung keinen eindeutigen Ort liefern.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Jede Ortsmessung liefert ein eindeutiges Ergebnis – genau ein Treffer an genau einer Stelle (ein Pixel, ein Detektor)",
+        "nicht festgelegt ist der Ort vor der Messung; welches Ergebnis eintritt, ist zufällig",
+        "die Unbestimmtheit zeigt sich erst in der Verteilung vieler Messungen, nicht als verschwommener Einzeltreffer"
+       ],
+       "fv": "Ein Quantenobjekt erzeugt auf dem Schirm einen verwaschenen Fleck."
+      },
+      {
+       "id": "c1-g-2-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Erläutern Sie, welche Wesenszüge von Quantenobjekten sich schon beim Photoeffekt zeigen.",
+       "e": [
+        "eindeutige Messergebnisse: Ein Photon gibt seine Energie $h\\cdot f$ vollständig an genau ein Elektron ab, nie nur einen Teil davon",
+        "statistisches Verhalten: Welches Elektron wann ausgelöst wird, ist zufällig; vorhersagbar ist nur die mittlere Anzahl pro Sekunde",
+        "Interferenz und Komplementarität zeigen sich beim Photoeffekt nicht; dafür braucht man mehrere Wege, z. B. einen Doppelspalt"
+       ]
+      },
+      {
+       "id": "c1-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Weil das einzelne Ereignis zufällig ist, gilt in der Quantenphysik der Energieerhaltungssatz nur im Mittel.“",
+       "e": [
+        "falsch: Energie- und Impulserhaltung gelten auch für jedes einzelne Quantenobjekt",
+        "Beispiel Photoeffekt: Das Photon gibt genau seine Energie ab, für jedes ausgelöste Elektron gilt $E_{kin}\\le h\\cdot f-W_A$",
+        "zufällig ist nur, welches der möglichen Ergebnisse eintritt (z. B. welcher Detektor anspricht), nicht, ob die Bilanz stimmt",
+        "die Quantenphysik ist keine Theorie des „Alles ist möglich“; sie macht sehr genaue Vorhersagen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Anbieter wirbt für „Quantenheilung“: Heilende Quantenenergie wirke über Quanteneffekte auf den ganzen Körper. Beurteilen Sie die Werbung aus physikalischer Sicht.",
+       "e": [
+        "physikalisch nicht haltbar: Fachbegriffe werden ohne ihre Bedeutung verwendet",
+        "Quanteneffekte wie Interferenz zeigen sich an einzelnen Quantenobjekten unter genau kontrollierten Bedingungen; im warmen Körper mit ständigen Stößen entsteht laufend Weginformation",
+        "die Quantenphysik macht genaue, überprüfbare Vorhersagen; die Werbung nennt weder eine prüfbare Vorhersage noch einen Mechanismus",
+        "„Quantenenergie“ ist kein Fachbegriff; die Energieportionen $h\\cdot f$ von Photonen sind etwas ganz anderes"
+       ]
+      },
+      {
+       "id": "c1-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein Mitschüler folgert aus der Quantenphysik, dass die klassische Physik falsch sei und nicht mehr verwendet werden sollte. Beurteilen Sie diese Folgerung.",
+       "e": [
+        "nicht haltbar: Für große Objekte bleibt die klassische Physik eine sehr gute Beschreibung (Wurf, Planetenbahn, Stromkreis)",
+        "dort sind die Wellenlängen unmessbar klein, und bei sehr vielen Quantenobjekten werden die Verteilungen praktisch zu sicheren Ergebnissen",
+        "die Quantenphysik schränkt den Gültigkeitsbereich ein: Bei einzelnen Mikroobjekten versagen Bahn, festgelegter Ort und Vorhersagbarkeit des Einzelereignisses",
+        "Energie- und Impulserhaltung gelten in beiden Theorien"
+       ]
+      },
+      {
+       "id": "c1-g-3-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler meint: „Die Wesenszüge widersprechen sich: Für Interferenz braucht das Photon beide Spalte, für ein eindeutiges Messergebnis nur einen.“ Nehmen Sie Stellung.",
+       "e": [
+        "kein Widerspruch: Die Wesenszüge betreffen Verschiedenes",
+        "eindeutig ist das Ergebnis einer Messung; ohne Wegmessung wird nur am Schirm gemessen – ein Treffer an einem Ort",
+        "Interferenz betrifft die Möglichkeiten vor der Messung: Beide Wege überlagern sich und legen die Wahrscheinlichkeiten fest",
+        "misst man den Weg, ist das Ergebnis eindeutig ein Spalt, und die Interferenz verschwindet – genau das sagt die Komplementarität"
+       ]
+      },
+      {
+       "id": "c1-g-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "In einem Interferometer mit zwei Wegen und zwei Detektoren landen ohne Weginformation alle Photonen am selben Detektor. Erläutern Sie, wie die vier Wesenszüge zu diesem Befund passen.",
+       "e": [
+        "eindeutige Messergebnisse: Jedes Photon wird ganz an genau einem Detektor nachgewiesen",
+        "Interferenz: Die beiden Wege überlagern sich so, dass die Wahrscheinlichkeit für den einen Detektor $1$, für den anderen $0$ ist",
+        "statistisches Verhalten scheint zu fehlen, ist aber ein Randfall: Die Verteilung ist determiniert und beträgt hier $100:0$",
+        "Komplementarität: Macht man einen Weg feststellbar, verschwindet die Interferenz, und beide Detektoren sprechen zufällig je etwa zur Hälfte an"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Deutung der Quantenphysik",
+   "titel": "Komplementarität: Weginformation und Interferenz",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c4-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was man am Doppelspalt unter Weginformation versteht.",
+       "e": [
+        "Information darüber, durch welchen Spalt das Quantenobjekt gegangen ist",
+        "es genügt, dass sie prinzipiell feststellbar ist, z. B. in der Polarisation des Photons gespeichert; niemand muss sie ablesen",
+        "liegt Weginformation vor, entsteht kein Interferenzmuster (Komplementarität)"
+       ]
+      },
+      {
+       "id": "c4-g-1-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Vor beiden Spalten eines Doppelspalts stehen Polarisationsfilter. Sind beide senkrecht ausgerichtet, entsteht ein Interferenzmuster; steht einer senkrecht und einer waagerecht, verschwindet es. Erklären Sie den Unterschied.",
+       "e": [
+        "gekreuzte Filter: Die Polarisation verrät, durch welchen Spalt das Photon kam – es liegt Weginformation vor, also keine Interferenz",
+        "gleich ausgerichtete Filter: Beide Wege führen zur selben Polarisation, der Weg ist nicht feststellbar – die Interferenz bleibt",
+        "der Vergleich zeigt: Nicht das Filtermaterial zerstört das Muster, sondern die Unterscheidbarkeit der Wege",
+        "niemand muss die Polarisation messen; es reicht, dass die Information vorhanden ist"
+       ]
+      },
+      {
+       "id": "c4-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Skizzieren Sie die Trefferverteilung auf dem Schirm eines Doppelspalts ohne und mit Weginformation.",
+       "e": [
+        "ohne Weginformation: Streifenmuster mit hellem Maximum in der Mitte, Nebenmaxima und Minima mit (nahezu) null Treffern",
+        "mit Weginformation: breite Verteilung ohne Streifen, die Summe der beiden Einzelspaltverteilungen, keine Nullstellen",
+        "in beiden Fällen besteht das Bild aus einzelnen, punktförmigen Treffern"
+       ],
+       "fv": "Mit Weginformation entstehen zwei scharfe Streifen direkt hinter den Spalten."
+      },
+      {
+       "id": "c4-g-1-4",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, warum in der Aussage „Ist der Weg prinzipiell feststellbar, gibt es keine Interferenz.“ das Wort „prinzipiell“ steht.",
+       "e": [
+        "es kommt nicht darauf an, ob jemand die Weginformation tatsächlich abliest",
+        "es genügt, dass sie irgendwo gespeichert ist (Polarisation, ausgesandtes Photon, veränderter Zustand eines Atoms)",
+        "ein Beobachter oder sein Bewusstsein spielen deshalb keine Rolle; entscheidend ist die Information"
+       ],
+       "fv": "Das Muster verschwindet erst, wenn ein Mensch hinschaut."
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-g-2-1",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Vor Spalt 1 steht ein senkrechter, vor Spalt 2 ein waagerechter Polarisationsfilter. Zusätzlich wird vor den Schirm ein Filter unter $45^\\circ$ gestellt. Sagen Sie begründet voraus, was auf dem Schirm entsteht.",
+       "e": [
+        "ein Interferenzmuster entsteht wieder (Quantenradierer)",
+        "der $45^\\circ$-Filter lässt nur Photonen mit $45^\\circ$-Polarisation durch, egal von welchem Spalt sie kommen",
+        "hinter ihm ist der Weg an der Polarisation nicht mehr erkennbar: Die Weginformation ist gelöscht",
+        "nur etwa die Hälfte der Photonen passiert den Filter; aus diesen baut sich das Muster auf"
+       ]
+      },
+      {
+       "id": "c4-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Entweder liegt Weginformation vor oder nicht – ein Interferenzmuster mit verringertem Kontrast ist unmöglich.“",
+       "e": [
+        "falsch: Komplementarität gilt auch graduell – je mehr Weginformation, desto schwächer das Muster",
+        "Beispiel: Die Filter vor den Spalten sind nur um $10^\\circ$ gegeneinander verdreht; die Polarisation verrät den Weg kaum, das Muster bleibt fast vollständig",
+        "erst bei $90^\\circ$ (senkrecht und waagerecht) ist der Weg sicher feststellbar und das Muster ganz verschwunden",
+        "dazwischen sind Streifen sichtbar, die Minima gehen aber nicht mehr auf null"
+       ]
+      },
+      {
+       "id": "c4-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Bei Interferenzversuchen mit großen Molekülen verschwindet das Muster, wenn man etwas Gas in die Vakuumapparatur einlässt. Erklären Sie die Beobachtung.",
+       "e": [
+        "die Moleküle stoßen auf ihrem Weg mit Gasteilchen zusammen",
+        "nach dem Stoß trägt das Gasteilchen Information darüber, wo das Molekül war – damit ist der Weg prinzipiell feststellbar",
+        "Weginformation zerstört die Interferenz; je mehr Gas, desto mehr Stöße, desto schwächer das Muster",
+        "deshalb brauchen solche Versuche ein sehr gutes Vakuum"
+       ]
+      },
+      {
+       "id": "c4-g-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin erklärt: „Bei gekreuzten Polarisationsfiltern kommt durch jeden Spalt weniger Licht. Deshalb verschwindet das Interferenzmuster.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Bei zwei gleich ausgerichteten Filtern kommt ebenso wenig Licht durch, und das Muster bleibt",
+        "die Intensität bestimmt nur, wie viele Photonen pro Sekunde ankommen, also wie schnell sich das Muster aufbaut",
+        "entscheidend ist, dass gekreuzte Filter die beiden Wege unterscheidbar machen (Weginformation)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Formulierung: „Das Photon merkt, ob wir seinen Weg messen, und verhält sich dann wie ein Teilchen.“",
+       "e": [
+        "irreführend: Das Photon „merkt“ und entscheidet nichts; es gibt kein Signal vom Messgerät zum Photon",
+        "die Wahrscheinlichkeiten am Schirm ergeben sich aus dem gesamten Aufbau: Sind die Wege unterscheidbar, überlagern sie sich nicht",
+        "„wie ein Teilchen“ trifft es nicht: Auch ohne Wegmessung wird jedes Photon punktförmig nachgewiesen; mit Weginformation fehlt nur die Interferenz",
+        "die Formulierung unterstellt eine Bahn, die das Photon je nach Lage wählt"
+       ]
+      },
+      {
+       "id": "c4-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Ein Lehrbuch erklärt die Komplementarität so: „Um den Weg zu messen, muss man das Photon anstoßen. Dieser Stoß verwischt das Muster.“ Beurteilen Sie diese Erklärung.",
+       "e": [
+        "unzureichend: Sie macht eine mechanische Störung verantwortlich, entscheidend ist aber die Information",
+        "Weginformation kann ohne nennenswerte Ablenkung entstehen, z. B. wenn Polarisationsfilter den Weg markieren",
+        "gegen die Erklärung spricht der Quantenradierer: Die Filter vor den Spalten bleiben stehen, trotzdem kehrt das Muster zurück, wenn die Weginformation gelöscht wird",
+        "richtig daran: Eine reale Wegmessung ist immer eine Wechselwirkung, die eine Spur hinterlässt"
+       ]
+      },
+      {
+       "id": "c4-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Mitschüler schlägt vor, den Doppelspalt beweglich aufzuhängen und am Rückstoß zu erkennen, durch welchen Spalt ein Photon ging. Beurteilen Sie, ob dann ein Interferenzmuster entsteht.",
+       "e": [
+        "gelingt die Rückstoßmessung, ist der Weg prinzipiell feststellbar: kein Interferenzmuster",
+        "Komplementarität hängt nicht vom Messverfahren ab; jede Spur des Weges zählt, auch eine im Spalt selbst",
+        "ist der Spalt so schwer oder so fest verankert, dass der Rückstoß nicht feststellbar ist, bleibt das Muster – dann liegt aber auch keine Weginformation vor",
+        "eine Messung, die den Weg verrät und das Muster bestehen lässt, gibt es nicht"
+       ]
+      },
+      {
+       "id": "c4-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Weginformation lässt sich mit einem Quantenradierer immer wieder löschen, sodass das Interferenzmuster zurückkehrt.“",
+       "e": [
+        "nur eingeschränkt richtig: Löschen geht nur, wenn die Information in einer Form vorliegt, die sich wieder ununterscheidbar machen lässt (z. B. Polarisation hinter einem $45^\\circ$-Filter)",
+        "steckt die Information in der Umgebung (gestoßene Gasteilchen, Zählerstand eines Detektors), ist sie praktisch nicht mehr zu löschen",
+        "auch beim Radierer kehrt das Muster nur in einer Teilmenge zurück: Die Photonen, die den Filter nicht passieren, gehen verloren",
+        "Komplementarität bleibt in jedem Fall gültig: Muster gibt es nur dort, wo keine Weginformation mehr vorhanden ist"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Deutung der Quantenphysik",
+   "titel": "Grenzen der Anschauungsbegriffe",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c7-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie am Doppelspalt, warum man einem Photon keine Bahn zuschreiben kann.",
+       "e": [
+        "eine Bahn hieße: Das Photon geht durch genau einen Spalt",
+        "dann dürfte der zweite Spalt keine Rolle spielen; es entstünde die Summe zweier Einzelspaltbilder ohne Streifen",
+        "beobachtet wird aber ein Interferenzmuster, also trägt die Vorstellung einer Bahn nicht",
+        "„Das Photon fliegt durch Spalt 1“ ist ohne Messung keine sinnvolle Aussage"
+       ]
+      },
+      {
+       "id": "c7-g-1-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, warum man besser „Das Elektron wird an dieser Stelle nachgewiesen“ als „Das Elektron ist an dieser Stelle“ sagt.",
+       "e": [
+        "vor der Messung hat ein Quantenobjekt keinen festgelegten Ort",
+        "„ist“ unterstellt eine Eigenschaft, die unabhängig von der Messung besteht – so wie bei einem Gegenstand im Alltag",
+        "gesichert ist nur das Messergebnis: ein eindeutiger Treffer an einer Stelle",
+        "die Formulierung „nachgewiesen“ beschreibt genau das, was man beobachtet"
+       ]
+      },
+      {
+       "id": "c7-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In vielen Büchern wird ein Photon als kleine Kugel mit einer angehängten Wellenlinie gezeichnet. Geben Sie an, was an diesem Bild passt und was nicht.",
+       "e": [
+        "passt: Die Kugel steht für die Portion Energie und Impuls und den punktförmigen Nachweis",
+        "passt: Die Wellenlinie erinnert an Wellenlänge und Interferenz",
+        "passt nicht: Eine Kugel hat zu jeder Zeit einen Ort und eine Bahn; die Wellenlinie legt nahe, das Photon schlängle sich durch den Raum",
+        "das Bild ist eine Krücke aus der Alltagswelt; ein Quantenobjekt ist weder Kugel noch Welle"
+       ]
+      },
+      {
+       "id": "c7-g-1-4",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erläutern Sie, warum die Wellenfunktion $\\psi$ keine Welle im Alltagssinn ist.",
+       "e": [
+        "bei einer Alltagswelle schwingt etwas im Raum (Wasser, Seil, Luft), und man kann die Auslenkung messen",
+        "$\\psi$ ist selbst nicht messbar; sie beschreibt den Zustand des Quantenobjekts als Rechengröße",
+        "messbar ist nur $|\\psi|^2$, als Nachweiswahrscheinlichkeit bzw. relative Häufigkeit",
+        "deshalb ist auch „das Photon ist verschmiert“ falsch: $\\psi$ ist kein Stoff, der sich verteilt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Photon wird genau in der Mitte des Schirms hinter einem Doppelspalt nachgewiesen. Ein Schüler folgert: „Es ist geradlinig zwischen den beiden Spalten hindurchgeflogen.“ Nehmen Sie Stellung.",
+       "e": [
+        "unmöglich: Zwischen den Spalten ist die undurchlässige Wand, ein geradliniger Weg zur Mitte führt durch sie hindurch",
+        "trotzdem ist die Mitte die Stelle mit der größten Nachweiswahrscheinlichkeit (Hauptmaximum)",
+        "der Befund zeigt, dass die Vorstellung einer Bahn nicht trägt; beide Möglichkeiten (Spalt 1, Spalt 2) wirken zusammen",
+        "angeben lässt sich nur der Nachweisort, kein Weg dorthin"
+       ]
+      },
+      {
+       "id": "c7-g-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "In der Strahlenoptik zeichnet man Lichtstrahlen als gerade Linien. Beurteilen Sie, ob ein Lichtstrahl die Bahn der Photonen zeigt.",
+       "e": [
+        "nein: Der Strahl gibt die Ausbreitungsrichtung des Lichts an, keine Bahn einzelner Photonen",
+        "bei großen Öffnungen werden Photonen praktisch nur entlang des Strahls nachgewiesen; deshalb funktioniert das Strahlenmodell dort gut",
+        "an kleinen Öffnungen versagt es: Beugung und Interferenz lassen sich mit geraden Linien nicht beschreiben",
+        "wo ein einzelnes Photon nachgewiesen wird, bestimmt die Wahrscheinlichkeitsverteilung, nicht eine Linie"
+       ]
+      },
+      {
+       "id": "c7-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Wissenschaftsmagazin schreibt: „Am Doppelspalt ist das Elektron gleichzeitig an zwei Orten.“ Beurteilen Sie diese Formulierung.",
+       "e": [
+        "irreführend: Sie überträgt den Alltagsbegriff Ort auf ein Quantenobjekt",
+        "gemessen wird das Elektron immer an genau einem Ort, nie an zweien gleichzeitig",
+        "vor der Messung hat es keinen festgelegten Ort – weder einen noch zwei",
+        "besser: Die beiden Möglichkeiten (Weg durch Spalt 1, Weg durch Spalt 2) überlagern sich und legen die Wahrscheinlichkeiten fest"
+       ]
+      },
+      {
+       "id": "c7-g-2-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Niels Bohr wird mit dem Satz zitiert: „Physik befasst sich damit, was wir über die Natur sagen können.“ Erläutern Sie den Satz am Beispiel eines Elektrons zwischen Quelle und Schirm.",
+       "e": [
+        "über das Elektron zwischen Quelle und Schirm lassen sich keine Aussagen über Ort oder Bahn machen, ohne den Versuch zu verändern",
+        "sagen lässt sich: wo es nachgewiesen wurde und mit welcher Wahrscheinlichkeit es an jeder Stelle nachgewiesen wird",
+        "Fragen wie „Wo war es dazwischen wirklich?“ haben in der Quantenphysik keine prüfbare Antwort",
+        "die Physik beschreibt also Messergebnisse und ihre Wahrscheinlichkeiten, nicht ein anschauliches Bild"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "EG",
+       "f": "Im Fadenstrahlrohr sieht man die Kreisbahn der Elektronen als leuchtende Spur. Beurteilen Sie, ob das der Aussage widerspricht, dass Quantenobjekte keine Bahn haben.",
+       "e": [
+        "kein Widerspruch: Die Spur entsteht, weil die Elektronen ständig Gasatome anregen; jede Anregung ist ein Ortsnachweis, es gibt laufend Weginformation",
+        "die Spur ist etwa einen Millimeter breit, die de-Broglie-Wellenlänge der Elektronen (bei etwa $200\\,\\mathrm{V}$ rund $0{,}09\\,\\mathrm{nm}$) ist dagegen winzig",
+        "auf dieser Größenskala ist die Bahn eine sehr gute Näherung; Interferenz spielt keine Rolle",
+        "nicht beschreiben lässt sich mit einer Bahn, wo genau das einzelne Elektron innerhalb der Spur nachgewiesen wird"
+       ]
+      },
+      {
+       "id": "c7-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Schüler fragt: „Wie groß ist eigentlich ein Photon?“ Beurteilen Sie, ob diese Frage eine sinnvolle Antwort hat.",
+       "e": [
+        "nur eingeschränkt: „Größe“ setzt einen Gegenstand mit Rand voraus, wie eine Kugel",
+        "nachgewiesen wird das Photon punktförmig, z. B. in einem einzigen Pixel einer Kamera",
+        "zugleich interferieren die Möglichkeiten über beide Spalte (bei Aspden $0{,}5\\,\\mathrm{mm}$ Abstand); der Bereich, in dem es nachgewiesen werden kann, hängt vom Aufbau ab",
+        "der Anschauungsbegriff Größe trägt nicht; sinnvoll sind Aussagen über Wellenlänge, Energie und Nachweiswahrscheinlichkeiten"
+       ]
+      },
+      {
+       "id": "c7-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler schlägt vor, statt „Teilchen“ und „Welle“ einfach ein neues anschauliches Bild für Quantenobjekte zu erfinden. Beurteilen Sie, ob das gelingen kann.",
+       "e": [
+        "kaum: Anschauliche Bilder stammen aus der Erfahrung mit großen Objekten und bringen deren Eigenschaften mit (Ort, Bahn, Ausdehnung)",
+        "genau diese Eigenschaften passen auf Quantenobjekte nicht",
+        "vollständig beschrieben wird ein Quantenobjekt durch die Theorie (Wellenfunktion, Wahrscheinlichkeiten) und die Messergebnisse",
+        "Bilder bleiben nützliche Krücken für Teilaspekte, wenn man ihre Grenzen kennt"
+       ]
+      },
+      {
+       "id": "c7-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "In der Elektronenbeugungsröhre spricht man von Impuls und Geschwindigkeit der Elektronen, obwohl sie keine Bahn haben. Beurteilen Sie, ob das ein Widerspruch ist.",
+       "e": [
+        "kein Widerspruch: Nicht alle Anschauungsbegriffe versagen",
+        "Energie und Impuls sind gut bestimmt: $E_{kin}=e\\cdot U$, daraus $p$ und die Wellenlänge $\\lambda=\\frac{h}{p}$, die sich im Ringmuster bestätigt",
+        "Masse und Ladung behalten ihre Bedeutung",
+        "nicht übertragbar sind Ort zu jedem Zeitpunkt und Bahn; die Geschwindigkeit ist hier als $\\frac{p}{m_e}$ gemeint, nicht als Ortsänderung entlang einer Bahn"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Deutung der Quantenphysik",
+   "titel": "Realität, Lokalität, Kausalität, Determinismus",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c8-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie den Begriff Determinismus in der klassischen Physik und in der Quantenphysik.",
+       "e": [
+        "klassisch (Laplace): Kennt man alle Anfangsbedingungen, ist die Zukunft exakt berechenbar",
+        "Quantenphysik: Das einzelne Ereignis ist prinzipiell nicht vorhersagbar, auch nicht mit besseren Geräten",
+        "determiniert bleiben die Wahrscheinlichkeiten: Die Verteilung vieler Ereignisse ist exakt vorhersagbar"
+       ]
+      },
+      {
+       "id": "c8-g-1-2",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Erläutern Sie den Unterschied zwischen Determinismus und Kausalität.",
+       "e": [
+        "Determinismus: Aus dem jetzigen Zustand folgt die Zukunft eindeutig",
+        "Kausalität: Jedes Ereignis hat eine Ursache, und die Ursache liegt vor der Wirkung",
+        "Quantenphysik: Für das einzelne Messergebnis („Warum genau hier?“) gibt es keine Ursache, es ist nicht determiniert",
+        "„Ursache vor Wirkung“ gilt weiter: Der Versuchsaufbau legt die Verteilung fest"
+       ]
+      },
+      {
+       "id": "c8-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Einstein fragte sinngemäß: „Glauben Sie wirklich, dass der Mond nur existiert, wenn Sie hinsehen?“ Begründen Sie, welcher der vier Begriffe damit angesprochen ist.",
+       "e": [
+        "Realität",
+        "klassisch liegen Eigenschaften wie Ort, Weg oder Polarisation fest, auch wenn niemand misst",
+        "in der Quantenphysik haben manche Eigenschaften vor der Messung keinen festgelegten Wert; erst die Messung liefert ein eindeutiges Ergebnis",
+        "Einstein hielt das für unannehmbar; für große Objekte wie den Mond spielt es praktisch keine Rolle"
+       ]
+      },
+      {
+       "id": "c8-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Beschreiben Sie, was die mit dem Nobelpreis 2022 ausgezeichneten Experimente über die Lokalität zeigen.",
+       "e": [
+        "untersucht wurden verschränkte Photonenpaare, deren Polarisation an weit entfernten Orten gemessen wurde (Bell-Tests: Aspect, Clauser, Zeilinger)",
+        "die Messergebnisse zeigen Korrelationen, die keine Theorie mit lokal vorher festgelegten Eigenschaften erklären kann",
+        "Realität und Lokalität im klassischen Sinn lassen sich nicht beide halten",
+        "Signale schneller als Licht bleiben trotzdem unmöglich"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-g-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "In einem Science-Fiction-Roman telefoniert ein Raumschiff über verschränkte Photonen ohne Verzögerung mit der Erde. Beurteilen Sie diese Idee.",
+       "e": [
+        "physikalisch nicht möglich: Signale schneller als Licht sind auch mit Verschränkung unmöglich",
+        "jedes einzelne Messergebnis ist zufällig; der Sender kann nicht festlegen, welches Ergebnis beim Empfänger eintritt",
+        "die Korrelation zeigt sich erst, wenn man beide Messreihen vergleicht – und dieser Vergleich braucht einen gewöhnlichen Kanal mit höchstens Lichtgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "c8-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler folgert: „Wenn das einzelne Photon ohne Ursache irgendwo landet, gilt in der Quantenphysik das Kausalitätsprinzip überhaupt nicht mehr.“ Nehmen Sie Stellung.",
+       "e": [
+        "zu weitgehend: Richtig ist, dass es für das einzelne Messergebnis keine Ursache gibt",
+        "Ursache vor Wirkung gilt weiter: Ein Photon wird erst nachgewiesen, nachdem es ausgesandt wurde",
+        "der Aufbau (Spaltabstand, Wellenlänge) bewirkt die Verteilung; ändert man ihn, ändert sich die Verteilung vorhersagbar",
+        "Kausalität ist also eingeschränkt, nicht aufgehoben"
+       ]
+      },
+      {
+       "id": "c8-g-2-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Laplace stellte sich ein Wesen vor, das Ort und Geschwindigkeit aller Teilchen kennt und daraus die Zukunft berechnet. Beurteilen Sie, ob es vorhersagen könnte, wo das nächste Elektron hinter einem Doppelspalt nachgewiesen wird.",
+       "e": [
+        "nein: Der Nachweisort eines einzelnen Elektrons ist prinzipiell nicht vorhersagbar",
+        "das Elektron hat vor der Messung keinen festgelegten Ort und keine Bahn, die das Wesen kennen könnte (Realität)",
+        "verborgene Größen, die das Ergebnis lokal festlegen, sind durch Experimente ausgeschlossen",
+        "vorhersagen könnte das Wesen nur die Wahrscheinlichkeitsverteilung – genau wie die Quantenphysik"
+       ]
+      },
+      {
+       "id": "c8-g-2-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Beim Quantenradierer kann man den Filter vor dem Schirm erst einsetzen, wenn das Photon den Doppelspalt längst passiert hat. Begründen Sie, dass diese Entscheidung nicht in die Vergangenheit zurückwirkt.",
+       "e": [
+        "der Filter wirkt nur dort, wo er steht, und nur auf Photonen, die ihn noch erreichen",
+        "er löscht die Weginformation und sortiert die Treffer: Nur in der durchgelassenen Teilmenge zeigt sich ein Muster",
+        "zusammen ergeben die beiden Teilmengen ($+45^\\circ$ und $-45^\\circ$) kein Muster; am Gesamtbild ändert sich also nichts rückwirkend",
+        "Ursache vor Wirkung bleibt gültig"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Quantenphysik zeigt, dass es keine objektive Wirklichkeit gibt – alles entsteht erst in unserem Kopf.“",
+       "e": [
+        "nicht haltbar: Messergebnisse sind eindeutig, reproduzierbar und hängen nicht davon ab, wer misst",
+        "es braucht keinen Menschen und kein Bewusstsein; ein Detektor genügt, entscheidend ist die Information",
+        "eingeschränkt ist nur die klassische Annahme, dass alle Eigenschaften schon vor der Messung festliegen",
+        "Realität im klassischen Sinn ist eingeschränkt, nicht aufgehoben"
+       ],
+       "fv": "Der Beobachter erschafft durch Hinsehen die Wirklichkeit."
+      },
+      {
+       "id": "c8-g-3-2",
+       "art": "Modelle vergleichen",
+       "k": "FW",
+       "f": "Das Wetter lässt sich nur wenige Tage im Voraus vorhersagen, der Nachweisort eines Photons am Doppelspalt gar nicht. Vergleichen Sie die beiden Arten von Unvorhersagbarkeit.",
+       "e": [
+        "Wetter: Die klassische Physik ist deterministisch; winzige Ungenauigkeiten der Anfangswerte wachsen aber stark an – unvorhersagbar ist es praktisch, nicht prinzipiell",
+        "mit exakten Anfangswerten wäre das Wetter im Prinzip berechenbar (Laplace)",
+        "Photon: Es gibt keine Anfangswerte, die den Nachweisort festlegen; das Einzelereignis ist prinzipiell nicht vorhersagbar",
+        "beim Photon ist dafür die Verteilung exakt vorhersagbar"
+       ]
+      },
+      {
+       "id": "c8-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Zwei verschränkte Photonen fliegen auseinander und zeigen bei gleich ausgerichteten Filtern stets dasselbe Ergebnis. Ein Schüler vergleicht das mit zwei Handschuhen in zwei Kisten: Findet man links den linken, ist rechts der rechte. Beurteilen Sie den Vergleich.",
+       "e": [
+        "der Vergleich beschreibt ein Modell mit lokal vorher festgelegten Eigenschaften: Jeder Handschuh ist schon vor dem Öffnen links oder rechts",
+        "für eine einzige Filterrichtung lassen sich die Ergebnisse so erklären",
+        "die Bell-Tests mit verschiedenen Filterrichtungen zeigen aber Korrelationen, die kein solches Modell erklären kann",
+        "der Vergleich greift daher zu kurz; richtig an ihm ist, dass kein Signal von einer Kiste zur anderen läuft"
+       ]
+      },
+      {
+       "id": "c8-g-3-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler fasst zusammen: „In der Quantenphysik gelten Realität, Lokalität, Kausalität und Determinismus alle nicht mehr.“ Nehmen Sie Stellung.",
+       "e": [
+        "zu pauschal, die vier Begriffe sind verschieden stark betroffen",
+        "Determinismus: für das Einzelereignis aufgegeben, für die Verteilung erhalten",
+        "Kausalität: Das einzelne Ergebnis hat keine Ursache, Ursache vor Wirkung bleibt gültig",
+        "Realität und Lokalität: Im klassischen Sinn lassen sie sich nicht beide halten (Bell-Tests); Signale schneller als Licht bleiben unmöglich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Deutung der Quantenphysik",
+   "titel": "Welle, Teilchen und Quantenobjekt am Doppelspalt",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c9-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Drei Schirmbilder hinter einem Doppelspalt: (A) zwei breite Streifen hinter den Spalten, (B) ein von Anfang an gleichmäßig aufleuchtendes Streifenmuster, (C) einzelne Punkte, die sich nach und nach zu Streifen häufen. Ordnen Sie die Bilder klassischem Teilchen, klassischer Welle und Quantenobjekt zu.",
+       "e": [
+        "A: klassische Teilchen – jedes geht durch einen Spalt, die Treffer beider Spalte addieren sich",
+        "B: klassische Welle – flächige, kontinuierliche Erregung, das Interferenzmuster ist sofort da",
+        "C: Quantenobjekt – punktförmige Einzeltreffer, deren Verteilung ein Interferenzmuster bildet"
+       ]
+      },
+      {
+       "id": "c9-g-1-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Beschreiben Sie, was eine klassische Welle bei extrem geringer Intensität hinter einem Doppelspalt auf dem Schirm erzeugen würde.",
+       "e": [
+        "das vollständige Interferenzmuster, von Anfang an, nur sehr schwach",
+        "die Energie käme kontinuierlich und gleichzeitig auf der ganzen Fläche an, verteilt nach dem Muster",
+        "einzelne Treffer an zufälligen Stellen gäbe es nicht",
+        "beobachtet werden aber genau solche Einzeltreffer – Licht ist also keine klassische Welle"
+       ]
+      },
+      {
+       "id": "c9-g-1-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, warum ein Quantenobjekt am Doppelspalt weder als klassisches Teilchen noch als klassische Welle beschrieben werden kann.",
+       "e": [
+        "wie ein Teilchen: punktförmiger, ungeteilter Nachweis an einer Stelle",
+        "anders als ein Teilchen: Die Verteilung zeigt Interferenz, der zweite Spalt erzeugt Minima, statt nur Treffer hinzuzufügen",
+        "wie eine Welle: Interferenzmuster",
+        "anders als eine Welle: Die Energie kommt nicht flächig an, sondern in einzelnen Treffern; das Muster baut sich erst Treffer für Treffer auf"
+       ]
+      },
+      {
+       "id": "c9-g-1-4",
+       "art": "Modelle vergleichen",
+       "k": "FW",
+       "f": "Geben Sie an, wie sich das Schirmbild bei klassischen Teilchen und bei Quantenobjekten ändert, wenn man an den Spalten feststellt, durch welchen Spalt jedes Objekt geht.",
+       "e": [
+        "klassische Teilchen: keine Änderung; der Weg ist ohne Folgen bestimmbar",
+        "Quantenobjekte: Das Interferenzmuster verschwindet (Komplementarität)",
+        "es bleibt die Summe der beiden Einzelspaltverteilungen, weiterhin aus punktförmigen Einzeltreffern"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-g-2-1",
+       "art": "Modelle vergleichen",
+       "k": "FW",
+       "f": "Vergleichen Sie, wie bei einer klassischen Welle, bei klassischen Teilchen und bei Photonen die Energie auf den Schirm hinter dem Doppelspalt übertragen wird.",
+       "e": [
+        "klassische Welle: kontinuierlich, gleichzeitig über die ganze Fläche, an den Maxima viel, an den Minima nichts",
+        "klassische Teilchen: in Portionen an einzelnen Stellen, verteilt nur hinter den beiden Spalten",
+        "Photonen: in Portionen $h\\cdot f$ an einzelnen Stellen – die Portionen verteilen sich aber nach dem Interferenzmuster",
+        "im Mittel vieler Photonen ergibt sich dieselbe Energieverteilung wie bei der klassischen Welle"
+       ]
+      },
+      {
+       "id": "c9-g-2-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Eine Lehrkraft veranschaulicht Elektronen am Doppelspalt mit Wasserwellen in einer Wellenwanne. Beurteilen Sie, was diese Analogie leistet und wo sie versagt.",
+       "e": [
+        "leistet: Interferenzmuster mit Maxima und Minima und seine Abhängigkeit von Wellenlänge und Spaltabstand",
+        "versagt: Die Wasserwelle trifft überall gleichzeitig und kontinuierlich auf, Elektronen werden einzeln und punktförmig nachgewiesen",
+        "versagt: Beim Wasser schwingt tatsächlich etwas; die Welle des Elektrons ist nicht messbar, sie gibt nur Wahrscheinlichkeiten an",
+        "die Analogie passt also zur Verteilung vieler Elektronen, nicht zum einzelnen Elektron"
+       ]
+      },
+      {
+       "id": "c9-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Viele Photonen zusammen verhalten sich wie eine klassische Welle, ein einzelnes Photon wie ein klassisches Teilchen.“",
+       "e": [
+        "nur teilweise richtig: Bei sehr vielen Photonen sieht man nur die Verteilung, und die stimmt mit der klassischen Welle überein",
+        "falsch für einzelne Photonen: Auch nacheinander einzeln geschickte Photonen ergeben ein Interferenzmuster, klassische Teilchen nicht",
+        "jedes Photon ist in beiden Fällen dasselbe Quantenobjekt; es ändert sich nur, wie viele Treffer man sieht"
+       ]
+      },
+      {
+       "id": "c9-g-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt das Streifenmuster von Elektronen so: „Die Elektronen prallen an den Spalträndern ab und werden dadurch in bestimmte Richtungen gelenkt.“ Nehmen Sie Stellung.",
+       "e": [
+        "nicht haltbar: Mit Abprallen an den Rändern lässt sich nicht erklären, dass das Öffnen des zweiten Spalts an manchen Stellen die Trefferzahl senkt (Minima)",
+        "Ränder gibt es auch beim Einzelspalt; das Doppelspaltmuster hängt aber vom Abstand der beiden Spalte ab",
+        "der Streifenabstand passt zur de-Broglie-Wellenlänge $\\lambda=\\frac{h}{p}$, wie bei Licht zu dessen Wellenlänge",
+        "das Muster ist die Wahrscheinlichkeitsverteilung jedes einzelnen Elektrons, keine Folge klassischer Stöße"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-g-3-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Mitschüler fasst zusammen: „Das Photon fliegt als Teilchen durch den Doppelspalt und kommt als Welle am Schirm an.“ Nehmen Sie Stellung.",
+       "e": [
+        "verdreht: Das Teilchenmodell passt zum Nachweis (punktförmige Treffer, Energieportionen), das Wellenmodell zur Ausbreitung (Interferenz, Wahrscheinlichkeit)",
+        "„als Teilchen durch den Spalt“ hieße: durch genau einen Spalt – dann gäbe es kein Muster",
+        "auch korrigiert bleibt es eine Krücke: Das Photon wechselt nicht zwischen zwei Zuständen, es ist ein Quantenobjekt und weder Welle noch Teilchen"
+       ]
+      },
+      {
+       "id": "c9-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründen Sie, warum sich gerade der Doppelspalt so gut eignet, um Welle, Teilchen und Quantenobjekt zu unterscheiden.",
+       "e": [
+        "er bietet genau zwei Möglichkeiten, die sich überlagern können",
+        "die Vorhersagen sind klar verschieden: Teilchen addieren die Treffer beider Spalte, eine Welle erzeugt Minima, wo ein Spalt allein Licht liefern würde",
+        "mit geringer Intensität kommt die zweite Unterscheidung hinzu: flächige Erregung oder einzelne Treffer",
+        "und man kann gezielt Weginformation erzeugen und die Komplementarität prüfen"
+       ]
+      },
+      {
+       "id": "c9-g-3-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie man mit einem Doppelspalt entscheidet, ob ein unbekanntes Objekt sich wie ein klassisches Teilchen, eine klassische Welle oder ein Quantenobjekt verhält.",
+       "e": [
+        "Intensität stark verringern: Gibt es einzelne, punktförmige Treffer? Wenn nein: klassische Welle",
+        "Bild bei einem offenen Spalt mit dem Bild bei zwei offenen Spalten vergleichen: Gibt es Stellen, an denen mit zwei Spalten weniger ankommt (Minima)? Wenn nein: klassische Teilchen",
+        "beides ja: Quantenobjekt",
+        "zusätzlich prüfbar: Das Muster muss verschwinden, sobald der Weg feststellbar wird"
+       ]
+      },
+      {
+       "id": "c9-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Simulationsprogramm erzeugt Treffer am Doppelspalt, indem es jeden Trefferort zufällig auswählt – gewichtet mit der Intensitätsverteilung einer klassischen Welle. Beurteilen Sie, ob die Simulation das Verhalten von Quantenobjekten richtig wiedergibt.",
+       "e": [
+        "für das Trefferbild ja: Punktförmige Einzeltreffer an zufälligen Stellen, deren Verteilung der Wellenintensität entspricht (Nachweiswahrscheinlichkeit $\\sim|\\psi|^2$)",
+        "sie verbindet damit Teilchenaspekt (Nachweis) und Wellenaspekt (Verteilung) genau wie die Wahrscheinlichkeitsdeutung",
+        "Grenzen: Weginformation und Komplementarität sind nicht eingebaut; das Programm müsste dafür eine andere Verteilung verwenden",
+        "außerdem ist der Zufall des Rechners nur scheinbar, er wird durch einen festen Algorithmus erzeugt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Elektronen als Quantenobjekte",
+   "titel": "Welleneigenschaft von Elektronen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c10-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie den Aufbau der Elektronenbeugungsröhre und die Aufgabe ihrer Teile.",
+       "e": [
+        "Glühkathode: setzt Elektronen frei",
+        "Anode mit Beschleunigungsspannung $U$: beschleunigt die Elektronen auf $E_{kin}=e\\cdot U$",
+        "dünne Graphitfolie: viele kleine Kristalle wirken als Beugungsgitter",
+        "Fluoreszenzschicht auf dem Glaskolben: leuchtet dort, wo Elektronen auftreffen, und macht das Muster sichtbar"
+       ]
+      },
+      {
+       "id": "c10-g-1-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Erläutern Sie, warum die Ringe auf dem Schirm der Elektronenbeugungsröhre als Nachweis der Welleneigenschaft von Elektronen gelten.",
+       "e": [
+        "scharfe Ringe unter wenigen festen Winkeln sind ein Interferenzmuster",
+        "sie entstehen genau dort, wo die an benachbarten Netzebenen gestreuten Anteile konstruktiv interferieren: $2d\\cdot\\sin\\theta=n\\cdot\\lambda$",
+        "aus den Ringradien folgt eine Wellenlänge, die mit der de-Broglie-Wellenlänge $\\lambda=\\frac{h}{p}$ übereinstimmt",
+        "klassische Teilchen würden an ungeordnet getroffenen Atomen in alle Richtungen gestreut, ohne scharfe Ringe"
+       ]
+      },
+      {
+       "id": "c10-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Auf dem Schirm der Elektronenbeugungsröhre sieht man einen hellen Fleck in der Mitte und zwei Ringe. Erläutern Sie die Bedeutung des Flecks und der beiden Ringe.",
+       "e": [
+        "Fleck: Elektronen, die die Graphitfolie ohne Ablenkung durchqueren",
+        "zwei Ringe: zwei verschiedene Netzebenenabstände im Graphit ($213\\,\\mathrm{pm}$ und $123\\,\\mathrm{pm}$)",
+        "der innere Ring gehört zum größeren Abstand, denn nach $2d\\cdot\\sin\\theta=\\lambda$ ergibt größeres $d$ einen kleineren Winkel"
+       ]
+      },
+      {
+       "id": "c10-g-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum in der Elektronenbeugungsröhre Ringe und keine einzelnen Punkte entstehen.",
+       "e": [
+        "die Graphitfolie besteht aus vielen kleinen Kristallen, die in alle Richtungen verdreht liegen",
+        "für jeden Netzebenenabstand gibt es Kristalle, die rundherum im passenden Bragg-Winkel zum Strahl stehen",
+        "die gebeugten Elektronen verteilen sich deshalb auf einen Kegel um den Strahl, der den Schirm in einem Ring trifft",
+        "ein einzelner Kristall würde nur einzelne Punkte erzeugen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-g-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bei $U=5{,}0\\,\\mathrm{kV}$ misst eine Gruppe für den äußeren Ring den Radius $r=19\\,\\mathrm{mm}$ ($L=135\\,\\mathrm{mm}$, $d=123\\,\\mathrm{pm}$). Prüfen Sie, ob das Ergebnis zur de-Broglie-Wellenlänge passt.",
+       "e": [
+        "ja, Abweichung unter $1\\,\\%$",
+        "$\\tan(2\\theta)=\\frac{19\\,\\mathrm{mm}}{135\\,\\mathrm{mm}}=0{,}141$, also $2\\theta=8{,}0^\\circ$ und $\\theta=4{,}0^\\circ$",
+        "Bragg: $\\lambda=2d\\cdot\\sin\\theta=2\\cdot123\\,\\mathrm{pm}\\cdot\\sin4{,}0^\\circ\\approx17{,}2\\,\\mathrm{pm}$",
+        "de Broglie: $\\lambda=\\frac{h}{\\sqrt{2\\cdot m_e\\cdot e\\cdot U}}=\\frac{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}{3{,}82\\cdot10^{-23}\\,\\mathrm{kg\\,m/s}}\\approx17{,}3\\,\\mathrm{pm}$"
+       ]
+      },
+      {
+       "id": "c10-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler bestimmt den Bragg-Winkel aus $\\tan\\theta=\\frac{r}{L}$ und erhält aus $r=19\\,\\mathrm{mm}$ und $L=135\\,\\mathrm{mm}$ die Wellenlänge $34\\,\\mathrm{pm}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Strahl wird um $2\\theta$ abgelenkt, nicht um $\\theta$; richtig ist $\\tan(2\\theta)=\\frac{r}{L}$",
+        "der Bragg-Winkel $\\theta$ ist der Winkel zwischen Strahl und Netzebene; gegenüber der Einfallsrichtung kommt der Strahl unter $2\\theta$ heraus",
+        "mit dem richtigen Winkel ergibt sich etwa $17\\,\\mathrm{pm}$; der Fehler verdoppelt die Wellenlänge ungefähr"
+       ],
+       "fv": "Der Ablenkwinkel auf dem Schirm ist der Bragg-Winkel."
+      },
+      {
+       "id": "c10-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Ringe zeigen, dass jedes Elektron als ausgedehnte Welle gleichzeitig auf dem ganzen Ring ankommt.“",
+       "e": [
+        "falsch: Jedes Elektron wird an genau einer Stelle nachgewiesen und bringt dort seine ganze Energie ab",
+        "der leuchtende Ring entsteht, weil sehr viele Elektronen pro Sekunde auftreffen",
+        "der Ring ist die Verteilung vieler Nachweise: Dort ist die Nachweiswahrscheinlichkeit groß",
+        "die Welleneigenschaft zeigt sich in dieser Verteilung, nicht in einem ausgedehnten einzelnen Elektron"
+       ]
+      },
+      {
+       "id": "c10-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei der Elektronenbeugungsröhre ist der äußere Ring bei jeder Spannung etwa $1{,}7$-mal so groß wie der innere. Deuten Sie diesen Befund.",
+       "e": [
+        "das Verhältnis ist eine Eigenschaft des Kristalls, nicht der Elektronen: $\\frac{213\\,\\mathrm{pm}}{123\\,\\mathrm{pm}}\\approx1{,}73$",
+        "bei kleinen Winkeln ist der Radius etwa proportional zu $\\frac{\\lambda}{d}$; das Verhältnis der Radien ist dann das umgekehrte Verhältnis der Netzebenenabstände",
+        "ändert man $U$, ändert sich $\\lambda$ für beide Ringe gleich; beide Ringe schrumpfen oder wachsen im selben Verhältnis",
+        "der Befund stützt die Deutung als Beugung an zwei Netzebenenscharen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-g-3-1",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Eine Schülerin vermutet, die Ringe entstünden, weil elektrische Felder in der Graphitfolie die Elektronen ablenken. Beurteilen Sie, wie man zwischen ihrer Erklärung und der Welleneigenschaft entscheiden kann.",
+       "e": [
+        "ein ablenkendes Feld würde die Elektronen eher verschmiert verteilen, nicht in zwei scharfe Ringe unter festen Winkeln",
+        "quantitativ: Nach de Broglie und Bragg ist der Radius etwa proportional zu $\\frac{1}{\\sqrt{U}}$; bei Ablenkung durch ein festes Feld wäre der Winkel etwa proportional zu $\\frac{1}{U}$ (wie im Kondensator)",
+        "also bei mehreren Spannungen messen und prüfen, welcher Zusammenhang gilt; außerdem passt das Radienverhältnis zu den bekannten Netzebenenabständen",
+        "die Messungen bestätigen die Welleneigenschaft"
+       ]
+      },
+      {
+       "id": "c10-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Elektronenbeugung beweist, dass alle Materie Welleneigenschaften hat.“",
+       "e": [
+        "zu weitgehend: Das Experiment zeigt die Welleneigenschaft von Elektronen, nicht von aller Materie",
+        "die Verallgemeinerung wird durch weitere Experimente gestützt (Neutronen, Atome, große Moleküle), bewiesen ist sie nicht",
+        "bei großen Objekten ist die Wellenlänge so klein, dass man sie nicht prüfen kann",
+        "physikalische Theorien gelten als bewährt, solange keine Messung widerspricht; „beweisen“ kann ein Experiment sie nicht"
+       ]
+      },
+      {
+       "id": "c10-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "FW",
+       "f": "Für die Herleitung der Bragg-Bedingung betrachtet man nur zwei Netzebenen, an denen die Welle wie an Spiegeln reflektiert wird. Beurteilen Sie diese Vereinfachung.",
+       "e": [
+        "für die Lage der Maxima reicht sie: Der Gangunterschied zwischen benachbarten Ebenen ist $2d\\cdot\\sin\\theta$, bei allen weiteren Ebenen ein Vielfaches davon",
+        "real tragen sehr viele Ebenen bei; das macht die Maxima scharf, ändert ihre Lage aber nicht (wie beim Gitter im Vergleich zum Doppelspalt)",
+        "„Spiegel“ ist vereinfacht: Gestreut wird an den einzelnen Atomen, nur unter dem Spiegelwinkel sind alle Atome einer Ebene im Gleichtakt",
+        "nur ein kleiner Teil wird gestreut; die meisten Elektronen gehen geradeaus durch (heller Fleck in der Mitte)"
+       ]
+      },
+      {
+       "id": "c10-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob man mit der Elektronenbeugungsröhre die Welleneigenschaft von Protonen nachweisen könnte, die man ebenfalls mit $5{,}0\\,\\mathrm{kV}$ beschleunigt.",
+       "e": [
+        "praktisch nicht",
+        "gleiche Energie, aber rund $1840$-fache Masse: Der Impuls ist $\\sqrt{1840}\\approx43$-mal so groß, die Wellenlänge nur etwa $0{,}40\\,\\mathrm{pm}$ statt $17\\,\\mathrm{pm}$",
+        "die Ringe hätten Radien unter $0{,}5\\,\\mathrm{mm}$ und wären vom Fleck in der Mitte nicht zu trennen",
+        "man bräuchte langsamere Teilchen oder viel kleinere Netzebenenabstände"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c10-g-x-1",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, wie man mit einem Stabmagneten zeigen kann, dass die Ringe von Elektronen und nicht von Licht der Glühkathode stammen.",
+       "e": [
+        "Magnet von außen an den Hals der Röhre halten: Das Ringmuster verschiebt oder verzerrt sich",
+        "auf bewegte Ladungen wirkt im Magnetfeld die Lorentzkraft, auf Licht nicht",
+        "zusätzlich: Die Ringgröße hängt von der Beschleunigungsspannung ab, was bei Licht der Glühkathode nicht der Fall wäre"
+       ]
+      },
+      {
+       "id": "c10-g-x-2",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Die Ringe sind einige Millimeter breit. Beschreiben Sie, wie Sie ihren Radius möglichst genau bestimmen.",
+       "e": [
+        "Durchmesser statt Radius messen, denn die Mitte des Flecks ist schwer genau zu treffen",
+        "Durchmesser am Innenrand ($D_i$) und am Außenrand ($D_a$) messen und mitteln: $r=\\frac{D_i+D_a}{4}$",
+        "Raum abdunkeln, Lineal oder Messschieber direkt an den Kolben halten, senkrecht daraufschauen (Parallaxe)",
+        "mehrere Personen messen lassen und mitteln"
+       ]
+      },
+      {
+       "id": "c10-g-x-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie eine Auswertung, mit der Sie aus Messungen bei mehreren Spannungen die de-Broglie-Beziehung prüfen.",
+       "e": [
+        "bei z. B. fünf Spannungen zwischen $3\\,\\mathrm{kV}$ und $5\\,\\mathrm{kV}$ den Radius eines Rings messen",
+        "aus jedem Radius mit $\\tan(2\\theta)=\\frac{r}{L}$ und Bragg die Wellenlänge bestimmen",
+        "die gemessenen Wellenlängen über $\\frac{1}{\\sqrt{U}}$ auftragen: Nach de Broglie ergibt sich eine Ursprungsgerade",
+        "ihre Steigung mit $\\frac{h}{\\sqrt{2\\cdot m_e\\cdot e}}$ vergleichen"
+       ]
+      },
+      {
+       "id": "c10-g-x-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Gruppe erhöht die Heizspannung der Glühkathode, um hellere Ringe zu bekommen. Sagen Sie voraus, ob sich die Ringradien ändern.",
+       "e": [
+        "nein, die Radien bleiben gleich, die Ringe werden nur heller",
+        "die heißere Kathode setzt mehr Elektronen pro Sekunde frei",
+        "ihre Energie bestimmt aber allein die Beschleunigungsspannung: $E_{kin}=e\\cdot U$; damit bleiben Impuls und Wellenlänge gleich",
+        "ähnlich wie beim Photoeffekt: Die Anzahl ändert die Helligkeit, nicht die Energie des Einzelnen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c14",
+   "phase": "Elektronen als Quantenobjekte",
+   "titel": "De-Broglie-Wellenlänge",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c14-g-1-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Elektron fliegt mit $v=2{,}0\\cdot10^{6}\\,\\mathrm{m/s}$. Bestimmen Sie seine de-Broglie-Wellenlänge.",
+       "e": [
+        "$\\lambda\\approx3{,}6\\cdot10^{-10}\\,\\mathrm{m}=0{,}36\\,\\mathrm{nm}$",
+        "Impuls: $p=m_e\\cdot v=9{,}109\\cdot10^{-31}\\,\\mathrm{kg}\\cdot2{,}0\\cdot10^{6}\\,\\mathrm{m/s}\\approx1{,}82\\cdot10^{-24}\\,\\mathrm{kg\\,m/s}$",
+        "$\\lambda=\\frac{h}{p}=\\frac{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}{1{,}82\\cdot10^{-24}\\,\\mathrm{kg\\,m/s}}$"
+       ]
+      },
+      {
+       "id": "c14-g-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Elektron hat die de-Broglie-Wellenlänge $0{,}50\\,\\mathrm{nm}$. Bestimmen Sie seinen Impuls.",
+       "e": [
+        "$p=\\frac{h}{\\lambda}=\\frac{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}{0{,}50\\cdot10^{-9}\\,\\mathrm{m}}\\approx1{,}3\\cdot10^{-24}\\,\\mathrm{kg\\,m/s}$",
+        "Einheitenkontrolle: $\\mathrm{J\\,s/m}=\\mathrm{kg\\,m^2/s^2\\cdot s/m}=\\mathrm{kg\\,m/s}$",
+        "daraus z. B. die Geschwindigkeit: $v=\\frac{p}{m_e}\\approx1{,}5\\cdot10^{6}\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c14-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie den Graphen der de-Broglie-Wellenlänge $\\lambda$ in Abhängigkeit vom Impuls $p$.",
+       "e": [
+        "Hyperbelast: $\\lambda=\\frac{h}{p}$, $\\lambda$ ist antiproportional zu $p$",
+        "doppelter Impuls, halbe Wellenlänge",
+        "für große $p$ nähert sich der Graph der $p$-Achse, für kleine $p$ wird $\\lambda$ sehr groß"
+       ]
+      },
+      {
+       "id": "c14-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie die Idee, mit der de Broglie 1924 Materiewellen vorhersagte.",
+       "e": [
+        "Licht, das man als Welle kannte, zeigt Teilcheneigenschaften; für Photonen gilt $p=\\frac{h}{\\lambda}$",
+        "de Broglie nahm umgekehrt an, dass auch Teilchen wie Elektronen Welleneigenschaften haben – mit derselben Beziehung $\\lambda=\\frac{h}{p}$",
+        "zunächst eine theoretische Hypothese; experimentell bestätigt durch Elektronenbeugung (Davisson und Germer 1927), Nobelpreis 1929"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c14-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für ein Elektron mit $E_{kin}=600\\,\\mathrm{eV}$ rechnet ein Schüler $p=\\sqrt{2\\cdot m_e\\cdot600}$ und erhält $\\lambda=2{,}0\\cdot10^{-20}\\,\\mathrm{m}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Energie muss in Joule eingesetzt werden: $E_{kin}=600\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{J}=9{,}61\\cdot10^{-17}\\,\\mathrm{J}$",
+        "richtig: $p=\\sqrt{2\\cdot m_e\\cdot E_{kin}}\\approx1{,}32\\cdot10^{-23}\\,\\mathrm{kg\\,m/s}$ und $\\lambda=\\frac{h}{p}\\approx5{,}0\\cdot10^{-11}\\,\\mathrm{m}=50\\,\\mathrm{pm}$",
+        "Plausibilitätskontrolle: Elektronen mit einigen hundert eV haben Wellenlängen in der Größenordnung von Atomabständen; $10^{-20}\\,\\mathrm{m}$ wäre viel kleiner als ein Atomkern"
+       ]
+      },
+      {
+       "id": "c14-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Elektron und ein Proton, die dieselbe Spannung durchlaufen haben, haben dieselbe de-Broglie-Wellenlänge, weil sie dieselbe Energie haben.“",
+       "e": [
+        "falsch: Gleich ist die Bewegungsenergie $e\\cdot U$, die Wellenlänge hängt aber vom Impuls ab",
+        "$p=\\sqrt{2\\cdot m\\cdot E_{kin}}$: Das Proton hat die rund $1840$-fache Masse, also den $\\sqrt{1840}\\approx43$-fachen Impuls",
+        "seine Wellenlänge ist rund $43$-mal kleiner als die des Elektrons"
+       ]
+      },
+      {
+       "id": "c14-g-2-3",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "In einem Oszilloskop durchlaufen Elektronen ($U=2{,}0\\,\\mathrm{kV}$) eine Lochblende mit $1\\,\\mathrm{mm}$ Durchmesser. Beurteilen Sie, ob man den Elektronenstrahl dahinter als Bahn beschreiben darf.",
+       "e": [
+        "ja",
+        "$\\lambda=\\frac{h}{\\sqrt{2\\cdot m_e\\cdot e\\cdot U}}\\approx2{,}7\\cdot10^{-11}\\,\\mathrm{m}$",
+        "die Blende ist rund $4\\cdot10^{7}$-mal so groß wie die Wellenlänge; die Beugung ist unmessbar klein",
+        "Welleneigenschaften werden erst merklich, wenn Öffnungen oder Gitterabstände in der Größenordnung der Wellenlänge liegen (Kristall)"
+       ]
+      },
+      {
+       "id": "c14-g-2-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Heliumatome ($m=6{,}6\\cdot10^{-27}\\,\\mathrm{kg}$) fliegen bei Zimmertemperatur mit etwa $1{,}3\\,\\mathrm{km/s}$. Prüfen Sie, ob sie an einem Kristall gebeugt werden können.",
+       "e": [
+        "ja, möglich",
+        "$\\lambda=\\frac{h}{m\\cdot v}=\\frac{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}{6{,}6\\cdot10^{-27}\\,\\mathrm{kg}\\cdot1{,}3\\cdot10^{3}\\,\\mathrm{m/s}}\\approx7{,}7\\cdot10^{-11}\\,\\mathrm{m}$",
+        "das liegt in der Größenordnung der Atomabstände in Kristallen (etwa $10^{-10}\\,\\mathrm{m}$), also sind deutliche Beugungsmaxima zu erwarten",
+        "solche Versuche gelangen tatsächlich um 1930 – auch ganze Atome sind Quantenobjekte"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c14-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Je schwerer ein Objekt ist, desto kleiner ist seine de-Broglie-Wellenlänge.“",
+       "e": [
+        "so nicht richtig: Die Wellenlänge hängt vom Impuls $m\\cdot v$ ab, nicht von der Masse allein",
+        "die Aussage gilt nur bei gleicher Geschwindigkeit",
+        "Gegenbeispiel: Ein langsames Neutron ($2{,}2\\,\\mathrm{km/s}$) hat etwa $0{,}18\\,\\mathrm{nm}$, ein mit $5{,}0\\,\\mathrm{kV}$ beschleunigtes Elektron nur etwa $17\\,\\mathrm{pm}$",
+        "das Neutron ist rund $1840$-mal so schwer und hat trotzdem die etwa zehnfache Wellenlänge"
+       ]
+      },
+      {
+       "id": "c14-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Graphitkristall hat den Netzebenenabstand $d=213\\,\\mathrm{pm}$. Bestimmen Sie die kleinste Beschleunigungsspannung, bei der Elektronen an diesen Netzebenen noch ein Beugungsmaximum zeigen können.",
+       "e": [
+        "$U\\approx8{,}3\\,\\mathrm{V}$",
+        "Bragg: $\\sin\\theta=\\frac{\\lambda}{2d}\\le1$, also höchstens $\\lambda=2d=426\\,\\mathrm{pm}$",
+        "$U=\\frac{h^2}{2\\cdot m_e\\cdot e\\cdot\\lambda^2}=\\frac{(6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s})^2}{2\\cdot9{,}109\\cdot10^{-31}\\,\\mathrm{kg}\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{C}\\cdot(4{,}26\\cdot10^{-10}\\,\\mathrm{m})^2}$",
+        "langsamere Elektronen haben eine zu große Wellenlänge; für diese Netzebenen gibt es dann keinen Winkel mehr, unter dem konstruktive Interferenz auftritt"
+       ]
+      },
+      {
+       "id": "c14-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "De Broglie ordnete Elektronen eine Wellenlänge zu, obwohl man die Welle selbst nicht messen kann. Beurteilen Sie, ob die de-Broglie-Wellenlänge trotzdem eine messbare Größe ist.",
+       "e": [
+        "ja, indirekt: Sie bestimmt die Geometrie des Interferenzmusters vieler Elektronen",
+        "aus Ringradien (Bragg) oder Streifenabständen (Doppelspalt) lässt sich $\\lambda$ genau bestimmen und mit $\\frac{h}{p}$ vergleichen",
+        "nicht messbar ist die Welle selbst ($\\psi$), messbar sind nur Nachweiswahrscheinlichkeiten",
+        "die Wellenlänge ist also eine Eigenschaft der Verteilung, keine Schwingung, die man an einem Elektron beobachten könnte"
+       ]
+      },
+      {
+       "id": "c14-g-3-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler folgert: „Ein Elektron mit der Wellenlänge $17\\,\\mathrm{pm}$ ist kleiner als ein Atom, denn Atome sind etwa $100\\,\\mathrm{pm}$ groß.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Folgerung verwechselt Wellenlänge und Größe",
+        "die Wellenlänge hängt von der Geschwindigkeit ab; dasselbe Elektron hat langsamer eine viel größere Wellenlänge",
+        "eine Größe im Sinne einer Ausdehnung lässt sich am Elektron nicht messen; es wird punktförmig nachgewiesen",
+        "$17\\,\\mathrm{pm}$ legt die Abstände im Interferenzmuster fest, nicht einen Durchmesser"
+       ],
+       "fv": "Die de-Broglie-Wellenlänge ist die Größe des Teilchens."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

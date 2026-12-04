@@ -1,0 +1,2219 @@
+{
+ "fach": "physik",
+ "stufe": "q1",
+ "titel": "Mechanische und elektromagnetische Schwingungen",
+ "quelle": "Lerntheke q1/schwingungen (Checkliste)",
+ "niveaus": [
+  "gN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Sinusfunktionen und ihre Parameter",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g1-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Geben Sie an, wie der Graph von $f(x)=-2\\cdot\\sin(x)+1$ aus dem Graphen von $\\sin(x)$ hervorgeht.",
+       "e": [
+        "Streckung in $y$-Richtung mit dem Faktor 2, Spiegelung an der $x$-Achse (Minuszeichen), Verschiebung um 1 nach oben",
+        "Werte zwischen $-1$ und $3$, Mittellinie $y=1$",
+        "bei $x=0$ geht der Graph durch die Mittellinie, fällt dort aber (der Sinus steigt)",
+        "als Schwingung gelesen: Amplitude 2 um die Mittellage 1, Start nach unten"
+       ],
+       "fv": "„Das Minuszeichen verschiebt den Graphen nach unten.“"
+      },
+      {
+       "id": "g1-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, dass die Funktion $f(x)=\\sin(b\\cdot x)$ mit $b>0$ die Periode $\\frac{2\\pi}{b}$ hat.",
+       "e": [
+        "der Sinus wiederholt sich, wenn sein Argument um $2\\pi$ wächst",
+        "das Argument $b\\cdot x$ wächst um $2\\pi$, wenn $x$ um $\\frac{2\\pi}{b}$ wächst: $b\\cdot\\left(x+\\frac{2\\pi}{b}\\right)=b\\cdot x+2\\pi$",
+        "großes $b$: kurze Periode (Stauchung in $x$-Richtung), kleines $b$: lange Periode",
+        "bei Schwingungen steht $\\omega$ an der Stelle von $b$, daher $T=\\frac{2\\pi}{\\omega}$"
+       ]
+      },
+      {
+       "id": "g1-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Sinusgraph schwankt zwischen $1$ und $7$, wiederholt sich alle 6 Einheiten und steigt bei $x=0$ durch seine Mittellinie. Geben Sie eine passende Funktionsgleichung an.",
+       "e": [
+        "$f(x)=3\\cdot\\sin\\left(\\frac{\\pi}{3}\\cdot x\\right)+4$",
+        "$a=\\frac{7-1}{2}=3$ und $d=\\frac{7+1}{2}=4$",
+        "$b=\\frac{2\\pi}{6}=\\frac{\\pi}{3}$",
+        "steigender Durchgang durch die Mittellinie bei $x=0$: keine Verschiebung, $c=0$; Probe: $f(1{,}5)=3\\cdot\\sin\\left(\\frac{\\pi}{2}\\right)+4=7$"
+       ]
+      },
+      {
+       "id": "g1-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Geben Sie an, wie der Graph von $g(x)=\\sin(x-1)$ gegenüber dem Graphen von $f(x)=\\sin(x)$ verschoben ist.",
+       "e": [
+        "um 1 nach rechts",
+        "$g$ nimmt jeden Wert erst an, wenn $x$ um 1 größer ist: $g(x+1)=\\sin(x)=f(x)$",
+        "z. B. liegt die Nullstelle mit steigendem Graphen bei $x=1$ statt bei $x=0$",
+        "bei Schwingungen heißt das: Die eine läuft der anderen zeitlich hinterher"
+       ],
+       "fv": "„Minus heißt nach links.“"
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Schülerin sagt: „Der Graph von $f(x)=\\sin\\left(2\\cdot x-\\frac{\\pi}{2}\\right)$ ist gegenüber dem Graphen von $\\sin(2\\cdot x)$ um $\\frac{\\pi}{2}$ nach rechts verschoben.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: verschoben um $\\frac{\\pi}{4}$ nach rechts",
+        "Ausklammern zeigt es: $2\\cdot x-\\frac{\\pi}{2}=2\\cdot\\left(x-\\frac{\\pi}{4}\\right)$",
+        "die Verschiebung ist $\\frac{c}{b}$, nicht $c$, weil sich das Argument doppelt so schnell ändert wie $x$",
+        "Probe: Bei $x=\\frac{\\pi}{4}$ ist das Argument null, dort beginnt die verschobene Periode"
+       ]
+      },
+      {
+       "id": "g1-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Die Funktionen $f(x)=\\sin(x+\\pi)$ und $g(x)=-\\sin(x)$ haben denselben Graphen.“",
+       "e": [
+        "richtig",
+        "die Verschiebung um eine halbe Periode vertauscht Berge und Täler, genau wie die Spiegelung an der $x$-Achse",
+        "Probe: $f\\left(\\frac{\\pi}{2}\\right)=\\sin\\left(\\frac{3\\pi}{2}\\right)=-1=g\\left(\\frac{\\pi}{2}\\right)$",
+        "bei Schwingungen: Phasenverschiebung $\\pi$ heißt, der eine Oszillator ist oben, wenn der andere unten ist"
+       ]
+      },
+      {
+       "id": "g1-g-2-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Bestimmen Sie alle $x$ zwischen $0$ und $2\\pi$ mit $\\sin(x)=0{,}6$.",
+       "e": [
+        "$x_1\\approx0{,}64$ und $x_2\\approx2{,}50$",
+        "der Taschenrechner (RAD) liefert nur $x_1=\\sin^{-1}(0{,}6)\\approx0{,}644$",
+        "zweite Stelle aus der Symmetrie des Graphen zu $x=\\frac{\\pi}{2}$: $x_2=\\pi-x_1\\approx2{,}498$",
+        "zwischen $\\pi$ und $2\\pi$ ist $\\sin(x)<0$, dort gibt es keine weitere Lösung"
+       ],
+       "fv": "„Der Taschenrechner liefert alle Lösungen.“"
+      },
+      {
+       "id": "g1-g-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Die Tageslänge in Norddeutschland schwankt zwischen etwa $7{,}5\\,\\mathrm{h}$ am 21. Dezember und $17{,}0\\,\\mathrm{h}$ am 21. Juni. Stellen Sie eine Sinusfunktion für die Tageslänge in Abhängigkeit von der Nummer $t$ des Tages im Jahr auf.",
+       "e": [
+        "$L(t)=4{,}75\\cdot\\sin\\left(\\frac{2\\pi}{365}\\cdot(t-80)\\right)+12{,}25$ ($L$ in Stunden)",
+        "Amplitude $\\frac{17{,}0-7{,}5}{2}=4{,}75$, Mittelwert $\\frac{17{,}0+7{,}5}{2}=12{,}25$",
+        "Periode 365 Tage: $b=\\frac{2\\pi}{365}$",
+        "steigender Durchgang durch den Mittelwert zur Tagundnachtgleiche um den 21. März (Tag 80): Verschiebung um 80 nach rechts",
+        "Kontrolle: Maximum bei $t=80+\\frac{365}{4}\\approx171$, also um den 20. Juni"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Wetterdienst beschreibt den Temperaturverlauf eines Tages durch eine Sinusfunktion mit der Periode $24\\,\\mathrm{h}$. Beurteilen Sie dieses Modell.",
+       "e": [
+        "als grobe Näherung brauchbar: Der Tagesgang ist ungefähr periodisch, mit Tiefstwert am Morgen und Höchstwert am Nachmittag",
+        "real unsymmetrisch: tagsüber rascher Anstieg, abends und nachts langsames Abkühlen – das kann ein Sinus nicht abbilden",
+        "Mittelwert und Schwankung ändern sich von Tag zu Tag (Wetterlage, Wolken, Wind), streng periodisch ist der Verlauf nicht",
+        "taugt für Mittelwerte über viele Tage, nicht für die Vorhersage eines bestimmten Tages"
+       ]
+      },
+      {
+       "id": "g1-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Der Graph von $f(x)=|\\sin(x)|$ ist eine Sinuskurve mit der Periode $\\pi$.“",
+       "e": [
+        "falsch, obwohl $f$ die Periode $\\pi$ hat",
+        "an den Nullstellen hat der Graph Spitzen (Knicke); eine Sinuskurve verläuft dort glatt und am steilsten",
+        "Vergleich: Die Sinuskurve mit denselben Hoch- und Tiefpunkten hätte bei $x=\\frac{\\pi}{6}$ den Wert $0{,}25$, $f$ hat dort $0{,}5$",
+        "Beispiel aus der Technik: gleichgerichtete Wechselspannung – periodisch, aber nicht sinusförmig"
+       ]
+      },
+      {
+       "id": "g1-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Aus dem Graphen einer Sinusfunktion kann man die Parameter in $f(x)=a\\cdot\\sin(b\\cdot x+c)+d$ eindeutig ablesen.“",
+       "e": [
+        "nicht eindeutig: Verschiedene Gleichungen liefern denselben Graphen",
+        "$c$ ist nur bis auf Vielfache von $2\\pi$ bestimmt: $\\sin(b\\cdot x+c)=\\sin(b\\cdot x+c+2\\pi)$",
+        "$-a$ zusammen mit $c+\\pi$ ergibt denselben Graphen wie $a$ mit $c$",
+        "eindeutig erst mit Festlegungen, z. B. $a>0$, $b>0$ und $0\\le c<2\\pi$; $|a|$, $|b|$ und $d$ sind immer ablesbar",
+        "bei Schwingungen legt man die Startphase deshalb mit Blick auf die Bewegungsrichtung fest"
+       ]
+      },
+      {
+       "id": "g1-g-3-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Die Graphen von $f(x)=\\sin(x)$ und $g(x)=\\sin(1{,}1\\cdot x)$ beginnen bei $x=0$ gleich. Beurteilen Sie die Aussage: „Weil sich $b$ nur um $10\\,\\%$ unterscheidet, verlaufen die Graphen immer fast gleich.“",
+       "e": [
+        "falsch: Der Unterschied wächst mit $x$",
+        "die Argumente unterscheiden sich um $0{,}1\\cdot x$; bei $x=10\\pi\\approx31$ beträgt das $\\pi$: Die Graphen verlaufen dort gegenläufig, Berg liegt auf Tal",
+        "bei $x=20\\pi$ stimmen sie wieder überein, danach wiederholt sich das",
+        "Deutung: Zwei Pendel mit $10\\,\\%$ verschiedener Frequenz schwingen nach 5 Perioden gegenläufig"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Kreisbewegung: Umlaufdauer, Frequenz, Winkelgeschwindigkeit",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Bedeutung der Winkelgeschwindigkeit $\\omega=\\frac{2\\pi}{T}$ für einen Punkt, der gleichförmig auf einem Kreis umläuft.",
+       "e": [
+        "$\\omega$ gibt an, welchen Winkel (im Bogenmaß) der Radius zum Punkt pro Sekunde überstreicht",
+        "in einer Umlaufdauer $T$ wird der volle Winkel $2\\pi$ überstrichen",
+        "Einheit $\\mathrm{s^{-1}}$; nach der Zeit $t$ ist der Winkel $\\varphi=\\omega\\cdot t$",
+        "genau dieses $\\omega\\cdot t$ steht später als Argument in der Schwingungsgleichung"
+       ]
+      },
+      {
+       "id": "g2-g-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Kinderkarussell dreht sich mit der Winkelgeschwindigkeit $\\omega=0{,}50\\,\\mathrm{s^{-1}}$. Bestimmen Sie Umlaufdauer und Frequenz.",
+       "e": [
+        "$T\\approx12{,}6\\,\\mathrm{s}$ und $f\\approx0{,}080\\,\\mathrm{Hz}$",
+        "$T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{0{,}50\\,\\mathrm{s^{-1}}}\\approx12{,}6\\,\\mathrm{s}$",
+        "$f=\\frac{1}{T}=\\frac{\\omega}{2\\pi}\\approx0{,}080\\,\\mathrm{Hz}$",
+        "plausibel: eine Runde in gut 12 Sekunden"
+       ],
+       "fv": "„$\\omega$ und $f$ sind dasselbe, also $f=0{,}50\\,\\mathrm{Hz}$.“"
+      },
+      {
+       "id": "g2-g-1-3",
+       "art": "Vorhersage begründen",
+       "k": "K",
+       "f": "Ein Punkt startet bei $t=0$ ganz rechts auf einem Kreis und läuft mit $\\omega=\\pi\\,\\mathrm{s^{-1}}$ gegen den Uhrzeigersinn. Geben Sie an, wo er sich nach $0{,}5\\,\\mathrm{s}$, $1{,}0\\,\\mathrm{s}$ und $1{,}5\\,\\mathrm{s}$ befindet.",
+       "e": [
+        "nach $0{,}5\\,\\mathrm{s}$ ganz oben, nach $1{,}0\\,\\mathrm{s}$ ganz links, nach $1{,}5\\,\\mathrm{s}$ ganz unten",
+        "überstrichener Winkel $\\varphi=\\omega\\cdot t$: $\\frac{\\pi}{2}$, $\\pi$ und $\\frac{3\\pi}{2}$",
+        "$T=\\frac{2\\pi}{\\omega}=2\\,\\mathrm{s}$: Nach $2\\,\\mathrm{s}$ ist er wieder am Start",
+        "seine Höhe über dem Mittelpunkt ist dabei $r$, $0$ und $-r$ – wie bei einem Sinus"
+       ]
+      },
+      {
+       "id": "g2-g-1-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Plattenspieler dreht sich mit $33\\frac{1}{3}$ Umdrehungen pro Minute. Bestimmen Sie Umlaufdauer und Winkelgeschwindigkeit.",
+       "e": [
+        "$T=1{,}8\\,\\mathrm{s}$ und $\\omega\\approx3{,}5\\,\\mathrm{s^{-1}}$",
+        "$f=\\frac{33\\frac{1}{3}}{60\\,\\mathrm{s}}\\approx0{,}56\\,\\mathrm{Hz}$, also $T=\\frac{1}{f}=1{,}8\\,\\mathrm{s}$",
+        "$\\omega=\\frac{2\\pi}{T}=\\frac{2\\pi}{1{,}8\\,\\mathrm{s}}\\approx3{,}49\\,\\mathrm{s^{-1}}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Für ein Rad, das sich in $2{,}0\\,\\mathrm{s}$ einmal dreht, gibt eine Schülerin $\\omega=180\\,\\mathrm{s^{-1}}$ an und setzt diesen Wert in $\\sin(\\omega\\cdot t)$ ein. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $\\omega=\\frac{2\\pi}{2{,}0\\,\\mathrm{s}}=\\pi\\,\\mathrm{s^{-1}}\\approx3{,}14\\,\\mathrm{s^{-1}}$",
+        "$180$ ist der Winkel in Grad pro Sekunde ($360^\\circ$ in $2{,}0\\,\\mathrm{s}$)",
+        "im Sinus (Taschenrechner auf RAD) wird das Argument als Bogenmaß gelesen: Die Rechnung liefe so, als drehte sich das Rad etwa 57-mal so schnell",
+        "$\\omega$ wird deshalb immer im Bogenmaß angegeben"
+       ]
+      },
+      {
+       "id": "g2-g-2-2",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Ein Punkt läuft gleichförmig mit $\\omega$ auf einem Kreis mit dem Radius $r$ und startet bei $t=0$ ganz rechts. Begründen Sie, dass seine Höhe über dem Mittelpunkt durch $h(t)=r\\cdot\\sin(\\omega\\cdot t)$ beschrieben wird.",
+       "e": [
+        "nach der Zeit $t$ hat der Radius den Winkel $\\varphi=\\omega\\cdot t$ gegen die Waagerechte überstrichen",
+        "im rechtwinkligen Dreieck aus Radius, Höhe und waagerechter Strecke ist die Höhe die Gegenkathete: $h=r\\cdot\\sin(\\varphi)$",
+        "für Winkel über $90^\\circ$ liefert der Sinus am Einheitskreis die richtigen Vorzeichen (unterhalb des Mittelpunkts negativ)",
+        "die Höhe schwingt also sinusförmig mit der Amplitude $r$ und derselben Periodendauer $T$ wie der Umlauf"
+       ]
+      },
+      {
+       "id": "g2-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Eine Radfahrerin tritt mit 90 Kurbelumdrehungen pro Minute, die Tretkurbel ist $17\\,\\mathrm{cm}$ lang. Bestimmen Sie, wie schnell sich das Pedal höchstens nach oben bewegt.",
+       "e": [
+        "höchstens etwa $1{,}6\\,\\mathrm{m/s}$",
+        "$f=1{,}5\\,\\mathrm{Hz}$, $\\omega=2\\pi\\cdot f\\approx9{,}42\\,\\mathrm{s^{-1}}$",
+        "Bahngeschwindigkeit $v=\\omega\\cdot r=9{,}42\\,\\mathrm{s^{-1}}\\cdot0{,}17\\,\\mathrm{m}\\approx1{,}60\\,\\mathrm{m/s}$",
+        "ganz nach oben zeigt sie, wenn die Kurbel waagerecht steht; steht die Kurbel oben oder unten, bewegt sich das Pedal nur waagerecht"
+       ]
+      },
+      {
+       "id": "g2-g-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Auf einem gleichförmig drehenden Rad sitzen zwei Markierungen, die um $90^\\circ$ gegeneinander versetzt sind. Beschreiben Sie, wie die Graphen ihrer Höhen über der Achse zueinander liegen.",
+       "e": [
+        "gleiche Amplitude und gleiche Periodendauer, gegeneinander um $\\frac{T}{4}$ verschoben",
+        "die vorauslaufende Markierung erreicht jede Höhe eine Viertelumdrehung früher",
+        "ist die eine ganz oben, ist die andere auf Höhe der Achse",
+        "z. B. $h_1(t)=r\\cdot\\sin(\\omega\\cdot t)$ und $h_2(t)=r\\cdot\\sin\\left(\\omega\\cdot t+\\frac{\\pi}{2}\\right)$: Der Winkelabstand wird zur Phasenverschiebung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Fahrgast im gleichmäßig drehenden Riesenrad führt eine Schwingung aus.“",
+       "e": [
+        "teils richtig, je nach Betrachtung",
+        "die Bewegung als Ganzes ist eine Kreisbewegung, kein Hin und Her um eine Ruhelage auf einer Linie",
+        "seine Höhe ändert sich aber periodisch und sinusförmig, ebenso seine waagerechte Lage: Jede dieser Koordinaten für sich schwingt harmonisch",
+        "Fazit: Als Schwingung beschreiben lässt sich die Projektion der Kreisbewegung auf eine Richtung"
+       ]
+      },
+      {
+       "id": "g2-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Fahrrad fährt an, die Räder drehen sich immer schneller. Beurteilen Sie, ob die Höhe des Ventils über der Achse dann noch durch $h(t)=r\\cdot\\sin(\\omega\\cdot t)$ beschrieben werden kann.",
+       "e": [
+        "nein, nicht mit einem festen $\\omega$",
+        "$\\varphi=\\omega\\cdot t$ und $\\omega=\\frac{2\\pi}{T}$ gelten nur für gleichförmige Kreisbewegungen",
+        "beim Anfahren wird jeder Umlauf kürzer: Die Höhe schwankt weiter zwischen $-r$ und $r$, aber die Maxima rücken immer dichter zusammen",
+        "der Verlauf ist nicht periodisch; nur kurze Abschnitte lassen sich näherungsweise durch einen Sinus mit jeweils passendem $\\omega$ beschreiben"
+       ]
+      },
+      {
+       "id": "g2-g-3-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Im Fernrohr wandert der Jupitermond Io auf einer Linie neben Jupiter hin und her; sein scheinbarer Abstand zum Planeten ändert sich sinusförmig mit der Periodendauer $1{,}77\\,\\mathrm{d}$. Erläutern Sie diese Beobachtung.",
+       "e": [
+        "Io läuft näherungsweise gleichförmig auf einer Kreisbahn um Jupiter, die wir fast genau von der Kante sehen",
+        "sichtbar ist nur die Projektion der Kreisbewegung auf die Himmelsebene: eine harmonische Schwingung",
+        "Amplitude = Bahnradius, Periodendauer = Umlaufdauer, $\\omega=\\frac{2\\pi}{1{,}77\\,\\mathrm{d}}\\approx3{,}55\\,\\mathrm{d^{-1}}$",
+        "am größten Abstand bewegt sich Io auf uns zu oder von uns weg und scheint stillzustehen; vor oder hinter Jupiter wandert er scheinbar am schnellsten"
+       ]
+      },
+      {
+       "id": "g2-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Weil man beim Federpendel $\\omega=\\frac{2\\pi}{T}$ verwendet, muss sich bei jeder Schwingung irgendetwas im Kreis drehen.“",
+       "e": [
+        "falsch: Beim Federpendel dreht sich nichts",
+        "$\\omega$ gibt hier an, wie schnell das Argument des Sinus (die Phase) wächst: in einer Periode um $2\\pi$",
+        "der Kreis ist eine gedachte Hilfsvorstellung: Jede harmonische Schwingung verläuft wie die Projektion eines gleichförmig umlaufenden Punktes",
+        "deshalb heißt $\\omega$ bei Schwingungen auch Kreisfrequenz"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Hooke’sches Gesetz und F = m · a",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g3-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Ein Körper hängt ruhig an einer Schraubenfeder. Erläutern Sie, welche Kräfte auf ihn wirken und wodurch die Dehnung der Feder festgelegt ist.",
+       "e": [
+        "Gewichtskraft $m\\cdot g$ nach unten, Federkraft nach oben",
+        "der Körper ruht, die resultierende Kraft ist null: Beide Kräfte sind gleich groß",
+        "daraus die Dehnung: $D\\cdot s_0=m\\cdot g$, also $s_0=\\frac{m\\cdot g}{D}$",
+        "diese Lage ist beim Federpendel die Ruhelage"
+       ]
+      },
+      {
+       "id": "g3-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Gleiter ($0{,}25\\,\\mathrm{kg}$) ist an einer waagerechten Feder befestigt ($D=20\\,\\mathrm{N/m}$) und wird $4{,}0\\,\\mathrm{cm}$ aus der Ruhelage gezogen. Bestimmen Sie seine Beschleunigung direkt nach dem Loslassen.",
+       "e": [
+        "$a=3{,}2\\,\\mathrm{m/s^2}$ in Richtung Ruhelage",
+        "Federkraft nach Hooke: $F=D\\cdot s=20\\,\\mathrm{N/m}\\cdot0{,}040\\,\\mathrm{m}=0{,}80\\,\\mathrm{N}$",
+        "sie ist hier die resultierende Kraft: $a=\\frac{F}{m}=\\frac{0{,}80\\,\\mathrm{N}}{0{,}25\\,\\mathrm{kg}}$",
+        "der Wert gilt nur im Startmoment, weil die Kraft mit der Dehnung abnimmt"
+       ]
+      },
+      {
+       "id": "g3-g-1-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, dass man die Einheit der Federhärte $\\mathrm{N/m}$ auch als $\\mathrm{kg/s^2}$ schreiben kann.",
+       "e": [
+        "aus $F=m\\cdot a$: $1\\,\\mathrm{N}=1\\,\\mathrm{kg\\cdot m/s^2}$",
+        "$1\\,\\frac{\\mathrm{N}}{\\mathrm{m}}=1\\,\\frac{\\mathrm{kg\\cdot m}}{\\mathrm{s^2\\cdot m}}=1\\,\\frac{\\mathrm{kg}}{\\mathrm{s^2}}$",
+        "Folge: $\\frac{D}{m}$ hat die Einheit $\\mathrm{s^{-2}}$, $\\sqrt{\\frac{D}{m}}$ die Einheit $\\mathrm{s^{-1}}$ wie eine Winkelgeschwindigkeit – ein Hinweis auf die Formel für das Federpendel"
+       ]
+      },
+      {
+       "id": "g3-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Im $F$-$s$-Diagramm zweier Federn ist die Kennlinie von Feder A doppelt so steil wie die von Feder B. Geben Sie an, welche Feder sich unter derselben Last weiter dehnt und um welchen Faktor.",
+       "e": [
+        "Feder B dehnt sich doppelt so weit",
+        "die Steigung der Kennlinie ist die Federhärte: $D_A=2\\cdot D_B$",
+        "$s=\\frac{F}{D}$: Bei gleicher Kraft dehnt sich die doppelt so harte Feder A nur halb so weit"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Körper ($0{,}20\\,\\mathrm{kg}$) hängt in Ruhe an einer Feder ($D=40\\,\\mathrm{N/m}$) und wird $3{,}0\\,\\mathrm{cm}$ nach unten gezogen. Ein Schüler berechnet die resultierende Kraft als Federkraft $D\\cdot(s_0+3{,}0\\,\\mathrm{cm})\\approx3{,}2\\,\\mathrm{N}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $3{,}2\\,\\mathrm{N}$ ist nur die Federkraft; die resultierende Kraft beträgt $1{,}2\\,\\mathrm{N}$ nach oben",
+        "die Gewichtskraft $m\\cdot g\\approx1{,}96\\,\\mathrm{N}$ wirkt weiter nach unten: $3{,}16\\,\\mathrm{N}-1{,}96\\,\\mathrm{N}=1{,}2\\,\\mathrm{N}$",
+        "allgemein: Wegen $D\\cdot s_0=m\\cdot g$ bleibt nur $D\\cdot y$ mit der Auslenkung $y$ aus der Ruhelage: $40\\,\\mathrm{N/m}\\cdot0{,}030\\,\\mathrm{m}=1{,}2\\,\\mathrm{N}$",
+        "die Gewichtskraft verschiebt nur die Ruhelage; Beschleunigung beim Loslassen $a=6{,}0\\,\\mathrm{m/s^2}$"
+       ]
+      },
+      {
+       "id": "g3-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Ein Körper bewegt sich immer in die Richtung der resultierenden Kraft, die auf ihn wirkt.“",
+       "e": [
+        "falsch: Die Kraft legt die Richtung der Beschleunigung fest, nicht die der Bewegung",
+        "Gegenbeispiel: Ein senkrecht hochgeworfener Ball steigt, obwohl die Gewichtskraft nach unten zeigt – er wird dabei langsamer",
+        "zeigt die Kraft gegen die Bewegungsrichtung, bremst sie; zeigt sie mit ihr, wird der Körper schneller",
+        "beim Schwingen: Auf dem Weg von der Ruhelage zum Umkehrpunkt bewegt sich der Körper von der Ruhelage weg, die Kraft zeigt zu ihr hin"
+       ],
+       "fv": "„Ohne Kraft in Bewegungsrichtung hört die Bewegung auf.“"
+      },
+      {
+       "id": "g3-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Kletterer ($80\\,\\mathrm{kg}$) stürzt ins Seil, das sich dabei wie eine Feder mit $D=6{,}0\\,\\mathrm{kN/m}$ verhält und sich höchstens um $1{,}2\\,\\mathrm{m}$ dehnt. Bestimmen Sie die größte Beschleunigung des Kletterers.",
+       "e": [
+        "$a\\approx80\\,\\mathrm{m/s^2}$ nach oben, gut das Achtfache von $g$",
+        "Seilkraft im tiefsten Punkt: $F=D\\cdot s=6000\\,\\mathrm{N/m}\\cdot1{,}2\\,\\mathrm{m}=7{,}2\\,\\mathrm{kN}$",
+        "resultierende Kraft: Seilkraft minus Gewichtskraft, $7200\\,\\mathrm{N}-785\\,\\mathrm{N}\\approx6{,}4\\,\\mathrm{kN}$; $a=\\frac{6{,}4\\,\\mathrm{kN}}{80\\,\\mathrm{kg}}$",
+        "deshalb sind Kletterseile dehnbar: Ein kleineres $D$ mit größerer Dehnung senkt die Spitzenkraft"
+       ]
+      },
+      {
+       "id": "g3-g-2-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Im Hooke’schen Gesetz steht $F=D\\cdot s$, beim Federpendel schreibt man $F=-D\\cdot y$. Erläutern Sie den Unterschied.",
+       "e": [
+        "$F=D\\cdot s$: Betrag der Kraft, die nötig ist, um die Feder um $s$ zu dehnen",
+        "$F=-D\\cdot y$: Kraft auf den schwingenden Körper mit Richtung; $y$ ist die Auslenkung aus der Ruhelage mit Vorzeichen",
+        "das Minuszeichen sagt: Die Kraft zeigt stets zur Ruhelage zurück, der Auslenkung entgegen",
+        "beim senkrechten Federpendel ist $F$ die Resultierende aus Feder- und Gewichtskraft, beim waagerechten die Federkraft allein"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Gleiter ($0{,}20\\,\\mathrm{kg}$) an einer Feder ($D=20\\,\\mathrm{N/m}$) wird $5{,}0\\,\\mathrm{cm}$ ausgelenkt und losgelassen. Ein Schüler bestimmt die Startbeschleunigung $a=\\frac{D\\cdot s}{m}$ und berechnet damit über $s=\\frac{1}{2}\\cdot a\\cdot t^2$ die Zeit bis zur Ruhelage. Beurteilen Sie das Vorgehen.",
+       "e": [
+        "nicht zulässig: $s=\\frac{1}{2}\\cdot a\\cdot t^2$ gilt nur bei konstanter Beschleunigung",
+        "die Federkraft und damit $a$ nimmt zur Ruhelage hin bis auf null ab; $a=5{,}0\\,\\mathrm{m/s^2}$ gilt nur im Startmoment",
+        "der Schüler erhält $t\\approx0{,}14\\,\\mathrm{s}$; tatsächlich braucht der Gleiter länger, eine Viertelperiode von etwa $0{,}16\\,\\mathrm{s}$",
+        "für eine Kraft, die sich mit dem Ort ändert, braucht man ein anderes Werkzeug: die Schwingungsgleichung"
+       ]
+      },
+      {
+       "id": "g3-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Im Modell eines Festkörpers sind die Atome durch kleine Federn miteinander verbunden. Beurteilen Sie dieses Modell.",
+       "e": [
+        "brauchbar für kleine Auslenkungen: Jedes Atom hat eine Gleichgewichtslage, bei kleiner Verschiebung wirkt eine rücktreibende Kraft, die etwa proportional zur Verschiebung ist",
+        "es erklärt die elastische Verformung (Hooke im Großen) und dass die Atome um ihre Lage schwingen (Wärme)",
+        "Grenzen: Bei großen Verschiebungen ist die Kraft nicht mehr linear (Zusammendrücken ist viel schwerer als Auseinanderziehen), Bindungen können reißen (bleibende Verformung, Bruch)",
+        "die Federn stehen für elektrische Kräfte zwischen den Atomen, es sind keine echten Bauteile"
+       ]
+      },
+      {
+       "id": "g3-g-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Holzklotz ($0{,}50\\,\\mathrm{kg}$) liegt lose auf einer leichten Platte, die auf einer senkrechten Feder ($D=100\\,\\mathrm{N/m}$) sitzt. Man drückt ihn $6{,}0\\,\\mathrm{cm}$ unter die Ruhelage und lässt los. Beurteilen Sie, ob er von der Platte abhebt.",
+       "e": [
+        "ja, er hebt ab",
+        "in der Ruhelage ist die Feder um $s_0=\\frac{m\\cdot g}{D}\\approx4{,}9\\,\\mathrm{cm}$ gestaucht",
+        "oberhalb ihrer entspannten Länge müsste die Feder die Platte nach unten ziehen; auf den Klotz wirkt dort nur die Gewichtskraft, er löst sich spätestens dort – also abheben, sobald die Auslenkung größer als $s_0$ ist",
+        "die Energie reicht dafür: Spannenergie $\\frac{1}{2}\\cdot100\\,\\mathrm{N/m}\\cdot(0{,}109\\,\\mathrm{m})^2\\approx0{,}59\\,\\mathrm{J}$ ist größer als die nötige Lageenergie $0{,}50\\,\\mathrm{kg}\\cdot9{,}81\\,\\mathrm{m/s^2}\\cdot0{,}109\\,\\mathrm{m}\\approx0{,}53\\,\\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "g3-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Die Masse der Feder spielt beim Rechnen mit $F=D\\cdot s$ und $F=m\\cdot a$ keine Rolle.“",
+       "e": [
+        "nur näherungsweise richtig, wenn die Feder viel leichter ist als der angehängte Körper",
+        "beim Beschleunigen muss die Feder mitbeschleunigt werden; ihre Windungen bewegen sich unterschiedlich schnell (oben kaum, unten wie der Körper)",
+        "bei schwerer Feder und leichtem Körper wird die Rechnung ungenau; man rechnet dann etwa ein Drittel der Federmasse zum Körper hinzu",
+        "auch in Ruhe: Eine schwere Feder dehnt sich schon unter ihrem eigenen Gewicht, oben stärker als unten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Mechanische Energieformen und Energieerhaltung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g4-g-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie mit dem $F$-$s$-Diagramm einer Feder, warum in der Spannenergie $E_{Spann}=\\frac{1}{2}\\cdot D\\cdot s^2$ der Faktor $\\frac{1}{2}$ steht.",
+       "e": [
+        "die gespeicherte Energie ist die beim Dehnen verrichtete Arbeit, im $F$-$s$-Diagramm die Fläche unter der Kennlinie",
+        "die Kraft wächst beim Dehnen linear von $0$ auf $D\\cdot s$, die Fläche ist ein Dreieck",
+        "$E_{Spann}=\\frac{1}{2}\\cdot s\\cdot D\\cdot s=\\frac{1}{2}\\cdot D\\cdot s^2$",
+        "$F\\cdot s$ wäre nur richtig, wenn die volle Kraft von Anfang an wirkte"
+       ],
+       "fv": "„Energie ist Kraft mal Weg, also $D\\cdot s\\cdot s$.“"
+      },
+      {
+       "id": "g4-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie die Bedingungen, unter denen die Summe aus Lage-, Bewegungs- und Spannenergie eines Körpers konstant bleibt.",
+       "e": [
+        "keine Reibung und kein Luftwiderstand, sonst wird Energie in thermische Energie umgewandelt",
+        "keine Energiezufuhr oder -abgabe von außen (kein Antrieb, kein Anstoßen, kein Abbremsen von Hand)",
+        "alle beteiligten Körper gehören zum System, z. B. auch die Feder und die Erde",
+        "real nur näherungsweise erfüllt, für kurze Zeiten oft gut"
+       ]
+      },
+      {
+       "id": "g4-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Eiswürfel gleitet reibungsfrei in einer runden Schüssel hin und her; seine Umkehrpunkte liegen $8{,}0\\,\\mathrm{cm}$ über dem tiefsten Punkt. Bestimmen Sie seine Geschwindigkeit am tiefsten Punkt.",
+       "e": [
+        "$v\\approx1{,}3\\,\\mathrm{m/s}$",
+        "im Umkehrpunkt nur Lageenergie ($v=0$), am tiefsten Punkt nur Bewegungsenergie",
+        "$m\\cdot g\\cdot h=\\frac{1}{2}\\cdot m\\cdot v^2$, die Masse kürzt sich: $v=\\sqrt{2\\cdot g\\cdot h}=\\sqrt{2\\cdot9{,}81\\,\\mathrm{m/s^2}\\cdot0{,}080\\,\\mathrm{m}}$",
+        "die Form der Schüssel spielt keine Rolle, nur der Höhenunterschied"
+       ]
+      },
+      {
+       "id": "g4-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Im Diagramm der Spannenergie einer Feder über ihrer Dehnung $s$ liest man bei $s=10\\,\\mathrm{cm}$ den Wert $0{,}25\\,\\mathrm{J}$ ab. Bestimmen Sie die Federhärte.",
+       "e": [
+        "$D=50\\,\\mathrm{N/m}$",
+        "$E_{Spann}=\\frac{1}{2}\\cdot D\\cdot s^2$ umgestellt: $D=\\frac{2\\cdot E_{Spann}}{s^2}=\\frac{2\\cdot0{,}25\\,\\mathrm{J}}{(0{,}10\\,\\mathrm{m})^2}$",
+        "der Graph ist eine Parabel: Bei $s=20\\,\\mathrm{cm}$ läge der Wert bei $1{,}0\\,\\mathrm{J}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-g-2-1",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Schüler legt bei einem Fadenpendel das Nullniveau der Lageenergie auf den Tisch, eine Schülerin in den tiefsten Punkt der Pendelbahn. Beurteilen Sie die Aussage: „Mit dem Energiesatz erhalten die beiden verschiedene Höchstgeschwindigkeiten.“",
+       "e": [
+        "falsch, beide erhalten dasselbe",
+        "die Lageenergien unterscheiden sich in jedem Punkt um denselben festen Betrag",
+        "in den Energiesatz geht nur der Höhenunterschied zwischen Umkehrpunkt und tiefstem Punkt ein; der feste Betrag hebt sich weg",
+        "das Nullniveau im tiefsten Punkt ist nur bequemer, weil die Lageenergie dort null ist"
+       ]
+      },
+      {
+       "id": "g4-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Feder ($D=200\\,\\mathrm{N/m}$) wird um $5{,}0\\,\\mathrm{cm}$ gestaucht und schießt eine Kugel ($0{,}10\\,\\mathrm{kg}$) senkrecht nach oben. Ein Schüler setzt $\\frac{1}{2}\\cdot D\\cdot s^2=m\\cdot g\\cdot h$ an und sagt: „Die Kugel steigt $25\\,\\mathrm{cm}$ über die Stelle, an der sie die Feder verlässt.“ Nehmen Sie Stellung.",
+       "e": [
+        "Rechnung richtig, Deutung falsch: $h\\approx25\\,\\mathrm{cm}$ wird ab der gestauchten Lage gemessen",
+        "$E_{Spann}=\\frac{1}{2}\\cdot200\\,\\mathrm{N/m}\\cdot(0{,}050\\,\\mathrm{m})^2=0{,}25\\,\\mathrm{J}$, $h=\\frac{0{,}25\\,\\mathrm{J}}{0{,}10\\,\\mathrm{kg}\\cdot9{,}81\\,\\mathrm{m/s^2}}\\approx0{,}255\\,\\mathrm{m}$",
+        "die ersten $5{,}0\\,\\mathrm{cm}$ steigt die Kugel schon, während sich die Feder entspannt: über der Ablösestelle nur etwa $20\\,\\mathrm{cm}$",
+        "Höhen im Energiesatz immer vom selben Bezugspunkt aus messen"
+       ]
+      },
+      {
+       "id": "g4-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Stabhochspringer läuft mit $9{,}0\\,\\mathrm{m/s}$ an. Schätzen Sie mit dem Energiesatz ab, wie hoch er seinen Schwerpunkt heben kann.",
+       "e": [
+        "um etwa $4{,}1\\,\\mathrm{m}$: $h=\\frac{v^2}{2\\cdot g}=\\frac{(9{,}0\\,\\mathrm{m/s})^2}{2\\cdot9{,}81\\,\\mathrm{m/s^2}}$",
+        "Energiekette: Bewegungsenergie, dann Spannenergie des gebogenen Stabs, dann Lageenergie",
+        "der Schwerpunkt liegt beim Absprung schon etwa $1\\,\\mathrm{m}$ hoch: Sprunghöhe gut $5\\,\\mathrm{m}$",
+        "Spitzenspringer kommen über $6\\,\\mathrm{m}$: Sie laufen schneller an (etwa $10\\,\\mathrm{m/s}$) und drücken sich zusätzlich mit den Armen vom Stab ab"
+       ]
+      },
+      {
+       "id": "g4-g-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Ball wird senkrecht nach oben geworfen. Skizzieren Sie seine Lage- und Bewegungsenergie in Abhängigkeit von der Höhe.",
+       "e": [
+        "Lageenergie: Gerade, die mit der Höhe gleichmäßig ansteigt ($m\\cdot g\\cdot h$)",
+        "Bewegungsenergie: Gerade, die vom Abwurfwert bis zur Gipfelhöhe auf null fällt",
+        "beide ergänzen sich zu einer waagerechten Linie (Gesamtenergie)",
+        "über der Zeit aufgetragen wären es dagegen Parabeln, weil die Höhe quadratisch von der Zeit abhängt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Annahme, dass beim Springen auf einem Trampolin die mechanische Energie erhalten bleibt.",
+       "e": [
+        "nur eine grobe Näherung für einen einzelnen Sprung",
+        "Verluste durch Reibung im Tuch und in den Federn und durch Luftwiderstand: Ohne eigenes Zutun würden die Sprünge immer niedriger",
+        "die Springerin steigert die Höhe, indem sie im tiefsten Punkt die Beine streckt: Sie führt Energie aus ihren Muskeln zu",
+        "die Energieerhaltung gilt trotzdem, aber nur für das ganze System einschließlich Wärme und Muskeln; die mechanische Energie allein bleibt nicht konstant"
+       ]
+      },
+      {
+       "id": "g4-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Körper wird an eine entspannte Feder gehängt und von Hand langsam bis in die Ruhelage abgesenkt. Vergleichen Sie die abgegebene Lageenergie mit der in der Feder gespeicherten Spannenergie.",
+       "e": [
+        "nur die Hälfte der Lageenergie steckt danach in der Feder",
+        "Absenken um $s_0$ mit $D\\cdot s_0=m\\cdot g$: Lageenergie $m\\cdot g\\cdot s_0=D\\cdot s_0^2$, Spannenergie $\\frac{1}{2}\\cdot D\\cdot s_0^2$",
+        "die andere Hälfte nimmt die bremsende Hand auf",
+        "lässt man den Körper an der entspannten Feder einfach los, steckt diese Hälfte in der Ruhelage als Bewegungsenergie in ihm: Er schießt hinaus und schwingt bis $2\\cdot s_0$ hinunter"
+       ]
+      },
+      {
+       "id": "g4-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Mit $E=m\\cdot g\\cdot h$ kann man die Lageenergie eines Satelliten in $400\\,\\mathrm{km}$ Höhe genauso berechnen wie die eines Pendelkörpers.“",
+       "e": [
+        "nicht genau: Die Formel setzt eine konstante Fallbeschleunigung voraus",
+        "beim Pendel (Höhenunterschiede von Zentimetern) ist $g$ konstant, die Formel passt",
+        "in $400\\,\\mathrm{km}$ Höhe ist die Fallbeschleunigung um etwa $11\\,\\%$ kleiner ($\\approx8{,}7\\,\\mathrm{m/s^2}$); mit $9{,}81\\,\\mathrm{m/s^2}$ überschätzt man die Lageenergie",
+        "für große Höhen braucht man das Gravitationsgesetz"
+       ]
+      },
+      {
+       "id": "g4-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Mit dem Energiesatz kann man berechnen, wie schnell ein Körper an einer bestimmten Stelle ist, aber nicht, wann er dort ist.“",
+       "e": [
+        "richtig",
+        "der Energiesatz verknüpft Geschwindigkeit und Ort (über Höhe oder Dehnung), die Zeit kommt darin nicht vor",
+        "auch die Richtung bleibt offen: Aus $v^2$ folgt nur der Betrag, auf Hin- und Rückweg ist er an derselben Stelle gleich",
+        "für den zeitlichen Ablauf braucht man $F=m\\cdot a$ bzw. Bewegungsgesetze, bei Schwingungen die Schwingungsgleichung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Ableitung im Zeit-Diagramm, Sinus und Kosinus ableiten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g5-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Das Ort-Zeit-Diagramm eines Körpers hat zum Zeitpunkt $t_1$ einen Hochpunkt. Geben Sie an, was das für die Geschwindigkeit des Körpers bedeutet.",
+       "e": [
+        "$v(t_1)=0$: Die Steigung (Ableitung) ist dort null",
+        "vorher ist die Steigung positiv, nachher negativ: Der Körper kehrt um",
+        "bei Schwingungen sind solche Hoch- und Tiefpunkte die Umkehrpunkte"
+       ]
+      },
+      {
+       "id": "g5-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie $y(t)=2\\cdot\\sin(5\\cdot t)$ ableiten.",
+       "e": [
+        "$\\dot{y}(t)=10\\cdot\\cos(5\\cdot t)$",
+        "äußere Funktion ableiten: aus $\\sin$ wird $\\cos$, das Argument $5\\cdot t$ bleibt stehen",
+        "mit der inneren Ableitung $5$ multiplizieren (Kettenregel)",
+        "der konstante Faktor 2 bleibt erhalten"
+       ]
+      },
+      {
+       "id": "g5-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie zum Graphen von $\\sin(t)$ den Graphen der Ableitung, indem Sie nur Steigungen ablesen.",
+       "e": [
+        "es entsteht der Kosinusgraph",
+        "bei $t=0$ steigt der Sinus am steilsten (Steigung 1): Ableitung 1",
+        "bei $t=\\frac{\\pi}{2}$ Hochpunkt: Ableitung 0; bei $t=\\pi$ fällt er am steilsten: Ableitung $-1$",
+        "der Ableitungsgraph ist gegenüber dem Sinus um eine Viertelperiode nach links verschoben"
+       ]
+      },
+      {
+       "id": "g5-g-1-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beschreiben Sie das Muster, das beim wiederholten Ableiten von $\\sin(t)$ entsteht.",
+       "e": [
+        "$\\sin\\to\\cos\\to-\\sin\\to-\\cos\\to\\sin$",
+        "nach vier Ableitungen erhält man wieder die Ausgangsfunktion",
+        "die zweite Ableitung ist die Ausgangsfunktion mit umgekehrtem Vorzeichen: $(\\sin(t))''=-\\sin(t)$",
+        "jede Ableitung verschiebt den Graphen um eine Viertelperiode nach links"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler leitet $y(t)=0{,}05\\,\\mathrm{m}\\cdot\\cos(8\\,\\mathrm{s^{-1}}\\cdot t)$ ab und erhält $v(t)=-0{,}05\\,\\mathrm{m}\\cdot\\sin(8\\,\\mathrm{s^{-1}}\\cdot t)$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, die innere Ableitung fehlt: $v(t)=-0{,}40\\,\\mathrm{m/s}\\cdot\\sin(8\\,\\mathrm{s^{-1}}\\cdot t)$",
+        "die Ableitung von $8\\,\\mathrm{s^{-1}}\\cdot t$ ist $8\\,\\mathrm{s^{-1}}$, sie kommt als Faktor dazu",
+        "die Einheitenkontrolle zeigt den Fehler: Das Ergebnis des Schülers hat die Einheit $\\mathrm{m}$ statt $\\mathrm{m/s}$",
+        "physikalisch: Die Höchstgeschwindigkeit ist achtmal so groß wie vom Schüler berechnet"
+       ],
+       "fv": "„$\\cos$ abgeleitet ist $-\\sin$, fertig.“"
+      },
+      {
+       "id": "g5-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Oszillator schwingt nach $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t)$. Begründen Sie mit der inneren Ableitung, wie sich Höchstgeschwindigkeit und Höchstbeschleunigung ändern, wenn sich bei gleicher Amplitude die Frequenz verdoppelt.",
+       "e": [
+        "Höchstgeschwindigkeit doppelt, Höchstbeschleunigung vierfach",
+        "$v(t)=\\hat{y}\\cdot\\omega\\cdot\\cos(\\omega\\cdot t)$: Jede Ableitung bringt den Faktor $\\omega$",
+        "$a(t)=-\\hat{y}\\cdot\\omega^2\\cdot\\sin(\\omega\\cdot t)$, also $\\hat{v}=\\hat{y}\\cdot\\omega$ und $\\hat{a}=\\hat{y}\\cdot\\omega^2$",
+        "doppelte Frequenz heißt doppeltes $\\omega$: $\\hat{v}$ mal 2, $\\hat{a}$ mal 4"
+       ]
+      },
+      {
+       "id": "g5-g-2-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Geben Sie eine Funktion $y(t)$ an, deren Ableitung $\\dot{y}(t)=6\\cdot\\cos(3\\cdot t)$ ist.",
+       "e": [
+        "$y(t)=2\\cdot\\sin(3\\cdot t)$, dazu kann eine beliebige Konstante addiert werden",
+        "Ansatz $a\\cdot\\sin(3\\cdot t)$ hat die Ableitung $3\\cdot a\\cdot\\cos(3\\cdot t)$",
+        "Vergleich: $3\\cdot a=6$, also $a=2$ – die innere Ableitung muss man hier herausteilen",
+        "Probe durch Ableiten"
+       ],
+       "fv": "„$y(t)=6\\cdot\\sin(3\\cdot t)$“ – der Faktor 6 wird unverändert übernommen."
+      },
+      {
+       "id": "g5-g-2-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In einem gemessenen Ort-Zeit-Diagramm geht die Tangente an den Graphen bei $t=0{,}30\\,\\mathrm{s}$ durch die Punkte $(0{,}10\\,\\mathrm{s}\\mid2{,}0\\,\\mathrm{cm})$ und $(0{,}50\\,\\mathrm{s}\\mid10{,}0\\,\\mathrm{cm})$. Bestimmen Sie die Geschwindigkeit zum Zeitpunkt $0{,}30\\,\\mathrm{s}$.",
+       "e": [
+        "$v=0{,}20\\,\\mathrm{m/s}$",
+        "Geschwindigkeit = Steigung der Tangente: $\\frac{\\Delta s}{\\Delta t}=\\frac{8{,}0\\,\\mathrm{cm}}{0{,}40\\,\\mathrm{s}}=20\\,\\mathrm{cm/s}$",
+        "Steigungsdreieck möglichst groß wählen, damit Ablesefehler wenig ausmachen",
+        "die Steigung einer Sekante durch zwei Messpunkte wäre nur eine mittlere Geschwindigkeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Für jede Funktion $y(t)=a\\cdot\\sin(b\\cdot t+c)+d$ ist die zweite Ableitung proportional zu $y(t)$, mit negativem Faktor.“",
+       "e": [
+        "nur für $d=0$ richtig",
+        "$\\ddot{y}(t)=-a\\cdot b^2\\cdot\\sin(b\\cdot t+c)$, die Konstante $d$ fällt beim Ableiten weg",
+        "für $d=0$ also $\\ddot{y}=-b^2\\cdot y$, allgemein $\\ddot{y}=-b^2\\cdot(y-d)$",
+        "Deutung: Die Beschleunigung ist proportional zur Abweichung von der Mittellinie (der Ruhelage) und ihr entgegengesetzt"
+       ]
+      },
+      {
+       "id": "g5-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Die Regel $(\\sin(x))'=\\cos(x)$ gilt unabhängig davon, ob $x$ in Grad oder im Bogenmaß gemessen wird.“",
+       "e": [
+        "falsch: Sie gilt nur im Bogenmaß",
+        "nur im Bogenmaß hat der Sinusgraph im Ursprung die Steigung 1 ($\\sin(x)\\approx x$ für kleine $x$)",
+        "in Grad gilt $\\sin(x^\\circ)=\\sin\\left(\\frac{\\pi}{180}\\cdot x\\right)$, die Ableitung ist $\\frac{\\pi}{180}\\cdot\\cos(x^\\circ)$ – ein zusätzlicher Faktor",
+        "deshalb rechnet man bei Schwingungen durchgehend im Bogenmaß"
+       ]
+      },
+      {
+       "id": "g5-g-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Der Boden eines Ultraschallreinigers schwingt mit $40\\,\\mathrm{kHz}$ und einer Amplitude von nur $1\\,\\mu\\mathrm{m}$. Beurteilen Sie die Aussage: „Bei so kleiner Amplitude sind Geschwindigkeit und Beschleunigung vernachlässigbar.“",
+       "e": [
+        "falsch, vor allem für die Beschleunigung",
+        "$\\omega=2\\pi\\cdot40\\,\\mathrm{kHz}\\approx2{,}5\\cdot10^{5}\\,\\mathrm{s^{-1}}$",
+        "$\\hat{v}=\\hat{y}\\cdot\\omega\\approx0{,}25\\,\\mathrm{m/s}$ – durchaus beachtlich",
+        "$\\hat{a}=\\hat{y}\\cdot\\omega^2\\approx6\\cdot10^{4}\\,\\mathrm{m/s^2}$, über das 6000-Fache von $g$: Die Frequenz geht quadratisch ein"
+       ]
+      },
+      {
+       "id": "g5-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Ball prallt gegen eine Wand; im Ort-Zeit-Diagramm hat der Graph an dieser Stelle einen Knick. Beurteilen Sie diese Darstellung.",
+       "e": [
+        "eine Idealisierung: Am Knick hat der Graph keine Tangente, die Geschwindigkeit wäre dort nicht festgelegt und würde springen",
+        "ein Geschwindigkeitssprung ohne Zeitdauer bedeutete eine unendlich große Beschleunigung und Kraft",
+        "real wird der Ball einige Millisekunden lang verformt, die Geschwindigkeit geht stetig durch null: Bei feiner Zeitauflösung ist der Knick abgerundet",
+        "für die Bewegung vor und nach dem Stoß ist die Darstellung trotzdem brauchbar"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Schwingungen beschreiben",
+   "titel": "Grundbegriffe von Schwingungen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie am Beispiel einer Kinderschaukel die Begriffe Oszillator, Ruhelage, Umkehrpunkt und Auslenkung.",
+       "e": [
+        "Oszillator: die Schaukel mit dem Kind, also der Körper, der hin und her schwingt",
+        "Ruhelage: die senkrecht hängende Schaukel – dort bleibt sie ohne Anstoß in Ruhe, und um diese Lage schwingt sie",
+        "Umkehrpunkte: die beiden äußersten Lagen vorn und hinten, in denen die Schaukel kurz stillsteht und umkehrt",
+        "Auslenkung: der momentane Abstand von der Ruhelage, mit Vorzeichen für die Seite; im Umkehrpunkt ist ihr Betrag am größten"
+       ]
+      },
+      {
+       "id": "c1-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In einem $y$-$t$-Diagramm liegen zwischen dem ersten und dem fünften Maximum $2{,}4\\,\\mathrm{s}$. Bestimmen Sie Periodendauer und Frequenz.",
+       "e": [
+        "$T=0{,}60\\,\\mathrm{s}$, $f=\\frac{1}{T}\\approx1{,}7\\,\\mathrm{Hz}$",
+        "zwischen dem ersten und dem fünften Maximum liegen vier Perioden, nicht fünf: $T=\\frac{2{,}4\\,\\mathrm{s}}{4}$",
+        "von Maximum zu Maximum vergeht genau eine Periodendauer"
+       ],
+       "fv": "Die Anzahl der Maxima wird mit der Anzahl der Perioden gleichgesetzt."
+      },
+      {
+       "id": "c1-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum Frequenz und Periodendauer einer Schwingung zueinander Kehrwerte sind.",
+       "e": [
+        "die Frequenz ist die Anzahl der Schwingungen pro Zeit: $f=\\frac{n}{t}$",
+        "die Periodendauer ist die Zeit für eine Schwingung: $T=\\frac{t}{n}$",
+        "also $f\\cdot T=1$ bzw. $f=\\frac{1}{T}$",
+        "Beispiel: $T=0{,}25\\,\\mathrm{s}$ heißt 4 Schwingungen pro Sekunde, $f=4\\,\\mathrm{Hz}$"
+       ]
+      },
+      {
+       "id": "c1-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie das $y$-$t$-Diagramm einer ungedämpften Schwingung und markieren Sie darin Auslenkung, Amplitude und Periodendauer.",
+       "e": [
+        "wellenförmige Kurve, die symmetrisch um die Zeitachse ($y=0$, Ruhelage) verläuft",
+        "Auslenkung: der $y$-Wert zu einem beliebigen Zeitpunkt, positiv oder negativ",
+        "Amplitude: Abstand eines Maximums von der Zeitachse, bei allen Maxima gleich",
+        "Periodendauer: waagerechter Abstand zweier benachbarter Maxima (oder zweier Nulldurchgänge in gleicher Richtung)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Metronom tickt bei jedem Ausschlag nach links und bei jedem Ausschlag nach rechts; eingestellt sind 120 Schläge pro Minute. Ein Schüler gibt als Frequenz des Pendels $2\\,\\mathrm{Hz}$ an. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Frequenz des Pendels ist $1{,}0\\,\\mathrm{Hz}$, die Periodendauer $1{,}0\\,\\mathrm{s}$",
+        "eine vollständige Schwingung besteht aus Hin- und Rückweg, dabei tickt es zweimal",
+        "120 Ticks pro Minute sind also 60 Perioden pro Minute",
+        "$2\\,\\mathrm{Hz}$ ist die Frequenz der Ticks, nicht der Schwingung"
+       ],
+       "fv": "Jeder Ausschlag zu einer Seite wird als ganze Schwingung gezählt."
+      },
+      {
+       "id": "c1-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Federpendel wird $3{,}0\\,\\mathrm{cm}$ nach unten gezogen und bei $t=0$ losgelassen; es schwingt mit $T=0{,}80\\,\\mathrm{s}$. Geben Sie begründet an, wo sich der Körper bei $t=0{,}20\\,\\mathrm{s}$, $0{,}40\\,\\mathrm{s}$ und $1{,}0\\,\\mathrm{s}$ befindet.",
+       "e": [
+        "$0{,}20\\,\\mathrm{s}=\\frac{T}{4}$: in der Ruhelage, auf dem Weg nach oben",
+        "$0{,}40\\,\\mathrm{s}=\\frac{T}{2}$: im oberen Umkehrpunkt, $3{,}0\\,\\mathrm{cm}$ über der Ruhelage",
+        "$1{,}0\\,\\mathrm{s}=T+\\frac{T}{4}$: nach einer ganzen Periode wieder unten, eine Viertelperiode später erneut in der Ruhelage auf dem Weg nach oben",
+        "Grundgedanke: Zeiten als Bruchteile von $T$ ausdrücken; ganze Perioden ändern den Zustand nicht"
+       ]
+      },
+      {
+       "id": "c1-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei einem senkrecht hängenden Federpendel ist die Ruhelage dort, wo das Ende der ungedehnten Feder liegt.“",
+       "e": [
+        "falsch: Die Ruhelage ist die Lage, in der der angehängte Körper in Ruhe bleibt – Federkraft und Gewichtskraft sind dort gleich groß",
+        "mit angehängtem Körper ist die Feder dort schon gedehnt (um $\\frac{m\\cdot g}{D}$)",
+        "um diese Lage schwingt der Körper symmetrisch; Auslenkung und Amplitude misst man von ihr aus",
+        "die Lage des ungedehnten Federendes ist für die Schwingung kein besonderer Punkt"
+       ]
+      },
+      {
+       "id": "c1-g-2-4",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Ein Fadenpendel wird beim Loslassen zusätzlich seitlich angestoßen. Begründen Sie, warum man dann keine Schwingungsebene mehr angeben kann.",
+       "e": [
+        "die Schwingungsebene ist die senkrechte Ebene, in der sich der Pendelkörper bei einer einfachen Schwingung hin und her bewegt",
+        "durch den seitlichen Stoß bewegt er sich zusätzlich quer dazu: Er läuft auf einer ellipsenförmigen Bahn um die Ruhelage",
+        "es gibt keine feste Ebene mehr, die die ganze Bahn enthält, und keine zwei festen Umkehrpunkte",
+        "für saubere Messungen deshalb nur auslenken und ohne Stoß loslassen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein ungedämpfter Oszillator legt in einer Periode den Weg $4\\cdot\\hat{y}$ zurück. Beurteilen Sie die Folgerung: „Dann legt er in jeder Viertelperiode den Weg $\\hat{y}$ zurück.“",
+       "e": [
+        "nur richtig, wenn die Viertelperiode in der Ruhelage oder in einem Umkehrpunkt beginnt",
+        "Gegenbeispiel (harmonische Schwingung): Start bei $y\\approx0{,}71\\cdot\\hat{y}$ auf dem Weg nach außen – bis zum Umkehrpunkt $0{,}29\\cdot\\hat{y}$, zurück wieder bis $0{,}71\\cdot\\hat{y}$: zusammen nur etwa $0{,}59\\cdot\\hat{y}$",
+        "Grund: Nahe den Umkehrpunkten ist der Oszillator langsam, nahe der Ruhelage schnell; in gleichen Zeiten legt er verschieden lange Wege zurück",
+        "für jede halbe Periode gilt dagegen immer der Weg $2\\cdot\\hat{y}$"
+       ]
+      },
+      {
+       "id": "c1-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "B",
+       "f": "Ein Lexikon definiert: „Eine Schwingung ist eine periodische Bewegung.“ Beurteilen Sie diese Definition mithilfe von Gegenbeispielen.",
+       "e": [
+        "zu weit: Die gleichförmige Kreisbewegung (Riesenrad, Erde um die Sonne) ist periodisch, aber kein Hin und Her um eine Ruhelage mit Umkehrpunkten",
+        "zu eng: Eine gedämpfte Schwingung wiederholt sich wegen der abnehmenden Amplitude nicht exakt, ist aber eine Schwingung",
+        "besser: eine zeitlich wiederkehrende Hin-und-her-Bewegung um eine Ruhelage zwischen zwei Umkehrpunkten"
+       ]
+      },
+      {
+       "id": "c1-g-3-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Bei einem Foucault-Pendel im Museum wandert die Schwingungsebene im Laufe des Tages langsam über eine Skala am Boden. Erläutern Sie, wie man das deuten kann, obwohl keine Kraft die Schwingungsebene dreht.",
+       "e": [
+        "auf den Pendelkörper wirken nur Gewichtskraft und Fadenkraft; beide liegen in der Schwingungsebene und können sie nicht drehen",
+        "die Schwingungsebene behält deshalb ihre Lage im Raum bei (Trägheit)",
+        "die Erde und mit ihr der Boden samt Skala drehen sich unter dem Pendel weg",
+        "vom Boden aus gesehen scheint sich die Ebene zu drehen; in Norddeutschland einmal ganz herum in etwa 30 Stunden"
+       ]
+      },
+      {
+       "id": "c1-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Eine Schwingung mit doppelter Frequenz ist doppelt so schnell.“",
+       "e": [
+        "richtig für den Takt: In gleicher Zeit finden doppelt so viele Schwingungen statt, die Periodendauer halbiert sich",
+        "für die Geschwindigkeit des Oszillators nicht allgemein: In einer Periode legt er den Weg $4\\cdot\\hat{y}$ zurück, die mittlere Geschwindigkeit ist $4\\cdot\\hat{y}\\cdot f$",
+        "nur bei gleicher Amplitude ist er im Mittel doppelt so schnell; bei halber Amplitude und doppelter Frequenz ist er im Mittel gleich schnell",
+        "die Aussage verwechselt die Frequenz mit der Geschwindigkeit des schwingenden Körpers"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Schwingungen beschreiben",
+   "titel": "Harmonische Schwingung und Schwingungsgleichung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c2-g-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum in der Schwingungsgleichung $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t)$ im Argument $\\omega\\cdot t$ steht und nicht einfach $t$.",
+       "e": [
+        "die Sinusfunktion wiederholt sich, wenn ihr Argument um $2\\pi$ wächst",
+        "nach einer Periodendauer $T$ muss genau das geschehen sein: $\\omega\\cdot T=2\\pi$, also $\\omega=\\frac{2\\pi}{T}$",
+        "mit $\\sin(t)$ hätte jede Schwingung die Periodendauer $2\\pi\\,\\mathrm{s}\\approx6{,}3\\,\\mathrm{s}$",
+        "außerdem muss das Argument ohne Einheit sein: $\\mathrm{s^{-1}}\\cdot\\mathrm{s}=1$"
+       ]
+      },
+      {
+       "id": "c2-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Ein Oszillator schwingt nach $y(t)=4{,}0\\,\\mathrm{cm}\\cdot\\sin(8{,}0\\,\\mathrm{s^{-1}}\\cdot t)$. Bestimmen Sie Amplitude, Periodendauer und Frequenz.",
+       "e": [
+        "$\\hat{y}=4{,}0\\,\\mathrm{cm}$",
+        "$T=\\frac{2\\pi}{\\omega}=\\frac{2\\pi}{8{,}0\\,\\mathrm{s^{-1}}}\\approx0{,}79\\,\\mathrm{s}$",
+        "$f=\\frac{1}{T}=\\frac{\\omega}{2\\pi}\\approx1{,}3\\,\\mathrm{Hz}$"
+       ],
+       "fv": "$\\omega$ wird direkt als Frequenz oder sein Kehrwert als Periodendauer abgelesen."
+      },
+      {
+       "id": "c2-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie aus dem $y$-$t$-Diagramm einer harmonischen Schwingung, die bei $t=0$ in der Ruhelage startet, die Schwingungsgleichung aufstellen.",
+       "e": [
+        "Amplitude $\\hat{y}$ als Abstand eines Maximums von der Zeitachse ablesen",
+        "Periodendauer $T$ von Maximum zu Maximum ablesen, daraus $\\omega=\\frac{2\\pi}{T}$",
+        "Startrichtung prüfen: zuerst nach oben ergibt $+\\hat{y}\\cdot\\sin(\\omega\\cdot t)$, zuerst nach unten $-\\hat{y}\\cdot\\sin(\\omega\\cdot t)$",
+        "Kontrolle: Gleichung an einem abgelesenen Punkt prüfen (Taschenrechner im Bogenmaß)"
+       ]
+      },
+      {
+       "id": "c2-g-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Die Netzspannung in den USA wird durch $u(t)=170\\,\\mathrm{V}\\cdot\\sin(377\\,\\mathrm{s^{-1}}\\cdot t)$ beschrieben. Bestimmen Sie Scheitelwert, Frequenz und Periodendauer.",
+       "e": [
+        "Scheitelwert $\\hat{u}=170\\,\\mathrm{V}$",
+        "$f=\\frac{\\omega}{2\\pi}=\\frac{377\\,\\mathrm{s^{-1}}}{2\\pi}\\approx60\\,\\mathrm{Hz}$ (in Europa $50\\,\\mathrm{Hz}$)",
+        "$T=\\frac{1}{f}\\approx16{,}7\\,\\mathrm{ms}$",
+        "die Wechselspannung ist eine elektrische harmonische Schwingung: Statt einer Auslenkung schwingt die Spannung"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für ein Federpendel mit $T=0{,}40\\,\\mathrm{s}$ und $\\hat{y}=3{,}0\\,\\mathrm{cm}$, das in der Ruhelage nach oben startet, stellt eine Schülerin $y(t)=3{,}0\\,\\mathrm{cm}\\cdot\\sin(0{,}40\\,\\mathrm{s}\\cdot t)$ auf. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Sie hat die Periodendauer statt der Kreisfrequenz eingesetzt",
+        "richtig: $\\omega=\\frac{2\\pi}{0{,}40\\,\\mathrm{s}}\\approx15{,}7\\,\\mathrm{s^{-1}}$, also $y(t)=3{,}0\\,\\mathrm{cm}\\cdot\\sin(15{,}7\\,\\mathrm{s^{-1}}\\cdot t)$",
+        "Einheitenkontrolle deckt den Fehler auf: $\\mathrm{s}\\cdot\\mathrm{s}$ ergibt kein einheitenloses Argument",
+        "Amplitude und Startbedingung (Sinus, positives Vorzeichen) stimmen"
+       ],
+       "fv": "„Im Sinus steht die Periodendauer.“"
+      },
+      {
+       "id": "c2-g-2-2",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ein Oszillator schwingt nach $y(t)=2{,}0\\,\\mathrm{cm}\\cdot\\sin(\\pi\\,\\mathrm{s^{-1}}\\cdot t)$. Bestimmen Sie den ersten Zeitpunkt nach dem Start, zu dem $y=-1{,}0\\,\\mathrm{cm}$ ist.",
+       "e": [
+        "$t=\\frac{7}{6}\\,\\mathrm{s}\\approx1{,}17\\,\\mathrm{s}$",
+        "$\\sin(\\pi\\,\\mathrm{s^{-1}}\\cdot t)=-0{,}5$; der Taschenrechner liefert $-\\frac{\\pi}{6}$, also $t\\approx-0{,}17\\,\\mathrm{s}$ – vor dem Start",
+        "negativ wird die Auslenkung erst nach der halben Periode ($T=2{,}0\\,\\mathrm{s}$): $\\pi\\,\\mathrm{s^{-1}}\\cdot t=\\pi+\\frac{\\pi}{6}$",
+        "Kontrolle: Ruhelage bei $1{,}0\\,\\mathrm{s}$, unterer Umkehrpunkt bei $1{,}5\\,\\mathrm{s}$ – $1{,}17\\,\\mathrm{s}$ liegt dazwischen"
+       ]
+      },
+      {
+       "id": "c2-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Boot schaukelt im Hafen gleichmäßig auf und ab: Zwischen höchster und tiefster Lage liegen $60\\,\\mathrm{cm}$, es macht 8 Auf-und-ab-Bewegungen pro Minute, bei $t=0$ ist es ganz oben. Stellen Sie eine Schwingungsgleichung auf.",
+       "e": [
+        "$\\hat{y}=30\\,\\mathrm{cm}$ (halber Abstand zwischen höchster und tiefster Lage)",
+        "$T=\\frac{60\\,\\mathrm{s}}{8}=7{,}5\\,\\mathrm{s}$, $\\omega=\\frac{2\\pi}{7{,}5\\,\\mathrm{s}}\\approx0{,}84\\,\\mathrm{s^{-1}}$",
+        "Start im oberen Umkehrpunkt: $y(t)=30\\,\\mathrm{cm}\\cdot\\cos(0{,}84\\,\\mathrm{s^{-1}}\\cdot t)$",
+        "gleichwertig: $y(t)=30\\,\\mathrm{cm}\\cdot\\sin\\left(0{,}84\\,\\mathrm{s^{-1}}\\cdot t+\\frac{\\pi}{2}\\right)$"
+       ]
+      },
+      {
+       "id": "c2-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „$y(t)=\\hat{y}\\cdot\\cos(\\omega\\cdot t)$ und $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t)$ beschreiben zwei verschiedene Schwingungen.“",
+       "e": [
+        "nicht im physikalischen Sinn: Amplitude, Periodendauer und Form des Verlaufs sind gleich",
+        "$\\cos(\\omega\\cdot t)=\\sin\\left(\\omega\\cdot t+\\frac{\\pi}{2}\\right)$: Die Kurven sind nur um $\\frac{T}{4}$ gegeneinander verschoben",
+        "der Unterschied liegt allein in der Wahl des Zeitpunkts $t=0$: Start im Umkehrpunkt bzw. in der Ruhelage",
+        "beides sind harmonische Schwingungen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Funktionsgenerator liefert eine Rechteckspannung, die mit $50\\,\\mathrm{Hz}$ zwischen $+5{,}0\\,\\mathrm{V}$ und $-5{,}0\\,\\mathrm{V}$ hin und her springt. Beurteilen Sie, ob man sie mit $u(t)=5{,}0\\,\\mathrm{V}\\cdot\\sin(314\\,\\mathrm{s^{-1}}\\cdot t)$ beschreiben kann.",
+       "e": [
+        "Scheitelwert, Frequenz und Periodendauer stimmen überein",
+        "der Verlauf nicht: Die Rechteckspannung springt und bleibt dann konstant, die Sinusspannung ändert sich stetig",
+        "die Rechteckspannung ist periodisch, aber nicht harmonisch",
+        "Folgerung: Gleiche charakteristische Größen legen den Verlauf nicht fest; die Sinusgleichung taugt hier nur für Frequenz und Periodendauer"
+       ]
+      },
+      {
+       "id": "c2-g-3-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Pendel B schwingt wie Pendel A ($T=0{,}80\\,\\mathrm{s}$), erreicht aber jedes Maximum $0{,}10\\,\\mathrm{s}$ später. Eine Schülerin beschreibt A mit $\\hat{y}\\cdot\\sin(\\omega\\cdot t)$ und B mit $\\hat{y}\\cdot\\sin\\left(\\omega\\cdot t+\\frac{\\pi}{4}\\right)$. Beurteilen Sie ihre Lösung.",
+       "e": [
+        "der Betrag der Verschiebung stimmt: $0{,}10\\,\\mathrm{s}=\\frac{T}{8}$ entspricht $\\frac{2\\pi}{8}=\\frac{\\pi}{4}$",
+        "das Vorzeichen ist falsch: B hinkt hinterher, sein Graph ist um $0{,}10\\,\\mathrm{s}$ nach rechts verschoben",
+        "richtig: $\\hat{y}\\cdot\\sin\\left(\\omega\\cdot(t-0{,}10\\,\\mathrm{s})\\right)=\\hat{y}\\cdot\\sin\\left(\\omega\\cdot t-\\frac{\\pi}{4}\\right)$",
+        "Kontrolle: Das Maximum liegt dort, wo das Argument $\\frac{\\pi}{2}$ ist – mit $-\\frac{\\pi}{4}$ wird es später erreicht"
+       ],
+       "fv": "„Später heißt plus.“"
+      },
+      {
+       "id": "c2-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „An der Schwingungsgleichung $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t)$ kann man ablesen, ob ein Feder- oder ein Fadenpendel schwingt.“",
+       "e": [
+        "falsch: Alle harmonischen Schwingungen haben dieselbe mathematische Form, auch die Wechselspannung",
+        "die Gleichung enthält nur Amplitude, Kreisfrequenz und Startbedingung",
+        "die Physik des Oszillators steckt im Wert von $\\omega$ (beim Federpendel aus $m$ und $D$, beim Fadenpendel aus $l$ und $g$) – ihn sieht man der Gleichung nicht an",
+        "gerade darin liegt die Stärke der Schwingungsgleichung: Ein Modell beschreibt viele verschiedene Vorgänge"
+       ]
+      },
+      {
+       "id": "c2-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Für eine Schwingung mit $T=0{,}70\\,\\mathrm{s}$ rundet ein Schüler $\\omega=\\frac{2\\pi}{0{,}70\\,\\mathrm{s}}$ auf $9{,}0\\,\\mathrm{s^{-1}}$ und berechnet damit die Auslenkung nach $100\\,\\mathrm{s}$. Beurteilen Sie sein Vorgehen.",
+       "e": [
+        "für kleine Zeiten unkritisch, für $t=100\\,\\mathrm{s}$ unbrauchbar",
+        "der genaue Wert ist $\\omega\\approx8{,}976\\,\\mathrm{s^{-1}}$; der Rundungsfehler von $0{,}024\\,\\mathrm{s^{-1}}$ wird mit $t$ multipliziert: Das Argument ist um $2{,}4$ falsch, das ist mehr als ein Drittel einer Periode",
+        "die berechnete Auslenkung kann deshalb sogar das falsche Vorzeichen haben",
+        "besser: mit dem ungerundeten Wert rechnen oder zuerst die Zahl der Perioden bestimmen ($\\frac{100\\,\\mathrm{s}}{0{,}70\\,\\mathrm{s}}\\approx142{,}86$) und nur den Bruchteil $0{,}86$ einer Periode verwenden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Feder- und Fadenpendel",
+   "titel": "Lineares Kraftgesetz: Kraft, Geschwindigkeit, Beschleunigung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c3-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie das lineare Kraftgesetz $F=-D\\cdot y$ als Bedingung für eine harmonische Schwingung.",
+       "e": [
+        "die rücktreibende Kraft ist proportional zur Auslenkung: doppelte Auslenkung, doppelte Kraft",
+        "das Minuszeichen: Die Kraft zeigt der Auslenkung entgegen, also immer zur Ruhelage",
+        "in der Ruhelage ist sie null, in den Umkehrpunkten am größten",
+        "gilt dieses Gesetz, verläuft die Schwingung sinusförmig, ist also harmonisch"
+       ]
+      },
+      {
+       "id": "c3-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beschreiben Sie das $F$-$y$-Diagramm eines Oszillators, für den das lineare Kraftgesetz gilt.",
+       "e": [
+        "eine fallende Ursprungsgerade mit der Steigung $-D$",
+        "positive Auslenkung gehört zu negativer Kraft und umgekehrt: Die Gerade verläuft durch den zweiten und vierten Quadranten",
+        "durch den Ursprung: Ruhelage, keine Kraft",
+        "je steiler die Gerade, desto härter die Feder"
+       ]
+      },
+      {
+       "id": "c3-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum ein Federpendel über die Ruhelage hinausschwingt, obwohl dort keine Kraft auf den Körper wirkt.",
+       "e": [
+        "auf dem Weg zur Ruhelage wird der Körper ständig beschleunigt und erreicht dort seine größte Geschwindigkeit",
+        "ohne Kraft behält er seine Geschwindigkeit bei (Trägheit) und bewegt sich weiter",
+        "hinter der Ruhelage zeigt die Kraft zurück und bremst ihn bis zum Umkehrpunkt ab",
+        "dort beginnt die Bewegung in Gegenrichtung"
+       ]
+      },
+      {
+       "id": "c3-g-1-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Ein Gleiter schwingt zwischen zwei Federn. Geben Sie begründet die Richtungen von Kraft, Geschwindigkeit und Beschleunigung in dem Moment an, in dem er sich links von der Ruhelage nach links bewegt.",
+       "e": [
+        "Geschwindigkeit nach links (Bewegungsrichtung)",
+        "Kraft nach rechts: Sie zeigt immer zur Ruhelage",
+        "Beschleunigung nach rechts, wie die Kraft ($a=\\frac{F}{m}$)",
+        "Geschwindigkeit und Beschleunigung sind entgegengesetzt: Der Gleiter wird bis zum Umkehrpunkt langsamer"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Im Umkehrpunkt ist die Geschwindigkeit null, also ist dort auch die Beschleunigung null.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Im Umkehrpunkt ist die Beschleunigung am größten",
+        "dort ist die Auslenkung maximal, also auch die rücktreibende Kraft $F=-D\\cdot\\hat{y}$ und $a=\\frac{F}{m}$",
+        "die Beschleunigung beschreibt die Änderung der Geschwindigkeit; die Geschwindigkeit ändert sich gerade von „nach außen“ zu „nach innen“",
+        "vergleichbar mit dem höchsten Punkt eines senkrechten Wurfs: $v=0$, aber $a=g$"
+       ],
+       "fv": "„Wo der Körper ruht, wird er auch nicht beschleunigt.“"
+      },
+      {
+       "id": "c3-g-2-2",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Das $y$-$t$-Diagramm einer harmonischen Schwingung ist eine Sinuskurve. Beschreiben Sie, wie die Graphen von $v(t)$ und $a(t)$ im Vergleich dazu verlaufen.",
+       "e": [
+        "$v(t)$ ist die Steigung von $y(t)$: eine Kosinuskurve, um $\\frac{T}{4}$ verschoben; $v$ ist maximal bei den Nulldurchgängen von $y$ und null in den Extrempunkten",
+        "$a(t)$ ist proportional zu $-y(t)$, weil $a=\\frac{F}{m}=-\\frac{D}{m}\\cdot y$: der an der Zeitachse gespiegelte $y$-Graph",
+        "alle drei haben dieselbe Periodendauer",
+        "Amplituden: $\\hat{v}=\\hat{y}\\cdot\\omega$, $\\hat{a}=\\hat{y}\\cdot\\omega^2$"
+       ]
+      },
+      {
+       "id": "c3-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Wasser in einem U-Rohr schwingt nach einem Anstoß hin und her. Begründen Sie, dass die rücktreibende Kraft proportional zur Auslenkung $y$ des Wasserspiegels ist.",
+       "e": [
+        "steigt das Wasser in einem Schenkel um $y$, sinkt es im anderen um $y$: Der Höhenunterschied ist $2y$",
+        "die überstehende Wassersäule (Masse $\\rho\\cdot A\\cdot2y$) treibt das Wasser mit ihrer Gewichtskraft zurück",
+        "$F=-2\\cdot\\rho\\cdot g\\cdot A\\cdot y$: proportional zur Auslenkung und ihr entgegengesetzt – lineares Kraftgesetz mit $D=2\\cdot\\rho\\cdot g\\cdot A$",
+        "also eine harmonische Schwingung, solange die Reibung klein ist"
+       ]
+      },
+      {
+       "id": "c3-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Oszillator schwingt mit $\\hat{y}=6{,}0\\,\\mathrm{cm}$; im oberen Umkehrpunkt beträgt seine Beschleunigung $9{,}0\\,\\mathrm{m/s^2}$ nach unten. Bestimmen Sie seine Beschleunigung bei $y=-2{,}0\\,\\mathrm{cm}$.",
+       "e": [
+        "$3{,}0\\,\\mathrm{m/s^2}$ nach oben",
+        "nach dem linearen Kraftgesetz ist $a=-\\frac{D}{m}\\cdot y$ proportional zur Auslenkung",
+        "ein Drittel der Auslenkung, also ein Drittel der Beschleunigung",
+        "die Richtung ist entgegengesetzt zur Auslenkung, also zur Ruhelage hin"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Eine Skaterin rollt ohne Schwung zu holen in einer Halfpipe mit langem, flachem Mittelteil hin und her. Beurteilen Sie, ob sie harmonisch schwingt.",
+       "e": [
+        "nein: Im flachen Mittelteil wirkt über eine ganze Strecke keine rücktreibende Kraft, die Skaterin rollt dort mit konstanter Geschwindigkeit",
+        "nur in den gekrümmten Rändern zieht eine Kraft zurück; insgesamt gilt kein lineares Kraftgesetz",
+        "der Verlauf ist periodisch, aber nicht sinusförmig; die Periodendauer hängt von der Amplitude ab",
+        "dazu kommt Reibung: Die Bewegung ist gedämpft"
+       ]
+      },
+      {
+       "id": "c3-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Körper dehnt eine eng gewickelte Schraubenfeder beim Anhängen um $4{,}0\\,\\mathrm{cm}$. Beurteilen Sie, ob er auch mit $\\hat{y}=6{,}0\\,\\mathrm{cm}$ harmonisch schwingt.",
+       "e": [
+        "nein: Im oberen Umkehrpunkt müsste der Körper $2{,}0\\,\\mathrm{cm}$ über der Lage der ungedehnten Feder sein",
+        "eine eng gewickelte Feder lässt sich nicht stauchen: Die Windungen liegen aneinander, die Kraft steigt dort sprunghaft an",
+        "die rücktreibende Kraft ist dann nicht mehr proportional zur Auslenkung, die Feder schlägt hart an",
+        "harmonisch nur, solange die Feder gedehnt bleibt, also bis etwa $\\hat{y}=4\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c3-g-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Wenn die Kraft auf einen Körper proportional zu seiner Auslenkung ist, schwingt er.“",
+       "e": [
+        "falsch: Die Kraft muss außerdem der Auslenkung entgegengerichtet sein",
+        "Gegenbeispiel: Eine Kugel liegt oben auf einer runden Kuppe; bei kleiner Auslenkung wirkt eine Kraft, die proportional zur Auslenkung ist, aber nach außen zeigt",
+        "die Kugel rollt immer schneller weg, statt zurückzukehren (labiles Gleichgewicht)",
+        "für eine Schwingung braucht es $F=-D\\cdot y$ mit $D>0$ und einen trägen Körper"
+       ]
+      },
+      {
+       "id": "c3-g-3-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Kraftsensor an der Aufhängung eines senkrechten Federpendels zeigt Werte, die periodisch zwischen $1{,}5\\,\\mathrm{N}$ und $2{,}5\\,\\mathrm{N}$ schwanken. Deuten Sie die Messwerte.",
+       "e": [
+        "die Federkraft ist nie null: Die Feder bleibt immer gedehnt",
+        "der Mittelwert $2{,}0\\,\\mathrm{N}$ ist die Federkraft in der Ruhelage, gleich der Gewichtskraft: $m\\approx0{,}20\\,\\mathrm{kg}$",
+        "$2{,}5\\,\\mathrm{N}$ im unteren, $1{,}5\\,\\mathrm{N}$ im oberen Umkehrpunkt; die rücktreibende (resultierende) Kraft ist dort jeweils $0{,}5\\,\\mathrm{N}=D\\cdot\\hat{y}$",
+        "das lineare Kraftgesetz gilt für die resultierende Kraft aus Federkraft und Gewichtskraft, nicht für die Federkraft allein"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Feder- und Fadenpendel",
+   "titel": "Federpendel",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c4-g-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie anschaulich, warum ein Federpendel mit einer härteren Feder schneller schwingt.",
+       "e": [
+        "bei gleicher Auslenkung zieht die härtere Feder stärker zurück",
+        "dieselbe Masse wird deshalb stärker beschleunigt und legt den Weg schneller zurück",
+        "die Periodendauer wird kleiner: $T\\sim\\frac{1}{\\sqrt{D}}$, vierfache Federhärte halbiert $T$"
+       ]
+      },
+      {
+       "id": "c4-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bestimmen Sie die Periodendauer eines Federpendels mit $m=200\\,\\mathrm{g}$ und $D=20\\,\\mathrm{N/m}$.",
+       "e": [
+        "$T=2\\pi\\cdot\\sqrt{\\frac{m}{D}}=2\\pi\\cdot\\sqrt{\\frac{0{,}200\\,\\mathrm{kg}}{20\\,\\mathrm{N/m}}}\\approx0{,}63\\,\\mathrm{s}$",
+        "die Masse in Kilogramm einsetzen",
+        "Einheit: $\\sqrt{\\frac{\\mathrm{kg}}{\\mathrm{N/m}}}=\\sqrt{\\mathrm{s^2}}=\\mathrm{s}$",
+        "das entspricht $f\\approx1{,}6\\,\\mathrm{Hz}$"
+       ]
+      },
+      {
+       "id": "c4-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, warum in der Gleichung $T=2\\pi\\cdot\\sqrt{\\frac{m}{D}}$ die Fallbeschleunigung $g$ nicht vorkommt.",
+       "e": [
+        "die Gewichtskraft ist konstant; sie dehnt die Feder nur einmal vor und verschiebt so die Ruhelage nach unten",
+        "um diese neue Ruhelage wirkt dieselbe rücktreibende Kraft $F=-D\\cdot y$ wie ohne Schwerkraft",
+        "die Periodendauer hängt nur von der Trägheit ($m$) und der Federhärte ($D$) ab",
+        "ein waagerecht schwingendes Federpendel hat deshalb dieselbe Periodendauer wie ein senkrechtes"
+       ]
+      },
+      {
+       "id": "c4-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie das $T$-$m$-Diagramm eines Federpendels mit fester Feder verläuft.",
+       "e": [
+        "eine Wurzelkurve durch den Ursprung: $T\\sim\\sqrt{m}$",
+        "steigend, aber immer flacher – vierfache Masse ergibt nur doppelte Periodendauer",
+        "trägt man $T^2$ über $m$ auf, erhält man eine Ursprungsgerade mit der Steigung $\\frac{4\\pi^2}{D}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für $m=50\\,\\mathrm{g}$ und $D=25\\,\\mathrm{N/m}$ rechnet ein Schüler $T=2\\pi\\cdot\\sqrt{\\frac{50}{25}}\\,\\mathrm{s}\\approx8{,}9\\,\\mathrm{s}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Er hat die Masse in Gramm statt in Kilogramm eingesetzt",
+        "richtig: $T=2\\pi\\cdot\\sqrt{\\frac{0{,}050\\,\\mathrm{kg}}{25\\,\\mathrm{N/m}}}\\approx0{,}28\\,\\mathrm{s}$",
+        "sein Ergebnis ist um den Faktor $\\sqrt{1000}\\approx32$ zu groß",
+        "Plausibilitätsprüfung: Ein kleiner Körper an einer Schulfeder braucht keine $9\\,\\mathrm{s}$ für eine Schwingung"
+       ]
+      },
+      {
+       "id": "c4-g-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Die Karosserie eines Autos ($1200\\,\\mathrm{kg}$) schwingt nach einer Bodenwelle ohne Stoßdämpfer mit etwa $1{,}2\\,\\mathrm{Hz}$ auf und ab. Bestimmen Sie die Federhärte aller Federn zusammen.",
+       "e": [
+        "$D=\\frac{4\\pi^2\\cdot m}{T^2}=4\\pi^2\\cdot m\\cdot f^2\\approx6{,}8\\cdot10^{4}\\,\\mathrm{N/m}$",
+        "Modell: Karosserie als ein Körper an einer Ersatzfeder; Räder und Achsen schwingen nicht mit",
+        "Plausibilität: Durch ihr Gewicht wird die Federung um $\\frac{m\\cdot g}{D}\\approx17\\,\\mathrm{cm}$ zusammengedrückt"
+       ]
+      },
+      {
+       "id": "c4-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Körper hängt statt an einer Feder an zwei gleichen Federn nebeneinander. Bestimmen Sie, wie sich die Periodendauer ändert.",
+       "e": [
+        "sie wird um den Faktor $\\frac{1}{\\sqrt{2}}\\approx0{,}71$ kleiner",
+        "bei gleicher Auslenkung ziehen beide Federn zurück: Die rücktreibende Kraft verdoppelt sich, wirksam ist $2D$",
+        "$T=2\\pi\\cdot\\sqrt{\\frac{m}{2D}}$"
+       ]
+      },
+      {
+       "id": "c4-g-2-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Die Periodendauer eines Federpendels soll um $10\\,\\%$ größer werden. Bestimmen Sie, um wie viel Prozent man die Masse erhöhen muss.",
+       "e": [
+        "um $21\\,\\%$",
+        "$T\\sim\\sqrt{m}$, also $m\\sim T^2$: $1{,}1^2=1{,}21$",
+        "nicht um $10\\,\\%$: Die Masse muss wegen der Wurzel stärker wachsen als die Periodendauer"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "EG",
+       "f": "Ein Spielzeug-Federpendel soll mit angehängten Körpern zwischen $100\\,\\mathrm{g}$ und $200\\,\\mathrm{g}$ möglichst gleich schnell schwingen. Beurteilen Sie den Vorschlag, dafür eine härtere Feder zu nehmen.",
+       "e": [
+        "der Vorschlag hilft nicht: Eine härtere Feder verkleinert alle Periodendauern um denselben Faktor",
+        "das Verhältnis bleibt $\\frac{T_{200}}{T_{100}}=\\sqrt{2}\\approx1{,}41$",
+        "wirksam ist eine große feste Grundmasse: mit $1\\,\\mathrm{kg}$ zusätzlich nur noch $\\sqrt{\\frac{1{,}2}{1{,}1}}\\approx1{,}04$",
+        "eine härtere Feder kann dann die insgesamt größere Periodendauer wieder ausgleichen"
+       ]
+      },
+      {
+       "id": "c4-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Federpendel schwingt in einem Aufzug, der gleichmäßig nach oben beschleunigt. Beurteilen Sie, ob sich seine Periodendauer ändert.",
+       "e": [
+        "sie bleibt gleich",
+        "die Beschleunigung wirkt wie eine größere Fallbeschleunigung: Die Feder wird stärker gedehnt, die Ruhelage liegt tiefer",
+        "um diese Ruhelage wirkt dieselbe rücktreibende Kraft $F=-D\\cdot y$ auf dieselbe Masse",
+        "ein Fadenpendel würde dagegen schneller schwingen, weil bei ihm $g$ in die Periodendauer eingeht"
+       ]
+      },
+      {
+       "id": "c4-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "In mechanischen Armbanduhren schwingt als Taktgeber ein Rädchen an einer Spiralfeder hin und her, kein Fadenpendel. Beurteilen Sie diese Wahl.",
+       "e": [
+        "sinnvoll: Wie beim Federpendel hängt die Periodendauer von Trägheit und Federhärte ab, nicht von der Fallbeschleunigung",
+        "die Uhr geht deshalb unabhängig davon richtig, wie das Handgelenk gehalten oder bewegt wird; ein Fadenpendel funktioniert nur ruhig und senkrecht aufgehängt",
+        "auch die Amplitude beeinflusst die Periodendauer kaum (lineares Kraftgesetz)",
+        "Nachteile: Die Federhärte hängt etwas von der Temperatur ab, und wegen der Reibung braucht der Taktgeber regelmäßig Energie aus der Aufzugsfeder"
+       ]
+      },
+      {
+       "id": "c4-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Für einen doppelt so schweren Bungeespringer braucht man ein Seil gleicher Länge, aber doppelter Federhärte – dann ist für ihn alles wie beim leichten Springer.“",
+       "e": [
+        "im Modell richtig: Alle Größen hängen nur vom Verhältnis $\\frac{D}{m}$ ab",
+        "Periodendauer: $T=2\\pi\\cdot\\sqrt{\\frac{m}{D}}$ bleibt gleich",
+        "Fallstrecke: Aus $m\\cdot g\\cdot(L+s)=\\frac{1}{2}\\cdot D\\cdot s^2$ wird nach Division durch $m$ eine Gleichung, die nur $\\frac{D}{m}$ enthält – die Dehnung $s$ ist gleich",
+        "Grenze: Das Seil wirkt nur gespannt wie eine Feder; schwingt der Springer über die Länge des ungedehnten Seils hinaus, ist die Bewegung nicht mehr harmonisch"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c4-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie ein Experiment, mit dem Sie den Einfluss der Anfangsauslenkung auf die Periodendauer eines Federpendels untersuchen.",
+       "e": [
+        "konstant: Feder und angehängte Masse; verändert: Anfangsauslenkung (z. B. $5$, $8$ und $15\\,\\mathrm{cm}$); gemessen: Zeit für 10 Perioden",
+        "jede Messung dreimal, Mittelwert und Standardabweichung angeben",
+        "Auslenkung nur so groß, dass die Feder gedehnt bleibt und nicht überdehnt wird",
+        "Erwartung nach $T=2\\pi\\cdot\\sqrt{\\frac{m}{D}}$: gleiche Periodendauer"
+       ]
+      },
+      {
+       "id": "c4-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Bei Ihrer Messung pendelt der Körper zusätzlich seitlich hin und her. Beurteilen Sie, wie sich das auf die Messung auswirkt.",
+       "e": [
+        "Feder und Körper schwingen dann zusätzlich wie ein Fadenpendel mit einer anderen Periodendauer",
+        "die Umkehrpunkte der Auf-und-ab-Bewegung sind schwer zu erkennen, die Zeitmessung wird unsicher",
+        "Energie kann zwischen Auf-und-ab- und Seitwärtsbewegung hin und her wandern; die Amplitude schwankt",
+        "Abhilfe: senkrecht nach unten ziehen, ruhig loslassen und die Messung bei einer sauberen Schwingung neu starten"
+       ]
+      },
+      {
+       "id": "c4-g-x-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Für 10 Perioden messen Sie bei $5\\,\\mathrm{cm}$ Auslenkung im Mittel $7{,}92\\,\\mathrm{s}$, bei $15\\,\\mathrm{cm}$ im Mittel $7{,}98\\,\\mathrm{s}$; die Standardabweichung beträgt jeweils etwa $0{,}08\\,\\mathrm{s}$. Deuten Sie das Ergebnis.",
+       "e": [
+        "der Unterschied von $0{,}06\\,\\mathrm{s}$ ist kleiner als die Streuung der Einzelmessungen",
+        "ein Einfluss der Auslenkung ist damit nicht nachweisbar",
+        "das passt zur Theorie: Beim Federpendel hängt die Periodendauer nicht von der Amplitude ab",
+        "aus nur zwei Mittelwerten folgt keine Tendenz („bei großer Auslenkung länger“)"
+       ]
+      },
+      {
+       "id": "c4-g-x-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, warum man die Stoppuhr beim Durchgang durch die Ruhelage startet und stoppt und nicht in einem Umkehrpunkt.",
+       "e": [
+        "in der Ruhelage ist der Körper am schnellsten; der Zeitpunkt des Durchgangs ist scharf zu erkennen",
+        "im Umkehrpunkt bewegt er sich lange sehr langsam, der genaue Umkehrzeitpunkt ist schwer zu treffen",
+        "eine Markierung an der Ruhelage hilft; nur Durchgänge in derselben Richtung zählen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Feder- und Fadenpendel",
+   "titel": "Fadenpendel",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c5-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, was in der Gleichung $T=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$ mit der Pendellänge $l$ gemeint ist.",
+       "e": [
+        "der Abstand vom Aufhängepunkt bis zum Schwerpunkt des Pendelkörpers",
+        "bei einer Kugel also Fadenlänge plus Kugelradius, nicht die Fadenlänge allein",
+        "die Gleichung gilt für das Modell eines punktförmigen Körpers an einem masselosen Faden; das ist gut erfüllt, wenn der Körper klein gegen die Pendellänge ist"
+       ]
+      },
+      {
+       "id": "c5-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum ein Fadenpendel auf dem Mond langsamer schwingt als auf der Erde.",
+       "e": [
+        "auf dem Mond ist die Fallbeschleunigung kleiner ($g_{\\mathrm{Mond}}\\approx1{,}62\\,\\mathrm{m/s^2}$)",
+        "die rücktreibende Kraft (Teil der Gewichtskraft) ist kleiner, die Trägheit des Körpers aber gleich – er wird schwächer beschleunigt",
+        "$T\\sim\\frac{1}{\\sqrt{g}}$: Die Periodendauer ist etwa $\\sqrt{6}\\approx2{,}5$-mal so groß"
+       ]
+      },
+      {
+       "id": "c5-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bei einem Sekundenpendel dauert jeder Schwung von einem Umkehrpunkt zum anderen genau $1\\,\\mathrm{s}$. Bestimmen Sie seine Pendellänge.",
+       "e": [
+        "$l\\approx0{,}99\\,\\mathrm{m}$",
+        "ein Schwung ist eine halbe Periode: $T=2{,}0\\,\\mathrm{s}$",
+        "$l=g\\cdot\\left(\\frac{T}{2\\pi}\\right)^2=9{,}81\\,\\mathrm{m/s^2}\\cdot\\left(\\frac{2{,}0\\,\\mathrm{s}}{2\\pi}\\right)^2\\approx0{,}99\\,\\mathrm{m}$"
+       ],
+       "fv": "Mit $T=1\\,\\mathrm{s}$ gerechnet ergäbe sich nur ein Viertel der Länge."
+      },
+      {
+       "id": "c5-g-1-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Auf einem fremden Himmelskörper schwingt ein $1{,}0\\,\\mathrm{m}$ langes Fadenpendel mit $T=3{,}3\\,\\mathrm{s}$. Bestimmen Sie die dortige Fallbeschleunigung.",
+       "e": [
+        "$g=\\frac{4\\pi^2\\cdot l}{T^2}=\\frac{4\\pi^2\\cdot1{,}0\\,\\mathrm{m}}{(3{,}3\\,\\mathrm{s})^2}\\approx3{,}6\\,\\mathrm{m/s^2}$",
+        "Umstellen von $T=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$ nach $g$",
+        "Plausibilität: Auf der Erde hätte das Pendel $T\\approx2{,}0\\,\\mathrm{s}$; größere Periodendauer heißt kleinere Fallbeschleunigung (ähnlich wie auf dem Mars)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-g-2-1",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Kind schaukelt erst im Sitzen, dann im Stehen. Begründen Sie, wie sich die Periodendauer ändert.",
+       "e": [
+        "im Stehen ist die Periodendauer kleiner, die Schaukel schwingt schneller",
+        "der Schwerpunkt liegt im Stehen höher, näher an der Aufhängung: Die wirksame Pendellänge ist kürzer",
+        "die Masse des Kindes spielt keine Rolle",
+        "Beispiel: Pendellänge $2{,}5\\,\\mathrm{m}$ statt $2{,}0\\,\\mathrm{m}$ ergibt $T\\approx3{,}2\\,\\mathrm{s}$ statt $2{,}8\\,\\mathrm{s}$"
+       ]
+      },
+      {
+       "id": "c5-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler will die Periodendauer seines Fadenpendels verdoppeln und verdoppelt dazu die Pendellänge. Nehmen Sie Stellung.",
+       "e": [
+        "das reicht nicht: $T\\sim\\sqrt{l}$, die Periodendauer wird nur um den Faktor $\\sqrt{2}\\approx1{,}41$ größer",
+        "für die doppelte Periodendauer braucht er die vierfache Pendellänge",
+        "die Richtung stimmt: Ein längeres Pendel schwingt langsamer"
+       ],
+       "fv": "„Die Periodendauer ist proportional zur Pendellänge.“"
+      },
+      {
+       "id": "c5-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "In Hamburg ist $g=9{,}814\\,\\mathrm{m/s^2}$, am Äquator $g=9{,}780\\,\\mathrm{m/s^2}$. Beurteilen Sie die Aussage: „Eine Pendeluhr, die in Hamburg richtig geht, geht am Äquator nach.“",
+       "e": [
+        "richtig: Die kleinere Fallbeschleunigung vergrößert die Periodendauer, die Uhr läuft langsamer",
+        "Verhältnis der Periodendauern Äquator zu Hamburg: $\\sqrt{\\frac{9{,}814}{9{,}780}}\\approx1{,}0017$, also etwa $0{,}17\\,\\%$ langsamer",
+        "über einen Tag ($86\\,400\\,\\mathrm{s}$) sind das etwa $150\\,\\mathrm{s}$, rund $2{,}5$ Minuten",
+        "zum Ausgleich muss man das Pendel etwas kürzen"
+       ]
+      },
+      {
+       "id": "c5-g-2-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Ein Fadenpendel mit $l=0{,}80\\,\\mathrm{m}$ hängt vor einer Wand; $0{,}60\\,\\mathrm{m}$ unter dem Aufhängepunkt sitzt ein Nagel, der den Faden auf einer Seite abfängt. Bestimmen Sie die Periodendauer.",
+       "e": [
+        "$T\\approx1{,}35\\,\\mathrm{s}$",
+        "auf der einen Seite schwingt das Pendel mit $0{,}80\\,\\mathrm{m}$ Länge, auf der anderen mit $0{,}20\\,\\mathrm{m}$ – jeweils eine halbe Periode",
+        "$T=\\frac{1}{2}\\cdot2\\pi\\cdot\\sqrt{\\frac{0{,}80\\,\\mathrm{m}}{g}}+\\frac{1}{2}\\cdot2\\pi\\cdot\\sqrt{\\frac{0{,}20\\,\\mathrm{m}}{g}}\\approx0{,}90\\,\\mathrm{s}+0{,}45\\,\\mathrm{s}$",
+        "kleine Auslenkungen vorausgesetzt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Für kleine Auslenkungen gilt beim Fadenpendel $F\\approx-\\frac{m\\cdot g}{l}\\cdot s$ ($s$: Auslenkung längs des Bogens). Begründen Sie damit die Gleichung $T=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$.",
+       "e": [
+        "das ist ein lineares Kraftgesetz $F=-D\\cdot s$ mit der „Federhärte“ $D=\\frac{m\\cdot g}{l}$",
+        "eingesetzt in $T=2\\pi\\cdot\\sqrt{\\frac{m}{D}}$: $T=2\\pi\\cdot\\sqrt{\\frac{m\\cdot l}{m\\cdot g}}=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$",
+        "die Masse kürzt sich: Rücktreibende Kraft und Trägheit wachsen beide mit $m$",
+        "Feder- und Fadenpendel folgen also demselben Prinzip; nur entsteht die rücktreibende Kraft einmal aus der Feder, einmal aus der Gewichtskraft"
+       ]
+      },
+      {
+       "id": "c5-g-3-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine mit Wasser gefüllte Flasche hängt als Pendelkörper an einer Schnur; unten läuft das Wasser langsam aus. Die Periodendauer wird zuerst größer und dann wieder kleiner. Deuten Sie die Beobachtung.",
+       "e": [
+        "die abnehmende Masse ist nicht die Ursache, sie beeinflusst die Periodendauer nicht",
+        "entscheidend ist der Schwerpunkt: Läuft das Wasser aus, sinkt der Schwerpunkt von Flasche und Wasser zunächst nach unten – die Pendellänge wird größer, $T$ wächst",
+        "ist nur noch wenig Wasser übrig, bestimmt die leere Flasche den Schwerpunkt; er wandert zurück zur Flaschenmitte, $T$ wird wieder kleiner",
+        "am Ende ist die Periodendauer wie am Anfang"
+       ]
+      },
+      {
+       "id": "c5-g-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Pendel an einer leichten, steifen Stange wird fast bis senkrecht nach oben ausgelenkt und losgelassen. Beurteilen Sie seine Periodendauer im Vergleich zu $T=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$.",
+       "e": [
+        "sie ist viel größer als nach der Gleichung",
+        "fast oben zeigt die Gewichtskraft beinahe längs der Stange; die rücktreibende Kraft ist dort sehr klein, das Pendel kommt nur sehr langsam in Gang",
+        "genau oben steht es im labilen Gleichgewicht und bliebe stehen: $T$ würde unendlich groß",
+        "die Gleichung gilt nur für kleine Auslenkungen, bei denen die rücktreibende Kraft proportional zur Auslenkung ist"
+       ]
+      },
+      {
+       "id": "c5-g-3-4",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Galilei soll im Dom von Pisa mit seinem Puls festgestellt haben, dass ein schwingender Kronleuchter für große und kleine Ausschläge gleich lange braucht. Beurteilen Sie diese Beobachtung.",
+       "e": [
+        "für kleine Ausschläge zutreffend: Bis etwa $10^\\circ$ ist die Periodendauer um weniger als $0{,}2\\,\\%$ größer – das bemerkt man mit dem Puls nicht",
+        "für große Ausschläge nicht exakt: Bei $40^\\circ$ ist die Periodendauer etwa $3\\,\\%$ größer",
+        "der Puls ist eine ungenaue Uhr (schwankt, z. B. bei Aufregung); er reicht nur für einen groben Vergleich",
+        "der Kronleuchter ist kein punktförmiger Körper; für die Aussage über die Amplitude spielt das bei kleinen Ausschlägen aber keine Rolle"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c5-g-x-1",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Sie untersuchen den Einfluss der Masse auf die Periodendauer. Begründen Sie, warum gleich große Kugeln aus Holz und Stahl dafür besser geeignet sind als verschieden große Hakenmassen.",
+       "e": [
+        "verschieden große Körper haben ihren Schwerpunkt an verschiedenen Stellen: Mit der Masse ändert sich dann auch die Pendellänge",
+        "die Wirkungen von Masse und Länge wären vermischt",
+        "gleich große Kugeln: gleiche Pendellänge, nur die Masse ist verschieden",
+        "die leichte Holzkugel wird durch die Luft stärker gedämpft; die Periodendauer ändert das bei kurzer Messdauer kaum"
+       ]
+      },
+      {
+       "id": "c5-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe lässt das Pendel aus $30^\\circ$ los, damit man die Umkehrpunkte gut sieht, und bestimmt daraus $g$. Beurteilen Sie das Vorgehen.",
+       "e": [
+        "die Gleichung $T=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$ gilt nur für kleine Auslenkungen",
+        "bei $30^\\circ$ ist $T$ etwa $1{,}7\\,\\%$ größer; das ist eine systematische Abweichung, die auch viele Wiederholungen nicht beseitigen",
+        "der berechnete Wert für $g$ wird dadurch etwa $3{,}4\\,\\%$ zu klein",
+        "besser: höchstens etwa $10^\\circ$ auslenken und über mehrere Perioden messen"
+       ]
+      },
+      {
+       "id": "c5-g-x-3",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Sie messen mit einer Lichtschranke, die bei jedem Durchgang des Pendelkörpers durch die Ruhelage ein Signal gibt. Erläutern Sie, worauf Sie bei der Auswertung achten müssen.",
+       "e": [
+        "je Periode gibt es zwei Durchgänge: Der Abstand zweier Signale ist $\\frac{T}{2}$",
+        "die Lichtschranke muss genau in der Ruhelage sitzen, sonst sind die Abstände abwechselnd länger und kürzer",
+        "besser über viele Signale mitteln oder nur jedes zweite Signal verwenden",
+        "der Pendelkörper muss den Lichtstrahl bei jedem Durchgang sicher unterbrechen"
+       ]
+      },
+      {
+       "id": "c5-g-x-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Beschreiben Sie, worauf Sie beim Aufbau achten, damit das Fadenpendel sauber in einer Schwingungsebene schwingt.",
+       "e": [
+        "Aufhängung an zwei Fäden in V-Form (bifilar): Das Pendel kann nur in einer Ebene schwingen und sich nicht drehen",
+        "Stativ fest und starr, damit die Aufhängung nicht mitschwingt",
+        "auslenken und ohne Stoß loslassen, z. B. aus der Ruhe heraus mit straffem Faden",
+        "dünner, kaum dehnbarer Faden und ein kleiner, schwerer Pendelkörper"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Feder- und Fadenpendel",
+   "titel": "Experimente zu Feder- und Fadenpendel",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c6-g-1-1",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, warum man bei einer Dreifachmessung den Mittelwert und zusätzlich die Standardabweichung angibt.",
+       "e": [
+        "Einzelmessungen streuen zufällig, z. B. durch die Reaktionszeit beim Stoppen",
+        "der Mittelwert gleicht zufällige Abweichungen teilweise aus und ist der beste Schätzwert",
+        "die Standardabweichung gibt an, wie stark die Werte streuen – ein Maß für die Unsicherheit",
+        "systematische Fehler (z. B. falsch gemessene Pendellänge) beseitigt auch der Mittelwert nicht"
+       ]
+      },
+      {
+       "id": "c6-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie den Aufbau eines Kurzprotokolls zu einem Pendelexperiment.",
+       "e": [
+        "Aufbau: Skizze mit festen Parametern, Einflussgröße (wird verändert) und Messgröße",
+        "Theorie: verwendete Gleichungen, z. B. $T=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$",
+        "Ergebnisse: Messwerte als Mehrfachbestimmung mit Mittelwert und Standardabweichung, ggf. Diagramm",
+        "Auswertung: Vergleich mit der Theorie und Einschätzung der Messabweichungen"
+       ]
+      },
+      {
+       "id": "c6-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie am Beispiel $T=2\\pi\\cdot\\sqrt{\\frac{l}{g}}$, was man unter Linearisierung versteht.",
+       "e": [
+        "man wählt die Achsen so, dass der erwartete Zusammenhang eine Ursprungsgerade ergibt",
+        "hier: $T^2=\\frac{4\\pi^2}{g}\\cdot l$, also $T^2$ über $l$ auftragen",
+        "ob Punkte auf einer Geraden liegen, sieht man sofort; eine Wurzelkurve lässt sich mit bloßem Auge kaum von anderen Kurven unterscheiden",
+        "aus der Steigung $\\frac{4\\pi^2}{g}$ lässt sich $g$ bestimmen"
+       ]
+      },
+      {
+       "id": "c6-g-1-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Geben Sie an, welche Größen Sie konstant halten, wenn Sie den Einfluss der Pendellänge auf die Periodendauer eines Fadenpendels untersuchen.",
+       "e": [
+        "Pendelkörper (Masse, Größe)",
+        "Anfangsauslenkung: klein und immer gleich",
+        "Ort, also die Fallbeschleunigung",
+        "Messverfahren, z. B. immer die Zeit für 10 Perioden"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-g-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Sie untersuchen mit derselben Masse Federn verschiedener Härte. Geben Sie an, wie Sie die Messwerte auftragen, damit eine Ursprungsgerade entsteht.",
+       "e": [
+        "aus $T=2\\pi\\cdot\\sqrt{\\frac{m}{D}}$ folgt $T^2=4\\pi^2\\cdot m\\cdot\\frac{1}{D}$",
+        "$T^2$ über $\\frac{1}{D}$ auftragen",
+        "die Steigung ist $4\\pi^2\\cdot m$; daraus lässt sich die schwingende Masse bestimmen",
+        "gleichwertig: $\\frac{1}{T^2}$ über $D$ mit der Steigung $\\frac{1}{4\\pi^2\\cdot m}$"
+       ]
+      },
+      {
+       "id": "c6-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Gruppe misst die Zeit für 10 Perioden, zählt beim Starten der Stoppuhr aber schon „eins“. Erläutern Sie die Folgen für das Ergebnis.",
+       "e": [
+        "bis „zehn“ sind nur 9 Perioden vergangen",
+        "geteilt durch 10 wird die Periodendauer um $10\\,\\%$ zu klein",
+        "ein daraus berechnetes $g=\\frac{4\\pi^2\\cdot l}{T^2}$ wird etwa $23\\,\\%$ zu groß",
+        "richtig: beim Start „null“ zählen; der Fehler ist systematisch, Wiederholungen decken ihn nicht auf"
+       ]
+      },
+      {
+       "id": "c6-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Gruppe trägt $T$ über $l$ auf, erhält eine gekrümmte Kurve und folgert: „Zwischen $T$ und $l$ gibt es keinen einfachen Zusammenhang.“ Beurteilen Sie diese Folgerung.",
+       "e": [
+        "falsch: Auch eine gekrümmte Kurve kann einen einfachen Zusammenhang zeigen, hier $T\\sim\\sqrt{l}$",
+        "prüfen durch Linearisierung: $T^2$ über $l$ ergibt eine Ursprungsgerade",
+        "oder durch einen Vergleich: Vierfache Länge ergibt doppelte Periodendauer"
+       ]
+      },
+      {
+       "id": "c6-g-2-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, warum man die Federhärte besser aus einer Messreihe mit mehreren Massen bestimmt als aus einer einzigen Messung.",
+       "e": [
+        "die Ausgleichsgerade im $T^2$-$m$-Diagramm mittelt über alle Messpunkte; Ausreißer fallen auf",
+        "man sieht, ob das Modell überhaupt gilt (liegen die Punkte auf einer Geraden?)",
+        "systematische Einflüsse wie eine mitschwingende Federmasse verschieben nur den Achsenabschnitt; die Steigung $\\frac{4\\pi^2}{D}$ bleibt davon unberührt",
+        "eine Einzelmessung geht schneller, ist aber anfälliger für zufällige und systematische Fehler"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Je mehr Perioden man am Stück misst, desto genauer – am besten misst man 200 Perioden.“",
+       "e": [
+        "im Kern richtig: Der Fehler beim Starten und Stoppen verteilt sich auf mehr Perioden",
+        "aber: Durch die Dämpfung wird die Amplitude klein, die Durchgänge sind schwer zu erkennen",
+        "bei langem Zählen steigt die Gefahr, sich zu verzählen; ein Zählfehler ist bei 200 Perioden immerhin $0{,}5\\,\\%$",
+        "sinnvoll: etwa 10 bis 20 Perioden und dafür mehrere Wiederholungen"
+       ]
+      },
+      {
+       "id": "c6-g-3-2",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Ein Schüler bestimmt mit einem Fadenpendel $g=9{,}6\\,\\mathrm{m/s^2}$ und folgert: „Im Klassenraum ist die Fallbeschleunigung kleiner als im Lehrbuch.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Folgerung ist nicht haltbar: In Deutschland weicht $g$ von Ort zu Ort nur um Promille von $9{,}81\\,\\mathrm{m/s^2}$ ab, hier sind es rund $2\\,\\%$",
+        "naheliegender sind Messabweichungen: Pendellänge nicht bis zum Schwerpunkt gemessen, zu große Auslenkung (macht $T$ größer und $g$ kleiner), Zählfehler, Reaktionszeit",
+        "zuerst prüfen, ob die Abweichung innerhalb der Messunsicherheit liegt",
+        "erst eine sorgfältig wiederholte Messung mit kleiner Unsicherheit könnte eine echte Abweichung belegen"
+       ]
+      },
+      {
+       "id": "c6-g-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "FW",
+       "f": "Eine Gruppe trägt beim Federpendel $T$ über $\\sqrt{m}$ auf statt $T^2$ über $m$. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "möglich: Auch $T=\\frac{2\\pi}{\\sqrt{D}}\\cdot\\sqrt{m}$ ergibt eine Ursprungsgerade, die Steigung ist $\\frac{2\\pi}{\\sqrt{D}}$",
+        "daraus $D=\\frac{4\\pi^2}{k^2}$ mit der Steigung $k$",
+        "Nachteil: Schwingt die Feder mit, gilt $T^2=\\frac{4\\pi^2}{D}\\cdot(m+m_0)$ – im $T^2$-$m$-Diagramm bleibt das eine Gerade mit Achsenabschnitt, im $T$-$\\sqrt{m}$-Diagramm entsteht eine leichte Krümmung",
+        "$T^2$ über $m$ ist deshalb leichter auszuwerten und zu deuten"
+       ]
+      },
+      {
+       "id": "c6-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Eine Pendelsimulation ersetzt das Experiment, weil sie viel genauere Werte liefert.“",
+       "e": [
+        "die Simulation rechnet mit einem Modell; sie zeigt, was aus dem Modell folgt, prüft aber nicht, ob die Natur sich so verhält",
+        "Stärken: schnell, ohne Messfehler, Größen wie $g$ oder große Winkel lassen sich leicht verändern – gut zum Erkunden",
+        "nur das Experiment zeigt reale Effekte wie Dämpfung, mitschwingende Federmasse oder Messunsicherheiten",
+        "sinnvoll ist die Kombination: Hypothesen mit der Simulation entwickeln, im Experiment prüfen"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-g-x-1",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ihre drei Messungen für 10 Perioden ergeben $14{,}21\\,\\mathrm{s}$, $14{,}24\\,\\mathrm{s}$ und $14{,}19\\,\\mathrm{s}$; die Nachbargruppe erhält mit „derselben“ Pendellänge im Mittel $14{,}6\\,\\mathrm{s}$. Beurteilen Sie die Ergebnisse.",
+       "e": [
+        "Ihre Werte streuen kaum (etwa $\\pm0{,}03\\,\\mathrm{s}$): Die Messung ist präzise",
+        "der Unterschied von rund $0{,}4\\,\\mathrm{s}$ ist viel größer als diese Streuung – es muss eine systematische Ursache geben",
+        "mögliche Ursachen: verschieden gemessene Pendellänge (z. B. bis zur Kugelunterkante statt zum Schwerpunkt), deutlich größere Auslenkung",
+        "kleine Streuung heißt nicht automatisch richtiges Ergebnis"
+       ]
+      },
+      {
+       "id": "c6-g-x-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Die Trendlinie Ihres $T^2$-$l$-Diagramms lautet $T^2=4{,}05\\,\\frac{\\mathrm{s^2}}{\\mathrm{m}}\\cdot l+0{,}03\\,\\mathrm{s^2}$. Deuten Sie die beiden Zahlen.",
+       "e": [
+        "Steigung: $g=\\frac{4\\pi^2}{4{,}05\\,\\mathrm{s^2/m}}\\approx9{,}75\\,\\mathrm{m/s^2}$, nah am Literaturwert",
+        "Achsenabschnitt: Nach dem Modell müsste die Gerade durch den Ursprung gehen",
+        "ein positiver Achsenabschnitt passt zu einer systematisch zu kurz gemessenen Pendellänge, hier um etwa $\\frac{0{,}03}{4{,}05}\\,\\mathrm{m}\\approx7\\,\\mathrm{mm}$ (z. B. nur bis zur Kugeloberkante gemessen)",
+        "die Steigung und damit $g$ ist von diesem Längenfehler nicht betroffen"
+       ]
+      },
+      {
+       "id": "c6-g-x-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Sie haben Zeit für Messungen bei fünf Pendellängen. Begründen Sie, welche Längen Sie wählen.",
+       "e": [
+        "einen möglichst großen Bereich abdecken, z. B. von $0{,}20\\,\\mathrm{m}$ bis $1{,}20\\,\\mathrm{m}$",
+        "die Längen gleichmäßig verteilen, damit die Punkte im $T^2$-$l$-Diagramm die Gerade gut festlegen",
+        "bei kurzen Pendeln ist $T$ klein und der Stoppfehler relativ groß – dort mehr Perioden messen",
+        "nicht nur zwei Längen: Erst mehrere Punkte zeigen, ob überhaupt eine Gerade vorliegt"
+       ]
+      },
+      {
+       "id": "c6-g-x-4",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Sie könnten die Periodendauer statt mit der Handstoppuhr auch aus einem Video mit 30 Bildern pro Sekunde bestimmen. Beurteilen Sie, welches Verfahren genauer ist.",
+       "e": [
+        "Video: Jeder Zeitpunkt ist auf etwa $\\frac{1}{30}\\,\\mathrm{s}\\approx0{,}03\\,\\mathrm{s}$ genau, ohne Reaktionszeit",
+        "Handstoppuhr: Start und Stopp schwanken je um etwa $0{,}1$ bis $0{,}2\\,\\mathrm{s}$",
+        "über 10 Perioden gemessen sind beide brauchbar, das Video ist aber deutlich genauer",
+        "beim Video: Kamera fest montieren und Durchgänge durch die Ruhelage auswerten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Feder- und Fadenpendel",
+   "titel": "Energieumwandlungen beim Schwingen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c7-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Energieumwandlungen bei einem ungedämpften Fadenpendel während einer Periode.",
+       "e": [
+        "im Umkehrpunkt: nur Lageenergie (größte Höhe), keine Bewegungsenergie, $v=0$",
+        "auf dem Weg zur Ruhelage wird Lageenergie in Bewegungsenergie umgewandelt; in der Ruhelage ist alles Bewegungsenergie, $v$ ist maximal",
+        "danach wieder umgekehrt bis zum anderen Umkehrpunkt; in einer Periode geschieht das zweimal hin und zurück",
+        "die Summe beider Energien bleibt zu jedem Zeitpunkt gleich"
+       ]
+      },
+      {
+       "id": "c7-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie für ein ungedämpftes Federpendel, das in der Ruhelage startet, die Spannenergie und die Bewegungsenergie über der Zeit für eine Periode.",
+       "e": [
+        "Bewegungsenergie beginnt beim Höchstwert, Spannenergie bei null; beide schwanken gegenläufig zwischen null und der Gesamtenergie",
+        "jede Energiekurve hat zwei Maxima je Periode: Sie wiederholt sich nach $\\frac{T}{2}$",
+        "die Summe ist eine waagerechte Linie (Gesamtenergie)",
+        "beide Kurven werden nie negativ"
+       ]
+      },
+      {
+       "id": "c7-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Körper ($m=0{,}30\\,\\mathrm{kg}$) schwingt an einer Feder ($D=120\\,\\mathrm{N/m}$) mit $\\hat{y}=4{,}0\\,\\mathrm{cm}$. Bestimmen Sie mit dem Energiesatz seine Höchstgeschwindigkeit.",
+       "e": [
+        "$\\hat{v}=0{,}80\\,\\mathrm{m/s}$",
+        "Schwingungsenergie im Umkehrpunkt: $E=\\frac{1}{2}\\cdot D\\cdot\\hat{y}^2=\\frac{1}{2}\\cdot120\\,\\mathrm{N/m}\\cdot(0{,}040\\,\\mathrm{m})^2=0{,}096\\,\\mathrm{J}$",
+        "in der Ruhelage ist sie vollständig Bewegungsenergie: $\\hat{v}=\\sqrt{\\frac{2\\cdot E}{m}}=\\sqrt{\\frac{2\\cdot0{,}096\\,\\mathrm{J}}{0{,}30\\,\\mathrm{kg}}}$",
+        "Kontrolle: $\\hat{v}=\\hat{y}\\cdot\\omega=0{,}040\\,\\mathrm{m}\\cdot20\\,\\mathrm{s^{-1}}=0{,}80\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c7-g-1-4",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie mit dem Energiesatz, warum die Höchstgeschwindigkeit eines Fadenpendels nicht von der Masse des Pendelkörpers abhängt.",
+       "e": [
+        "$m\\cdot g\\cdot h=\\frac{1}{2}\\cdot m\\cdot\\hat{v}^2$ – die Masse steht auf beiden Seiten und kürzt sich",
+        "$\\hat{v}=\\sqrt{2\\cdot g\\cdot h}$ hängt nur von der Höhe des Umkehrpunkts über der Ruhelage ab",
+        "anschaulich: Ein doppelt so schwerer Körper hat doppelt so viel Lageenergie, braucht aber auch doppelt so viel Bewegungsenergie für dieselbe Geschwindigkeit"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für ein Federpendel mit $m=0{,}50\\,\\mathrm{kg}$, $D=50\\,\\mathrm{N/m}$ und $\\hat{y}=0{,}10\\,\\mathrm{m}$ setzt ein Schüler $\\frac{1}{2}\\cdot D\\cdot\\hat{y}=\\frac{1}{2}\\cdot m\\cdot\\hat{v}^2$ an und erhält $\\hat{v}\\approx3{,}2\\,\\mathrm{m/s}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Spannenergie ist $\\frac{1}{2}\\cdot D\\cdot\\hat{y}^2$, die Amplitude muss quadriert werden",
+        "die Einheitenkontrolle zeigt den Fehler: $\\mathrm{N/m}\\cdot\\mathrm{m}=\\mathrm{N}$ ist eine Kraft, keine Energie",
+        "richtig: $\\hat{v}=\\hat{y}\\cdot\\sqrt{\\frac{D}{m}}=0{,}10\\,\\mathrm{m}\\cdot10\\,\\mathrm{s^{-1}}=1{,}0\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c7-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei der halben Amplitude ist die Hälfte der Schwingungsenergie Bewegungsenergie.“",
+       "e": [
+        "falsch: Die Spannenergie wächst mit dem Quadrat der Auslenkung",
+        "bei $y=\\frac{\\hat{y}}{2}$ ist sie $\\left(\\frac{1}{2}\\right)^2=\\frac{1}{4}$ der Gesamtenergie, die Bewegungsenergie also $\\frac{3}{4}$",
+        "je zur Hälfte aufgeteilt ist die Energie erst bei $y=\\frac{\\hat{y}}{\\sqrt{2}}\\approx0{,}71\\cdot\\hat{y}$",
+        "deshalb ist der Oszillator bei halber Amplitude schon fast so schnell wie in der Ruhelage (etwa $87\\,\\%$ von $\\hat{v}$)"
+       ]
+      },
+      {
+       "id": "c7-g-2-3",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "In einem Diagramm sind über der Auslenkung $y$ die Spannenergie als Parabel und die Gesamtenergie als waagerechte Linie eingezeichnet. Erläutern Sie, was man daraus über die Bewegung des Oszillators ablesen kann.",
+       "e": [
+        "Bewegungsenergie bei jeder Auslenkung: senkrechter Abstand zwischen waagerechter Linie und Parabel",
+        "Umkehrpunkte: Schnittpunkte von Linie und Parabel, dort ist die Bewegungsenergie null",
+        "in der Ruhelage ($y=0$) ist der Abstand am größten: größte Geschwindigkeit",
+        "außerhalb der Schnittpunkte kann sich der Oszillator nicht aufhalten; eine höhere Linie (mehr Energie) ergibt eine größere Amplitude"
+       ]
+      },
+      {
+       "id": "c7-g-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Gleiter ($0{,}20\\,\\mathrm{kg}$) fährt mit $0{,}60\\,\\mathrm{m/s}$ gegen eine Pufferfeder ($D=45\\,\\mathrm{N/m}$) und wird zurückgeworfen. Bestimmen Sie die größte Stauchung der Feder.",
+       "e": [
+        "$4{,}0\\,\\mathrm{cm}$",
+        "die Bewegungsenergie $\\frac{1}{2}\\cdot m\\cdot v^2=0{,}036\\,\\mathrm{J}$ steckt im Umkehrpunkt vollständig in der Feder: $\\hat{y}=v\\cdot\\sqrt{\\frac{m}{D}}$",
+        "der Kontakt mit der Feder ist eine halbe Schwingung: Er dauert $\\frac{T}{2}=\\pi\\cdot\\sqrt{\\frac{m}{D}}\\approx0{,}21\\,\\mathrm{s}$, unabhängig von der Anfangsgeschwindigkeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Beim senkrecht hängenden Federpendel stimmt $E=\\frac{1}{2}\\cdot D\\cdot\\hat{y}^2$ nicht, weil zusätzlich Lageenergie umgewandelt wird.“",
+       "e": [
+        "die Formel stimmt, wenn man Spann- und Lageenergie zusammen betrachtet und die Auslenkung von der Ruhelage aus misst",
+        "die Spannenergie allein ändert sich anders, weil die Feder schon in der Ruhelage um $s_0=\\frac{m\\cdot g}{D}$ gedehnt ist",
+        "Rechnung mit $y$ nach unten gezählt: $\\frac{1}{2}\\cdot D\\cdot(s_0+y)^2-\\frac{1}{2}\\cdot D\\cdot s_0^2-m\\cdot g\\cdot y=\\frac{1}{2}\\cdot D\\cdot y^2$, weil $D\\cdot s_0=m\\cdot g$",
+        "die Schwerkraft verschiebt also nur die Ruhelage – wie bei der Periodendauer"
+       ]
+      },
+      {
+       "id": "c7-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Ein Federpendel, das schneller schwingt, hat mehr Energie.“",
+       "e": [
+        "nicht allgemein: $E=\\frac{1}{2}\\cdot D\\cdot\\hat{y}^2$ hängt von Federhärte und Amplitude ab, nicht direkt von der Frequenz",
+        "gleiche Feder, kleinere Masse: schwingt schneller, hat bei gleicher Amplitude aber gleich viel Energie",
+        "gleiche Masse und gleiche Amplitude: Dann gilt die Aussage, weil eine höhere Frequenz eine härtere Feder erfordert ($E=\\frac{1}{2}\\cdot m\\cdot\\hat{y}^2\\cdot\\omega^2$, also $E\\sim f^2$)",
+        "über die Energie entscheiden also Frequenz, Masse und Amplitude zusammen"
+       ]
+      },
+      {
+       "id": "c7-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein ungedämpftes Pendel wäre ein Perpetuum mobile.“",
+       "e": [
+        "nein: Ein Perpetuum mobile müsste dauernd Energie abgeben, ohne dass Energie zugeführt wird",
+        "das ungedämpfte Pendel behält nur seine Energie und wandelt sie zwischen zwei Formen um; es gibt nichts ab",
+        "entnimmt man Energie (z. B. für einen Antrieb), nimmt die Amplitude ab, bis das Pendel stillsteht",
+        "außerdem ist „ungedämpft“ eine Idealisierung: Reale Pendel verlieren durch Reibung ständig Energie"
+       ]
+      },
+      {
+       "id": "c7-g-3-4",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Ein Pendel an einer $0{,}50\\,\\mathrm{m}$ langen, leichten Stange wird in der Ruhelage immer kräftiger angestoßen. Bestimmen Sie die Geschwindigkeit, ab der es nicht mehr schwingt.",
+       "e": [
+        "es überschlägt sich, wenn die Bewegungsenergie für die Höhe $2\\cdot l$ reicht: $\\frac{1}{2}\\cdot m\\cdot v^2\\geq m\\cdot g\\cdot2\\cdot l$",
+        "$v\\geq\\sqrt{4\\cdot g\\cdot l}\\approx4{,}4\\,\\mathrm{m/s}$",
+        "darunter pendelt es hin und her (bei großer Amplitude nicht mehr harmonisch), darüber läuft es im Kreis um – periodisch, aber keine Schwingung mehr",
+        "an einem Faden braucht man mehr, weil der Faden oben gespannt bleiben muss"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Gedämpfte und erzwungene Schwingungen",
+   "titel": "Gedämpfte Schwingungen qualitativ",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c8-g-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erläutern Sie den Unterschied zwischen Schwingfall und Kriechfall.",
+       "e": [
+        "Schwingfall: schwache Dämpfung; der Oszillator schwingt mehrmals über die Ruhelage hinaus, die Amplitude nimmt dabei ab",
+        "Kriechfall: starke Dämpfung; der Oszillator kehrt ohne Überschwingen langsam in die Ruhelage zurück",
+        "in beiden Fällen wird die Schwingungsenergie durch Reibung umgewandelt"
+       ]
+      },
+      {
+       "id": "c8-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum ein frei schwingendes Pendel nach einiger Zeit zur Ruhe kommt.",
+       "e": [
+        "Luftreibung und Reibung in der Aufhängung wandeln Schwingungsenergie in innere Energie (Wärme) um",
+        "ohne Energiezufuhr nimmt die Schwingungsenergie deshalb ständig ab",
+        "mit der Energie nimmt die Amplitude ab, bis das Pendel in der Ruhelage stehen bleibt"
+       ]
+      },
+      {
+       "id": "c8-g-1-3",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Nennen Sie je ein technisches Beispiel, bei dem der Schwingfall erwünscht ist, und eines, bei dem der Kriechfall erwünscht ist.",
+       "e": [
+        "Schwingfall erwünscht: Gitarrensaite, Glocke, Stimmgabel – sie sollen lange nachklingen; Uhrpendel",
+        "Kriechfall erwünscht: Türschließer, Zeiger eines Messgeräts, Waage – sie sollen ohne Nachschwingen zur Ruhe kommen",
+        "Kriterium: Soll die Schwingung genutzt werden oder soll sie möglichst schnell verschwinden?"
+       ]
+      },
+      {
+       "id": "c8-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beschreiben Sie das $y$-$t$-Diagramm einer schwach gedämpften Schwingung.",
+       "e": [
+        "eine Schwingungskurve um die Zeitachse, deren Maxima und Minima immer kleiner werden",
+        "die Verbindungslinie der Maxima fällt zunächst schnell, dann immer langsamer",
+        "die Abstände zweier Maxima (die Periodendauer) bleiben praktisch gleich",
+        "die Kurve nähert sich der Zeitachse, also der Ruhelage"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-g-2-1",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Pendel verliert in jeder Periode $10\\,\\%$ seiner Schwingungsenergie. Bestimmen Sie, um wie viel Prozent seine Amplitude je Periode abnimmt.",
+       "e": [
+        "um etwa $5\\,\\%$",
+        "$E\\sim\\hat{y}^2$, also $\\hat{y}\\sim\\sqrt{E}$",
+        "$\\sqrt{0{,}90}\\approx0{,}95$: Die Amplitude sinkt je Periode auf etwa $95\\,\\%$"
+       ],
+       "fv": "Energie und Amplitude nehmen um denselben Prozentsatz ab."
+      },
+      {
+       "id": "c8-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Eine angeschlagene Stimmgabel klingt lauter, wenn man ihren Stiel auf eine Tischplatte drückt. Begründen Sie, dass sie dann kürzer nachklingt.",
+       "e": [
+        "die Tischplatte schwingt mit und strahlt viel mehr Schall ab als die Stimmgabel allein",
+        "pro Sekunde wird mehr Schwingungsenergie abgegeben – die Stimmgabel ist stärker gedämpft",
+        "die Anfangsenergie ist gleich, sie ist also schneller aufgebraucht",
+        "die Amplitude nimmt schneller ab: lauter, aber kürzer"
+       ]
+      },
+      {
+       "id": "c8-g-2-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Auto mit defekten Stoßdämpfern schaukelt nach einer Bodenwelle mehrmals nach. Erläutern Sie, welche Dämpfung intakte Stoßdämpfer bewirken sollen.",
+       "e": [
+        "defekt: Schwingfall – die Karosserie schwingt mehrmals nach, die Räder können kurz den Bodenkontakt verlieren (schlechteres Bremsen und Lenken)",
+        "intakt: starke Dämpfung nahe am Kriechfall – die Karosserie kehrt nach der Bodenwelle ohne Nachschwingen in die Ruhelage zurück",
+        "nicht zu stark: Sonst gibt die Federung bei Stößen kaum nach und die Fahrt wird hart",
+        "die Federn tragen das Auto, die Stoßdämpfer wandeln die Schwingungsenergie in Wärme um"
+       ]
+      },
+      {
+       "id": "c8-g-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Im Kriechfall schwingt der Körper ganz langsam, also mit einer sehr großen Periodendauer.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Im Kriechfall gibt es keine Schwingung und damit keine Periodendauer",
+        "der Körper überschreitet die Ruhelage nicht, sondern nähert sich ihr nur langsam an",
+        "„langsam“ beschreibt die Annäherung an die Ruhelage, nicht einen wiederkehrenden Vorgang"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie, ob man die Bewegung eines Uhrpendels mit dem Modell der ungedämpften harmonischen Schwingung beschreiben kann.",
+       "e": [
+        "für wenige Perioden gut: Die Dämpfung ist schwach, Amplitude und Periodendauer ändern sich von Schwingung zu Schwingung kaum",
+        "für ein frei schwingendes Pendel auf Dauer falsch: Die Amplitude nimmt ab, schließlich bleibt es stehen",
+        "in der Uhr ersetzt ein Antrieb (Gewicht oder Feder) bei jeder Schwingung die verlorene Energie; dann bleibt die Amplitude tatsächlich konstant",
+        "das Modell beschreibt also nicht das freie Pendel, wohl aber das Pendel in einer laufenden Uhr"
+       ]
+      },
+      {
+       "id": "c8-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Wenn die Amplitude in jeder Periode auf $90\\,\\%$ sinkt, schwingt das Pendel unendlich lange.“",
+       "e": [
+        "im Modell richtig: $0{,}9^n$ wird nie null",
+        "die Amplitude wird aber schnell klein: nach etwa 22 Perioden rund $10\\,\\%$, nach etwa 44 Perioden rund $1\\,\\%$",
+        "real hört die Schwingung auf: Bei winzigen Amplituden hält z. B. Haftreibung in der Aufhängung das Pendel fest, und die Schwingung ist nicht mehr messbar",
+        "das Modell mit festem Faktor je Periode gilt also nicht bis zu beliebig kleinen Amplituden"
+       ]
+      },
+      {
+       "id": "c8-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Dämpfung verringert nur die Amplitude, die Periodendauer bleibt immer gleich.“",
+       "e": [
+        "für schwache Dämpfung näherungsweise richtig: Die Periodendauer ändert sich kaum",
+        "bei stärkerer Dämpfung wird die Bewegung zusätzlich gebremst; die Periodendauer wird merklich größer",
+        "im Kriechfall gibt es gar keine Periodendauer mehr",
+        "das Wort „immer“ macht die Aussage falsch"
+       ]
+      },
+      {
+       "id": "c8-g-3-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin meint: „Im Kriechfall geht keine Energie verloren, weil der Körper ja gar nicht schwingt.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Auch im Kriechfall hat der ausgelenkte Körper anfangs Spannenergie bzw. Lageenergie",
+        "am Ende ruht er in der Ruhelage, die Schwingungsenergie ist null",
+        "die gesamte Energie wurde durch Reibung in innere Energie umgewandelt – wie im Schwingfall, nur ohne Überschwingen",
+        "„verloren“ heißt nur: nicht mehr als Schwingungsenergie verfügbar; insgesamt bleibt die Energie erhalten"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

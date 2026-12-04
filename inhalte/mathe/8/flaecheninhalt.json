@@ -1,0 +1,2371 @@
+{
+ "fach": "mathe",
+ "stufe": "8",
+ "titel": "Flächeninhalt ebener Figuren",
+ "quelle": "Lerntheke 8/flaecheninhalt (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Dreiecke und Vierecke unterscheiden",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, wie man Dreiecke nach ihren Winkeln und wie man sie nach ihren Seiten einteilt.",
+       "e": [
+        "Nach Winkeln: spitzwinklig (alle Winkel kleiner als 90°), rechtwinklig (ein Winkel genau 90°), stumpfwinklig (ein Winkel größer als 90°)",
+        "nach Seiten: allgemein (keine gleich langen Seiten), gleichschenklig (mindestens zwei gleich lange Seiten), gleichseitig (alle drei Seiten gleich lang)",
+        "jedes Dreieck bekommt aus beiden Einteilungen je einen Namen, z. B. rechtwinklig-gleichschenklig"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Entscheide, welche Art von Dreieck $A(0\\mid 0)$, $B(6\\mid 0)$ und $C(3\\mid 3)$ bilden.",
+       "e": [
+        "Gleichschenklig-rechtwinklig",
+        "$C$ liegt genau über der Mitte von $AB$: $AC$ und $BC$ sind gleich lang, die Gerade $x=3$ ist Symmetrieachse",
+        "$AC$ und $BC$ laufen schräg durch die Kästchen (je 3 nach rechts bzw. links und 3 nach oben), also unter 45° zur $x$-Achse",
+        "damit $\\alpha=\\beta=45°$ und $\\gamma=180°-45°-45°=90°$"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Gib an, wie viele Symmetrieachsen ein allgemeines, ein gleichschenkliges und ein gleichseitiges Dreieck haben.",
+       "e": [
+        "Allgemeines Dreieck: keine",
+        "gleichschenkliges Dreieck: eine – sie geht durch die Spitze und die Mitte der Basis",
+        "gleichseitiges Dreieck: drei – durch jede Ecke und die Mitte der gegenüberliegenden Seite",
+        "Symmetrieachsen und gleich lange Seiten hängen zusammen: Jede Achse spiegelt zwei Seiten aufeinander"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit dem Geodreieck prüfst, ob ein gezeichnetes Viereck ein Rechteck ist.",
+       "e": [
+        "Die Winkel an den Ecken prüfen: Ein Rechteck hat vier rechte Winkel",
+        "dazu die Mittellinie des Geodreiecks auf eine Seite legen und prüfen, ob die Nachbarseite auf einer Linie des Geodreiecks liegt",
+        "es reichen drei rechte Winkel – der vierte ist dann wegen der Winkelsumme 360° auch 90°",
+        "zusätzlich die Seiten messen, ob es sogar ein Quadrat ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Lea ordnet Dreiecke in vier Gruppen: spitzwinklig, rechtwinklig, stumpfwinklig und gleichschenklig. Erkläre, was an ihrer Einteilung nicht stimmt.",
+       "e": [
+        "Sie vermischt zwei verschiedene Merkmale: Winkel und Seiten",
+        "ein Dreieck kann dadurch in zwei Gruppen gehören, z. B. ein Dreieck mit 45°, 45° und 90° ist rechtwinklig und gleichschenklig",
+        "richtig: zwei getrennte Einteilungen (nach Winkeln und nach Seiten), jedes Dreieck bekommt aus jeder Einteilung genau einen Namen"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein stumpfwinkliges Dreieck hat nie eine Symmetrieachse.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: ein Dreieck mit den Winkeln 30°, 30° und 120°",
+        "es ist stumpfwinklig und gleichschenklig, die Symmetrieachse geht durch die Ecke mit dem 120°-Winkel",
+        "die Symmetrie hängt an den Seiten (gleichschenklig), nicht daran, ob ein Winkel stumpf ist"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Begründe mithilfe der Dreiecksart des Geodreiecks, dass seine Mittellinie senkrecht auf der langen Kante steht.",
+       "e": [
+        "Das Geodreieck ist gleichschenklig-rechtwinklig: zwei gleich lange kurze Kanten, an der langen Kante zwei 45°-Winkel",
+        "die Mittellinie geht von der Ecke mit dem rechten Winkel zur Mitte der langen Kante – das ist die Symmetrieachse",
+        "die Spiegelung an der Achse bildet die lange Kante auf sich selbst ab, deshalb schneidet die Achse sie senkrecht",
+        "deshalb kann man mit Mittellinie und langer Kante Senkrechte zeichnen"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Zimmermann will prüfen, ob ein dreieckiger Giebel symmetrisch ist. Er hat nur ein Maßband. Beschreibe, was er messen muss.",
+       "e": [
+        "Er misst die beiden schrägen Kanten von der Spitze bis zu den unteren Ecken",
+        "sind sie gleich lang, ist der Giebel ein gleichschenkliges Dreieck und damit symmetrisch",
+        "die Symmetrieachse geht dann durch die Spitze und die Mitte der unteren Kante",
+        "Annahme: Die Kanten sind gerade"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Dreiecke werden nach Winkeln (spitz-, recht-, stumpfwinklig) und nach Seiten (allgemein, gleichschenklig, gleichseitig) eingeteilt. Untersuche, welche der neun Kombinationen möglich sind.",
+       "e": [
+        "Möglich sind sieben, unmöglich sind rechtwinklig-gleichseitig und stumpfwinklig-gleichseitig",
+        "ein gleichseitiges Dreieck hat drei gleich große Winkel, also je 60° – es ist immer spitzwinklig",
+        "gleichschenklig geht mit allen Winkelarten: 70°, 70°, 40° · 45°, 45°, 90° · 30°, 30°, 120°",
+        "allgemein ebenfalls: 50°, 60°, 70° · 30°, 60°, 90° · 20°, 40°, 120°"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Bei einem gleichschenkligen Dreieck mit $5\\,\\mathrm{cm}$ langen Schenkeln wird der Winkel an der Spitze von sehr klein bis fast 180° immer größer. Beschreibe, wie sich die Dreiecksart dabei verändert.",
+       "e": [
+        "Es bleibt immer gleichschenklig, die Basiswinkel sind gleich groß: je $(180°-\\text{Spitzenwinkel}):2$",
+        "unter 90° spitzwinklig; bei genau 60° sogar gleichseitig (Basis auch $5\\,\\mathrm{cm}$)",
+        "bei 90° rechtwinklig (Basiswinkel je 45°), darüber stumpfwinklig",
+        "kurz vor 180° werden die Basiswinkel fast 0°, das Dreieck wird ganz flach, die Basis fast $10\\,\\mathrm{cm}$ lang"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Es gibt Dreiecke mit genau zwei Symmetrieachsen.“",
+       "e": [
+        "Falsch: Ein Dreieck hat 0, 1 oder 3 Symmetrieachsen",
+        "jede Symmetrieachse geht durch eine Ecke und spiegelt die beiden Seiten an dieser Ecke aufeinander – sie sind gleich lang",
+        "zwei Achsen an zwei Ecken machen alle drei Seiten gleich lang",
+        "dann ist das Dreieck gleichseitig und hat sofort auch die dritte Achse"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beim Dreieck gilt: Sind alle Winkel gleich groß, sind auch alle Seiten gleich lang. Untersuche, ob das auch beim Viereck gilt.",
+       "e": [
+        "Nein",
+        "vier gleich große Winkel sind je 90° (360° : 4) – das ist jedes Rechteck, z. B. $6\\,\\mathrm{cm}$ mal $2\\,\\mathrm{cm}$",
+        "umgekehrt gilt es auch nicht: Vier gleich lange Seiten ergeben eine Raute, deren Winkel verschieden sein können",
+        "nur das Quadrat hat gleich lange Seiten und gleich große Winkel; beim Dreieck legen die Seiten die Winkel fest, beim Viereck nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Längen- und Flächeneinheiten umrechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Erkläre, warum die Umrechnungszahl zwischen benachbarten Flächeneinheiten 100 ist, zwischen benachbarten Längeneinheiten aber 10.",
+       "e": [
+        "$1\\,\\mathrm{cm}=10\\,\\mathrm{mm}$: Längen unterscheiden sich um den Faktor 10",
+        "$1\\,\\mathrm{cm^2}$ ist ein Quadrat mit $10\\,\\mathrm{mm}$ Seitenlänge",
+        "es passen 10 Reihen mit je 10 Quadraten von $1\\,\\mathrm{mm^2}$ hinein: $10\\cdot 10=100$",
+        "Länge und Breite werden beide umgerechnet, deshalb steckt der Faktor 10 zweimal drin"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Gib zu den Einheiten $\\mathrm{mm^2}$, $\\mathrm{cm^2}$, $\\mathrm{m^2}$ und $\\mathrm{ha}$ je eine Fläche aus dem Alltag an, die ungefähr so groß ist.",
+       "e": [
+        "$1\\,\\mathrm{mm^2}$: ein Kästchen auf Millimeterpapier, ein Stecknadelkopf",
+        "$1\\,\\mathrm{cm^2}$: ein kleiner Fingernagel",
+        "$1\\,\\mathrm{m^2}$: ein Quadrat aus vier Metern Zollstock, etwa eine kleine Tischplatte",
+        "$1\\,\\mathrm{ha}$: ein Quadrat mit $100\\,\\mathrm{m}$ Seitenlänge, etwas größer als ein Fußballfeld"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie man $3{,}5\\,\\mathrm{dm^2}$ in $\\mathrm{cm^2}$ und in $\\mathrm{m^2}$ umrechnet.",
+       "e": [
+        "$3{,}5\\,\\mathrm{dm^2}=350\\,\\mathrm{cm^2}=0{,}035\\,\\mathrm{m^2}$",
+        "zur kleineren Einheit $\\mathrm{cm^2}$: mal 100, das Komma rückt zwei Stellen nach rechts",
+        "zur größeren Einheit $\\mathrm{m^2}$: durch 100, das Komma rückt zwei Stellen nach links"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Auf Millimeterpapier ist ein Rechteck mit $3\\,\\mathrm{cm}$ Länge und $2\\,\\mathrm{cm}$ Breite gezeichnet. Gib an, wie viele Millimeterkästchen es bedeckt.",
+       "e": [
+        "600 Kästchen",
+        "$30\\,\\mathrm{mm}$ mal $20\\,\\mathrm{mm}$: $30\\cdot 20=600$",
+        "also $600\\,\\mathrm{mm^2}=6\\,\\mathrm{cm^2}$ – jedes Zentimeterquadrat enthält 100 Millimeterkästchen"
+       ],
+       "fv": "„60 Kästchen“ – nur mit dem Faktor 10 gerechnet."
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Rechteck ist $2\\,\\mathrm{m}$ lang und $50\\,\\mathrm{cm}$ breit. Tom rechnet $2\\cdot 50=100$ und schreibt $100\\,\\mathrm{m^2}$. Erkläre seinen Fehler.",
+       "e": [
+        "Er multipliziert Zahlen mit verschiedenen Einheiten ($\\mathrm{m}$ und $\\mathrm{cm}$)",
+        "richtig: erst gleiche Einheiten, $2\\,\\mathrm{m}\\cdot 0{,}5\\,\\mathrm{m}=1\\,\\mathrm{m^2}$",
+        "oder $200\\,\\mathrm{cm}\\cdot 50\\,\\mathrm{cm}=10\\,000\\,\\mathrm{cm^2}=1\\,\\mathrm{m^2}$",
+        "sein Ergebnis ist 100-mal zu groß"
+       ]
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Baugrundstück ist $0{,}06\\,\\mathrm{ha}$ groß. Ein Haus mit Garten braucht ein Rechteck von $20\\,\\mathrm{m}$ mal $25\\,\\mathrm{m}$. Beurteile, ob das Grundstück reicht.",
+       "e": [
+        "$0{,}06\\,\\mathrm{ha}=0{,}06\\cdot 10\\,000\\,\\mathrm{m^2}=600\\,\\mathrm{m^2}$",
+        "gebraucht werden $20\\cdot 25=500\\,\\mathrm{m^2}$ – von der Fläche her reicht es",
+        "aber die Form muss passen: Ein Grundstück mit $15\\,\\mathrm{m}$ mal $40\\,\\mathrm{m}$ hat auch $600\\,\\mathrm{m^2}$, ist aber zu schmal",
+        "also zusätzlich Länge und Breite des Grundstücks prüfen"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K6",
+       "f": "Ein Bild ist $30\\,\\mathrm{cm}$ lang und $20\\,\\mathrm{cm}$ breit. Zeige, dass du dasselbe Ergebnis erhältst, wenn du die Seiten vorher in $\\mathrm{m}$ umrechnest.",
+       "e": [
+        "In $\\mathrm{cm}$: $30\\cdot 20=600\\,\\mathrm{cm^2}$",
+        "in $\\mathrm{m}$: $0{,}3\\cdot 0{,}2=0{,}06\\,\\mathrm{m^2}$",
+        "$0{,}06\\,\\mathrm{m^2}=0{,}06\\cdot 10\\,000\\,\\mathrm{cm^2}=600\\,\\mathrm{cm^2}$ – dieselbe Fläche",
+        "man kann vorher oder nachher umrechnen, wichtig ist nur: beide Seiten in derselben Einheit"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Bei Flächeneinheiten ist die Umrechnungszahl immer 100.“",
+       "e": [
+        "Nur zwischen benachbarten Einheiten: $\\mathrm{mm^2}\\to\\mathrm{cm^2}\\to\\mathrm{dm^2}\\to\\mathrm{m^2}$",
+        "zwischen $\\mathrm{m^2}$ und $\\mathrm{ha}$ ist sie $10\\,000$ (dazwischen liegt das Ar, $1\\,\\mathrm{a}=100\\,\\mathrm{m^2}$)",
+        "springt man über eine Einheit, z. B. von $\\mathrm{m^2}$ zu $\\mathrm{cm^2}$, ist sie $100\\cdot 100=10\\,000$",
+        "die Aussage ist also so nicht richtig"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, wie sich die Umrechnungszahl zwischen $\\mathrm{dm}$ und $\\mathrm{cm}$ ändert, wenn man von Längen zu Flächen und weiter zu Rauminhalten übergeht.",
+       "e": [
+        "Länge: $1\\,\\mathrm{dm}=10\\,\\mathrm{cm}$, Fläche: $1\\,\\mathrm{dm^2}=100\\,\\mathrm{cm^2}$, Rauminhalt: $1\\,\\mathrm{dm^3}=1\\,000\\,\\mathrm{cm^3}$",
+        "der Faktor 10 kommt je Richtung einmal vor: $10$, $10\\cdot 10$, $10\\cdot 10\\cdot 10$",
+        "die Hochzahl der Einheit zeigt, wie oft man mit 10 multipliziert",
+        "Grund: Ein Quadrat hat zwei Richtungen (Länge, Breite), ein Würfel drei (zusätzlich Höhe)"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Auf einem Plan im Maßstab $1:100$ ist ein Zimmer 100-mal kleiner als in Wirklichkeit.“",
+       "e": [
+        "Für Längen stimmt es, für den Flächeninhalt nicht",
+        "Länge und Breite werden je durch 100 geteilt, der Flächeninhalt also durch $100\\cdot 100=10\\,000$",
+        "Beispiel: $1\\,\\mathrm{m}$ in Wirklichkeit ist $1\\,\\mathrm{cm}$ auf dem Plan, also wird aus $1\\,\\mathrm{m^2}$ auf dem Plan $1\\,\\mathrm{cm^2}$",
+        "ein Zimmer mit $12\\,\\mathrm{m^2}$ ist auf dem Plan $12\\,\\mathrm{cm^2}$ groß"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Beurteile, ob alle 18 000 Menschen einer Kleinstadt gleichzeitig auf einer Fläche von $1\\,\\mathrm{ha}$ stehen könnten.",
+       "e": [
+        "$1\\,\\mathrm{ha}=10\\,000\\,\\mathrm{m^2}$",
+        "Annahme: dicht gedrängt passen etwa 2 bis 4 Menschen auf $1\\,\\mathrm{m^2}$",
+        "dann passen 20 000 bis 40 000 Menschen auf einen Hektar – die 18 000 hätten Platz, wenn auch eng",
+        "das Ergebnis hängt stark von der Annahme ab: mit Abstand (1 Mensch je Quadratmeter) reicht es nicht"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K2",
+       "f": "In einer Zeitung steht: „Der Wald ist $3\\,\\mathrm{km^2}$ groß – so groß wie 3 000 Fußballfelder.“ Ein Fußballfeld ist etwa $105\\,\\mathrm{m}$ lang und $68\\,\\mathrm{m}$ breit. Beurteile die Angabe.",
+       "e": [
+        "Die Angabe ist viel zu hoch: Es sind nur etwa 420 Fußballfelder",
+        "$1\\,\\mathrm{km^2}=1\\,000\\,\\mathrm{m}\\cdot 1\\,000\\,\\mathrm{m}=1\\,000\\,000\\,\\mathrm{m^2}$, also $3\\,\\mathrm{km^2}=3\\,000\\,000\\,\\mathrm{m^2}$",
+        "ein Fußballfeld: $105\\cdot 68=7\\,140\\,\\mathrm{m^2}$, und $3\\,000\\,000:7\\,140\\approx 420$",
+        "die Zeitung hat wohl nur $1\\,000\\,\\mathrm{m^2}$ je Feld gerechnet – wie bei Längen mit dem Faktor 1 000"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Umfang und Fläche von Rechteck und Quadrat",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel eines Bilderrahmens den Unterschied zwischen Umfang und Flächeninhalt.",
+       "e": [
+        "Umfang: die Länge der Rahmenleiste einmal ringsherum, eine Länge (z. B. in $\\mathrm{cm}$)",
+        "Flächeninhalt: wie groß die Glasscheibe ist, die hineinpasst – gemessen in Einheitsquadraten (z. B. $\\mathrm{cm^2}$)",
+        "der Umfang misst den Rand, der Flächeninhalt das Innere"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe am Beispiel eines Rechtecks mit $5\\,\\mathrm{cm}$ Länge und $3\\,\\mathrm{cm}$ Breite, warum man den Flächeninhalt mit Länge mal Breite berechnet.",
+       "e": [
+        "Man legt das Rechteck mit Quadraten von $1\\,\\mathrm{cm^2}$ aus",
+        "in eine Reihe passen 5 Quadrate, und es gibt 3 Reihen",
+        "also $3\\cdot 5=15$ Quadrate, $A=15\\,\\mathrm{cm^2}$",
+        "allgemein: Breite mal Länge zählt die Einheitsquadrate"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib zwei verschiedene Terme für den Umfang eines Rechtecks mit den Seitenlängen $a$ und $b$ an.",
+       "e": [
+        "$u=2a+2b$ oder $u=2\\cdot(a+b)$ (auch $a+b+a+b$)",
+        "beide Terme sind gleichwertig: Distributivgesetz",
+        "$2\\cdot(a+b)$: erst eine Länge und eine Breite, dann verdoppeln"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Bestimme Umfang und Flächeninhalt des Rechtecks mit den Ecken $A(-3\\mid -1)$, $B(2\\mid -1)$, $C(2\\mid 3)$ und $D(-3\\mid 3)$ (Einheit 1 cm).",
+       "e": [
+        "Länge $AB=2-(-3)=5\\,\\mathrm{cm}$, Breite $BC=3-(-1)=4\\,\\mathrm{cm}$",
+        "$u=2\\cdot 5+2\\cdot 4=18\\,\\mathrm{cm}$",
+        "$A=5\\cdot 4=20\\,\\mathrm{cm^2}$"
+       ],
+       "fv": "Länge als $2-3=-1$ statt $2-(-3)=5$ berechnet – bei negativen Koordinaten Kästchen abzählen."
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Quadrat hat den Umfang $36\\,\\mathrm{cm}$. Mia rechnet $36:2=18$ und gibt $18\\cdot 18=324\\,\\mathrm{cm^2}$ als Flächeninhalt an. Erkläre ihren Fehler.",
+       "e": [
+        "Sie teilt durch 2 statt durch 4 – das Quadrat hat vier gleich lange Seiten",
+        "richtig: Seitenlänge $36:4=9\\,\\mathrm{cm}$",
+        "Flächeninhalt $9\\cdot 9=81\\,\\mathrm{cm^2}$",
+        "Kontrolle: Ihr Quadrat hätte den Umfang $4\\cdot 18=72\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Quadrat hat denselben Umfang wie ein Rechteck mit $11\\,\\mathrm{cm}$ Länge und $5\\,\\mathrm{cm}$ Breite. Vergleiche die Flächeninhalte.",
+       "e": [
+        "Das Quadrat ist größer: $64\\,\\mathrm{cm^2}$ gegenüber $55\\,\\mathrm{cm^2}$",
+        "Umfang des Rechtecks: $2\\cdot 11+2\\cdot 5=32\\,\\mathrm{cm}$",
+        "Seitenlänge des Quadrats: $32:4=8\\,\\mathrm{cm}$, also $8\\cdot 8=64\\,\\mathrm{cm^2}$",
+        "Rechteck: $11\\cdot 5=55\\,\\mathrm{cm^2}$ – gleicher Umfang heißt nicht gleicher Flächeninhalt"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ole sagt: „Verdoppelt man Länge und Breite eines Rechtecks, verdoppeln sich Umfang und Flächeninhalt.“ Beurteile seine Aussage.",
+       "e": [
+        "Für den Umfang stimmt es, für den Flächeninhalt nicht",
+        "Beispiel $3\\,\\mathrm{cm}$ mal $2\\,\\mathrm{cm}$: $u=10\\,\\mathrm{cm}$, $A=6\\,\\mathrm{cm^2}$",
+        "verdoppelt $6\\,\\mathrm{cm}$ mal $4\\,\\mathrm{cm}$: $u=20\\,\\mathrm{cm}$, aber $A=24\\,\\mathrm{cm^2}$ – viermal so groß",
+        "beide Faktoren werden verdoppelt, also wird das Produkt mit $2\\cdot 2=4$ multipliziert; in das große Rechteck passen vier kleine"
+       ],
+       "fv": "Der Flächeninhalt wächst im selben Verhältnis wie die Seiten."
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein rechteckiges Zimmer ist $4{,}5\\,\\mathrm{m}$ lang und $3{,}2\\,\\mathrm{m}$ breit, die Tür ist $0{,}9\\,\\mathrm{m}$ breit. Bestimme, wie viel Meter Fußleiste man braucht.",
+       "e": [
+        "$14{,}5\\,\\mathrm{m}$",
+        "Umfang: $2\\cdot(4{,}5+3{,}2)=2\\cdot 7{,}7=15{,}4\\,\\mathrm{m}$",
+        "an der Tür keine Leiste: $15{,}4-0{,}9=14{,}5\\,\\mathrm{m}$",
+        "in der Praxis etwas mehr kaufen (Verschnitt an den Ecken)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Für ein rechteckiges Kaninchengehege stehen $20\\,\\mathrm{m}$ Zaun zur Verfügung. Untersuche, wie groß die Fläche des Geheges höchstens werden kann.",
+       "e": [
+        "Höchstens $25\\,\\mathrm{m^2}$, wenn das Gehege ein Quadrat mit $5\\,\\mathrm{m}$ Seitenlänge ist",
+        "Länge plus Breite ist immer $10\\,\\mathrm{m}$: $9\\cdot 1=9$, $8\\cdot 2=16$, $7\\cdot 3=21$, $6\\cdot 4=24$, $5\\cdot 5=25$",
+        "auch Zwischenwerte wie $5{,}5\\cdot 4{,}5=24{,}75$ bleiben darunter",
+        "je länger und schmaler, desto kleiner – ein ganz schmales Gehege hat fast keine Fläche"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Rechteck mit $6\\,\\mathrm{cm}$ Länge und $3\\,\\mathrm{cm}$ Breite hat den Umfang $18\\,\\mathrm{cm}$ und den Flächeninhalt $18\\,\\mathrm{cm^2}$. Tom sagt: „Umfang und Flächeninhalt sind hier gleich groß.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch: Nur die Maßzahlen stimmen überein, die Größen kann man nicht vergleichen",
+        "der Umfang ist eine Länge, der Flächeninhalt eine Fläche – verschiedene Einheiten",
+        "in $\\mathrm{mm}$ gerechnet: $u=180\\,\\mathrm{mm}$, aber $A=1\\,800\\,\\mathrm{mm^2}$ – die Zahlen sind nicht mehr gleich",
+        "die Gleichheit hängt also nur von der gewählten Einheit ab"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Maler berechnet die Wandfläche eines rechteckigen Zimmers ($4\\,\\mathrm{m}$ mal $3\\,\\mathrm{m}$, $2{,}5\\,\\mathrm{m}$ hoch) als Umfang des Bodens mal Raumhöhe. Beurteile sein Vorgehen.",
+       "e": [
+        "Richtig: $14\\,\\mathrm{m}\\cdot 2{,}5\\,\\mathrm{m}=35\\,\\mathrm{m^2}$",
+        "die vier Wände sind Rechtecke mit der Raumhöhe als Breite; nebeneinander gelegt ergeben sie ein großes Rechteck mit dem Umfang als Länge",
+        "Kontrolle: $2\\cdot 4\\cdot 2{,}5+2\\cdot 3\\cdot 2{,}5=20+15=35\\,\\mathrm{m^2}$",
+        "Grenzen: Fenster und Türen abziehen; schräge Wände (Dachschräge) passen nicht ins Modell"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Ein Quadrat mit $4\\,\\mathrm{cm}$ Seitenlänge wird in vier gleich große Quadrate zerschnitten. Untersuche, wie sich Flächeninhalt und Umfang aller Teile zusammen verändern.",
+       "e": [
+        "Der Flächeninhalt bleibt gleich: $4\\cdot 2\\cdot 2=16\\,\\mathrm{cm^2}$",
+        "der Umfang verdoppelt sich: $4\\cdot 8=32\\,\\mathrm{cm}$ statt $16\\,\\mathrm{cm}$",
+        "die beiden Schnitte ($2\\cdot 4\\,\\mathrm{cm}$) werden zu Rand, und zwar je zweimal",
+        "allgemein: Zerschneiden ändert den Flächeninhalt nie, den Umfang meist; bei 9 Teilquadraten wäre er dreimal so groß ($48\\,\\mathrm{cm}$)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Winkel und Winkelsummen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit dem Geodreieck einen Winkel von 130° zeichnest.",
+       "e": [
+        "Einen Schenkel zeichnen, der Anfangspunkt ist der Scheitel",
+        "das Geodreieck mit dem Nullpunkt der Mittellinie auf den Scheitel und mit der langen Kante auf den Schenkel legen",
+        "auf der Skala, die am Schenkel bei 0° beginnt, bis 130° zählen und dort markieren",
+        "Scheitel und Markierung verbinden; Kontrolle: Der Winkel muss stumpf aussehen"
+       ],
+       "fv": "Auf der falschen Skala abgelesen – dann entsteht ein Winkel von 50°."
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass die Winkelsumme in jedem Viereck 360° beträgt.",
+       "e": [
+        "Eine Diagonale teilt das Viereck in zwei Dreiecke",
+        "die Winkel beider Dreiecke bilden zusammen genau die vier Innenwinkel des Vierecks",
+        "jedes Dreieck hat die Winkelsumme 180°, also $2\\cdot 180°=360°$"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was Nebenwinkel sind und warum sie zusammen 180° ergeben.",
+       "e": [
+        "Nebenwinkel entstehen, wenn sich zwei Geraden schneiden: Sie liegen nebeneinander und haben einen Schenkel gemeinsam",
+        "ihre beiden anderen Schenkel liegen auf einer Geraden",
+        "zusammen bilden sie einen gestreckten Winkel, also 180°",
+        "Beispiel: Ist ein Winkel 65°, ist sein Nebenwinkel 115°"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, welchen Winkel die Zeiger einer Uhr um genau 4 Uhr einschließen.",
+       "e": [
+        "120°, ein stumpfer Winkel",
+        "das Zifferblatt hat 12 Stunden, also 360° : 12 = 30° je Stunde",
+        "der große Zeiger steht auf 12, der kleine auf 4: 4 · 30° = 120°"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Mia zeichnet in ein Viereck beide Diagonalen ein, erhält vier Dreiecke und schließt: „Die Winkelsumme im Viereck ist 4 · 180° = 720°.“ Erkläre ihren Fehler.",
+       "e": [
+        "Sie zählt auch die vier Winkel am Schnittpunkt der Diagonalen mit",
+        "diese Winkel sind keine Innenwinkel des Vierecks, sie liegen innen um einen Punkt herum und ergeben zusammen 360°",
+        "richtig: 720° − 360° = 360°"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass ein Dreieck nicht gleichzeitig einen rechten und einen stumpfen Winkel haben kann.",
+       "e": [
+        "Ein rechter und ein stumpfer Winkel sind zusammen schon mehr als 90° + 90° = 180°",
+        "für den dritten Winkel bliebe nichts oder weniger als nichts übrig",
+        "die Winkelsumme im Dreieck ist aber genau 180°",
+        "also hat jedes Dreieck höchstens einen Winkel ab 90° und mindestens zwei spitze Winkel"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimme die Winkelsumme in einem Fünfeck.",
+       "e": [
+        "540°",
+        "von einer Ecke aus zwei Diagonalen zeichnen: Das Fünfeck zerfällt in drei Dreiecke",
+        "die Winkel der drei Dreiecke ergeben zusammen die Innenwinkel des Fünfecks: 3 · 180° = 540°",
+        "wie beim Viereck (zwei Dreiecke, 360°) – je Ecke mehr kommt ein Dreieck dazu"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Leiter lehnt an einer senkrechten Hauswand und bildet mit dem waagerechten Boden einen Winkel von 70°. Bestimme den Winkel zwischen Leiter und Wand.",
+       "e": [
+        "20°",
+        "Leiter, Wand und Boden bilden ein Dreieck mit einem rechten Winkel zwischen Wand und Boden",
+        "180° − 90° − 70° = 20°",
+        "Annahme: Wand wirklich senkrecht, Boden waagerecht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Viereck hat höchstens zwei stumpfe Winkel, so wie ein Dreieck höchstens einen.“",
+       "e": [
+        "Falsch: Ein Viereck kann drei stumpfe Winkel haben, z. B. 100°, 100°, 100° und 60°",
+        "die Summe ist 360°, also gibt es dieses Viereck",
+        "vier stumpfe Winkel gehen nicht: Das wären mehr als 4 · 90° = 360°",
+        "beim Dreieck reichen schon zwei stumpfe nicht (mehr als 180°) – die Regel lässt sich nicht einfach übertragen"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Ein Viereck hat eine nach innen geknickte Ecke, es sieht aus wie eine Pfeilspitze. Untersuche, ob die Winkelsumme 360° auch hier gilt.",
+       "e": [
+        "Ja, auch hier sind es 360°",
+        "der Innenwinkel an der geknickten Ecke ist überstumpf, also größer als 180°",
+        "die Diagonale von dieser Ecke zur gegenüberliegenden Ecke liegt innen und teilt das Viereck in zwei Dreiecke (die andere Diagonale liegt außen)",
+        "Beispiel: 30°, 240°, 30° und 60°"
+       ],
+       "fv": "Die Diagonale außerhalb der Figur benutzen – dann passt die Zerlegung nicht."
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "K3",
+       "f": "Lina misst in einem gezeichneten Dreieck die Winkel 61°, 58° und 63°. Beurteile ihr Ergebnis.",
+       "e": [
+        "Die Summe ist 182° statt 180° – die Messungen sind etwas ungenau, aber brauchbar",
+        "beim Zeichnen und Ablesen sind etwa 1° je Winkel normal (Strichdicke, Geodreieck nicht genau angelegt)",
+        "das widerlegt die Winkelsumme nicht: Sie gilt für das exakte Dreieck",
+        "bei einer Abweichung von 10° oder mehr ist dagegen falsch gemessen (z. B. falsche Skala)"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Auf einem Globus bilden der Äquator und zwei Längenkreise, die sich am Nordpol im rechten Winkel treffen, ein Dreieck mit drei rechten Winkeln. Beurteile, ob das der Winkelsumme im Dreieck widerspricht.",
+       "e": [
+        "Kein Widerspruch: Die 180° gelten für Dreiecke in der Ebene mit geraden Seiten",
+        "auf der Kugel sind die Seiten gekrümmt, die Winkelsumme ist größer als 180°, hier 270°",
+        "für kleine Dreiecke, z. B. auf einem Schulhof, ist die Erde fast eben, die Winkelsumme fast genau 180°"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Dreiecke zeichnen, Lot fällen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie man ein Dreieck aus $a=5\\,\\mathrm{cm}$, $b=4\\,\\mathrm{cm}$ und $\\gamma=70°$ zeichnet.",
+       "e": [
+        "Planfigur: $\\gamma$ liegt bei $C$, zwischen den Seiten $a=BC$ und $b=AC$",
+        "Seite $a=5\\,\\mathrm{cm}$ von $C$ nach $B$ zeichnen, in $C$ den Winkel 70° antragen",
+        "auf dem freien Schenkel $4\\,\\mathrm{cm}$ abtragen: Das ist $A$; $A$ und $B$ verbinden",
+        "Kontrolle: $c\\approx 5{,}2\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man den Abstand eines Punktes von einer Geraden mit dem Lot misst.",
+       "e": [
+        "Der Abstand ist die kürzeste Verbindung vom Punkt zur Geraden",
+        "das ist die Strecke, die senkrecht auf der Geraden steht – das Lot",
+        "jede schräge Verbindung zur Geraden ist länger",
+        "nur so ist der Abstand eindeutig"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Erkläre, warum man beim Zeichnen eines Dreiecks aus drei Seiten einen Zirkel braucht.",
+       "e": [
+        "Nach der ersten Seite $AB$ muss $C$ von $A$ den Abstand $b$ und von $B$ den Abstand $a$ haben",
+        "alle Punkte mit dem Abstand $b$ von $A$ liegen auf dem Kreis um $A$ mit Radius $b$, entsprechend um $B$",
+        "$C$ ist der Schnittpunkt beider Kreise",
+        "mit dem Lineal allein findet man diesen Punkt nur durch Probieren"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Verfahren vergleichen",
+       "k": "K5",
+       "f": "Erkläre den Unterschied zwischen „ein Lot fällen“ und „eine Senkrechte errichten“.",
+       "e": [
+        "Beide Male entsteht eine Gerade, die senkrecht auf der gegebenen Geraden steht",
+        "Lot fällen: Der Punkt liegt außerhalb der Geraden, man zeichnet von ihm aus die Senkrechte bis zur Geraden",
+        "Senkrechte errichten: Der Punkt liegt auf der Geraden, die Senkrechte geht von dort aus",
+        "der Schnittpunkt des Lots mit der Geraden heißt Lotfußpunkt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Jan soll ein Dreieck aus $c=6\\,\\mathrm{cm}$, $b=4\\,\\mathrm{cm}$ und $\\alpha=50°$ zeichnen. Er zeichnet $c=AB$, trägt den 50°-Winkel bei $B$ an und zieht um $A$ einen Kreis mit $4\\,\\mathrm{cm}$. Der Kreis trifft den Schenkel nicht. Erkläre seinen Fehler.",
+       "e": [
+        "$\\alpha$ gehört zur Ecke $A$, nicht zu $B$",
+        "$\\alpha$ liegt zwischen $b=AC$ und $c=AB$: Winkel in $A$ antragen und auf dem Schenkel $4\\,\\mathrm{cm}$ abtragen (SWS) – das Dreieck gibt es",
+        "Jans Kreis ist zu klein: Der Schenkel bei $B$ ist überall mehr als $4\\,\\mathrm{cm}$ von $A$ entfernt",
+        "Kontrolle der richtigen Zeichnung: $a\\approx 4{,}6\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Messung beurteilen",
+       "k": "K1",
+       "f": "Zwei Schüler zeichnen dasselbe Dreieck und fällen das Lot von einer Ecke auf die gegenüberliegende Seite. Der eine misst 3,2 cm, der andere 3,4 cm. Beurteile, ob einer falsch gezeichnet hat.",
+       "e": [
+        "Beide Ergebnisse sind in Ordnung, 2 mm Unterschied sind beim Zeichnen normal",
+        "Ungenauigkeiten: Strichdicke, Winkel um etwa 1° falsch angetragen, Kreisschnittpunkt nicht genau getroffen",
+        "ein Lot, das nicht genau senkrecht steht, ist immer zu lang – der größere Wert ist eher verdächtig",
+        "erst bei mehreren Millimetern Unterschied sollte man die Zeichnung prüfen"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Gärtner legt mit einem Seil ein Dreieck mit den Seiten 3 m, 4 m und 5 m. Er sagt: „Zwischen den kurzen Seiten entsteht ein rechter Winkel.“ Beschreibe, wie du seine Aussage mit einer Zeichnung überprüfst.",
+       "e": [
+        "Maßstab wählen, z. B. 1 cm in der Zeichnung für 1 m",
+        "Dreieck aus $3\\,\\mathrm{cm}$, $4\\,\\mathrm{cm}$ und $5\\,\\mathrm{cm}$ mit dem Zirkel zeichnen",
+        "den Winkel zwischen den Seiten 3 cm und 4 cm messen: 90° – der Gärtner hat recht",
+        "die Winkel ändern sich beim Verkleinern nicht, deshalb gilt das Ergebnis auch für das Seil"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Beschreibe, wie man mit dem Geodreieck den Abstand zweier paralleler Geraden misst.",
+       "e": [
+        "Einen beliebigen Punkt auf der einen Geraden wählen",
+        "von ihm das Lot auf die andere Gerade fällen (Mittellinie des Geodreiecks auf die Gerade legen)",
+        "die Länge des Lots ist der Abstand",
+        "weil die Geraden parallel sind, ist er überall gleich – egal, welchen Punkt man wählt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Ein Dreieck hat zwei Seiten mit $4\\,\\mathrm{cm}$ und $6\\,\\mathrm{cm}$. Untersuche, wie lang die dritte Seite sein kann.",
+       "e": [
+        "Länger als $2\\,\\mathrm{cm}$ und kürzer als $10\\,\\mathrm{cm}$",
+        "bei genau $10\\,\\mathrm{cm}$ liegen die beiden Seiten gestreckt auf der dritten – kein Dreieck, nur eine Strecke",
+        "bei genau $2\\,\\mathrm{cm}$ klappen sie aufeinander – ebenfalls flach",
+        "beim Zeichnen sieht man es daran, ob sich die beiden Kreise schneiden",
+        "allgemein: Je zwei Seiten zusammen müssen länger sein als die dritte"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Um die Breite eines Flusses zu bestimmen, misst Lena am geraden Ufer eine Strecke $AB=50\\,\\mathrm{m}$ und von $A$ und $B$ aus die Winkel 60° und 70° zu einem Baum $C$ am anderen Ufer. Beschreibe, wie sie die Breite mit einer Zeichnung bestimmt.",
+       "e": [
+        "Maßstab $1:1\\,000$: $AB=5\\,\\mathrm{cm}$ zeichnen, in $A$ 60° und in $B$ 70° antragen, der Schnittpunkt der Schenkel ist $C$",
+        "von $C$ das Lot auf $AB$ fällen und messen: etwa $5{,}3\\,\\mathrm{cm}$",
+        "die Flussbreite ist also etwa $53\\,\\mathrm{m}$",
+        "Annahmen: beide Ufer gerade und parallel, der Baum steht direkt am Ufer"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Beschreibe, wie man nur mit Zirkel und Lineal, ohne Geodreieck, das Lot von einem Punkt $P$ auf eine Gerade $g$ konstruiert.",
+       "e": [
+        "Kreis um $P$ zeichnen, der $g$ in zwei Punkten $S$ und $T$ schneidet",
+        "um $S$ und $T$ Kreise mit gleichem Radius zeichnen, die sich auf der anderen Seite von $g$ in $Q$ schneiden",
+        "die Gerade $PQ$ ist das Lot",
+        "Grund: $P$ und $Q$ sind gleich weit von $S$ und $T$ entfernt, $PQ$ ist die Mittelsenkrechte von $ST$ (Symmetrieachse)"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K2",
+       "f": "Beim Weitsprung wird von der Landestelle aus senkrecht zur Absprunglinie gemessen, nicht vom tatsächlichen Absprungpunkt aus. Beurteile diese Regel.",
+       "e": [
+        "Gemessen wird das Lot von der Landestelle auf die Absprunglinie",
+        "das ist fair und einfach: Für alle gilt dieselbe Linie, man muss den Absprungpunkt nicht kennen",
+        "wer schräg springt, bekommt nur den Anteil senkrecht zur Linie gewertet – das Lot ist kürzer als der schräge Weg",
+        "wer weit vor der Linie abspringt, verschenkt Weite"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Terme und einfache Gleichungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was eine Äquivalenzumformung ist.",
+       "e": [
+        "Eine Umformung, bei der man auf beiden Seiten der Gleichung dasselbe tut",
+        "erlaubt: dieselbe Zahl oder denselben Term addieren oder subtrahieren, mit derselben Zahl (nicht 0) multiplizieren oder durch sie dividieren",
+        "die Lösungen bleiben dabei gleich",
+        "Bild: eine Waage bleibt im Gleichgewicht, wenn man auf beiden Seiten dasselbe ändert"
+       ]
+      },
+      {
+       "id": "g6-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $5x-7=2x+8$ löst.",
+       "e": [
+        "$x=5$",
+        "auf beiden Seiten $2x$ subtrahieren: $3x-7=8$",
+        "7 addieren: $3x=15$; durch 3 dividieren: $x=5$",
+        "Probe: $5\\cdot 5-7=18$ und $2\\cdot 5+8=18$"
+       ]
+      },
+      {
+       "id": "g6-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib einen Term für die Summe von drei aufeinanderfolgenden ganzen Zahlen an, wenn die kleinste $x$ heißt.",
+       "e": [
+        "$x+(x+1)+(x+2)$",
+        "vereinfacht: $3x+3$",
+        "Probe mit $4$, $5$, $6$: Summe 15, und $3\\cdot 4+3=15$"
+       ]
+      },
+      {
+       "id": "g6-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man $3x+4x$ zu $7x$ zusammenfassen darf, $3x+4$ aber nicht.",
+       "e": [
+        "$3x+4x$: gleichartige Glieder, es sind 3 und 4, also 7 Stück von $x$ (Distributivgesetz: $(3+4)\\cdot x$)",
+        "$3x+4$: ein Glied mit $x$ und eine Zahl, sie lassen sich nicht zusammenfassen",
+        "Kontrolle durch Einsetzen von $x=2$: $3\\cdot 2+4=10$, aber $7\\cdot 2=14$"
+       ],
+       "fv": "„$3x+4=7x$“ – Zahlen und Variablenglieder werden zusammengezählt."
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Lena vereinfacht $5-2\\cdot(x-3)$, rechnet zuerst $5-2=3$ und kommt auf $3x-9$. Erkläre ihren Fehler.",
+       "e": [
+        "Punkt vor Strich: Zuerst wird $2\\cdot(x-3)$ berechnet, nicht $5-2$",
+        "richtig: $5-2x+6=11-2x$",
+        "beim Auflösen der Klammer mit dem Minus davor kehren sich die Vorzeichen um",
+        "Probe mit $x=0$: $5-2\\cdot(-3)=11$, ihr Term ergibt $-9$"
+       ]
+      },
+      {
+       "id": "g6-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Ole löst $3\\cdot(x-2)=12$, indem er zuerst die Klammer auflöst. Ida teilt zuerst beide Seiten durch 3. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide erhalten $x=6$",
+        "Ole: $3x-6=12$, $3x=18$, $x=6$",
+        "Ida: $x-2=4$, $x=6$ – ein Schritt weniger",
+        "Idas Weg geht, weil die ganze linke Seite ein Vielfaches von 3 ist"
+       ]
+      },
+      {
+       "id": "g6-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Rechteck ist doppelt so lang wie breit und hat den Umfang $42\\,\\mathrm{cm}$. Bestimme seine Seitenlängen mit einer Gleichung.",
+       "e": [
+        "Breite $7\\,\\mathrm{cm}$, Länge $14\\,\\mathrm{cm}$",
+        "Breite $x$, Länge $2x$: $2\\cdot x+2\\cdot 2x=42$",
+        "$6x=42$, also $x=7$",
+        "Probe: $2\\cdot 7+2\\cdot 14=42$"
+       ]
+      },
+      {
+       "id": "g6-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Gleichung an, bei der $x$ auf beiden Seiten vorkommt und deren Lösung $x=-2$ ist.",
+       "e": [
+        "z. B. $3x+1=x-3$",
+        "Kontrolle: $3\\cdot(-2)+1=-5$ und $-2-3=-5$",
+        "Weg: Von $x=-2$ ausgehend auf beiden Seiten dasselbe tun, z. B. $\\cdot 2$, dann $+x$, dann $+1$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Der Term $2x+3$ hat immer einen größeren Wert als der Term $x+3$.“",
+       "e": [
+        "Falsch, das gilt nur für positive $x$",
+        "$x=0$: beide 3, also gleich",
+        "$x=-2$: $2x+3=-1$, aber $x+3=1$ – der erste Term ist kleiner",
+        "Grund: Der Unterschied beträgt genau $x$"
+       ],
+       "fv": "„Mehr $x$ heißt immer mehr“ – bei negativen Zahlen kehrt sich das um."
+      },
+      {
+       "id": "g6-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Untersuche, um wie viel der Flächeninhalt eines Quadrats wächst, wenn man seine Seitenlänge $x$ um $1\\,\\mathrm{cm}$ verlängert.",
+       "e": [
+        "Um $(2x+1)\\,\\mathrm{cm^2}$ – der Zuwachs hängt von $x$ ab",
+        "$(x+1)^2=x^2+2x+1$, abzüglich $x^2$ bleibt $2x+1$",
+        "in der Figur: zwei Streifen mit $x\\cdot 1$ und ein kleines Eckquadrat $1\\cdot 1$",
+        "Beispiel: $3\\,\\mathrm{cm}\\to 4\\,\\mathrm{cm}$, also $9\\to 16$, Zuwachs $7=2\\cdot 3+1$"
+       ]
+      },
+      {
+       "id": "g6-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Beurteile die Regel: „Man darf beide Seiten einer Gleichung mit derselben Zahl multiplizieren, die Lösung ändert sich dabei nicht.“",
+       "e": [
+        "Sie gilt nur für Zahlen ungleich 0",
+        "Beispiel: $x+1=3$ hat nur die Lösung 2",
+        "mal 0: $0=0$ – das ist für jedes $x$ wahr, die Lösung hat sich geändert",
+        "deshalb gehört „nicht 0“ zur Regel (durch 0 teilen geht ohnehin nicht)"
+       ]
+      },
+      {
+       "id": "g6-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Jede Gleichung hat genau eine Lösung.“",
+       "e": [
+        "Falsch",
+        "keine Lösung: $x+1=x+2$ führt auf $1=2$",
+        "unendlich viele Lösungen: $2\\cdot(x+1)=2x+2$ stimmt für jedes $x$",
+        "zwei Lösungen: $x\\cdot x=9$ hat die Lösungen 3 und $-3$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Vierecke und Kongruenz",
+   "titel": "Haus der Vierecke",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was ein Pfeil im Haus der Vierecke bedeutet, zum Beispiel der Pfeil vom Parallelogramm zum Rechteck.",
+       "e": [
+        "Das Viereck am Ende des Pfeils ist ein Sonderfall des Vierecks am Anfang: Jedes Rechteck ist ein Parallelogramm",
+        "es hat alle Eigenschaften des oberen Vierecks und mindestens eine zusätzliche (hier: vier rechte Winkel)",
+        "umgekehrt gilt das nicht: Nicht jedes Parallelogramm ist ein Rechteck"
+       ],
+       "fv": "Der Pfeil wird in der falschen Richtung gelesen („Jedes Parallelogramm ist ein Rechteck“)."
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Gib die Symmetrieachsen von Rechteck, Raute und Quadrat an.",
+       "e": [
+        "Rechteck: 2 Achsen, die Mittelsenkrechten der Seiten (durch die Seitenmitten)",
+        "Raute: 2 Achsen, die beiden Diagonalen",
+        "Quadrat: 4 Achsen – beide Diagonalen und beide Mittelsenkrechten, denn es ist Rechteck und Raute zugleich"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum das Quadrat im Haus der Vierecke ganz unten steht.",
+       "e": [
+        "Das Quadrat hat alle Eigenschaften der anderen besonderen Vierecke: vier gleich lange Seiten, vier rechte Winkel, parallele Gegenseiten, Diagonalen als Symmetrieachsen",
+        "es ist also Rechteck, Raute, Parallelogramm, Drachen und Trapez zugleich",
+        "von jedem Viereck darüber führt ein Weg entlang der Pfeile zum Quadrat"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Entscheide, welches besondere Viereck $ABCD$ mit $A(1\\mid 1)$, $B(7\\mid 1)$, $C(5\\mid 4)$ und $D(3\\mid 4)$ ist.",
+       "e": [
+        "Ein gleichschenkliges (symmetrisches) Trapez",
+        "$AB$ und $CD$ verlaufen waagerecht, sind also parallel; $AD$ und $BC$ sind nicht parallel",
+        "die Figur ist symmetrisch zur Geraden $x=4$, also sind $AD$ und $BC$ gleich lang",
+        "kein Parallelogramm, denn $AB=6$ und $CD=2$ sind verschieden lang"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Lukas sagt: „Eine Raute hat alle Eigenschaften eines Drachens. Also ist jeder Drachen eine Raute.“ Erkläre seinen Denkfehler.",
+       "e": [
+        "Der erste Satz stimmt: Jede Raute ist ein Drachen",
+        "Lukas dreht die Aussage einfach um – die Umkehrung gilt nicht",
+        "Gegenbeispiel: ein Drachen mit den Seiten $3$, $3$, $6$ und $6\\,\\mathrm{cm}$ – nicht alle Seiten gleich lang, also keine Raute",
+        "im Haus der Vierecke führt der Pfeil nur vom Drachen zur Raute"
+       ],
+       "fv": "Die Richtung von Ober- und Unterbegriff wird vertauscht („Jeder Drachen ist eine Raute“)."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Ein Viereck mit zwei Paaren gleich langer Seiten ist ein Parallelogramm.“",
+       "e": [
+        "Falsch, wenn die gleich langen Seiten benachbart sind",
+        "Gegenbeispiel: ein Drachen, der keine Raute ist – er hat zwei Paare gleich langer Nachbarseiten, aber keine parallelen Seiten",
+        "richtig wird die Aussage mit „gegenüberliegende Seiten jeweils gleich lang“ – dann ist es ein Parallelogramm"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Beschreibe, wie du durch Falten prüfen kannst, ob ein ausgeschnittenes Papierviereck eine Raute ist.",
+       "e": [
+        "Entlang beider Diagonalen falten: Decken sich beide Male die Hälften genau, ist es eine Raute",
+        "eine Faltlinie, bei der sich die Hälften decken, ist eine Symmetrieachse; zwei Diagonalen als Achsen ergeben vier gleich lange Seiten",
+        "klappt es nur bei einer Diagonale, ist es ein Drachen, aber keine Raute",
+        "decken sich zusätzlich die Hälften beim Falten durch gegenüberliegende Seitenmitten, ist es sogar ein Quadrat"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Ein Viereck hat der Reihe nach die Innenwinkel $70°$, $110°$, $70°$ und $110°$. Begründe, dass es ein Parallelogramm ist.",
+       "e": [
+        "An jeder Seite liegen zwei Winkel, die sich zu $180°$ ergänzen ($70°+110°$)",
+        "dann sind die beiden Nachbarseiten dieser Seite parallel – wie bei den Winkeln zwischen zwei Parallelen an einer schrägen Seite",
+        "das gilt an allen Seiten, also sind beide Paare von Gegenseiten parallel",
+        "Kontrolle: $70°+110°+70°+110°=360°$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Folgt man im Haus der Vierecke einem Pfeil nach unten, kommen immer Symmetrieachsen hinzu.“",
+       "e": [
+        "Falsch: Vom Trapez zum Parallelogramm kommt keine Achse hinzu – beide haben im Allgemeinen keine",
+        "richtig ist: Es werden nie weniger, denn das untere Viereck hat alle Eigenschaften des oberen",
+        "Beispiele: Drachen (1 Achse) → Raute (2) → Quadrat (4)",
+        "das Parallelogramm hat dafür eine andere Symmetrie: Es ist punktsymmetrisch"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Definition: „Ein Rechteck ist ein Parallelogramm mit einem rechten Winkel.“",
+       "e": [
+        "Richtig, die Definition reicht aus",
+        "im Parallelogramm sind gegenüberliegende Winkel gleich groß, benachbarte ergänzen sich zu $180°$",
+        "aus einem rechten Winkel folgen deshalb vier rechte Winkel",
+        "„ein Viereck mit einem rechten Winkel“ reicht dagegen nicht, z. B. ein Drachen mit rechtem Winkel nur an der Spitze"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Beschreibe, wie sich Parallelogramm, Rechteck, Raute und Quadrat allein durch die Eigenschaften ihrer Diagonalen unterscheiden lassen.",
+       "e": [
+        "Parallelogramm: Die Diagonalen halbieren sich",
+        "Rechteck: Sie halbieren sich und sind gleich lang",
+        "Raute: Sie halbieren sich und stehen senkrecht aufeinander",
+        "Quadrat: alles zugleich; Rechteck und Raute sind Gegenstücke – gleich lange Diagonalen gegenüber senkrechten Diagonalen, so wie rechte Winkel gegenüber gleich langen Seiten"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Ein Viereck, dessen Diagonalen senkrecht aufeinander stehen, ist ein Drachen.“",
+       "e": [
+        "Falsch: Beim Drachen muss die eine Diagonale die andere zusätzlich halbieren (sie ist Symmetrieachse)",
+        "Gegenbeispiel: Die Diagonalen $AC$ und $BD$ sind je $5\\,\\mathrm{cm}$ lang und stehen senkrecht; sie kreuzen sich $1\\,\\mathrm{cm}$ von $A$ und $2\\,\\mathrm{cm}$ von $B$ entfernt – keine wird halbiert",
+        "dieses Viereck hat keine Symmetrieachse und keine gleich langen Seiten",
+        "richtig: Steht eine Diagonale senkrecht auf der anderen und halbiert sie diese, ist das Viereck ein Drachen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Vierecke und Kongruenz",
+   "titel": "Kongruenzsätze",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was der Kongruenzsatz SWS aussagt.",
+       "e": [
+        "Stimmen zwei Dreiecke in zwei Seiten und dem Winkel dazwischen überein, sind sie kongruent (deckungsgleich)",
+        "gleichbedeutend: Aus zwei Seiten und dem eingeschlossenen Winkel lässt sich das Dreieck eindeutig konstruieren",
+        "die übrigen Stücke (dritte Seite, zwei Winkel) liegen damit fest"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie man ein Dreieck aus $c=6\\,\\mathrm{cm}$, $\\alpha=45°$ und $\\beta=60°$ konstruiert.",
+       "e": [
+        "Strecke $AB=c=6\\,\\mathrm{cm}$ zeichnen",
+        "in $A$ den Winkel $45°$ und in $B$ den Winkel $60°$ an $AB$ antragen",
+        "die freien Schenkel schneiden sich in genau einem Punkt $C$ – nach WSW ist das Dreieck eindeutig",
+        "das klappt, weil $45°+60°=105°$ kleiner als $180°$ ist"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit einem Kongruenzsatz, dass die Diagonale $AC$ ein Parallelogramm $ABCD$ in zwei deckungsgleiche Dreiecke teilt.",
+       "e": [
+        "Im Parallelogramm sind Gegenseiten gleich lang: $AB=CD$ und $BC=DA$",
+        "die Diagonale $AC$ gehört zu beiden Dreiecken",
+        "die Dreiecke $ABC$ und $CDA$ stimmen in allen drei Seiten überein – nach SSS sind sie kongruent",
+        "deshalb ist jedes der beiden Dreiecke halb so groß wie das Parallelogramm"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Erkläre mit einem Kongruenzsatz, warum ein Fahrradrahmen aus Dreiecken aufgebaut ist.",
+       "e": [
+        "Drei feste Seitenlängen legen ein Dreieck eindeutig fest (SSS)",
+        "damit liegen auch die Winkel fest – ein Dreieck aus starren Rohren kann sich nicht verformen",
+        "ein Rahmen aus vier Rohren ließe sich dagegen schief drücken, vier Seiten legen kein Viereck fest"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Lars merkt sich: „SsW heißt: Zwei Seiten und ein Winkel, der nicht zwischen ihnen liegt, legen ein Dreieck fest.“ Erkläre, was an seiner Merkregel fehlt.",
+       "e": [
+        "Der Winkel muss der größeren der beiden Seiten gegenüberliegen (deshalb großes S, kleines s)",
+        "liegt er der kürzeren Seite gegenüber, kann der Kreis den freien Schenkel zweimal schneiden – es gibt zwei verschiedene Dreiecke",
+        "Beispiel: $c=7\\,\\mathrm{cm}$, $a=4\\,\\mathrm{cm}$, $\\alpha=30°$: Der Kreis um $B$ mit Radius $4\\,\\mathrm{cm}$ trifft den freien Schenkel von $\\alpha$ zweimal"
+       ],
+       "fv": "SsW wird auch dann als eindeutig angesehen, wenn der Winkel der kürzeren Seite gegenüberliegt."
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Von einem Dreieck kennt man $a=6\\,\\mathrm{cm}$, $\\alpha=50°$ und $\\beta=60°$. Begründe, dass es eindeutig festgelegt ist, obwohl nicht beide Winkel an $a$ liegen.",
+       "e": [
+        "Den dritten Winkel liefert die Winkelsumme: $\\gamma=180°-50°-60°=70°$",
+        "an der Seite $a=BC$ liegen die Winkel $\\beta$ und $\\gamma$",
+        "also eine Seite mit den beiden anliegenden Winkeln: eindeutig nach WSW",
+        "zwei Winkel und irgendeine Seite reichen also immer, wenn die beiden Winkel zusammen kleiner als $180°$ sind"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei Dreiecke mit gleichem Flächeninhalt sind kongruent.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $g=6\\,\\mathrm{cm}$, $h=4\\,\\mathrm{cm}$ und $g=8\\,\\mathrm{cm}$, $h=3\\,\\mathrm{cm}$ – beide $12\\,\\mathrm{cm^2}$, aber verschieden lange Grundseiten",
+        "die Umkehrung stimmt: Kongruente Dreiecke haben denselben Flächeninhalt"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Tischler soll eine dreieckige Eckablage nachbauen. Am Original misst er zwei Seiten und einen Winkel. Beschreibe, welchen Winkel er messen sollte.",
+       "e": [
+        "Am sichersten den Winkel zwischen den beiden gemessenen Seiten: Nach SWS ist das Dreieck eindeutig",
+        "auch möglich: den Winkel gegenüber der längeren Seite (SsW)",
+        "nicht den Winkel gegenüber der kürzeren Seite – dann kann es zwei verschiedene Dreiecke geben",
+        "praktisch oft genauer: statt eines Winkels die dritte Seite messen (SSS)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Gegeben sind $c=6\\,\\mathrm{cm}$ und $\\alpha=30°$. Die Seite $a$ gegenüber von $\\alpha$ wird von sehr kurz bis sehr lang verändert. Beschreibe, wie viele Dreiecke es jeweils gibt.",
+       "e": [
+        "$C$ liegt auf dem freien Schenkel von $\\alpha$ und auf dem Kreis um $B$ mit Radius $a$; der Abstand von $B$ zum Schenkel beträgt $3\\,\\mathrm{cm}$ (in der Zeichnung messen)",
+        "$a<3\\,\\mathrm{cm}$: kein Dreieck; $a=3\\,\\mathrm{cm}$: genau eins, der Kreis berührt den Schenkel (rechter Winkel bei $C$)",
+        "$3\\,\\mathrm{cm}<a<6\\,\\mathrm{cm}$: zwei Dreiecke",
+        "$a\\geq 6\\,\\mathrm{cm}$: genau eins – jetzt liegt $\\alpha$ nicht mehr der kürzeren Seite gegenüber (SsW), der zweite Schnittpunkt liegt im Scheitel $A$ oder dahinter"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Sind zwei Seiten und ein stumpfer Winkel gegeben, der nicht zwischen ihnen liegt, gibt es höchstens ein Dreieck.“",
+       "e": [
+        "Richtig",
+        "ein stumpfer Winkel ist immer der größte Winkel im Dreieck, ihm liegt die längste Seite gegenüber",
+        "ist die gegenüberliegende Seite die längere der beiden, gilt SsW: genau ein Dreieck; ist sie die kürzere, gibt es gar keins",
+        "an der Konstruktion: Der Kreis trifft den freien Schenkel des stumpfen Winkels höchstens einmal, ein zweiter Schnittpunkt läge auf der Verlängerung hinter dem Scheitel"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Bei der Landvermessung im 19. Jahrhundert wurde ein Land in ein Netz aus Dreiecken zerlegt. Man maß nur eine einzige Strecke genau, sonst nur Winkel. Beurteile, ob das ausreicht.",
+       "e": [
+        "Ja: Im ersten Dreieck sind die gemessene Strecke und die beiden anliegenden Winkel bekannt – nach WSW liegt es fest, also auch seine anderen Seiten",
+        "jede dieser Seiten gehört auch zu einem Nachbardreieck; mit dessen Winkeln liegt auch dieses fest, und so weiter",
+        "ohne die eine Strecke ginge es nicht: Winkel allein (WWW) legen die Größe nicht fest",
+        "Grenzen: Messfehler bei den Winkeln addieren sich über viele Dreiecke, und wegen der Erdkrümmung sind große Dreiecke nicht ganz eben"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Bei SSS muss die Dreiecksungleichung erfüllt sein, bei WSW müssen die beiden Winkel zusammen kleiner als $180°$ sein. Untersuche, welche Bedingung bei SWS nötig ist.",
+       "e": [
+        "Keine weitere: Zu zwei beliebigen Seitenlängen und jedem Winkel zwischen $0°$ und $180°$ gibt es genau ein Dreieck",
+        "Konstruktion: Winkel zeichnen, beide Seiten auf den Schenkeln abtragen, Endpunkte verbinden – das geht immer",
+        "die dritte Seite ergibt sich dabei von selbst und erfüllt automatisch die Dreiecksungleichung",
+        "nur bei SsW gibt es je nach Lage kein, ein oder zwei Dreiecke"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Vierecke und Kongruenz",
+   "titel": "Vierecke konstruieren",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, wozu man vor dem Konstruieren eines Vierecks eine Planfigur zeichnet.",
+       "e": [
+        "Freihandskizze mit allen Ecken in der richtigen Reihenfolge, die gegebenen Stücke farbig markiert",
+        "man sieht, wo jedes Stück liegt, z. B. ob ein Winkel zwischen zwei gegebenen Seiten liegt",
+        "man findet ein Teildreieck, das sich aus drei gegebenen Stücken konstruieren lässt, und plant den Rest",
+        "man erkennt früh, ob die Angaben überhaupt zusammenpassen"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Gib an, wie viele Stücke man braucht, um ein Quadrat, ein Rechteck und ein Parallelogramm zu konstruieren.",
+       "e": [
+        "Quadrat: 1 Stück (eine Seite)",
+        "Rechteck: 2 Stücke (zwei Nachbarseiten oder eine Seite und eine Diagonale)",
+        "Parallelogramm: 3 Stücke (z. B. zwei Nachbarseiten und ein Winkel)",
+        "je mehr Eigenschaften feststehen, desto weniger Stücke braucht man; ein allgemeines Viereck braucht 5"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie man ein Viereck aus $a=7\\,\\mathrm{cm}$, $\\alpha=80°$, $\\beta=95°$, $b=4\\,\\mathrm{cm}$ und $d=5\\,\\mathrm{cm}$ konstruiert.",
+       "e": [
+        "$AB=7\\,\\mathrm{cm}$ zeichnen",
+        "in $A$ den Winkel $80°$ antragen und auf dem Schenkel $d=5\\,\\mathrm{cm}$ abtragen: Punkt $D$",
+        "in $B$ den Winkel $95°$ antragen und $b=4\\,\\mathrm{cm}$ abtragen: Punkt $C$",
+        "$C$ und $D$ verbinden; Kreise oder ein Teildreieck braucht man hier nicht"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Beschreibe, wie man ein Parallelogramm mit $a=6\\,\\mathrm{cm}$, $b=4\\,\\mathrm{cm}$ und $\\alpha=60°$ konstruiert.",
+       "e": [
+        "$AB=6\\,\\mathrm{cm}$ zeichnen, in $A$ den Winkel $60°$ antragen und darauf $AD=4\\,\\mathrm{cm}$ abtragen",
+        "$C$: Parallele zu $AB$ durch $D$ zeichnen und darauf $6\\,\\mathrm{cm}$ abtragen – oder Kreise um $D$ mit $6\\,\\mathrm{cm}$ und um $B$ mit $4\\,\\mathrm{cm}$ schneiden",
+        "drei Stücke reichen, weil im Parallelogramm die Gegenseiten gleich lang und parallel sind"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Ein Viereck soll aus $a=5\\,\\mathrm{cm}$, $b=4\\,\\mathrm{cm}$, $c=6\\,\\mathrm{cm}$, $d=3\\,\\mathrm{cm}$ und $\\alpha=70°$ konstruiert werden. Max beginnt mit einem Dreieck aus $a$, $b$ und $\\alpha$. Erkläre seinen Fehler.",
+       "e": [
+        "$\\alpha$ liegt bei $A$ zwischen $a$ und $d$, nicht zwischen $a$ und $b$ – eine Planfigur hätte das gezeigt",
+        "$a$, $b$ und $\\alpha$ legen kein Teildreieck fest; der Winkel des Dreiecks $ABC$ bei $A$ ist nur ein Teil von $\\alpha$",
+        "richtig: zuerst Dreieck $ABD$ aus $a$, $\\alpha$ und $d$ (SWS)",
+        "dann $C$ als Schnittpunkt der Kreise um $B$ mit $4\\,\\mathrm{cm}$ und um $D$ mit $6\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Beschreibe, wie man ein Trapez mit $a=8\\,\\mathrm{cm}$, $c=3\\,\\mathrm{cm}$, der Höhe $h=4\\,\\mathrm{cm}$ und $\\alpha=60°$ konstruiert.",
+       "e": [
+        "$AB=8\\,\\mathrm{cm}$ zeichnen und im Abstand $4\\,\\mathrm{cm}$ eine Parallele zu $AB$ zeichnen",
+        "in $A$ den Winkel $60°$ antragen; sein Schenkel schneidet die Parallele in $D$",
+        "von $D$ aus $3\\,\\mathrm{cm}$ auf der Parallelen in Richtung $B$ abtragen: $C$; $B$ und $C$ verbinden",
+        "vier Stücke reichen, weil „$AB$ parallel zu $CD$“ schon als Eigenschaft gegeben ist"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Ein Viereck soll aus $a=6\\,\\mathrm{cm}$, $\\beta=90°$, $b=4\\,\\mathrm{cm}$ und $c=5\\,\\mathrm{cm}$ konstruiert werden. Gib ein fünftes Stück an, mit dem die Konstruktion eindeutig wird.",
+       "e": [
+        "Zum Beispiel $\\gamma=100°$",
+        "Dreieck $ABC$ liegt nach SWS fest ($a$, $\\beta$, $b$)",
+        "mit $\\gamma$ ist die Richtung von $CD$ bekannt; $c=5\\,\\mathrm{cm}$ abtragen ergibt genau einen Punkt $D$",
+        "auch $d$ geht (Kreise um $A$ und $C$, Schnittpunkt auf der von $B$ abgewandten Seite von $AC$), aber nur für $d$ zwischen etwa $2{,}2\\,\\mathrm{cm}$ und $12{,}2\\,\\mathrm{cm}$, denn $AC\\approx 7{,}2\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Fliesenleger will eine Raute mit der Seitenlänge $50\\,\\mathrm{cm}$ und einer $60\\,\\mathrm{cm}$ langen Diagonale auf den Boden zeichnen. Er hat nur Maßband, Stift und Schnur. Beschreibe sein Vorgehen.",
+       "e": [
+        "Die Diagonale als Strecke $AC=60\\,\\mathrm{cm}$ anzeichnen",
+        "die Schnur als Zirkel nutzen: um $A$ und um $C$ je einen Bogen mit $50\\,\\mathrm{cm}$ schlagen, auf beiden Seiten von $AC$",
+        "die Schnittpunkte der Bögen sind $B$ und $D$; die Raute besteht aus zwei gleichschenkligen Dreiecken (SSS)",
+        "Kontrolle: Die andere Diagonale $BD$ steht senkrecht auf $AC$ und halbiert sie (hier ist sie $80\\,\\mathrm{cm}$ lang)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Fünf passende Stücke legen ein Viereck immer eindeutig fest.“",
+       "e": [
+        "Falsch – es kommt darauf an, welche Stücke gegeben sind",
+        "Gegenbeispiel: vier rechte Winkel und $a=5\\,\\mathrm{cm}$ – jedes Rechteck mit einer $5\\,\\mathrm{cm}$ langen Seite passt",
+        "Grund: Der vierte Winkel folgt aus der Winkelsumme $360°$ und ist keine neue Information; eigentlich sind es nur vier Stücke",
+        "außerdem schneiden sich am Ende oft zwei Kreise zweimal; eindeutig wird es erst, wenn man z. B. ein nicht eingeknicktes Viereck verlangt"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Bei einer Viereckskonstruktion ist das Dreieck $ABC$ schon fertig, $AC=9\\,\\mathrm{cm}$. $D$ soll der Schnittpunkt der Kreise um $A$ mit $4\\,\\mathrm{cm}$ und um $C$ mit $5\\,\\mathrm{cm}$ sein. Beschreibe, was passiert.",
+       "e": [
+        "Die Kreise berühren sich nur in einem Punkt, denn $4+5=9$",
+        "dieser Punkt $D$ liegt auf der Strecke $AC$; der Winkel bei $D$ ist $180°$",
+        "aus dem Viereck wird das Dreieck $ABC$ – ein Grenzfall, kein echtes Viereck",
+        "wäre $AC$ länger als $9\\,\\mathrm{cm}$, gäbe es keinen Schnittpunkt, wäre $AC$ kürzer (aber länger als $1\\,\\mathrm{cm}$), zwei"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "K4",
+       "f": "Bei manchen Viereckskonstruktionen schneiden sich die letzten beiden Kreise sehr flach. Beurteile, was das für die Genauigkeit bedeutet.",
+       "e": [
+        "Der Schnittpunkt wird ungenau: Schon eine kleine Abweichung beim Radius oder beim Einstich verschiebt ihn deutlich",
+        "bei einem flachen Schnitt sieht man schlecht, wo genau sich die Kreislinien kreuzen",
+        "besser sind Schnitte unter großem Winkel; wenn möglich eine andere Diagonale oder ein anderes Teildreieck wählen",
+        "deshalb Kontrollmaße mit Toleranz angeben und besonders genau zeichnen"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Ein Parallelogramm ist durch die Längen seiner beiden Diagonalen und den Winkel zwischen ihnen eindeutig festgelegt.“",
+       "e": [
+        "Richtig",
+        "im Parallelogramm halbieren sich die Diagonalen; man kennt also die vier halben Diagonalen am Schnittpunkt und die Winkel dazwischen",
+        "Konstruktion: die Diagonalen im gegebenen Winkel so kreuzen, dass sie sich halbieren, und die Endpunkte verbinden – die vier Teildreiecke liegen nach SWS fest",
+        "Sonderfälle: Bei $90°$ entsteht eine Raute, bei gleich langen Diagonalen ein Rechteck"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Parallelogramm und Dreieck",
+   "titel": "Flächeninhalt des Parallelogramms",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie man ein Parallelogramm durch Zerschneiden und neues Zusammenlegen in ein Rechteck mit demselben Flächeninhalt verwandelt.",
+       "e": [
+        "Von einer Ecke aus die Höhe auf die Grundseite $g$ einzeichnen und entlang der Höhe ein rechtwinkliges Dreieck abschneiden",
+        "das Dreieck auf der anderen Seite an die gegenüberliegende schräge Seite anlegen",
+        "es entsteht ein Rechteck mit der Länge $g$ und der Breite $h$",
+        "nichts kommt hinzu, nichts fällt weg: $A=g\\cdot h$"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Ein Parallelogramm hat den Flächeninhalt $24\\,\\mathrm{cm^2}$. Erkläre, was diese Angabe bedeutet.",
+       "e": [
+        "Die Fläche ist so groß wie 24 Quadrate mit der Seitenlänge $1\\,\\mathrm{cm}$",
+        "die Quadrate passen nicht alle ganz hinein – einige muss man zerschneiden und die Teile neu zusammensetzen",
+        "es ist also genauso groß wie z. B. ein Rechteck mit $6\\,\\mathrm{cm}$ mal $4\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Bestimme den Flächeninhalt des Parallelogramms mit den Ecken $A(1\\mid 1)$, $B(6\\mid 1)$, $C(8\\mid 4)$ und $D(3\\mid 4)$ (Einheit 1 cm).",
+       "e": [
+        "Flächeninhalt $15\\,\\mathrm{cm^2}$",
+        "die Grundseite $AB$ liegt waagerecht: $g=6-1=5\\,\\mathrm{cm}$",
+        "die Höhe ist der Abstand der Parallelen $y=1$ und $y=4$: $h=3\\,\\mathrm{cm}$",
+        "$5\\cdot 3=15$; die schräge Seite $AD$ wird nicht gebraucht"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Erkläre, warum die Formel $A=g\\cdot h$ auch für Rechtecke gilt.",
+       "e": [
+        "Jedes Rechteck ist ein besonderes Parallelogramm (zwei Paare paralleler Seiten)",
+        "die Nachbarseite steht senkrecht auf der Grundseite und ist damit selbst die Höhe",
+        "aus $A=g\\cdot h$ wird die bekannte Rechteckformel $A=a\\cdot b$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Lena sagt: „Die Diagonale teilt das Parallelogramm in zwei Dreiecke, also gilt $A=\\tfrac12\\cdot g\\cdot h$.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Für das Parallelogramm gilt $A=g\\cdot h$",
+        "jedes der beiden Dreiecke hat die Grundseite $g$ und die Höhe $h$, also den Flächeninhalt $\\tfrac12\\cdot g\\cdot h$",
+        "zusammen: $2\\cdot\\tfrac12\\cdot g\\cdot h=g\\cdot h$",
+        "Lena hat nur eines der beiden Dreiecke berechnet"
+       ],
+       "fv": "Das $\\tfrac12$ aus der Dreiecksformel wird auf das Parallelogramm übertragen."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K6",
+       "f": "Ein Parallelogramm hat die Seiten $a=12\\,\\mathrm{cm}$ und $b=8\\,\\mathrm{cm}$ sowie die Höhe $h_a=6\\,\\mathrm{cm}$. Ole will mit der Seite $b$ rechnen. Bestimme die Höhe $h_b$, die er dafür braucht.",
+       "e": [
+        "$h_b=9\\,\\mathrm{cm}$",
+        "beide Rechnungen beschreiben dieselbe Fläche: $a\\cdot h_a=b\\cdot h_b$",
+        "$12\\cdot 6=72$, also $8\\cdot h_b=72$ und $h_b=72:8=9\\,\\mathrm{cm}$",
+        "Seite und Höhe müssen immer zusammengehören: $h_b$ steht senkrecht auf $b$"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Pflastersteine haben die Form eines Parallelogramms mit der Grundseite $20\\,\\mathrm{cm}$ und der Höhe $10\\,\\mathrm{cm}$. Bestimme, wie viele Steine man für $1\\,\\mathrm{m^2}$ braucht.",
+       "e": [
+        "50 Steine",
+        "ein Stein: $20\\cdot 10=200\\,\\mathrm{cm^2}$",
+        "$1\\,\\mathrm{m^2}=10\\,000\\,\\mathrm{cm^2}$, also $10\\,000:200=50$",
+        "Annahmen: keine Fugen, zugeschnittene Randsteine mitgezählt – in der Praxis etwas mehr bestellen"
+       ],
+       "fv": "$1\\,\\mathrm{m^2}=100\\,\\mathrm{cm^2}$ – dann käme ein halber Stein heraus."
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Zwei Parallelogramme haben dieselbe Grundseite und liegen zwischen denselben zwei parallelen Geraden. Begründe, dass sie den gleichen Flächeninhalt haben.",
+       "e": [
+        "Die Grundseite $g$ ist bei beiden gleich",
+        "die Höhe ist der Abstand der beiden Parallelen, also auch bei beiden gleich",
+        "$A=g\\cdot h$ liefert denselben Wert, egal wie schief die Parallelogramme sind",
+        "anschaulich: Scherung – die obere Seite wird auf ihrer Geraden verschoben, der Flächeninhalt bleibt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Aus vier Stäben mit Gelenken (zweimal $6\\,\\mathrm{cm}$, zweimal $4\\,\\mathrm{cm}$) wird ein Parallelogramm gelegt und immer schiefer gedrückt. Untersuche, welchen Flächeninhalt es höchstens und mindestens haben kann.",
+       "e": [
+        "Höchstens $24\\,\\mathrm{cm^2}$: als Rechteck ist die Höhe so lang wie die $4$-cm-Seite, $6\\cdot 4=24$",
+        "sonst ist die Höhe kürzer als die schräge Seite (das Lot ist die kürzeste Verbindung), der Flächeninhalt also kleiner",
+        "je schiefer, desto kleiner – beliebig nahe an 0, wenn die Stäbe fast aufeinanderliegen; ein kleinster Wert existiert nicht",
+        "der Umfang bleibt dabei immer $20\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Verlängert man die Grundseite eines Parallelogramms um 20 % und verkürzt die Höhe um 20 %, bleibt der Flächeninhalt gleich.“",
+       "e": [
+        "Falsch: Der Flächeninhalt wird um 4 % kleiner",
+        "neu: $1{,}2\\cdot g\\cdot 0{,}8\\cdot h=0{,}96\\cdot g\\cdot h$",
+        "Beispiel $g=10\\,\\mathrm{cm}$, $h=5\\,\\mathrm{cm}$: vorher $50\\,\\mathrm{cm^2}$, nachher $12\\cdot 4=48\\,\\mathrm{cm^2}$",
+        "gilt für jedes Parallelogramm: Die 20 % beziehen sich auf verschiedene Grundwerte und heben sich nicht auf"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Ein Parallelogramm ist so schief, dass das Lot von $D$ nicht mehr auf die Grundseite $AB$, sondern auf ihre Verlängerung trifft. Beurteile, ob $A=g\\cdot h$ dann noch gilt.",
+       "e": [
+        "Ja, die Formel gilt weiterhin",
+        "das Abschneiden eines Dreiecks entlang der Höhe klappt so nicht mehr – der Schnitt verläuft nicht ganz im Parallelogramm",
+        "Begründung z. B. durch Ergänzen zum Rechteck: Ist $s$ der Überstand, gilt $(g+s)\\cdot h-2\\cdot\\tfrac12\\cdot s\\cdot h=g\\cdot h$",
+        "oder: das Parallelogramm in mehrere Streifen zerschneiden bzw. schrittweise scheren – der Flächeninhalt hängt nur von $g$ und $h$ ab"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Weinberg am Hang ist auf der Karte ein Parallelogramm mit $g=120\\,\\mathrm{m}$ und $h=50\\,\\mathrm{m}$. Beurteile, ob der Weinberg damit $6\\,000\\,\\mathrm{m^2}$ groß ist.",
+       "e": [
+        "Die Rechnung auf der Karte stimmt: $120\\cdot 50=6\\,000\\,\\mathrm{m^2}=0{,}6\\,\\mathrm{ha}$",
+        "die Karte zeigt den Weinberg von oben; am Hang sind die Strecken bergauf länger als auf der Karte",
+        "die tatsächliche Fläche ist also größer, bei steilem Hang deutlich",
+        "außerdem ist die Form nur ungefähr ein Parallelogramm, und Wege zwischen den Rebzeilen sind nicht bepflanzt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Parallelogramm und Dreieck",
+   "titel": "Höhen im Dreieck",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Höhe $h_c$ in einem Dreieck $ABC$ ist.",
+       "e": [
+        "Die Strecke von $C$ senkrecht auf die Seite $c$ bzw. auf die Gerade durch $A$ und $B$ (Lot)",
+        "ihre Länge ist der Abstand der Ecke $C$ von der Seite $c$",
+        "jedes Dreieck hat drei Höhen $h_a$, $h_b$, $h_c$ – zu jeder Seite eine"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie man mit dem Geodreieck die Höhe $h_a$ einzeichnet.",
+       "e": [
+        "Die Mittellinie des Geodreiecks auf die Seite $a$ legen – dann steht die lange Kante senkrecht zu $a$",
+        "das Geodreieck entlang von $a$ verschieben, bis die lange Kante durch die Ecke $A$ geht",
+        "von $A$ bis zur Seite $a$ zeichnen und den rechten Winkel markieren",
+        "trifft das Lot $a$ nicht, die Seite $a$ vorher über $B$ bzw. $C$ hinaus verlängern"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Gib an, woran man schon vor dem Zeichnen erkennt, dass eine Höhe außerhalb des Dreiecks liegen wird.",
+       "e": [
+        "An der zugehörigen Seite liegt ein stumpfer Winkel",
+        "das gibt es also nur bei stumpfwinkligen Dreiecken",
+        "das Lot trifft dann die Verlängerung der Seite; zum Einzeichnen muss man die Seite verlängern"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Dreieck hat die Ecken $A(0\\mid 0)$, $B(5\\mid 0)$ und $C(7\\mid 4)$. Gib die Länge der Höhe $h_c$ und ihren Fußpunkt an.",
+       "e": [
+        "$h_c=4$ Einheiten, Fußpunkt $F(7\\mid 0)$",
+        "$AB$ liegt auf der $x$-Achse, das Lot von $C$ verläuft senkrecht nach unten",
+        "$F$ liegt rechts von $B$ auf der Verlängerung von $AB$ – die Höhe verläuft außerhalb des Dreiecks",
+        "Grund: Der Winkel bei $B$ ist stumpf"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Im Dreieck $ABC$ ist der Winkel bei $A$ stumpf. Pia zeichnet die Höhe $h_c$ von $C$ aus so, dass sie innerhalb des Dreiecks auf die Seite $AB$ trifft. Erkläre ihren Fehler.",
+       "e": [
+        "Pias Linie steht nicht senkrecht auf $AB$ – sie ist keine Höhe",
+        "wegen des stumpfen Winkels bei $A$ liegt der Fußpunkt auf der Verlängerung von $AB$ über $A$ hinaus",
+        "richtig: $AB$ über $A$ hinaus verlängern und von $C$ das Lot darauf fällen; $h_c$ liegt außerhalb des Dreiecks"
+       ],
+       "fv": "Eine Höhe muss immer innerhalb des Dreiecks liegen."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass im gleichschenkligen Dreieck mit der Basis $c$ die Höhe $h_c$ die Basis halbiert.",
+       "e": [
+        "Das gleichschenklige Dreieck ist achsensymmetrisch, die Symmetrieachse geht durch die Spitze $C$",
+        "die Spiegelung bildet $A$ auf $B$ ab; die Achse steht also senkrecht auf $c$ und geht durch die Mitte von $c$",
+        "das Lot von $C$ auf $c$ ist genau diese Achse – also halbiert $h_c$ die Basis"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib an, wie ein Dreieck $ABC$ aussehen muss, damit die Höhe $h_c$ mit der Seite $a$ zusammenfällt.",
+       "e": [
+        "Der Winkel bei $B$ muss ein rechter Winkel sein",
+        "dann steht $a=BC$ senkrecht auf $c=AB$ und ist selbst das Lot von $C$ auf $c$",
+        "zugleich ist $c$ die Höhe $h_a$; nur $h_b$ auf die längste Seite $b$ muss man einzeichnen, sie liegt innen"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Lina sagt: „Die Höhe eines Dreiecks wird immer senkrecht nach oben gemessen.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch: Die Höhe steht senkrecht auf einer Seite, nicht auf dem Boden oder der Heftkante",
+        "Lina meint nur die Höhe auf die waagerecht liegende Seite (Alltagsbedeutung von „Höhe“)",
+        "jede Seite kann Grundseite sein, auch eine schräge – dann verläuft die Höhe schräg",
+        "dreht man das Dreieck, bleiben seine drei Höhen dieselben"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Von einem Haus $H$ soll eine Leitung auf kürzestem Weg zu einem geraden Feldweg gelegt werden, der von $A$ nach $B$ führt und dort endet. Ein Planer zeichnet dafür die Höhe auf $AB$ im Dreieck $ABH$. Beurteile sein Vorgehen.",
+       "e": [
+        "Richtig, wenn die Winkel bei $A$ und $B$ spitz sind: Das Lot ist die kürzeste Verbindung zum Weg",
+        "ist der Winkel bei $A$ oder $B$ stumpf, trifft die Höhe nur die Verlängerung – dort gibt es keinen Weg",
+        "dann ist die Strecke zur nächsten Ecke ($A$ bzw. $B$) der kürzeste Weg",
+        "in der Wirklichkeit zählen außerdem Hindernisse, Grundstücksgrenzen und Kosten"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Tom bestimmt im Koordinatensystem die Länge jeder Höhe durch Abzählen der Kästchen. Beurteile sein Verfahren.",
+       "e": [
+        "Es klappt nur, wenn die Seite waagerecht oder senkrecht liegt – dann verläuft die Höhe entlang der Gitterlinien",
+        "auf eine schräge Seite verläuft auch die Höhe schräg; eine Kästchendiagonale ist länger als eine Kästchenseite",
+        "dann die Höhe messen oder über den Flächeninhalt bestimmen: $h=2\\cdot A:g$ (mit $A$ aus einer anderen Seite und ihrer Höhe)"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Zur längsten Seite eines Dreiecks gehört immer die kürzeste Höhe.“",
+       "e": [
+        "Richtig",
+        "der Flächeninhalt ist mit jeder Seite derselbe: $a\\cdot h_a=b\\cdot h_b=c\\cdot h_c=2\\cdot A$",
+        "das Produkt aus Seite und Höhe ist fest – je länger die Seite, desto kürzer ihre Höhe",
+        "Beispiel: $A=12\\,\\mathrm{cm^2}$, Seiten $8\\,\\mathrm{cm}$ und $6\\,\\mathrm{cm}$ haben die Höhen $3\\,\\mathrm{cm}$ und $4\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Im Dreieck $ABC$ bleiben $c=AB$ und $b=AC=4\\,\\mathrm{cm}$ fest, der Winkel $\\alpha$ bei $A$ wird von sehr klein bis fast $180°$ immer größer. Beschreibe, wie sich die Höhe $h_c$ dabei verändert.",
+       "e": [
+        "Zuerst wird $h_c$ länger; bei $\\alpha=90°$ ist sie am längsten, $h_c=b=4\\,\\mathrm{cm}$ (die Höhe fällt mit $b$ zusammen)",
+        "für $\\alpha>90°$ wird sie wieder kürzer, ihr Fußpunkt liegt auf der Verlängerung von $AB$ über $A$ hinaus",
+        "kurz vor $180°$ ist $h_c$ fast 0 – das Dreieck wird ganz flach",
+        "z. B. $60°$ und $120°$ ergeben gleich lange Höhen ($C$ liegt spiegelbildlich zur Senkrechten in $A$)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Parallelogramm und Dreieck",
+   "titel": "Flächeninhalt des Dreiecks",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie man die Formel $A=\\tfrac12\\cdot g\\cdot h$ für das Dreieck aus der Formel für das Parallelogramm gewinnt.",
+       "e": [
+        "Ein zweites, gleiches Dreieck um $180°$ drehen und an eine Seite anlegen",
+        "es entsteht ein Parallelogramm mit derselben Grundseite $g$ und derselben Höhe $h$",
+        "das Parallelogramm hat $A=g\\cdot h$, das Dreieck ist die Hälfte davon: $A=\\tfrac12\\cdot g\\cdot h$"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Lea berechnet den Flächeninhalt eines Dreiecks mit $\\tfrac12\\cdot 8\\cdot 5=20$. Erkläre, was die Zahlen 8 und 5 im Dreieck bedeuten können.",
+       "e": [
+        "Eine Seite (Grundseite) ist $8$ lang und die zugehörige Höhe $5$ – oder umgekehrt",
+        "die beiden Strecken stehen senkrecht aufeinander",
+        "es sind nicht zwei beliebige Seiten – nur im rechtwinkligen Dreieck dürfen es die beiden Katheten sein",
+        "Ergebnis: $20$ Flächeneinheiten, z. B. $20\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erkläre, warum man den Flächeninhalt eines Dreiecks auf drei verschiedene Arten berechnen kann.",
+       "e": [
+        "Jede der drei Seiten kann Grundseite sein, jeweils mit ihrer eigenen Höhe",
+        "$A=\\tfrac12\\cdot a\\cdot h_a=\\tfrac12\\cdot b\\cdot h_b=\\tfrac12\\cdot c\\cdot h_c$",
+        "alle drei Rechnungen ergeben dasselbe, weil es dieselbe Fläche ist",
+        "praktisch: die Seite wählen, deren Höhe sich am leichtesten bestimmen lässt"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein dreieckiges Beet hat eine $6\\,\\mathrm{m}$ lange Seite, die gegenüberliegende Ecke ist $2{,}5\\,\\mathrm{m}$ von dieser Seite entfernt. Berechne den Flächeninhalt des Beets.",
+       "e": [
+        "$7{,}5\\,\\mathrm{m^2}$",
+        "der Abstand der Ecke von der Seite wird senkrecht gemessen – er ist die Höhe",
+        "$\\tfrac12\\cdot 6\\cdot 2{,}5=7{,}5$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein rechtwinkliges Dreieck hat die Katheten $5\\,\\mathrm{cm}$ und $12\\,\\mathrm{cm}$ und die Hypotenuse $13\\,\\mathrm{cm}$. Ben rechnet $\\tfrac12\\cdot 13\\cdot 12=78\\,\\mathrm{cm^2}$. Erkläre seinen Fehler.",
+       "e": [
+        "Ben multipliziert zwei Seiten, die nicht senkrecht aufeinander stehen",
+        "richtig mit den Katheten: $\\tfrac12\\cdot 5\\cdot 12=30\\,\\mathrm{cm^2}$",
+        "die Höhe auf die Hypotenuse ist nicht $12\\,\\mathrm{cm}$, sondern nur $2\\cdot 30:13\\approx 4{,}6\\,\\mathrm{cm}$"
+       ],
+       "fv": "Zwei beliebige Seiten werden als Grundseite und Höhe genommen."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Von zwei Dreiecken hat das mit dem größeren Umfang auch den größeren Flächeninhalt.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Das rechtwinklige Dreieck mit den Seiten $3$, $4$ und $5\\,\\mathrm{cm}$ hat den Umfang $12\\,\\mathrm{cm}$ und den Flächeninhalt $6\\,\\mathrm{cm^2}$",
+        "ein flaches Dreieck mit Grundseite $10\\,\\mathrm{cm}$ und Höhe $1\\,\\mathrm{cm}$ hat nur $5\\,\\mathrm{cm^2}$; seine beiden anderen Seiten sind zusammen länger als $10\\,\\mathrm{cm}$, der Umfang also über $20\\,\\mathrm{cm}$",
+        "der Flächeninhalt hängt von Grundseite und Höhe ab, der Umfang von allen drei Seiten"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Hausgiebel ist ein Dreieck, $9\\,\\mathrm{m}$ breit und $4\\,\\mathrm{m}$ hoch. Ein Liter Farbe reicht für $6\\,\\mathrm{m^2}$. Bestimme, wie viel Farbe man für einen Anstrich braucht.",
+       "e": [
+        "3 Liter",
+        "Giebelfläche: $\\tfrac12\\cdot 9\\cdot 4=18\\,\\mathrm{m^2}$ (die Höhe steht senkrecht auf der waagerechten Breite)",
+        "$18:6=3$",
+        "Annahmen: keine Fenster, kein Verlust – in der Praxis etwas mehr kaufen"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Die Strecke $AB$ ist $6\\,\\mathrm{cm}$ lang. Beschreibe, wo die Ecke $C$ überall liegen kann, damit das Dreieck $ABC$ den Flächeninhalt $12\\,\\mathrm{cm^2}$ hat.",
+       "e": [
+        "$C$ muss $4\\,\\mathrm{cm}$ von der Geraden $AB$ entfernt sein: $12=\\tfrac12\\cdot 6\\cdot h$, also $h=4\\,\\mathrm{cm}$",
+        "alle solchen Punkte liegen auf zwei Parallelen zu $AB$ im Abstand $4\\,\\mathrm{cm}$, auf jeder Seite eine",
+        "jeder Punkt dieser Parallelen ist möglich, auch weit links oder rechts (dann liegt die Höhe außerhalb)",
+        "es gibt also unendlich viele solche Dreiecke"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Untersuche, wie Grundseite und Höhe bei allen Dreiecken mit dem Flächeninhalt $6\\,\\mathrm{cm^2}$ zusammenhängen.",
+       "e": [
+        "$\\tfrac12\\cdot g\\cdot h=6$, also $g\\cdot h=12$",
+        "antiproportional: $h=12:g$ – doppelte Grundseite, halbe Höhe",
+        "Beispiele (in cm): $g=3$, $h=4$; $g=6$, $h=2$; $g=24$, $h=0{,}5$",
+        "Grundseite und Höhe können beliebig groß oder klein werden, aber nie 0"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Segel wird als rechtwinkliges Dreieck mit der Unterkante $2{,}4\\,\\mathrm{m}$ und der Höhe $5\\,\\mathrm{m}$ berechnet, also mit $6\\,\\mathrm{m^2}$ Segeltuch. Beurteile diese Rechnung.",
+       "e": [
+        "Als Dreieck richtig: $\\tfrac12\\cdot 2{,}4\\cdot 5=6\\,\\mathrm{m^2}$",
+        "ein echtes Segel ist gewölbt, und die hintere Kante ist oft nach außen gebogen – die Fläche ist größer",
+        "für Säume, Nähte und Verschnitt braucht man zusätzlich Stoff",
+        "$6\\,\\mathrm{m^2}$ ist also nur eine untere Grenze für den Stoffbedarf"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tom kennt von einem Dreieck nur die Seitenlängen $4\\,\\mathrm{cm}$, $5\\,\\mathrm{cm}$ und $6\\,\\mathrm{cm}$. Er sagt: „Ohne Höhe kann ich den Flächeninhalt nicht bestimmen.“ Nimm Stellung.",
+       "e": [
+        "Nur teilweise richtig: Eine Formel allein mit den drei Seiten kennt die Klasse noch nicht",
+        "der Flächeninhalt ist aber festgelegt, denn nach SSS ist das Dreieck eindeutig",
+        "Weg: Dreieck konstruieren, eine Höhe einzeichnen und messen, z. B. $h\\approx 3{,}3\\,\\mathrm{cm}$ auf die $6$-cm-Seite",
+        "dann $A\\approx\\tfrac12\\cdot 6\\cdot 3{,}3\\approx 9{,}9\\,\\mathrm{cm^2}$ – ein Messwert, nicht exakt"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K5",
+       "f": "Mia schneidet ein Dreieck in halber Höhe parallel zur Grundseite durch, teilt die Spitze entlang der Höhe und legt beide Teile gedreht unten an die Seiten an. Beurteile, ob sie so auch auf $A=\\tfrac12\\cdot g\\cdot h$ kommt.",
+       "e": [
+        "Ja: Es entsteht ein Rechteck mit der Länge $g$ und der Breite $\\tfrac12\\cdot h$",
+        "$A=g\\cdot\\tfrac12\\cdot h=\\tfrac12\\cdot g\\cdot h$ – hier steckt das $\\tfrac12$ in der halben Höhe",
+        "das klappt so nur, wenn der Fußpunkt der Höhe auf der Grundseite liegt; liegt die Höhe außerhalb, passen die Teile nicht",
+        "das Verdoppeln zum Parallelogramm funktioniert dagegen bei jedem Dreieck"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Trapez, Drachen, Vielecke",
+   "titel": "Flächeninhalt des Trapezes",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie man die Formel für den Flächeninhalt des Trapezes durch Verdoppeln herleitet.",
+       "e": [
+        "Ein zweites, gleiches Trapez um $180°$ drehen und an einen Schenkel anlegen",
+        "es entsteht ein Parallelogramm mit der Grundseite $a+c$ und derselben Höhe $h$",
+        "Parallelogramm: $(a+c)\\cdot h$; das Trapez ist die Hälfte: $A=\\tfrac12\\cdot(a+c)\\cdot h$"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K6",
+       "f": "Erkläre, was der Term $\\tfrac12\\cdot(a+c)$ in der Trapezformel bedeutet.",
+       "e": [
+        "Er ist der Mittelwert der beiden parallelen Seiten",
+        "das Trapez ist so groß wie ein Rechteck mit dieser mittleren Länge und der Höhe $h$",
+        "anschaulich: In halber Höhe ist das Trapez genau $\\tfrac12\\cdot(a+c)$ breit"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Bestimme den Flächeninhalt des Trapezes mit den Ecken $A(0\\mid 0)$, $B(4\\mid 0)$, $C(4\\mid 6)$ und $D(0\\mid 2)$ (Einheit 1 cm).",
+       "e": [
+        "Flächeninhalt $16\\,\\mathrm{cm^2}$",
+        "parallel sind hier die senkrechten Seiten $AD=2\\,\\mathrm{cm}$ und $BC=6\\,\\mathrm{cm}$, nicht die waagerechten",
+        "die Höhe ist ihr Abstand und verläuft waagerecht: $h=4\\,\\mathrm{cm}$",
+        "$\\tfrac12\\cdot(2+6)\\cdot 4=16$"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Stück Kunstrasen hat die Form eines Trapezes: Die parallelen Kanten sind $80\\,\\mathrm{cm}$ und $50\\,\\mathrm{cm}$ lang und $60\\,\\mathrm{cm}$ voneinander entfernt. Berechne den Flächeninhalt in $\\mathrm{m^2}$.",
+       "e": [
+        "$0{,}39\\,\\mathrm{m^2}$",
+        "der Abstand der parallelen Kanten ist die Höhe: $\\tfrac12\\cdot(80+50)\\cdot 60=3\\,900\\,\\mathrm{cm^2}$",
+        "$1\\,\\mathrm{m^2}=10\\,000\\,\\mathrm{cm^2}$, also $3\\,900\\,\\mathrm{cm^2}=0{,}39\\,\\mathrm{m^2}$",
+        "oder gleich in Metern: $\\tfrac12\\cdot(0{,}8+0{,}5)\\cdot 0{,}6=0{,}39$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nina rechnet für ein Trapez mit $a=8\\,\\mathrm{cm}$, $c=4\\,\\mathrm{cm}$ und $h=5\\,\\mathrm{cm}$: $\\tfrac12\\cdot 8+4\\cdot 5=24$. Erkläre ihren Fehler.",
+       "e": [
+        "Die Klammer fehlt: So wird nur $8$ halbiert und nur $4$ mit $5$ multipliziert (Punkt vor Strich)",
+        "richtig: $\\tfrac12\\cdot(8+4)\\cdot 5=\\tfrac12\\cdot 12\\cdot 5=30\\,\\mathrm{cm^2}$",
+        "erst die parallelen Seiten addieren, dann halbieren und mit $h$ multiplizieren"
+       ],
+       "fv": "Die Klammer um $a+c$ wird weggelassen."
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K1",
+       "f": "Ein Trapez $ABCD$ mit $a=AB$ und $c=CD$ wird durch die Diagonale $AC$ in zwei Dreiecke geteilt. Begründe damit die Formel $A=\\tfrac12\\cdot(a+c)\\cdot h$.",
+       "e": [
+        "Dreieck $ABC$: Grundseite $a$, Höhe $h$ (Abstand von $C$ zu $AB$), also $\\tfrac12\\cdot a\\cdot h$",
+        "Dreieck $ACD$: Grundseite $c$, Höhe ebenfalls $h$ (Abstand von $A$ zur Geraden $CD$, liegt oft außerhalb)",
+        "zusammen: $\\tfrac12\\cdot a\\cdot h+\\tfrac12\\cdot c\\cdot h=\\tfrac12\\cdot(a+c)\\cdot h$ (Ausklammern)"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Wassergraben ist oben $1{,}6\\,\\mathrm{m}$ breit, am Boden $0{,}6\\,\\mathrm{m}$ breit und $0{,}8\\,\\mathrm{m}$ tief. Bestimme die Querschnittsfläche des Wassers, wenn der Graben randvoll ist.",
+       "e": [
+        "$0{,}88\\,\\mathrm{m^2}$",
+        "Querschnitt als Trapez: parallele Seiten $1{,}6\\,\\mathrm{m}$ (Wasseroberfläche) und $0{,}6\\,\\mathrm{m}$ (Boden), Höhe = Tiefe $0{,}8\\,\\mathrm{m}$",
+        "$\\tfrac12\\cdot(1{,}6+0{,}6)\\cdot 0{,}8=1{,}1\\cdot 0{,}8=0{,}88$",
+        "Annahmen: gerade, gleichmäßig schräge Wände und ein waagerechter Boden"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Ein Trapez mit $a=9\\,\\mathrm{cm}$ und $h=4\\,\\mathrm{cm}$ soll $12\\,\\mathrm{cm^2}$ groß sein. Ole erhält $c=-3\\,\\mathrm{cm}$. Erkläre, was dieses Ergebnis bedeutet.",
+       "e": [
+        "Die Rechnung stimmt: $\\tfrac12\\cdot(9+c)\\cdot 4=12$, also $9+c=6$ und $c=-3$",
+        "eine Länge kann nicht negativ sein – ein solches Trapez gibt es nicht",
+        "schon das Dreieck ($c=0$) mit Grundseite $9\\,\\mathrm{cm}$ und Höhe $4\\,\\mathrm{cm}$ hat $18\\,\\mathrm{cm^2}$; jedes Trapez mit diesen Maßen ist größer",
+        "möglich wäre es z. B. mit einer kleineren Höhe oder einer kürzeren Seite $a$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Die Strecke zwischen den Mittelpunkten der beiden parallelen Seiten teilt jedes Trapez in zwei gleich große Teile.“",
+       "e": [
+        "Richtig",
+        "beide Teile sind wieder Trapeze mit den parallelen Seiten $\\tfrac12\\cdot a$ und $\\tfrac12\\cdot c$ und derselben Höhe $h$",
+        "jedes Teil hat also $\\tfrac12\\cdot(\\tfrac12\\cdot a+\\tfrac12\\cdot c)\\cdot h$, die Hälfte des Trapezes",
+        "das gilt auch für schiefe Trapeze – die Teile sind dann gleich groß, aber nicht deckungsgleich"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, wie sich der Flächeninhalt eines Trapezes ändert, wenn man die Seite $a$ um $2\\,\\mathrm{cm}$ verlängert und die Seite $c$ um $2\\,\\mathrm{cm}$ verkürzt (Höhe gleich).",
+       "e": [
+        "Er bleibt gleich",
+        "die Summe der parallelen Seiten ändert sich nicht: $(a+2)+(c-2)=a+c$",
+        "der Flächeninhalt hängt nur von $a+c$ und $h$ ab, nicht von den einzelnen Seiten",
+        "geht nur, solange $c$ mindestens $2\\,\\mathrm{cm}$ lang ist; bei $c=2\\,\\mathrm{cm}$ entsteht ein Dreieck mit demselben Flächeninhalt"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Grundstück liegt zwischen zwei parallelen Zäunen, die $30\\,\\mathrm{m}$ und $42\\,\\mathrm{m}$ lang und $50\\,\\mathrm{m}$ voneinander entfernt sind; vorne grenzt es an eine gerade Straße, hinten an einen Bach mit geschwungenem Ufer. Beurteile, ob man seine Größe mit der Trapezformel bestimmen kann.",
+       "e": [
+        "Als Näherung ja: $\\tfrac12\\cdot(30+42)\\cdot 50=1\\,800\\,\\mathrm{m^2}$",
+        "das Ufer ist keine gerade Linie: Wölbt es sich nach außen, ist das Grundstück größer, nach innen kleiner",
+        "brauchbar, wenn das Ufer nur wenig von der geraden Verbindung abweicht",
+        "genauer: weitere Abstände zwischen Straße und Bach messen und in mehrere schmale Trapeze aufteilen"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Mia sagt: „Ein Trapez ist immer größer als das Rechteck aus $c$ und $h$, aber kleiner als das Rechteck aus $a$ und $h$.“ Beurteile ihre Aussage ($a$ ist die längere parallele Seite).",
+       "e": [
+        "Richtig, solange $a$ länger als $c$ ist",
+        "$\\tfrac12\\cdot(a+c)$ ist der Mittelwert von $a$ und $c$ und liegt deshalb zwischen $c$ und $a$",
+        "also $c\\cdot h<\\tfrac12\\cdot(a+c)\\cdot h<a\\cdot h$ – auch bei schiefen Trapezen, die gar nicht in das große Rechteck hineinpassen",
+        "für $a=c$ (Parallelogramm) sind alle drei Flächeninhalte gleich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Trapez, Drachen, Vielecke",
+   "titel": "Flächeninhalt von Drachen und Raute",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie man die Formel $A=\\tfrac12\\cdot e\\cdot f$ für den Drachen mithilfe eines Rechtecks herleitet.",
+       "e": [
+        "Um den Drachen ein Rechteck zeichnen, dessen Seiten parallel zu den Diagonalen sind: Es ist $e$ lang und $f$ breit",
+        "die senkrechten Diagonalen zerlegen das Rechteck in vier kleine Rechtecke",
+        "jede Drachenseite ist Diagonale eines kleinen Rechtecks und halbiert es; innen liegt jeweils genau die Hälfte",
+        "der Drachen ist also halb so groß wie das Rechteck: $A=\\tfrac12\\cdot e\\cdot f$"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Gib an, für welche Vierecke aus dem Haus der Vierecke die Formel $A=\\tfrac12\\cdot e\\cdot f$ gilt.",
+       "e": [
+        "Für Drachen, Raute und Quadrat",
+        "bei ihnen stehen die Diagonalen senkrecht aufeinander, und mindestens eine Diagonale ist Symmetrieachse",
+        "Raute und Quadrat sind besondere Drachen, deshalb gilt die Formel auch für sie",
+        "beim Rechteck und beim allgemeinen Parallelogramm stehen die Diagonalen nicht senkrecht – dort gilt sie nicht"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Bestimme den Flächeninhalt des Drachens mit den Ecken $A(3\\mid 0)$, $B(6\\mid 2)$, $C(3\\mid 7)$ und $D(0\\mid 2)$ (Einheit 1 cm).",
+       "e": [
+        "Flächeninhalt $21\\,\\mathrm{cm^2}$",
+        "die Diagonale $AC$ verläuft senkrecht: $e=7-0=7\\,\\mathrm{cm}$",
+        "die Diagonale $BD$ verläuft waagerecht: $f=6-0=6\\,\\mathrm{cm}$",
+        "$\\tfrac12\\cdot 7\\cdot 6=21$; die schrägen Seiten braucht man nicht"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine Raute hat die Seitenlänge $6{,}5\\,\\mathrm{cm}$ und die Höhe $4\\,\\mathrm{cm}$. Berechne ihren Flächeninhalt.",
+       "e": [
+        "$A=26\\,\\mathrm{cm^2}$",
+        "jede Raute ist ein Parallelogramm, also gilt $A=a\\cdot h$",
+        "$6{,}5\\cdot 4=26$; die Diagonalen braucht man dafür nicht"
+       ],
+       "fv": "Die Raute wird wie ein Quadrat mit $a\\cdot a$ berechnet."
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mia teilt einen Drachen mit $e=14\\,\\mathrm{cm}$ und $f=6\\,\\mathrm{cm}$ entlang der Symmetrieachse $e$ in zwei Dreiecke und rechnet $2\\cdot\\tfrac12\\cdot 14\\cdot 6=84\\,\\mathrm{cm^2}$. Erkläre ihren Fehler.",
+       "e": [
+        "Die Zerlegung ist gut, aber jedes Dreieck hat nur die Höhe $\\tfrac12\\cdot f=3\\,\\mathrm{cm}$",
+        "die Diagonale $f$ reicht über beide Dreiecke, sie wird von $e$ halbiert",
+        "richtig: $2\\cdot\\tfrac12\\cdot 14\\cdot 3=42\\,\\mathrm{cm^2}$, genau $\\tfrac12\\cdot 14\\cdot 6$",
+        "Mias $84\\,\\mathrm{cm^2}$ sind das umbeschriebene Rechteck $e\\cdot f$"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Ole sagt: „Zwei Drachen mit gleich langen Diagonalen sind deckungsgleich.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch – sie haben nur denselben Flächeninhalt $\\tfrac12\\cdot e\\cdot f$",
+        "die Form hängt davon ab, wo sich die Diagonalen schneiden",
+        "Gegenbeispiel mit $e=8\\,\\mathrm{cm}$ und $f=6\\,\\mathrm{cm}$: Schneiden sie sich in der Mitte von $e$, entsteht eine Raute; liegt der Schnittpunkt $2\\,\\mathrm{cm}$ von einem Ende von $e$ entfernt, ein schlanker Drachen",
+        "beide sind $24\\,\\mathrm{cm^2}$ groß, haben aber verschieden lange Seiten"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Das Innenfeld beim Baseball ist ein Quadrat mit je einer Base an den Ecken. Von der Home Base bis zur gegenüberliegenden Second Base sind es etwa $38{,}8\\,\\mathrm{m}$. Bestimme den Flächeninhalt des Innenfelds.",
+       "e": [
+        "etwa $753\\,\\mathrm{m^2}$",
+        "die Strecke zwischen gegenüberliegenden Bases ist eine Diagonale; im Quadrat sind beide Diagonalen gleich lang",
+        "das Quadrat ist eine besondere Raute: $A=\\tfrac12\\cdot 38{,}8\\cdot 38{,}8\\approx 752{,}7\\,\\mathrm{m^2}$",
+        "die Seitenlänge (etwa $27{,}4\\,\\mathrm{m}$) braucht man dafür nicht"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K5",
+       "f": "Eine Raute hat die Diagonalen $6\\,\\mathrm{cm}$ und $8\\,\\mathrm{cm}$, die Seitenlänge $5\\,\\mathrm{cm}$ und die Höhe $4{,}8\\,\\mathrm{cm}$. Begründe, dass man ihren Flächeninhalt auf zwei Arten berechnen kann.",
+       "e": [
+        "Die Raute ist ein Drachen: $A=\\tfrac12\\cdot 6\\cdot 8=24\\,\\mathrm{cm^2}$",
+        "sie ist auch ein Parallelogramm: $A=a\\cdot h=5\\cdot 4{,}8=24\\,\\mathrm{cm^2}$",
+        "beide Ergebnisse stimmen überein, weil es dieselbe Fläche ist",
+        "praktisch: die Formel wählen, deren Maße man kennt oder leicht messen kann"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Lisa sagt: „Die Formel $A=\\tfrac12\\cdot e\\cdot f$ gilt für jedes Viereck, dessen Diagonalen senkrecht aufeinander stehen – auch wenn es kein Drachen ist.“ Beurteile ihre Aussage.",
+       "e": [
+        "Richtig",
+        "die Diagonale $e$ zerlegt das Viereck in zwei Dreiecke mit der Grundseite $e$",
+        "weil $f$ senkrecht auf $e$ steht, sind die beiden Teile $f_1$ und $f_2$ von $f$ die Höhen: $\\tfrac12\\cdot e\\cdot f_1+\\tfrac12\\cdot e\\cdot f_2=\\tfrac12\\cdot e\\cdot f$",
+        "dass $f$ halbiert wird (Symmetrie), braucht man nicht; z. B. $e=10\\,\\mathrm{cm}$, $f=2\\,\\mathrm{cm}+4\\,\\mathrm{cm}$: $10+20=30=\\tfrac12\\cdot 10\\cdot 6$"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ben will die Fläche eines Birkenblatts schätzen. Er misst die Länge $6\\,\\mathrm{cm}$ und die größte Breite $4\\,\\mathrm{cm}$ und rechnet wie beim Drachen $\\tfrac12\\cdot 6\\cdot 4=12\\,\\mathrm{cm^2}$. Beurteile sein Vorgehen.",
+       "e": [
+        "Als grobe Schätzung brauchbar: Das Blatt hat ungefähr Drachenform (Spitze, breiteste Stelle, Stielansatz)",
+        "der Blattrand ist nach außen gewölbt – das Blatt ist größer als der Drachen, $12\\,\\mathrm{cm^2}$ ist eher eine untere Grenze",
+        "obere Grenze ist das umbeschriebene Rechteck mit $6\\cdot 4=24\\,\\mathrm{cm^2}$; die wahre Fläche liegt dazwischen",
+        "die Breite muss senkrecht zur Länge gemessen werden, sonst passt die Formel nicht"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Bei einem Drachen mit $e=10\\,\\mathrm{cm}$ (Symmetrieachse) und $f=6\\,\\mathrm{cm}$ wird der Schnittpunkt der Diagonalen auf $e$ verschoben, bis er genau am Ende von $e$ liegt. Beschreibe, was dann aus Figur und Formel wird.",
+       "e": [
+        "Die Ecke am Ende von $e$ liegt dann auf der Diagonale $f$: Der Winkel dort ist $180°$",
+        "es entsteht ein gleichschenkliges Dreieck mit der Grundseite $f=6\\,\\mathrm{cm}$ und der Höhe $e=10\\,\\mathrm{cm}$",
+        "die Drachenformel liefert $\\tfrac12\\cdot 10\\cdot 6=30\\,\\mathrm{cm^2}$ – das ist genau die Dreiecksformel $\\tfrac12\\cdot g\\cdot h$",
+        "beim Verschieben bleibt der Flächeninhalt immer $30\\,\\mathrm{cm^2}$, nur die Form ändert sich"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Tom berechnet den Flächeninhalt eines Rechtecks mit der Formel $\\tfrac12\\cdot e\\cdot f$ aus seinen Diagonalen. Beurteile sein Vorgehen.",
+       "e": [
+        "Falsch (außer beim Quadrat): Beim Rechteck stehen die Diagonalen nicht senkrecht aufeinander",
+        "die Herleitung über das umbeschriebene Rechteck funktioniert nur bei senkrechten Diagonalen",
+        "Gegenbeispiel: Ein Rechteck, $8\\,\\mathrm{cm}$ lang und $1\\,\\mathrm{cm}$ breit, hat $8\\,\\mathrm{cm^2}$; jede Diagonale ist länger als $8\\,\\mathrm{cm}$, also wäre $\\tfrac12\\cdot e\\cdot f>32\\,\\mathrm{cm^2}$",
+        "für Rechtecke gilt $A=a\\cdot b$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Trapez, Drachen, Vielecke",
+   "titel": "Vielecke zerlegen und ergänzen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen Zerlegen und Ergänzen bei der Berechnung des Flächeninhalts eines Vielecks.",
+       "e": [
+        "Zerlegen: das Vieleck in Teilfiguren mit bekannter Formel (Rechtecke, Dreiecke, Trapeze) aufteilen und deren Flächeninhalte addieren",
+        "Ergänzen: das Vieleck zu einer größeren bekannten Figur ergänzen, meist zu einem Rechteck, und die ergänzten Stücke abziehen",
+        "beide Wege müssen denselben Flächeninhalt liefern"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Bestimme den Flächeninhalt des Fünfecks mit den Ecken $A(0\\mid 0)$, $B(7\\mid 0)$, $C(7\\mid 5)$, $D(2\\mid 5)$ und $E(0\\mid 2)$ (Einheit 1 cm).",
+       "e": [
+        "Flächeninhalt $32\\,\\mathrm{cm^2}$",
+        "Ergänzen zum Rechteck von $(0\\mid 0)$ bis $(7\\mid 5)$: $7\\cdot 5=35\\,\\mathrm{cm^2}$",
+        "abziehen: rechtwinkliges Dreieck oben links mit den Katheten $3\\,\\mathrm{cm}$ und $2\\,\\mathrm{cm}$, also $\\tfrac12\\cdot 3\\cdot 2=3\\,\\mathrm{cm^2}$; $35-3=32$",
+        "Zerlegen geht auch: Rechteck $7\\cdot 2=14$ plus Trapez $\\tfrac12\\cdot(7+5)\\cdot 3=18$"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erkläre, warum man den Flächeninhalt jedes Vielecks bestimmen kann, obwohl es nicht für jedes Vieleck eine Formel gibt.",
+       "e": [
+        "Jedes Vieleck lässt sich mit Diagonalen in Dreiecke zerlegen",
+        "für jedes Dreieck gilt $A=\\tfrac12\\cdot g\\cdot h$; Grundseite und Höhe kann man messen",
+        "der Flächeninhalt des Vielecks ist die Summe der Dreiecksflächen",
+        "oft geht es schneller mit Rechtecken und Trapezen oder durch Ergänzen"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Zimmer ist ein Rechteck mit $5\\,\\mathrm{m}$ mal $4\\,\\mathrm{m}$. An einer Wand ist ein Erker angebaut: ein Trapez, an der Wand $3\\,\\mathrm{m}$ breit, vorne $2\\,\\mathrm{m}$ breit und $1\\,\\mathrm{m}$ tief. Berechne die Bodenfläche.",
+       "e": [
+        "$22{,}5\\,\\mathrm{m^2}$",
+        "Zerlegen in Rechteck und Trapez: Rechteck $5\\cdot 4=20\\,\\mathrm{m^2}$",
+        "Erker: $\\tfrac12\\cdot(3+2)\\cdot 1=2{,}5\\,\\mathrm{m^2}$; die Tiefe ist die Höhe des Trapezes",
+        "$20+2{,}5=22{,}5$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein L-förmiges Beet ist ein Rechteck, $6\\,\\mathrm{m}$ breit und $5\\,\\mathrm{m}$ tief, bei dem hinten rechts ein Stück von $2\\,\\mathrm{m}$ Breite und $3\\,\\mathrm{m}$ Tiefe fehlt. Ole rechnet $6\\cdot 2+4\\cdot 5=32\\,\\mathrm{m^2}$. Erkläre seinen Fehler.",
+       "e": [
+        "Ole zählt ein Stück doppelt: Seine beiden Rechtecke überlappen sich",
+        "der vordere Streifen $6\\cdot 2$ und der linke Streifen $4\\cdot 5$ haben das Rechteck $4\\cdot 2=8\\,\\mathrm{m^2}$ gemeinsam",
+        "richtig zerlegt: $6\\cdot 2+4\\cdot 3=24\\,\\mathrm{m^2}$; Kontrolle durch Ergänzen: $6\\cdot 5-2\\cdot 3=24$",
+        "beim Zerlegen dürfen sich die Teile nicht überlappen und keine Lücken lassen"
+       ]
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Grundstück ist ein unregelmäßiges Viereck. Beschreibe, welche Strecken man vor Ort messen muss, um seinen Flächeninhalt zu berechnen.",
+       "e": [
+        "Eine Diagonale $d$ messen; sie zerlegt das Grundstück in zwei Dreiecke",
+        "von den beiden anderen Ecken jeweils den senkrechten Abstand zur Diagonale messen (Höhen $h_1$ und $h_2$)",
+        "$A=\\tfrac12\\cdot d\\cdot h_1+\\tfrac12\\cdot d\\cdot h_2$",
+        "bei einer nach innen geknickten Ecke die Diagonale wählen, die innerhalb des Grundstücks verläuft"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Von einem rechteckigen Blech, $10\\,\\mathrm{cm}$ lang und $6\\,\\mathrm{cm}$ breit, wird an einer Ecke ein rechtwinkliges Dreieck abgeschnitten. Das Restblech ist $54\\,\\mathrm{cm^2}$ groß, eine Kathete des Dreiecks ist $3\\,\\mathrm{cm}$ lang. Bestimme die andere Kathete.",
+       "e": [
+        "$4\\,\\mathrm{cm}$",
+        "abgeschnitten wurden $10\\cdot 6-54=6\\,\\mathrm{cm^2}$",
+        "$\\tfrac12\\cdot 3\\cdot x=6$, also $1{,}5\\cdot x=6$ und $x=4$",
+        "passt: Beide Katheten sind kürzer als die Blechseiten"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Lea beschreibt den Flächeninhalt einer Figur mit dem Term $x\\cdot x-4\\cdot\\tfrac12\\cdot 2\\cdot 2$. Beschreibe eine passende Figur.",
+       "e": [
+        "Ein Quadrat mit der Seitenlänge $x$, an dessen vier Ecken je ein rechtwinkliges Dreieck mit den Katheten $2$ und $2$ abgeschnitten ist",
+        "es entsteht ein Achteck (Ergänzen: Quadrat minus vier Eckdreiecke); vereinfacht $x\\cdot x-8$",
+        "das geht nur für $x\\geq 4$; bei $x=4$ treffen sich die Schnitte in den Seitenmitten, übrig bleibt ein schräg stehendes Quadrat mit $8$ Flächeneinheiten",
+        "andere Figuren zum selben Term sind auch richtig, z. B. ein Quadrat, aus dem ein Rechteck $2\\times 4$ ausgeschnitten ist"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Lena zerlegt jedes Vieleck in Dreiecke, indem sie von einer beliebigen Ecke aus alle Diagonalen zeichnet. Beurteile ihr Verfahren.",
+       "e": [
+        "Bei Vielecken ohne nach innen geknickte Ecke klappt es von jeder Ecke aus",
+        "hat das Vieleck eine nach innen zeigende Ecke (Innenwinkel über $180°$), verlaufen manche Diagonalen außerhalb – die Dreiecke ragen über das Vieleck hinaus",
+        "Beispiel Pfeil: Die Diagonale zwischen den beiden Nachbarecken der eingeknickten Ecke liegt außerhalb",
+        "Abhilfe: eine geeignete Ecke wählen (beim Pfeil die eingeknickte Ecke selbst) oder anders zerlegen"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ben bestimmt die Fläche eines Sees auf einer Karte mit Kästchengitter, indem er die Kästchen zählt, die ganz im See liegen. Beurteile sein Verfahren.",
+       "e": [
+        "Er erhält nur eine untere Grenze: Randkästchen, die teilweise im See liegen, fehlen",
+        "zählt er alle Kästchen, die den See berühren, erhält er eine obere Grenze; der wahre Wert liegt dazwischen",
+        "brauchbare Schätzung: volle Kästchen plus die Hälfte der angeschnittenen",
+        "je feiner das Gitter, desto näher liegen die Grenzen beieinander; am Ende mit dem Kartenmaßstab umrechnen"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Alle Figuren, die man aus denselben Tangram-Teilen lückenlos legt, haben denselben Flächeninhalt und denselben Umfang.“",
+       "e": [
+        "Flächeninhalt: richtig – die Teile überlappen sich nicht und lassen keine Lücken, die Summe der Teilflächen bleibt gleich",
+        "Umfang: falsch – er hängt davon ab, welche Kanten aneinanderliegen und welche außen sind",
+        "Beispiel mit zwei gleichen rechtwinkligen Dreiecken (Seiten $6$, $8$ und $10\\,\\mathrm{cm}$): als Rechteck $6\\,\\mathrm{cm}\\times 8\\,\\mathrm{cm}$ hat die Figur den Umfang $28\\,\\mathrm{cm}$, als gleichschenkliges Dreieck mit der Grundseite $12\\,\\mathrm{cm}$ den Umfang $32\\,\\mathrm{cm}$",
+        "beide Figuren haben $48\\,\\mathrm{cm^2}$"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Jakob hat Seiten und Höhen eines Grundstücks vor Ort gemessen. Durch Zerlegen erhält er $812\\,\\mathrm{m^2}$, durch Ergänzen $798\\,\\mathrm{m^2}$. Beurteile, welches Ergebnis stimmt.",
+       "e": [
+        "Mit exakten Maßen müssten beide Wege dasselbe ergeben – die Fläche hat nur einen Flächeninhalt",
+        "die Abweichung ($14\\,\\mathrm{m^2}$, knapp $2\\,\\%$) entsteht durch Messungenauigkeiten; jeder Weg nutzt andere gemessene Strecken",
+        "keines der beiden ist sicher richtig; sinnvoll ist die Angabe „etwa $800\\,\\mathrm{m^2}$“",
+        "liegen die Ergebnisse weit auseinander, eher einen Rechenfehler suchen (vergessenes oder doppelt gezähltes Teilstück)"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

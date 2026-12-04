@@ -3,13 +3,30 @@
     {
       "id": "mathe", "name": "Mathe",
       "stufen": [
-        { "id": "7", "name": "Klasse 7", "kurz": "7", "themen": [] },
-        { "id": "8", "name": "Klasse 8", "kurz": "8", "themen": [] },
+        { "id": "7", "name": "Klasse 7", "kurz": "7", "themen": [
+          { "id": "zuordnungen", "titel": "Proportionale und antiproportionale Funktionen", "datei": "inhalte/mathe/7/zuordnungen.json" },
+          { "id": "geometrie", "titel": "Geometrie", "datei": "inhalte/mathe/7/geometrie.json" },
+          { "id": "prozentrechnung", "titel": "Prozentrechnung", "datei": "inhalte/mathe/7/prozentrechnung.json" }
+        ] },
+        { "id": "8", "name": "Klasse 8", "kurz": "8", "themen": [
+          { "id": "terme-und-gleichungen", "titel": "Terme und Gleichungen", "datei": "inhalte/mathe/8/terme-und-gleichungen.json" },
+          { "id": "flaecheninhalt", "titel": "Flächeninhalt", "datei": "inhalte/mathe/8/flaecheninhalt.json" },
+          { "id": "lineare-funktionen", "titel": "Lineare Funktionen", "datei": "inhalte/mathe/8/lineare-funktionen.json" },
+          { "id": "lineare-gleichungssysteme", "titel": "Lineare Gleichungssysteme", "datei": "inhalte/mathe/8/lineare-gleichungssysteme.json" }
+        ] },
         { "id": "9", "name": "Klasse 9", "kurz": "9", "themen": [] },
-        { "id": "10", "name": "Klasse 10", "kurz": "10", "themen": [] },
+        { "id": "10", "name": "Klasse 10", "kurz": "10", "themen": [
+          { "id": "potenzen", "titel": "Potenzen", "datei": "inhalte/mathe/10/potenzen.json" },
+          { "id": "exponentialfunktionen", "titel": "Exponentialfunktionen", "datei": "inhalte/mathe/10/exponentialfunktionen.json" },
+          { "id": "aehnlichkeit", "titel": "Ähnlichkeit", "datei": "inhalte/mathe/10/aehnlichkeit.json" },
+          { "id": "trigonometrie", "titel": "Trigonometrie", "datei": "inhalte/mathe/10/trigonometrie.json" },
+          { "id": "koerper", "titel": "Körper", "datei": "inhalte/mathe/10/koerper.json" }
+        ] },
         { "id": "e", "name": "E-Phase", "kurz": "E", "niveau": true, "themen": [] },
         { "id": "q1", "name": "Q1", "kurz": "Q1", "niveau": true, "themen": [
-          { "id": "analytische-geometrie", "titel": "Analytische Geometrie", "datei": "inhalte/mathe/q1/analytische-geometrie.json" }
+          { "id": "analytische-geometrie", "titel": "Analytische Geometrie", "datei": "inhalte/mathe/q1/analytische-geometrie.json" },
+          { "id": "analysis", "titel": "Analysis", "datei": "inhalte/mathe/q1/analysis.json" },
+          { "id": "integralrechnung", "titel": "Integralrechnung", "datei": "inhalte/mathe/q1/integralrechnung.json" }
         ] },
         { "id": "q2", "name": "Q2", "kurz": "Q2", "niveau": true, "themen": [] }
       ]
@@ -20,10 +37,30 @@
         { "id": "7", "name": "Klasse 7", "kurz": "7", "themen": [] },
         { "id": "8", "name": "Klasse 8", "kurz": "8", "themen": [] },
         { "id": "9", "name": "Klasse 9", "kurz": "9", "themen": [] },
-        { "id": "10", "name": "Klasse 10", "kurz": "10", "themen": [] },
-        { "id": "e", "name": "E-Phase", "kurz": "E", "niveau": true, "themen": [] },
-        { "id": "q1", "name": "Q1", "kurz": "Q1", "niveau": true, "themen": [] },
-        { "id": "q2", "name": "Q2", "kurz": "Q2", "niveau": true, "themen": [] }
+        { "id": "10", "name": "Klasse 10", "kurz": "10", "themen": [
+          { "id": "elektrizitaet", "titel": "Elektrizität", "datei": "inhalte/physik/10/elektrizitaet.json" },
+          { "id": "energie", "titel": "Energie", "datei": "inhalte/physik/10/energie.json" },
+          { "id": "energieversorgung", "titel": "Energieversorgung", "datei": "inhalte/physik/10/energieversorgung.json" },
+          { "id": "klima", "titel": "Klima", "datei": "inhalte/physik/10/klima.json" },
+          { "id": "bewegungen", "titel": "Bewegungen", "datei": "inhalte/physik/10/bewegungen.json" }
+        ] },
+        { "id": "e", "name": "E-Phase", "kurz": "E", "niveau": true, "themen": [
+          { "id": "kinematik", "titel": "Kinematik", "datei": "inhalte/physik/e/kinematik.json" },
+          { "id": "dynamik", "titel": "Dynamik", "datei": "inhalte/physik/e/dynamik.json" },
+          { "id": "kreisbewegung", "titel": "Kreisbewegung", "datei": "inhalte/physik/e/kreisbewegung.json" },
+          { "id": "gravitationsfeld", "titel": "Gravitationsfeld", "datei": "inhalte/physik/e/gravitationsfeld.json" },
+          { "id": "elektrisches-feld", "titel": "Elektrisches Feld", "datei": "inhalte/physik/e/elektrisches-feld.json" }
+        ] },
+        { "id": "q1", "name": "Q1", "kurz": "Q1", "niveau": true, "themen": [
+          { "id": "magnetisches-feld", "titel": "Magnetisches Feld", "datei": "inhalte/physik/q1/magnetisches-feld.json" },
+          { "id": "schwingungen", "titel": "Schwingungen", "datei": "inhalte/physik/q1/schwingungen.json" },
+          { "id": "wellen", "titel": "Wellen", "datei": "inhalte/physik/q1/wellen.json" },
+          { "id": "em-wellen", "titel": "Elektromagnetische Wellen", "datei": "inhalte/physik/q1/em-wellen.json" }
+        ] },
+        { "id": "q2", "name": "Q2", "kurz": "Q2", "niveau": true, "themen": [
+          { "id": "quantenphysik", "titel": "Quantenphysik", "datei": "inhalte/physik/q2/quantenphysik.json" },
+          { "id": "atommodell", "titel": "Quantenmechanisches Atommodell", "datei": "inhalte/physik/q2/atommodell.json" }
+        ] }
       ]
     }
   ]

@@ -1,0 +1,3078 @@
+{
+ "fach": "physik",
+ "stufe": "10",
+ "titel": "Energie",
+ "quelle": "Lerntheke 10/energie (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Größen, Einheiten und Vorsätze",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere am Beispiel $m = 2{,}5\\,\\mathrm{kg}$, woraus die Angabe einer physikalischen Größe besteht.",
+       "e": [
+        "Formelzeichen $m$: steht für die Größe Masse",
+        "Zahlenwert $2{,}5$ und Einheit $\\mathrm{kg}$: Die Größe ist das Produkt $2{,}5 \\cdot 1\\,\\mathrm{kg}$",
+        "ohne Einheit ist die Angabe wertlos: $2{,}5$ könnte auch Gramm oder Tonnen bedeuten"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie du den Widerstandswert $4{,}7\\,\\mathrm{k\\Omega}$ in Ohm und in Megaohm umrechnest.",
+       "e": [
+        "$4{,}7\\,\\mathrm{k\\Omega} = 4\\,700\\,\\Omega = 0{,}0047\\,\\mathrm{M\\Omega}$",
+        "k steht für das Tausendfache: $4{,}7 \\cdot 1\\,000\\,\\Omega$",
+        "M steht für das Millionenfache: $4\\,700\\,\\Omega : 1\\,000\\,000$",
+        "Kontrolle: größere Einheit, kleinerer Zahlenwert"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Ameise hat eine Masse von $0{,}004\\,\\mathrm{g}$. Gib diese Masse mit einem passenden Vorsatz an.",
+       "e": [
+        "$0{,}004\\,\\mathrm{g} = 4\\,\\mathrm{mg}$",
+        "m (Milli) steht für ein Tausendstel: $1\\,\\mathrm{mg} = 0{,}001\\,\\mathrm{g}$",
+        "in der Grundeinheit wäre es unhandlich: $0{,}000\\,004\\,\\mathrm{kg}$",
+        "Vorsätze machen sehr kleine und sehr große Zahlenwerte handlich"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Gib zu den Einheiten $\\mathrm{N}$, $\\mathrm{kg/m^3}$ und $\\mathrm{m/s}$ jeweils die passende Größe mit Formelzeichen an.",
+       "e": [
+        "$\\mathrm{N}$ (Newton): Kraft $F$, z. B. Gewichtskraft $F_G$",
+        "$\\mathrm{kg/m^3}$: Dichte $\\rho$",
+        "$\\mathrm{m/s}$: Geschwindigkeit $v$",
+        "die Einheit verrät oft, wie die Größe gebildet wird: Masse durch Volumen, Weg durch Zeit"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler rechnet $1\\,\\mathrm{m^2} = 100\\,\\mathrm{cm^2}$. Erläutere den Fehler.",
+       "e": [
+        "richtig ist $1\\,\\mathrm{m^2} = 10\\,000\\,\\mathrm{cm^2}$",
+        "ein Quadratmeter ist ein Quadrat mit $100\\,\\mathrm{cm}$ mal $100\\,\\mathrm{cm}$",
+        "bei Flächeneinheiten wird der Umrechnungsfaktor quadriert, bei Volumeneinheiten hoch drei genommen: $1\\,\\mathrm{m^3} = 1\\,000\\,000\\,\\mathrm{cm^3}$"
+       ],
+       "fv": "„Von Meter zu Zentimeter ist es immer mal 100.“"
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Mitschüler meint: „$5\\,\\mathrm{mA}$ und $5\\,\\mathrm{MA}$ sind fast dasselbe, nur anders geschrieben.“ Beurteile diese Aussage.",
+       "e": [
+        "falsch: Die Werte unterscheiden sich um den Faktor $1\\,000\\,000\\,000$ (eine Milliarde)",
+        "$5\\,\\mathrm{mA} = 0{,}005\\,\\mathrm{A}$ (Milli: ein Tausendstel), $5\\,\\mathrm{MA} = 5\\,000\\,000\\,\\mathrm{A}$ (Mega: das Millionenfache)",
+        "bei Vorsätzen zählt die Groß- und Kleinschreibung",
+        "$5\\,\\mathrm{mA}$ fließen etwa durch eine LED, Millionen Ampere kommen im Alltag nicht vor"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Ein Schüler gibt die Masse seines Schulrucksacks mit $6\\,500\\,\\mathrm{kg}$ an. Beurteile dieses Ergebnis.",
+       "e": [
+        "nicht plausibel: $6{,}5\\,\\mathrm{t}$ wären so viel wie etwa fünf Autos",
+        "vermutlich waren $6\\,500\\,\\mathrm{g} = 6{,}5\\,\\mathrm{kg}$ gemeint: Beim Wechsel von Gramm zu Kilogramm wurde nicht durch $1\\,000$ geteilt",
+        "Ergebnisse immer mit bekannten Alltagswerten vergleichen"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Der Vorsatz G (Giga) steht für das Milliardenfache. Bestimme, wie viele Fotos mit je $4\\,\\mathrm{MB}$ auf eine Speicherkarte mit $64\\,\\mathrm{GB}$ passen.",
+       "e": [
+        "etwa $16\\,000$ Fotos",
+        "$64\\,\\mathrm{GB} = 64\\,000\\,\\mathrm{MB}$, denn Giga ist das Tausendfache von Mega",
+        "$64\\,000\\,\\mathrm{MB} : 4\\,\\mathrm{MB} = 16\\,000$",
+        "in der Praxis etwas weniger, weil ein Teil der Karte belegt ist und Speicher teils mit $1\\,024$ statt $1\\,000$ gerechnet wird"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Regel: „Beim Umrechnen von Kilo in die Grundeinheit nimmt man immer mal $1\\,000$.“",
+       "e": [
+        "gilt nur, wenn der Vorsatz einmal und im Zähler steht: $3\\,\\mathrm{km} = 3\\,000\\,\\mathrm{m}$",
+        "bei Flächen und Volumen wird der Faktor potenziert: $1\\,\\mathrm{km^2} = 1\\,000\\,000\\,\\mathrm{m^2}$",
+        "steht der Vorsatz im Nenner, teilt man: $12\\,\\mathrm{Cent/km} = 0{,}012\\,\\mathrm{Cent/m}$",
+        "sicher ist: jeden Vorsatz einzeln durch seinen Faktor ersetzen und dann ausrechnen"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Die Einheit ist egal, Hauptsache der Zahlenwert stimmt.“",
+       "e": [
+        "falsch: Ein Zahlenwert ohne Einheit legt die Größe nicht fest, $5\\,\\mathrm{m}$ und $5\\,\\mathrm{km}$ unterscheiden sich um den Faktor $1\\,000$",
+        "verwechselte Einheiten führen zu großen Fehlern, die man der Zahl nicht ansieht",
+        "Beispiel: Die Marssonde Mars Climate Orbiter ging 1999 verloren, weil ein Team in US-Einheiten (Pfund) und das andere in Newton rechnete",
+        "deshalb Einheiten immer mitschreiben und mitrechnen"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Begründe, dass $1\\,\\mathrm{mm}$ Niederschlag einem Liter Wasser pro Quadratmeter entspricht.",
+       "e": [
+        "Wasser auf $1\\,\\mathrm{m^2}$, $1\\,\\mathrm{mm} = 0{,}001\\,\\mathrm{m}$ hoch: $V = 1\\,\\mathrm{m^2} \\cdot 0{,}001\\,\\mathrm{m} = 0{,}001\\,\\mathrm{m^3}$",
+        "$0{,}001\\,\\mathrm{m^3} = 1\\,\\mathrm{dm^3} = 1\\,\\mathrm{L}$",
+        "die Größe der Fläche spielt keine Rolle: Niederschlag in Millimetern und Liter pro Quadratmeter haben immer denselben Zahlenwert",
+        "das Umrechnen über die Grundeinheiten macht den Zusammenhang sichtbar"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteile, ob es sinnvoll ist, die Entfernung von Hamburg nach München (Luftlinie etwa $600\\,\\mathrm{km}$) in Millimetern anzugeben.",
+       "e": [
+        "möglich, aber nicht sinnvoll: $600\\,\\mathrm{km} = 600\\,000\\,000\\,\\mathrm{mm}$ ist unübersichtlich",
+        "die Angabe in Millimetern täuscht eine Genauigkeit vor, die es nicht gibt (wo genau beginnt Hamburg?)",
+        "allgemein wählt man den Vorsatz so, dass ein handlicher Zahlenwert entsteht und die Genauigkeit zur Messung passt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Formeln umstellen, Einheitenkontrolle",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie du das Gesetz $F = D \\cdot s$ für eine Feder nach der Auslenkung $s$ umstellst.",
+       "e": [
+        "$s = \\frac{F}{D}$",
+        "$s$ wird mit $D$ multipliziert, also beide Seiten durch $D$ teilen",
+        "Einheitenkontrolle: $\\frac{\\mathrm{N}}{\\mathrm{N/m}} = \\mathrm{N} \\cdot \\frac{\\mathrm{m}}{\\mathrm{N}} = \\mathrm{m}$ – eine Länge, das passt"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründe, warum man beim Umstellen einer Formel auf beiden Seiten dieselbe Rechenoperation ausführen muss.",
+       "e": [
+        "eine Gleichung sagt: Die linke und die rechte Seite sind gleich groß",
+        "macht man mit beiden Seiten dasselbe, z. B. durch dieselbe Größe teilen, bleiben sie gleich groß",
+        "wie bei einer Balkenwaage im Gleichgewicht: Ändert man nur eine Seite, kippt sie"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Du berechnest eine Stromstärke und erhältst als Einheit $\\mathrm{V \\cdot \\Omega}$. Deute dieses Ergebnis.",
+       "e": [
+        "die Rechnung ist falsch: Die Stromstärke hat die Einheit $\\mathrm{A}$",
+        "vermutlich wurde $U \\cdot R$ statt $\\frac{U}{R}$ gerechnet",
+        "richtig: $I = \\frac{U}{R}$ mit $\\frac{\\mathrm{V}}{\\Omega} = \\mathrm{A}$",
+        "den Zahlenwert nicht weiterverwenden, sondern die Umstellung prüfen"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Die Formel $m = \\frac{F_G}{g}$ ist durch Umstellen entstanden. Gib die Ausgangsformel und den Umstellschritt an.",
+       "e": [
+        "Ausgangsformel: $F_G = m \\cdot g$",
+        "Schritt: beide Seiten durch $g$ teilen",
+        "Probe rückwärts: $m = \\frac{F_G}{g}$ mit $g$ multipliziert ergibt wieder $F_G = m \\cdot g$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler stellt $\\rho = \\frac{m}{V}$ nach $V$ um und erhält $V = \\rho \\cdot m$. Zeige mit einer Einheitenkontrolle, dass das falsch ist.",
+       "e": [
+        "$\\rho \\cdot m$ hat die Einheit $\\frac{\\mathrm{kg}}{\\mathrm{m^3}} \\cdot \\mathrm{kg} = \\frac{\\mathrm{kg^2}}{\\mathrm{m^3}}$ – kein Volumen",
+        "richtig: erst mit $V$ multiplizieren ($\\rho \\cdot V = m$), dann durch $\\rho$ teilen: $V = \\frac{m}{\\rho}$",
+        "Kontrolle: $\\frac{\\mathrm{kg}}{\\mathrm{kg/m^3}} = \\mathrm{m^3}$"
+       ]
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Schüler rechnet $v = \\frac{1{,}2\\,\\mathrm{km}}{300\\,\\mathrm{s}} = 0{,}004\\,\\mathrm{m/s}$ und sagt: „Länge durch Zeit, die Einheit stimmt.“ Beurteile seine Kontrolle.",
+       "e": [
+        "die Kontrolle ist unvollständig: Heraus kommt $\\mathrm{km/s}$, nicht $\\mathrm{m/s}$",
+        "$0{,}004\\,\\mathrm{km/s} = 4\\,\\mathrm{m/s}$, sein Ergebnis ist $1\\,000$-mal zu klein",
+        "zur Einheitenkontrolle gehören auch die Vorsätze",
+        "eine Plausibilitätsprüfung hätte geholfen: $0{,}004\\,\\mathrm{m/s}$ sind nur $4\\,\\mathrm{mm}$ pro Sekunde, also Schneckentempo"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Für einen Hebel im Gleichgewicht gilt $F_1 \\cdot a_1 = F_2 \\cdot a_2$. Stelle nach $a_2$ um und kontrolliere das Ergebnis mit den Einheiten.",
+       "e": [
+        "$a_2 = \\frac{F_1 \\cdot a_1}{F_2}$",
+        "$a_2$ wird mit $F_2$ multipliziert, also beide Seiten durch $F_2$ teilen",
+        "Einheiten: $\\frac{\\mathrm{N} \\cdot \\mathrm{m}}{\\mathrm{N}} = \\mathrm{m}$ – eine Länge, das passt"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Eine Schülerin setzt erst die Zahlen ein und stellt dann um, ein Schüler stellt erst die Formel um und setzt dann ein. Vergleiche beide Wege.",
+       "e": [
+        "beide Wege führen zum richtigen Ergebnis",
+        "erst umstellen: Die Formel bleibt übersichtlich, man kann sie mit Einheiten kontrollieren und erst am Ende runden",
+        "erst einsetzen: bei einfachen Formeln schnell, aber Einheiten gehen leicht verloren",
+        "braucht man dieselbe Formel mehrmals, lohnt sich das Umstellen zuerst"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Addieren darf man nur Größen mit derselben Einheit.“",
+       "e": [
+        "fast richtig: Entscheidend ist dieselbe Größenart, die Einheit kann man vorher angleichen",
+        "$2\\,\\mathrm{m} + 30\\,\\mathrm{cm}$ geht nach dem Umrechnen: $2{,}30\\,\\mathrm{m}$",
+        "$2\\,\\mathrm{m} + 3\\,\\mathrm{s}$ ist sinnlos",
+        "beim Multiplizieren und Dividieren dürfen dagegen verschiedene Größen zusammenkommen, z. B. Weg durch Zeit"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Wenn die Einheitenkontrolle stimmt, habe ich richtig umgestellt.“",
+       "e": [
+        "falsch: Die Einheitenkontrolle findet nicht jeden Fehler",
+        "Gegenbeispiel: $u = 2 \\cdot \\pi \\cdot r$ falsch umgestellt zu $r = 2 \\cdot \\pi \\cdot u$ hat die richtige Einheit $\\mathrm{m}$",
+        "Zahlenfaktoren haben keine Einheit, Fehler bei ihnen fallen nicht auf",
+        "umgekehrt gilt: Stimmt die Einheit nicht, ist die Rechnung sicher falsch"
+       ],
+       "fv": "„Wenn die Einheit stimmt, stimmt auch das Ergebnis.“"
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Der Druck wird in $\\mathrm{N/m^2}$ gemessen und hängt von der Kraft $F$ und der Fläche $A$ ab. Begründe allein mit der Einheit, wie die Formel für den Druck aufgebaut sein muss.",
+       "e": [
+        "$p = \\frac{F}{A}$ (höchstens ein Zahlenfaktor könnte noch fehlen)",
+        "$\\mathrm{N/m^2}$ bedeutet Newton geteilt durch Quadratmeter, also Kraft durch Fläche",
+        "$F \\cdot A$ hätte die Einheit $\\mathrm{N \\cdot m^2}$ und passt nicht",
+        "passt zur Erfahrung: Schneeschuhe verteilen dieselbe Kraft auf eine größere Fläche, der Druck sinkt"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Viele merken sich $U = R \\cdot I$ mit einem Formeldreieck. Beurteile dieses Hilfsmittel.",
+       "e": [
+        "praktisch für Formeln aus drei Größen der Form $a = b \\cdot c$, z. B. $U = R \\cdot I$ oder $F_G = m \\cdot g$",
+        "versagt bei Formeln mit mehr als drei Größen, mit Summen oder mit Quadraten, z. B. $F_1 \\cdot a_1 = F_2 \\cdot a_2$",
+        "man lernt dabei nicht, warum umgestellt wird; Umformen mit Gegenoperationen funktioniert dagegen immer",
+        "Fazit: als Gedächtnisstütze brauchbar, das Umformen muss man trotzdem können"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Masse und Gewichtskraft",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was der Ortsfaktor $g = 9{,}81\\,\\mathrm{N/kg}$ angibt.",
+       "e": [
+        "auf der Erde wirkt auf jedes Kilogramm eine Gewichtskraft von $9{,}81\\,\\mathrm{N}$",
+        "er verbindet Masse und Gewichtskraft: $F_G = m \\cdot g$",
+        "er hängt vom Ort ab, auf dem Mond beträgt er nur etwa $1{,}6\\,\\mathrm{N/kg}$"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Unterscheiden",
+       "k": "FW",
+       "f": "Nenne für Masse und Gewichtskraft jeweils Formelzeichen, Einheit und ein passendes Messgerät.",
+       "e": [
+        "Masse: $m$, Kilogramm ($\\mathrm{kg}$), Balkenwaage",
+        "Gewichtskraft: $F_G$, Newton ($\\mathrm{N}$), Federkraftmesser",
+        "die Masse ist überall gleich, die Gewichtskraft hängt vom Ort ab"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Größenordnung abschätzen",
+       "k": "FW",
+       "f": "Schätze im Kopf die Gewichtskraft einer vollen $1{,}5$-Liter-Wasserflasche ab.",
+       "e": [
+        "etwa $15\\,\\mathrm{N}$",
+        "$1{,}5\\,\\mathrm{L}$ Wasser haben eine Masse von etwa $1{,}5\\,\\mathrm{kg}$, die Plastikflasche nur wenige Dutzend Gramm",
+        "mit $g \\approx 10\\,\\mathrm{N/kg}$: $F_G \\approx 1{,}5\\,\\mathrm{kg} \\cdot 10\\,\\mathrm{N/kg} = 15\\,\\mathrm{N}$ (mit $9{,}81\\,\\mathrm{N/kg}$: $14{,}7\\,\\mathrm{N}$ für das Wasser)"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Diagramm ist die Gewichtskraft über der Masse für die Erde und für den Mond aufgetragen, beide Graphen sind Ursprungsgeraden. Gib an, woran man den Graphen für den Mond erkennt.",
+       "e": [
+        "er ist die flachere Gerade",
+        "die Steigung ist der Ortsfaktor: Mond etwa $1{,}6\\,\\mathrm{N/kg}$, Erde $9{,}81\\,\\mathrm{N/kg}$",
+        "bei gleicher Masse ist die Gewichtskraft auf dem Mond nur etwa ein Sechstel",
+        "Ursprungsgerade: $F_G$ ist proportional zu $m$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Personenwaage zeigt $55\\,\\mathrm{kg}$ an. Ein Schüler sagt: „Mein Gewicht beträgt $55\\,\\mathrm{kg}$.“ Erläutere, was daran physikalisch ungenau ist.",
+       "e": [
+        "im Alltag meint „Gewicht“ die Masse, physikalisch ist die Gewichtskraft gemeint, gemessen in Newton",
+        "Masse: $55\\,\\mathrm{kg}$; Gewichtskraft: $55\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\approx 540\\,\\mathrm{N}$",
+        "die Waage misst eigentlich eine Kraft und rechnet sie mit dem Ortsfaktor der Erde in Kilogramm um"
+       ],
+       "fv": "„Masse und Gewichtskraft sind dasselbe.“"
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Eine Personenwaage und eine Balkenwaage werden auf den Mars gebracht ($g = 3{,}7\\,\\mathrm{N/kg}$). Begründe, welche der beiden dort die richtige Masse anzeigt.",
+       "e": [
+        "die Balkenwaage",
+        "sie vergleicht mit Massestücken, die auf dem Mars genauso schwächer angezogen werden; das Gleichgewicht bleibt",
+        "die Personenwaage misst die Gewichtskraft über eine Feder und ist auf den Ortsfaktor der Erde eingestellt",
+        "sie zeigt auf dem Mars nur etwa $38\\,\\%$ an, z. B. etwa $21\\,\\mathrm{kg}$ statt $55\\,\\mathrm{kg}$"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Aufzug ist für eine Gewichtskraft von höchstens $8\\,\\mathrm{kN}$ zugelassen. Bestimme, wie viele Personen mit je $75\\,\\mathrm{kg}$ mitfahren dürfen.",
+       "e": [
+        "höchstens $10$ Personen",
+        "größte Masse: $m = \\frac{F_G}{g} = \\frac{8\\,000\\,\\mathrm{N}}{9{,}81\\,\\mathrm{N/kg}} \\approx 815\\,\\mathrm{kg}$",
+        "$815\\,\\mathrm{kg} : 75\\,\\mathrm{kg} \\approx 10{,}9$ – hier muss man abrunden, $11$ Personen ($825\\,\\mathrm{kg}$) wären zu viel"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Kilogramm Federn ist leichter als ein Kilogramm Eisen.“",
+       "e": [
+        "falsch: Beide haben dieselbe Masse und am selben Ort dieselbe Gewichtskraft, etwa $9{,}8\\,\\mathrm{N}$",
+        "der Eindruck täuscht, weil die Federn ein viel größeres Volumen haben",
+        "„leichter“ ist im Alltag ungenau, gemeint ist meist die Masse"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Astronaut in der Raumstation ist schwerelos, also hat er dort keine Masse.“",
+       "e": [
+        "falsch: Die Masse hängt nicht vom Ort ab",
+        "man merkt sie auch in der Raumstation: Ein Astronaut lässt sich nur mit Kraft anschieben und abbremsen",
+        "„schwerelos“ heißt nur, dass er auf keine Unterlage drückt, weil Station und Astronaut gemeinsam um die Erde fallen",
+        "die Gewichtskraft ist in der Höhe der Raumstation sogar noch knapp $90\\,\\%$ so groß wie am Boden"
+       ],
+       "fv": "„Im Weltall gibt es keine Gewichtskraft.“"
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Beurteile die Aussage: „Auf dem Mond könnte man ein Auto ($1\\,200\\,\\mathrm{kg}$) mit den Armen hochheben.“",
+       "e": [
+        "kaum möglich",
+        "Gewichtskraft auf dem Mond: $1\\,200\\,\\mathrm{kg} \\cdot 1{,}6\\,\\mathrm{N/kg} \\approx 1\\,900\\,\\mathrm{N}$",
+        "das entspricht auf der Erde dem Heben von rund $200\\,\\mathrm{kg}$ – für fast alle Menschen zu viel",
+        "die Masse bleibt $1\\,200\\,\\mathrm{kg}$: Auch Anschieben und Abbremsen wären mühsam"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Der Ortsfaktor beträgt überall auf der Erde genau $9{,}81\\,\\mathrm{N/kg}$.“",
+       "e": [
+        "nicht genau: am Äquator etwa $9{,}78\\,\\mathrm{N/kg}$, an den Polen etwa $9{,}83\\,\\mathrm{N/kg}$",
+        "auf hohen Bergen ist er etwas kleiner, weil man weiter vom Erdmittelpunkt entfernt ist",
+        "$9{,}81\\,\\mathrm{N/kg}$ gilt für Mitteleuropa; die Unterschiede liegen unter $1\\,\\%$ und spielen bei Schulrechnungen keine Rolle",
+        "sehr genaue Waagen müssen aber für ihren Aufstellort eingestellt werden"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein Körper mit doppelter Masse hat auch die doppelte Gewichtskraft.“",
+       "e": [
+        "stimmt nur am selben Ort, denn nur dort ist $F_G$ proportional zu $m$",
+        "Gegenbeispiel: $2\\,\\mathrm{kg}$ auf dem Mond (etwa $3{,}2\\,\\mathrm{N}$) haben eine viel kleinere Gewichtskraft als $1\\,\\mathrm{kg}$ auf der Erde (etwa $9{,}8\\,\\mathrm{N}$)",
+        "genauer: Bei gleichem Ortsfaktor verdoppelt sich mit der Masse auch die Gewichtskraft"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Geschwindigkeit, m/s und km/h",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was die Angabe $v = 1{,}5\\,\\mathrm{m/s}$ für eine Fußgängerin bedeutet.",
+       "e": [
+        "sie legt in jeder Sekunde $1{,}5\\,\\mathrm{m}$ zurück, in einer Minute also $90\\,\\mathrm{m}$",
+        "das sind $1{,}5 \\cdot 3{,}6\\,\\mathrm{km/h} = 5{,}4\\,\\mathrm{km/h}$, ein zügiges Gehtempo",
+        "meist ist eine Durchschnittsgeschwindigkeit gemeint"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie du die Geschwindigkeit einer Straßenbahn berechnest, die für $1{,}2\\,\\mathrm{km}$ zwischen zwei Haltestellen $2\\,\\mathrm{min}$ braucht.",
+       "e": [
+        "$v = 10\\,\\mathrm{m/s} = 36\\,\\mathrm{km/h}$ (im Durchschnitt)",
+        "in Grundeinheiten umrechnen: $s = 1\\,200\\,\\mathrm{m}$, $t = 120\\,\\mathrm{s}$",
+        "$v = \\frac{s}{t} = \\frac{1\\,200\\,\\mathrm{m}}{120\\,\\mathrm{s}} = 10\\,\\mathrm{m/s}$, mal $3{,}6$ ergibt $36\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Ein Tacho zeigt $90\\,\\mathrm{km/h}$. Gib an, wie viele Meter das Auto in einer Sekunde zurücklegt.",
+       "e": [
+        "$25\\,\\mathrm{m}$",
+        "$90\\,\\mathrm{km/h} = 90 : 3{,}6\\,\\mathrm{m/s} = 25\\,\\mathrm{m/s}$",
+        "oder: $90\\,000\\,\\mathrm{m}$ in $3\\,600\\,\\mathrm{s}$, also $25\\,\\mathrm{m}$ pro Sekunde"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man beim Umrechnen von $\\mathrm{km/h}$ in $\\mathrm{m/s}$ durch $3{,}6$ teilt.",
+       "e": [
+        "$1\\,\\mathrm{km/h} = \\frac{1\\,000\\,\\mathrm{m}}{3\\,600\\,\\mathrm{s}} = \\frac{1}{3{,}6}\\,\\mathrm{m/s}$",
+        "Meter statt Kilometer: Zahlenwert mal $1\\,000$; Sekunde statt Stunde: Zahlenwert durch $3\\,600$",
+        "zusammen: $1\\,000 : 3\\,600 = 1 : 3{,}6$",
+        "Kontrolle: Der Zahlenwert in $\\mathrm{m/s}$ ist immer kleiner als in $\\mathrm{km/h}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler rechnet $30\\,\\mathrm{m/s} = 30 : 3{,}6\\,\\mathrm{km/h} \\approx 8{,}3\\,\\mathrm{km/h}$. Erläutere den Fehler.",
+       "e": [
+        "falsche Richtung: Von $\\mathrm{m/s}$ nach $\\mathrm{km/h}$ multipliziert man mit $3{,}6$",
+        "richtig: $30\\,\\mathrm{m/s} = 108\\,\\mathrm{km/h}$",
+        "Plausibilität: $30\\,\\mathrm{m}$ in jeder Sekunde ist Autobahntempo, $8{,}3\\,\\mathrm{km/h}$ ist langsames Joggen",
+        "der Zahlenwert in $\\mathrm{km/h}$ ist immer der größere"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Autofahrer schaut bei $50\\,\\mathrm{km/h}$ zwei Sekunden lang auf sein Handy. Bestimme, wie weit er in dieser Zeit ohne Blick auf die Straße fährt.",
+       "e": [
+        "etwa $28\\,\\mathrm{m}$",
+        "$50\\,\\mathrm{km/h} = 50 : 3{,}6\\,\\mathrm{m/s} \\approx 13{,}9\\,\\mathrm{m/s}$",
+        "$s = v \\cdot t \\approx 13{,}9\\,\\mathrm{m/s} \\cdot 2\\,\\mathrm{s} \\approx 28\\,\\mathrm{m}$",
+        "das sind etwa sechs Autolängen – genug, um ein Kind auf der Fahrbahn zu übersehen"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Usain Bolt lief $100\\,\\mathrm{m}$ in $9{,}58\\,\\mathrm{s}$. Beurteile die Aussage: „In einer Tempo-30-Zone wäre er zu schnell gewesen.“",
+       "e": [
+        "richtig",
+        "Durchschnitt: $v = \\frac{100\\,\\mathrm{m}}{9{,}58\\,\\mathrm{s}} \\approx 10{,}4\\,\\mathrm{m/s} \\approx 37{,}6\\,\\mathrm{km/h}$",
+        "schon der Durchschnitt liegt über $30\\,\\mathrm{km/h}$; weil er aus dem Stand startete, war er zwischendurch noch schneller (Spitze etwa $44\\,\\mathrm{km/h}$)"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein ICE fährt mit $160\\,\\mathrm{km/h}$ in einen $800\\,\\mathrm{m}$ langen Tunnel. Bestimme, wie lange die Spitze des Zuges für die Tunnelstrecke braucht.",
+       "e": [
+        "$18\\,\\mathrm{s}$",
+        "$v = 160 : 3{,}6\\,\\mathrm{m/s} \\approx 44{,}4\\,\\mathrm{m/s}$",
+        "$v = \\frac{s}{t}$ nach $t$ umstellen: $t = \\frac{s}{v} = \\frac{800\\,\\mathrm{m}}{44{,}4\\,\\mathrm{m/s}} \\approx 18\\,\\mathrm{s}$",
+        "bis der ganze Zug draußen ist, dauert es länger, weil die Zuglänge hinzukommt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Bei einer Abschnittskontrolle wird die Durchschnittsgeschwindigkeit auf einer Strecke gemessen. Beurteile die Aussage: „Wer dort im Durchschnitt unter dem Tempolimit bleibt, ist nie zu schnell gefahren.“",
+       "e": [
+        "falsch: Der Durchschnitt sagt nichts über einzelne Momente",
+        "Beispiel: erst langsam hinter einem Lkw, dann deutlich zu schnell – der Durchschnitt kann trotzdem unter dem Limit liegen",
+        "$v = s : t$ liefert nur die Durchschnittsgeschwindigkeit",
+        "umgekehrt gilt: Liegt der Durchschnitt über dem Limit, war man sicher irgendwann zu schnell"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Eine Radfahrerin fährt $10\\,\\mathrm{km}$ bergauf mit $10\\,\\mathrm{km/h}$ und dieselbe Strecke bergab mit $30\\,\\mathrm{km/h}$. Beurteile die Aussage: „Im Durchschnitt war sie $20\\,\\mathrm{km/h}$ schnell.“",
+       "e": [
+        "falsch, richtig sind $15\\,\\mathrm{km/h}$",
+        "Zeiten: bergauf $1\\,\\mathrm{h}$, bergab $20\\,\\mathrm{min}$, zusammen $\\frac{4}{3}\\,\\mathrm{h}$",
+        "$v = \\frac{20\\,\\mathrm{km}}{\\frac{4}{3}\\,\\mathrm{h}} = 15\\,\\mathrm{km/h}$",
+        "den langsamen Abschnitt fährt sie länger, deshalb zählt er stärker; Geschwindigkeiten darf man nicht einfach mitteln"
+       ],
+       "fv": "„Die Durchschnittsgeschwindigkeit ist der Mittelwert der Geschwindigkeiten.“"
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Du gehst auf einem Laufband am Flughafen ($0{,}8\\,\\mathrm{m/s}$) mit $1{,}2\\,\\mathrm{m/s}$ in Fahrtrichtung. Beurteile die Aussage: „Meine Geschwindigkeit beträgt $1{,}2\\,\\mathrm{m/s}$.“",
+       "e": [
+        "stimmt nur gegenüber dem Laufband",
+        "gegenüber der Halle bist du $1{,}2\\,\\mathrm{m/s} + 0{,}8\\,\\mathrm{m/s} = 2{,}0\\,\\mathrm{m/s}$ schnell",
+        "eine Geschwindigkeitsangabe braucht immer einen Bezugskörper; im Alltag ist meist der Erdboden gemeint"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein Schüler rechnet $\\mathrm{m/s}$ mit der Faustregel „mal 4“ in $\\mathrm{km/h}$ um. Beurteile diese Regel.",
+       "e": [
+        "für grobe Überschläge brauchbar, für genaue Rechnungen nicht",
+        "die Regel liefert etwa $11\\,\\%$ zu viel: $\\frac{4}{3{,}6} \\approx 1{,}11$",
+        "Beispiel: $20\\,\\mathrm{m/s}$ ergibt $80$ statt $72\\,\\mathrm{km/h}$",
+        "genau und trotzdem im Kopf: mal 4, dann ein Zehntel davon abziehen ($80 - 8 = 72$)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Teilchenmodell und Dichte",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe mit dem Teilchenmodell, warum sich Luft in einer verschlossenen Spritze zusammendrücken lässt, Wasser aber kaum.",
+       "e": [
+        "in Gasen sind die Abstände zwischen den Teilchen sehr groß im Vergleich zu ihrer Größe",
+        "beim Zusammendrücken rücken die Luftteilchen näher zusammen",
+        "in Flüssigkeiten liegen die Teilchen schon dicht beieinander, es bleibt kaum Platz",
+        "die Teilchen selbst lassen sich nicht zusammendrücken"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was die Angabe $\\rho_{Eisen} = 7{,}9\\,\\mathrm{g/cm^3}$ bedeutet.",
+       "e": [
+        "jeder Kubikzentimeter Eisen hat eine Masse von $7{,}9\\,\\mathrm{g}$",
+        "die Dichte ist eine Stoffeigenschaft, sie hängt nicht von Größe oder Form des Körpers ab",
+        "in anderer Einheit: $7\\,900\\,\\mathrm{kg/m^3}$, ein Kubikmeter Eisen hat also fast $8\\,\\mathrm{t}$"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie du die Dichte eines unregelmäßig geformten Steins bestimmst.",
+       "e": [
+        "Masse $m$ mit einer Waage bestimmen",
+        "Volumen $V$ über die Wasserverdrängung: Stein ganz in einen Messzylinder mit Wasser tauchen, den Anstieg ablesen",
+        "$\\rho = \\frac{m}{V}$ berechnen und mit Tabellenwerten vergleichen",
+        "auf Luftblasen am Stein achten, sie täuschen ein zu großes Volumen vor"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Goldbarren hat eine Masse von $1\\,\\mathrm{kg}$, Gold hat die Dichte $19{,}3\\,\\mathrm{g/cm^3}$. Berechne das Volumen des Barrens.",
+       "e": [
+        "$V \\approx 52\\,\\mathrm{cm^3}$",
+        "$\\rho = \\frac{m}{V}$ nach $V$ umstellen: $V = \\frac{m}{\\rho}$",
+        "$V = \\frac{1\\,000\\,\\mathrm{g}}{19{,}3\\,\\mathrm{g/cm^3}} \\approx 51{,}8\\,\\mathrm{cm^3}$",
+        "Masse in Gramm einsetzen, damit die Einheiten zueinander passen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler erklärt: „Beim Erwärmen dehnen sich die Teilchen aus, deshalb braucht ein Gas mehr Platz.“ Erläutere den Fehler.",
+       "e": [
+        "die Teilchen selbst werden nicht größer",
+        "beim Erwärmen bewegen sie sich schneller, dadurch werden die Abstände zwischen ihnen größer",
+        "Eigenschaften des Stoffs (Ausdehnung, Temperatur, Farbe) darf man nicht auf das einzelne Teilchen übertragen"
+       ],
+       "fv": "„Die Teilchen haben dieselben Eigenschaften wie der Stoff.“"
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein großer Stahlträger hat eine größere Dichte als ein kleiner Stahlnagel.“",
+       "e": [
+        "falsch: Beide bestehen aus Stahl und haben dieselbe Dichte, etwa $7{,}9\\,\\mathrm{g/cm^3}$",
+        "der Träger hat mehr Masse, aber im gleichen Verhältnis auch mehr Volumen; der Quotient $\\frac{m}{V}$ bleibt gleich",
+        "hier werden Dichte und Masse verwechselt"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Anhänger darf $2\\,\\mathrm{t}$ laden. Beurteile, ob er $3\\,\\mathrm{m^3}$ Sand ($\\rho = 1{,}5\\,\\mathrm{t/m^3}$) in einer Fahrt transportieren kann.",
+       "e": [
+        "nein, es sind drei Fahrten nötig",
+        "$m = \\rho \\cdot V = 1{,}5\\,\\mathrm{t/m^3} \\cdot 3\\,\\mathrm{m^3} = 4{,}5\\,\\mathrm{t}$",
+        "pro Fahrt passen höchstens $2\\,\\mathrm{t} : 1{,}5\\,\\mathrm{t/m^3} \\approx 1{,}3\\,\\mathrm{m^3}$ Sand",
+        "$\\mathrm{t/m^3}$ hat denselben Zahlenwert wie $\\mathrm{g/cm^3}$"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Ein Liter Wasser wird eingefroren. Sage begründet vorher, wie sich Masse, Volumen und Dichte dabei ändern.",
+       "e": [
+        "Masse bleibt gleich (etwa $1\\,\\mathrm{kg}$): Es kommen keine Teilchen hinzu und keine gehen verloren",
+        "Volumen nimmt zu, auf etwa $1{,}09\\,\\mathrm{L}$: Im Eis ordnen sich die Wasserteilchen in einem lockeren Gitter an",
+        "Dichte nimmt ab, auf etwa $0{,}92\\,\\mathrm{g/cm^3}$ – deshalb schwimmt Eis",
+        "Wasser ist hier eine Ausnahme: Die meisten Stoffe ziehen sich beim Erstarren zusammen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Im Teilchenmodell stellt man sich Stoffe aus winzigen, harten Kugeln vor. Beurteile dieses Modell.",
+       "e": [
+        "erklärt gut: Aggregatzustände, Zusammendrückbarkeit von Gasen, Lösen und Vermischen, Ausdehnung beim Erwärmen",
+        "Grenze: Einzelne Teilchen haben keine Farbe, keinen Geruch und keine Temperatur – das sind Eigenschaften des Stoffs",
+        "Grenze: Es sagt nichts über den Aufbau der Teilchen; für die Elektrizität braucht man geladene Teilchen wie Elektronen",
+        "ein Modell ist nicht richtig oder falsch, sondern für eine Frage geeignet oder ungeeignet"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein Gas hat keine feste Dichte.“",
+       "e": [
+        "im Kern richtig: Ein Gas füllt jeden Raum aus, der ihm zur Verfügung steht",
+        "presst man dieselbe Gasmasse in ein kleineres Volumen, steigt die Dichte, z. B. in einer Pressluftflasche",
+        "Tabellenwerte für Gase gelten nur unter festen Bedingungen, z. B. Luft etwa $1{,}2\\,\\mathrm{kg/m^3}$ bei $20\\,°\\mathrm{C}$ und normalem Luftdruck",
+        "bei Feststoffen und Flüssigkeiten ändert sich die Dichte dagegen kaum"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Ein Ring soll aus reinem Gold sein ($19{,}3\\,\\mathrm{g/cm^3}$). Er hat eine Masse von $9{,}65\\,\\mathrm{g}$ und verdrängt im Messzylinder etwa $0{,}6\\,\\mathrm{cm^3}$ Wasser. Beurteile, ob damit gezeigt ist, dass der Ring nicht aus reinem Gold besteht.",
+       "e": [
+        "nein, die Messung reicht dafür nicht",
+        "mit $0{,}6\\,\\mathrm{cm^3}$ ergibt sich $\\rho \\approx 16\\,\\mathrm{g/cm^3}$, mit $0{,}5\\,\\mathrm{cm^3}$ genau $19{,}3\\,\\mathrm{g/cm^3}$",
+        "einen Messzylinder kann man kaum auf $0{,}1\\,\\mathrm{cm^3}$ genau ablesen – bei so kleinem Volumen entscheidet schon der Ablesefehler",
+        "für eine sichere Aussage braucht man ein genaueres Verfahren für das Volumen"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein Gegenstand aus einem Stoff mit größerer Dichte als Wasser geht immer unter.“",
+       "e": [
+        "falsch, Gegenbeispiel: Ein Schiff aus Stahl ($7{,}9\\,\\mathrm{g/cm^3}$) schwimmt",
+        "entscheidend ist die mittlere Dichte des ganzen Körpers: Der Rumpf umschließt viel Luft",
+        "Gesamtmasse durch Gesamtvolumen ist beim Schiff kleiner als die Dichte von Wasser",
+        "richtig ist die Aussage für Vollkörper, z. B. eine Stahlkugel"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Spannung, Stromstärke, Widerstand, Ohm’sches Gesetz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was ein Widerstand von $100\\,\\Omega$ bedeutet.",
+       "e": [
+        "man braucht eine Spannung von $100\\,\\mathrm{V}$, damit durch ihn ein Strom von $1\\,\\mathrm{A}$ fließt",
+        "bei $10\\,\\mathrm{V}$ fließen entsprechend $0{,}1\\,\\mathrm{A}$",
+        "je größer der Widerstand, desto kleiner die Stromstärke bei gleicher Spannung",
+        "$1\\,\\Omega = 1\\,\\mathrm{V/A}$"
+       ]
+      },
+      {
+       "id": "g6-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie du ein Strommessgerät und ein Spannungsmessgerät an eine Lampe anschließt.",
+       "e": [
+        "Strommessgerät in Reihe zur Lampe: Der Strom muss durch das Messgerät fließen",
+        "Spannungsmessgerät parallel zur Lampe: Es wird an die beiden Anschlüsse der Lampe angeschlossen",
+        "auf Gleich- oder Wechselspannung und den passenden Messbereich achten, beim Strom mit dem größten Bereich beginnen"
+       ]
+      },
+      {
+       "id": "g6-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Diagramm ist die Stromstärke über der Spannung aufgetragen. Die Kennlinien zweier Drähte sind Ursprungsgeraden, die von Draht A ist steiler. Gib an, welcher Draht den größeren Widerstand hat.",
+       "e": [
+        "Draht B",
+        "bei gleicher Spannung fließt durch B ein kleinerer Strom",
+        "$R = \\frac{U}{I}$: kleineres $I$ bei gleichem $U$ bedeutet größeres $R$",
+        "steiler heißt hier kleinerer Widerstand, weil $I$ nach oben aufgetragen ist"
+       ],
+       "fv": "„Die steilere Kennlinie gehört zum größeren Widerstand.“"
+      },
+      {
+       "id": "g6-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Bauteil soll bei $9\\,\\mathrm{V}$ höchstens $0{,}15\\,\\mathrm{A}$ durchlassen. Bestimme, wie groß sein Widerstand mindestens sein muss.",
+       "e": [
+        "$R = 60\\,\\Omega$",
+        "$U = R \\cdot I$ nach $R$ umstellen: $R = \\frac{U}{I} = \\frac{9\\,\\mathrm{V}}{0{,}15\\,\\mathrm{A}} = 60\\,\\Omega$",
+        "„mindestens“, weil ein größerer Widerstand die Stromstärke weiter verkleinert"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler berechnet einen Widerstand aus $12\\,\\mathrm{V}$ und $250\\,\\mathrm{mA}$: $R = \\frac{12}{250}\\,\\Omega \\approx 0{,}05\\,\\Omega$. Erläutere den Fehler.",
+       "e": [
+        "die Stromstärke wurde nicht in Ampere umgerechnet: $250\\,\\mathrm{mA} = 0{,}25\\,\\mathrm{A}$",
+        "richtig: $R = \\frac{12\\,\\mathrm{V}}{0{,}25\\,\\mathrm{A}} = 48\\,\\Omega$",
+        "das falsche Ergebnis ist $1\\,000$-mal zu klein"
+       ]
+      },
+      {
+       "id": "g6-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Nach $R = \\frac{U}{I}$ wird der Widerstand eines Drahtes größer, wenn man die Spannung erhöht.“",
+       "e": [
+        "falsch: Mit der Spannung steigt auch die Stromstärke, beim Ohm’schen Leiter im gleichen Verhältnis",
+        "der Quotient $\\frac{U}{I}$ bleibt deshalb gleich",
+        "der Widerstand hängt vom Draht ab (Material, Länge, Dicke, Temperatur), nicht von der angelegten Spannung",
+        "eine Formel beschreibt einen Zusammenhang, sie sagt nicht automatisch, was wovon verursacht wird"
+       ],
+       "fv": "„Mehr Spannung bedeutet mehr Widerstand.“"
+      },
+      {
+       "id": "g6-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "An einer Glühlampe misst man bei $2\\,\\mathrm{V}$ eine Stromstärke von $0{,}10\\,\\mathrm{A}$, bei $6\\,\\mathrm{V}$ aber nur $0{,}20\\,\\mathrm{A}$. Deute diese Messwerte.",
+       "e": [
+        "der Widerstand nimmt zu: $20\\,\\Omega$ bei $2\\,\\mathrm{V}$, $30\\,\\Omega$ bei $6\\,\\mathrm{V}$",
+        "Ursache: Der Glühdraht wird bei größerer Spannung heißer, und ein heißer Metalldraht hat einen größeren Widerstand",
+        "die Stromstärke ist nicht proportional zur Spannung, die Kennlinie wird flacher",
+        "für die Glühlampe gilt das Ohm’sche Gesetz also nicht"
+       ]
+      },
+      {
+       "id": "g6-a-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "An einem Widerstand liegen $4{,}5\\,\\mathrm{V}$, es fließen $30\\,\\mathrm{mA}$. Bestimme die Stromstärke bei $12\\,\\mathrm{V}$.",
+       "e": [
+        "$80\\,\\mathrm{mA}$",
+        "Widerstand: $R = \\frac{4{,}5\\,\\mathrm{V}}{0{,}030\\,\\mathrm{A}} = 150\\,\\Omega$, dann $I = \\frac{12\\,\\mathrm{V}}{150\\,\\Omega} = 0{,}080\\,\\mathrm{A}$",
+        "oder ohne $R$: $I$ ist proportional zu $U$, also $30\\,\\mathrm{mA} \\cdot \\frac{12}{4{,}5} = 80\\,\\mathrm{mA}$",
+        "vorausgesetzt, der Widerstand bleibt gleich (Ohm’scher Leiter, Temperatur konstant)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „$R = \\frac{U}{I}$ und das Ohm’sche Gesetz sind dasselbe.“",
+       "e": [
+        "nicht ganz: $R = \\frac{U}{I}$ legt fest, was man unter dem Widerstand versteht, und lässt sich für jedes Bauteil bei jeder Spannung berechnen",
+        "das Ohm’sche Gesetz sagt mehr: Der Widerstand bleibt konstant, die Stromstärke ist proportional zur Spannung",
+        "das gilt z. B. für Metalldrähte bei gleichbleibender Temperatur, nicht aber für eine Glühlampe oder eine LED",
+        "rechnen darf man mit $U = R \\cdot I$ immer – nur ist $R$ dann nicht immer derselbe Wert"
+       ]
+      },
+      {
+       "id": "g6-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Bei geöffnetem Schalter zeigt das Spannungsmessgerät an der Batterie $4{,}5\\,\\mathrm{V}$, das Strommessgerät $0\\,\\mathrm{A}$. Deute dieses Ergebnis mit $R = \\frac{U}{I}$.",
+       "e": [
+        "durch null kann man nicht teilen: Der Widerstand des Stromkreises ist so groß, dass kein Strom fließt (man sagt: „unendlich groß“)",
+        "die Luft im offenen Schalter ist ein Nichtleiter",
+        "eine Spannung kann also ohne Strom vorhanden sein: Sie ist der Antrieb, ein Strom fließt erst im geschlossenen Kreis",
+        "umgekehrt gibt es ohne Spannung keinen Strom"
+       ]
+      },
+      {
+       "id": "g6-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Im Wassermodell entspricht die Batterie einer Pumpe, der Strom dem fließenden Wasser und ein Widerstand einer Engstelle im Rohr. Beurteile dieses Modell.",
+       "e": [
+        "passt: geschlossener Kreislauf, der Strom wird nicht verbraucht, die Engstelle verringert den Durchfluss, die Pumpe ist der Antrieb (Spannung)",
+        "Grenze: Aus einem offenen Rohr läuft Wasser aus, aus einem offenen Kabel fließen keine Elektronen heraus",
+        "Grenze: Elektronen sind schon überall im Draht, deshalb leuchtet die Lampe sofort nach dem Einschalten, obwohl sie selbst nur langsam wandern",
+        "geeignet, um $U$, $I$ und $R$ zu verstehen, aber nicht für alle Einzelheiten"
+       ]
+      },
+      {
+       "id": "g6-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Gefährlich ist nur die Stromstärke, nicht die Spannung.“",
+       "e": [
+        "halb richtig: Schaden richtet der Strom durch den Körper an",
+        "wie groß er ist, hängt nach $I = \\frac{U}{R}$ aber von der Spannung ab",
+        "Beispiel: Bei $230\\,\\mathrm{V}$ und etwa $1\\,000\\,\\Omega$ Körperwiderstand fließen rund $0{,}23\\,\\mathrm{A}$ – schon ab etwa $50\\,\\mathrm{mA}$ besteht Lebensgefahr",
+        "deshalb gelten Wechselspannungen über $50\\,\\mathrm{V}$ als gefährlich, eine $9$-Volt-Batterie dagegen nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Energie und Leistung",
+   "titel": "Energieformen und Energieumwandlungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erkläre am Beispiel eines Toasters, was eine Energieumwandlung ist.",
+       "e": [
+        "elektrische Energie aus der Steckdose wird in den Heizdrähten in thermische Energie umgewandelt, die das Brot röstet",
+        "die glühenden Drähte geben zusätzlich Strahlungsenergie (Licht) ab",
+        "Energieumwandlung: Die Energie wechselt ihre Form, sie wird weder erzeugt noch vernichtet",
+        "der Toaster ist ein Energiewandler"
+       ],
+       "fv": "„Im Toaster wird Energie verbraucht.“"
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Erläutere die Umwandlungskette „Strahlungsenergie → chemische Energie → kinetische Energie“ am Beispiel einer Radfahrerin, die vorher Nudeln gegessen hat.",
+       "e": [
+        "Sonnenlicht (Strahlungsenergie) wird im Weizen durch Photosynthese in chemische Energie umgewandelt und in der Stärke gespeichert",
+        "mit den Nudeln nimmt die Radfahrerin diese chemische Energie auf",
+        "ihre Muskeln wandeln chemische Energie in kinetische Energie von Beinen, Rad und Körper um",
+        "nebenbei entsteht thermische Energie – ihr wird warm"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Gib für ein Wasserkraftwerk die Umwandlungskette an, vom Wasser im Stausee bis zur elektrischen Energie im Netz.",
+       "e": [
+        "potenzielle Energie (Höhenenergie) des Wassers im Stausee → kinetische Energie des herabströmenden Wassers",
+        "→ kinetische Energie der Turbine → elektrische Energie im Generator",
+        "bei jedem Schritt entsteht nebenbei etwas thermische Energie (Reibung, warme Leitungen)"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum eine aufgezogene Spieluhr ein Energiespeicher ist, eine Solarzelle aber nur ein Energiewandler.",
+       "e": [
+        "die gespannte Feder der Spieluhr speichert Spannenergie, die erst später beim Ablaufen in kinetische Energie (Walze, Töne) umgewandelt wird",
+        "die Solarzelle wandelt Strahlungsenergie sofort in elektrische Energie um, nur solange Licht einfällt",
+        "sie hält keine Energie fest: Im Dunkeln liefert sie nichts",
+        "weitere Speicher: Akku (chemische Energie), Stausee (potenzielle Energie), Nahrung (chemische Energie)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Nenne eine Anlage, in der die Umwandlungskette „chemische Energie → thermische Energie → kinetische Energie → elektrische Energie“ abläuft.",
+       "e": [
+        "Kohle-, Gas- oder Müllkraftwerk (auch: Notstromaggregat mit Dieselmotor)",
+        "Verbrennung: chemische Energie des Brennstoffs → thermische Energie von heißem Dampf bzw. Gas",
+        "Dampf oder Gas treiben Turbine bzw. Motor an: thermische → kinetische Energie",
+        "der Generator wandelt kinetische in elektrische Energie um"
+       ]
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Fahrraddynamo erzeugt Energie.“",
+       "e": [
+        "physikalisch falsch: Der Dynamo wandelt kinetische Energie des Rades in elektrische Energie um",
+        "die Energie stammt vom Radfahrer, letztlich aus der chemischen Energie seiner Nahrung",
+        "spürbar: Mit eingeschaltetem Licht muss man stärker treten",
+        "„erzeugen“ ist Alltagssprache, physikalisch gemeint ist „umwandeln“"
+       ],
+       "fv": "„Generatoren und Kraftwerke stellen Energie her.“"
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K",
+       "f": "Beschreibe die Energieumwandlungen vom Spannen eines Bogens bis zum Einschlag des Pfeils in der Zielscheibe.",
+       "e": [
+        "Spannen: Die Muskeln wandeln chemische Energie in Spannenergie des Bogens um",
+        "Loslassen: Spannenergie → kinetische Energie des Pfeils",
+        "Flug: beim Steigen wird kinetische zu potenzieller Energie, beim Sinken zurück; durch den Luftwiderstand entsteht etwas thermische Energie",
+        "Einschlag: kinetische Energie → thermische Energie, Verformung der Scheibe und etwas Schall"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "In einem Heft steht: „Im Handy-Akku ist elektrische Energie gespeichert.“ Erläutere den Fehler.",
+       "e": [
+        "im Akku ist chemische Energie gespeichert",
+        "beim Laden: elektrische Energie → chemische Energie",
+        "beim Benutzen: chemische Energie → elektrische Energie → z. B. Strahlungsenergie (Display) und Schall",
+        "bei beiden Umwandlungen wird der Akku warm: Ein Teil wird thermische Energie"
+       ],
+       "fv": "„Ein Akku ist mit Strom gefüllt.“"
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Ball liegt still auf dem Boden. Beurteile die Aussage: „Der Ball hat keine Energie.“",
+       "e": [
+        "falsch: Er hat keine kinetische Energie und, bezogen auf den Boden als Nullniveau, keine potenzielle Energie",
+        "er hat aber thermische Energie: Seine Teilchen bewegen sich ständig",
+        "im Material steckt chemische Energie (es könnte z. B. verbrennen)",
+        "bezogen auf einen tieferen Punkt (z. B. den Keller) hätte er auch potenzielle Energie"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Jede Energieform kann direkt in jede andere umgewandelt werden.“",
+       "e": [
+        "so nicht richtig, manche Umwandlungen gelingen nur über Zwischenschritte oder gar nicht",
+        "Gegenbeispiel: Die thermische Energie der Zimmerluft lässt sich nicht einfach in elektrische Energie umwandeln, dafür braucht man einen Temperaturunterschied",
+        "Kernenergie lässt sich im Alltag nicht aus anderen Energieformen herstellen",
+        "umgekehrt gelingt fast immer: Jede Energieform kann in thermische Energie umgewandelt werden"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile, ob die Pfeilkette „elektrische Energie → Strahlungsenergie“ eine LED-Lampe vollständig beschreibt.",
+       "e": [
+        "nicht vollständig: Auch eine LED wird warm, ein Teil wird thermische Energie",
+        "die Kette zeigt nur die Hauptumwandlung, nicht wie viel Energie in welche Form geht",
+        "für einen schnellen Überblick genügt sie; für Mengen braucht man ein Energietransportdiagramm mit Pfeilbreiten"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Fast alle Energie, die wir auf der Erde nutzen, stammt ursprünglich von der Sonne.“",
+       "e": [
+        "weitgehend richtig",
+        "Nahrung und Holz: Die Photosynthese speichert Sonnenenergie als chemische Energie; Kohle, Erdöl und Erdgas sind Reste früherer Lebewesen",
+        "Wind und Wasserkraft: Die Sonne erwärmt die Luft ungleichmäßig und lässt Wasser verdunsten, das als Regen in hochgelegene Seen gelangt",
+        "Ausnahmen: Kernenergie (Uran), Erdwärme (Erdinneres) und Gezeitenkraftwerke (Mond und Erddrehung)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Energie und Leistung",
+   "titel": "Energie, Arbeit und Leistung unterscheiden",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erkläre am Beispiel eines Rucksacks, der auf einen Schrank gehoben wird, den Unterschied zwischen Energie und Arbeit.",
+       "e": [
+        "Energie beschreibt einen Zustand: Oben auf dem Schrank hat der Rucksack mehr (potenzielle) Energie als auf dem Boden",
+        "Arbeit beschreibt einen Vorgang: Beim Heben wird Energie auf den Rucksack übertragen",
+        "die verrichtete Arbeit ist genau die Energie, die der Rucksack dazugewinnt",
+        "beide werden in Joule angegeben"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Auf einem Müsliriegel steht „$420\\,\\mathrm{kJ}$“, auf einem Föhn „$2\\,000\\,\\mathrm{W}$“. Erläutere, welche Größe jeweils angegeben ist.",
+       "e": [
+        "Müsliriegel: Energie, im Riegel sind $420\\,\\mathrm{kJ} = 420\\,000\\,\\mathrm{J}$ chemische Energie gespeichert",
+        "Föhn: Leistung, er setzt in jeder Sekunde $2\\,000\\,\\mathrm{J}$ um",
+        "die Energieangabe sagt nichts darüber, wie schnell die Energie umgesetzt wird, die Leistungsangabe nichts über die gesamte Energie"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man die Einheit Joule auch als Newtonmeter schreiben kann.",
+       "e": [
+        "Arbeit ist Kraft mal Weg: $W = F \\cdot s$",
+        "Einheit: $1\\,\\mathrm{N} \\cdot 1\\,\\mathrm{m} = 1\\,\\mathrm{N \\cdot m} = 1\\,\\mathrm{J}$",
+        "$1\\,\\mathrm{J}$ ist die Arbeit, wenn eine Kraft von $1\\,\\mathrm{N}$ längs $1\\,\\mathrm{m}$ wirkt",
+        "Beispiel: Eine Tafel Schokolade ($100\\,\\mathrm{g}$, Gewichtskraft knapp $1\\,\\mathrm{N}$) $1\\,\\mathrm{m}$ hochzuheben kostet etwa $1\\,\\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie man $0{,}04\\,\\mathrm{MJ}$ in Kilojoule und in Joule umrechnet.",
+       "e": [
+        "$0{,}04\\,\\mathrm{MJ} = 40\\,\\mathrm{kJ} = 40\\,000\\,\\mathrm{J}$",
+        "$1\\,\\mathrm{MJ} = 1\\,000\\,\\mathrm{kJ}$ und $1\\,\\mathrm{kJ} = 1\\,000\\,\\mathrm{J}$",
+        "in die nächstkleinere Einheit jeweils mit $1\\,000$ multiplizieren (Komma drei Stellen nach rechts)",
+        "Kontrolle: kleinere Einheit, größere Zahl"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "In einem Heft steht: „Die Arbeit des Motors beträgt $W = 60\\,\\mathrm{W}$.“ Erläutere den Fehler.",
+       "e": [
+        "Formelzeichen und Einheit verwechselt: $W$ (kursiv) ist das Formelzeichen der Arbeit, $\\mathrm{W}$ (Watt, aufrecht) die Einheit der Leistung",
+        "Arbeit wird in Joule angegeben, nicht in Watt",
+        "$60\\,\\mathrm{W}$ ist eine Leistung: In jeder Sekunde werden $60\\,\\mathrm{J}$ umgesetzt",
+        "für die Arbeit fehlt die Zeit, z. B. in $10\\,\\mathrm{s}$: $W = 600\\,\\mathrm{J}$"
+       ],
+       "fv": "„Watt ist die Einheit der Arbeit, weil die Arbeit $W$ heißt.“"
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wer einen schweren Koffer fünf Minuten lang still hochhält, verrichtet viel Arbeit.“",
+       "e": [
+        "physikalisch falsch: Der Koffer bewegt sich nicht, der Weg ist null, also $W = F \\cdot s = 0$",
+        "der Koffer gewinnt keine Energie dazu",
+        "anstrengend ist es trotzdem: Die Muskeln wandeln ständig chemische Energie in thermische Energie um",
+        "die Alltagsbedeutung von „Arbeit“ (Anstrengung) ist nicht die physikalische Arbeit"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Auf einer Powerbank steht „$37\\,\\mathrm{Wh}$“. Rechne diese Angabe in Kilojoule um.",
+       "e": [
+        "$37\\,\\mathrm{Wh} \\approx 133\\,\\mathrm{kJ}$",
+        "$\\mathrm{Wh}$ (Wattstunde) ist eine Energieeinheit: Leistung mal Zeit",
+        "$1\\,\\mathrm{Wh} = 1\\,\\mathrm{W} \\cdot 3\\,600\\,\\mathrm{s} = 3\\,600\\,\\mathrm{J}$",
+        "$37 \\cdot 3\\,600\\,\\mathrm{J} = 133\\,200\\,\\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Gib einen Vorgang an, bei dem die Leistung sehr groß, die umgesetzte Energie aber klein ist.",
+       "e": [
+        "Beispiel Kamerablitz: etwa $50\\,\\mathrm{J}$ in einer tausendstel Sekunde, das sind $50\\,\\mathrm{kW}$",
+        "weitere: Hammerschlag, Knallerbse, Funke",
+        "allgemein: wenig Energie in sehr kurzer Zeit",
+        "umgekehrt: Kühlschrank mit kleiner Leistung, der über Tage viel Energie umsetzt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Jemand vergleicht: Energie ist wie das Wasser in einem Tank, Arbeit wie die Wassermenge, die hinein- oder hinausfließt, und Leistung wie die Stärke des Wasserstrahls. Beurteile diesen Vergleich.",
+       "e": [
+        "passt gut: Füllstand = Zustand (Energie), geflossene Menge = Vorgang (Arbeit), Menge je Sekunde = Leistung",
+        "er zeigt richtig, dass dieselbe Menge schnell (starker Strahl, große Leistung) oder langsam fließen kann",
+        "Grenze: Wasser bleibt Wasser, Energie wechselt dagegen ihre Form",
+        "Energie ist kein Stoff, den man sehen oder abfüllen kann"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Stausee ist voll, die Turbinen des Kraftwerks stehen still. Beurteile die Aussage: „Ohne Leistung gibt es auch keine Energie.“",
+       "e": [
+        "falsch: Im hochgelegenen Wasser ist viel potenzielle Energie gespeichert",
+        "Leistung gibt es nur, während Energie übertragen oder umgewandelt wird, hier gerade nicht: $P = 0$",
+        "Energie beschreibt einen Zustand, Leistung einen Vorgang je Zeit",
+        "umgekehrt gilt: Ohne gespeicherte oder zugeführte Energie gibt es keine Leistung"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Heizlüfter mit $2\\,\\mathrm{kW}$ verbraucht $2\\,\\mathrm{kWh}$.“",
+       "e": [
+        "so nicht richtig: $\\mathrm{kW}$ ist eine Einheit der Leistung, $\\mathrm{kWh}$ eine Einheit der Energie",
+        "$2\\,\\mathrm{kWh}$ setzt er nur um, wenn er genau $1\\,\\mathrm{h}$ läuft; in $15\\,\\mathrm{min}$ sind es $0{,}5\\,\\mathrm{kWh}$",
+        "$1\\,\\mathrm{kWh} = 1\\,000\\,\\mathrm{W} \\cdot 3\\,600\\,\\mathrm{s} = 3{,}6\\,\\mathrm{MJ}$",
+        "„verbraucht“: Die elektrische Energie wird in thermische Energie umgewandelt, nicht vernichtet"
+       ],
+       "fv": "„$\\mathrm{kW}$ und $\\mathrm{kWh}$ sind dasselbe.“"
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründe, warum Arbeit und Energie dieselbe Einheit haben, die Leistung aber nicht.",
+       "e": [
+        "Arbeit ist übertragene Energie: Sie gibt an, um wie viel sich die Energie eines Körpers ändert, deshalb beide in Joule",
+        "Leistung ist Energie je Zeit: Einheit $\\mathrm{J/s} = \\mathrm{W}$",
+        "vergleichbar mit Strecke ($\\mathrm{m}$) und Geschwindigkeit ($\\mathrm{m/s}$)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Energie und Leistung",
+   "titel": "Leistung berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man die Leistung einer Mikrowelle berechnet, die in $2\\,\\mathrm{min}$ eine Energie von $96\\,\\mathrm{kJ}$ umsetzt.",
+       "e": [
+        "Ergebnis: $P = 800\\,\\mathrm{W}$",
+        "in Grundeinheiten umrechnen: $96\\,\\mathrm{kJ} = 96\\,000\\,\\mathrm{J}$, $2\\,\\mathrm{min} = 120\\,\\mathrm{s}$",
+        "einsetzen: $P = W : t = 96\\,000\\,\\mathrm{J} : 120\\,\\mathrm{s}$",
+        "Einheitenkontrolle: $\\mathrm{J/s} = \\mathrm{W}$"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Mixer läuft $30\\,\\mathrm{s}$ lang mit einer Leistung von $600\\,\\mathrm{W}$. Berechne die Energie, die er dabei umsetzt.",
+       "e": [
+        "$W = 18\\,000\\,\\mathrm{J} = 18\\,\\mathrm{kJ}$",
+        "$P = W : t$ nach $W$ umstellen: $W = P \\cdot t$",
+        "$W = 600\\,\\mathrm{W} \\cdot 30\\,\\mathrm{s}$, denn $\\mathrm{W} \\cdot \\mathrm{s} = \\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Diagramm ist die Arbeit zweier Motoren über der Zeit aufgetragen. Beide Graphen sind Ursprungsgeraden, die von Motor A ist steiler. Gib an, welcher Motor die größere Leistung hat.",
+       "e": [
+        "Motor A",
+        "die Steigung der Geraden ist $W : t$, also die Leistung",
+        "steilere Gerade: In derselben Zeit wird mehr Arbeit verrichtet",
+        "Ursprungsgerade: Die Leistung bleibt die ganze Zeit gleich"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Größenordnung abschätzen",
+       "k": "FW",
+       "f": "Gib zu den Leistungen $5\\,\\mathrm{W}$, $100\\,\\mathrm{W}$, $2\\,\\mathrm{kW}$ und $100\\,\\mathrm{kW}$ je ein passendes Beispiel an.",
+       "e": [
+        "$5\\,\\mathrm{W}$: LED-Lampe, einfaches Handy-Ladegerät",
+        "$100\\,\\mathrm{W}$: Mensch bei Dauerbelastung (z. B. Radfahren), Laptop",
+        "$2\\,\\mathrm{kW}$: Wasserkocher, Föhn, Heizlüfter",
+        "$100\\,\\mathrm{kW}$: Motor eines Autos"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler rechnet: $P = \\frac{3\\,600\\,\\mathrm{J}}{2\\,\\mathrm{min}} = 1\\,800\\,\\mathrm{W}$. Erläutere den Fehler.",
+       "e": [
+        "die Zeit wurde nicht in Sekunden umgerechnet: $\\mathrm{J/min}$ ist nicht $\\mathrm{W}$",
+        "richtig: $P = \\frac{3\\,600\\,\\mathrm{J}}{120\\,\\mathrm{s}} = 30\\,\\mathrm{W}$",
+        "das falsche Ergebnis ist $60$-mal zu groß",
+        "eine Einheitenkontrolle hätte den Fehler gezeigt"
+       ]
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Pumpe fördert in jeder Minute $300\\,\\mathrm{kg}$ Wasser $12\\,\\mathrm{m}$ hoch in einen Wasserturm. Bestimme die Leistung, mit der sie das Wasser hebt.",
+       "e": [
+        "$P \\approx 589\\,\\mathrm{W}$",
+        "Arbeit je Minute: $W = m \\cdot g \\cdot H = 300\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 12\\,\\mathrm{m} = 35\\,316\\,\\mathrm{J}$",
+        "$P = W : t = 35\\,316\\,\\mathrm{J} : 60\\,\\mathrm{s} \\approx 589\\,\\mathrm{W}$",
+        "„in jeder Minute“: Jede andere Zeitspanne mit der passenden Wassermenge ergibt dieselbe Leistung"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Kran mit doppelter Leistung hebt eine Last doppelt so hoch.“",
+       "e": [
+        "nur richtig, wenn beide Kräne gleich lange heben: Dann verrichtet der stärkere wegen $W = P \\cdot t$ die doppelte Arbeit, bei gleicher Last also doppelte Höhe",
+        "ohne Zeitvorgabe falsch: Auch der schwächere Kran schafft jede Höhe, er braucht nur doppelt so lange",
+        "die Leistung gibt an, wie schnell Energie übertragen wird, nicht wie viel"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Mensch kann dauerhaft etwa $100\\,\\mathrm{W}$ leisten. Schätze ab, wie lange er mit Muskelkraft arbeiten müsste, um die Energie bereitzustellen, die ein Wasserkocher ($2\\,\\mathrm{kW}$) in $3\\,\\mathrm{min}$ umsetzt.",
+       "e": [
+        "etwa eine Stunde",
+        "Wasserkocher: $W = P \\cdot t = 2\\,000\\,\\mathrm{W} \\cdot 180\\,\\mathrm{s} = 360\\,000\\,\\mathrm{J}$",
+        "Mensch: $t = W : P = 360\\,000\\,\\mathrm{J} : 100\\,\\mathrm{W} = 3\\,600\\,\\mathrm{s} = 1\\,\\mathrm{h}$",
+        "elektrische Energie aus der Steckdose ersetzt viel Muskelarbeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Eine Wanderin steigt in $2\\,\\mathrm{h}$ um $600\\,\\mathrm{m}$ bergauf und berechnet mit $P = W : t$ ihre Leistung. Beurteile, ob dieser Wert ihre Leistung in jedem Moment angibt.",
+       "e": [
+        "nein: $P = W : t$ liefert die mittlere Leistung über die ganze Zeit",
+        "an steilen Stücken ist die Leistung größer, in Pausen oder auf flachen Stücken kleiner",
+        "nur wenn die Arbeit gleichmäßig verrichtet wird, stimmt der Wert in jedem Moment",
+        "Beispiel $60\\,\\mathrm{kg}$: $W \\approx 353\\,\\mathrm{kJ}$, $P \\approx 49\\,\\mathrm{W}$; vergleichbar mit der Durchschnittsgeschwindigkeit $v = s : t$"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wer die größere Leistung hat, ist auch stärker.“",
+       "e": [
+        "nicht unbedingt: Leistung und Kraft sind verschiedene Größen ($\\mathrm{W}$ und $\\mathrm{N}$)",
+        "$P = W : t = F \\cdot s : t$ hängt auch davon ab, wie schnell der Weg zurückgelegt wird",
+        "Beispiel: Wer einen schweren Schrank langsam schiebt, braucht eine große Kraft, hat aber nur eine kleine Leistung",
+        "eine schnelle Läuferin erreicht mit kleinerer Kraft eine große Leistung"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Begründe, warum man die Leistung eines Menschen, eines Automotors und einer Lampe in derselben Einheit Watt vergleichen kann.",
+       "e": [
+        "Leistung ist immer Energie je Zeit, egal welche Energieform umgewandelt wird",
+        "Joule ist die gemeinsame Einheit aller Energieformen, $1\\,\\mathrm{W} = 1\\,\\mathrm{J/s}$ gilt deshalb für alle Vorgänge",
+        "Beispiel: Ein Mensch leistet dauerhaft etwa $100\\,\\mathrm{W}$, so viel, wie eine alte Glühlampe umsetzt"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Gerät mit kleinerer Leistung setzt immer weniger Energie um.“",
+       "e": [
+        "falsch: Die umgesetzte Energie hängt auch von der Zeit ab, $W = P \\cdot t$",
+        "Gegenbeispiel: Kühlschrank ($100\\,\\mathrm{W}$, am Tag insgesamt $8\\,\\mathrm{h}$ in Betrieb): $2{,}88\\,\\mathrm{MJ}$",
+        "Staubsauger ($800\\,\\mathrm{W}$, $15\\,\\mathrm{min}$): nur $0{,}72\\,\\mathrm{MJ}$",
+        "die Aussage stimmt nur bei gleicher Betriebszeit"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c10-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane ein Experiment, mit dem man die eigene Leistung beim Treppenlaufen bestimmt.",
+       "e": [
+        "messen: Masse $m$ (Personenwaage), Höhenunterschied $H$ (Stufenhöhe mal Anzahl der Stufen), Zeit $t$ (Stoppuhr)",
+        "auswerten: $W = m \\cdot g \\cdot H$, dann $P = W : t$",
+        "Start und Ziel festlegen (erste und letzte Stufe), Messung mehrmals wiederholen",
+        "erfasst wird nur die Arbeit zum Heben des Körpers"
+       ]
+      },
+      {
+       "id": "c10-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Der Treppenlauf dauert etwa $4\\,\\mathrm{s}$ und wird mit der Hand gestoppt. Beurteile, wie stark die Reaktionszeit das Ergebnis für die Leistung beeinflussen kann.",
+       "e": [
+        "Schwankungen der Reaktion von $0{,}1$ bis $0{,}2\\,\\mathrm{s}$ sind $2{,}5$ bis $5\\,\\%$ von $4\\,\\mathrm{s}$",
+        "die Leistung $P = W : t$ weicht dann ebenfalls um etwa $2{,}5$ bis $5\\,\\%$ ab",
+        "verbessern: längere Treppe (mehrere Stockwerke), mehrmals messen und mitteln, dieselbe Person stoppt Start und Ziel"
+       ]
+      },
+      {
+       "id": "c10-a-x-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Gruppe setzt für $H$ die Länge der Treppe entlang des Geländers ein. Erläutere die Folgen für die Leistung.",
+       "e": [
+        "die berechnete Leistung wird zu groß",
+        "beim Heben zählt nur der senkrechte Höhenunterschied, denn die Gewichtskraft wirkt senkrecht",
+        "das Geländer ist deutlich länger als die Höhe der Treppe",
+        "richtig: Stufenhöhe mal Stufenzahl oder senkrecht messen"
+       ]
+      },
+      {
+       "id": "c10-a-x-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Beim Treppenlauf ergibt sich eine Leistung von etwa $600\\,\\mathrm{W}$, ein Mensch leistet dauerhaft aber nur etwa $100\\,\\mathrm{W}$. Deute den Unterschied.",
+       "e": [
+        "der Lauf dauert nur wenige Sekunden: Kurzzeitig kann der Körper ein Vielfaches seiner Dauerleistung bringen",
+        "über mehrere Stockwerke im Sprint würde die Leistung deutlich sinken",
+        "gemessen wird nur die Hubarbeit; der Körper setzt zusätzlich Energie um (Beine beschleunigen, thermische Energie)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Mechanische Energie",
+   "titel": "Potenzielle Energie (Höhenenergie)",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum in der Formel $E_{Pot} = m \\cdot g \\cdot H$ das Produkt $m \\cdot g$ vorkommt.",
+       "e": [
+        "$m \\cdot g$ ist die Gewichtskraft $F_G$ des Körpers",
+        "beim Heben muss man diese Kraft längs des Weges $H$ aufbringen: $W = F \\cdot s = m \\cdot g \\cdot H$",
+        "diese Arbeit ist danach als Höhenenergie im Körper gespeichert"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was man bei der Höhenenergie unter dem Nullniveau versteht.",
+       "e": [
+        "die Höhe, von der aus man $H$ misst, z. B. Fußboden oder Tischplatte",
+        "auf dem Nullniveau ist $E_{Pot} = 0$",
+        "man darf es frei wählen, muss es aber angeben und innerhalb einer Aufgabe beibehalten",
+        "Änderungen der Höhenenergie hängen nicht vom gewählten Nullniveau ab"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Größenordnung abschätzen",
+       "k": "FW",
+       "f": "Schätze im Kopf ab, wie viel Höhenenergie ein Blumentopf ($3\\,\\mathrm{kg}$) auf einem Balkon in $7{,}5\\,\\mathrm{m}$ Höhe hat.",
+       "e": [
+        "etwa $225\\,\\mathrm{J}$ (genauer $221\\,\\mathrm{J}$)",
+        "mit $g \\approx 10\\,\\mathrm{N/kg}$: $E_{Pot} \\approx 3\\,\\mathrm{kg} \\cdot 10\\,\\mathrm{N/kg} \\cdot 7{,}5\\,\\mathrm{m} = 225\\,\\mathrm{J}$",
+        "Nullniveau: der Boden unter dem Balkon"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Stelle $E_{Pot} = m \\cdot g \\cdot H$ nach der Masse $m$ um.",
+       "e": [
+        "$m = \\frac{E_{Pot}}{g \\cdot H}$",
+        "beide Seiten durch $g \\cdot H$ teilen",
+        "Einheitenkontrolle: $\\frac{\\mathrm{J}}{\\mathrm{N/kg} \\cdot \\mathrm{m}} = \\frac{\\mathrm{N \\cdot m} \\cdot \\mathrm{kg}}{\\mathrm{N} \\cdot \\mathrm{m}} = \\mathrm{kg}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler rechnet für einen Apfel ($200\\,\\mathrm{g}$) in $3\\,\\mathrm{m}$ Höhe: $E_{Pot} = 200 \\cdot 9{,}81 \\cdot 3\\,\\mathrm{J} = 5\\,886\\,\\mathrm{J}$. Erläutere den Fehler.",
+       "e": [
+        "die Masse wurde nicht in Kilogramm umgerechnet: $200\\,\\mathrm{g} = 0{,}2\\,\\mathrm{kg}$",
+        "richtig: $E_{Pot} = 0{,}2\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 3\\,\\mathrm{m} \\approx 5{,}9\\,\\mathrm{J}$",
+        "das falsche Ergebnis ist $1\\,000$-mal zu groß",
+        "Plausibilität: Mit $5\\,886\\,\\mathrm{J}$ könnte man einen Menschen ($60\\,\\mathrm{kg}$) rund $10\\,\\mathrm{m}$ hochheben"
+       ]
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Fensterputzer ($80\\,\\mathrm{kg}$) fährt mit einer Gondel von $9\\,\\mathrm{m}$ auf $60\\,\\mathrm{m}$ Höhe. Bestimme, um wie viel seine Höhenenergie zunimmt.",
+       "e": [
+        "um etwa $40\\,\\mathrm{kJ}$",
+        "es zählt nur der Höhenunterschied: $\\Delta H = 60\\,\\mathrm{m} - 9\\,\\mathrm{m} = 51\\,\\mathrm{m}$",
+        "$\\Delta E_{Pot} = 80\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 51\\,\\mathrm{m} \\approx 40\\,025\\,\\mathrm{J}$",
+        "das Nullniveau spielt dafür keine Rolle"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In einem Diagramm ist die Höhenenergie eines Körpers über der Höhe aufgetragen. Die Ursprungsgerade geht durch den Punkt $H = 5\\,\\mathrm{m}$, $E_{Pot} = 100\\,\\mathrm{J}$. Bestimme die Masse des Körpers.",
+       "e": [
+        "$m \\approx 2\\,\\mathrm{kg}$",
+        "Steigung: $100\\,\\mathrm{J} : 5\\,\\mathrm{m} = 20\\,\\mathrm{J/m} = 20\\,\\mathrm{N}$, das ist $m \\cdot g$, also die Gewichtskraft",
+        "$m = 20\\,\\mathrm{N} : 9{,}81\\,\\mathrm{N/kg} \\approx 2{,}04\\,\\mathrm{kg}$",
+        "Ursprungsgerade: $E_{Pot}$ ist proportional zu $H$"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Vorhersage begründen",
+       "k": "B",
+       "f": "Ein Tischtennisball ($2{,}7\\,\\mathrm{g}$) liegt auf einem $100\\,\\mathrm{m}$ hohen Hochhaus, ein Medizinball ($3\\,\\mathrm{kg}$) auf einem Stuhl ($0{,}5\\,\\mathrm{m}$). Begründe, welcher Ball mehr Höhenenergie hat.",
+       "e": [
+        "der Medizinball, gut fünfmal so viel",
+        "Medizinball: $3\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 0{,}5\\,\\mathrm{m} \\approx 14{,}7\\,\\mathrm{J}$",
+        "Tischtennisball: $0{,}0027\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 100\\,\\mathrm{m} \\approx 2{,}6\\,\\mathrm{J}$",
+        "Masse und Höhe gehen gleich stark ein: Die Masse ist über $1\\,000$-mal größer, die Höhe nur $200$-mal kleiner"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein Körper in $8\\,\\mathrm{m}$ Höhe hat doppelt so viel Höhenenergie wie derselbe Körper in $4\\,\\mathrm{m}$ Höhe.“",
+       "e": [
+        "stimmt nur, wenn beide Höhen vom Nullniveau aus gemessen sind",
+        "wählt man z. B. $2\\,\\mathrm{m}$ Höhe als Nullniveau, sind es $6\\,\\mathrm{m}$ und $2\\,\\mathrm{m}$: dreimal so viel",
+        "unabhängig vom Nullniveau ist nur die Zunahme: Von $4\\,\\mathrm{m}$ auf $8\\,\\mathrm{m}$ kommt immer $m \\cdot g \\cdot 4\\,\\mathrm{m}$ dazu",
+        "die Proportionalität gilt für die Höhe über dem Nullniveau, nicht für irgendeine Höhenangabe"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile, ob man mit $E_{Pot} = m \\cdot g \\cdot H$ und $g = 9{,}81\\,\\mathrm{N/kg}$ die Höhenenergie der Raumstation ISS in $400\\,\\mathrm{km}$ Höhe berechnen kann.",
+       "e": [
+        "nur grob: Die Formel setzt voraus, dass $g$ auf dem ganzen Weg gleich groß ist",
+        "$g$ nimmt mit dem Abstand von der Erde ab, in $400\\,\\mathrm{km}$ Höhe auf etwa $8{,}7\\,\\mathrm{N/kg}$",
+        "das Ergebnis wäre deshalb zu groß",
+        "für Häuser, Türme und Berge reicht die Formel: Selbst auf dem Mount Everest ist $g$ nur um etwa $0{,}3\\,\\%$ kleiner"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Randfall",
+       "k": "K",
+       "f": "Ein Stein liegt $2\\,\\mathrm{m}$ tief in einer Grube, als Nullniveau ist der Boden neben der Grube gewählt. Deute, was die Formel für $E_{Pot}$ hier liefert.",
+       "e": [
+        "$H = -2\\,\\mathrm{m}$, also ist $E_{Pot}$ negativ (bei $5\\,\\mathrm{kg}$: $E_{Pot} \\approx -98\\,\\mathrm{J}$)",
+        "negativ heißt: weniger Höhenenergie als auf dem Nullniveau",
+        "um den Stein auf Bodenhöhe zu heben, muss man etwa $98\\,\\mathrm{J}$ Arbeit verrichten",
+        "mit dem Grubenboden als Nullniveau wäre $E_{Pot} = 0$; physikalische Bedeutung haben nur die Unterschiede"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründe, warum die Höhenenergie eines Koffers im 3. Stock nicht davon abhängt, ob er über die Treppe, eine Rampe oder mit dem Aufzug hinaufgebracht wurde.",
+       "e": [
+        "die Höhenenergie beschreibt einen Zustand: Sie hängt nur von Masse, Ortsfaktor und Höhe über dem Nullniveau ab",
+        "auf jedem Weg wird die Gewichtskraft über denselben Höhenunterschied $H$ gehoben",
+        "auf einer Rampe braucht man weniger Kraft, dafür einen längeren Weg",
+        "was zusätzlich durch Reibung umgesetzt wird, steckt nicht in der Höhenenergie, sondern wird thermische Energie"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c3-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Begründe, warum bei der Messreihe zur Fallhöhe die Masse des Fallkörpers gleich bleiben muss.",
+       "e": [
+        "es darf immer nur eine Größe verändert werden",
+        "ändern sich Höhe und Masse gleichzeitig, weiß man nicht, wodurch sich die Eindringtiefe ändert",
+        "für die Masse folgt eine eigene Messreihe bei gleicher Fallhöhe",
+        "auch Nagel, Styroporblock und Aufprallstelle sollten vergleichbar sein"
+       ]
+      },
+      {
+       "id": "c3-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Bei gleicher Fallhöhe ergeben drei Versuche Eindringtiefen von $12\\,\\mathrm{mm}$, $14\\,\\mathrm{mm}$ und $19\\,\\mathrm{mm}$. Beurteile diese Messreihe.",
+       "e": [
+        "der Wert $19\\,\\mathrm{mm}$ fällt deutlich aus der Reihe",
+        "mögliche Ursachen: Nagel in ein altes Loch oder eine weiche Stelle getroffen, Fallhöhe falsch eingestellt",
+        "Mittelwert mit allen Werten $15\\,\\mathrm{mm}$, ohne den auffälligen Wert $13\\,\\mathrm{mm}$",
+        "nur weglassen, wenn eine Ursache erkennbar ist; besser nachmessen"
+       ]
+      },
+      {
+       "id": "c3-a-x-3",
+       "art": "Modell beurteilen",
+       "k": "FW",
+       "f": "Erläutere, warum die Eindringtiefe des Nagels ein Maß für die Höhenenergie sein kann, aber nicht die Energie selbst ist.",
+       "e": [
+        "beim Eindringen verrichtet der Nagel Arbeit am Styropor: $W = F \\cdot s$",
+        "ist die Bremskraft des Styropors immer gleich, ist die Eindringtiefe proportional zur Energie",
+        "so lassen sich Verhältnisse prüfen (doppelte Höhe → doppelte Tiefe), aber keine Werte in Joule ablesen",
+        "Grenze: Styropor ist nicht überall gleich fest"
+       ]
+      },
+      {
+       "id": "c3-a-x-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Im Diagramm Eindringtiefe über Fallhöhe liegen die Punkte gut auf einer Geraden, die aber die Hochachse bei etwa $3\\,\\mathrm{mm}$ schneidet. Deute dieses Ergebnis.",
+       "e": [
+        "der lineare Zusammenhang ist bestätigt, es gibt aber eine systematische Abweichung",
+        "mögliche Ursachen: Schon ohne Fall drückt das Gewicht den Nagel etwas ein, oder die Fallhöhe wurde ab einer falschen Stelle gemessen (immer etwas zu klein)",
+        "„doppelte Höhe → doppelte Tiefe“ gilt dann nur für die Zunahme der Tiefe über den $3\\,\\mathrm{mm}$",
+        "prüfen: Eindringtiefe ohne Fall messen, Bezugspunkt für die Höhe kontrollieren"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Mechanische Energie",
+   "titel": "Kinetische Energie",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, wie die kinetische Energie eines Körpers von seiner Masse und von seiner Geschwindigkeit abhängt.",
+       "e": [
+        "$E_{kin} = \\frac{1}{2} \\cdot m \\cdot v^2$",
+        "proportional zur Masse: doppelte Masse → doppelte kinetische Energie",
+        "proportional zum Quadrat der Geschwindigkeit: doppelte Geschwindigkeit → vierfache kinetische Energie",
+        "die Geschwindigkeit hat also den stärkeren Einfluss"
+       ],
+       "fv": "„Doppelt so schnell heißt doppelt so viel Energie.“"
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie man die kinetische Energie eines Tennisballs ($58\\,\\mathrm{g}$) beim Aufschlag mit $180\\,\\mathrm{km/h}$ berechnet.",
+       "e": [
+        "Ergebnis: $E_{kin} = 72{,}5\\,\\mathrm{J}$",
+        "in Grundeinheiten umrechnen: $58\\,\\mathrm{g} = 0{,}058\\,\\mathrm{kg}$, $180\\,\\mathrm{km/h} : 3{,}6 = 50\\,\\mathrm{m/s}$",
+        "einsetzen: $E_{kin} = \\frac{1}{2} \\cdot 0{,}058\\,\\mathrm{kg} \\cdot (50\\,\\mathrm{m/s})^2$",
+        "erst quadrieren, dann multiplizieren"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Stelle $E_{kin} = \\frac{1}{2} \\cdot m \\cdot v^2$ nach der Geschwindigkeit $v$ um.",
+       "e": [
+        "$v = \\sqrt{\\frac{2 \\cdot E_{kin}}{m}}$",
+        "beide Seiten mal $2$, dann durch $m$ teilen: $v^2 = \\frac{2 \\cdot E_{kin}}{m}$",
+        "zum Schluss die Wurzel ziehen",
+        "Einheitenkontrolle: $\\sqrt{\\mathrm{J/kg}} = \\sqrt{\\mathrm{m^2/s^2}} = \\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Beschreibe den Graphen der kinetischen Energie eines Autos in Abhängigkeit von seiner Geschwindigkeit.",
+       "e": [
+        "keine Gerade, sondern ein Parabelast durch den Ursprung",
+        "er wird immer steiler: Bei hoher Geschwindigkeit wächst die Energie besonders stark",
+        "doppelte Geschwindigkeit: vierfacher Wert auf der Hochachse"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler bestimmt die Geschwindigkeit eines Balls ($0{,}5\\,\\mathrm{kg}$, $E_{kin} = 25\\,\\mathrm{J}$) so: $v = \\frac{2 \\cdot 25}{0{,}5} = 100\\,\\mathrm{m/s}$. Erläutere den Fehler.",
+       "e": [
+        "die Wurzel fehlt: $\\frac{2 \\cdot 25\\,\\mathrm{J}}{0{,}5\\,\\mathrm{kg}} = 100\\,\\mathrm{m^2/s^2}$ ist $v^2$, nicht $v$",
+        "richtig: $v = \\sqrt{100\\,\\mathrm{m^2/s^2}} = 10\\,\\mathrm{m/s}$",
+        "die Einheitenkontrolle zeigt den Fehler: $\\mathrm{J/kg} = \\mathrm{m^2/s^2}$",
+        "Plausibilität: $100\\,\\mathrm{m/s} = 360\\,\\mathrm{km/h}$ ist für einen Ball unrealistisch"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Auto beschleunigt von $0$ auf $50\\,\\mathrm{km/h}$, danach von $50$ auf $100\\,\\mathrm{km/h}$. Begründe, in welchem Abschnitt seine kinetische Energie stärker zunimmt.",
+       "e": [
+        "im zweiten Abschnitt, dreimal so stark",
+        "bei $100\\,\\mathrm{km/h}$ hat es die vierfache kinetische Energie wie bei $50\\,\\mathrm{km/h}$",
+        "Zunahme im ersten Abschnitt: $1$ Teil, im zweiten: $4 - 1 = 3$ Teile",
+        "Grund: $v$ geht quadratisch ein, dieselbe Geschwindigkeitszunahme bringt bei hoher Geschwindigkeit mehr Energie"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Eishockey-Puck ($170\\,\\mathrm{g}$) hat nach dem Schuss eine kinetische Energie von $85\\,\\mathrm{J}$. Bestimme seine Geschwindigkeit in $\\mathrm{km/h}$.",
+       "e": [
+        "$v \\approx 31{,}6\\,\\mathrm{m/s} \\approx 114\\,\\mathrm{km/h}$",
+        "$v = \\sqrt{\\frac{2 \\cdot E_{kin}}{m}} = \\sqrt{\\frac{2 \\cdot 85\\,\\mathrm{J}}{0{,}17\\,\\mathrm{kg}}} = \\sqrt{1\\,000}\\,\\mathrm{m/s}$",
+        "umrechnen: $31{,}6\\,\\mathrm{m/s} \\cdot 3{,}6 \\approx 114\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Lkw ($40\\,\\mathrm{t}$) mit $10\\,\\mathrm{km/h}$ hat mehr kinetische Energie als ein Auto ($1\\,\\mathrm{t}$) mit $50\\,\\mathrm{km/h}$.“",
+       "e": [
+        "richtig, der Lkw hat etwa das $1{,}6$-Fache",
+        "Vergleich ohne Umrechnen: Lkw $40 \\cdot 10^2 = 4\\,000$, Auto $1 \\cdot 50^2 = 2\\,500$ (der Faktor $\\frac{1}{2}$ und die Einheiten sind bei beiden gleich)",
+        "genau: Lkw $\\approx 154\\,\\mathrm{kJ}$, Auto $\\approx 96\\,\\mathrm{kJ}$",
+        "die viel größere Masse gleicht die kleinere Geschwindigkeit hier mehr als aus"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Bei $60\\,\\mathrm{km/h}$ statt $50\\,\\mathrm{km/h}$ ist der Bremsweg nur $20\\,\\%$ länger.“",
+       "e": [
+        "falsch: Der Bremsweg wird etwa $44\\,\\%$ länger",
+        "die kinetische Energie wächst mit $v^2$: $\\left(\\frac{60}{50}\\right)^2 = 1{,}44$",
+        "beim Bremsen wird sie durch die Bremskraft längs des Bremswegs umgewandelt ($W = F \\cdot s$); bei gleicher Bremskraft ist der Bremsweg proportional zur kinetischen Energie",
+        "nur der Reaktionsweg wird $20\\,\\%$ länger"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Die kinetische Energie eines Körpers kann nie negativ sein.“",
+       "e": [
+        "richtig: $m$ ist positiv und $v^2$ ist nie negativ, also $E_{kin} \\geq 0$",
+        "auch beim Rückwärtsfahren ist sie positiv, die Richtung spielt keine Rolle",
+        "$E_{kin} = 0$ nur, wenn der Körper ruht",
+        "anders bei der Höhenenergie: Unterhalb des Nullniveaus wird sie negativ"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Fahrgast ($70\\,\\mathrm{kg}$) sitzt in einem Zug, der mit $30\\,\\mathrm{m/s}$ fährt. Beurteile die Aussage: „Der Fahrgast hat keine kinetische Energie.“",
+       "e": [
+        "es kommt darauf an, von wo aus man die Bewegung betrachtet",
+        "vom Zug aus gesehen ruht er: $E_{kin} = 0$",
+        "vom Bahnsteig aus bewegt er sich mit $30\\,\\mathrm{m/s}$: $E_{kin} = \\frac{1}{2} \\cdot 70\\,\\mathrm{kg} \\cdot (30\\,\\mathrm{m/s})^2 = 31\\,500\\,\\mathrm{J}$",
+        "wie beim Nullniveau der Höhenenergie muss man angeben, worauf man sich bezieht"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Untersuche, um welchen Faktor die Geschwindigkeit eines Körpers steigt, wenn sich seine kinetische Energie verdoppelt.",
+       "e": [
+        "um den Faktor $\\sqrt{2} \\approx 1{,}41$",
+        "aus $v = \\sqrt{\\frac{2 \\cdot E_{kin}}{m}}$ folgt: $v$ ist proportional zu $\\sqrt{E_{kin}}$",
+        "allgemein: $n$-fache Energie ergibt $\\sqrt{n}$-fache Geschwindigkeit, z. B. vierfache Energie → doppelte Geschwindigkeit",
+        "deshalb führt doppelte Fallhöhe nicht zur doppelten Geschwindigkeit"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c4-a-x-1",
+       "art": "Darstellung wechseln",
+       "k": "EG",
+       "f": "Die Messpunkte im Diagramm $E$ über $v$ liegen auf einer Kurve, die immer steiler wird. Erläutere, warum man $E$ stattdessen über $v^2$ aufträgt.",
+       "e": [
+        "eine Gerade erkennt man sicher, bei einer Kurve bleibt offen, welcher Zusammenhang dahintersteckt",
+        "liegen die Punkte im $E$-$v^2$-Diagramm auf einer Ursprungsgeraden, ist $E$ proportional zu $v^2$",
+        "aus der Steigung lässt sich der Faktor bestimmen: Steigung $= k \\cdot m$",
+        "eine Ausgleichsgerade gleicht zufällige Messabweichungen aus"
+       ]
+      },
+      {
+       "id": "c4-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Klasse bestimmt aus der Steigung $k \\approx 0{,}56$ statt $\\frac{1}{2}$. Erläutere mögliche Ursachen.",
+       "e": [
+        "$k = E : (m \\cdot v^2)$ wird zu groß, wenn $v$ zu klein gemessen oder $m$ zu klein eingesetzt wird",
+        "Reibung an Wagen und Rolle: Ein Teil der Höhenenergie wird thermische Energie, der Wagen wird langsamer",
+        "die Umlenkrolle dreht sich mit und erhält selbst etwas Energie",
+        "Rechenfehler: nur die Masse des Wagens statt Wagen plus Fallgewicht eingesetzt"
+       ]
+      },
+      {
+       "id": "c4-a-x-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane, wie man mit Wagen und Fallgewicht prüft, ob die kinetische Energie proportional zur Masse ist.",
+       "e": [
+        "Fallgewicht und Fallhöhe gleich lassen: Es wird immer dieselbe Energie umgewandelt",
+        "die bewegte Masse mit Zusatzgewichten auf dem Wagen schrittweise erhöhen und jeweils $v$ messen",
+        "Erwartung: $m \\cdot v^2$ bleibt gleich; doppelte Masse → $v^2$ halb so groß, $v$ etwa $0{,}71$-fach"
+       ]
+      },
+      {
+       "id": "c4-a-x-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum die Geschwindigkeit genau dann gemessen werden muss, wenn das Fallgewicht den Boden erreicht.",
+       "e": [
+        "bis dahin wird Höhenenergie des Fallgewichts in kinetische Energie umgewandelt, danach nicht mehr",
+        "misst man früher, ist erst ein Teil umgewandelt: $v$ passt nicht zur ganzen Fallhöhe",
+        "misst man später, rollt der Wagen ohne Antrieb weiter und wird durch Reibung langsamer",
+        "also Lichtschranke bzw. Messstelle genau dort, wo das Fallgewicht aufsetzt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Mechanische Energie",
+   "titel": "Spannenergie",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum in der Formel $E_{sp} = \\frac{1}{2} \\cdot D \\cdot s^2$ der Faktor $\\frac{1}{2}$ steht.",
+       "e": [
+        "beim Spannen ist die Kraft nicht konstant: Sie wächst von $0$ bis auf $F = D \\cdot s$",
+        "die Arbeit ist die Fläche unter dem Graphen im $F$-$s$-Diagramm, hier ein Dreieck",
+        "Dreiecksfläche: $\\frac{1}{2} \\cdot s \\cdot D \\cdot s = \\frac{1}{2} \\cdot D \\cdot s^2$",
+        "anschaulich: Im Mittel wirkt nur die halbe Endkraft"
+       ],
+       "fv": "„Spannenergie ist Kraft mal Weg, also $D \\cdot s \\cdot s$.“"
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im Kraft-Auslenkungs-Diagramm einer Feder geht die Ursprungsgerade durch den Punkt $s = 0{,}10\\,\\mathrm{m}$, $F = 4\\,\\mathrm{N}$. Bestimme die Spannenergie bei dieser Auslenkung.",
+       "e": [
+        "$E_{sp} = 0{,}2\\,\\mathrm{J}$",
+        "Fläche des Dreiecks unter der Geraden: $\\frac{1}{2} \\cdot 0{,}10\\,\\mathrm{m} \\cdot 4\\,\\mathrm{N} = 0{,}2\\,\\mathrm{N \\cdot m}$",
+        "Kontrolle mit der Formel: $D = 4\\,\\mathrm{N} : 0{,}10\\,\\mathrm{m} = 40\\,\\mathrm{N/m}$, $E_{sp} = \\frac{1}{2} \\cdot 40\\,\\mathrm{N/m} \\cdot (0{,}10\\,\\mathrm{m})^2 = 0{,}2\\,\\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man die Spannenergie eines Fitness-Expanders ($D = 120\\,\\mathrm{N/m}$) berechnet, der um $40\\,\\mathrm{cm}$ gedehnt wird.",
+       "e": [
+        "Ergebnis: $E_{sp} = 9{,}6\\,\\mathrm{J}$",
+        "Auslenkung in Meter umrechnen: $40\\,\\mathrm{cm} = 0{,}40\\,\\mathrm{m}$",
+        "einsetzen: $E_{sp} = \\frac{1}{2} \\cdot 120\\,\\mathrm{N/m} \\cdot (0{,}40\\,\\mathrm{m})^2$, erst quadrieren, dann multiplizieren",
+        "Einheit: $\\mathrm{N/m} \\cdot \\mathrm{m^2} = \\mathrm{N \\cdot m} = \\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was die Angabe $D = 500\\,\\mathrm{N/m}$ über eine Feder aussagt.",
+       "e": [
+        "$D$ ist die Federkonstante: Für $1\\,\\mathrm{m}$ Auslenkung bräuchte man $500\\,\\mathrm{N}$, also $5\\,\\mathrm{N}$ je Zentimeter",
+        "großes $D$: harte Feder, kleines $D$: weiche Feder",
+        "bei gleicher Auslenkung speichert die härtere Feder mehr Spannenergie, denn $E_{sp}$ ist proportional zu $D$",
+        "gilt nur, solange die Feder nicht überdehnt wird"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Feder wird mit einer Endkraft von $6\\,\\mathrm{N}$ um $0{,}15\\,\\mathrm{m}$ gedehnt. Ein Schüler rechnet: $E_{sp} = F \\cdot s = 0{,}9\\,\\mathrm{J}$. Erläutere den Fehler.",
+       "e": [
+        "$W = F \\cdot s$ gilt nur für eine konstante Kraft; hier wächst die Kraft von $0$ auf $6\\,\\mathrm{N}$",
+        "richtig: $E_{sp} = \\frac{1}{2} \\cdot F \\cdot s = 0{,}45\\,\\mathrm{J}$ (oder mit $D = 40\\,\\mathrm{N/m}$: $\\frac{1}{2} \\cdot 40\\,\\mathrm{N/m} \\cdot (0{,}15\\,\\mathrm{m})^2$)",
+        "das falsche Ergebnis ist doppelt so groß: Rechteck statt Dreieck im $F$-$s$-Diagramm"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Feder wird erst von $0$ auf $5\\,\\mathrm{cm}$ gedehnt, dann von $5$ auf $10\\,\\mathrm{cm}$. Begründe, in welchem Abschnitt man mehr Energie in die Feder steckt.",
+       "e": [
+        "im zweiten Abschnitt, dreimal so viel wie im ersten",
+        "bei $10\\,\\mathrm{cm}$ ist die Spannenergie viermal so groß wie bei $5\\,\\mathrm{cm}$, weil $s$ im Quadrat eingeht",
+        "erster Abschnitt $1$ Teil, zweiter $4 - 1 = 3$ Teile",
+        "anschaulich: Im zweiten Abschnitt ist die Kraft größer, die Fläche unter der Kennlinie wächst stärker"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Die Feder einer Spielzeugpistole ($D = 400\\,\\mathrm{N/m}$) soll $0{,}2\\,\\mathrm{J}$ speichern. Bestimme, wie weit man sie zusammendrücken muss.",
+       "e": [
+        "$s \\approx 3{,}2\\,\\mathrm{cm}$",
+        "umstellen: $s = \\sqrt{\\frac{2 \\cdot E_{sp}}{D}}$",
+        "$s = \\sqrt{\\frac{2 \\cdot 0{,}2\\,\\mathrm{J}}{400\\,\\mathrm{N/m}}} = \\sqrt{0{,}001\\,\\mathrm{m^2}} \\approx 0{,}032\\,\\mathrm{m}$",
+        "Zusammendrücken speichert genauso Energie wie Dehnen"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Feder A ($D = 200\\,\\mathrm{N/m}$) wird um $10\\,\\mathrm{cm}$ gedehnt, Feder B ($D = 800\\,\\mathrm{N/m}$) um $5\\,\\mathrm{cm}$. Beurteile die Aussage: „In der härteren Feder B steckt mehr Spannenergie.“",
+       "e": [
+        "falsch: Beide speichern gleich viel, je $1\\,\\mathrm{J}$",
+        "A: $\\frac{1}{2} \\cdot 200\\,\\mathrm{N/m} \\cdot (0{,}10\\,\\mathrm{m})^2 = 1\\,\\mathrm{J}$; B: $\\frac{1}{2} \\cdot 800\\,\\mathrm{N/m} \\cdot (0{,}05\\,\\mathrm{m})^2 = 1\\,\\mathrm{J}$",
+        "B hat die vierfache Federkonstante, aber nur die halbe Auslenkung; die geht im Quadrat ein, also Faktor $\\frac{1}{4}$",
+        "man muss immer beide Größen betrachten"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteile, ob man mit $E_{sp} = \\frac{1}{2} \\cdot D \\cdot s^2$ die Energie in einem stark gedehnten Gummiband berechnen kann.",
+       "e": [
+        "nur eingeschränkt: Die Formel setzt voraus, dass $F$ proportional zu $s$ ist (Kennlinie ist eine Ursprungsgerade)",
+        "bei einem Gummiband ist die Kennlinie gekrümmt, es gibt kein festes $D$",
+        "bei Überdehnung verformt sich das Material bleibend, ein Teil der Arbeit wird thermische Energie und kommt nicht zurück",
+        "möglich bleibt: Arbeit als Fläche unter der gemessenen Kennlinie bestimmen"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Eine Feder ($D = 500\\,\\mathrm{N/m}$) ist schon $4\\,\\mathrm{cm}$ gedehnt und wird auf $6\\,\\mathrm{cm}$ gedehnt. Beurteile die Rechnung $\\Delta E_{sp} = \\frac{1}{2} \\cdot 500\\,\\mathrm{N/m} \\cdot (0{,}02\\,\\mathrm{m})^2 = 0{,}1\\,\\mathrm{J}$.",
+       "e": [
+        "falsch: $s$ ist immer die Auslenkung aus der Ruhelage, nicht die zusätzliche Dehnung",
+        "richtig: $\\frac{1}{2} \\cdot 500\\,\\mathrm{N/m} \\cdot (0{,}06\\,\\mathrm{m})^2 - \\frac{1}{2} \\cdot 500\\,\\mathrm{N/m} \\cdot (0{,}04\\,\\mathrm{m})^2 = 0{,}9\\,\\mathrm{J} - 0{,}4\\,\\mathrm{J} = 0{,}5\\,\\mathrm{J}$, also fünfmal so viel",
+        "Unterschied zur Höhenenergie: Dort zählt nur der Höhenunterschied, weil die Gewichtskraft überall gleich ist; bei der Feder wächst die Kraft mit $s$",
+        "die Ruhelage ist deshalb fest vorgegeben, nicht frei wählbar wie das Nullniveau"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Zwei Federn werden mit derselben Kraft gedehnt. Begründe, welche Feder dabei mehr Spannenergie speichert, die harte oder die weiche.",
+       "e": [
+        "die weiche Feder",
+        "bei gleicher Kraft dehnt sie sich weiter: $s = F : D$",
+        "Beispiel $F = 10\\,\\mathrm{N}$: $D = 200\\,\\mathrm{N/m}$ ergibt $5\\,\\mathrm{cm}$ und $0{,}25\\,\\mathrm{J}$, $D = 500\\,\\mathrm{N/m}$ ergibt $2\\,\\mathrm{cm}$ und $0{,}1\\,\\mathrm{J}$",
+        "im $F$-$s$-Diagramm: gleiche Höhe des Dreiecks, aber längere Grundseite",
+        "bei gleicher Auslenkung ist es umgekehrt: Dann speichert die harte Feder mehr"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Drückt man die Feder einer Spielzeugpistole doppelt so weit zusammen, fliegt die Kugel doppelt so schnell heraus.“",
+       "e": [
+        "stimmt, wenn man Reibung vernachlässigt",
+        "doppelte Auslenkung: vierfache Spannenergie, denn $E_{sp}$ ist proportional zu $s^2$",
+        "die Spannenergie wird zu kinetischer Energie; vierfache kinetische Energie heißt doppelte Geschwindigkeit, denn $E_{kin}$ ist proportional zu $v^2$",
+        "die Geschwindigkeit ist also proportional zur Auslenkung, nicht die Energie"
+       ],
+       "fv": "„Doppelte Auslenkung, doppelte Energie.“"
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c5-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane, wie man die Federkennlinie einer Schraubenfeder mit Massestücken aufnimmt.",
+       "e": [
+        "Feder aufhängen, Maßstab daneben, Ruhelage (ohne Last) markieren",
+        "Massestücke schrittweise anhängen, z. B. je $50\\,\\mathrm{g}$; Kraft $F_G = m \\cdot g$, Auslenkung jeweils von der Ruhelage aus messen",
+        "$F$ über $s$ auftragen; Ursprungsgerade bestätigt $F = D \\cdot s$, die Steigung ist $D$",
+        "nicht überdehnen, Ablesen auf Augenhöhe"
+       ]
+      },
+      {
+       "id": "c5-a-x-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Gruppe trägt die Kraft über der Gesamtlänge der Feder statt über der Verlängerung auf. Erläutere die Folgen.",
+       "e": [
+        "die Punkte liegen trotzdem auf einer Geraden, die Steigung $D$ stimmt",
+        "die Gerade geht aber nicht durch den Ursprung, sie schneidet die $s$-Achse bei der Ruhelänge",
+        "die Spannenergie wird zu groß, wenn man die Länge für $s$ einsetzt bzw. die Fläche bis zur Achse rechnet",
+        "richtig: Ruhelänge von allen Längen abziehen"
+       ]
+      },
+      {
+       "id": "c5-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Die ersten Messpunkte liegen auf einer Ursprungsgeraden, bei den letzten zwei Massestücken dehnt sich die Feder deutlich stärker. Deute diesen Verlauf.",
+       "e": [
+        "die Feder wird überdehnt, $F$ ist dort nicht mehr proportional zu $s$",
+        "$E_{sp} = \\frac{1}{2} \\cdot D \\cdot s^2$ gilt nur im geraden Teil der Kennlinie",
+        "prüfen: Kehrt die Feder ohne Last in die alte Ruhelage zurück? Wenn nicht, ist sie bleibend verformt",
+        "für die Auswertung nur den linearen Bereich verwenden"
+       ]
+      },
+      {
+       "id": "c5-a-x-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Erläutere, wie man aus der gemessenen Federkennlinie die Spannenergie bei $8\\,\\mathrm{cm}$ Auslenkung ohne Formel bestimmt.",
+       "e": [
+        "Spannenergie ist die Arbeit beim Dehnen, also die Fläche unter dem $F$-$s$-Graphen von $0$ bis $8\\,\\mathrm{cm}$",
+        "bei einer Ursprungsgeraden ist das ein Dreieck: $\\frac{1}{2} \\cdot s \\cdot F(s)$, Kraft bei $8\\,\\mathrm{cm}$ ablesen",
+        "Einheiten: $\\mathrm{N} \\cdot \\mathrm{m} = \\mathrm{J}$, also $s$ in Meter einsetzen",
+        "bei gekrümmter Kennlinie Kästchen zählen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Mechanische Energie",
+   "titel": "Energieerhaltung und Energiebilanzen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere den Energieerhaltungssatz am Beispiel einer Schaukel.",
+       "e": [
+        "Energie wird weder erzeugt noch vernichtet, sondern nur umgewandelt oder übertragen",
+        "oben: vor allem potenzielle Energie; unten: vor allem kinetische Energie",
+        "durch Reibung und Luftwiderstand wird ein Teil in thermische Energie umgewandelt, die Schaukel schwingt immer weniger hoch",
+        "die Energie ist nicht weg, sie steckt als nicht nutzbare thermische Energie in Luft und Aufhängung"
+       ],
+       "fv": "„Die Schaukel verbraucht ihre Energie.“"
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Für ein System ergibt die Bilanz $\\Delta E_{System} = E_{zu} - E_{ab} < 0$. Deute dieses Ergebnis.",
+       "e": [
+        "es wurde mehr Energie abgegeben als zugeführt",
+        "die Energie im System hat abgenommen",
+        "Beispiele: Ein Akku wird entladen, ein Zimmer kühlt trotz Heizung ab",
+        "die abgegebene Energie ist nicht verschwunden, sie ist jetzt außerhalb der Systemgrenze"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beim Laden eines Elektroauto-Akkus werden $60\\,\\mathrm{MJ}$ elektrische Energie zugeführt, $6\\,\\mathrm{MJ}$ gehen als thermische Energie ab. Beschreibe das passende Energietransportdiagramm.",
+       "e": [
+        "Kasten für den Speicher (Akku), breiter Pfeil hinein: $60\\,\\mathrm{MJ}$ elektrische Energie",
+        "schmaler Pfeil heraus: $6\\,\\mathrm{MJ}$ nicht nutzbare thermische Energie (Pfeilbreiten $10 : 1$)",
+        "Bilanz: $\\Delta E_{System} = 60\\,\\mathrm{MJ} - 6\\,\\mathrm{MJ} = 54\\,\\mathrm{MJ}$, als chemische Energie im Akku gespeichert"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man mit der Energieerhaltung bestimmt, mit welcher Geschwindigkeit eine Turmspringerin vom $10$-Meter-Turm ins Wasser eintaucht.",
+       "e": [
+        "Ergebnis: $v \\approx 14\\,\\mathrm{m/s} \\approx 50\\,\\mathrm{km/h}$ (ohne Luftwiderstand)",
+        "Ansatz: Die potenzielle Energie oben wird ganz zu kinetischer Energie: $m \\cdot g \\cdot H = \\frac{1}{2} \\cdot m \\cdot v^2$",
+        "die Masse kürzt sich heraus: $v = \\sqrt{2 \\cdot g \\cdot H} = \\sqrt{2 \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 10\\,\\mathrm{m}}$",
+        "Nullniveau: Wasseroberfläche"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Tasse Tee gibt beim Abkühlen $30\\,\\mathrm{kJ}$ ab. Ein Schüler schreibt: $\\Delta E_{System} = E_{ab} - E_{zu} = 30\\,\\mathrm{kJ}$, die Energie des Tees nimmt also zu. Erläutere den Fehler.",
+       "e": [
+        "Reihenfolge vertauscht: Es gilt $\\Delta E_{System} = E_{zu} - E_{ab}$",
+        "richtig: $\\Delta E_{System} = 0 - 30\\,\\mathrm{kJ} = -30\\,\\mathrm{kJ}$",
+        "die Energie des Tees nimmt ab, das passt zum Abkühlen",
+        "Plausibilität: Zufuhr erhöht, Abgabe verringert die Energie des Systems (wie beim Kontostand)"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Achterbahnwagen fährt in $25\\,\\mathrm{m}$ Höhe mit $4\\,\\mathrm{m/s}$ über eine Kuppe. Bestimme seine Geschwindigkeit am tiefsten Punkt der Bahn ($H = 0$), wenn man Reibung vernachlässigt.",
+       "e": [
+        "$v \\approx 22{,}5\\,\\mathrm{m/s} \\approx 81\\,\\mathrm{km/h}$",
+        "oben hat der Wagen kinetische und potenzielle Energie, unten nur kinetische: $\\frac{1}{2} \\cdot m \\cdot v_0^2 + m \\cdot g \\cdot H = \\frac{1}{2} \\cdot m \\cdot v^2$",
+        "die Masse kürzt sich: $v^2 = (4\\,\\mathrm{m/s})^2 + 2 \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 25\\,\\mathrm{m} \\approx 506\\,\\mathrm{m^2/s^2}$",
+        "die Startgeschwindigkeit darf nicht fehlen"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Flummi wird aus $2{,}0\\,\\mathrm{m}$ Höhe fallen gelassen und springt $1{,}5\\,\\mathrm{m}$ hoch. Bestimme, welcher Anteil der mechanischen Energie beim Aufprall umgewandelt wurde.",
+       "e": [
+        "ein Viertel, also $25\\,\\%$",
+        "am Umkehrpunkt hat der Ball nur potenzielle Energie; $E_{Pot}$ ist proportional zu $H$",
+        "$1{,}5\\,\\mathrm{m} : 2{,}0\\,\\mathrm{m} = 0{,}75$, also bleiben $75\\,\\%$; die Masse muss man dafür nicht kennen",
+        "der Rest wird beim Verformen zu thermischer Energie (und etwas Schall), ein kleiner Teil durch Luftwiderstand"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Zimmer, in dem die Heizung läuft, wird immer wärmer.“",
+       "e": [
+        "falsch: Es kommt auf die Bilanz an, $\\Delta E_{System} = E_{zu} - E_{ab}$",
+        "nur wenn die Heizung mehr Energie zuführt, als über Wände, Fenster und Lüften abgegeben wird, steigt die Temperatur",
+        "ist Zufuhr gleich Abgabe, gilt $\\Delta E_{System} = 0$: Die Temperatur bleibt gleich",
+        "bei großer Kälte draußen und offenem Fenster kühlt das Zimmer trotz Heizung ab"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Randfall",
+       "k": "B",
+       "f": "In einer gut isolierten, geschlossenen Küche läuft ein Kühlschrank mit offener Tür. Beurteile die Aussage: „So kühlt die Küche ab.“",
+       "e": [
+        "falsch: Die Küche wird sogar wärmer",
+        "System Küche: Über das Kabel wird ständig elektrische Energie zugeführt, abgegeben wird (gut isoliert) fast nichts",
+        "also $\\Delta E_{System} = E_{zu} - E_{ab} > 0$, die thermische Energie der Küche steigt",
+        "der Kühlschrank verschiebt nur thermische Energie von innen nach hinten zum Gitter; mit offener Tür bleibt sie im Raum"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Radfahrer rollt mit gleichbleibender Geschwindigkeit einen Berg hinunter. Beurteile die Aussage: „Hier ist die Energieerhaltung verletzt, denn die Höhenenergie nimmt ab, ohne dass die kinetische Energie zunimmt.“",
+       "e": [
+        "falsch: Die Energieerhaltung gilt auch hier",
+        "die abnehmende potenzielle Energie wird durch Bremsen, Rollreibung und Luftwiderstand in thermische Energie umgewandelt",
+        "Bremsen, Reifen und Luft werden wärmer; die Bilanz muss alle Energieformen enthalten",
+        "die Aussage betrachtet nur die mechanischen Energieformen"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Mit $v = \\sqrt{2 \\cdot g \\cdot H}$ wird die Geschwindigkeit eines Kindes am Ende einer $3\\,\\mathrm{m}$ hohen Rutsche berechnet. Beurteile dieses Modell.",
+       "e": [
+        "das Modell vernachlässigt Reibung und Luftwiderstand, es liefert $v \\approx 7{,}7\\,\\mathrm{m/s}$",
+        "auf einer Rutsche ist die Reibung groß, das Kind kommt deutlich langsamer an",
+        "das Ergebnis ist eine Obergrenze: schneller geht es nicht",
+        "gut passt das Modell bei kurzen Fallbewegungen ohne Kontakt, z. B. bei einem fallenden Stein"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründe, warum es keine Maschine geben kann, die ohne Energiezufuhr dauerhaft läuft und dabei Arbeit verrichtet.",
+       "e": [
+        "verrichtet die Maschine Arbeit, gibt sie Energie ab: $E_{ab} > 0$",
+        "ohne Zufuhr gilt $\\Delta E_{System} = 0 - E_{ab} < 0$, ihr Energievorrat nimmt ständig ab, bis er aufgebraucht ist",
+        "sonst würde Energie aus dem Nichts entstehen, das widerspricht der Energieerhaltung",
+        "zusätzlich wird durch Reibung immer ein Teil zu nicht nutzbarer thermischer Energie"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane, wie man mit einem Fadenpendel prüft, ob der Pendelkörper auf der anderen Seite wieder dieselbe Höhe erreicht.",
+       "e": [
+        "Maßstab oder Tafel mit Höhenlinien hinter das Pendel, tiefsten Punkt als Nullniveau markieren",
+        "Pendelkörper bei bekannter Höhe loslassen, ohne Schwung",
+        "Umkehrpunkt auf der anderen Seite markieren oder filmen und Höhe ablesen",
+        "nur die erste Schwingung auswerten und mehrmals wiederholen"
+       ]
+      },
+      {
+       "id": "c6-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Nach zehn Schwingungen ist die Umkehrhöhe eines Pendels um $3\\,\\mathrm{cm}$ kleiner als die Starthöhe von $20\\,\\mathrm{cm}$. Beurteile, ob das der Energieerhaltung widerspricht.",
+       "e": [
+        "nein: $15\\,\\%$ der mechanischen Energie wurden durch Luftwiderstand und Reibung an der Aufhängung zu thermischer Energie",
+        "je Schwingung ist es nur gut $1\\,\\%$; bei einer einzelnen Schwingung ist der Unterschied kaum messbar",
+        "Gesamtenergie einschließlich der thermischen Energie bleibt gleich",
+        "ein schwerer, kleiner Pendelkörper verringert die Abnahme"
+       ]
+      },
+      {
+       "id": "c6-a-x-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Stab fängt den Faden des Pendels unterhalb der Aufhängung ab, sodass der Körper auf einer engeren Kreisbahn weiterschwingt. Sage begründet vorher, wie hoch er steigt.",
+       "e": [
+        "wieder fast bis zur Starthöhe",
+        "am tiefsten Punkt hat er dieselbe kinetische Energie wie ohne Stab",
+        "sie wird wieder vollständig in potenzielle Energie umgewandelt; die Höhe hängt nur von der Energie ab, nicht von der Form der Bahn",
+        "er steigt auf der engeren Bahn steiler, aber nicht höher"
+       ]
+      },
+      {
+       "id": "c6-a-x-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "In der Simulation Energieskatepark bleibt die Säule der Gesamtenergie immer gleich hoch. Beurteile, ob die Simulation damit die Energieerhaltung beweist.",
+       "e": [
+        "nein: Die Simulation rechnet mit der Energieerhaltung, sie ist einprogrammiert",
+        "sie zeigt anschaulich, was aus der Energieerhaltung folgt (Umkehrhöhen, Geschwindigkeiten)",
+        "geprüft wird ein physikalisches Gesetz nur im Experiment, z. B. mit dem Pendel",
+        "Simulationen sind gut zum Vorhersagen und Verstehen, Messungen zum Prüfen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Wärme und Wirkungsgrad",
+   "titel": "Temperatur, Kelvin, Mischungstemperatur",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe mit dem Teilchenmodell, warum sich ein Tropfen Tinte in heißem Wasser schneller verteilt als in kaltem.",
+       "e": [
+        "die Wasserteilchen bewegen sich ständig ungeordnet, im heißen Wasser im Mittel schneller",
+        "sie stoßen die Farbteilchen häufiger und stärker an, diese verteilen sich schneller",
+        "Temperatur ist ein Maß für die mittlere Bewegungsenergie der Teilchen"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man die Siedetemperatur von flüssigem Stickstoff, $-196\\,°\\mathrm{C}$, in Kelvin umrechnet.",
+       "e": [
+        "Ergebnis: $T = 77{,}15\\,\\mathrm{K} \\approx 77\\,\\mathrm{K}$",
+        "$273{,}15$ addieren: $-196 + 273{,}15 = 77{,}15$",
+        "Vorzeichen beachten: Nicht $196 + 273$ rechnen",
+        "Kelvin-Temperaturen sind nie negativ"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründe, warum eine Erwärmung um $25\\,°\\mathrm{C}$ dasselbe ist wie eine Erwärmung um $25\\,\\mathrm{K}$.",
+       "e": [
+        "beide Skalen haben gleich große Schritte: $1\\,\\mathrm{K}$ entspricht $1\\,°\\mathrm{C}$",
+        "sie unterscheiden sich nur im Nullpunkt (um $273{,}15$ verschoben)",
+        "bei einer Differenz fällt die Verschiebung heraus, z. B. $18\\,°\\mathrm{C} \\to 43\\,°\\mathrm{C}$ ist $291{,}15\\,\\mathrm{K} \\to 316{,}15\\,\\mathrm{K}$",
+        "deshalb gibt man Temperaturänderungen meist in Kelvin an"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Größenordnung abschätzen",
+       "k": "FW",
+       "f": "Man mischt $1\\,\\mathrm{kg}$ Wasser von $70\\,°\\mathrm{C}$ mit $4\\,\\mathrm{kg}$ Wasser von $20\\,°\\mathrm{C}$. Schätze ohne Rechnung ab, wo die Mischungstemperatur liegt.",
+       "e": [
+        "zwischen $20\\,°\\mathrm{C}$ und $45\\,°\\mathrm{C}$, deutlich näher an $20\\,°\\mathrm{C}$",
+        "vom kalten Wasser ist viermal so viel da, es bestimmt das Ergebnis stärker",
+        "genau: $\\bar{T} = \\frac{1\\,\\mathrm{kg} \\cdot 70\\,°\\mathrm{C} + 4\\,\\mathrm{kg} \\cdot 20\\,°\\mathrm{C}}{5\\,\\mathrm{kg}} = 30\\,°\\mathrm{C}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für $2\\,\\mathrm{kg}$ Wasser von $10\\,°\\mathrm{C}$ und $3\\,\\mathrm{kg}$ Wasser von $60\\,°\\mathrm{C}$ rechnet ein Schüler: $\\bar{T} = \\frac{2 \\cdot 10 + 3 \\cdot 60}{2}\\,°\\mathrm{C} = 100\\,°\\mathrm{C}$. Erläutere den Fehler.",
+       "e": [
+        "im Nenner muss die Gesamtmasse stehen, nicht die Anzahl der Portionen",
+        "richtig: $\\bar{T} = \\frac{2\\,\\mathrm{kg} \\cdot 10\\,°\\mathrm{C} + 3\\,\\mathrm{kg} \\cdot 60\\,°\\mathrm{C}}{5\\,\\mathrm{kg}} = 40\\,°\\mathrm{C}$",
+        "Plausibilität: Die Mischung muss zwischen $10\\,°\\mathrm{C}$ und $60\\,°\\mathrm{C}$ liegen",
+        "auch die Einheiten zeigen den Fehler: Ohne $\\mathrm{kg}$ im Nenner bleibt $\\mathrm{kg} \\cdot °\\mathrm{C}$ stehen"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "In einer Wanne sind $30\\,\\mathrm{L}$ Wasser von $20\\,°\\mathrm{C}$. Bestimme, wie viel Wasser von $60\\,°\\mathrm{C}$ man dazugeben muss, damit $30\\,°\\mathrm{C}$ entstehen.",
+       "e": [
+        "$10\\,\\mathrm{L}$ (also $10\\,\\mathrm{kg}$)",
+        "Ansatz: $\\frac{30\\,\\mathrm{kg} \\cdot 20\\,°\\mathrm{C} + m \\cdot 60\\,°\\mathrm{C}}{30\\,\\mathrm{kg} + m} = 30\\,°\\mathrm{C}$; ohne Einheiten ($m$ in $\\mathrm{kg}$): $600 + 60 \\cdot m = 900 + 30 \\cdot m$",
+        "anschaulich: Das heiße Wasser kühlt um $30\\,\\mathrm{K}$ ab, das kalte erwärmt sich nur um $10\\,\\mathrm{K}$, also braucht man ein Drittel so viel heißes Wasser",
+        "Probe: $\\frac{600 + 600}{40}\\,°\\mathrm{C} = 30\\,°\\mathrm{C}$"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Wasser wird von $20\\,°\\mathrm{C}$ auf $40\\,°\\mathrm{C}$ erwärmt. Beurteile die Aussage: „Das Wasser ist jetzt doppelt so warm.“",
+       "e": [
+        "falsch: Der Nullpunkt der Celsius-Skala ist willkürlich (Gefrierpunkt von Wasser)",
+        "in Kelvin: von $293\\,\\mathrm{K}$ auf $313\\,\\mathrm{K}$, also nur etwa $7\\,\\%$ mehr",
+        "die Teilchen bewegen sich etwas schneller, aber nicht doppelt so viel Bewegungsenergie",
+        "Vergleiche wie „doppelt so warm“ ergeben nur in Kelvin einen Sinn"
+       ],
+       "fv": "„$40\\,°\\mathrm{C}$ ist doppelt so warm wie $20\\,°\\mathrm{C}$.“"
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Eine heiße Eisenkugel ($1\\,\\mathrm{kg}$, $80\\,°\\mathrm{C}$) wird in $1\\,\\mathrm{kg}$ Wasser von $20\\,°\\mathrm{C}$ gelegt. Begründe, ob sich $50\\,°\\mathrm{C}$ einstellen.",
+       "e": [
+        "nein, die Temperatur bleibt viel näher bei $20\\,°\\mathrm{C}$ (etwa $26\\,°\\mathrm{C}$)",
+        "die Mischungsformel mit den Massen gilt nur für denselben Stoff",
+        "Wasser nimmt je Kilogramm und Kelvin viel mehr Energie auf als Eisen (etwa neunmal so viel)",
+        "die Energie, die das Eisen beim Abkühlen abgibt, erwärmt das Wasser nur wenig"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Bei $-300\\,°\\mathrm{C}$ ist es noch kälter als bei $-273\\,°\\mathrm{C}$.“",
+       "e": [
+        "$-300\\,°\\mathrm{C}$ gibt es nicht",
+        "der absolute Nullpunkt liegt bei $-273{,}15\\,°\\mathrm{C} = 0\\,\\mathrm{K}$, tiefer geht es nicht",
+        "dort hätten die Teilchen keine Bewegungsenergie mehr, weniger als nichts geht nicht",
+        "in Kelvin wären es $-26{,}85\\,\\mathrm{K}$; negative Kelvin-Temperaturen gibt es nicht"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Glas Wasser und ein Schwimmbecken haben beide $25\\,°\\mathrm{C}$. Beurteile die Aussage: „Im Schwimmbecken steckt mehr thermische Energie, also ist es auch wärmer.“",
+       "e": [
+        "der erste Teil stimmt, der zweite nicht: Beide sind gleich warm",
+        "die Temperatur hängt von der mittleren Bewegungsenergie eines Teilchens ab, nicht von der Menge",
+        "die thermische Energie ist die Energie aller Teilchen zusammen; das Becken hat viel mehr Teilchen",
+        "Temperatur und thermische Energie (Wärme) sind verschiedene Größen"
+       ],
+       "fv": "„Temperatur und Wärme sind dasselbe.“"
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründe, warum die Mischungstemperatur immer zwischen den beiden Ausgangstemperaturen liegt.",
+       "e": [
+        "Energie fließt von selbst nur vom wärmeren zum kälteren Wasser, bis beide gleich warm sind",
+        "das warme Wasser kühlt dabei ab, das kalte erwärmt sich, keines kann über die andere Temperatur hinaus",
+        "Energie entsteht nicht neu: Was das warme abgibt, nimmt das kalte auf",
+        "Voraussetzung: kein Austausch mit der Umgebung und keine chemische Reaktion"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Die Mischungstemperatur muss man in Kelvin ausrechnen, sonst kommt etwas Falsches heraus.“",
+       "e": [
+        "falsch: Mit der Mischungsformel kommt in $°\\mathrm{C}$ und in $\\mathrm{K}$ dieselbe Temperatur heraus",
+        "Beispiel $1\\,\\mathrm{kg}$ bei $10\\,°\\mathrm{C}$ und $1\\,\\mathrm{kg}$ bei $30\\,°\\mathrm{C}$: $20\\,°\\mathrm{C}$; in Kelvin $293{,}15\\,\\mathrm{K}$, also wieder $20\\,°\\mathrm{C}$",
+        "Grund: Die Formel bildet einen gewichteten Mittelwert, die Verschiebung um $273{,}15$ steckt in jedem Wert und bleibt im Ergebnis erhalten",
+        "Kelvin braucht man bei Verhältnissen wie „doppelt so warm“, nicht bei Mittelwerten und Differenzen"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c7-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane einen Versuch, mit dem du die Mischungsformel für Wasser überprüfst.",
+       "e": [
+        "zwei Wassermengen mit der Waage abmessen, Temperaturen direkt vor dem Mischen messen",
+        "in einem isolierten Gefäß (z. B. Styroporbecher) zusammengießen und umrühren",
+        "Mischungstemperatur ablesen, wenn die Anzeige nicht mehr steigt",
+        "mit dem berechneten Wert vergleichen, mehrmals mit anderen Massen wiederholen"
+       ]
+      },
+      {
+       "id": "c7-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Berechnet sind $48\\,°\\mathrm{C}$, gemessen werden $45\\,°\\mathrm{C}$. Erläutere mögliche Ursachen für die Abweichung.",
+       "e": [
+        "das Gefäß und das Thermometer werden mit erwärmt und nehmen Energie auf",
+        "Wärmeabgabe an die Luft, besonders wenn man lange wartet oder ohne Deckel arbeitet",
+        "das heiße Wasser kühlt schon vor dem Mischen ab, wenn man es zu früh misst",
+        "systematische Abweichung: Die gemessene Temperatur ist fast immer etwas niedriger als die berechnete"
+       ]
+      },
+      {
+       "id": "c7-a-x-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum man beim Mischungsversuch umrühren und die höchste angezeigte Temperatur notieren sollte.",
+       "e": [
+        "ohne Umrühren ist das Wasser oben wärmer als unten, das Thermometer misst nur eine Stelle",
+        "das Thermometer braucht einige Sekunden, bis es die Temperatur des Wassers angenommen hat",
+        "danach sinkt die Temperatur wieder, weil Energie an die Umgebung abgegeben wird",
+        "der höchste Wert kommt der Mischungstemperatur am nächsten"
+       ]
+      },
+      {
+       "id": "c7-a-x-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Mischt man im Metallbecher statt im Styroporbecher, weicht das Ergebnis stärker von der Rechnung ab. Erkläre diesen Unterschied.",
+       "e": [
+        "Metall ist ein guter Wärmeleiter: Es leitet Energie schnell an die Umgebung weiter",
+        "der Becher selbst wird auf die Mischungstemperatur erwärmt und nimmt dabei Energie auf",
+        "Styropor leitet schlecht und hat kaum Masse, es nimmt fast keine Energie auf",
+        "die Formel setzt voraus, dass nur die beiden Wassermengen Energie austauschen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Wärme und Wirkungsgrad",
+   "titel": "Wärmeleitung, Wärmeströmung, Wärmestrahlung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe mit dem Teilchenmodell, warum ein Metalllöffel in heißem Tee nach kurzer Zeit auch am Griff warm wird.",
+       "e": [
+        "Wärmeleitung: Die Teilchen im Löffel bleiben an ihren Plätzen, schwingen aber am heißen Ende stärker",
+        "sie stoßen ihre Nachbarn an und geben die Bewegung Schritt für Schritt bis zum Griff weiter",
+        "Metall ist ein guter Wärmeleiter, deshalb geht das schnell; ein Holzlöffel bleibt am Griff kühl"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was die Wärmeleitfähigkeit $\\lambda$ eines Stoffes angibt.",
+       "e": [
+        "wie gut der Stoff Wärme leitet: großes $\\lambda$, guter Wärmeleiter",
+        "$\\lambda$ ist der Wärmestrom durch $1\\,\\mathrm{m^2}$ einer $1\\,\\mathrm{m}$ dicken Schicht bei $1\\,\\mathrm{K}$ Temperaturunterschied, Einheit $\\frac{\\mathrm{W}}{\\mathrm{m} \\cdot \\mathrm{K}}$",
+        "Beispiele: Kupfer etwa $400$, Glas etwa $1$, Styropor und ruhende Luft nur wenige Hundertstel (in $\\frac{\\mathrm{W}}{\\mathrm{m} \\cdot \\mathrm{K}}$)",
+        "Stoffe mit kleinem $\\lambda$ sind gute Dämmstoffe"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man den Wärmestrom durch eine Holztür ($\\lambda = 0{,}15\\,\\frac{\\mathrm{W}}{\\mathrm{m} \\cdot \\mathrm{K}}$, $A = 2\\,\\mathrm{m^2}$, $d = 4\\,\\mathrm{cm}$) bei $20\\,\\mathrm{K}$ Temperaturunterschied berechnet.",
+       "e": [
+        "Ergebnis: $\\dot{Q} = 150\\,\\mathrm{W}$",
+        "Dicke umrechnen: $4\\,\\mathrm{cm} = 0{,}04\\,\\mathrm{m}$",
+        "einsetzen: $\\dot{Q} = \\lambda \\cdot A \\cdot \\frac{T_{warm} - T_{kalt}}{d} = 0{,}15\\,\\frac{\\mathrm{W}}{\\mathrm{m} \\cdot \\mathrm{K}} \\cdot 2\\,\\mathrm{m^2} \\cdot \\frac{20\\,\\mathrm{K}}{0{,}04\\,\\mathrm{m}}$",
+        "Bedeutung: In jeder Sekunde fließen $150\\,\\mathrm{J}$ durch die Tür nach draußen"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Zuordnen",
+       "k": "K",
+       "f": "Gib für einen Heizkörper im Zimmer an, wie seine thermische Energie auf die drei Arten in den Raum gelangt.",
+       "e": [
+        "Wärmeleitung: an die Luft, die den Heizkörper direkt berührt, und in die Wand",
+        "Wärmeströmung: Die erwärmte Luft steigt auf, kühlere Luft strömt unten nach, es entsteht eine Luftwalze im Raum",
+        "Wärmestrahlung: spürbar mit der Hand in einigem Abstand, auch ohne warme Luft dazwischen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "In einem Heft steht: „In einer heißen Herdplatte wird die Wärme durch Wärmeströmung nach außen transportiert.“ Erläutere den Fehler.",
+       "e": [
+        "Wärmeströmung gibt es nur in Flüssigkeiten und Gasen, deren Teilchen sich mitbewegen können",
+        "in der festen Herdplatte sitzen die Teilchen auf festen Plätzen: Die Energie gelangt durch Wärmeleitung nach außen",
+        "von der Oberfläche geht es dann per Wärmestrahlung und über die Luft (Leitung, dann Strömung) weiter"
+       ]
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Die $2\\,\\mathrm{cm}$ dicken Holzwände eines Gartenhauses werden durch $5\\,\\mathrm{cm}$ dicke Holzwände ersetzt. Bestimme, auf welchen Anteil der Wärmestrom durch die Wände sinkt.",
+       "e": [
+        "auf $40\\,\\%$",
+        "$d$ steht im Nenner: Der Wärmestrom ist antiproportional zur Dicke",
+        "Faktor $\\frac{2\\,\\mathrm{cm}}{5\\,\\mathrm{cm}} = 0{,}4$; $\\lambda$, $A$ und der Temperaturunterschied bleiben gleich",
+        "Probe: $2{,}5$-fache Dicke, also $\\frac{1}{2{,}5}$ des Wärmestroms"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Begründe, warum Heizkörper meist unter dem Fenster und nicht oben an der Wand angebracht werden.",
+       "e": [
+        "warme Luft steigt auf (geringere Dichte), kalte Luft sinkt",
+        "am kalten Fenster abgekühlte Luft fällt nach unten und wird direkt vom Heizkörper wieder erwärmt",
+        "so entsteht eine Wärmeströmung durch den ganzen Raum, es zieht nicht kalt am Boden",
+        "oben an der Wand bliebe die warme Luft unter der Decke, unten bliebe es kalt"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Im Sommer sollte man helle Kleidung tragen, im Winter dunkle.“",
+       "e": [
+        "teilweise richtig, es geht um Wärmestrahlung",
+        "dunkle Stoffe absorbieren mehr Sonnenstrahlung, helle reflektieren mehr: Im Sommer bleibt man in hellen Sachen kühler",
+        "im Winter hilft dunkle Kleidung nur bei Sonnenschein etwas",
+        "wichtiger gegen Kälte ist die Wärmedämmung durch eingeschlossene Luft, nicht die Farbe"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Für ein Fenster aus Einfachglas ($A = 1\\,\\mathrm{m^2}$, $d = 4\\,\\mathrm{mm}$, $\\lambda = 1\\,\\frac{\\mathrm{W}}{\\mathrm{m} \\cdot \\mathrm{K}}$) ergibt die Formel bei $20\\,\\mathrm{K}$ Temperaturunterschied einen Wärmestrom von $5\\,000\\,\\mathrm{W}$. Beurteile dieses Ergebnis.",
+       "e": [
+        "viel zu groß: So viel leisten zwei bis drei Heizlüfter, für $1\\,\\mathrm{m^2}$ Fenster unrealistisch",
+        "die Formel setzt voraus, dass die Glasoberflächen genau Raum- bzw. Außentemperatur haben",
+        "in Wirklichkeit liegen an beiden Seiten dünne, fast ruhende Luftschichten, die schlecht leiten; innen ist die Scheibe deutlich kälter als der Raum",
+        "real sind es bei Einfachglas etwa $100\\,\\mathrm{W}$; die Formel gilt für die Temperaturen direkt an den Oberflächen"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Zwei Körper berühren sich und haben dieselbe Temperatur. Beurteile die Aussage: „Zwischen ihnen wird keine Energie mehr übertragen.“",
+       "e": [
+        "im Ergebnis richtig: Ohne Temperaturunterschied ist der Wärmestrom null, $T_{warm} - T_{kalt} = 0$",
+        "die Temperaturen ändern sich nicht mehr (thermisches Gleichgewicht)",
+        "genauer: Beide strahlen weiterhin Wärme ab und nehmen Strahlung auf, aber in beide Richtungen gleich viel",
+        "Energie fließt von selbst nur vom wärmeren zum kälteren Körper"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Styropor, Wolle, Daunen und Mineralwolle sind gute Dämmstoffe. Begründe, was sie gemeinsam haben.",
+       "e": [
+        "sie bestehen zum größten Teil aus eingeschlossener Luft",
+        "ruhende Luft ist ein sehr schlechter Wärmeleiter ($\\lambda \\approx 0{,}025\\,\\frac{\\mathrm{W}}{\\mathrm{m} \\cdot \\mathrm{K}}$)",
+        "die kleinen Kammern oder Fasern verhindern, dass die Luft strömt: keine Wärmeströmung",
+        "der feste Anteil ist gering, deshalb gibt es kaum Wärmeleitung durch das Material"
+       ],
+       "fv": "„Eine Daunenjacke wärmt, weil sie selbst Wärme erzeugt.“"
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wer die Dämmung seines Hauses doppelt so dick macht, halbiert seine Heizkosten.“",
+       "e": [
+        "zu einfach: Nur der Wärmestrom durch die gedämmten Flächen halbiert sich etwa ($d$ im Nenner)",
+        "Fenster, Türen und Wärmebrücken bleiben unverändert",
+        "beim Lüften und durch Ritzen geht Energie durch Wärmeströmung verloren, die Dämmung hilft dagegen nicht",
+        "die Heizkosten sinken, aber um weniger als die Hälfte"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c8-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane einen Versuch, mit dem du prüfst, ob sich eine schwarze Dose unter einer Lampe schneller erwärmt als eine blanke.",
+       "e": [
+        "zwei gleiche Dosen mit gleicher Menge Wasser und gleicher Starttemperatur",
+        "gleicher Abstand zur Lampe, nur die Oberfläche (schwarz/blank) ist verschieden",
+        "Temperatur in beiden Dosen jede Minute messen, Temperatur-Zeit-Diagramm zeichnen",
+        "Erwartung: Die schwarze Dose absorbiert mehr Strahlung und wird schneller warm"
+       ]
+      },
+      {
+       "id": "c8-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Beim Wärmeleitversuch mit Wachskügelchen auf Stäben aus Kupfer und Eisen fallen die Kügelchen am Eisenstab früher ab. Beurteile dieses Ergebnis.",
+       "e": [
+        "es widerspricht der Erwartung: Kupfer leitet etwa fünfmal so gut wie Eisen",
+        "mögliche Ursachen: Stäbe verschieden dick oder lang, Eisenstab tiefer in der Flamme, Kügelchen ungleich groß oder verschieden weit vom Ende",
+        "vor einer Schlussfolgerung die Bedingungen angleichen und den Versuch wiederholen"
+       ]
+      },
+      {
+       "id": "c8-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ein Becherglas mit Wasser wird an einer Ecke unten erwärmt. Ein paar Farbkristalle am Boden zeigen violette Schlieren, die aufsteigen und im Kreis laufen. Deute die Beobachtung.",
+       "e": [
+        "Wärmeströmung: Das erwärmte Wasser dehnt sich aus, hat eine geringere Dichte und steigt auf",
+        "oben kühlt es ab, sinkt auf der anderen Seite und strömt am Boden zur warmen Stelle zurück",
+        "der Farbstoff macht die Strömung nur sichtbar, er bewegt sich mit dem Wasser",
+        "die Energie wird mit dem strömenden Wasser transportiert"
+       ]
+      },
+      {
+       "id": "c8-a-x-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Erläutere, wie man mit der schwarzen und der blanken Dose prüft, welche Oberfläche besser Wärme abstrahlt.",
+       "e": [
+        "beide Dosen mit gleich viel heißem Wasser gleicher Temperatur füllen, ohne Lampe abkühlen lassen",
+        "Temperatur regelmäßig messen und vergleichen, gleiche Umgebung (kein Luftzug, gleicher Untergrund)",
+        "Erwartung: Die schwarze Dose kühlt schneller ab",
+        "gute Absorber sind auch gute Strahler"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Wärme und Wirkungsgrad",
+   "titel": "Spezifische Wärmekapazität",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was die Angabe $c_{Wasser} = 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$ bedeutet.",
+       "e": [
+        "um $1\\,\\mathrm{kg}$ Wasser um $1\\,\\mathrm{K}$ zu erwärmen, braucht man $4\\,190\\,\\mathrm{J}$",
+        "beim Abkühlen um $1\\,\\mathrm{K}$ gibt $1\\,\\mathrm{kg}$ Wasser genauso viel ab",
+        "$c$ ist eine Stoffeigenschaft; Wasser hat einen besonders großen Wert"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man berechnet, wie viel Wärme man braucht, um $2\\,\\mathrm{L}$ Wasser für Nudeln von $12\\,°\\mathrm{C}$ auf $100\\,°\\mathrm{C}$ zu erhitzen.",
+       "e": [
+        "Ergebnis: $Q \\approx 737\\,\\mathrm{kJ}$",
+        "Masse: $2\\,\\mathrm{L}$ Wasser haben $2\\,\\mathrm{kg}$; Temperaturänderung: $\\Delta T = 100\\,°\\mathrm{C} - 12\\,°\\mathrm{C} = 88\\,\\mathrm{K}$",
+        "einsetzen: $Q = m \\cdot c \\cdot \\Delta T = 2\\,\\mathrm{kg} \\cdot 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}} \\cdot 88\\,\\mathrm{K} = 737\\,440\\,\\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Stelle $Q = m \\cdot c \\cdot \\Delta T$ nach der Temperaturänderung $\\Delta T$ um.",
+       "e": [
+        "$\\Delta T = \\frac{Q}{m \\cdot c}$",
+        "beide Seiten durch $m \\cdot c$ teilen",
+        "Einheitenkontrolle: $\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{J}/(\\mathrm{kg} \\cdot \\mathrm{K})} = \\mathrm{K}$"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Gleiche Massen Wasser ($c = 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$) und Olivenöl ($c = 1\\,970\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$) bekommen dieselbe Energie zugeführt. Begründe, welcher Stoff sich stärker erwärmt.",
+       "e": [
+        "das Öl, etwa doppelt so stark",
+        "aus $\\Delta T = \\frac{Q}{m \\cdot c}$: Bei gleichem $Q$ und $m$ ist $\\Delta T$ umso größer, je kleiner $c$ ist",
+        "$4\\,190 : 1\\,970 \\approx 2{,}1$",
+        "deshalb wird Öl in der Pfanne viel schneller heiß als Wasser"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für $300\\,\\mathrm{g}$ Wasser, das von $20\\,°\\mathrm{C}$ auf $50\\,°\\mathrm{C}$ erwärmt wird, rechnet ein Schüler: $Q = 0{,}3 \\cdot 4\\,190 \\cdot 50\\,\\mathrm{J} = 62\\,850\\,\\mathrm{J}$. Erläutere den Fehler.",
+       "e": [
+        "statt der Temperaturänderung wurde die Endtemperatur eingesetzt",
+        "richtig: $\\Delta T = 50\\,°\\mathrm{C} - 20\\,°\\mathrm{C} = 30\\,\\mathrm{K}$",
+        "$Q = 0{,}3\\,\\mathrm{kg} \\cdot 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}} \\cdot 30\\,\\mathrm{K} = 37\\,710\\,\\mathrm{J} \\approx 37{,}7\\,\\mathrm{kJ}$",
+        "die Umrechnung $300\\,\\mathrm{g} = 0{,}3\\,\\mathrm{kg}$ ist richtig"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Ein Aluminiumblock ($0{,}5\\,\\mathrm{kg}$) nimmt $9\\,000\\,\\mathrm{J}$ auf und wird dabei $20\\,\\mathrm{K}$ wärmer. Bestimme die spezifische Wärmekapazität von Aluminium.",
+       "e": [
+        "$c = 900\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$",
+        "umstellen: $c = \\frac{Q}{m \\cdot \\Delta T} = \\frac{9\\,000\\,\\mathrm{J}}{0{,}5\\,\\mathrm{kg} \\cdot 20\\,\\mathrm{K}}$",
+        "etwa ein Fünftel von Wasser: Aluminium wird bei gleicher Energiezufuhr viel schneller warm"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Bestimme, wie lange eine Herdplatte mit $2{,}2\\,\\mathrm{kW}$ mindestens braucht, um $1{,}5\\,\\mathrm{kg}$ Wasser im Topf um $80\\,\\mathrm{K}$ zu erwärmen.",
+       "e": [
+        "etwa $229\\,\\mathrm{s}$, knapp $4\\,\\mathrm{min}$",
+        "Wärme: $Q = 1{,}5\\,\\mathrm{kg} \\cdot 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}} \\cdot 80\\,\\mathrm{K} = 502\\,800\\,\\mathrm{J}$",
+        "Zeit: $t = \\frac{Q}{P} = \\frac{502\\,800\\,\\mathrm{J}}{2\\,200\\,\\mathrm{W}} \\approx 229\\,\\mathrm{s}$",
+        "„mindestens“: In Wirklichkeit geht ein Teil der Energie an Herdplatte, Topf und Luft, es dauert länger"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „An der Küste ist es im Sommer kühler und im Winter milder als im Landesinneren.“",
+       "e": [
+        "richtig",
+        "Wasser hat eine große spezifische Wärmekapazität: Das Meer erwärmt sich im Sommer nur langsam und kühlt im Winter nur langsam ab",
+        "es speichert im Sommer viel Energie und gibt sie im Winter an die Luft ab",
+        "Land (Gestein, Boden) hat ein viel kleineres $c$ und folgt den Jahreszeiten stärker"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Schüler berechnet die Energie, um $1\\,\\mathrm{kg}$ Eis von $-10\\,°\\mathrm{C}$ zu Wasser von $20\\,°\\mathrm{C}$ zu machen, mit $Q = 1\\,\\mathrm{kg} \\cdot 4\\,190\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}} \\cdot 30\\,\\mathrm{K}$. Beurteile diesen Ansatz.",
+       "e": [
+        "falsch: $Q = m \\cdot c \\cdot \\Delta T$ gilt nur, solange sich der Aggregatzustand nicht ändert",
+        "das Schmelzen bei $0\\,°\\mathrm{C}$ braucht viel Energie, ohne dass die Temperatur steigt (für $1\\,\\mathrm{kg}$ etwa $334\\,\\mathrm{kJ}$)",
+        "außerdem hat Eis eine andere spezifische Wärmekapazität als Wasser (etwa die Hälfte)",
+        "richtig in drei Schritten: Eis erwärmen, schmelzen, Wasser erwärmen; zusammen etwa $439\\,\\mathrm{kJ}$ statt $126\\,\\mathrm{kJ}$"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Wasserkocher braucht für $2\\,\\mathrm{L}$ Wasser doppelt so lange wie für $1\\,\\mathrm{L}$.“",
+       "e": [
+        "nur ungefähr: Nach $Q = m \\cdot c \\cdot \\Delta T$ braucht doppelte Masse doppelte Energie, bei gleicher Leistung also doppelte Zeit",
+        "zusätzlich müssen aber Heizplatte und Gehäuse erwärmt werden, dieser Anteil ist bei jeder Füllung etwa gleich",
+        "außerdem gibt das Gerät während des Erwärmens Energie an die Luft ab",
+        "deshalb dauert $1\\,\\mathrm{L}$ etwas länger als die halbe Zeit für $2\\,\\mathrm{L}$"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Auto ($1\\,200\\,\\mathrm{kg}$) bremst von $100\\,\\mathrm{km/h}$ bis zum Stillstand. Schätze ab, wie stark sich die vier Bremsscheiben (zusammen $30\\,\\mathrm{kg}$ Stahl, $c = 450\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$) dabei erwärmen.",
+       "e": [
+        "um etwa $34\\,\\mathrm{K}$",
+        "kinetische Energie: $\\frac{1}{2} \\cdot 1\\,200\\,\\mathrm{kg} \\cdot (27{,}8\\,\\mathrm{m/s})^2 \\approx 463\\,\\mathrm{kJ}$",
+        "Annahme: Die ganze Energie wird thermische Energie der Scheiben: $\\Delta T = \\frac{463\\,000\\,\\mathrm{J}}{30\\,\\mathrm{kg} \\cdot 450\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}} \\approx 34\\,\\mathrm{K}$",
+        "in Wirklichkeit etwas weniger, weil auch Beläge, Reifen und Luft Energie aufnehmen; bei mehreren Bremsungen hintereinander werden die Scheiben aber sehr heiß"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein Stoff mit großer spezifischer Wärmekapazität ist auch ein guter Wärmeleiter.“",
+       "e": [
+        "falsch: $c$ und $\\lambda$ beschreiben verschiedene Eigenschaften",
+        "$c$ sagt, wie viel Energie ein Stoff je Kilogramm und Kelvin speichert; $\\lambda$, wie schnell er Wärme weiterleitet",
+        "Gegenbeispiel Wasser: sehr großes $c$, aber ein schlechter Wärmeleiter",
+        "Gegenbeispiel Kupfer: kleines $c$ (etwa $385\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$), aber ein sehr guter Wärmeleiter"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c9-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane, wie man mit einem Tauchsieder und einem Energiemessgerät die spezifische Wärmekapazität von Wasser bestimmt.",
+       "e": [
+        "Masse des Wassers mit der Waage bestimmen, Starttemperatur messen",
+        "Tauchsieder über das Energiemessgerät betreiben, die zugeführte elektrische Energie ablesen (oder $E = P \\cdot t$)",
+        "umrühren, nach dem Ausschalten die höchste Temperatur ablesen",
+        "auswerten: $c = \\frac{E}{m \\cdot \\Delta T}$; isoliertes Gefäß verwenden"
+       ]
+      },
+      {
+       "id": "c9-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe erhält $c \\approx 5\\,000\\,\\frac{\\mathrm{J}}{\\mathrm{kg} \\cdot \\mathrm{K}}$. Begründe, warum der Messwert eher zu groß als zu klein ausfällt.",
+       "e": [
+        "ein Teil der gemessenen Energie erwärmt Becher, Tauchsieder und Thermometer oder geht an die Luft",
+        "im Wasser kommt weniger Energie an als gemessen, $\\Delta T$ fällt kleiner aus",
+        "in $c = \\frac{E}{m \\cdot \\Delta T}$ ist dann $E$ zu groß und $\\Delta T$ zu klein: $c$ wird zu groß",
+        "verbessern: Styroporbecher mit Deckel, nicht zu lange heizen"
+       ]
+      },
+      {
+       "id": "c9-a-x-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum man beim Erwärmen mit dem Tauchsieder ständig umrühren muss.",
+       "e": [
+        "direkt am Tauchsieder ist das Wasser viel heißer als im Rest",
+        "warmes Wasser steigt auf, unten bleibt es kälter",
+        "das Thermometer misst nur an einer Stelle; ohne Umrühren passt die Anzeige nicht zur mittleren Temperatur",
+        "Umrühren verteilt die Energie gleichmäßig"
+       ]
+      },
+      {
+       "id": "c9-a-x-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Im Temperatur-Zeit-Diagramm ist der Graph zuerst eine Gerade und wird bei hohen Temperaturen flacher. Deute diesen Verlauf.",
+       "e": [
+        "Gerade: Der Tauchsieder führt in gleichen Zeiten gleich viel Energie zu, $\\Delta T$ wächst proportional zur Zeit",
+        "flacher: Je wärmer das Wasser, desto mehr Energie gibt es an die Umgebung ab, der Temperaturunterschied zur Luft ist größer",
+        "nahe $100\\,°\\mathrm{C}$ verdampft zusätzlich Wasser",
+        "zur Auswertung den geraden Teil verwenden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Wärme und Wirkungsgrad",
+   "titel": "Wirkungsgrad",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c11-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was ein Wirkungsgrad von $35\\,\\%$ bei einem Automotor bedeutet.",
+       "e": [
+        "$35\\,\\%$ der chemischen Energie des Kraftstoffs werden in kinetische Energie umgewandelt (Nutzenergie)",
+        "die übrigen $65\\,\\%$ werden nicht nutzbare thermische Energie, vor allem in Abgasen und Kühlwasser",
+        "diese Energie ist nicht vernichtet, sie kann nur nicht mehr zum Fahren genutzt werden",
+        "$\\eta = \\frac{E_{Nutz}}{E_{zu}} = 0{,}35$"
+       ],
+       "fv": "„$65\\,\\%$ der Energie gehen verloren und sind weg.“"
+      },
+      {
+       "id": "c11-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man den Wirkungsgrad einer Solarzelle berechnet, die aus $1\\,000\\,\\mathrm{J}$ Strahlungsenergie $210\\,\\mathrm{J}$ elektrische Energie macht.",
+       "e": [
+        "Ergebnis: $\\eta = 0{,}21 = 21\\,\\%$",
+        "Nutzenergie (hier elektrische Energie) durch zugeführte Energie (Strahlungsenergie) teilen: $\\eta = \\frac{210\\,\\mathrm{J}}{1\\,000\\,\\mathrm{J}}$",
+        "beide Energien in derselben Einheit einsetzen, das Ergebnis hat keine Einheit",
+        "mit $100\\,\\%$ multiplizieren für die Prozentangabe"
+       ]
+      },
+      {
+       "id": "c11-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Elektromotor hat einen Wirkungsgrad von $80\\,\\%$ und soll $400\\,\\mathrm{J}$ Nutzenergie liefern. Berechne die elektrische Energie, die man ihm zuführen muss.",
+       "e": [
+        "$E_{zu} = 500\\,\\mathrm{J}$",
+        "umstellen: $E_{zu} = \\frac{E_{Nutz}}{\\eta} = \\frac{400\\,\\mathrm{J}}{0{,}80}$",
+        "Kontrolle: Die zugeführte Energie muss größer sein als die Nutzenergie",
+        "$100\\,\\mathrm{J}$ werden nicht nutzbare thermische Energie"
+       ]
+      },
+      {
+       "id": "c11-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im Energietransportdiagramm einer Glühlampe ist der Pfeil für das Licht sehr schmal, der Pfeil für die thermische Energie sehr breit. Gib an, was man daraus über den Wirkungsgrad ablesen kann.",
+       "e": [
+        "der Wirkungsgrad ist sehr klein (bei der Glühlampe etwa $5\\,\\%$)",
+        "die Pfeilbreite gibt die Energiemenge an",
+        "$\\eta$ ist das Verhältnis der Breite des Lichtpfeils zur Breite des Eingangspfeils",
+        "der breite Pfeil zeigt: Fast die ganze elektrische Energie wird thermische Energie"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Föhn wandelt $1\\,000\\,\\mathrm{J}$ elektrische Energie in $900\\,\\mathrm{J}$ thermische Energie der Luft und $100\\,\\mathrm{J}$ kinetische Energie des Luftstroms um. Ein Schüler rechnet $\\eta = 10\\,\\%$. Erläutere den Fehler.",
+       "e": [
+        "beim Föhn ist die warme Luft gerade der Nutzen, die thermische Energie gehört zur Nutzenergie",
+        "richtig: Fast die ganze Energie wird genutzt, $\\eta$ nahe $100\\,\\%$",
+        "was Nutzenergie ist, hängt vom Zweck des Geräts ab",
+        "thermische Energie ist nicht automatisch „Verlust“"
+       ]
+      },
+      {
+       "id": "c11-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Bauaufzug hebt eine Palette ($500\\,\\mathrm{kg}$) um $6\\,\\mathrm{m}$ an, sein Motor nimmt dabei $40\\,\\mathrm{kJ}$ elektrische Energie auf. Bestimme den Wirkungsgrad.",
+       "e": [
+        "$\\eta \\approx 74\\,\\%$",
+        "Nutzenergie ist die Zunahme der Höhenenergie: $E_{Pot} = 500\\,\\mathrm{kg} \\cdot 9{,}81\\,\\mathrm{N/kg} \\cdot 6\\,\\mathrm{m} = 29\\,430\\,\\mathrm{J}$",
+        "$\\eta = \\frac{29\\,430\\,\\mathrm{J}}{40\\,000\\,\\mathrm{J}} \\approx 0{,}74$",
+        "der Rest wird in Motor, Getriebe und Seilrollen zu thermischer Energie"
+       ]
+      },
+      {
+       "id": "c11-a-2-3",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Eine Radfahrerin tritt $2\\,\\mathrm{h}$ lang mit $150\\,\\mathrm{W}$, ihre Muskeln haben einen Wirkungsgrad von etwa $25\\,\\%$. Bestimme, wie viel chemische Energie sie dabei umsetzt.",
+       "e": [
+        "etwa $4{,}3\\,\\mathrm{MJ}$",
+        "Nutzenergie: $W = P \\cdot t = 150\\,\\mathrm{W} \\cdot 7\\,200\\,\\mathrm{s} = 1\\,080\\,000\\,\\mathrm{J}$",
+        "zugeführt: $E_{zu} = \\frac{1{,}08\\,\\mathrm{MJ}}{0{,}25} = 4{,}32\\,\\mathrm{MJ}$",
+        "rund $3{,}2\\,\\mathrm{MJ}$ werden thermische Energie im Körper, deshalb schwitzt sie"
+       ]
+      },
+      {
+       "id": "c11-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Gerät mit großem Wirkungsgrad hat auch eine große Leistung.“",
+       "e": [
+        "falsch: Wirkungsgrad und Leistung sind unabhängig voneinander",
+        "der Wirkungsgrad sagt, welcher Anteil der Energie genutzt wird; die Leistung, wie schnell Energie umgesetzt wird",
+        "Beispiel: Ein Handy-Ladegerät hat etwa $90\\,\\%$ bei wenigen Watt, ein Automotor nur etwa $30\\,\\%$ bei rund $100\\,\\mathrm{kW}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-a-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Ein elektrischer Heizlüfter kann einen Wirkungsgrad von fast $100\\,\\%$ haben, ein Elektromotor nicht.“",
+       "e": [
+        "weitgehend richtig",
+        "beim Heizlüfter ist thermische Energie der Nutzen, praktisch die ganze elektrische Energie wird thermische Energie im Raum",
+        "beim Motor entsteht durch Reibung und warme Wicklungen immer nicht nutzbare thermische Energie, $\\eta < 100\\,\\%$",
+        "Einschränkung: Auch beim Heizlüfter hängt der Wert davon ab, wo die Systemgrenze liegt, z. B. wenn ein Teil der warmen Luft durchs Fenster entweicht"
+       ]
+      },
+      {
+       "id": "c11-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Eine Wärmepumpe gibt für $1\\,\\mathrm{kJ}$ elektrische Energie $4\\,\\mathrm{kJ}$ Wärme ans Haus ab. Beurteile die Aussage: „Die Wärmepumpe hat einen Wirkungsgrad von $400\\,\\%$.“",
+       "e": [
+        "so nicht richtig: Die Wärmepumpe erzeugt keine Energie",
+        "sie holt zusätzlich $3\\,\\mathrm{kJ}$ thermische Energie aus der Umgebung (Luft, Erdreich) und bringt sie ins Haus",
+        "zählt man alle zugeführten Energien, ist $\\eta$ höchstens $100\\,\\%$",
+        "die $400\\,\\%$ geben an, wie viel Wärme man je bezahlter elektrischer Energie bekommt; dafür gibt es einen eigenen Begriff (Leistungszahl)"
+       ]
+      },
+      {
+       "id": "c11-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Elektromotor hat laut Hersteller einen Wirkungsgrad von $90\\,\\%$. Beurteile die Aussage: „Dieser Motor wandelt immer $90\\,\\%$ der zugeführten Energie in Nutzenergie um.“",
+       "e": [
+        "falsch: Der Wirkungsgrad hängt vom Betrieb ab, die Angabe gilt für die vorgesehene Belastung",
+        "Randfall Leerlauf: Der Motor dreht sich, verrichtet aber keine Nutzarbeit, $\\eta = 0$",
+        "blockiert der Motor, gilt ebenfalls $\\eta = 0$, die ganze Energie wird thermische Energie",
+        "auch bei Autos: In der Stadt ist der Wirkungsgrad kleiner als bei gleichmäßiger Fahrt"
+       ]
+      },
+      {
+       "id": "c11-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile die Werbeaussage: „Unser Elektroauto ist dreimal so effizient wie ein Benziner, denn sein Motor hat $90\\,\\%$ Wirkungsgrad statt $30\\,\\%$.“",
+       "e": [
+        "der Vergleich der Motoren stimmt, aber nicht der ganzen Energiekette",
+        "der Strom muss erst erzeugt, übertragen und im Akku gespeichert werden; jeder Schritt hat einen eigenen Wirkungsgrad",
+        "Beispiel Kohlekraftwerk ($40\\,\\%$), Laden ($90\\,\\%$), Motor ($90\\,\\%$): insgesamt nur etwa $0{,}4 \\cdot 0{,}9 \\cdot 0{,}9 \\approx 32\\,\\%$",
+        "das Ergebnis hängt davon ab, wo man die Systemgrenze zieht; bei Strom aus Wind oder Sonne fällt der Vergleich anders aus"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

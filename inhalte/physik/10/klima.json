@@ -1,0 +1,2488 @@
+{
+ "fach": "physik",
+ "stufe": "10",
+ "titel": "Klima",
+ "quelle": "Lerntheke 10/klima (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Energieformen und Energieflussdiagramme",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Zuordnen",
+       "k": "FW",
+       "f": "Nenne vier Energieformen, in die die Strahlungsenergie der Sonne auf der Erde umgewandelt wird, mit je einem Beispiel.",
+       "e": [
+        "thermische Energie: Boden, Meere und Luft werden warm",
+        "chemische Energie: Pflanzen bauen bei der Photosynthese Zucker und Holz auf",
+        "kinetische Energie: ungleich erwärmte Luft und ungleich erwärmtes Meerwasser strömen, es entstehen Wind und Meeresströmungen",
+        "Höhenenergie: Wasser verdunstet, steigt auf und regnet in den Bergen ab (Stausee); elektrische Energie: in Solarzellen"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Ein Kaminofen gibt aus Holz mit $10\\,\\mathrm{kWh}$ chemischer Energie $7\\,\\mathrm{kWh}$ thermische Energie an den Raum ab. Beschreibe das passende Energieflussdiagramm.",
+       "e": [
+        "System ist der Ofen; hinein führt ein Pfeil „chemische Energie des Holzes“ mit der Breite für $10\\,\\mathrm{kWh}$",
+        "heraus führen ein breiter Pfeil „thermische Energie an den Raum“ ($7\\,\\mathrm{kWh}$) und ein schmalerer Pfeil für die heißen Abgase im Schornstein ($3\\,\\mathrm{kWh}$, nicht nutzbare thermische Energie)",
+        "die abgehenden Pfeile sind zusammen genauso breit wie der zugeführte Pfeil (Energieerhaltung)",
+        "der Wirkungsgrad beträgt $\\eta = \\frac{7\\,\\mathrm{kWh}}{10\\,\\mathrm{kWh}} = 70\\,\\%$"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Wiedergeben",
+       "k": "FW",
+       "f": "Gib an, in welcher Energieform Energie in Wasserstoff, in Holzpellets und im Warmwasserspeicher einer Solaranlage gespeichert ist.",
+       "e": [
+        "Wasserstoff: chemische Energie, sie wird erst bei der Reaktion mit Sauerstoff frei (Verbrennung oder Brennstoffzelle)",
+        "Holzpellets: chemische Energie, beim Verbrennen wird sie zu thermischer Energie",
+        "Warmwasserspeicher: thermische Energie des heißen Wassers",
+        "Brennstoffe speichern chemische Energie; der Speicher einer Solaranlage hält die schon umgewandelte Energie als thermische Energie fest"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Vergleichen",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen einer Solarthermieanlage und einer Photovoltaikanlage auf dem Dach anhand der Energieumwandlung.",
+       "e": [
+        "Solarthermie: Strahlungsenergie → thermische Energie des Wassers im Kollektor, genutzt für Warmwasser und Heizung",
+        "Photovoltaik: Strahlungsenergie → elektrische Energie direkt in der Solarzelle",
+        "bei beiden wird ein Teil des Lichts reflektiert oder zu nicht nutzbarer thermischer Energie",
+        "ein Sonnenkollektor nutzt oft mehr als die Hälfte der Strahlung, eine Solarzelle etwa $20\\,\\%$; dafür ist elektrische Energie vielseitiger nutzbar"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Im Mittel treffen auf jeden Quadratmeter der Erde $340\\,\\mathrm{W}$ Sonnenstrahlung, $100\\,\\mathrm{W}$ werden reflektiert und $239\\,\\mathrm{W}$ verlassen die Erde als Wärmestrahlung. Beschreibe das Energieflussdiagramm für das System Erde.",
+       "e": [
+        "hinein: Pfeil „Strahlungsenergie der Sonne“, $340\\,\\mathrm{W}$ je $\\mathrm{m^2}$",
+        "$100\\,\\mathrm{W}$ gehen als reflektiertes Sonnenlicht unverändert wieder hinaus (Wolken, Eis, helle Flächen); $240\\,\\mathrm{W}$ werden absorbiert und zu thermischer Energie",
+        "heraus: Pfeil „Wärmestrahlung (Infrarot)“, $239\\,\\mathrm{W}$",
+        "es bleibt $1\\,\\mathrm{W}$ je $\\mathrm{m^2}$: ein Pfeil in einen Speicher, vor allem die Ozeane; $\\Delta E_{System} = E_{zu} - E_{ab} > 0$, die Erde erwärmt sich"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Schülerin zeichnet das Energieflussdiagramm eines Benzinautos so: Hinein geht chemische Energie, heraus gehen kinetische Energie und ein Pfeil „CO₂“. Erläutere die Fehler.",
+       "e": [
+        "CO₂ ist ein Stoff, keine Energieform – es gehört nicht in ein Energieflussdiagramm",
+        "es fehlt der breiteste Pfeil: thermische Energie (Abgase, Kühler); der Motor wandelt nur etwa ein Viertel der chemischen Energie in kinetische Energie um",
+        "bei gleichbleibender Fahrt wird auch die kinetische Energie durch Reibung und Luftwiderstand zu thermischer Energie der Umgebung",
+        "für das Klima braucht man neben der Energiebilanz eine Stoffbilanz: Je Liter Benzin entstehen etwa $2{,}3\\,\\mathrm{kg}$ CO₂"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Am Ende wird jede genutzte Energie zu Wärme – deshalb heizen Kraftwerke und Motoren die Erde auf, das ist der Klimawandel.“",
+       "e": [
+        "als Erklärung für den Klimawandel falsch",
+        "richtig ist: Genutzte Energie wird am Ende zu thermischer Energie der Umgebung (Entwertung)",
+        "die Energienutzung der ganzen Menschheit entspricht aber nur etwa $0{,}04\\,\\mathrm{W}$ je $\\mathrm{m^2}$ Erdoberfläche; durch den zusätzlichen Treibhauseffekt nimmt die Erde zurzeit etwa $1\\,\\mathrm{W}$ je $\\mathrm{m^2}$ mehr auf, als sie abgibt – rund 25-mal so viel",
+        "entscheidend ist das CO₂ aus dem Verbrennen, das die Abgabe von Wärmestrahlung ins All verringert, nicht die Abwärme selbst"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Vergleichen",
+       "k": "FW",
+       "f": "Vergleiche die Energieumwandlungsketten für den Schulweg mit dem Fahrrad und mit dem Auto.",
+       "e": [
+        "Fahrrad: Strahlungsenergie (vor wenigen Monaten) → chemische Energie der Nahrung → kinetische Energie → thermische Energie (Reibung, Luftwiderstand)",
+        "Auto: Strahlungsenergie (vor Millionen Jahren) → chemische Energie des Benzins (fossil) → thermische Energie im Motor → kinetische Energie → thermische Energie",
+        "beide Ketten enden als thermische Energie der Umgebung",
+        "das Auto braucht ein Vielfaches an Energie (große Masse, viel Abwärme im Motor) und setzt Kohlenstoff frei, der Millionen Jahre gespeichert war"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Solarpark kühlt seine Umgebung, weil er der Sonnenstrahlung Energie entzieht und als Strom wegleitet.“",
+       "e": [
+        "so nicht richtig",
+        "die dunklen Module absorbieren mehr Sonnenlicht als eine Wiese; nur etwa $20\\,\\%$ werden zu elektrischer Energie, der größte Teil wird direkt vor Ort thermische Energie",
+        "die elektrische Energie wird beim Verbraucher am Ende ebenfalls zu thermischer Energie – sie wird nur an einem anderen Ort frei",
+        "für das Klima zählt etwas anderes: Solarstrom ersetzt Strom aus fossilen Kraftwerken und spart CO₂; dieser Effekt ist viel größer als die Erwärmung vor Ort"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Die Erde gibt im Gleichgewicht genauso viel Energie ab, wie sie von der Sonne aufnimmt. Beurteile die Folgerung: „Dann nützt uns die Sonnenenergie eigentlich gar nichts.“",
+       "e": [
+        "falsch: Energie muss nicht „verbraucht“ werden, um zu nützen",
+        "auf dem Weg durch das System Erde wird die Energie umgewandelt: Sie erwärmt Boden und Meer und treibt Wind, Wasserkreislauf und Photosynthese an",
+        "herein kommt Sonnenlicht, hinaus geht Wärmestrahlung: Die Menge bleibt gleich, aber die Energie wird entwertet",
+        "wie bei einer Glühlampe ($\\Delta E = 0$): Sie gibt alle Energie wieder ab und ist trotzdem nützlich"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Kohle, Erdöl und Erdgas werden manchmal „Akku der Erde“ genannt, den die Sonne über Millionen Jahre aufgeladen hat. Beurteile diesen Vergleich.",
+       "e": [
+        "passend: In den Brennstoffen ist chemische Energie gespeichert, die über die Photosynthese aus Sonnenlicht stammt",
+        "passend: Wir entladen den Speicher in rund 200 Jahren, geladen wurde er über Millionen Jahre",
+        "unpassend: Ein Akku gibt elektrische Energie ab und lässt sich wieder aufladen; fossile Brennstoffe geben ihre Energie nur durch Verbrennen ab und sind danach verbraucht",
+        "unpassend: Beim „Entladen“ entsteht CO₂ – die wichtigste Folge fürs Klima zeigt der Vergleich nicht"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Bewerten",
+       "k": "B",
+       "f": "Beurteile, ob man anhand von Energieflussdiagrammen entscheiden kann, welches Kraftwerk besser für das Klima ist.",
+       "e": [
+        "nur zum Teil",
+        "das Diagramm zeigt, welcher Anteil der zugeführten Energie zu elektrischer Energie wird und wie viel Abwärme entsteht",
+        "es zeigt nicht, woher die zugeführte Energie stammt und wie viel CO₂ entsteht: Ein Kohlekraftwerk mit $45\\,\\%$ sieht „besser“ aus als eine Solaranlage mit $20\\,\\%$, stößt aber viel CO₂ aus",
+        "für das Klima braucht man zusätzlich die Energiequelle (fossil oder regenerativ) und den CO₂-Ausstoß je Kilowattstunde"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Wärmetransport und Absorption",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum die Erde Energie an das Weltall nur durch Wärmestrahlung abgeben kann.",
+       "e": [
+        "zwischen Erde und Weltall ist nahezu leerer Raum (Vakuum)",
+        "Wärmeleitung und Wärmeströmung brauchen die Teilchen eines Stoffes, die die Energie weitergeben oder mitnehmen",
+        "Strahlung braucht keinen Stoff – auf diesem Weg kommt auch das Sonnenlicht zur Erde",
+        "deshalb hängt die Temperatur der Erde davon ab, wie viel Wärmestrahlung ins All entweicht"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Erkläre die Begriffe Absorption, Reflexion und Emission am Beispiel einer Wolke.",
+       "e": [
+        "Reflexion: Die helle Oberseite wirft einen großen Teil des Sonnenlichts zurück ins All",
+        "Absorption: Die Wolke nimmt Wärmestrahlung vom Boden auf, die Energie wird zu thermischer Energie der Wolke",
+        "Emission: Die Wolke sendet selbst Wärmestrahlung aus, nach oben ins All und nach unten zum Boden",
+        "ein Teil des Sonnenlichts geht auch hindurch – unter Wolken ist es nicht völlig dunkel"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Beispiele angeben",
+       "k": "FW",
+       "f": "Nenne für die Erdatmosphäre je ein Beispiel für Wärmeleitung, Wärmeströmung und Wärmestrahlung.",
+       "e": [
+        "Wärmeleitung: Der warme Boden gibt Energie an die direkt aufliegende Luftschicht ab",
+        "Wärmeströmung: Erwärmte Luft steigt auf (Thermik, Quellwolken), Wind verteilt warme und kalte Luft",
+        "Wärmestrahlung: Sonnenlicht erreicht den Boden, der Boden strahlt Wärmestrahlung nach oben ab, Treibhausgase strahlen einen Teil zurück",
+        "Luft leitet Wärme schlecht – in der Atmosphäre transportieren vor allem Strömung und Strahlung die Energie"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, warum auch kalte Körper wie eine Eisfläche oder eine hohe Wolke Wärmestrahlung aussenden.",
+       "e": [
+        "jeder Körper sendet Wärmestrahlung (Infrarot) aus, solange er wärmer ist als der absolute Nullpunkt",
+        "je wärmer ein Körper ist, desto mehr Wärmestrahlung sendet er aus",
+        "kalte Körper strahlen also weniger ab, aber nicht gar nicht",
+        "eine kalte, hohe Wolke gibt deshalb weniger Energie ins All ab als der warme Boden unter ihr"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Ein Schüler hängt ein Thermometer in die pralle Sonne und liest ab: „Die Luft hat $38\\,°\\mathrm{C}$.“ Erläutere den Fehler.",
+       "e": [
+        "das Thermometer absorbiert Sonnenstrahlung und wird wärmer als die Luft um es herum",
+        "es zeigt seine eigene Temperatur an, nicht die der Luft",
+        "die Luft lässt Sonnenlicht fast ungehindert durch und wird vor allem vom Boden her erwärmt",
+        "Wetterstationen messen deshalb im Schatten einer weißen, gut belüfteten Hütte in $2\\,\\mathrm{m}$ Höhe – nur so sind Messwerte für das Klima vergleichbar"
+       ]
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ohne Wind und Meeresströmungen wäre es am Äquator heißer und an den Polen kälter. Erkläre diesen Zusammenhang mit der Wärmeströmung.",
+       "e": [
+        "am Äquator steht die Sonne hoch, dort wird viel mehr Sonnenstrahlung absorbiert als an den Polen",
+        "erwärmte Luft und erwärmtes Meerwasser strömen und nehmen ihre thermische Energie mit (Wärmeströmung), z. B. der Nordatlantikstrom bis nach Europa",
+        "so wird Energie von warmen in kalte Gebiete transportiert, die Temperaturunterschiede werden kleiner",
+        "ohne Strömung müsste jede Region ihre Energie allein über Wärmestrahlung loswerden"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "In den Alpen werden Teile von Gletschern im Sommer mit weißen Vliesplanen abgedeckt. Sage begründet vorher, wie sich das auf das Schmelzen auswirkt.",
+       "e": [
+        "das Eis unter der Plane schmilzt deutlich langsamer",
+        "die weiße Plane reflektiert einen großen Teil des Sonnenlichts, mehr als verschmutztes, graues Gletschereis",
+        "sie hält außerdem die warme Luft vom Eis fern (weniger Wärmeleitung und Wärmeströmung zum Eis)",
+        "das schützt nur kleine Flächen, etwa in Skigebieten – gegen das Abschmelzen der Gletscher durch die Erwärmung hilft es nicht"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Fensterglas ist durchsichtig, also lässt es jede Strahlung durch.“",
+       "e": [
+        "falsch",
+        "Glas lässt sichtbares Licht fast ungehindert durch, die Wärmestrahlung warmer Körper absorbiert es dagegen fast vollständig",
+        "eine Wärmebildkamera kann deshalb nicht durch eine Fensterscheibe „sehen“",
+        "ob ein Stoff durchsichtig ist, hängt von der Art der Strahlung ab – ähnlich wie bei Treibhausgasen, die Sonnenlicht durchlassen und Wärmestrahlung absorbieren"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wenn man alle Dächer weiß streicht, ist der Klimawandel gestoppt.“",
+       "e": [
+        "nicht haltbar",
+        "weiße Dächer reflektieren mehr Sonnenlicht, Häuser und Städte heizen sich weniger auf – das hilft gegen Hitze vor Ort",
+        "Dächer bedecken aber nur einen winzigen Bruchteil der Erdoberfläche (weit unter $1\\,\\%$), die Wirkung auf die ganze Erde bleibt klein",
+        "die Ursache bleibt: Das CO₂ in der Luft steigt weiter; weiße Dächer sind eine sinnvolle Ergänzung, aber kein Ersatz für weniger CO₂"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Regel: „Dunkle Flächen erwärmen sich in der Sonne immer stärker als helle.“",
+       "e": [
+        "gilt nur, wenn alles andere gleich ist",
+        "richtig ist: Dunkle Flächen absorbieren mehr Sonnenlicht als helle",
+        "wie stark die Temperatur steigt, hängt aber auch von Masse und spezifischer Wärmekapazität ab: Das dunkle Meer absorbiert über $90\\,\\%$ des Lichts und erwärmt sich trotzdem viel langsamer als heller Sand",
+        "außerdem zählt die Abgabe: Wind, Verdunstung und Durchmischung des Wassers führen Energie ab"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Ein Sonnenkollektor ohne Wasserdurchfluss erreicht in praller Sonne etwa $200\\,°\\mathrm{C}$ und wird dann nicht mehr heißer. Begründe, warum ein bestrahlter Körper nicht immer heißer wird.",
+       "e": [
+        "je heißer der Körper wird, desto mehr Energie gibt er ab: mehr Wärmestrahlung und mehr Wärme an die Luft (Leitung und Strömung)",
+        "die Temperatur steigt nur so lange, bis er genauso viel Energie abgibt, wie er absorbiert (Gleichgewicht, $\\Delta E = 0$)",
+        "stärkere Strahlung oder bessere Dämmung führen zu einer höheren Gleichgewichtstemperatur",
+        "dasselbe gilt für die ganze Erde: Sie erwärmt sich, bis sie wieder so viel abstrahlt, wie sie aufnimmt"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Im Unterricht unterscheidet man Wärmeleitung, Wärmeströmung und Wärmestrahlung. Beurteile, ob diese drei Arten ausreichen, um zu erklären, wie Energie vom Erdboden bis in die Wolken gelangt.",
+       "e": [
+        "weitgehend: Leitung vom Boden in die unterste Luftschicht, Strömung mit der aufsteigenden warmen Luft, Strahlung mit Absorption und erneuter Emission in der Luft",
+        "es fehlt aber ein wichtiger Weg: Wasser verdunstet am Boden und nimmt dabei Energie auf, beim Kondensieren in der Wolke wird sie wieder frei",
+        "dieser Weg transportiert sogar mehr Energie als die aufsteigende warme Luft; der Dampf strömt zwar, die Energie steckt aber nicht in seiner Temperatur",
+        "die Einteilung ist ein brauchbares Modell, beschreibt diesen Transport aber nur unvollständig"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Spezifische Wärmekapazität",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründe mit $Q = m \\cdot c \\cdot \\Delta T$, warum die Ozeane viel mehr Wärme speichern können als die Atmosphäre.",
+       "e": [
+        "bei gleicher Erwärmung $\\Delta T$ hängt die aufgenommene Energie nur noch von $m$ und $c$ ab",
+        "Masse: Die Ozeane haben einige hundert Mal so viel Masse wie die gesamte Luft",
+        "spezifische Wärmekapazität: Wasser hat mit $4190\\,\\mathrm{\\frac{J}{kg \\cdot K}}$ etwa die vierfache Wärmekapazität von Luft",
+        "zusammen nehmen die Ozeane bei gleicher Erwärmung über tausendmal so viel Energie auf"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "Ein Teich mit $500\\,\\mathrm{t}$ Wasser kühlt in einer Nacht um $1\\,\\mathrm{K}$ ab. Berechne die abgegebene Energie in Kilowattstunden.",
+       "e": [
+        "etwa $580\\,\\mathrm{kWh}$",
+        "$Q = m \\cdot c \\cdot \\Delta T = 500\\,000\\,\\mathrm{kg} \\cdot 4190\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\cdot 1\\,\\mathrm{K} \\approx 2{,}1 \\cdot 10^{9}\\,\\mathrm{J}$",
+        "$\\frac{2\\,095\\,000\\,000\\,\\mathrm{J}}{3\\,600\\,000\\,\\mathrm{J/kWh}} \\approx 582\\,\\mathrm{kWh}$",
+        "so viel elektrische Energie nutzt ein Haushalt in etwa zwei Monaten – der Teich wärmt nachts seine Umgebung"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Vergleichen",
+       "k": "FW",
+       "f": "Sand hat eine spezifische Wärmekapazität von etwa $800\\,\\mathrm{\\frac{J}{kg \\cdot K}}$. Gib an, um wie viel Kelvin sich $1\\,\\mathrm{kg}$ Sand mit der Energie erwärmt, die $1\\,\\mathrm{kg}$ Wasser um $1\\,\\mathrm{K}$ erwärmt.",
+       "e": [
+        "um etwa $5\\,\\mathrm{K}$",
+        "die Energie beträgt $Q = 1\\,\\mathrm{kg} \\cdot 4190\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\cdot 1\\,\\mathrm{K} = 4190\\,\\mathrm{J}$",
+        "$\\Delta T = \\frac{Q}{m \\cdot c} = \\frac{4190\\,\\mathrm{J}}{1\\,\\mathrm{kg} \\cdot 800\\,\\mathrm{\\frac{J}{kg \\cdot K}}} \\approx 5{,}2\\,\\mathrm{K}$",
+        "deshalb wird der Strand in der Sonne heiß, während das Wasser kühl bleibt"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Bestimme, wie viel Wasser man mit $1\\,\\mathrm{kWh}$ um $10\\,\\mathrm{K}$ erwärmen kann.",
+       "e": [
+        "etwa $86\\,\\mathrm{kg}$, also rund $86\\,\\mathrm{l}$",
+        "$1\\,\\mathrm{kWh} = 3\\,600\\,000\\,\\mathrm{J}$",
+        "$m = \\frac{Q}{c \\cdot \\Delta T} = \\frac{3\\,600\\,000\\,\\mathrm{J}}{4190\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\cdot 10\\,\\mathrm{K}} \\approx 86\\,\\mathrm{kg}$",
+        "das ist etwa eine halbe Badewanne – Warmwasser braucht viel Energie"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Über jedem Quadratmeter Erdoberfläche liegen etwa $10\\,\\mathrm{t}$ Luft mit $c \\approx 1000\\,\\mathrm{\\frac{J}{kg \\cdot K}}$. Bestimme, wie dick eine Wasserschicht sein muss, die bei gleicher Erwärmung genauso viel Energie aufnimmt.",
+       "e": [
+        "etwa $2{,}4\\,\\mathrm{m}$",
+        "Luft je Kelvin: $10\\,000\\,\\mathrm{kg} \\cdot 1000\\,\\mathrm{\\frac{J}{kg \\cdot K}} = 10\\,000\\,000\\,\\mathrm{J/K}$",
+        "Wasser: $m = \\frac{10\\,000\\,000\\,\\mathrm{J/K}}{4190\\,\\mathrm{\\frac{J}{kg \\cdot K}}} \\approx 2390\\,\\mathrm{kg}$; eine $1\\,\\mathrm{m}$ dicke Schicht auf $1\\,\\mathrm{m^2}$ hat $1000\\,\\mathrm{kg}$",
+        "die obersten zweieinhalb Meter des Meeres speichern so viel wie die ganze Luftsäule darüber – die Ozeane sind im Mittel fast $4\\,\\mathrm{km}$ tief"
+       ]
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für einen Badesee mit $50\\,000\\,\\mathrm{m^3}$ Wasser, der sich um $2\\,\\mathrm{K}$ erwärmt, rechnet ein Schüler: $Q = 50\\,000 \\cdot 4190 \\cdot 2\\,\\mathrm{J} \\approx 4{,}2 \\cdot 10^{8}\\,\\mathrm{J}$. Erläutere den Fehler.",
+       "e": [
+        "er hat das Volumen statt der Masse eingesetzt",
+        "$1\\,\\mathrm{m^3}$ Wasser hat eine Masse von $1000\\,\\mathrm{kg}$, also $m = 50\\,000\\,000\\,\\mathrm{kg}$",
+        "richtig: $Q = 5 \\cdot 10^{7}\\,\\mathrm{kg} \\cdot 4190\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\cdot 2\\,\\mathrm{K} \\approx 4{,}2 \\cdot 10^{11}\\,\\mathrm{J}$ – sein Ergebnis ist 1000-mal zu klein",
+        "die Einheitenkontrolle zeigt den Fehler: $\\mathrm{m^3} \\cdot \\mathrm{\\frac{J}{kg \\cdot K}} \\cdot \\mathrm{K}$ ergibt kein Joule"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "B",
+       "f": "Der Warmwasserspeicher einer Solarthermieanlage fasst $800\\,\\mathrm{l}$ und wird an einem Sonnentag von $30\\,°\\mathrm{C}$ auf $60\\,°\\mathrm{C}$ erwärmt. Bestimme, wie viel Heizöl mit $10\\,\\mathrm{kWh}$ je Liter die Sonne damit ersetzt.",
+       "e": [
+        "knapp $3\\,\\mathrm{l}$ Heizöl",
+        "$Q = 800\\,\\mathrm{kg} \\cdot 4190\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\cdot 30\\,\\mathrm{K} \\approx 1{,}0 \\cdot 10^{8}\\,\\mathrm{J} \\approx 28\\,\\mathrm{kWh}$",
+        "$\\frac{28\\,\\mathrm{kWh}}{10\\,\\mathrm{kWh/l}} \\approx 2{,}8\\,\\mathrm{l}$; mit den Verlusten eines Heizkessels etwa $3\\,\\mathrm{l}$",
+        "mit etwa $2{,}65\\,\\mathrm{kg}$ CO₂ je Liter Heizöl spart das an diesem Tag etwa $8\\,\\mathrm{kg}$ CO₂"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Für große Wärmespeicher nimmt man meist Wasser statt Steinen, obwohl Steine eine größere Dichte haben. Begründe dies mit einer Rechnung für Stein mit $c \\approx 800\\,\\mathrm{\\frac{J}{kg \\cdot K}}$ und $\\rho \\approx 2{,}6\\,\\mathrm{t/m^3}$.",
+       "e": [
+        "Wasser speichert bei gleichem Volumen etwa doppelt so viel Energie",
+        "je $\\mathrm{m^3}$ und Kelvin: Wasser $1000\\,\\mathrm{kg} \\cdot 4190\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\approx 4{,}2\\,\\mathrm{MJ}$, Stein $2600\\,\\mathrm{kg} \\cdot 800\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\approx 2{,}1\\,\\mathrm{MJ}$",
+        "die größere Dichte des Steins gleicht die viel kleinere spezifische Wärmekapazität nicht aus",
+        "Wasser lässt sich außerdem pumpen, die Wärme gelangt leicht hinein und wieder heraus"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Die Ozeane schützen uns vor dem Klimawandel, weil sie die zusätzliche Wärme schlucken.“",
+       "e": [
+        "nur teilweise richtig: Die Ozeane haben über $90\\,\\%$ der zusätzlichen Energie aufgenommen und die Erwärmung der Luft stark gebremst",
+        "die Energie ist aber nicht weg: Wärmeres Wasser dehnt sich aus (Meeresspiegel), Korallen bleichen, Meereshitzewellen nehmen zu",
+        "wärmeres Wasser verdunstet stärker (Starkregen, kräftigere Stürme) und löst weniger CO₂",
+        "die gespeicherte Wärme bleibt Jahrhunderte im Ozean – er ist ein Puffer, der die Folgen verzögert, aber kein Schutz"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Über Land ist es seit Beginn der Industrialisierung im Mittel um etwa $1{,}6\\,\\mathrm{K}$ wärmer geworden, über den Ozeanen nur um etwa $0{,}9\\,\\mathrm{K}$. Begründe diesen Unterschied.",
+       "e": [
+        "Wasser hat eine etwa vier- bis fünfmal so große spezifische Wärmekapazität wie Gestein und Boden",
+        "im Meer verteilen Strömungen und Wellen die Energie bis in große Tiefe, an Land erwärmt sich nur eine dünne Bodenschicht",
+        "über dem Meer verdunstet mehr Wasser, das führt zusätzlich Energie ab",
+        "deshalb erwärmen sich Landflächen schneller – auch Deutschland stärker als der weltweite Mittelwert"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Größenordnung abschätzen",
+       "k": "B",
+       "f": "Die Ozeane haben eine Masse von etwa $1{,}4 \\cdot 10^{21}\\,\\mathrm{kg}$. Beurteile die Aussage: „Eine Erwärmung der Ozeane um nur $0{,}1\\,\\mathrm{K}$ ist harmlos.“",
+       "e": [
+        "so nicht haltbar",
+        "$Q = 1{,}4 \\cdot 10^{21}\\,\\mathrm{kg} \\cdot 4190\\,\\mathrm{\\frac{J}{kg \\cdot K}} \\cdot 0{,}1\\,\\mathrm{K} \\approx 5{,}9 \\cdot 10^{23}\\,\\mathrm{J}$",
+        "das ist etwa so viel Energie, wie die ganze Menschheit in fast 1000 Jahren nutzt (heute rund $6 \\cdot 10^{20}\\,\\mathrm{J}$ im Jahr)",
+        "eine kleine Temperaturänderung bedeutet bei dieser Masse eine riesige Energiemenge; sie wirkt z. B. über die Wärmeausdehnung und schmilzt Eis von unten"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Als Modell für Meer und Land stellt man ein Glas Wasser und ein Glas Sand unter eine Lampe. Beurteile dieses Modell.",
+       "e": [
+        "es zeigt richtig: Bei gleicher Bestrahlung erwärmt sich der Sand schneller, weil seine spezifische Wärmekapazität kleiner ist",
+        "der Vergleich ist nur fair, wenn Masse und Absorption (Farbe) in beiden Gläsern gleich sind",
+        "im echten Meer verteilen Wellen und Strömungen die Energie bis in große Tiefe, außerdem kühlt Verdunstung – im kleinen Glas fehlt das",
+        "Urteil: zeigt den Einfluss der spezifischen Wärmekapazität, unterschätzt aber die Speicherwirkung des echten Meeres"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Energie, Leistung, Wirkungsgrad",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Umrechnen",
+       "k": "FW",
+       "f": "Ein Liter Heizöl enthält etwa $10\\,\\mathrm{kWh}$ chemische Energie. Gib diese Energie in Megajoule an.",
+       "e": [
+        "$36\\,\\mathrm{MJ}$",
+        "$1\\,\\mathrm{kWh} = 1000\\,\\mathrm{W} \\cdot 3600\\,\\mathrm{s} = 3{,}6\\,\\mathrm{MJ}$",
+        "$10 \\cdot 3{,}6\\,\\mathrm{MJ} = 36\\,\\mathrm{MJ}$",
+        "Heiz- und Stromrechnungen rechnen in $\\mathrm{kWh}$, Rechnungen mit $Q = m \\cdot c \\cdot \\Delta T$ liefern Joule"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, warum man die Leistung der Sonnenstrahlung in $\\mathrm{W/m^2}$ angibt.",
+       "e": [
+        "die Leistung, die eine Fläche erhält, ist proportional zur Größe der Fläche",
+        "die Angabe je Quadratmeter macht Orte und Zeiten vergleichbar, unabhängig von der Größe einer Anlage",
+        "mittags im Sommer erreichen in Deutschland etwa $1000\\,\\mathrm{W/m^2}$ eine zur Sonne geneigte Fläche, im Mittel über Tag, Nacht und Jahr nur gut $100\\,\\mathrm{W/m^2}$",
+        "für eine Anlage gilt dann: $P_{zu} = \\text{Leistung je}\\ \\mathrm{m^2} \\cdot \\text{Fläche}$"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "Eine Windkraftanlage liefert in einem Jahr $8\\,\\mathrm{GWh}$ elektrische Energie. Berechne ihre mittlere Leistung.",
+       "e": [
+        "etwa $0{,}9\\,\\mathrm{MW}$",
+        "$t = 365 \\cdot 24\\,\\mathrm{h} = 8760\\,\\mathrm{h}$",
+        "$P = \\frac{E}{t} = \\frac{8\\,000\\,000\\,\\mathrm{kWh}}{8760\\,\\mathrm{h}} \\approx 913\\,\\mathrm{kW}$",
+        "die Höchstleistung der Anlage ist viel größer (z. B. $3$ bis $4\\,\\mathrm{MW}$), weil der Wind nicht immer stark weht"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Formel anwenden",
+       "k": "FW",
+       "f": "Ein Solarmodul mit $1{,}7\\,\\mathrm{m^2}$ Fläche gibt bei einer Einstrahlung von $1000\\,\\mathrm{W/m^2}$ eine elektrische Leistung von $360\\,\\mathrm{W}$ ab. Berechne seinen Wirkungsgrad.",
+       "e": [
+        "$\\eta \\approx 21\\,\\%$",
+        "$P_{zu} = 1000\\,\\mathrm{W/m^2} \\cdot 1{,}7\\,\\mathrm{m^2} = 1700\\,\\mathrm{W}$",
+        "$\\eta = \\frac{P_{Nutz}}{P_{zu}} = \\frac{360\\,\\mathrm{W}}{1700\\,\\mathrm{W}} \\approx 0{,}21$",
+        "die übrigen gut $1300\\,\\mathrm{W}$ werden reflektiert oder zu thermischer Energie, das Modul wird warm"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein altes Kohlekraftwerk mit $35\\,\\%$ Wirkungsgrad wird durch ein neues mit $45\\,\\%$ ersetzt. Bestimme, um wie viel Prozent der CO₂-Ausstoß je Kilowattstunde Strom sinkt.",
+       "e": [
+        "um etwa $22\\,\\%$",
+        "das CO₂ hängt von der verbrannten Kohle ab; für $1\\,\\mathrm{kWh}$ Strom braucht man $E_{zu} = \\frac{E_{Nutz}}{\\eta}$",
+        "alt: $\\frac{1\\,\\mathrm{kWh}}{0{,}35} \\approx 2{,}86\\,\\mathrm{kWh}$ Kohle, neu: $\\frac{1\\,\\mathrm{kWh}}{0{,}45} \\approx 2{,}22\\,\\mathrm{kWh}$",
+        "$\\frac{2{,}22}{2{,}86} = \\frac{35}{45} \\approx 0{,}78$, also rund $22\\,\\%$ weniger Kohle und CO₂"
+       ],
+       "fv": "Viele rechnen $45\\,\\% - 35\\,\\% = 10\\,\\%$ weniger CO₂."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Ein Raum wird entweder mit einem Heizlüfter und Strom aus einem Kohlekraftwerk ($\\eta = 40\\,\\%$, Leitungen $95\\,\\%$) oder mit einer Gasheizung ($\\eta = 95\\,\\%$) geheizt. Vergleiche, welcher Anteil der Energie des Brennstoffs jeweils als Raumwärme ankommt.",
+       "e": [
+        "Heizlüfter mit Kohlestrom: $0{,}40 \\cdot 0{,}95 \\cdot 1{,}0 = 0{,}38$, also $38\\,\\%$; Gasheizung: $95\\,\\%$",
+        "der Heizlüfter selbst wandelt fast $100\\,\\%$ um, die Verluste entstehen als Abwärme im Kraftwerk",
+        "für dieselbe Raumwärme braucht der Weg über Kohlestrom etwa 2,5-mal so viel Brennstoffenergie – und Kohle setzt je Kilowattstunde mehr CO₂ frei als Erdgas",
+        "elektrisch heizen ist nur mit Strom aus regenerativen Quellen (oder mit einer Wärmepumpe) klimafreundlich"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Vergleichen",
+       "k": "B",
+       "f": "Mais wandelt etwa $1\\,\\%$ des Sonnenlichts in chemische Energie um, der Gasmotor einer Biogasanlage davon etwa $40\\,\\%$ in elektrische Energie. Vergleiche diesen Weg mit einer Photovoltaikanlage ($\\eta = 20\\,\\%$).",
+       "e": [
+        "Biogas: $0{,}01 \\cdot 0{,}40 = 0{,}004 = 0{,}4\\,\\%$; Photovoltaik: $20\\,\\%$",
+        "die Photovoltaikanlage liefert je Fläche etwa 50-mal so viel elektrische Energie",
+        "in Wirklichkeit ist der Biogasweg noch ungünstiger, weil auch bei der Vergärung Energie verloren geht",
+        "Vorteil Biogas: Das Gas lässt sich speichern, Strom kann auch nachts und bei Bedarf erzeugt werden"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Haus braucht im Jahr Erdgas mit $54\\,000\\,\\mathrm{MJ}$ chemischer Energie. Eine Schülerin rechnet in Kilowattstunden um: $54\\,000 \\cdot 3{,}6 = 194\\,400\\,\\mathrm{kWh}$. Erläutere den Fehler.",
+       "e": [
+        "sie hat mit $3{,}6$ multipliziert statt dividiert",
+        "$1\\,\\mathrm{kWh} = 3{,}6\\,\\mathrm{MJ}$ ist die größere Einheit, die Maßzahl muss also kleiner werden",
+        "richtig: $\\frac{54\\,000}{3{,}6} = 15\\,000\\,\\mathrm{kWh}$",
+        "Plausibilität: Ein Einfamilienhaus braucht zum Heizen etwa $10\\,000$ bis $20\\,000\\,\\mathrm{kWh}$ im Jahr, fast $200\\,000\\,\\mathrm{kWh}$ wären absurd"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Bewerten",
+       "k": "B",
+       "f": "Die Sonne liefert der Erde in etwa einer Stunde so viel Energie, wie die Menschheit in einem Jahr nutzt. Beurteile die Folgerung: „Mit Sonnenenergie haben wir gar kein Energieproblem.“",
+       "e": [
+        "die Energiemenge reicht tatsächlich bei Weitem",
+        "die Leistung ist aber verteilt: Im Jahresmittel kommen in Deutschland nur gut $100\\,\\mathrm{W/m^2}$ an, Solarzellen nutzen davon etwa $20\\,\\%$ – man braucht große Flächen",
+        "die Sonne liefert nicht dann, wenn wir Energie brauchen: nachts nichts, im Winter wenig; Speicher und Netze sind nötig und haben selbst Verluste",
+        "Urteil: kein Problem der Menge, aber eines der Umwandlung, Speicherung und Verteilung"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Größenordnung abschätzen",
+       "k": "EG",
+       "f": "Ein Liter Benzin enthält etwa $9\\,\\mathrm{kWh}$, ein Mensch kann dauerhaft etwa $100\\,\\mathrm{W}$ leisten. Beurteile die Aussage: „Ein Liter Benzin ersetzt 90 Stunden harte körperliche Arbeit.“",
+       "e": [
+        "rechnerisch: $t = \\frac{9000\\,\\mathrm{Wh}}{100\\,\\mathrm{W}} = 90\\,\\mathrm{h}$",
+        "der Motor wandelt aber nur etwa ein Viertel in Bewegungsenergie um: nutzbar sind gut $2\\,\\mathrm{kWh}$, also etwa $22\\,\\mathrm{h}$ Arbeit",
+        "die $100\\,\\mathrm{W}$ des Menschen sind schon Nutzleistung; die Muskeln brauchen dafür ein Mehrfaches an Nahrungsenergie",
+        "auch rund 22 Stunden Arbeit für einen Liter zeigen, warum fossile Brennstoffe so begehrt sind – und warum so viel CO₂ entsteht"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Braunkohle setzt je Kilowattstunde chemischer Energie etwa doppelt so viel CO₂ frei wie Erdgas. Beurteile damit die Aussage: „Ein Braunkohlekraftwerk mit $43\\,\\%$ Wirkungsgrad ist klimafreundlicher als ein Gaskraftwerk mit $38\\,\\%$.“",
+       "e": [
+        "falsch",
+        "je Kilowattstunde Strom braucht das Braunkohlekraftwerk $\\frac{1}{0{,}43} \\approx 2{,}3\\,\\mathrm{kWh}$ chemische Energie, das Gaskraftwerk $\\frac{1}{0{,}38} \\approx 2{,}6\\,\\mathrm{kWh}$ – nur wenig mehr",
+        "mit dem doppelten CO₂ je Kilowattstunde Kohle: $2 \\cdot 2{,}3 \\approx 4{,}7$ gegen $2{,}6$ Einheiten – das Braunkohlekraftwerk stößt etwa 1,8-mal so viel CO₂ aus",
+        "der Wirkungsgrad allein entscheidet nicht, es kommt auch auf den Brennstoff an"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "In Deutschland waren Mitte der 2020er-Jahre Photovoltaikanlagen mit über $100\\,\\mathrm{GW}$ installiert, Kohlekraftwerke mit etwa $30\\,\\mathrm{GW}$. Beurteile die Folgerung: „Solarstrom kann die Kohle also schon mehr als dreimal ersetzen.“",
+       "e": [
+        "falsch – Leistung ist nicht Energie",
+        "die $100\\,\\mathrm{GW}$ liefern die Anlagen nur bei voller Sonne; nachts liefern sie nichts, im Winter wenig",
+        "im Jahr kommen Photovoltaikanlagen nur auf etwa $1000$ Volllaststunden von $8760\\,\\mathrm{h}$, Kohlekraftwerke können fast rund um die Uhr laufen",
+        "entscheidend sind $E = P \\cdot t$ und die Leistung zur richtigen Zeit – dafür braucht man Speicher und regelbare Kraftwerke"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Kraftwerke",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Zuordnen",
+       "k": "FW",
+       "f": "Ordne ein Braunkohle-, ein Biomasse-, ein Kern-, ein Wind- und ein Photovoltaikkraftwerk danach, ob es ein Wärmekraftwerk ist und ob es im Betrieb CO₂ ausstößt.",
+       "e": [
+        "Wärmekraftwerke (Dampf treibt eine Turbine): Braunkohle, Biomasse, Kernkraft; keine Wärmekraftwerke: Wind, Photovoltaik",
+        "CO₂ im Betrieb: Braunkohle (zusätzliches CO₂ aus fossilem Kohlenstoff) und Biomasse (CO₂, das die Pflanzen vorher aufgenommen haben)",
+        "kein CO₂ im Betrieb: Kernkraft, Wind, Photovoltaik",
+        "Wärmekraftwerk heißt also nicht automatisch CO₂ – es kommt auf die Wärmequelle an"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "In einem Solarturmkraftwerk bündeln viele Spiegel das Sonnenlicht auf einen Empfänger an der Spitze eines Turms, dort wird Wasser verdampft. Gib die Energieumwandlungskette an.",
+       "e": [
+        "Strahlungsenergie → (Absorption im Empfänger) thermische Energie des Dampfes",
+        "→ (Turbine) kinetische Energie → (Generator) elektrische Energie",
+        "es ist ein Wärmekraftwerk wie ein Kohlekraftwerk, nur die Wärmequelle ist die Sonne",
+        "auch hier entsteht viel Abwärme, der Dampf muss gekühlt werden"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "K",
+       "f": "Erkläre den Unterschied zwischen einem Kraftwerk und einem Heizkraftwerk mit Kraft-Wärme-Kopplung.",
+       "e": [
+        "Kraftwerk: Nur die elektrische Energie wird genutzt, die Abwärme (oft mehr als die Hälfte) geht über Kühlturm oder Fluss an die Umgebung",
+        "Heizkraftwerk: Die Abwärme wird als Fernwärme zum Heizen von Häusern genutzt",
+        "so werden insgesamt bis zu etwa $90\\,\\%$ der Energie des Brennstoffs genutzt, es wird weniger Brennstoff und weniger CO₂ gebraucht als für getrennte Strom- und Wärmeerzeugung",
+        "Nachteil: etwas weniger elektrische Energie, und die Abnehmer der Wärme müssen in der Nähe sein"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Vergleichen",
+       "k": "FW",
+       "f": "Vergleiche ein Erdgaskraftwerk mit einem Kraftwerk, das Wasserstoff verbrennt.",
+       "e": [
+        "gemeinsam: Beides sind Wärmekraftwerke, der Brennstoff verbrennt in einer Gasturbine (chemische → thermische → kinetische → elektrische Energie)",
+        "Erdgas (Methan) enthält Kohlenstoff, beim Verbrennen entsteht CO₂",
+        "Wasserstoff verbrennt zu Wasser, es entsteht kein CO₂",
+        "Wasserstoff muss aber erst hergestellt werden – klimafreundlich ist das nur mit Strom aus Wind oder Sonne"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Braunkohleblock liefert $1000\\,\\mathrm{MW}$ elektrische Leistung bei einem Wirkungsgrad von $40\\,\\%$; $1\\,\\mathrm{kg}$ Braunkohle enthält etwa $2{,}5\\,\\mathrm{kWh}$ chemische Energie. Bestimme, wie viel Kohle der Block in einer Stunde verbrennt.",
+       "e": [
+        "etwa $1000\\,\\mathrm{t}$ in jeder Stunde",
+        "$P_{zu} = \\frac{P_{Nutz}}{\\eta} = \\frac{1000\\,\\mathrm{MW}}{0{,}40} = 2500\\,\\mathrm{MW}$, in einer Stunde also $2500\\,\\mathrm{MWh} = 2\\,500\\,000\\,\\mathrm{kWh}$",
+        "$m = \\frac{2\\,500\\,000\\,\\mathrm{kWh}}{2{,}5\\,\\mathrm{kWh/kg}} = 1\\,000\\,000\\,\\mathrm{kg}$",
+        "aus $1\\,\\mathrm{kg}$ Braunkohle entsteht etwa $1\\,\\mathrm{kg}$ CO₂ – also rund $1\\,\\mathrm{kg}$ CO₂ je Kilowattstunde Strom"
+       ]
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler sagt: „Ein Kernkraftwerk ist kein Wärmekraftwerk, denn darin wird nichts verbrannt.“ Erläutere den Fehler.",
+       "e": [
+        "Wärmekraftwerk heißt: Thermische Energie erzeugt Dampf, der eine Turbine antreibt – woher die Wärme stammt, ist dafür egal",
+        "im Kernkraftwerk liefert die Kernspaltung die Wärme statt einer Verbrennung",
+        "Dampfkreislauf, Turbine, Generator und Kühlung sind wie im Kohlekraftwerk",
+        "der Unterschied für das Klima: Bei der Kernspaltung entsteht kein CO₂"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Begründen",
+       "k": "B",
+       "f": "Im Hitzesommer 2022 mussten in Frankreich mehrere Kernkraftwerke an Flüssen ihre Leistung drosseln. Begründe dies.",
+       "e": [
+        "Wärmekraftwerke müssen sehr viel Abwärme abgeben, meist an Flusswasser",
+        "das Flusswasser war schon sehr warm, und die Flüsse führten wenig Wasser; das Kühlwasser kann dann weniger Wärme aufnehmen",
+        "das zurückgeleitete Wasser darf den Fluss nicht zu stark erwärmen (Fische, Sauerstoffgehalt) – weniger Abwärme heißt weniger elektrische Leistung",
+        "der Klimawandel macht solche Hitzesommer häufiger, er trifft damit auch die Wärmekraftwerke selbst"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "B",
+       "f": "Beim Abscheiden und unterirdischen Speichern von CO₂ (CCS) braucht ein Kohlekraftwerk etwa ein Fünftel seiner elektrischen Energie selbst. Bestimme, wie sich ein Wirkungsgrad von $45\\,\\%$ dadurch ändert.",
+       "e": [
+        "er sinkt auf etwa $36\\,\\%$",
+        "$\\eta = 0{,}45 \\cdot 0{,}80 = 0{,}36$",
+        "für dieselbe elektrische Energie braucht man $\\frac{0{,}45}{0{,}36} = 1{,}25$, also $25\\,\\%$ mehr Kohle",
+        "CCS hält den größten Teil des CO₂ aus der Luft fern, verbraucht aber mehr Kohle, und das CO₂ muss dauerhaft sicher gelagert werden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wärmekraftwerke schaden immer dem Klima.“",
+       "e": [
+        "nicht haltbar",
+        "ob CO₂ entsteht, hängt von der Wärmequelle ab, nicht vom Prinzip Dampf – Turbine – Generator",
+        "fossile Brennstoffe setzen zusätzliches CO₂ frei; Kernkraft-, Solarturm- und Geothermiekraftwerke sind Wärmekraftwerke ohne CO₂ im Betrieb, Biomasse ist bei nachhaltigem Anbau nahezu CO₂-neutral",
+        "die Abwärme selbst spielt für das Klima kaum eine Rolle – entscheidend ist das CO₂"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Abwägen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Gaskraftwerke sind eine gute Brücke zur Energiewende.“",
+       "e": [
+        "dafür: Gasturbinen lassen sich in Minuten hoch- und herunterfahren und können einspringen, wenn Wind und Sonne fehlen",
+        "dafür: Je Kilowattstunde Strom entsteht höchstens etwa halb so viel CO₂ wie bei Kohle",
+        "dagegen: Erdgas ist fossil, es entsteht weiter CO₂, und entweichendes Methan ist selbst ein starkes Treibhausgas",
+        "Urteil, z. B.: als Reserve sinnvoll, wenn sie selten laufen und später mit Wasserstoff aus regenerativem Strom betrieben werden"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Bewerten",
+       "k": "B",
+       "f": "Deutschland hat 2023 seine letzten Kernkraftwerke abgeschaltet, Kohlekraftwerke dürfen noch bis spätestens 2038 laufen. Beurteile diese Reihenfolge allein nach dem CO₂-Ausstoß.",
+       "e": [
+        "nach dem CO₂ allein ungünstig",
+        "Kernkraftwerke stoßen im Betrieb kein CO₂ aus, Kohlekraftwerke etwa $1\\,\\mathrm{kg}$ je Kilowattstunde",
+        "wären zuerst Kohlekraftwerke abgeschaltet worden, wäre weniger CO₂ entstanden – soweit der fehlende Strom nicht ohnehin aus Wind und Sonne kam",
+        "für eine Gesamtbewertung reicht das Kriterium CO₂ nicht: Unfallrisiko, Endlagerung und Kosten gehören dazu"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Beurteile die Idee, in Schleswig-Holstein ein Solarturmkraftwerk zu bauen.",
+       "e": [
+        "wenig sinnvoll",
+        "Spiegel können nur direktes Sonnenlicht auf den Empfänger bündeln; in Norddeutschland ist der Himmel oft bedeckt, ein großer Teil des Lichts ist gestreut",
+        "Photovoltaik nutzt auch gestreutes Licht und ist hier besser geeignet, außerdem gibt es in Schleswig-Holstein viel Wind",
+        "Solarturmkraftwerke stehen in sonnenreichen, trockenen Gebieten wie Spanien oder Nordafrika; in Deutschland gibt es nur eine Versuchsanlage in Jülich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Elektrische Energie",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g6-a-1-1",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "Eine Straßenbahn nimmt an einer Fahrleitung mit $750\\,\\mathrm{V}$ zwischen zwei Haltestellen $2\\,\\mathrm{min}$ lang im Mittel $200\\,\\mathrm{A}$ auf. Berechne die elektrische Energie in Kilowattstunden.",
+       "e": [
+        "$5\\,\\mathrm{kWh}$",
+        "$t = 2\\,\\mathrm{min} = 120\\,\\mathrm{s}$",
+        "$E_{el} = U \\cdot I \\cdot t = 750\\,\\mathrm{V} \\cdot 200\\,\\mathrm{A} \\cdot 120\\,\\mathrm{s} = 18\\,000\\,000\\,\\mathrm{J} = 18\\,\\mathrm{MJ}$",
+        "$\\frac{18\\,\\mathrm{MJ}}{3{,}6\\,\\mathrm{MJ/kWh}} = 5\\,\\mathrm{kWh}$"
+       ]
+      },
+      {
+       "id": "g6-a-1-2",
+       "art": "Regel anwenden",
+       "k": "FW",
+       "f": "Auf einem Dach sind zwölf Solarmodule in Reihe geschaltet, jedes liefert $35\\,\\mathrm{V}$. Gib die Gesamtspannung an.",
+       "e": [
+        "$420\\,\\mathrm{V}$",
+        "in einer Reihenschaltung addieren sich die Spannungen: $U = 12 \\cdot 35\\,\\mathrm{V} = 420\\,\\mathrm{V}$",
+        "man schaltet Module in Reihe, weil das Gerät, das den Strom ins Hausnetz einspeist (Wechselrichter), einige hundert Volt braucht",
+        "eine solche Spannung ist lebensgefährlich, auch wenn ein einzelnes Modul harmlos wirkt"
+       ]
+      },
+      {
+       "id": "g6-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Auf dem Akku eines Akku-Rasenmähers steht „$36\\,\\mathrm{V}$, $5\\,\\mathrm{Ah}$“. Beschreibe, wie man daraus die gespeicherte elektrische Energie bestimmt.",
+       "e": [
+        "$5\\,\\mathrm{Ah}$ ist das Produkt aus Stromstärke und Zeit: Der Akku kann z. B. eine Stunde lang $5\\,\\mathrm{A}$ liefern",
+        "$E_{el} = U \\cdot I \\cdot t = 36\\,\\mathrm{V} \\cdot 5\\,\\mathrm{A} \\cdot 1\\,\\mathrm{h} = 180\\,\\mathrm{Wh}$",
+        "in Joule: $180\\,\\mathrm{W} \\cdot 3600\\,\\mathrm{s} = 648\\,000\\,\\mathrm{J} \\approx 650\\,\\mathrm{kJ}$",
+        "damit lässt sich ein kleiner Rasen mähen – ohne Abgase vor Ort"
+       ]
+      },
+      {
+       "id": "g6-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Hausakku speichert $10\\,\\mathrm{kWh}$ und gibt bei $48\\,\\mathrm{V}$ höchstens $100\\,\\mathrm{A}$ ab. Berechne, wie lange er mit dieser Stromstärke Energie liefern kann.",
+       "e": [
+        "gut $2\\,\\mathrm{h}$",
+        "$U \\cdot I = 48\\,\\mathrm{V} \\cdot 100\\,\\mathrm{A} = 4800\\,\\mathrm{W} = 4{,}8\\,\\mathrm{kW}$",
+        "$t = \\frac{E_{el}}{U \\cdot I} = \\frac{10\\,\\mathrm{kWh}}{4{,}8\\,\\mathrm{kW}} \\approx 2{,}1\\,\\mathrm{h}$, also etwa $2\\,\\mathrm{h}\\ 5\\,\\mathrm{min}$",
+        "bei kleinerer Stromstärke, etwa abends nur für Licht und Kühlschrank, reicht er viel länger"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Elektroroller wird $2\\,\\mathrm{h}$ lang an $230\\,\\mathrm{V}$ mit $3\\,\\mathrm{A}$ geladen. Ein Schüler rechnet: $E_{el} = 230 \\cdot 3 \\cdot 2\\,\\mathrm{J} = 1380\\,\\mathrm{J}$. Erläutere den Fehler.",
+       "e": [
+        "die Zahl stimmt, die Einheit nicht",
+        "mit der Zeit in Stunden ergibt $U \\cdot I \\cdot t$ Wattstunden: $E_{el} = 1380\\,\\mathrm{Wh} \\approx 1{,}4\\,\\mathrm{kWh}$",
+        "für Joule muss die Zeit in Sekunden eingesetzt werden: $230\\,\\mathrm{V} \\cdot 3\\,\\mathrm{A} \\cdot 7200\\,\\mathrm{s} \\approx 5{,}0\\,\\mathrm{MJ}$",
+        "sein Ergebnis ist 3600-mal zu klein"
+       ]
+      },
+      {
+       "id": "g6-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bestimme, wie lange das Laden eines leeren Elektroauto-Akkus mit $40\\,\\mathrm{kWh}$ an einer Haushaltssteckdose ($230\\,\\mathrm{V}$, $10\\,\\mathrm{A}$) mindestens dauert.",
+       "e": [
+        "gut $17\\,\\mathrm{h}$",
+        "in jeder Stunde: $230\\,\\mathrm{V} \\cdot 10\\,\\mathrm{A} \\cdot 1\\,\\mathrm{h} = 2300\\,\\mathrm{Wh} = 2{,}3\\,\\mathrm{kWh}$",
+        "$t = \\frac{40\\,\\mathrm{kWh}}{2{,}3\\,\\mathrm{kW}} \\approx 17{,}4\\,\\mathrm{h}$; mit Ladeverlusten dauert es noch länger",
+        "an einer Wallbox mit $11\\,\\mathrm{kW}$ dauert es knapp $4\\,\\mathrm{h}$"
+       ]
+      },
+      {
+       "id": "g6-a-2-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Wasserkocher ($230\\,\\mathrm{V}$, $9\\,\\mathrm{A}$) braucht $3\\,\\mathrm{min}$ für einen Liter Wasser. Bestimme, wie viel CO₂ dabei mit dem deutschen Strommix (etwa $0{,}36\\,\\mathrm{kg}$ je $\\mathrm{kWh}$) entsteht.",
+       "e": [
+        "knapp $40\\,\\mathrm{g}$ CO₂",
+        "$E_{el} = 230\\,\\mathrm{V} \\cdot 9\\,\\mathrm{A} \\cdot 180\\,\\mathrm{s} = 372\\,600\\,\\mathrm{J} \\approx 0{,}10\\,\\mathrm{kWh}$",
+        "$0{,}10\\,\\mathrm{kWh} \\cdot 0{,}36\\,\\mathrm{kg/kWh} \\approx 0{,}037\\,\\mathrm{kg} = 37\\,\\mathrm{g}$",
+        "wenig für einmal Teekochen; wer nur so viel Wasser kocht, wie er braucht, spart trotzdem Energie und CO₂"
+       ]
+      },
+      {
+       "id": "g6-a-2-4",
+       "art": "Größenordnung abschätzen",
+       "k": "B",
+       "f": "Ein E-Bike-Motor nimmt bei $36\\,\\mathrm{V}$ im Mittel $8\\,\\mathrm{A}$ auf, das Rad fährt dabei $25\\,\\mathrm{km/h}$. Bestimme die elektrische Energie, die es für einen Kilometer braucht.",
+       "e": [
+        "etwa $11{,}5\\,\\mathrm{Wh}$ (rund $41\\,\\mathrm{kJ}$) je Kilometer",
+        "für $1\\,\\mathrm{km}$ braucht das Rad $t = \\frac{1}{25}\\,\\mathrm{h} = 144\\,\\mathrm{s}$",
+        "$E_{el} = 36\\,\\mathrm{V} \\cdot 8\\,\\mathrm{A} \\cdot 144\\,\\mathrm{s} = 41\\,472\\,\\mathrm{J} \\approx 11{,}5\\,\\mathrm{Wh}$",
+        "ein Auto mit $6\\,\\mathrm{l}$ Benzin auf $100\\,\\mathrm{km}$ setzt je Kilometer etwa $540\\,\\mathrm{Wh}$ chemische Energie um – rund 50-mal so viel"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "In einen Elektroroller passen zwei gleiche Akkus mit je $48\\,\\mathrm{V}$ und $20\\,\\mathrm{Ah}$. Beurteile die Aussage: „Ob man sie in Reihe oder parallel schaltet, die gespeicherte Energie ist in beiden Fällen gleich.“",
+       "e": [
+        "richtig",
+        "jeder Akku speichert $48\\,\\mathrm{V} \\cdot 20\\,\\mathrm{Ah} = 960\\,\\mathrm{Wh}$, zusammen $1920\\,\\mathrm{Wh}$ – unabhängig von der Schaltung",
+        "in Reihe: $96\\,\\mathrm{V}$ und $20\\,\\mathrm{Ah}$; parallel: $48\\,\\mathrm{V}$ und $40\\,\\mathrm{Ah}$",
+        "was sich ändert, ist die Spannung: Der Motor muss dazu passen – ein $48$-V-Motor würde an $96\\,\\mathrm{V}$ beschädigt"
+       ]
+      },
+      {
+       "id": "g6-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteile, ob man mit $E_{el} = U \\cdot I \\cdot t$ den Energiebedarf eines Elektroautos für eine Fahrt bestimmen kann, wenn man Spannung und Stromstärke einmal beim Losfahren misst.",
+       "e": [
+        "nein",
+        "die Formel gilt so nur, wenn Spannung und Stromstärke gleich bleiben",
+        "beim Fahren schwankt die Stromstärke stark: beim Beschleunigen und bergauf groß, beim Rollen klein, beim Bremsen fließt sie sogar in den Akku zurück",
+        "man muss Mittelwerte nehmen oder die Fahrt in kurze Abschnitte zerlegen und deren Energien addieren; der Wert beim Losfahren überschätzt den Bedarf deutlich"
+       ]
+      },
+      {
+       "id": "g6-a-3-3",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Manche Elektroautos haben einen Akku mit $800\\,\\mathrm{V}$ statt $400\\,\\mathrm{V}$. Beurteile die Aussage: „Die brauchen doppelt so viel Energie.“",
+       "e": [
+        "falsch",
+        "der Energiebedarf hängt davon ab, wie viel Leistung das Fahren erfordert (Masse, Luftwiderstand, Tempo), nicht von der Spannung",
+        "bei gleicher Leistung $U \\cdot I$ fließt bei doppelter Spannung nur die halbe Stromstärke, z. B. bei $100\\,\\mathrm{kW}$ nur $125\\,\\mathrm{A}$ statt $250\\,\\mathrm{A}$; $E_{el} = U \\cdot I \\cdot t$ bleibt gleich",
+        "Vorteil der höheren Spannung: dünnere Kabel, weniger Erwärmung der Leitungen, schnelleres Laden"
+       ]
+      },
+      {
+       "id": "g6-a-3-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Auf einem Carport liegen zehn Solarmodule in Reihe; bei voller Sonne liefert jedes $40\\,\\mathrm{V}$ bei $10\\,\\mathrm{A}$. Beurteile, ob die Anlage an einem sonnigen Sommertag einen leeren Elektroauto-Akku mit $60\\,\\mathrm{kWh}$ laden kann.",
+       "e": [
+        "nein, nur etwa ein Drittel",
+        "in Reihe: $U = 10 \\cdot 40\\,\\mathrm{V} = 400\\,\\mathrm{V}$, durch alle Module fließt derselbe Strom von $10\\,\\mathrm{A}$ – die Leistung ist $400\\,\\mathrm{V} \\cdot 10\\,\\mathrm{A} = 4\\,\\mathrm{kW}$",
+        "volle Sonne gibt es nicht den ganzen Tag; über den Tag kommt etwa so viel zusammen wie in $5\\,\\mathrm{h}$ voller Leistung: $E \\approx 4\\,\\mathrm{kW} \\cdot 5\\,\\mathrm{h} = 20\\,\\mathrm{kWh}$",
+        "für den Alltag reicht das trotzdem: $40\\,\\mathrm{km}$ Pendeln brauchen etwa $7\\,\\mathrm{kWh}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Treibhauseffekt",
+   "titel": "Wetter und Klima",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie man aus den täglichen Messwerten einer Wetterstation das Klima eines Ortes im Monat Juli bestimmt.",
+       "e": [
+        "Mittelwert der Julitemperaturen bilden, und zwar nicht für ein Jahr, sondern über mindestens 30 Jahre (z. B. 1991–2020)",
+        "ebenso für andere Größen: Niederschlagssumme, Sonnenscheindauer, Wind",
+        "zum Klima gehören auch die typischen Schwankungen und Extreme, z. B. die mittlere Zahl heißer Tage im Juli",
+        "der Juli eines einzelnen Jahres ist noch Wetter (bzw. Witterung), erst das langjährige Mittel ist Klima"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, welche Größen man misst, um das Wetter zu beschreiben, und was man daraus für das Klima bildet.",
+       "e": [
+        "Wetter: Temperatur, Niederschlag, Wind (Stärke, Richtung), Luftdruck, Luftfeuchtigkeit, Bewölkung, Sonnenscheindauer – an einem Ort zu einer Zeit",
+        "Klima: aus denselben Größen Mittelwerte über mindestens 30 Jahre",
+        "dazu Schwankungsbreiten und Häufigkeiten, z. B. Zahl der Frosttage oder Starkregentage pro Jahr im Mittel"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Die mittlere Jahrestemperatur in Deutschland betrug für 1961–1990 etwa $8{,}2\\,°\\mathrm{C}$, für 1991–2020 etwa $9{,}3\\,°\\mathrm{C}$. Deute diese beiden Werte.",
+       "e": [
+        "beide Werte sind Klimawerte: Mittel über je 30 Jahre",
+        "das Klima in Deutschland ist zwischen den beiden Zeiträumen um etwa $1{,}1\\,\\mathrm{K}$ wärmer geworden",
+        "einzelne Jahre lagen in beiden Zeiträumen deutlich darüber oder darunter – das ist Wetter und hebt sich im Mittel heraus"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Einordnen",
+       "k": "K",
+       "f": "In einem Reiseführer steht: „Auf Mallorca ist es im Juli heiß und trocken.“ Erläutere, ob diese Aussage das Wetter oder das Klima beschreibt.",
+       "e": [
+        "Klima: Die Aussage beschreibt die typischen Verhältnisse im Juli, also langjährige Mittelwerte",
+        "sie sagt nichts über einen bestimmten Tag",
+        "an einem einzelnen Julitag kann es auf Mallorca trotzdem regnen oder kühl sein – das wäre Wetter und widerspricht der Aussage nicht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Klima ist das Wetter über einen längeren Zeitraum, zum Beispiel über einen Monat.“ Erläutere den Fehler.",
+       "e": [
+        "ein Monat ist viel zu kurz: Klima ist das Mittel über mindestens 30 Jahre",
+        "auch ein ungewöhnlich warmer Monat ist noch Wetter (Witterung), er kann zufällig vom Mittel abweichen",
+        "richtig ist der Gedanke „Mittel über lange Zeit“; zum Klima gehören außerdem die typischen Schwankungen und Extreme"
+       ],
+       "fv": "Ein Monat oder ein Jahr wird schon als „Klima“ angesehen."
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Nach einem heftigen Starkregen heißt es in den Nachrichten: „Das ist der Klimawandel.“ Beurteile diese Aussage.",
+       "e": [
+        "so nicht haltbar: Ein einzelner Starkregen ist Wetter, Starkregen gab es auch früher",
+        "der Klimawandel zeigt sich in der Häufigkeit und Stärke solcher Ereignisse über viele Jahre",
+        "physikalisch plausibel ist ein Zusammenhang: Wärmere Luft kann mehr Wasserdampf aufnehmen, Starkregen wird im Mittel häufiger und stärker",
+        "angemessen wäre: „Solche Ereignisse werden durch den Klimawandel wahrscheinlicher.“"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In einem Diagramm der Jahresmitteltemperaturen Deutschlands seit 1881 springen die Werte von Jahr zu Jahr um bis zu $1\\,\\mathrm{K}$ auf und ab, eine eingezeichnete Linie der 30-jährigen Mittelwerte steigt dagegen ruhig an. Erläutere, was die beiden Darstellungen jeweils zeigen.",
+       "e": [
+        "die einzelnen Jahreswerte zeigen die Schwankungen von Jahr zu Jahr (Wetter bzw. Witterung)",
+        "die Linie der 30-jährigen Mittelwerte zeigt das Klima und seine Veränderung",
+        "durch das Mitteln heben sich zufällige Schwankungen weitgehend auf, der langfristige Trend wird sichtbar",
+        "Folgerung: Ob sich das Klima ändert, liest man an der Mittelwertlinie ab, nicht an einzelnen Jahren"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "In zwei Städten ist die Jahresmitteltemperatur fast gleich. In der einen liegen die Monatsmittel zwischen $0\\,°\\mathrm{C}$ und $20\\,°\\mathrm{C}$, in der anderen zwischen $8\\,°\\mathrm{C}$ und $12\\,°\\mathrm{C}$. Begründe, dass die beiden Städte trotzdem ein verschiedenes Klima haben.",
+       "e": [
+        "Klima umfasst nicht nur den Mittelwert, sondern auch die typischen Schwankungen im Jahresverlauf",
+        "Stadt 1: kalte Winter, warme Sommer, großer Unterschied zwischen den Jahreszeiten",
+        "Stadt 2: fast gleichmäßige Temperaturen über das ganze Jahr",
+        "derselbe Mittelwert kann also zu sehr verschiedenen Bedingungen gehören (z. B. für Pflanzen, Heizen, Schnee)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Jemand vergleicht: „Das Wetter ist wie ein einzelner Würfelwurf, das Klima ist wie die Häufigkeit der Sechsen bei vielen Würfen.“ Beurteile diesen Vergleich.",
+       "e": [
+        "passend: Einen einzelnen Wurf kann man nicht vorhersagen, die Häufigkeit bei vielen Würfen schon (bei $6\\,000$ Würfen etwa $1\\,000$ Sechsen) – ebenso sind Mittelwerte des Wetters vorhersagbar, das Wetter in drei Wochen nicht",
+        "erweiterbar: Der Klimawandel entspricht einem gezinkten Würfel – einzelne Würfe sehen normal aus, die Sechs kommt aber häufiger (z. B. heiße Tage)",
+        "Grenze: Wetter ist nicht reiner Zufall, sondern folgt physikalischen Gesetzen und lässt sich für einige Tage gut vorhersagen",
+        "Urteil: guter Vergleich für den Unterschied von Einzelereignis und Mittelwert, nicht für die Ursachen des Wetters"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Das Jahr 2024 war weltweit erstmals etwa $1{,}5\\,\\mathrm{K}$ wärmer als vor der Industrialisierung. Beurteile die Aussage: „Damit ist das 1,5-Grad-Ziel von Paris schon verfehlt.“",
+       "e": [
+        "so nicht richtig: Das Ziel bezieht sich auf das langjährige Mittel, nicht auf ein einzelnes Jahr",
+        "ein einzelnes Jahr kann durch natürliche Schwankungen (z. B. El Niño) deutlich über dem Mittel liegen; das Mittel der Jahre 2015–2024 lag bei etwa $1{,}2\\,\\mathrm{K}$",
+        "aber: Der Trend steigt um etwa $0{,}2\\,\\mathrm{K}$ pro Jahrzehnt – bei diesem Tempo erreicht auch das langjährige Mittel die $1{,}5\\,\\mathrm{K}$ etwa Anfang der 2030er-Jahre",
+        "Urteil: noch nicht verfehlt, das Jahr 2024 ist aber ein deutliches Warnsignal"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Die mittlere Sommertemperatur an einem Ort steigt um nur $1\\,\\mathrm{K}$. Begründe, warum heiße Tage über $30\\,°\\mathrm{C}$ dadurch viel häufiger werden können als nur „ein bisschen“.",
+       "e": [
+        "die Tagestemperaturen eines Sommers verteilen sich um den Mittelwert: viele Tage nahe am Mittel, wenige sehr heiße am Rand",
+        "steigt das Mittel um $1\\,\\mathrm{K}$, verschieben sich alle Tage etwas nach oben",
+        "viele Tage, die vorher knapp unter $30\\,°\\mathrm{C}$ lagen, liegen jetzt darüber – der seltene Randbereich wächst im Verhältnis stark (z. B. Verdopplung)",
+        "deshalb sagen kleine Änderungen des Mittelwerts viel über die Häufigkeit von Extremen aus"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteile die Aussage: „Wenn man für das Klima immer 30 Jahre mitteln muss, kann man einen Klimawandel, der in 30 Jahren abläuft, gar nicht erkennen.“",
+       "e": [
+        "nicht haltbar: Man vergleicht die Mittelwerte aufeinanderfolgender Zeiträume (z. B. 1961–1990 mit 1991–2020) oder bildet gleitende Mittelwerte",
+        "die 30 Jahre dienen dazu, zufällige Schwankungen einzelner Jahre auszugleichen, nicht dazu, Veränderungen zu verbergen",
+        "richtig ist: Ein 30-jähriges Mittel hinkt einem schnellen Wandel etwas hinterher – das „heutige“ Klima ist eher wärmer als das letzte 30-Jahres-Mittel",
+        "Urteil: Der Wandel ist gut erkennbar, man muss nur Zeiträume vergleichen statt einen einzigen zu betrachten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Treibhauseffekt",
+   "titel": "Natürlicher Treibhauseffekt",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum das Sonnenlicht die Atmosphäre fast ungehindert durchdringt, die Wärmestrahlung des Erdbodens aber nicht.",
+       "e": [
+        "es sind zwei verschiedene Strahlungsarten: Die heiße Sonne sendet vor allem sichtbares Licht aus, der viel kältere Boden Wärmestrahlung (Infrarot)",
+        "die Treibhausgase (Wasserdampf, CO₂, Methan) lassen sichtbares Licht durch, absorbieren aber Wärmestrahlung",
+        "deshalb erreicht das Sonnenlicht den Boden, die Wärmestrahlung des Bodens wird zu einem großen Teil in der Atmosphäre absorbiert"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Schema zum Treibhauseffekt sind die Pfeile der Sonnenstrahlung gelb und die Pfeile, die vom Boden ausgehen, rot gezeichnet. Erläutere, warum man zwei Farben verwendet.",
+       "e": [
+        "gelb steht für die Sonnenstrahlung (vor allem sichtbares Licht), rot für die Wärmestrahlung (Infrarot) des Bodens",
+        "die beiden Strahlungsarten verhalten sich in der Atmosphäre verschieden: gelb geht fast ungehindert durch, rot wird von Treibhausgasen absorbiert",
+        "ohne diese Unterscheidung ließe sich der Treibhauseffekt nicht erklären"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, was mit der Energie geschieht, nachdem ein Treibhausgas-Molekül Wärmestrahlung des Bodens absorbiert hat.",
+       "e": [
+        "das Molekül gibt die Energie wieder ab: Es sendet selbst Wärmestrahlung aus, und zwar in alle Richtungen",
+        "ein Teil geht nach oben (und später ins All), ein Teil zurück zum Boden",
+        "oder es gibt die Energie bei Stößen an andere Luftteilchen weiter, die Luft erwärmt sich",
+        "Folge: Der Boden bekommt zusätzlich zur Sonnenstrahlung Wärmestrahlung aus der Atmosphäre"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was man unter dem Strahlungsgleichgewicht der Erde versteht.",
+       "e": [
+        "die Erde gibt im Mittel genauso viel Energie als Wärmestrahlung ins All ab, wie sie von der Sonne aufnimmt",
+        "dann bleibt ihre mittlere Temperatur gleich",
+        "nimmt sie mehr auf als sie abgibt, erwärmt sie sich; ein wärmerer Körper strahlt mehr ab, bis das Gleichgewicht wieder erreicht ist",
+        "mit natürlichem Treibhauseffekt liegt dieses Gleichgewicht bei etwa $15\\,°\\mathrm{C}$ am Boden"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Der Treibhauseffekt ist schädlich und muss gestoppt werden.“",
+       "e": [
+        "so nicht haltbar: Der natürliche Treibhauseffekt ist lebensnotwendig",
+        "ohne ihn läge die mittlere Temperatur bei etwa $-18\\,°\\mathrm{C}$ statt $15\\,°\\mathrm{C}$, es gäbe kaum flüssiges Wasser",
+        "problematisch ist nur der zusätzliche Treibhauseffekt durch die vom Menschen ausgestoßenen Treibhausgase",
+        "richtig wäre: „Der zusätzliche Treibhauseffekt muss begrenzt werden.“"
+       ],
+       "fv": "Treibhauseffekt und menschengemachter Klimawandel werden gleichgesetzt."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "In einem Referat heißt es: „Die Treibhausgase wirken wie ein Spiegel, der die Sonnenstrahlen zur Erde zurückwirft.“ Erläutere die Fehler.",
+       "e": [
+        "Treibhausgase spiegeln nicht, sie absorbieren Strahlung und senden danach selbst Strahlung aus – in alle Richtungen, nicht gezielt zurück",
+        "sie wirken nicht auf die Sonnenstrahlen (Licht), die gehen fast ungehindert hindurch",
+        "sie absorbieren die Wärmestrahlung, die der erwärmte Boden abgibt",
+        "Sonnenlicht wird vor allem an Wolken, Eis und hellen Flächen reflektiert – das ist ein anderer Vorgang"
+       ],
+       "fv": "Treibhausgase als Spiegel für Sonnenlicht."
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "In Wüsten sinkt die Temperatur nachts viel stärker als in feuchten Gegenden mit ähnlicher Tagestemperatur. Begründe dies mit dem Treibhauseffekt.",
+       "e": [
+        "Wasserdampf ist das wichtigste natürliche Treibhausgas",
+        "in der trockenen Wüstenluft ist wenig Wasserdampf, meist gibt es auch keine Wolken",
+        "die Wärmestrahlung des Bodens entweicht nachts fast ungehindert ins All, es kommt kaum Wärmestrahlung aus der Atmosphäre zurück",
+        "in feuchter Luft wird mehr absorbiert und zurückgestrahlt, der Boden kühlt langsamer aus"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Schüler meint: „Ohne Treibhauseffekt wäre die Erde so kalt wie der Weltraum.“ Beurteile diese Aussage.",
+       "e": [
+        "nicht haltbar: Die Sonne würde den Boden weiterhin erwärmen",
+        "die Erde würde sich auf die Temperatur einstellen, bei der sie so viel Wärmestrahlung abgibt, wie sie an Sonnenstrahlung aufnimmt: im Mittel etwa $-18\\,°\\mathrm{C}$",
+        "das ist sehr kalt, aber weit wärmer als der Weltraum (etwa $-270\\,°\\mathrm{C}$)",
+        "der natürliche Treibhauseffekt hebt die Temperatur um etwa $33\\,\\mathrm{K}$ auf $15\\,°\\mathrm{C}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Im Mittel erhält jeder Quadratmeter Erdboden etwa $160\\,\\mathrm{W}$ von der Sonne und etwa $340\\,\\mathrm{W}$ als Wärmestrahlung aus der Atmosphäre. Beurteile die Aussage: „Dann erzeugt die Atmosphäre ja mehr Energie, als die Sonne liefert.“",
+       "e": [
+        "nicht haltbar: Die Atmosphäre erzeugt keine Energie, sie strahlt Energie zurück, die sie vorher vor allem vom Boden (über Wärmestrahlung, warme Luft und Verdunstung) und zum Teil direkt von der Sonne aufgenommen hat",
+        "der Boden gibt selbst etwa $400\\,\\mathrm{W}$ je Quadratmeter als Wärmestrahlung ab, dazu knapp $100\\,\\mathrm{W}$ über warme Luft und Verdunstung – Aufnahme und Abgabe sind etwa gleich",
+        "die Energie pendelt also zwischen Boden und Atmosphäre und bleibt länger in Bodennähe – deshalb ist der Boden so warm",
+        "für die Erde als Ganzes gilt trotzdem: Ins All geht so viel Energie, wie von der Sonne aufgenommen wird (Energieerhaltung)"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Der Treibhauseffekt wird oft mit einer Bettdecke verglichen. Beurteile diesen Vergleich.",
+       "e": [
+        "passend: Die Decke heizt nicht selbst, sie sorgt dafür, dass Energie langsamer entweicht – der Körper bzw. Boden bleibt wärmer",
+        "unpassend: Die Decke behindert vor allem Wärmeleitung und Wärmeströmung (eingeschlossene Luft), die Atmosphäre wirkt über Absorption und Rückstrahlung von Wärmestrahlung",
+        "unpassend: Die Decke lässt keine Energie von außen herein, die Atmosphäre lässt das Sonnenlicht durch",
+        "Urteil: brauchbar für die Wirkung, nicht für den Vorgang"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Der Treibhauseffekt hält die Wärme in der Atmosphäre fest, deshalb sammelt sich in der Erde immer mehr Energie an.“",
+       "e": [
+        "nicht haltbar für den natürlichen Treibhauseffekt: Die Erde ist im Strahlungsgleichgewicht",
+        "die Treibhausgase halten Wärmestrahlung nicht fest, sie strahlen sie wieder ab; ein Teil gelangt ins All",
+        "der Treibhauseffekt hebt die Temperatur, bei der Aufnahme und Abgabe gleich groß sind – danach bleibt die Temperatur konstant",
+        "Energie sammelt sich nur an, solange die Erde nicht im Gleichgewicht ist, z. B. wenn die Treibhausgase zunehmen"
+       ],
+       "fv": "„Wärme wird gefangen“ – als ob gar keine Energie mehr ins All gelangt."
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründe, warum auf jedem Planeten, dessen Atmosphäre Treibhausgase enthält, der Boden wärmer ist, als er es ohne diese Gase wäre – egal, wie weit der Planet von der Sonne entfernt ist.",
+       "e": [
+        "der Boden erhält Sonnenstrahlung und zusätzlich Wärmestrahlung aus der Atmosphäre zurück",
+        "um wieder so viel abzugeben, wie er insgesamt erhält, muss er wärmer werden als ohne Treibhausgase",
+        "der Abstand zur Sonne legt nur fest, wie viel Sonnenstrahlung ankommt – der Treibhauseffekt hebt die Temperatur in jedem Fall zusätzlich",
+        "Beispiele: Erde (etwa $33\\,\\mathrm{K}$), Venus mit sehr dichter CO₂-Atmosphäre (sehr stark)"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c2-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane, wie du mit der PhET-Simulation „Treibhauseffekt“ untersuchst, wie die Bodentemperatur von der Zahl der absorbierenden Schichten abhängt.",
+       "e": [
+        "veränderte Größe: Zahl der Schichten, z. B. 0, 1, 2, 3",
+        "gleich halten: Sonnenlicht, Absorption der Schichten (z. B. $100\\,\\%$), Albedo des Bodens",
+        "nach jeder Änderung warten, bis die Temperaturanzeige ruhig steht, dann ablesen",
+        "Werte in eine Tabelle eintragen und Temperatur über Schichtzahl auftragen"
+       ]
+      },
+      {
+       "id": "c2-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Nach dem Hinzufügen einer Schicht springt die Temperaturanzeige in der Simulation nicht sofort auf den neuen Wert. Begründe, warum man mit dem Ablesen warten muss.",
+       "e": [
+        "direkt nach der Änderung ist der Boden nicht im Strahlungsgleichgewicht: Er erhält mehr Energie, als er abgibt",
+        "er erwärmt sich allmählich, bis Aufnahme und Abgabe wieder gleich sind",
+        "gesucht ist die Gleichgewichtstemperatur, also erst ablesen, wenn sich die Anzeige nicht mehr ändert",
+        "weil die Anzeige etwas schwankt, besser mehrmals ablesen und mitteln"
+       ]
+      },
+      {
+       "id": "c2-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Eine Gruppe stellt fest: Mit zwei vollständig absorbierenden Schichten wird es am Boden noch deutlich wärmer als mit einer. Erkläre dieses Ergebnis.",
+       "e": [
+        "jede Schicht absorbiert die Wärmestrahlung von unten und strahlt nach oben und nach unten ab",
+        "die obere Schicht strahlt einen Teil zur unteren zurück, die untere wird dadurch wärmer und strahlt mehr zum Boden",
+        "der Boden erhält insgesamt mehr Wärmestrahlung und muss wärmer werden, bis er wieder so viel abgibt, wie er aufnimmt",
+        "übertragen: Mehr Treibhausgas wirkt ähnlich wie mehr absorbierende Schichten"
+       ]
+      },
+      {
+       "id": "c2-a-x-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Eine Schülerin sagt: „Die Simulation beweist, dass es den Treibhauseffekt gibt.“ Beurteile diese Aussage.",
+       "e": [
+        "nicht haltbar: Die Simulation rechnet nur das aus, was in ihr programmiert ist (Modell)",
+        "sie veranschaulicht den Vorgang und zeigt, was aus den Annahmen folgt",
+        "belegt wird der Treibhauseffekt durch Messungen, z. B. die gemessene Wärmestrahlung aus der Atmosphäre am Boden und die Temperatur der Erde von $15\\,°\\mathrm{C}$ statt $-18\\,°\\mathrm{C}$",
+        "Urteil: gutes Werkzeug zum Verstehen, kein Beweis"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Treibhauseffekt",
+   "titel": "Zusätzlicher Treibhauseffekt",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen dem natürlichen und dem zusätzlichen Treibhauseffekt.",
+       "e": [
+        "natürlich: Treibhausgase, die ohne den Menschen in der Luft sind (vor allem Wasserdampf, CO₂ mit etwa $280\\,\\mathrm{ppm}$), heben die Temperatur von $-18\\,°\\mathrm{C}$ auf $15\\,°\\mathrm{C}$",
+        "zusätzlich (menschengemacht): Der Mensch erhöht den Anteil von CO₂, Methan und Lachgas",
+        "dadurch wird mehr Wärmestrahlung absorbiert und zurückgestrahlt, die Temperatur steigt über den natürlichen Wert hinaus"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Zuordnen",
+       "k": "FW",
+       "f": "Nenne zu CO₂, Methan und Lachgas je eine Quelle, durch die der Mensch ihren Anteil in der Luft erhöht.",
+       "e": [
+        "CO₂: Verbrennen von Kohle, Erdöl und Erdgas (Kraftwerke, Verkehr, Heizungen); auch Abholzen und Zementherstellung",
+        "Methan: Rinderhaltung (Verdauung), Reisfelder, Mülldeponien, Lecks bei der Förderung von Erdgas",
+        "Lachgas: Düngen mit Stickstoffdünger in der Landwirtschaft"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe die Wirkungskette vom Verbrennen von Kohle in einem Kraftwerk bis zur Erwärmung der Erdoberfläche.",
+       "e": [
+        "der Kohlenstoff der Kohle verbindet sich mit Sauerstoff zu CO₂, das in die Luft gelangt; die CO₂-Konzentration steigt",
+        "mehr CO₂ absorbiert mehr Wärmestrahlung des Bodens und strahlt einen Teil zum Boden zurück",
+        "die Erde gibt weniger Energie ins All ab, als sie von der Sonne aufnimmt",
+        "sie erwärmt sich, bis sie wieder so viel abgibt, wie sie aufnimmt – neues Gleichgewicht bei höherer Temperatur"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "Eine Milchkuh stößt im Jahr etwa $120\\,\\mathrm{kg}$ Methan aus. Über 100 Jahre wirkt Methan je Kilogramm etwa 28-mal so stark wie CO₂. Berechne, welcher Menge CO₂ das entspricht.",
+       "e": [
+        "Ergebnis: etwa $3{,}4\\,\\mathrm{t}$ CO₂ im Jahr",
+        "$120\\,\\mathrm{kg} \\cdot 28 = 3\\,360\\,\\mathrm{kg}$",
+        "zum Vergleich: knapp die Hälfte des CO₂-Ausstoßes eines Menschen in Deutschland (etwa $7\\,\\mathrm{t}$)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „CO₂ macht nur $0{,}04\\,\\%$ der Luft aus. So wenig kann das Klima nicht verändern.“",
+       "e": [
+        "nicht haltbar: Entscheidend ist nicht der Anteil, sondern ob ein Gas Wärmestrahlung absorbiert",
+        "Stickstoff und Sauerstoff (99 % der Luft) lassen Wärmestrahlung fast ungehindert durch, CO₂ absorbiert sie stark",
+        "außerdem ist der Anteil seit der Industrialisierung um etwa die Hälfte gestiegen (von $280\\,\\mathrm{ppm}$ auf etwa $425\\,\\mathrm{ppm}$)",
+        "Vergleich: Auch eine winzige Menge Tinte färbt ein Glas Wasser"
+       ],
+       "fv": "Die Wirkung eines Gases hängt nur von seinem Anteil an der Luft ab."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Durch das Ozonloch kommt mehr Sonnenstrahlung auf die Erde, deshalb wird es wärmer.“ Erläutere den Fehler.",
+       "e": [
+        "die Ozonschicht hält vor allem UV-Strahlung ab; das Ozonloch lässt mehr UV-Strahlung durch, was Haut und Augen schadet",
+        "die Erwärmung hat eine andere Ursache: Mehr Treibhausgase absorbieren mehr Wärmestrahlung des Bodens",
+        "Ozonloch und Treibhauseffekt sind zwei verschiedene Umweltprobleme (verbindend nur: FCKW waren auch Treibhausgase)"
+       ],
+       "fv": "Ozonloch und Treibhauseffekt werden verwechselt."
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Vergleichen",
+       "k": "FW",
+       "f": "Ein Kühlturm gibt Wasserdampf ab, ein Schornstein CO₂. Begründe, warum das CO₂ das Klima viel länger beeinflusst als der Wasserdampf.",
+       "e": [
+        "Wasserdampf bleibt im Mittel nur gut eine Woche in der Luft, dann regnet er aus; wie viel Wasserdampf die Luft enthält, bestimmt im Wesentlichen ihre Temperatur",
+        "zusätzliches CO₂ bleibt dagegen Jahrhunderte in der Luft (ein Teil noch viel länger), es reichert sich an",
+        "deshalb verändert der Wasserdampf aus dem Kühlturm den Treibhauseffekt praktisch nicht, das CO₂ aber dauerhaft"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Angenommen, die CO₂-Konzentration würde plötzlich verdoppelt. Sage begründet vorher, wie sich die Wärmestrahlung, die die Erde ins All abgibt, direkt danach und nach vielen Jahrzehnten verhält.",
+       "e": [
+        "direkt danach: Sie nimmt ab, weil mehr Wärmestrahlung absorbiert und zum Boden zurückgestrahlt wird",
+        "die Erde nimmt mehr Energie auf, als sie abgibt, und erwärmt sich",
+        "ein wärmerer Boden strahlt mehr ab: Die Abstrahlung ins All steigt wieder",
+        "nach vielen Jahrzehnten ist sie wieder genauso groß wie die aufgenommene Sonnenstrahlung – nur bei höherer Temperatur"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile das Argument: „CO₂ absorbiert die Wärmestrahlung schon heute fast vollständig. Mehr CO₂ kann also nichts mehr bewirken.“",
+       "e": [
+        "nicht haltbar, auch wenn es plausibel klingt",
+        "das absorbierende CO₂ strahlt die Energie wieder ab; die Strahlung wird auf dem Weg nach oben viele Male absorbiert und wieder ausgesandt – mehr CO₂ wirkt wie mehr Schichten im Schichtenmodell, der Boden wird wärmer",
+        "nur in der Mitte des Absorptionsbereichs ist die Absorption fast vollständig, an den Rändern nimmt sie mit mehr CO₂ weiter zu",
+        "Messungen bestätigen das: Satelliten messen weniger Abstrahlung ins All genau im Bereich, den CO₂ absorbiert"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Methan bleibt nur etwa 12 Jahre in der Luft, CO₂ Jahrhunderte. Beurteile, ob die Angabe „Methan wirkt 28-mal so stark wie CO₂“ ein fairer Vergleich ist.",
+       "e": [
+        "der Faktor 28 gilt für einen Zeitraum von 100 Jahren; über 20 Jahre betrachtet wirkt Methan etwa 80-mal so stark",
+        "Grund: Methan wirkt sehr stark, ist aber nach einigen Jahrzehnten großteils abgebaut, CO₂ wirkt schwächer, aber sehr lange",
+        "der Faktor hängt also vom gewählten Zeitraum ab – ein einzelner Faktor ist eine Vereinfachung",
+        "Folgerung: Weniger Methan bremst die Erwärmung schnell, weniger CO₂ wirkt dauerhaft – beides zählt"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Seit der Industrialisierung ist die CO₂-Konzentration um etwa $50\\,\\%$ gestiegen, die Temperatur nur von etwa $288\\,\\mathrm{K}$ auf $289\\,\\mathrm{K}$, also um weniger als $1\\,\\%$. Beurteile die Folgerung: „Die Wirkung des CO₂ ist also winzig.“",
+       "e": [
+        "nicht haltbar: Prozentangaben für Temperaturen sagen nichts über die Folgen; entscheidend ist die Änderung in Kelvin",
+        "gut $1\\,\\mathrm{K}$ im weltweiten Mittel ist viel: Zwischen der letzten Eiszeit und heute liegen nur etwa $5$ bis $7\\,\\mathrm{K}$",
+        "die Erwärmung ist zudem noch nicht abgeschlossen (die Ozeane erwärmen sich verzögert)",
+        "der Vergleich zweier Prozentwerte verschiedener Größen ist hier nicht sinnvoll"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Begründe, warum die Erwärmung durch zusätzliches CO₂ nicht sofort, sondern erst über Jahrzehnte verzögert eintritt.",
+       "e": [
+        "die zusätzliche Energie (heute etwa $1\\,\\mathrm{W}$ je Quadratmeter) geht zu rund $90\\,\\%$ in die Ozeane",
+        "Wasser hat eine große spezifische Wärmekapazität, und die Ozeane haben eine riesige Masse – sie erwärmen sich nur langsam",
+        "solange die Ozeane nachziehen, ist die Erde noch nicht im neuen Strahlungsgleichgewicht",
+        "Folge: Ein Teil der Erwärmung durch das bisher ausgestoßene CO₂ ist noch nicht eingetreten"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c3-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane, wie du mit der PhET-Simulation „Treibhauseffekt“ untersuchst, wie die Bodentemperatur von der Konzentration der Treibhausgase abhängt.",
+       "e": [
+        "veränderte Größe: Konzentration der Treibhausgase (Regler von „wenig“ bis „viel“ in mehreren Stufen)",
+        "gleich halten: Wolken (z. B. ausgeschaltet), Sonnenlicht, Zeitpunkt bzw. Eisflächen",
+        "nach jeder Einstellung warten, bis das Thermometer ruhig steht, dann ablesen",
+        "Tabelle anlegen, Temperatur über Konzentration auftragen und den Zusammenhang beschreiben"
+       ]
+      },
+      {
+       "id": "c3-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Für die Einstellung „2020“ lesen zwei Gruppen $14{,}4\\,°\\mathrm{C}$ und $15{,}3\\,°\\mathrm{C}$ ab. Erläutere mögliche Ursachen für den Unterschied.",
+       "e": [
+        "die Anzeige schwankt auch im Gleichgewicht etwas, weil die Simulation mit einzelnen Photonen rechnet",
+        "eine Gruppe hat eventuell abgelesen, bevor sich das Gleichgewicht eingestellt hatte",
+        "verschiedene Einstellungen, z. B. Wolken an oder aus",
+        "Abhilfe: warten, mehrmals ablesen und mitteln; ein Unterschied von etwa $1\\,\\mathrm{K}$ liegt im Rahmen der Ablesegenauigkeit"
+       ]
+      },
+      {
+       "id": "c3-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "In der Simulation steigt die Temperatur von 1750 bis 1950 kaum, von 1950 bis 2020 deutlich. Erläutere, wie dieses Ergebnis zu den CO₂-Konzentrationen passt.",
+       "e": [
+        "1750 etwa $280\\,\\mathrm{ppm}$, 1950 etwa $310\\,\\mathrm{ppm}$, 2020 etwa $415\\,\\mathrm{ppm}$",
+        "bis 1950 stieg die Konzentration nur um etwa $30\\,\\mathrm{ppm}$, danach in 70 Jahren um gut $100\\,\\mathrm{ppm}$",
+        "mehr Treibhausgas bedeutet mehr absorbierte und zurückgestrahlte Wärmestrahlung, also eine höhere Gleichgewichtstemperatur",
+        "die Simulation passt damit zum steilen Anstieg der Emissionen nach 1950"
+       ]
+      },
+      {
+       "id": "c3-a-x-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile, ob man mit dieser Simulation vorhersagen kann, um wie viel Kelvin sich die Erde bis zum Jahr 2100 erwärmt.",
+       "e": [
+        "nein: Die Simulation zeigt nur das Prinzip mit wenigen Einstellungen",
+        "es fehlen z. B. Ozeane und ihre Trägheit, Rückkopplungen (Wasserdampf, Eis), Jahreszeiten und Regionen",
+        "außerdem hängt die Erwärmung bis 2100 davon ab, wie viel CO₂ die Menschen noch ausstoßen – das kann keine Simulation vorab wissen",
+        "dafür nutzt man aufwendige Klimamodelle mit verschiedenen Annahmen (Szenarien)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Klimawandel",
+   "titel": "CO₂- und Temperaturdaten auswerten",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Beschreibe zwei Merkmale der Keeling-Kurve, die die CO₂-Konzentration auf dem Mauna Loa (Hawaii) seit 1958 zeigt.",
+       "e": [
+        "langfristig steigt die Konzentration stetig, von gut $310\\,\\mathrm{ppm}$ (1958) auf etwa $425\\,\\mathrm{ppm}$ (2025)",
+        "der Anstieg wird mit der Zeit steiler: Die Zunahme pro Jahr wächst",
+        "jedes Jahr schwankt die Kurve um einige ppm (Zickzack): Höchstwert im Mai, Tiefstwert im Herbst"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "In Temperaturdiagrammen ist oft nicht die Temperatur selbst aufgetragen, sondern die Abweichung vom Mittelwert 1951–1980. Erläutere, was ein Wert von $+1{,}0\\,\\mathrm{K}$ für ein Jahr bedeutet.",
+       "e": [
+        "das Jahr war um $1{,}0\\,\\mathrm{K}$ wärmer als der Mittelwert der Jahre 1951–1980",
+        "es ist kein Temperaturwert in °C, sondern ein Unterschied zu einem Vergleichszeitraum",
+        "Vorteil: Man kann Orte mit sehr verschiedenen Temperaturen zusammenfassen und vergleicht nur die Veränderung",
+        "negative Werte bedeuten: kälter als der Vergleichszeitraum"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie man mit Eisbohrkernen aus der Antarktis die CO₂-Konzentration früherer Zeiten bestimmt.",
+       "e": [
+        "Schnee wird jedes Jahr zu einer neuen Schicht zusammengepresst; dabei schließt das Eis kleine Luftbläschen ein",
+        "man bohrt einen Eiskern, bestimmt das Alter jeder Schicht (z. B. durch Abzählen der Jahresschichten und weitere Methoden)",
+        "die Luft in den Bläschen wird im Labor auf ihren CO₂-Gehalt untersucht",
+        "so reichen die Messwerte etwa $800\\,000$ Jahre zurück"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "Die CO₂-Konzentration stieg von etwa $317\\,\\mathrm{ppm}$ im Jahr 1960 auf etwa $425\\,\\mathrm{ppm}$ im Jahr 2025. Berechne die mittlere Zunahme pro Jahr.",
+       "e": [
+        "Ergebnis: etwa $1{,}7\\,\\mathrm{ppm}$ pro Jahr",
+        "Zunahme: $425\\,\\mathrm{ppm} - 317\\,\\mathrm{ppm} = 108\\,\\mathrm{ppm}$ in $65$ Jahren",
+        "$\\frac{108\\,\\mathrm{ppm}}{65\\,\\mathrm{a}} \\approx 1{,}66\\,\\mathrm{ppm/a}$",
+        "das ist ein Mittelwert: Heute beträgt die Zunahme etwa $2{,}5\\,\\mathrm{ppm}$ pro Jahr, in den 1960er-Jahren unter $1\\,\\mathrm{ppm}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Lena liest ab: 1960 etwa $317\\,\\mathrm{ppm}$, 2020 etwa $414\\,\\mathrm{ppm}$ und folgert: „Die CO₂-Konzentration hat sich fast verdoppelt, das sind fast $100\\,\\%$ mehr.“ Erläutere ihren Fehler.",
+       "e": [
+        "sie verwechselt die Zunahme in ppm mit der Zunahme in Prozent",
+        "die Zunahme beträgt $97\\,\\mathrm{ppm}$, also fast $100\\,\\mathrm{ppm}$",
+        "bezogen auf den Ausgangswert: $\\frac{97}{317} \\approx 0{,}31$, also etwa $31\\,\\%$ mehr",
+        "verdoppelt wäre sie erst bei etwa $634\\,\\mathrm{ppm}$"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Bestimme, in welchem Jahr die CO₂-Konzentration den doppelten vorindustriellen Wert von $560\\,\\mathrm{ppm}$ erreichen würde, wenn sie ab 2025 ($425\\,\\mathrm{ppm}$) gleichmäßig um $2{,}5\\,\\mathrm{ppm}$ pro Jahr steigt.",
+       "e": [
+        "Ergebnis: etwa im Jahr 2079",
+        "es fehlen $560 - 425 = 135\\,\\mathrm{ppm}$",
+        "$\\frac{135\\,\\mathrm{ppm}}{2{,}5\\,\\mathrm{ppm/a}} = 54$ Jahre, $2025 + 54 = 2079$",
+        "Annahme gleichbleibende Zunahme: Steigt die Zunahme weiter, wird der Wert früher erreicht; sinken die Emissionen, später oder gar nicht"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Ein Diagramm zeigt die CO₂-Konzentration und die Temperaturabweichung seit 1880 mit zwei verschiedenen Hochachsen links und rechts. Erläutere, warum man daraus nicht ablesen kann, welche der beiden Größen „stärker“ gestiegen ist.",
+       "e": [
+        "jede Kurve hat ihre eigene Achse mit eigener Einteilung und eigener Einheit",
+        "wie steil eine Kurve aussieht, hängt davon ab, wie die Achse gewählt wurde – man kann sie beliebig strecken",
+        "ablesen kann man den gemeinsamen Verlauf (beide steigen, seit etwa 1960 besonders schnell)",
+        "für einen Vergleich der Stärke braucht man Zahlenwerte, z. B. Zunahme in ppm und in K"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Begründe, warum man die CO₂-Konzentration auf dem Vulkan Mauna Loa in $3\\,400\\,\\mathrm{m}$ Höhe mitten im Pazifik misst und nicht in einer Großstadt.",
+       "e": [
+        "in einer Stadt schwankt der Messwert stark durch Verkehr, Heizungen und Industrie in der Nähe",
+        "solche örtlichen Einflüsse verdecken den weltweiten Wert",
+        "auf dem Berg im Pazifik ist die Luft gut durchmischt und weit von großen Quellen entfernt – der Wert ist für die ganze Erde aussagekräftig",
+        "Kontrolle: Andere entlegene Stationen (z. B. am Südpol) zeigen denselben Anstieg"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Von etwa 1940 bis 1970 stieg die mittlere Temperatur der Erde kaum, obwohl die CO₂-Konzentration zunahm. Beurteile die Folgerung: „Damit ist bewiesen, dass CO₂ keinen Einfluss auf die Temperatur hat.“",
+       "e": [
+        "nicht haltbar: CO₂ ist nicht der einzige Einfluss auf die Temperatur",
+        "in dieser Zeit stießen Industrie und Kraftwerke viel Schwefel aus; die Schwebteilchen reflektierten Sonnenlicht und kühlten",
+        "dazu kommen natürliche Schwankungen über einige Jahre",
+        "über den ganzen Zeitraum seit 1880 passen CO₂-Anstieg und Erwärmung gut zusammen; ein kurzer Abschnitt widerlegt den Zusammenhang nicht"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Darstellung beurteilen",
+       "k": "EG",
+       "f": "In einem Internetbeitrag zeigt ein Diagramm nur die Jahre 1998 bis 2012, die Temperaturkurve verläuft darin fast waagerecht. Beurteile, ob dieses Diagramm zeigt, dass die Erwärmung aufgehört hat.",
+       "e": [
+        "nicht haltbar: 15 Jahre sind zu kurz, um einen Klimatrend sicher zu erkennen; einzelne Jahre schwanken um einige Zehntel Kelvin",
+        "der Startpunkt 1998 ist ein ungewöhnlich warmes Jahr (starkes El-Niño-Jahr) – so wirkt der Anstieg danach flach",
+        "die Jahre nach 2012 waren deutlich wärmer, mehrere stellten neue Rekorde auf (z. B. 2016, 2023, 2024)",
+        "Lehre: Bei Diagrammen auf den gewählten Zeitraum und den Startpunkt achten"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Vergleichen",
+       "k": "EG",
+       "f": "Am Ende der letzten Eiszeit stieg die CO₂-Konzentration laut Eisbohrkernen in etwa $7\\,000$ Jahren um etwa $80\\,\\mathrm{ppm}$. Vergleiche mit dem heutigen Anstieg und beurteile, was dieser Vergleich zeigt.",
+       "e": [
+        "damals: $\\frac{80\\,\\mathrm{ppm}}{7\\,000\\,\\mathrm{a}} \\approx 0{,}011\\,\\mathrm{ppm}$ pro Jahr; heute etwa $2{,}5\\,\\mathrm{ppm}$ pro Jahr",
+        "der heutige Anstieg ist also mehr als 200-mal so schnell",
+        "solch schnelle Änderungen kommen in den natürlichen Schwankungen der Eiszeiten nicht vor – ein Hinweis auf eine neue Ursache",
+        "Folge: Ökosysteme und Menschen haben viel weniger Zeit, sich anzupassen"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Wenn die Menschheit ab jetzt jedes Jahr genauso viel CO₂ ausstößt wie heute, bleibt die CO₂-Konzentration in der Luft gleich.“",
+       "e": [
+        "nicht haltbar: Jedes Jahr kommt CO₂ hinzu, etwa die Hälfte davon bleibt in der Luft",
+        "die Konzentration stiege also weiter, ungefähr gleichmäßig um etwa $2{,}5\\,\\mathrm{ppm}$ pro Jahr",
+        "Vergleich Badewanne: Läuft mehr Wasser zu als ab, steigt der Pegel, auch wenn der Zufluss gleich bleibt",
+        "die Konzentration bleibt erst gleich, wenn der Ausstoß so weit sinkt, wie Ozeane und Pflanzen aufnehmen"
+       ],
+       "fv": "Gleichbleibender Ausstoß wird mit gleichbleibender Konzentration verwechselt."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Klimawandel",
+   "titel": "Belege für den menschengemachten Klimawandel",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie man naturwissenschaftlich prüft, ob eine vermutete Ursache, zum Beispiel eine stärkere Sonne, die Erwärmung erklären kann.",
+       "e": [
+        "Hypothese aufstellen: „Die Sonne ist die Ursache.“",
+        "daraus eine überprüfbare Vorhersage ableiten: Dann müsste die Strahlungsleistung der Sonne gestiegen sein",
+        "mit Messdaten vergleichen: Seit etwa 1980 hat die Sonnenstrahlung nicht zugenommen, die Temperatur aber deutlich",
+        "widersprechen die Daten der Vorhersage, wird die Hypothese verworfen; passen sie, wird sie gestützt"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was gemeint ist, wenn man sagt, das zusätzliche CO₂ in der Luft trage einen „Fingerabdruck“ von Kohle, Erdöl und Erdgas.",
+       "e": [
+        "fossile Brennstoffe sind aus Pflanzen entstanden und Millionen Jahre alt",
+        "sie enthalten kein radioaktives ¹⁴C mehr (längst zerfallen) und wenig ¹³C (Pflanzen nehmen bevorzugt ¹²C auf)",
+        "genau diese Veränderung misst man im CO₂ der Luft: Die Anteile von ¹⁴C und ¹³C sinken",
+        "das verrät die Herkunft des zusätzlichen CO₂ wie ein Fingerabdruck den Täter"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Zuordnen",
+       "k": "FW",
+       "f": "Nenne drei natürliche Ursachen, die das Klima der Erde in der Vergangenheit verändert haben.",
+       "e": [
+        "Schwankungen der Sonnenstrahlung",
+        "große Vulkanausbrüche (meist kurzzeitige Abkühlung)",
+        "langsame Veränderungen der Erdbahn und der Neigung der Erdachse (Wechsel von Eiszeiten und Warmzeiten)",
+        "über Millionen Jahre auch die Lage der Kontinente"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Ein Diagramm zeigt seit 1950 die Strahlungsleistung der Sonne und die mittlere Temperatur der Erde. Die Sonnenkurve schwankt im 11-Jahres-Rhythmus um einen fast gleichbleibenden Wert, die Temperaturkurve steigt. Erläutere, was das Diagramm über die Ursache der Erwärmung aussagt.",
+       "e": [
+        "die Sonne zeigt keinen steigenden Trend, seit etwa 1980 eher einen leicht sinkenden",
+        "eine Größe ohne Trend kann einen deutlichen Anstieg nicht erklären",
+        "die Sonne scheidet als Hauptursache der Erwärmung aus",
+        "die 11-jährige Schwankung der Sonne ist nur als kleine Welle in der Temperatur zu erkennen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Der CO₂-Anstieg kommt daher, dass immer mehr Menschen auf der Erde leben und CO₂ ausatmen.“",
+       "e": [
+        "nicht haltbar: Der Kohlenstoff im ausgeatmeten CO₂ stammt aus der Nahrung",
+        "die Nahrung stammt aus Pflanzen (direkt oder über Tiere), die dieses CO₂ kurz vorher aus der Luft aufgenommen haben",
+        "Atmung ist ein Kreislauf ohne zusätzliches CO₂; anders als beim Verbrennen fossiler Brennstoffe, deren Kohlenstoff seit Millionen Jahren gespeichert war",
+        "Gegenprobe: Ausgeatmetes CO₂ hat den gleichen ¹⁴C-Anteil wie die Luft, kein fossiler Fingerabdruck"
+       ],
+       "fv": "Jede CO₂-Abgabe wird gleich behandelt, ohne nach der Herkunft des Kohlenstoffs zu fragen."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Seit Beginn der Industrialisierung ist das Meerwasser an der Oberfläche saurer geworden (pH-Wert von etwa $8{,}2$ auf $8{,}1$). Erläutere, was dieser Befund über die Herkunft des zusätzlichen CO₂ in der Luft aussagt.",
+       "e": [
+        "CO₂ löst sich in Wasser und bildet Kohlensäure – das Meer wird saurer",
+        "der Befund zeigt: Die Ozeane nehmen CO₂ auf, sie sind eine Senke",
+        "würde das zusätzliche CO₂ aus dem Meer stammen (z. B. weil warmes Wasser CO₂ abgibt), müsste der Säuregehalt sinken",
+        "das zusätzliche CO₂ muss also aus einer anderen Quelle kommen – passend zu den Emissionen der Menschen"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Nach dem Ausbruch des Vulkans Pinatubo 1991 sank die mittlere Temperatur der Erde etwa zwei Jahre lang um bis zu $0{,}5\\,\\mathrm{K}$, obwohl Vulkane auch CO₂ ausstoßen. Erkläre diesen Befund.",
+       "e": [
+        "der Vulkan schleuderte viel Schwefel in große Höhe; daraus bildeten sich winzige Tröpfchen, die Sonnenlicht ins All reflektieren",
+        "dadurch erreichte weniger Sonnenstrahlung den Boden – Abkühlung",
+        "das CO₂ des Vulkans ist im Vergleich zum Ausstoß der Menschen sehr klein und spielt kaum eine Rolle",
+        "die Tröpfchen sinken in wenigen Jahren ab, danach ging die Erwärmung weiter; die Abkühlung war vorher mit Klimamodellen vorhergesagt worden"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Sage begründet vorher, ob sich die Nächte oder die Tage stärker erwärmen sollten, wenn die Ursache mehr CO₂ ist – und wie es wäre, wenn die Sonne stärker strahlen würde.",
+       "e": [
+        "mehr CO₂: Die Rückstrahlung aus der Atmosphäre wirkt Tag und Nacht; nachts bremst sie das Auskühlen – die Nächte erwärmen sich besonders",
+        "stärkere Sonne: Sie wirkt nur am Tag – die Tage müssten sich stärker erwärmen",
+        "Messungen: Die nächtlichen Tiefstwerte sind seit 1950 im Mittel stärker gestiegen als die Höchstwerte am Tag",
+        "der Befund passt zu den Treibhausgasen als Ursache, nicht zur Sonne"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Messungen zeigen: Die untere Atmosphäre erwärmt sich, die Luftschicht in etwa $15$ bis $50\\,\\mathrm{km}$ Höhe (Stratosphäre) kühlt sich dagegen ab. Beurteile, ob dieser Befund eher zur Sonne oder zu den Treibhausgasen als Ursache passt.",
+       "e": [
+        "eine stärkere Sonne würde alle Schichten der Atmosphäre erwärmen, auch die oberen",
+        "mehr Treibhausgase halten die Wärmestrahlung weiter unten zurück; nach oben gelangt weniger Energie",
+        "das CO₂ in der dünnen Stratosphäre strahlt zudem mehr Energie ins All ab – sie kühlt",
+        "Urteil: Der Befund passt zu den Treibhausgasen und spricht gegen die Sonne (der Abbau der Ozonschicht trägt zur Abkühlung ebenfalls bei)"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Dass der Klimawandel menschengemacht ist, ist nur eine Theorie. Beweisen kann man das nicht.“",
+       "e": [
+        "in den Naturwissenschaften ist eine Theorie kein Vermuten, sondern eine durch viele Messungen gut bestätigte Erklärung",
+        "für den Menschen als Ursache sprechen viele voneinander unabhängige Belege: Isotope (¹³C, ¹⁴C), sinkender Sauerstoffanteil, ausgestoßene Mengen, saurere Ozeane, Abkühlung der Stratosphäre",
+        "die anderen möglichen Ursachen (Sonne, Vulkane, natürliche Schwankungen) wurden geprüft und passen nicht zu den Daten",
+        "Urteil: Ein Beweis wie in der Mathematik ist nicht möglich, aber alle Belege passen zusammen – der Weltklimarat nennt den Einfluss des Menschen „eindeutig“"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Am Ende früherer Eiszeiten stieg zuerst die Temperatur in der Antarktis und erst einige Jahrhunderte später das CO₂. Beurteile die Folgerung: „Also ist CO₂ nicht die Ursache, sondern die Folge der Erwärmung.“",
+       "e": [
+        "damals stieß eine Änderung der Erdbahn die Erwärmung an; das wärmere Meer gab CO₂ ab, das die Erwärmung weiter verstärkte (Rückkopplung)",
+        "CO₂ kann also Folge und Ursache zugleich sein",
+        "heute ist die Reihenfolge eine andere: Das CO₂ steigt zuerst, und zwar durch die Menschen (Isotope, Mengen)",
+        "Urteil: Die Folgerung ist nicht haltbar; die Eiszeitdaten zeigen sogar, wie stark CO₂ die Temperatur beeinflusst"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Klimamodelle, die nur natürliche Einflüsse (Sonne, Vulkane) enthalten, zeigen seit 1950 keine Erwärmung; mit den Treibhausgasen des Menschen stimmen sie mit den Messungen überein. Beurteile, wie stark dieses Argument ist.",
+       "e": [
+        "stark: Die gemessene Erwärmung lässt sich nur erklären, wenn man die Treibhausgase einbezieht",
+        "Einschränkung: Das Argument ist nur so gut wie die Modelle selbst",
+        "die Modelle wurden aber geprüft, z. B. an der vorhergesagten Abkühlung nach dem Pinatubo-Ausbruch und an vergangenen Klimaänderungen",
+        "Urteil: Zusammen mit den unabhängigen Messbelegen (Isotope, Sauerstoff) ein überzeugendes Argument"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Klimawandel",
+   "titel": "Folgen, Rückkopplungen, Kippelemente",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen einer verstärkenden und einer abschwächenden Rückkopplung im Klimasystem.",
+       "e": [
+        "verstärkend: Die Folge einer Erwärmung verstärkt die Erwärmung weiter, z. B. schmelzendes Eis legt dunkle Flächen frei, die mehr Sonnenlicht absorbieren",
+        "abschwächend: Die Folge wirkt der Erwärmung entgegen",
+        "wichtigstes Beispiel: Eine wärmere Erde strahlt mehr Wärmestrahlung ab – das begrenzt jede Erwärmung auf ein neues Gleichgewicht"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere am Beispiel des Eisschilds auf Grönland, was man unter einem Kippelement versteht.",
+       "e": [
+        "ein Kippelement ändert sich ab einer bestimmten Erwärmung (Schwelle) von selbst immer weiter und lässt sich kaum zurückholen",
+        "Grönland: Schmilzt das Eis, sinkt seine Oberfläche in tiefere, wärmere Luftschichten – es schmilzt noch schneller",
+        "ist die Schwelle überschritten, schmilzt der Eisschild über Jahrhunderte bis Jahrtausende weiter, auch wenn die Erwärmung nicht mehr zunimmt",
+        "vollständig geschmolzen würde er den Meeresspiegel um etwa $7\\,\\mathrm{m}$ heben"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe die Wirkungskette, durch die häufigere Waldbrände die Erwärmung verstärken können.",
+       "e": [
+        "Erwärmung → mehr Hitze und Trockenheit → mehr und größere Waldbrände",
+        "beim Brand wird der im Holz gespeicherte Kohlenstoff als CO₂ frei",
+        "verbrannter Wald nimmt zunächst kein CO₂ mehr auf",
+        "mehr CO₂ verstärkt den zusätzlichen Treibhauseffekt → weitere Erwärmung (verstärkende Rückkopplung)"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Abschätzen",
+       "k": "FW",
+       "f": "Der Meeresspiegel steigt zurzeit um etwa $4\\,\\mathrm{mm}$ pro Jahr. Berechne den Anstieg von 2025 bis 2100, wenn diese Rate gleich bleibt.",
+       "e": [
+        "Ergebnis: etwa $30\\,\\mathrm{cm}$",
+        "$75\\,\\mathrm{a} \\cdot 4\\,\\mathrm{mm/a} = 300\\,\\mathrm{mm}$",
+        "die Rate ist aber in den letzten Jahrzehnten gestiegen; Prognosen für 2100 reichen je nach Ausstoß von etwa $30\\,\\mathrm{cm}$ bis etwa $1\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wenn das Eis am Nordpol schmilzt, werden die Küsten überflutet.“",
+       "e": [
+        "direkt nicht haltbar: Das Eis am Nordpol ist Meereis, es schwimmt und verdrängt schon so viel Wasser, wie es wiegt – sein Schmelzen hebt den Meeresspiegel fast nicht",
+        "indirekt ist ein Zusammenhang da: Ohne Meereis absorbiert das dunkle Wasser mehr Sonnenlicht, die Arktis erwärmt sich stärker",
+        "das beschleunigt das Schmelzen des Eises an Land (Grönland), und das hebt den Meeresspiegel",
+        "Urteil: falsch begründet, aber nicht harmlos"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Im Klimasystem gibt es nur verstärkende Rückkopplungen, deshalb wird es immer schlimmer.“ Erläutere seinen Fehler.",
+       "e": [
+        "es gibt auch abschwächende Rückkopplungen",
+        "die wichtigste: Eine wärmere Erde gibt mehr Wärmestrahlung ab, das bremst jede Erwärmung",
+        "weitere: Mehr CO₂ lässt Pflanzen etwas stärker wachsen, mehr CO₂ in der Luft wird auch stärker von den Ozeanen aufgenommen",
+        "richtig ist: Die verstärkenden Rückkopplungen machen die Erwärmung größer, als sie durch das CO₂ allein wäre"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Der Nordatlantikstrom bringt warmes Wasser nach Europa. Im Norden kühlt das salzige Wasser ab, wird dichter und sinkt in die Tiefe, was die Strömung antreibt. Begründe, warum Schmelzwasser aus Grönland diese Strömung zu einem Kippelement macht.",
+       "e": [
+        "Schmelzwasser ist Süßwasser; es verdünnt das salzige Meerwasser, die Dichte sinkt",
+        "weniger dichtes Wasser sinkt schlechter ab – der Antrieb der Strömung wird schwächer",
+        "eine schwächere Strömung bringt weniger salziges Wasser nach Norden, das Wasser dort wird noch salzärmer – die Abschwächung verstärkt sich selbst",
+        "ab einer Schwelle könnte die Strömung stark zurückgehen; Folge wäre u. a. ein deutlich veränderter Wärmetransport nach Nordeuropa"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Grönland verliert zurzeit etwa $270$ Milliarden Tonnen Eis pro Jahr, die Ozeane haben eine Fläche von etwa $360$ Millionen $\\mathrm{km^2}$. Bestimme, um wie viel der Meeresspiegel dadurch pro Jahr steigt.",
+       "e": [
+        "Ergebnis: etwa $0{,}75\\,\\mathrm{mm}$ pro Jahr",
+        "Schmelzwasser: $270 \\cdot 10^{9}\\,\\mathrm{t}$ entsprechen $2{,}7 \\cdot 10^{11}\\,\\mathrm{m^3}$ Wasser (1 t Wasser hat $1\\,\\mathrm{m^3}$)",
+        "Fläche: $360 \\cdot 10^{6}\\,\\mathrm{km^2} = 3{,}6 \\cdot 10^{14}\\,\\mathrm{m^2}$",
+        "$\\Delta h = \\frac{2{,}7 \\cdot 10^{11}\\,\\mathrm{m^3}}{3{,}6 \\cdot 10^{14}\\,\\mathrm{m^2}} = 0{,}00075\\,\\mathrm{m}$, also knapp ein Fünftel des heutigen Anstiegs von etwa $4\\,\\mathrm{mm}$ pro Jahr"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Falls ein Kippelement kippt, senken wir eben die Temperatur wieder – dann kippt es zurück.“",
+       "e": [
+        "nicht haltbar: Kippelemente kehren nicht auf demselben Weg zurück",
+        "Beispiel Grönland: Ist das Eis einmal abgeschmolzen, liegt die Oberfläche tiefer und ist wärmer; für das Wiederentstehen bräuchte man eine viel niedrigere Temperatur als vorher",
+        "außerdem dauert das Wiederaufbauen sehr lange (Jahrtausende), das Abschmelzen viel kürzer",
+        "Urteil: Ein Kippen ist praktisch nicht umkehrbar – deshalb versucht man, die Schwellen gar nicht erst zu überschreiten"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Vernetzen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Kippelemente sind unabhängig voneinander. Kippt eines, betrifft das nur seine eigene Region.“",
+       "e": [
+        "nicht haltbar: Kippelemente können sich gegenseitig anstoßen (Kippkaskade)",
+        "Beispiel: Schmelzwasser aus Grönland schwächt den Nordatlantikstrom",
+        "tauender Permafrost oder ein absterbender Regenwald setzen CO₂ und Methan frei – das erwärmt die ganze Erde und bringt andere Kippelemente näher an ihre Schwelle",
+        "auch die Folgen sind weltweit, z. B. der Meeresspiegel durch das Eis Grönlands und der Antarktis"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Wärmere Luft kann mehr Wasserdampf aufnehmen, und Wasserdampf ist ein Treibhausgas. Begründe, warum diese verstärkende Rückkopplung die Erde trotzdem nicht immer weiter aufheizt.",
+       "e": [
+        "jede Runde der Rückkopplung fällt kleiner aus als die vorige",
+        "Zahlenbeispiel: Erwärmt CO₂ um $1\\,\\mathrm{K}$ und der zusätzliche Wasserdampf bringt jeweils die Hälfte dazu, ergibt sich $1 + 0{,}5 + 0{,}25 + \\ldots = 2\\,\\mathrm{K}$, nicht unendlich",
+        "Grund: Gleichzeitig strahlt die wärmere Erde mehr ab (abschwächende Rückkopplung)",
+        "die Rückkopplung vergrößert also die Erwärmung, führt aber zu einem neuen Gleichgewicht"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteile die Aussage: „Eine weltweite Erwärmung um $1{,}5\\,\\mathrm{K}$ bedeutet, dass es überall auf der Erde $1{,}5\\,\\mathrm{K}$ wärmer wird.“",
+       "e": [
+        "nicht haltbar: $1{,}5\\,\\mathrm{K}$ ist ein Mittelwert über die ganze Erde",
+        "Landflächen erwärmen sich stärker als die Ozeane (Wasser hat eine große Wärmekapazität und verdunstet)",
+        "die Arktis erwärmt sich besonders stark (Eis-Albedo-Rückkopplung), seit 1979 etwa viermal so schnell wie der Durchschnitt",
+        "Beispiel: Deutschland ist seit 1881 schon um etwa $1{,}8\\,\\mathrm{K}$ wärmer geworden, die Erde im Mittel um gut $1\\,\\mathrm{K}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Klimaschutz",
+   "titel": "Regenerative und fossile Energiequellen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen regenerativen und fossilen Energiequellen an je zwei Beispielen.",
+       "e": [
+        "regenerativ (erneuerbar): Die Energiequelle erneuert sich in menschlichen Zeiträumen, z. B. Sonne, Wind, fließendes Wasser, Holz",
+        "fossil: vor Millionen Jahren aus Lebewesen entstanden, z. B. Kohle, Erdöl, Erdgas",
+        "fossile Vorräte sind begrenzt, weil wir sie viel schneller verbrauchen, als neue entstehen",
+        "beim Verbrennen fossiler Brennstoffe gelangt zusätzliches CO₂ in die Luft"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum beim Betrieb eines Gaskraftwerks CO₂ entsteht, beim Betrieb einer Windkraftanlage aber nicht.",
+       "e": [
+        "Erdgas besteht vor allem aus Methan, das Kohlenstoff enthält",
+        "beim Verbrennen verbindet sich der Kohlenstoff mit Sauerstoff aus der Luft zu CO₂",
+        "die Windkraftanlage wandelt die kinetische Energie des Windes in elektrische Energie um – ohne Verbrennung, also ohne CO₂",
+        "CO₂ entsteht bei der Windkraft nur beim Bau, Transport und Abbau der Anlage"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, warum man Kohle, Erdöl und Erdgas als „gespeicherte Sonnenenergie“ bezeichnen kann.",
+       "e": [
+        "vor Millionen Jahren haben Pflanzen (und Plankton) mit Sonnenlicht durch Photosynthese CO₂ und Wasser in energiereiche Stoffe umgewandelt",
+        "Strahlungsenergie wurde so zu chemischer Energie",
+        "die Reste wurden unter Luftabschluss begraben und unter Druck und Wärme zu Kohle, Erdöl und Erdgas",
+        "beim Verbrennen wird diese alte Energie frei – und der damals gebundene Kohlenstoff als CO₂"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "Ein Haushalt bezieht im Jahr $3\\,000\\,\\mathrm{kWh}$ Strom aus dem Netz. Im deutschen Strommix entstanden 2024 etwa $0{,}36\\,\\mathrm{kg}$ CO₂ je Kilowattstunde. Berechne den CO₂-Ausstoß für den Strom dieses Haushalts.",
+       "e": [
+        "Ergebnis: etwa $1\\,080\\,\\mathrm{kg} \\approx 1{,}1\\,\\mathrm{t}$ CO₂ im Jahr",
+        "$3\\,000 \\cdot 0{,}36\\,\\mathrm{kg} = 1\\,080\\,\\mathrm{kg}$",
+        "der Wert je Kilowattstunde ist ein Mittel über alle Kraftwerke; er sinkt, je mehr Strom aus Wind und Sonne stammt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Beim Verbrennen von $1\\,\\mathrm{kg}$ Kohlenstoff entstehen etwa $3{,}7\\,\\mathrm{kg}$ CO₂. Erkläre, wie aus $1\\,\\mathrm{kg}$ Kohlenstoff mehr als $1\\,\\mathrm{kg}$ CO₂ entstehen kann.",
+       "e": [
+        "beim Verbrennen verbindet sich jedes Kohlenstoffatom mit zwei Sauerstoffatomen aus der Luft",
+        "die Masse des Sauerstoffs kommt hinzu, die Masse bleibt insgesamt erhalten",
+        "ein C-Atom hat die Masse 12 u, ein CO₂-Molekül 44 u: $\\frac{44}{12} \\approx 3{,}7$",
+        "deshalb entstehen aus einer Tonne Kohle mehrere Tonnen CO₂"
+       ],
+       "fv": "Beim Verbrennen „verschwindet“ Masse oder es kann höchstens so viel CO₂ entstehen, wie Brennstoff verbrannt wird."
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Müllheizkraftwerk nutzt eine regenerative Energiequelle, weil ständig neuer Müll anfällt.“",
+       "e": [
+        "nur teilweise richtig: Regenerativ ist eine Energiequelle, die sich in der Natur erneuert, nicht eine, die immer wieder anfällt",
+        "Papier, Holz und Essensreste im Müll stammen aus Pflanzen von heute – dieser Anteil gilt als regenerativ",
+        "Kunststoffe werden aus Erdöl hergestellt – ihr Verbrennen setzt fossiles CO₂ frei",
+        "Urteil: Etwa die Hälfte der Energie aus Müll zählt als regenerativ, der Rest ist fossil"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Für dieselbe Wärmemenge entsteht beim Verbrennen von Erdgas nur etwa $60\\,\\%$ so viel CO₂ wie beim Verbrennen von Steinkohle. Begründe diesen Unterschied.",
+       "e": [
+        "Steinkohle besteht größtenteils aus Kohlenstoff, Energie entsteht fast nur beim Bilden von CO₂",
+        "Erdgas ist vor allem Methan (CH₄): Neben dem Kohlenstoff verbrennt auch der Wasserstoff, er liefert Energie und bildet Wasser, kein CO₂",
+        "je Kilowattstunde Wärme wird deshalb weniger Kohlenstoff verbrannt",
+        "trotzdem ist Erdgas fossil und setzt zusätzliches CO₂ frei"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "2024 stammte in Deutschland gut die Hälfte des Stroms aus regenerativen Quellen, vom gesamten Energieverbrauch (mit Heizen und Verkehr) aber nur etwa ein Fünftel. Erläutere diesen Unterschied.",
+       "e": [
+        "Strom ist nur ein Teil des gesamten Energieverbrauchs",
+        "Heizen geschieht noch überwiegend mit Erdgas und Heizöl, der Verkehr fährt überwiegend mit Benzin und Diesel",
+        "in diesen Bereichen ist der regenerative Anteil klein, das senkt den Gesamtanteil",
+        "Folgerung: Für den Klimaschutz reicht regenerativer Strom allein nicht; auch Heizen und Verkehr müssen umgestellt werden (z. B. Wärmepumpen, Elektroautos mit Ökostrom)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile, ob Erdwärme (Geothermie) eine regenerative Energiequelle ist.",
+       "e": [
+        "die Wärme stammt aus dem Erdinneren (Zerfall radioaktiver Stoffe und Restwärme aus der Entstehung der Erde)",
+        "sie erneuert sich im strengen Sinn nicht, ist aber für menschliche Zeiträume praktisch unerschöpflich",
+        "örtlich kann ein Gestein abkühlen, wenn man ihm schneller Wärme entnimmt, als von unten nachströmt",
+        "Urteil: Man zählt sie zu den regenerativen Quellen, weil sie nach menschlichem Maßstab nicht zur Neige geht und kaum CO₂ verursacht"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Photovoltaikanlage liefert in Deutschland in etwa ein bis zwei Jahren so viel Energie, wie für ihre Herstellung gebraucht wurde. Beurteile die Aussage: „Solaranlagen verbrauchen mehr Energie, als sie erzeugen.“",
+       "e": [
+        "nicht haltbar: Eine Anlage läuft etwa 25 bis 30 Jahre",
+        "sie liefert also mehr als zehnmal so viel Energie (etwa 12- bis 30-mal), wie ihre Herstellung gekostet hat",
+        "richtig ist: Herstellung, Transport und Entsorgung kosten Energie und verursachen CO₂ – Solarstrom ist nicht völlig frei von CO₂",
+        "Urteil: Die Energiebilanz ist deutlich positiv"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Randfall",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Fossile Brennstoffe sind eigentlich auch regenerativ, denn in Mooren und am Meeresboden entstehen auch heute noch neue Kohle und neues Erdöl.“",
+       "e": [
+        "richtig ist: Auch heute werden Pflanzenreste unter Luftabschluss abgelagert, daraus können in Millionen Jahren Kohle und Erdöl werden",
+        "regenerativ heißt aber: Die Quelle erneuert sich in menschlichen Zeiträumen",
+        "die Neubildung ist im Vergleich zum Verbrauch winzig – wir verbrennen in einem Jahr Vorräte, deren Entstehung ein Vielfaches dieser Zeit gedauert hat",
+        "Urteil: nicht haltbar; außerdem wird beim Verbrennen viel schneller CO₂ frei, als es gebunden wird"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Energiequellen werden oft nur in „fossil“ und „regenerativ“ eingeteilt. Beurteile, ob diese Einteilung für die Frage nach dem Klimaschutz ausreicht.",
+       "e": [
+        "die Einteilung beantwortet die Frage „Erneuert sich die Quelle?“, nicht die Frage „Wie viel CO₂ entsteht?“",
+        "Kernenergie ist weder fossil noch regenerativ, verursacht aber im Betrieb kaum CO₂",
+        "regenerative Biomasse ist nur dann klimafreundlich, wenn sie nachhaltig gewonnen wird; auch Wind und Sonne verursachen beim Bau etwas CO₂",
+        "Urteil: Für den Klimaschutz braucht man zusätzlich das Kriterium CO₂-Ausstoß je Kilowattstunde (über den ganzen Lebensweg)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Klimaschutz",
+   "titel": "Brennstoffzelle",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Vergleichen",
+       "k": "FW",
+       "f": "Erkläre den Unterschied zwischen einer Brennstoffzelle und einer Batterie.",
+       "e": [
+        "gemeinsam: Beide wandeln chemische Energie direkt in elektrische Energie um",
+        "Batterie: Die reagierenden Stoffe sind eingeschlossen; sind sie verbraucht, ist die Batterie leer (Energiespeicher)",
+        "Brennstoffzelle: Wasserstoff und Sauerstoff werden ständig von außen zugeführt; sie liefert Strom, solange Wasserstoff nachkommt (Energiewandler)",
+        "der Wasserstoff im Tank ist der Speicher, die Zelle selbst speichert nichts"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie man mit einem Elektrolyseur und einer Brennstoffzelle Energie einer Solaranlage vom Tag für die Nacht speichern kann.",
+       "e": [
+        "am Tag: Solarstrom zerlegt im Elektrolyseur Wasser in Wasserstoff und Sauerstoff (elektrische → chemische Energie)",
+        "der Wasserstoff wird in einem Tank gespeichert",
+        "in der Nacht: Die Brennstoffzelle setzt Wasserstoff mit Sauerstoff aus der Luft zu Wasser um und liefert Strom (chemische → elektrische Energie)",
+        "bei beiden Schritten entsteht Abwärme, man erhält nur einen Teil der Energie zurück"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was man unter „grünem Wasserstoff“ versteht.",
+       "e": [
+        "Wasserstoff, der durch Elektrolyse mit Strom aus regenerativen Quellen (Wind, Sonne, Wasser) hergestellt wird",
+        "bei Herstellung und Nutzung entsteht dann (fast) kein CO₂",
+        "Gegensatz: Wasserstoff aus Erdgas („grauer Wasserstoff“) – dabei wird CO₂ frei",
+        "die Farbe beschreibt also die Herstellung, nicht den Stoff selbst; der Wasserstoff ist immer derselbe"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "Der Brennstoffzellenstapel eines Autos liefert bei einer Spannung von $280\\,\\mathrm{V}$ eine Leistung von $100\\,\\mathrm{kW}$. Berechne die Stromstärke.",
+       "e": [
+        "Ergebnis: etwa $360\\,\\mathrm{A}$",
+        "$P = U \\cdot I$, also $I = \\frac{P}{U} = \\frac{100\\,000\\,\\mathrm{W}}{280\\,\\mathrm{V}} \\approx 357\\,\\mathrm{A}$",
+        "eine sehr große Stromstärke – deshalb braucht man dicke Kabel"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum eine Brennstoffzelle ohne angeschlossenen Verbraucher praktisch keinen Wasserstoff verbraucht.",
+       "e": [
+        "am Minuspol geben Wasserstoffatome Elektronen ab, die Protonen wandern durch die Membran",
+        "die Elektronen können nur über den äußeren Stromkreis zum Pluspol gelangen – ist er offen, staut sich Ladung an den Polen",
+        "dann kommt die Reaktion sofort zum Stillstand, es liegt nur eine Spannung an",
+        "erst wenn ein Strom fließt, reagieren laufend Wasserstoff und Sauerstoff – der Verbrauch hängt von der Stromstärke ab"
+       ]
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin erklärt: „In der Brennstoffzelle verbrennt Wasserstoff, und die Wärme treibt einen kleinen Generator an.“ Erläutere die Fehler.",
+       "e": [
+        "es gibt keine Flamme: Wasserstoff und Sauerstoff sind durch die Membran getrennt und reagieren nicht direkt miteinander",
+        "es gibt keinen Generator und keine Turbine",
+        "die chemische Energie wird direkt in elektrische Energie umgewandelt: Die Elektronen fließen über den äußeren Stromkreis",
+        "richtig ist nur: Es entsteht auch etwas Wärme und als Produkt Wasser, wie beim Verbrennen"
+       ],
+       "fv": "Die Brennstoffzelle wird als kleines Wärmekraftwerk gedacht."
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Vergleichen",
+       "k": "B",
+       "f": "Eine Brennstoffzellenheizung im Keller macht aus Erdgas mit $10\\,\\mathrm{kWh}$ chemischer Energie $4\\,\\mathrm{kWh}$ Strom und $5\\,\\mathrm{kWh}$ Heizwärme. Beurteile, ob sie die Energie besser nutzt als ein Kraftwerk mit $40\\,\\%$ Wirkungsgrad für den Strom und ein Heizkessel mit $95\\,\\%$ für die Wärme.",
+       "e": [
+        "Brennstoffzellenheizung: $4 + 5 = 9\\,\\mathrm{kWh}$ nutzbar, also $90\\,\\%$ der zugeführten Energie",
+        "getrennt: Kraftwerk braucht $\\frac{4\\,\\mathrm{kWh}}{0{,}40} = 10\\,\\mathrm{kWh}$, Kessel $\\frac{5\\,\\mathrm{kWh}}{0{,}95} \\approx 5{,}3\\,\\mathrm{kWh}$, zusammen etwa $15{,}3\\,\\mathrm{kWh}$",
+        "die Brennstoffzellenheizung braucht also rund ein Drittel weniger Erdgas, weil sie ihre Abwärme zum Heizen nutzt",
+        "Einschränkung: Sie verbrennt weiterhin fossiles Erdgas und stößt CO₂ aus"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Motor braucht mindestens $12\\,\\mathrm{V}$ und $40\\,\\mathrm{A}$. Eine Brennstoffzelle liefert $0{,}7\\,\\mathrm{V}$ und verträgt höchstens $20\\,\\mathrm{A}$. Bestimme, wie man die Zellen zusammenschalten muss.",
+       "e": [
+        "Spannung: In Reihe addieren sich die Spannungen, $\\frac{12\\,\\mathrm{V}}{0{,}7\\,\\mathrm{V}} \\approx 17{,}1$, also $18$ Zellen in Reihe ($12{,}6\\,\\mathrm{V}$)",
+        "Stromstärke: Durch eine Reihe dürfen nur $20\\,\\mathrm{A}$ fließen",
+        "zwei solche Reihen parallel: Die Stromstärken addieren sich zu $40\\,\\mathrm{A}$",
+        "insgesamt $2 \\cdot 18 = 36$ Zellen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Bewerten",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Es ist Energieverschwendung, Windstrom erst in Wasserstoff umzuwandeln und ihn dann in einer Brennstoffzelle wieder in Strom zurückzuverwandeln.“",
+       "e": [
+        "Wirkungsgrad: Elektrolyse etwa $70\\,\\%$, Brennstoffzelle etwa $50\\,\\%$, zusammen nur etwa $35\\,\\%$; ein Akku gibt etwa $90\\,\\%$ zurück – insofern richtig",
+        "Speicherdauer und -menge: Wasserstoff lässt sich in großen Mengen über Wochen und Monate speichern (z. B. für windstille Winterwochen), Akkus eignen sich eher für Stunden bis Tage",
+        "Überschuss: Windstrom, der sonst abgeregelt würde, wäre ohne Speicherung ganz verloren",
+        "Urteil: Für die direkte Nutzung verschwenderisch, als Langzeitspeicher für Überschussstrom sinnvoll"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Die Brennstoffzelle wird oft als „umgekehrte Elektrolyse“ beschrieben. Beurteile diese Beschreibung.",
+       "e": [
+        "passend für die Stoffe: Elektrolyse zerlegt Wasser in Wasserstoff und Sauerstoff, die Brennstoffzelle setzt beide wieder zu Wasser um",
+        "passend für die Energie: elektrisch → chemisch bei der Elektrolyse, chemisch → elektrisch in der Brennstoffzelle",
+        "nicht passend: Der Vorgang ist nicht verlustfrei umkehrbar; eine Elektrolysezelle braucht etwa $1{,}8\\,\\mathrm{V}$, eine Brennstoffzelle liefert nur etwa $0{,}7\\,\\mathrm{V}$ – in beide Richtungen entsteht Abwärme",
+        "Urteil: guter Merksatz für die Stoffe und Energieformen, nicht für die Energiebilanz"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Begründe, warum ein Brennstoffzellenauto die Energie des Wasserstoffs besser nutzt als ein Auto, dessen Verbrennungsmotor Wasserstoff verbrennt.",
+       "e": [
+        "der Verbrennungsmotor wandelt chemische Energie erst in thermische Energie und dann in Bewegung um; ein großer Teil muss als Abwärme abgegeben werden (Auspuff, Kühler)",
+        "die Brennstoffzelle wandelt chemische Energie direkt in elektrische Energie um, ohne den Umweg über die Wärme",
+        "typisch: Brennstoffzelle etwa $50$ bis $60\\,\\%$, Verbrennungsmotor etwa $25$ bis $40\\,\\%$; dazu kommt ein sehr guter Elektromotor",
+        "Grenze: Auch die Brennstoffzelle hat Verluste (Abwärme), besonders bei hoher Leistung"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Wasserstoff enthält je Kilogramm etwa $33\\,\\mathrm{kWh}$ chemische Energie, Benzin nur etwa $12\\,\\mathrm{kWh}$. Beurteile die Folgerung: „Wasserstoffautos brauchen also viel kleinere Tanks.“",
+       "e": [
+        "nicht haltbar: Der Vergleich bezieht sich auf die Masse, für die Tankgröße zählt das Volumen",
+        "Wasserstoff ist ein sehr leichtes Gas; selbst bei $700\\,\\mathrm{bar}$ enthält ein Liter nur etwa $40\\,\\mathrm{g}$, also etwa $1{,}3\\,\\mathrm{kWh}$",
+        "ein Liter Benzin (etwa $0{,}75\\,\\mathrm{kg}$) enthält etwa $9\\,\\mathrm{kWh}$ – rund siebenmal so viel",
+        "dazu kommen schwere Drucktanks; richtig ist nur: Der Wasserstoff selbst ist leicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Klimaschutz",
+   "titel": "Klimaschutz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Wiedergeben",
+       "k": "K",
+       "f": "Erläutere, was die Staaten im Pariser Klimaabkommen von 2015 vereinbart haben.",
+       "e": [
+        "Ziel: Die Erwärmung soll gegenüber der Zeit vor der Industrialisierung deutlich unter $2\\,\\mathrm{K}$ bleiben, möglichst bei $1{,}5\\,\\mathrm{K}$",
+        "fast alle Staaten der Welt sind beteiligt",
+        "jedes Land legt selbst fest, wie stark es seinen Ausstoß senkt, und soll seine Ziele alle fünf Jahre verschärfen",
+        "in der zweiten Hälfte des Jahrhunderts sollen nicht mehr Treibhausgase ausgestoßen werden, als gebunden werden"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Deutschland will bis 2045 klimaneutral sein. Erläutere, was „klimaneutral“ bedeutet.",
+       "e": [
+        "es werden nicht mehr Treibhausgase ausgestoßen, als an anderer Stelle wieder aus der Luft entnommen werden (netto null)",
+        "der Ausstoß muss also nicht ganz null sein: Ein kleiner Rest wird ausgeglichen, z. B. durch Wälder und Moore, die CO₂ binden",
+        "die CO₂-Konzentration in der Luft steigt dann nicht mehr durch dieses Land"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Rechnen",
+       "k": "FW",
+       "f": "In Deutschland kostete der Ausstoß von CO₂ beim Tanken und Heizen 2025 einen Aufschlag von 55 € je Tonne. Beim Verbrennen von $1$ Liter Benzin entstehen etwa $2{,}3\\,\\mathrm{kg}$ CO₂. Berechne, um wie viel ein Liter Benzin dadurch teurer wird.",
+       "e": [
+        "Ergebnis: etwa $13$ Cent je Liter (ohne Mehrwertsteuer)",
+        "$2{,}3\\,\\mathrm{kg} = 0{,}0023\\,\\mathrm{t}$",
+        "$0{,}0023 \\cdot 55 \\approx 0{,}13$, also etwa 0,13 €",
+        "Idee des CO₂-Preises: Was viel CO₂ verursacht, wird teurer, CO₂-arme Alternativen werden attraktiver"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Deutschland hat 1990 etwa $1\\,250$ Millionen Tonnen Treibhausgase ausgestoßen, 2024 etwa $650$ Millionen Tonnen. Bestimme die Minderung in Prozent.",
+       "e": [
+        "Ergebnis: etwa $48\\,\\%$ weniger",
+        "Minderung: $1\\,250 - 650 = 600$ Millionen Tonnen",
+        "$\\frac{600}{1\\,250} = 0{,}48$",
+        "das Ziel für 2030 sind $65\\,\\%$ weniger als 1990, bis 2045 Klimaneutralität"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Modellieren",
+       "k": "FW",
+       "f": "Ein ausgewachsener Baum bindet im Jahr etwa $10\\,\\mathrm{kg}$ CO₂. Bestimme, wie viele Bäume den CO₂-Ausstoß eines Menschen in Deutschland (etwa $7\\,\\mathrm{t}$ im Jahr) ausgleichen müssten.",
+       "e": [
+        "Ergebnis: etwa $700$ Bäume",
+        "$\\frac{7\\,000\\,\\mathrm{kg}}{10\\,\\mathrm{kg}} = 700$",
+        "für alle rund 84 Millionen Menschen wären es fast 60 Milliarden Bäume – ein großer Teil aller Bäume, die in Deutschland stehen (und junge Bäume binden noch weniger)",
+        "Folgerung: Bäume pflanzen hilft, ersetzt aber nicht das Senken des Ausstoßes"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Deutschland verursacht knapp $2\\,\\%$ des weltweiten CO₂-Ausstoßes. Beurteile die Aussage: „Was Deutschland für den Klimaschutz tut, ist für das Klima egal.“",
+       "e": [
+        "Kriterium Anteil: $2\\,\\%$ ist mehr als der Anteil der allermeisten der rund 190 Staaten; jeder Anteil trägt zur Erwärmung bei",
+        "Kriterium pro Kopf: In Deutschland etwa $7\\,\\mathrm{t}$ CO₂ je Person und Jahr, im weltweiten Mittel knapp $5\\,\\mathrm{t}$",
+        "Kriterium Vergangenheit: Seit 1850 zusammengerechnet stammt etwa $5\\,\\%$ des CO₂ aus Deutschland",
+        "Kriterium Wirkung auf andere: Technik (z. B. Solaranlagen) wird durch frühe Nutzung billiger; ein begründetes Urteil muss mindestens zwei Kriterien abwägen"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Familie Berg kauft ein sparsameres Auto und fährt seitdem öfter damit, weil das Fahren billiger geworden ist. Erläutere, warum ihre CO₂-Einsparung dadurch kleiner ausfällt als berechnet.",
+       "e": [
+        "berechnet wurde die Einsparung bei gleicher Fahrstrecke",
+        "fährt die Familie mehr Kilometer, verbraucht sie einen Teil der Einsparung wieder",
+        "man nennt das Rebound-Effekt: Effizientere Geräte werden häufiger oder größer genutzt",
+        "Folgerung: Effizienz allein reicht nicht, es kommt auch auf das Verhalten an"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Deutschland will 2030 nur noch etwa $440$ Millionen Tonnen Treibhausgase ausstoßen, 2024 waren es etwa $650$ Millionen Tonnen. Vergleiche das nötige Tempo mit dem bisherigen Tempo seit 1990 ($1\\,250$ Millionen Tonnen).",
+       "e": [
+        "nötig: $650 - 440 = 210$ Millionen Tonnen in 6 Jahren, also etwa $35$ Millionen Tonnen pro Jahr",
+        "bisher: $1\\,250 - 650 = 600$ Millionen Tonnen in 34 Jahren, also etwa $18$ Millionen Tonnen pro Jahr",
+        "das Tempo müsste sich ungefähr verdoppeln",
+        "Deutung: Das Ziel ist nur mit deutlich mehr Maßnahmen als bisher erreichbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Bewerten",
+       "k": "B",
+       "f": "Bei einer Klimakonferenz schlägt ein Land vor: „Jedes Land senkt seinen CO₂-Ausstoß um denselben Prozentsatz.“ Beurteile diese Regel nach mindestens zwei Kriterien.",
+       "e": [
+        "Kriterium Wirksamkeit: Senken alle um denselben Prozentsatz, sinkt auch der weltweite Ausstoß um diesen Prozentsatz – einfach und nachprüfbar",
+        "Kriterium Gerechtigkeit pro Kopf: Der Ausstoß je Person ist sehr verschieden (z. B. USA etwa $14\\,\\mathrm{t}$, Deutschland etwa $7\\,\\mathrm{t}$, Indien etwa $2\\,\\mathrm{t}$); gleiche Prozente erhalten diese Unterschiede",
+        "Kriterium Verursachung: Länder, die schon lange viel ausstoßen, haben mehr zur bisherigen Erwärmung beigetragen",
+        "ein Urteil für oder gegen die Regel ist möglich, wenn es mit den Kriterien begründet und abgewogen ist"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein CO₂-Rechner im Internet ergibt für Jonas einen Ausstoß von $9\\,\\mathrm{t}$ CO₂ im Jahr. Beurteile, wie aussagekräftig dieser Wert ist.",
+       "e": [
+        "der Rechner ist ein Modell: Er multipliziert Angaben (z. B. Kilometer, Kilowattstunden) mit Durchschnittswerten je Einheit",
+        "ungenau sind Schätzungen beim Eingeben und Durchschnittswerte, die nicht genau zu Jonas passen; ein fester Anteil (Straßen, Schulen, Verwaltung) wird allen gleich zugerechnet",
+        "der Wert ist also eine grobe Schätzung, keine Messung",
+        "nützlich ist der Rechner, um zu vergleichen, welche eigene Änderung am meisten bewirkt"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Hauptsache, wir werden irgendwann klimaneutral – wann genau, ist für die Erwärmung egal.“",
+       "e": [
+        "nicht haltbar: Zusätzliches CO₂ bleibt Jahrhunderte in der Luft, die Mengen addieren sich",
+        "die Erwärmung hängt von der Gesamtmenge des bis dahin ausgestoßenen CO₂ ab",
+        "wer später klimaneutral wird, hat bis dahin insgesamt mehr ausgestoßen – die Erwärmung bleibt dauerhaft höher",
+        "Vergleich Badewanne: Entscheidend für den Pegel ist, wie viel insgesamt hineingelaufen ist, nicht nur, wann der Hahn zugedreht wird"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Vergleichen",
+       "k": "B",
+       "f": "Eine Stadt kann ihr Geld für Klimaschutz (z. B. Solaranlagen) oder für Anpassung an den Klimawandel (z. B. höhere Deiche, Bäume gegen Hitze) ausgeben. Beurteile, ob man sich zwischen beidem entscheiden muss.",
+       "e": [
+        "Klimaschutz wirkt weltweit und langfristig: Er begrenzt die künftige Erwärmung, der Nutzen zeigt sich erst nach Jahrzehnten",
+        "Anpassung wirkt örtlich und sofort: Sie schützt vor Folgen, die schon eintreten (gut $1\\,\\mathrm{K}$ Erwärmung, steigender Meeresspiegel)",
+        "ohne Klimaschutz wird Anpassung immer teurer und stößt an Grenzen; ohne Anpassung schaden schon die heutigen Folgen",
+        "Urteil: Beides ist nötig; abwägen lässt sich die Verteilung des Geldes nach Kosten, Wirkung und Dringlichkeit"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

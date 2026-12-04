@@ -1,0 +1,2555 @@
+{
+ "fach": "physik",
+ "stufe": "10",
+ "titel": "Elektrizität",
+ "quelle": "Lerntheke 10/elektrizitaet (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Geschlossener Stromkreis, Leiter und Nichtleiter",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Eine Taschenlampe leuchtet erst, wenn man den Schiebeschalter nach vorn schiebt. Erläutere mit dem Begriff „geschlossener Stromkreis“, was der Schalter dabei bewirkt.",
+       "e": [
+        "der Schalter schließt eine Lücke im Stromkreis: Seine Metallkontakte berühren sich",
+        "erst dann führt ein durchgehender leitender Weg vom einen Pol der Batterie durch die Lampe zum anderen Pol",
+        "bei geöffnetem Schalter trennt die Luft zwischen den Kontakten (Nichtleiter) den Kreis, es fließt kein Strom"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie du mit einer Batterie, einer Lampe und Kabeln prüfst, ob ein Gegenstand ein Leiter ist.",
+       "e": [
+        "Batterie, Lampe und Kabel zu einem Stromkreis mit einer Lücke verbinden (Prüfstrecke)",
+        "den Gegenstand mit beiden Kabelenden in die Lücke klemmen",
+        "Lampe leuchtet: Leiter, der Stromkreis ist geschlossen",
+        "Lampe bleibt dunkel: Nichtleiter (oder ein so schlechter Leiter, dass die Lampe nicht leuchtet)",
+        "vorher die Kabelenden direkt aneinanderhalten: Die Lampe muss leuchten"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Verlängerungskabel besteht innen aus Kupferdrähten und außen aus einem Kunststoffmantel. Begründe diese Bauweise.",
+       "e": [
+        "Kupfer ist ein sehr guter Leiter: Es bildet den Weg für den Strom",
+        "Kunststoff ist ein Nichtleiter: Der Mantel isoliert",
+        "die Isolierung schützt Menschen bei Berührung und verhindert, dass sich die beiden Leitungen im Kabel berühren (Kurzschluss)"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Ein Schüler schließt die beiden Kabel einer Lampe an denselben Pol einer Batterie an. Die Lampe bleibt dunkel. Deute diese Beobachtung.",
+       "e": [
+        "es ist kein geschlossener Stromkreis entstanden",
+        "der Weg muss vom einen Pol durch die Lampe zum anderen Pol führen",
+        "zwischen zwei Punkten desselben Pols gibt es keinen Antrieb für einen Strom",
+        "Lampe und Batterie sind in Ordnung, nur die Verbindung ist falsch"
+       ],
+       "fv": "Viele meinen, es reiche, wenn die Lampe überhaupt mit der Batterie verbunden ist."
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "In einem Stromkreis aus Batterie, Schalter und Lampe sitzt der Schalter zwischen Pluspol und Lampe. Er wird nun in die Leitung zwischen Lampe und Minuspol versetzt. Sage begründet vorher, ob er die Lampe weiterhin schaltet.",
+       "e": [
+        "ja, die Lampe lässt sich genauso ein- und ausschalten",
+        "der Stromkreis hat nur einen einzigen Weg: Eine Lücke an irgendeiner Stelle unterbricht ihn ganz",
+        "ein Strom fließt nur im geschlossenen Kreis, nicht erst „bis zur Lücke“"
+       ],
+       "fv": "Viele meinen, der Strom komme vom Pluspol und der Schalter müsse deshalb vor der Lampe sitzen."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Du fasst mit einem Finger an den Pluspol einer Flachbatterie und spürst nichts. Erkläre, warum.",
+       "e": [
+        "es entsteht kein geschlossener Stromkreis: Der Weg zurück zum Minuspol fehlt",
+        "ohne geschlossenen Kreis fließt kein Strom durch den Körper",
+        "auch wenn man beide Pole berührt, spürt man nichts: $4{,}5\\,\\mathrm{V}$ treiben durch die Haut nur einen winzigen Strom"
+       ],
+       "fv": "Viele meinen, es fließe schon Strom, sobald man einen Pol berührt."
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wasser ist ein guter Leiter.“",
+       "e": [
+        "so pauschal falsch: Reines (destilliertes) Wasser leitet nur sehr schlecht",
+        "Leitungs-, Regen- oder Salzwasser leitet, weil darin Stoffe gelöst sind",
+        "je mehr gelöst ist, desto besser leitet es; gegenüber Metallen bleibt es ein schlechter Leiter",
+        "im Alltag ist Wasser trotzdem gefährlich: Es ist nie rein, nasse Haut leitet viel besser als trockene"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "An älteren Fahrrädern führt nur ein einziges Kabel vom Dynamo zum Scheinwerfer. Erkläre, wie der Stromkreis trotzdem geschlossen ist.",
+       "e": [
+        "der Metallrahmen des Fahrrads bildet die zweite Leitung (Rückleitung)",
+        "Dynamo und Scheinwerfer sind beide leitend am Rahmen befestigt",
+        "Weg: Dynamo → Kabel → Scheinwerfer → Rahmen → Dynamo",
+        "ist eine Befestigung verrostet oder lackiert, ist der Kreis unterbrochen und die Lampe bleibt dunkel"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Luft ist ein Nichtleiter.“",
+       "e": [
+        "im Alltag stimmt das: Luft isoliert den offenen Schalter und die blanken Drähte von Überlandleitungen",
+        "bei sehr großer Spannung wird Luft aber leitend: Blitz, Funken beim Elektrisieren, Funken an einem Schalter",
+        "besser: Luft ist normalerweise ein Nichtleiter, aber kein vollkommener"
+       ],
+       "fv": "Viele halten „Nichtleiter“ für eine Eigenschaft, die unter allen Bedingungen gilt."
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Alle Metalle sind Leiter, alle anderen Stoffe sind Nichtleiter.“",
+       "e": [
+        "der erste Teil stimmt: Alle Metalle leiten",
+        "der zweite Teil ist falsch, es gibt Leiter, die keine Metalle sind",
+        "Gegenbeispiele: Graphit (Bleistiftmine), Salzwasser, feuchte Erde, der menschliche Körper"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Ein Schüler hält die beiden Kabelenden einer Prüfstrecke aus Batterie und Lampe in den Händen. Die Lampe leuchtet nicht. Er folgert: „Der menschliche Körper ist ein Nichtleiter.“ Beurteile diese Folgerung.",
+       "e": [
+        "die Folgerung ist falsch: Der Körper ist ein (schlechter) Leiter",
+        "durch den Körper fließt nur ein sehr kleiner Strom, der die Lampe nicht zum Leuchten bringt",
+        "die Prüfstrecke erkennt nur gute Leiter; ein empfindliches Amperemeter würde einen kleinen Strom zeigen",
+        "genau deshalb sind höhere Spannungen wie $230\\,\\mathrm{V}$ für Menschen lebensgefährlich"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Ein Schalter ist nur ein Leiter, den man gegen einen Nichtleiter austauschen kann.“",
+       "e": [
+        "als Beschreibung der Wirkung passt die Aussage",
+        "geschlossen: Metallkontakte berühren sich und leiten",
+        "geöffnet: Zwischen den Kontakten ist Luft, ein Nichtleiter",
+        "tatsächlich wird nichts ausgetauscht: Ein Kontakt wird bewegt, die Luftlücke entsteht oder verschwindet"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Schaltpläne und Schaltzeichen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründe, warum man in der Physik eine Schaltung als Schaltplan darstellt und nicht als Foto.",
+       "e": [
+        "auf Fotos sind Bauteile und Verbindungen oft schlecht zu erkennen",
+        "der Schaltplan zeigt vereinfacht nur, welche Bauteile es gibt und wie sie verbunden sind",
+        "die Schaltzeichen sind genormt und werden überall gleich verstanden",
+        "Schaltpläne sind schnell gezeichnet und lassen sich gut vergleichen"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Im Schaltzeichen einer Batterie ist ein Strich lang und dünn, der andere kurz und dick. Erläutere, was die beiden Striche bedeuten.",
+       "e": [
+        "die beiden Striche sind die beiden Pole der Batterie",
+        "der lange, dünne Strich ist der Pluspol",
+        "der kurze, dicke Strich ist der Minuspol"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beschreibe die Schaltzeichen für eine Lampe, einen geöffneten Schalter und einen Elektromotor.",
+       "e": [
+        "Lampe: Kreis mit einem Kreuz darin",
+        "geöffneter Schalter: Leitung mit einer Lücke, ein Strich ist schräg nach oben abgeklappt",
+        "Elektromotor: Kreis mit einem M darin"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "In einem Schaltplan kreuzen sich zwei Leitungen. An einer Kreuzung ist ein dicker Punkt gezeichnet, an einer anderen nicht. Erläutere den Unterschied.",
+       "e": [
+        "mit Punkt: Die Leitungen sind an dieser Stelle leitend verbunden (Verzweigungspunkt)",
+        "ohne Punkt: Die Leitungen laufen nur übereinander hinweg, ohne Verbindung",
+        "im Aufbau entspricht der Punkt einer Stelle, an der Kabel zusammengesteckt sind"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Auf dem Tisch stehen zwei Lampen nebeneinander, das Kabel führt von der Batterie zur ersten Lampe, von dort zur zweiten und zurück zur Batterie. Ein Schüler sagt: „Die Lampen stehen nebeneinander, also sind sie parallel geschaltet.“ Erläutere den Fehler.",
+       "e": [
+        "die Lampen sind in Reihe geschaltet: Es gibt nur einen Weg, der durch beide Lampen nacheinander führt",
+        "„parallel“ beschreibt die Verbindung, nicht die Lage auf dem Tisch",
+        "parallel heißt: Jede Lampe liegt in einem eigenen Zweig zwischen denselben zwei Verzweigungspunkten",
+        "auch der Schaltplan zeigt nur die Verbindungen, nicht die Lage der Bauteile"
+       ],
+       "fv": "Viele verwechseln „parallel geschaltet“ mit „nebeneinander aufgestellt“."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Du sollst eine Schaltung mit zwei Zweigen nach einem Schaltplan aufbauen. Beschreibe ein Vorgehen, mit dem du Fehler beim Verkabeln vermeidest.",
+       "e": [
+        "zuerst einen Weg ohne Verzweigung stecken: vom Pluspol durch einen Zweig zum Minuspol",
+        "dann den zweiten Zweig zwischen den beiden Verzweigungspunkten ergänzen",
+        "jede gesteckte Verbindung im Plan abhaken und zum Schluss jeden Verzweigungspunkt mit dem Plan vergleichen",
+        "die Quelle erst anschließen bzw. einschalten, wenn alles geprüft ist"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wie herum man die Batterie im Schaltplan zeichnet, ist egal.“",
+       "e": [
+        "für eine Schaltung nur mit Lampen stimmt es: Lampen leuchten in beiden Richtungen",
+        "beim Elektromotor ändert sich mit der Polung die Drehrichtung",
+        "Messgeräte, Leuchtdioden und Akkus beim Laden müssen richtig gepolt angeschlossen werden",
+        "ein Schaltplan soll eindeutig sein, deshalb gehört die Polung dazu"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Ein Motor soll an einer Batterie immer laufen, eine Lampe soll nur leuchten, wenn ein Schalter geschlossen ist. Beschreibe einen passenden Schaltplan.",
+       "e": [
+        "Motor und Lampe liegen in zwei Zweigen parallel an der Batterie",
+        "der Schalter liegt im Zweig der Lampe, in Reihe zu ihr",
+        "im Zweig des Motors liegt kein Schalter",
+        "läge der Schalter in der gemeinsamen Leitung, würde er auch den Motor schalten"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründe, woran man an einem Schaltplan schon vor dem Aufbau erkennt, ob eine bestimmte Lampe leuchten wird.",
+       "e": [
+        "man sucht einen geschlossenen Weg vom einen Pol der Quelle durch diese Lampe zum anderen Pol",
+        "auf diesem Weg darf kein geöffneter Schalter liegen",
+        "die Lampe darf nicht durch eine Leitung ohne Bauteil überbrückt sein, sonst fließt der Strom an ihr vorbei",
+        "gibt es mindestens einen solchen Weg, leuchtet sie (wenn die Bauteile in Ordnung sind)"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Mit einer Batterie und zwei Lampen kann man viele verschiedene Schaltungen bauen, in denen beide Lampen leuchten.“",
+       "e": [
+        "falsch: Es gibt nur zwei verschiedene Schaltungen, die Reihen- und die Parallelschaltung",
+        "man kann sie unterschiedlich zeichnen (gedreht, gestreckt, Lampen vertauscht), die Verbindungen bleiben gleich",
+        "Schaltpläne mit gleichen Verbindungen beschreiben dieselbe Schaltung",
+        "Schaltungen mit einem Kurzschluss oder einer überbrückten Lampe zählen nicht, weil dann nicht beide leuchten"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Eine Gruppe hat eine Schaltung genau nach einem richtigen Schaltplan aufgebaut, trotzdem leuchtet die Lampe nicht. Ein Gruppenmitglied sagt: „Dann muss der Schaltplan falsch sein.“ Beurteile diese Aussage.",
+       "e": [
+        "die Aussage ist nicht begründet: Der Plan zeigt nur, wie die Bauteile verbunden sein sollen",
+        "mögliche Ursachen im Aufbau: Lampe defekt oder nicht fest eingeschraubt, Batterie leer, Kabelbruch, Wackelkontakt",
+        "Fehlersuche: Bauteile einzeln prüfen oder austauschen, Kabel nacheinander mit einer Prüfstrecke testen"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Elektriker hat den Schaltplan einer Wohnung. Beurteile, ob ihm dieser Plan hilft, beim Bohren in die Wand keine Leitung zu treffen.",
+       "e": [
+        "nein: Ein Schaltplan zeigt nur, welche Bauteile wie verbunden sind",
+        "wo die Kabel in der Wand verlaufen, steht nicht darin; Linien im Plan haben keine echte Lage oder Länge",
+        "dafür braucht man einen Installationsplan, ein Leitungssuchgerät oder die üblichen Verlegezonen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Reihen- und Parallelschaltung von Lampen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Zwei gleiche Lampen leuchten an einer Batterie, die Kabel sind verdeckt. Beschreibe, wie du herausfindest, ob sie in Reihe oder parallel geschaltet sind.",
+       "e": [
+        "eine Lampe herausdrehen",
+        "geht die andere aus, liegen sie in Reihe: Der einzige Weg ist unterbrochen",
+        "leuchtet die andere unverändert weiter, liegen sie parallel: Der Zweig dieser Lampe bleibt geschlossen"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was es bedeutet, dass zwei Lampen „in Reihe“ bzw. „parallel“ geschaltet sind.",
+       "e": [
+        "in Reihe: Die Lampen liegen hintereinander auf einem einzigen Weg, der Strom fließt nacheinander durch beide",
+        "parallel: Jede Lampe liegt in einem eigenen Zweig",
+        "die Zweige verbinden dieselben zwei Verzweigungspunkte, jede Lampe ist für sich mit beiden Polen der Quelle verbunden"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "An einem Kronleuchter mit fünf Lampen ist eine Lampe kaputt, die anderen vier leuchten normal. Gib an, wie die Lampen geschaltet sind.",
+       "e": [
+        "parallel",
+        "jede Lampe hat ihren eigenen Zweig an der Quelle",
+        "fällt eine aus, bleiben die Zweige der anderen geschlossen",
+        "in Reihe wären alle Lampen ausgegangen"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Zu zwei gleichen Lampen in Reihe an einer Batterie wird eine dritte gleiche Lampe in Reihe dazugeschaltet. Begründe, wie sich die Helligkeit der Lampen ändert.",
+       "e": [
+        "alle drei Lampen leuchten dunkler als vorher, aber untereinander gleich hell",
+        "die Spannung der Batterie teilt sich jetzt auf drei statt auf zwei Lampen auf",
+        "jede weitere Lampe in Reihe hemmt den Strom zusätzlich"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sieht zwei gleiche Lampen gleich hell leuchten und schließt: „Gleich hell, also parallel.“ Erläutere den Fehler.",
+       "e": [
+        "gleiche Lampen leuchten auch in Reihe gleich hell, nur dunkler als eine einzelne Lampe an derselben Batterie",
+        "gleiche Helligkeit sagt deshalb nichts über die Schaltung",
+        "eindeutig ist zum Beispiel: eine Lampe herausdrehen und beobachten, ob die andere weiterleuchtet"
+       ]
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Du darfst bei zwei gleichen Lampen an einer Batterie keine Lampe herausdrehen. Plane einen Versuch, mit dem du trotzdem herausfindest, ob sie in Reihe oder parallel liegen.",
+       "e": [
+        "eine dritte, gleiche Lampe allein an dieselbe Batterie anschließen und die Helligkeit vergleichen",
+        "leuchten die beiden Lampen so hell wie die einzelne, liegen sie parallel",
+        "leuchten sie deutlich dunkler, liegen sie in Reihe"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "An einer Batterie leuchten drei gleiche Lampen: L1 hell, L2 und L3 gleich schwach. Dreht man L2 heraus, geht L3 aus, L1 leuchtet unverändert weiter. Bestimme, wie die Lampen geschaltet sind.",
+       "e": [
+        "L2 und L3 liegen in Reihe in einem Zweig, L1 liegt parallel dazu in einem eigenen Zweig",
+        "L1 bekommt die volle Spannung der Batterie und leuchtet hell",
+        "L2 und L3 teilen sich die Spannung ihres Zweigs und leuchten schwach",
+        "herausdrehen von L2 unterbricht nur ihren Zweig: L3 geht aus, L1 bleibt unverändert"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Im Flur hängen zwei Lampen, die bisher parallel geschaltet sind. Jemand schlägt vor, sie in Reihe zu schalten, um Energie zu sparen. Beurteile diesen Vorschlag.",
+       "e": [
+        "es stimmt, dass die Lampen in Reihe weniger Energie umsetzen",
+        "aber jede Lampe bekommt nur noch einen Teil der Spannung und leuchtet deutlich dunkler, der Flur ist schlechter beleuchtet",
+        "fällt eine Lampe aus, ist der ganze Flur dunkel",
+        "besser: eine Lampe weniger einschalten oder sparsamere Lampen (LED) verwenden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Regel: „In einer Parallelschaltung leuchten alle Lampen gleich hell.“",
+       "e": [
+        "das gilt nur für gleiche Lampen",
+        "in der Parallelschaltung liegt an jeder Lampe die volle Spannung der Quelle",
+        "verschiedene Lampen leuchten bei gleicher Spannung verschieden hell (z. B. Fahrradrücklicht und Scheinwerfer)",
+        "Kennzeichen der Parallelschaltung ist die gleiche Spannung, nicht die gleiche Helligkeit"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler vergleicht: „Eine Reihenschaltung ist wie eine Straße mit mehreren Baustellen hintereinander, eine Parallelschaltung wie eine Straße, die sich in mehrere Spuren mit je einer Baustelle aufteilt.“ Beurteile diesen Vergleich.",
+       "e": [
+        "passend: In Reihe muss alles durch jede Engstelle, jede zusätzliche Baustelle bremst den ganzen Verkehr",
+        "passend: Parallel teilt sich der Verkehr auf; jede zusätzliche Spur lässt insgesamt mehr durch",
+        "passend: Ist in Reihe eine Stelle gesperrt, steht alles; parallel bleibt der Verkehr auf den anderen Spuren",
+        "Grenze: Autos stauen sich und fahren durch eigenen Antrieb, im Stromkreis treibt die Quelle alle Ladungen gemeinsam an und es staut sich nichts"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Formuliere eine Regel, mit der man für jede Lampe einer Schaltung vorhersagen kann, ob sie ausgeht, wenn eine bestimmte andere Lampe herausgedreht wird.",
+       "e": [
+        "eine Lampe geht aus, wenn jeder Weg durch sie zur Quelle auch durch die herausgedrehte Lampe führt",
+        "gibt es für sie noch einen geschlossenen Weg an der herausgedrehten Lampe vorbei, leuchtet sie weiter",
+        "Sonderfälle: Lampen in Reihe zur herausgedrehten gehen immer mit aus, Lampen in einem eigenen Zweig direkt an der Quelle nie",
+        "leuchtet sie weiter, kann sich trotzdem ihre Helligkeit ändern"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Wenn beim Herausdrehen einer Lampe alle anderen ausgehen, sind alle Lampen in Reihe geschaltet.“",
+       "e": [
+        "falsch, es genügt, dass die herausgedrehte Lampe in der gemeinsamen Zuleitung liegt",
+        "Gegenbeispiel: L1 liegt in der Zuleitung, dahinter verzweigt sich der Strom zu L2 und L3 parallel",
+        "dreht man L1 heraus, gehen L2 und L3 aus, obwohl sie zueinander parallel liegen",
+        "richtig ist nur: Die herausgedrehte Lampe liegt auf jedem Weg, der durch die anderen Lampen führt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "UND-, ODER- und Wechselschaltung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Zwei Schalter liegen in Reihe zu einer Lampe. Erläutere, warum man diese Schaltung UND-Schaltung nennt.",
+       "e": [
+        "die Lampe leuchtet nur, wenn Schalter 1 und Schalter 2 geschlossen sind",
+        "es gibt nur einen Weg durch beide Schalter",
+        "ist auch nur ein Schalter offen, ist dieser Weg unterbrochen"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Eine Klingel soll sowohl von der Haustür als auch von der Wohnungstür aus läuten. Beschreibe, wie die beiden Klingeltaster geschaltet werden.",
+       "e": [
+        "die beiden Taster liegen parallel, jeder in einem eigenen Zweig (ODER-Schaltung)",
+        "die Klingel liegt in der gemeinsamen Leitung zur Quelle",
+        "jeder Taster schließt den Stromkreis für sich allein",
+        "in Reihe müssten zwei Personen gleichzeitig an beiden Türen drücken"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ordne begründet zu, ob eine UND- oder eine ODER-Schaltung vorliegt: Eine Waschmaschine startet nur bei geschlossener Tür und gedrückter Starttaste; das Innenlicht im Auto geht an, wenn die Fahrer- oder die Beifahrertür geöffnet wird.",
+       "e": [
+        "Waschmaschine: UND-Schaltung, Türkontakt und Starttaste liegen in Reihe, beide müssen geschlossen sein",
+        "Innenlicht: ODER-Schaltung, die beiden Türkontakte liegen parallel, jeder schaltet das Licht für sich ein",
+        "Prüffrage: Reicht eine Bedingung allein (ODER) oder müssen alle erfüllt sein (UND)?"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Flurlampe soll sich an beiden Enden des Flurs unabhängig ein- und ausschalten lassen. Gib an, welche Schaltung und welche Schalter man dafür braucht.",
+       "e": [
+        "eine Wechselschaltung",
+        "zwei Wechselschalter (Umschalter), je einer an jedem Ende",
+        "die beiden Schalter sind durch zwei Leitungen miteinander verbunden, die Lampe liegt in Reihe dazu",
+        "jedes Umlegen eines der beiden Schalter ändert den Zustand der Lampe"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Ein Schüler baut für eine Flurlampe zwei gewöhnliche Ein-Aus-Schalter in Reihe ein, je einen an jedem Ende. Erläutere, warum das nicht wie eine Wechselschaltung funktioniert.",
+       "e": [
+        "das ist eine UND-Schaltung: Die Lampe leuchtet nur, wenn beide Schalter geschlossen sind",
+        "ausschalten geht an jedem Ende",
+        "einschalten geht aber nur, wenn der Schalter am anderen Ende geschlossen ist",
+        "wer unten ausgeschaltet hat, kann oben nicht wieder einschalten"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "In einer Wechselschaltung wird eine der beiden Verbindungsleitungen zwischen den Schaltern durchtrennt. Sage begründet vorher, wie sich die Schaltung danach verhält.",
+       "e": [
+        "die Lampe leuchtet nur noch, wenn beide Schalter auf die intakte Leitung zeigen",
+        "von den vier möglichen Schalterstellungen leuchtet die Lampe nur noch in einer (vorher in zwei)",
+        "die Schaltung verhält sich wie eine UND-Schaltung",
+        "man kann an jedem Ende ausschalten, aber nur einschalten, wenn der andere Schalter passend steht"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Modellieren",
+       "k": "K",
+       "f": "Im Auto soll ein Warnsummer ertönen, wenn das Licht eingeschaltet ist und die Fahrertür geöffnet wird. Beschreibe eine passende Schaltung.",
+       "e": [
+        "UND-Schaltung: Lichtschalter und Türkontakt liegen in Reihe zum Summer",
+        "der Türkontakt schließt, wenn die Tür geöffnet wird",
+        "der Summer-Zweig liegt hinter dem Lichtschalter parallel zu den Scheinwerfern, damit er die Scheinwerfer nicht beeinflusst",
+        "nur wenn beide Bedingungen erfüllt sind, ist der Summer-Zweig geschlossen"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "In einem geschlossenen Kasten sind zwei Schalter und eine Lampe verbaut, man sieht nur die beiden Schalterhebel und die Lampe. Plane, wie du herausfindest, ob eine UND-, eine ODER- oder eine Wechselschaltung vorliegt.",
+       "e": [
+        "alle vier Kombinationen der beiden Schalterstellungen nacheinander einstellen und jeweils notieren, ob die Lampe leuchtet",
+        "leuchtet sie nur in einer Kombination: UND-Schaltung",
+        "leuchtet sie in drei Kombinationen: ODER-Schaltung",
+        "leuchtet sie in zwei Kombinationen und ändert sich bei jedem Umlegen: Wechselschaltung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Jede Schaltung aus einer Lampe und zwei Schaltern ist entweder eine UND- oder eine ODER-Schaltung.“",
+       "e": [
+        "die Aussage ist falsch",
+        "Gegenbeispiel Wechselschaltung: Die Lampe leuchtet, wenn beide Schalter gleich stehen, und das Umlegen jedes Schalters ändert den Zustand",
+        "Unterschied im Zählen: Bei der Wechselschaltung leuchtet die Lampe in zwei der vier Schalterstellungen, bei UND in einer, bei ODER in drei",
+        "UND und ODER sind nur zwei von mehreren Möglichkeiten"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "An einer Presse muss man zum Starten zwei Taster gleichzeitig drücken, die weit auseinander liegen. Beurteile, ob diese Zweihandschaltung die Hände des Bedieners sicher schützt.",
+       "e": [
+        "es ist eine UND-Schaltung: Die Presse läuft nur, wenn beide Taster gedrückt sind",
+        "solange beide Hände auf den Tastern liegen, können sie nicht in der Presse sein: guter Schutz für den Bediener",
+        "Grenzen: Eine zweite Person kann in die Presse greifen; ein festgeklemmter oder überbrückter Taster hebt den Schutz auf",
+        "deshalb zusätzlich Schutzgitter, Lichtschranken und die Forderung, dass beide Taster fast gleichzeitig gedrückt werden"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Flurlicht wird mit einer Wechselschaltung geschaltet. Beurteile die Aussage: „Man sieht am Schalter, ob das Licht an ist: Hebel oben heißt an.“",
+       "e": [
+        "die Aussage ist falsch",
+        "ob die Lampe leuchtet, hängt von der Stellung beider Schalter ab",
+        "derselbe Hebel kann bei leuchtender und bei dunkler Lampe oben stehen, je nachdem, wie der andere Schalter steht",
+        "bei einem einzelnen Ein-Aus-Schalter würde die Aussage stimmen"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Untersuche, in wie vielen der möglichen Schalterstellungen die Lampe bei einer UND-Schaltung und bei einer ODER-Schaltung aus drei Schaltern leuchtet.",
+       "e": [
+        "drei Schalter mit je zwei Stellungen ergeben $2 \\cdot 2 \\cdot 2 = 8$ Stellungen",
+        "UND: nur in einer Stellung (alle geschlossen)",
+        "ODER: in 7 Stellungen, nur „alle offen“ bleibt dunkel",
+        "verallgemeinert für $n$ Schalter: $2^n$ Stellungen, UND leuchtet in einer, ODER in $2^n-1$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Wirkungen des Stroms und Sicherung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, welche Wirkungen des elektrischen Stroms in einem Föhn genutzt werden.",
+       "e": [
+        "Wärmewirkung: Der Heizdraht erwärmt die Luft",
+        "magnetische Wirkung: Der Elektromotor treibt das Gebläse an",
+        "die Leuchtwirkung wird nicht genutzt (höchstens eine Kontrolllampe)",
+        "ein Gerät kann also mehrere Wirkungen gleichzeitig nutzen"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie du die magnetische Wirkung des Stroms an einem geraden Kabel nachweisen kannst.",
+       "e": [
+        "einen Kompass dicht neben das Kabel legen, die Nadel zeigt zunächst nach Norden",
+        "Strom einschalten: Die Nadel schlägt aus",
+        "Strom ausschalten: Die Nadel geht zurück",
+        "stärker wird die Wirkung, wenn man das Kabel zu einer Spule wickelt"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Im Sicherungskasten steht auf einem Sicherungsautomaten „B16“. Erläutere, was die Zahl $16$ bedeutet.",
+       "e": [
+        "der Automat unterbricht den Stromkreis, wenn dauerhaft mehr als $16\\,\\mathrm{A}$ fließen",
+        "die Leitungen dieses Stromkreises sind für höchstens $16\\,\\mathrm{A}$ ausgelegt",
+        "bei größerer Stromstärke würden sie zu heiß, es bestünde Brandgefahr"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man sagen kann, dass eine Schmelzsicherung die Wärmewirkung des Stroms nutzt.",
+       "e": [
+        "in der Sicherung liegt ein dünner Draht in Reihe zu den Geräten",
+        "bei zu großer Stromstärke wird er durch die Wärmewirkung so heiß, dass er schmilzt",
+        "damit ist der Stromkreis unterbrochen, bevor die Leitungen gefährlich heiß werden",
+        "danach muss die Sicherung ersetzt werden"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Die Sicherung im Sicherungskasten schützt mich vor einem Stromschlag.“",
+       "e": [
+        "die Aussage ist falsch",
+        "ein Sicherungsautomat wie B16 schaltet erst bei mehr als $16\\,\\mathrm{A}$ ab; er schützt die Leitungen vor Überhitzung",
+        "für Menschen sind schon Stromstärken von etwa $0{,}03\\,\\mathrm{A}$ gefährlich, weit unter der Auslösegrenze",
+        "vor einem Stromschlag schützt der FI-Schalter: Er schaltet ab, sobald ein kleiner Teil des Stroms über einen anderen Weg (z. B. einen Menschen) zur Erde fließt"
+       ]
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "In einer Küche laufen Wasserkocher, Toaster und Föhn gleichzeitig an derselben Mehrfachsteckdose. Plötzlich ist es im ganzen Raum dunkel. Erkläre die Beobachtung.",
+       "e": [
+        "Überlastung: Die Geräte liegen parallel, ihre Ströme fließen alle durch dieselbe Zuleitung",
+        "zusammen ist die Stromstärke größer als erlaubt (bei typischen Geräten über $20\\,\\mathrm{A}$)",
+        "der Sicherungsautomat hat den Stromkreis unterbrochen, damit die Leitungen nicht zu heiß werden",
+        "das Licht hängt am selben gesicherten Stromkreis und geht mit aus"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine $16$-A-Sicherung löst immer wieder aus. Jemand ersetzt sie durch eine $25$-A-Sicherung. Erläutere, warum das gefährlich ist.",
+       "e": [
+        "die Leitungen sind weiterhin nur für $16\\,\\mathrm{A}$ ausgelegt",
+        "bei Strömen zwischen $16\\,\\mathrm{A}$ und $25\\,\\mathrm{A}$ werden sie heiß, ohne dass etwas abschaltet: Brandgefahr in der Wand",
+        "die Sicherung muss zur Leitung passen, nicht zu den angeschlossenen Geräten",
+        "richtig: die Ursache suchen (zu viele Geräte, defektes Gerät) und die Geräte auf mehrere Stromkreise verteilen"
+       ],
+       "fv": "Viele halten die Sicherung für das Problem, weil sie „zu empfindlich“ sei."
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Mit einem dünnen Faden Stahlwolle als Sicherung soll gezeigt werden, wie eine Sicherung bei einem Kurzschluss den Stromkreis schützt. Plane den Versuch.",
+       "e": [
+        "Stromkreis aus Netzgerät (kleine Spannung), Lampe und Stahlwollfaden in Reihe aufbauen; Faden auf eine feuerfeste Unterlage legen",
+        "zuerst leuchtet die Lampe, der Faden bleibt unverändert",
+        "dann die Lampe mit einem Kabel überbrücken (Kurzschluss): Die Stromstärke wird sehr groß",
+        "der Faden glüht auf und brennt durch, der Stromkreis ist unterbrochen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Begründen",
+       "k": "B",
+       "f": "Ein Sicherungsautomat schaltet bei einem Kurzschluss in Bruchteilen einer Sekunde ab, bei leichter Überlastung erst nach einiger Zeit. Begründe, warum das sinnvoll ist.",
+       "e": [
+        "bei einem Kurzschluss ist die Stromstärke sehr groß, die Leitungen würden fast sofort gefährlich heiß",
+        "bei leichter Überlastung erwärmen sich die Leitungen nur langsam, eine kurze Überlastung schadet nicht",
+        "kurze Stromspitzen sind normal, z. B. beim Einschalten von Motoren oder Glühlampen; würde der Automat sofort abschalten, löste er ständig grundlos aus",
+        "der Automat richtet sich also danach, wie schnell die Leitung tatsächlich zu heiß würde"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Einen Kurzschluss an einer Flachbatterie kann man ruhig machen, sie hat ja nur $4{,}5\\,\\mathrm{V}$.“",
+       "e": [
+        "für die Person ist die kleine Spannung ungefährlich",
+        "trotzdem fließt ein großer Strom (mehrere Ampere): Kabel und Batterie werden heiß, die Batterie ist schnell leer und kann auslaufen",
+        "bei Akkus mit großer Stromstärke wird es gefährlich: Eine Autobatterie bringt einen Schraubenschlüssel zum Glühen, Lithium-Akkus können brennen",
+        "Kurzschlüsse sollte man deshalb grundsätzlich vermeiden"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Beurteile die Aussage: „Jeder elektrische Strom hat eine magnetische Wirkung, aber nicht jeder Strom bringt etwas zum Leuchten.“",
+       "e": [
+        "die Aussage stimmt",
+        "um jeden stromdurchflossenen Leiter entsteht ein Magnetfeld, eine Kompassnadel zeigt es an",
+        "Leuchtwirkung tritt nur in bestimmten Bauteilen auf (glühender Draht, Leuchtstoff, LED)",
+        "auch die Wärmewirkung tritt in gewöhnlichen Leitungen praktisch bei jedem Strom auf, oft unerwünscht"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Eine Sicherung schützt alle Leitungen eines Hauses, egal wo sie eingebaut ist.“",
+       "e": [
+        "falsch: Eine Sicherung schützt nur die Leitungen, die mit ihr in Reihe liegen, durch die also derselbe Strom fließt",
+        "die Stromkreise eines Hauses liegen parallel, deshalb hat jeder Stromkreis eine eigene Sicherung",
+        "ein Fehler in einem anderen Stromkreis oder vor der Sicherung wird von ihr nicht erfasst",
+        "die Hauptsicherung am Hausanschluss schützt nur die gemeinsame Zuleitung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Einheiten, Vorsätze und Zehnerpotenzen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Licht braucht in einem Glasfaserkabel für einen Meter etwa $5\\,\\mathrm{ns}$. Erläutere diese Angabe.",
+       "e": [
+        "n steht für Nano, ein Milliardstel: $5\\,\\mathrm{ns}$ sind fünf Milliardstel Sekunden",
+        "mit Zehnerpotenz: $5\\,\\mathrm{ns} = 5 \\cdot 10^{-9}\\,\\mathrm{s}$",
+        "als Dezimalzahl: $0{,}000\\,000\\,005\\,\\mathrm{s}$",
+        "das Licht legt also in einer Sekunde etwa $200\\,000\\,\\mathrm{km}$ im Glas zurück"
+       ]
+      },
+      {
+       "id": "g6-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du die Zahl $340\\,000$ mit einer Zehnerpotenz schreibst.",
+       "e": [
+        "Komma so verschieben, dass genau eine Ziffer ungleich null davor steht: $3{,}4$",
+        "das Komma wandert dabei um 5 Stellen nach links",
+        "die Anzahl der Stellen wird die Hochzahl: $340\\,000 = 3{,}4 \\cdot 10^{5}$",
+        "Kontrolle: $10^{5} = 100\\,000$, und $3{,}4 \\cdot 100\\,000 = 340\\,000$"
+       ]
+      },
+      {
+       "id": "g6-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Auf einem kleinen Widerstand ist „6k8“ aufgedruckt. Gib an, welcher Widerstandswert gemeint ist.",
+       "e": [
+        "$6{,}8\\,\\mathrm{k}\\Omega = 6\\,800\\,\\Omega$",
+        "k steht für Kilo, also das Tausendfache",
+        "der Buchstabe ersetzt das Komma, weil ein aufgedrucktes Komma leicht übersehen wird oder verwischt"
+       ]
+      },
+      {
+       "id": "g6-a-1-4",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründe, warum man in der Elektrizitätslehre so häufig Vorsätze wie m, k und n verwendet.",
+       "e": [
+        "die Werte reichen über viele Zehnerpotenzen: Stromstärken in mA bei Leuchtdioden, Widerstände in kΩ, Ladungen in nC",
+        "ohne Vorsätze bräuchte man sehr viele Nullen, z. B. $0{,}000\\,000\\,022\\,\\mathrm{C}$ statt $22\\,\\mathrm{nC}$",
+        "mit dem passenden Vorsatz bleibt der Zahlenwert handlich, meist zwischen $1$ und $1\\,000$",
+        "weniger Nullen bedeutet weniger Abschreib- und Lesefehler"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler schreibt: $0{,}000\\,25 = 2{,}5 \\cdot 10^{4}$. Erläutere den Fehler.",
+       "e": [
+        "richtig ist $0{,}000\\,25 = 2{,}5 \\cdot 10^{-4}$",
+        "die Zahl ist kleiner als 1, das Komma wurde nach rechts verschoben: Die Hochzahl muss negativ sein",
+        "$2{,}5 \\cdot 10^{4}$ wäre $25\\,000$, also hundertmillionenmal so groß",
+        "Kontrolle: Kleine Zahlen haben negative, große Zahlen positive Hochzahlen"
+       ],
+       "fv": "Viele zählen die Stellen richtig, vergessen aber das Minuszeichen."
+      },
+      {
+       "id": "g6-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „$1\\,\\mathrm{nA}$ ist ein Tausendstel von $1\\,\\mathrm{mA}$.“",
+       "e": [
+        "falsch: $1\\,\\mathrm{mA} = 10^{-3}\\,\\mathrm{A}$ und $1\\,\\mathrm{nA} = 10^{-9}\\,\\mathrm{A}$",
+        "$1\\,\\mathrm{nA}$ ist also ein Millionstel von $1\\,\\mathrm{mA}$",
+        "zwischen Milli und Nano liegt noch Mikro (µ), ein Millionstel",
+        "richtig wäre: $1\\,\\mathrm{nA}$ ist ein Tausendstel von $1\\,\\mu\\mathrm{A}$"
+       ]
+      },
+      {
+       "id": "g6-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Bei der Berechnung einer Stromstärke in Ampere zeigt der Taschenrechner „2.4E-3“. Gib die Stromstärke in mA an.",
+       "e": [
+        "„E-3“ steht für „mal $10^{-3}$“",
+        "die Stromstärke ist $2{,}4 \\cdot 10^{-3}\\,\\mathrm{A} = 0{,}0024\\,\\mathrm{A}$",
+        "in Milliampere: $2{,}4\\,\\mathrm{mA}$",
+        "der Punkt in der Anzeige ist das englische Dezimalkomma"
+       ]
+      },
+      {
+       "id": "g6-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ordne die Stromstärken $0{,}08\\,\\mathrm{A}$, $75\\,\\mathrm{mA}$ und $8 \\cdot 10^{-2}\\,\\mathrm{A}$ der Größe nach.",
+       "e": [
+        "alles in dieselbe Einheit umrechnen, z. B. in mA",
+        "$0{,}08\\,\\mathrm{A} = 80\\,\\mathrm{mA}$ und $8 \\cdot 10^{-2}\\,\\mathrm{A} = 0{,}08\\,\\mathrm{A} = 80\\,\\mathrm{mA}$",
+        "Ergebnis: $75\\,\\mathrm{mA}$ ist am kleinsten, die beiden anderen Angaben sind gleich groß"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "B",
+       "f": "Beurteile die Merkregel: „Je kleiner der Vorsatz, desto kleiner die Größe.“",
+       "e": [
+        "die Regel ist falsch, es kommt auf Vorsatz und Zahlenwert zusammen an",
+        "Gegenbeispiel: $5\\,000\\,\\mathrm{mA} = 5\\,\\mathrm{A}$ ist größer als $2\\,\\mathrm{A}$",
+        "sie stimmt nur, wenn die Zahlenwerte gleich sind, z. B. $3\\,\\mathrm{mA} < 3\\,\\mathrm{A}$",
+        "zum Vergleichen immer erst in dieselbe Einheit umrechnen"
+       ]
+      },
+      {
+       "id": "g6-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „$10^{0}$ ist $0$.“",
+       "e": [
+        "falsch: $10^{0} = 1$",
+        "Muster: $10^{2} = 100$, $10^{1} = 10$, $10^{0} = 1$, $10^{-1} = 0{,}1$",
+        "bei jedem Schritt nach unten wird durch 10 geteilt, nicht 10 abgezogen",
+        "passt zur Schreibweise: $3 \\cdot 10^{0} = 3$, die Zahl bleibt unverändert"
+       ],
+       "fv": "Viele verwechseln „hoch 0“ mit „mal 0“."
+      },
+      {
+       "id": "g6-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründe, dass $10^{3} \\cdot 10^{-9} = 10^{-6}$ ist.",
+       "e": [
+        "$10^{3}$ heißt dreimal mit 10 multiplizieren, $10^{-9}$ heißt neunmal durch 10 teilen",
+        "drei der neun Teilungen werden durch die Multiplikationen wieder aufgehoben, sechs bleiben übrig",
+        "allgemein: Beim Multiplizieren von Zehnerpotenzen werden die Hochzahlen addiert, $3 + (-9) = -6$",
+        "Beispiel: $1\\,000$ Ladungen von je $1\\,\\mathrm{nC}$ ergeben $10^{-6}\\,\\mathrm{C}$"
+       ]
+      },
+      {
+       "id": "g6-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Eine Stromstärke kann man als $80\\,\\mathrm{nA}$, als $0{,}000\\,000\\,08\\,\\mathrm{A}$ oder als $8 \\cdot 10^{-8}\\,\\mathrm{A}$ angeben. Vergleiche die drei Schreibweisen.",
+       "e": [
+        "alle drei geben denselben Wert an",
+        "Dezimalzahl: anschaulich, aber viele Nullen und fehleranfällig",
+        "Vorsatz: kurz und gut lesbar, üblich für Messwerte und Angaben auf Geräten",
+        "Zehnerpotenz: günstig zum Rechnen mit dem Taschenrechner und für Werte ohne passenden Vorsatz, z. B. $1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Ladung, Strom und Spannung",
+   "titel": "Elektrische Ladung, Q = N · e und I = Q : t",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere mit dem Atommodell, was es bedeutet, dass ein Körper negativ geladen ist.",
+       "e": [
+        "der Körper hat einen Elektronenüberschuss: mehr Elektronen als Protonen",
+        "Elektronen und Protonen tragen gleich große, entgegengesetzte Ladungen (Elementarladung)",
+        "ein neutraler Körper hat gleich viele Elektronen und Protonen, ein positiv geladener hat Elektronenmangel",
+        "geladen wird ein Körper, indem Elektronen hinzukommen oder weggehen – die Protonen bleiben im Kern"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Eine Metallkugel trägt die Ladung $Q = -4{,}8\\,\\mathrm{nC}$. Beschreibe, wie du die Anzahl der überschüssigen Elektronen bestimmst.",
+       "e": [
+        "Ergebnis: $N = 3{,}0 \\cdot 10^{10}$ Elektronen",
+        "$Q = N \\cdot e$ nach $N$ umstellen: $N = \\frac{|Q|}{e}$",
+        "nano umrechnen: $4{,}8\\,\\mathrm{nC} = 4{,}8 \\cdot 10^{-9}\\,\\mathrm{C}$",
+        "$N = \\frac{4{,}8 \\cdot 10^{-9}\\,\\mathrm{C}}{1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}} = 3{,}0 \\cdot 10^{10}$; das Minuszeichen sagt nur, dass es Elektronen zu viel sind"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Akku gibt bei einer Stromstärke von $0{,}50\\,\\mathrm{A}$ insgesamt eine Ladung von $900\\,\\mathrm{C}$ ab. Berechne, wie lange er das kann.",
+       "e": [
+        "$t = 1\\,800\\,\\mathrm{s} = 30\\,\\mathrm{min}$",
+        "$I = Q : t$ nach $t$ umstellen: $t = \\frac{Q}{I}$",
+        "$t = \\frac{900\\,\\mathrm{C}}{0{,}50\\,\\mathrm{A}} = 1\\,800\\,\\mathrm{s}$, denn $1\\,\\mathrm{A} = 1\\,\\frac{\\mathrm{C}}{\\mathrm{s}}$"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Auf einer Powerbank steht „$5\\,000\\,\\mathrm{mAh}$“. Gib die gespeicherte Ladung in Coulomb an.",
+       "e": [
+        "$Q = 18\\,000\\,\\mathrm{C}$",
+        "mAh ist eine Ladungseinheit: Stromstärke mal Zeit",
+        "$1\\,\\mathrm{mAh} = 0{,}001\\,\\mathrm{A} \\cdot 3\\,600\\,\\mathrm{s} = 3{,}6\\,\\mathrm{C}$",
+        "$5\\,000 \\cdot 3{,}6\\,\\mathrm{C} = 18\\,000\\,\\mathrm{C}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin bestimmt die Elektronenzahl für $Q = 1{,}6\\,\\mathrm{nC}$ so: $N = 1{,}6 \\cdot 1{,}6 \\cdot 10^{-19} = 2{,}56 \\cdot 10^{-19}$. Erläutere die Fehler.",
+       "e": [
+        "sie multipliziert, statt durch $e$ zu teilen: $N = \\frac{Q}{e}$",
+        "der Vorsatz nano fehlt: $1{,}6\\,\\mathrm{nC} = 1{,}6 \\cdot 10^{-9}\\,\\mathrm{C}$",
+        "richtig: $N = \\frac{1{,}6 \\cdot 10^{-9}\\,\\mathrm{C}}{1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}} = 1{,}0 \\cdot 10^{10}$",
+        "Plausibilität: Eine Anzahl muss eine ganze Zahl und mindestens 1 sein, $2{,}56 \\cdot 10^{-19}$ Elektronen gibt es nicht"
+       ]
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wenn man einen Luftballon an den Haaren reibt, entsteht elektrische Ladung.“",
+       "e": [
+        "falsch: Ladung wird nicht erzeugt, sondern getrennt",
+        "beim Reiben wechseln Elektronen von den Haaren auf den Ballon",
+        "der Ballon wird negativ, die Haare werden gleich stark positiv geladen",
+        "zusammen bleibt die Ladung null – Ladung geht weder verloren, noch entsteht sie neu"
+       ],
+       "fv": "„Reiben erzeugt Ladung.“"
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Zwei gleiche Metallkugeln tragen $+12\\,\\mathrm{nC}$ (Kugel A) und $-4\\,\\mathrm{nC}$ (Kugel B) und werden kurz aneinander gehalten. Bestimme, wie viele Elektronen dabei von welcher Kugel auf welche wandern.",
+       "e": [
+        "$5{,}0 \\cdot 10^{10}$ Elektronen wandern von B nach A",
+        "Gesamtladung $+12\\,\\mathrm{nC} + (-4\\,\\mathrm{nC}) = +8\\,\\mathrm{nC}$, bei gleichen Kugeln danach je $+4\\,\\mathrm{nC}$",
+        "B ändert sich von $-4\\,\\mathrm{nC}$ auf $+4\\,\\mathrm{nC}$: B gibt Elektronen mit zusammen $8\\,\\mathrm{nC}$ ab, A nimmt sie auf",
+        "$N = \\frac{8 \\cdot 10^{-9}\\,\\mathrm{C}}{1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}} = 5{,}0 \\cdot 10^{10}$; bewegen können sich nur die Elektronen"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Beim Elektrisieren an einer Türklinke fließt eine Ladung von etwa $3 \\cdot 10^{-7}\\,\\mathrm{C}$ in nur etwa $10^{-7}\\,\\mathrm{s}$. Deute die mittlere Stromstärke dieses Funkens.",
+       "e": [
+        "$I = \\frac{Q}{t} = \\frac{3 \\cdot 10^{-7}\\,\\mathrm{C}}{10^{-7}\\,\\mathrm{s}} = 3\\,\\mathrm{A}$ – so viel wie bei einem Haushaltsgerät",
+        "trotzdem ungefährlich: Der Strom fließt nur winzig kurz, die Ladung ist sehr klein",
+        "die Stromstärke allein sagt also nicht alles, es kommt auch darauf an, wie lange und wie viel Ladung fließt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Akku mit $3\\,000\\,\\mathrm{mAh}$ enthält mehr Elektronen als einer mit $2\\,000\\,\\mathrm{mAh}$.“",
+       "e": [
+        "falsch gedacht: Die Angabe zählt nicht die Elektronen im Akku",
+        "mAh gibt an, wie viel Ladung der Akku durch den Stromkreis treiben kann, bis er leer ist ($3\\,000\\,\\mathrm{mAh} = 10\\,800\\,\\mathrm{C}$)",
+        "die Elektronen werden dabei nicht verbraucht: Sie kreisen durch den Stromkreis und kommen zum Akku zurück",
+        "„leer“ heißt: Der Akku kann sie nicht mehr antreiben; der größere Akku hält bei gleicher Stromstärke anderthalbmal so lange"
+       ],
+       "fv": "„Ein Akku ist ein Behälter, aus dem Elektronen verbraucht werden.“"
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile, ob ein Körper die Ladung $Q = 1{,}0 \\cdot 10^{-19}\\,\\mathrm{C}$ haben kann.",
+       "e": [
+        "nein: Das wären $\\frac{1{,}0 \\cdot 10^{-19}\\,\\mathrm{C}}{1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}} \\approx 0{,}63$ Elektronen",
+        "Ladung entsteht durch ganze Elektronen zu viel oder zu wenig, sie ist immer ein ganzzahliges Vielfaches von $e$",
+        "die kleinste mögliche Ladung eines Körpers ist $e = 1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}$ (ein Elektron zu viel oder zu wenig)",
+        "bei großen Ladungen fällt das nicht auf, weil es um riesige Anzahlen geht"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Erkläre, warum ein geriebener Luftballon an einer ungeladenen Wand haften bleibt.",
+       "e": [
+        "der Ballon ist negativ geladen und stößt die Elektronen in der Wand ein Stück weg",
+        "in der Wand (Nichtleiter) verschieben sich die Ladungen nur innerhalb der Teilchen: Die dem Ballon zugewandte Seite wird leicht positiv, die abgewandte leicht negativ",
+        "die positive Seite ist näher am Ballon, die Anziehung ist deshalb stärker als die Abstoßung",
+        "insgesamt bleibt die Wand neutral – es reicht, dass sich ihre Ladungen verschieben"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "In $1\\,\\mathrm{cm}$ eines Kupferdrahts stecken etwa $8 \\cdot 10^{20}$ freie Elektronen. Beurteile damit die Aussage: „Bei $0{,}5\\,\\mathrm{A}$ rasen die Elektronen durch den Draht.“",
+       "e": [
+        "falsch: Die Elektronen kommen nur etwa $0{,}04\\,\\mathrm{mm}$ pro Sekunde voran",
+        "pro Sekunde fließen $N = \\frac{0{,}5\\,\\mathrm{C}}{1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}} \\approx 3{,}1 \\cdot 10^{18}$ Elektronen durch eine Stelle",
+        "das ist nur etwa ein Zweihundertfünfzigstel der Elektronen in $1\\,\\mathrm{cm}$ Draht: Alle rücken pro Sekunde um rund $\\frac{1}{250}\\,\\mathrm{cm}$ vor",
+        "große Stromstärke heißt: sehr viele Elektronen bewegen sich gleichzeitig, nicht schnelle Elektronen; die Lampe leuchtet trotzdem sofort, weil überall im Draht schon Elektronen sind"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c8-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Ein Elektroskop zeigt nur, wie stark etwas geladen ist, nicht das Vorzeichen. Plane, wie du trotzdem herausfindest, ob ein geriebener Kunststoffstab positiv oder negativ geladen ist.",
+       "e": [
+        "das Elektroskop zuerst mit einem Körper bekannter Ladung laden, z. B. negativ, sodass der Zeiger ausschlägt",
+        "dann den unbekannten Stab nähern, ohne zu berühren",
+        "Ausschlag wird größer: Der Stab ist gleichnamig (negativ) geladen; Ausschlag wird kleiner: ungleichnamig (positiv)",
+        "Begründung: gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an"
+       ]
+      },
+      {
+       "id": "c8-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Der Zeiger eines geladenen Elektroskops geht nach einigen Minuten langsam zurück, an feuchten Tagen schneller. Erkläre die Beobachtung.",
+       "e": [
+        "die Ladung fließt langsam ab: über feuchte Luft und einen dünnen Wasserfilm auf der Isolierung",
+        "Wasser mit gelösten Stoffen leitet, trockene Luft dagegen kaum",
+        "Folgerung für den Versuch: zügig messen, Isolierung sauber und trocken halten, an feuchten Tagen kleinere Ausschläge erwarten"
+       ]
+      },
+      {
+       "id": "c8-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Nähert man einen geladenen Stab dem Teller eines Elektroskops, ohne ihn zu berühren, schlägt der Zeiger aus; entfernt man den Stab, geht er zurück. Deute diese Beobachtung.",
+       "e": [
+        "der Stab verschiebt die beweglichen Elektronen im Metall des Elektroskops (Influenz)",
+        "z. B. stößt ein negativer Stab Elektronen vom Teller nach unten: Zeiger und Metallstab werden negativ und stoßen sich ab",
+        "das Elektroskop bleibt insgesamt neutral, es ist keine Ladung übergegangen",
+        "ohne Stab verteilen sich die Elektronen wieder gleichmäßig, der Ausschlag verschwindet"
+       ]
+      },
+      {
+       "id": "c8-a-x-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man einen Metallstab, den man in der Hand hält, durch Reiben nicht aufladen kann, einen Kunststoffstab aber schon.",
+       "e": [
+        "Metall ist ein Leiter: Die beim Reiben übertragenen Elektronen verteilen sich sofort und fließen über die Hand und den Körper ab",
+        "Kunststoff ist ein Nichtleiter: Die Ladung bleibt an der geriebenen Stelle sitzen",
+        "einen Metallstab kann man nur laden, wenn man ihn an einem isolierenden Griff hält"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Ladung, Strom und Spannung",
+   "titel": "Stromstärke und Spannung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was es bedeutet, dass durch eine Lampe ein Strom von $0{,}3\\,\\mathrm{A}$ fließt.",
+       "e": [
+        "durch jede Stelle des Glühdrahts fließt pro Sekunde eine Ladung von $0{,}3\\,\\mathrm{C}$, denn $1\\,\\mathrm{A} = 1\\,\\frac{\\mathrm{C}}{\\mathrm{s}}$",
+        "das sind etwa $1{,}9 \\cdot 10^{18}$ Elektronen pro Sekunde",
+        "die Elektronen bewegen sich gerichtet durch den Draht, sie werden nicht verbraucht",
+        "die Stromstärke gibt also an, wie viel Ladung pro Zeit fließt"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründe, warum man sagt „Der Strom fließt“, aber „Die Spannung liegt an“.",
+       "e": [
+        "Strom ist die gerichtete Bewegung von Ladung: Es bewegt sich tatsächlich etwas durch den Draht",
+        "Spannung ist der Antrieb zwischen zwei Punkten, z. B. zwischen den Polen der Batterie (Elektronenüberschuss am Minuspol, Mangel am Pluspol)",
+        "Spannung bewegt sich nicht, sie besteht zwischen zwei Punkten – auch dann, wenn gar kein Strom fließt",
+        "„Die Spannung fließt“ ist deshalb falsch"
+       ],
+       "fv": "„Die Spannung fließt durch die Leitung zur Lampe.“"
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "An einer Lampe liegen $12\\,\\mathrm{V}$. Berechne, wie viel Energie eine Ladung von $2\\,\\mathrm{C}$ beim Durchfließen der Lampe abgibt.",
+       "e": [
+        "$E = 24\\,\\mathrm{J}$",
+        "Spannung ist Energie pro Ladung: $U = \\frac{E}{Q}$, also $E = U \\cdot Q$",
+        "$1\\,\\mathrm{V} = 1\\,\\frac{\\mathrm{J}}{\\mathrm{C}}$: Jedes Coulomb gibt $12\\,\\mathrm{J}$ ab, zwei Coulomb geben $24\\,\\mathrm{J}$ ab"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Auf einem Handy-Ladegerät steht „Ausgang $5\\,\\mathrm{V}$, $2\\,\\mathrm{A}$“. Erläutere die beiden Angaben.",
+       "e": [
+        "$5\\,\\mathrm{V}$: Spannung zwischen den beiden Kontakten des Steckers; jedes Coulomb kann $5\\,\\mathrm{J}$ Energie abgeben",
+        "$2\\,\\mathrm{A}$: größte Stromstärke, die das Ladegerät liefern kann, also höchstens $2\\,\\mathrm{C}$ pro Sekunde",
+        "wie viel Strom tatsächlich fließt, bestimmt das angeschlossene Gerät"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Lea schreibt: „In der Steckdose sind $230\\,\\mathrm{V}$ gespeichert, die durch das Kabel in den Föhn fließen.“ Erläutere die Fehler.",
+       "e": [
+        "Spannung wird nicht gespeichert und fließt nicht: Sie liegt zwischen den beiden Kontakten der Steckdose an",
+        "fließen tut Ladung (Elektronen), und zwar im geschlossenen Kreis durch Hin- und Rückleitung",
+        "die $230\\,\\mathrm{V}$ geben an, wie viel Energie jedes Coulomb im Föhn abgeben kann: $230\\,\\mathrm{J}$",
+        "besser: „Zwischen den Kontakten liegen $230\\,\\mathrm{V}$, deshalb fließt durch den Föhn ein Strom.“"
+       ]
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Eine Batterie, an die nichts angeschlossen ist, hat keine Spannung.“",
+       "e": [
+        "falsch: Zwischen den Polen besteht die Spannung auch ohne Gerät",
+        "sie entsteht durch die Ladungstrennung in der Batterie: Elektronenüberschuss am Minuspol, Mangel am Pluspol",
+        "ein Voltmeter an den Polen zeigt sie an, z. B. $4{,}5\\,\\mathrm{V}$",
+        "es fließt nur kein Strom, weil der Stromkreis nicht geschlossen ist – die Spannung ist der Antrieb, der „bereitsteht“"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "In einer Taschenlampe für $4{,}5\\,\\mathrm{V}$ liegen drei $1{,}5$-V-Batterien hintereinander, eine davon versehentlich falsch herum. Sage vorher, wie die Lampe leuchtet.",
+       "e": [
+        "nur schwach oder gar nicht: An der Lampe liegen nur $1{,}5\\,\\mathrm{V}$",
+        "hintereinandergeschaltete Batterien addieren ihre Spannungen, wenn sie in dieselbe Richtung zeigen: zwei richtig herum ergeben $3{,}0\\,\\mathrm{V}$",
+        "die falsch herum eingelegte Batterie treibt in die Gegenrichtung: $3{,}0\\,\\mathrm{V} - 1{,}5\\,\\mathrm{V} = 1{,}5\\,\\mathrm{V}$",
+        "jedes Coulomb bekommt also nur ein Drittel der vorgesehenen Energie"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Zwei Lampen liegen jeweils an $6\\,\\mathrm{V}$. Durch Lampe A fließen $0{,}2\\,\\mathrm{A}$, durch Lampe B $0{,}6\\,\\mathrm{A}$. Vergleiche, wie viel Energie die beiden Lampen pro Sekunde umwandeln.",
+       "e": [
+        "Lampe B wandelt pro Sekunde dreimal so viel Energie um",
+        "gleiche Spannung: Jedes Coulomb gibt in beiden Lampen $6\\,\\mathrm{J}$ ab",
+        "durch B fließt pro Sekunde dreimal so viel Ladung: A $0{,}2\\,\\mathrm{C} \\cdot 6\\,\\frac{\\mathrm{J}}{\\mathrm{C}} = 1{,}2\\,\\mathrm{J}$, B $3{,}6\\,\\mathrm{J}$ pro Sekunde",
+        "bei gleicher Bauart leuchtet B deshalb heller"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein Stromkreis wird mit einer Fahrradkette verglichen: Die Pedale sind die Batterie, das Hinterrad ist die Lampe, die Kettenglieder sind die Elektronen. Beurteile dieses Modell.",
+       "e": [
+        "passt: Die Kette läuft überall gleich schnell – die Stromstärke ist überall gleich, kein Kettenglied wird verbraucht",
+        "passt: Die Pedale treiben an (Spannung), am Hinterrad wird Energie abgegeben (Lampe); Energie wird übertragen, obwohl sich die Kette nur langsam bewegt",
+        "Grenze: Ein Schalter öffnet den Stromkreis, eine Kette kann man nicht einfach „öffnen“, ohne dass sie reißt",
+        "Grenze: Die Elektronen bewegen sich zusätzlich ungeordnet und stoßen im Draht; die Spannung als Unterschied zwischen zwei Punkten sieht man am Modell nur indirekt (Kraft an den Pedalen)"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Die Stromstärke ist an jeder Stelle eines Stromkreises gleich groß.“",
+       "e": [
+        "gilt nur im unverzweigten Stromkreis (Reihenschaltung): Was in ein Bauteil hineinfließt, fließt auch wieder heraus",
+        "in einer Verzweigung teilt sich der Strom auf, in den Zweigen ist die Stromstärke kleiner als in der Zuleitung",
+        "die Teilströme ergeben zusammen wieder die Gesamtstromstärke",
+        "der Grund ist in beiden Fällen derselbe: Ladung wird nicht verbraucht"
+       ],
+       "fv": "„Hinter der Lampe ist der Strom kleiner, weil die Lampe Strom verbraucht.“"
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „An $1\\,\\mathrm{V}$ gibt jedes Elektron $1\\,\\mathrm{J}$ Energie ab.“",
+       "e": [
+        "falsch: $1\\,\\mathrm{V}$ bedeutet $1\\,\\mathrm{J}$ pro Coulomb, nicht pro Elektron",
+        "$1\\,\\mathrm{C}$ sind $\\frac{1\\,\\mathrm{C}}{1{,}6 \\cdot 10^{-19}\\,\\mathrm{C}} = 6{,}25 \\cdot 10^{18}$ Elektronen",
+        "ein einzelnes Elektron gibt an $1\\,\\mathrm{V}$ nur $1{,}6 \\cdot 10^{-19}\\,\\mathrm{J}$ ab",
+        "merkbare Energiemengen entstehen nur, weil riesige Mengen Elektronen fließen"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründe mit der Bedeutung der Spannung, warum in einer Reihenschaltung die Spannungen an den Bauteilen zusammen die Spannung der Quelle ergeben.",
+       "e": [
+        "Spannung ist Energie pro Ladung: In der Quelle bekommt jedes Coulomb so viel Joule, wie die Quellenspannung in Volt angibt",
+        "auf dem Weg durch den Kreis gibt es diese Energie in den Bauteilen ab, in den Leitungen fast nichts",
+        "die abgegebenen Energien je Coulomb sind die Teilspannungen; zusammen müssen sie die aufgenommene Energie ergeben",
+        "also $U_1 + U_2 + \\ldots = U_{Quelle}$ – das ist die Energieerhaltung für jedes Coulomb"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c1-a-x-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Zwischen zwei Punkten auf demselben Verbindungsdraht, weit weg von der Quelle, zeigt das Voltmeter fast $0\\,\\mathrm{V}$. Deute diese Messung.",
+       "e": [
+        "zwischen den beiden Punkten liegt kein Bauteil, die Ladung gibt dort kaum Energie ab",
+        "die Spannung hängt nicht davon ab, wie weit die Punkte von der Quelle entfernt sind, sondern davon, was zwischen ihnen liegt",
+        "„fast“: Auch der Draht hat einen kleinen Widerstand, deshalb sind es einige Millivolt",
+        "so erklärt sich auch der Vogel auf der Hochspannungsleitung: Zwischen seinen Füßen liegt kaum Spannung"
+       ]
+      },
+      {
+       "id": "c1-a-x-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Bei drei gleichen Lämpchen in Reihe bleibt die schwarze Messleitung an Punkt A vor dem ersten Lämpchen, die rote wandert hinter das erste, zweite und dritte. Begründe, warum die Anzeige dabei von etwa $2\\,\\mathrm{V}$ über $4\\,\\mathrm{V}$ auf $6\\,\\mathrm{V}$ steigt.",
+       "e": [
+        "zwischen A und dem jeweiligen Messpunkt liegen erst ein, dann zwei, dann drei Lämpchen",
+        "in jedem gleichen Lämpchen gibt jedes Coulomb gleich viel Energie ab, etwa $2\\,\\mathrm{J}$",
+        "die Spannung zwischen A und dem Messpunkt ist die Summe dieser Teilspannungen; über alle drei Lämpchen ist es die volle Spannung der Quelle"
+       ]
+      },
+      {
+       "id": "c1-a-x-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Zwischen den Punkten A und C zeigt das digitale Voltmeter $4{,}0\\,\\mathrm{V}$, nach dem Vertauschen der beiden Messleitungen $-4{,}0\\,\\mathrm{V}$. Erläutere die beiden Anzeigen.",
+       "e": [
+        "beide Messungen sind richtig, der Betrag der Spannung ist gleich",
+        "das Vorzeichen zeigt nur, welcher der beiden Punkte an welcher Buchse des Geräts (COM oder V) angeschlossen ist",
+        "eine Spannung gehört immer zu zwei Punkten in einer bestimmten Reihenfolge",
+        "für die Auswertung notiert man den Betrag und achtet darauf, die Messleitungen immer gleich anzuschließen"
+       ]
+      },
+      {
+       "id": "c1-a-x-4",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Vor einer Lampe misst eine Gruppe $0{,}31\\,\\mathrm{A}$, dahinter mit einem anderen Amperemeter $0{,}30\\,\\mathrm{A}$. Die Gruppe folgert: „Die Lampe verbraucht doch ein bisschen Strom.“ Beurteile diese Folgerung.",
+       "e": [
+        "nicht haltbar: Der Unterschied von etwa $3\\,\\%$ liegt im Bereich der Messabweichung zweier Geräte",
+        "Prüfung: dasselbe Amperemeter nacheinander an beiden Stellen einsetzen oder die beiden Geräte tauschen",
+        "wandert der Unterschied mit dem Gerät mit, liegt er am Gerät, nicht an der Lampe",
+        "physikalisch: Jedes Elektron, das in die Lampe fließt, kommt wieder heraus – verbraucht wird Energie, nicht Ladung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Ladung, Strom und Spannung",
+   "titel": "Strom- und Spannungsmessung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum ein Amperemeter in Reihe zu dem Bauteil geschaltet wird, dessen Stromstärke man messen will.",
+       "e": [
+        "das Amperemeter misst die Ladung, die pro Sekunde durch das Gerät selbst hindurchfließt",
+        "der ganze Strom durch das Bauteil muss deshalb auch durch das Messgerät fließen",
+        "dazu wird der Stromkreis aufgetrennt und das Amperemeter in die Lücke gesetzt",
+        "im unverzweigten Stromkreis ist es egal, an welcher Stelle"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du die Spannung an einer Lampe misst, die bereits leuchtet.",
+       "e": [
+        "den Stromkreis nicht auftrennen: Die Lampe leuchtet weiter",
+        "die beiden Messleitungen an die beiden Anschlüsse der Lampe halten oder klemmen (parallel zur Lampe)",
+        "vorher Gleichspannung und einen passenden Messbereich einstellen, der größer ist als die erwartete Spannung",
+        "Polung beachten: die Leitung von COM an die Seite, die zum Minuspol führt"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Schaltplan liegen $R_1$ und $R_2$ in Reihe an einer Batterie. Ein Amperemeter sitzt direkt hinter dem Pluspol, ein Voltmeter ist an die beiden Anschlüsse von $R_1$ angeschlossen. Gib an, was die beiden Geräte messen.",
+       "e": [
+        "Amperemeter: die Stromstärke im ganzen Stromkreis, also auch durch $R_1$ und $R_2$ (im unverzweigten Kreis überall gleich)",
+        "Voltmeter: die Spannung an $R_1$, also zwischen dessen beiden Anschlüssen",
+        "die Spannung an $R_2$ oder an der Batterie misst dieses Voltmeter nicht"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "In einem Schaltplan ist ein Messgerät parallel zu einer Lampe gezeichnet, der Buchstabe im Kreis ist unleserlich. Begründe, welches Messgerät gemeint sein muss.",
+       "e": [
+        "ein Voltmeter",
+        "Spannungen misst man zwischen zwei Punkten, das Gerät liegt deshalb parallel zum Bauteil",
+        "ein Amperemeter an dieser Stelle hätte fast keinen Widerstand und würde die Lampe überbrücken – die Lampe ginge aus"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Lena misst die Spannung an einem Lämpchen im Messbereich $200\\,\\mathrm{V}$ und liest $4{,}1\\,\\mathrm{V}$ ab, Tim im Messbereich $20\\,\\mathrm{V}$ und liest $4{,}13\\,\\mathrm{V}$ ab. Erläutere den Unterschied.",
+       "e": [
+        "beide messen dieselbe Spannung, keiner hat falsch gemessen",
+        "im kleineren Messbereich zeigt das Gerät eine Nachkommastelle mehr an, die Messung ist genauer",
+        "Regel: den kleinsten Messbereich wählen, der noch größer ist als der Messwert",
+        "der Bereich $2\\,\\mathrm{V}$ wäre hier zu klein, das Gerät wäre überlastet"
+       ]
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Du hast nur ein Multimeter. Beschreibe, wie du damit an derselben Lampe nacheinander die Stromstärke und die Spannung misst.",
+       "e": [
+        "Stromstärke: Stromkreis auftrennen, Multimeter in Reihe einsetzen, Buchse für Ampere und Messgröße A einstellen",
+        "Spannung: Stromkreis wieder schließen, Messleitungen an die beiden Anschlüsse der Lampe, Buchse für Volt und Messgröße V einstellen",
+        "beim Wechsel unbedingt die Buchse umstecken: In der Ampere-Buchse hat das Gerät fast keinen Widerstand, parallel angeschlossen entstünde ein Kurzschluss",
+        "dazwischen nichts an der Schaltung oder der Quelle verändern"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Zwei Lampen sind parallel an eine Batterie geschaltet. Lea baut das Amperemeter in den Zweig von Lampe 1 ein, liest $0{,}2\\,\\mathrm{A}$ ab und notiert: „Die Batterie liefert $0{,}2\\,\\mathrm{A}$.“ Erläutere den Fehler.",
+       "e": [
+        "sie hat nur den Teilstrom durch Lampe 1 gemessen",
+        "die Batterie liefert den Gesamtstrom; er fließt nur in der Leitung zwischen Batterie und Verzweigung",
+        "dort muss das Amperemeter sitzen; der Gesamtstrom ist größer als $0{,}2\\,\\mathrm{A}$, nämlich die Summe beider Teilströme"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Baut man ein Amperemeter ein, wird die Lampe dunkler, weil das Messgerät Strom verbraucht.“",
+       "e": [
+        "falsch begründet: Das Amperemeter verbraucht keinen Strom, vor und hinter ihm ist die Stromstärke gleich",
+        "ein gutes Amperemeter hat einen sehr kleinen Widerstand und verändert die Stromstärke kaum",
+        "Beispiel: Lampe $10\\,\\Omega$, Amperemeter $0{,}1\\,\\Omega$ an $4{,}5\\,\\mathrm{V}$: Stromstärke etwa $1\\,\\%$ kleiner, mit dem Auge nicht zu sehen",
+        "wird die Lampe deutlich dunkler, ist meist ein falscher Messbereich oder ein Wackelkontakt die Ursache"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wenn man an einer Lampe Amperemeter und Voltmeter vertauscht, geht immer das Amperemeter kaputt.“",
+       "e": [
+        "falsch: Nach dem Vertauschen liegt das Voltmeter in Reihe in der Zuleitung",
+        "sein sehr großer Widerstand lässt fast keinen Strom durch, die Lampe geht aus",
+        "das Amperemeter parallel zur Lampe bekommt dadurch kaum Strom: Es zeigt fast $0\\,\\mathrm{A}$, das Voltmeter fast die volle Batteriespannung",
+        "gefährlich ist ein Amperemeter nur, wenn nichts den Strom begrenzt, z. B. direkt an den Polen der Quelle"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Stromkreis besteht aus einer $4{,}5$-V-Batterie, einer Lampe und einem Schalter. Ein Voltmeter wird an die beiden Anschlüsse des Schalters angeschlossen. Untersuche, was es bei geschlossenem und bei geöffnetem Schalter anzeigt.",
+       "e": [
+        "geschlossen: fast $0\\,\\mathrm{V}$ – zwischen den Anschlüssen liegt nur ein Stück Metall, dort gibt die Ladung kaum Energie ab",
+        "geöffnet: etwa $4{,}5\\,\\mathrm{V}$ – die volle Batteriespannung liegt jetzt an der Lücke",
+        "an der Lampe liegen bei offenem Schalter $0\\,\\mathrm{V}$, weil kein Strom fließt",
+        "die Spannung der Quelle verteilt sich also immer auf das, was den Strom hemmt – beim offenen Schalter ganz auf die Lücke"
+       ],
+       "fv": "„Wo kein Strom fließt, kann auch keine Spannung sein.“"
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Ein Voltmeter misst die Spannung an einem Bauteil, ohne die Schaltung zu verändern.“",
+       "e": [
+        "nur näherungsweise: Auch durch das Voltmeter fließt ein kleiner Strom, es bildet einen zusätzlichen Zweig neben dem Bauteil",
+        "solange sein Widerstand viel größer ist als der des Bauteils, ist dieser Strom vernachlässigbar",
+        "ist der Widerstand des Bauteils ähnlich groß wie der des Voltmeters, verfälscht es die Messung deutlich",
+        "Beispiel: zwei Widerstände mit je $10\\,\\mathrm{M}\\Omega$ in Reihe an $10\\,\\mathrm{V}$, ein Voltmeter mit $10\\,\\mathrm{M}\\Omega$ an einem davon zeigt etwa $3{,}3\\,\\mathrm{V}$ statt $5\\,\\mathrm{V}$"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Du hast nur ein Voltmeter und einen Widerstand mit genau $10\\,\\Omega$. Plane, wie du damit die Stromstärke in einer Reihenschaltung bestimmst.",
+       "e": [
+        "den $10$-$\\Omega$-Widerstand zusätzlich in Reihe in den Stromkreis einbauen",
+        "mit dem Voltmeter die Spannung an diesem Widerstand messen",
+        "Stromstärke mit $I = \\frac{U}{R}$ berechnen, z. B. $0{,}35\\,\\mathrm{V}$ ergibt $35\\,\\mathrm{mA}$; sie ist im unverzweigten Kreis überall gleich",
+        "Grenze: Der zusätzliche Widerstand verkleinert die Stromstärke etwas; er sollte klein gegenüber den anderen Widerständen sein"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c2-a-x-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Bevor ihr einschaltet, sollt ihr selbst prüfen, ob Amperemeter und Voltmeter richtig eingebaut sind. Beschreibe eine einfache Kontrolle am Aufbau.",
+       "e": [
+        "den Weg der Ladung vom einen Pol durch alle Bauteile zum anderen Pol mit dem Finger nachfahren: Das Amperemeter muss auf diesem Weg liegen",
+        "Gedankenprobe Amperemeter: Zieht man es heraus, muss der Stromkreis unterbrochen sein",
+        "Gedankenprobe Voltmeter: Zieht man es ab, muss die Schaltung unverändert funktionieren; seine beiden Leitungen enden an den zwei Messpunkten",
+        "zusätzlich Buchsen und Messbereich kontrollieren"
+       ]
+      },
+      {
+       "id": "c2-a-x-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Das Amperemeter zeigt nach dem Einschalten „OL“ an. Erläutere, was ihr tun solltet.",
+       "e": [
+        "„OL“ heißt: Die Stromstärke ist größer als der eingestellte Messbereich",
+        "sofort ausschalten und einen größeren Messbereich (ggf. die Buchse für große Stromstärken) wählen",
+        "grundsätzlich mit dem größten Bereich beginnen und erst dann auf den kleinsten passenden Bereich herunterschalten",
+        "prüfen, ob nicht ein Kurzschluss die große Stromstärke verursacht"
+       ]
+      },
+      {
+       "id": "c2-a-x-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Die letzte Ziffer des Amperemeters springt ständig zwischen $0{,}27\\,\\mathrm{A}$ und $0{,}29\\,\\mathrm{A}$. Beschreibe, welchen Wert ihr notiert.",
+       "e": [
+        "einen mittleren Wert, hier $0{,}28\\,\\mathrm{A}$",
+        "die Schwankung zeigt die Messunsicherheit von etwa $\\pm 0{,}01\\,\\mathrm{A}$; mehr Stellen anzugeben wäre Scheingenauigkeit",
+        "vorher Kontakte und Klemmen prüfen: Ein Wackelkontakt lässt die Anzeige ebenfalls springen"
+       ]
+      },
+      {
+       "id": "c2-a-x-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Ihr messt gleichzeitig Stromstärke und Spannung an einem Lämpchen. Begründe, ob das Voltmeter direkt an das Lämpchen oder an Lämpchen und Amperemeter zusammen angeschlossen werden soll.",
+       "e": [
+        "direkt an die beiden Anschlüsse des Lämpchens",
+        "sonst misst es die Spannung am Amperemeter mit: Sie ist klein, verfälscht die Spannung des Lämpchens aber etwas",
+        "gemessen werden sollen Spannung und Stromstärke desselben Bauteils"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Widerstand und Kennlinien",
+   "titel": "Ohm’sches Gesetz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du die Stromstärke durch einen Heizdraht mit $46\\,\\Omega$ an $230\\,\\mathrm{V}$ berechnest.",
+       "e": [
+        "Ergebnis: $I = 5{,}0\\,\\mathrm{A}$",
+        "$U = R \\cdot I$ nach $I$ umstellen: $I = \\frac{U}{R}$",
+        "einsetzen: $I = \\frac{230\\,\\mathrm{V}}{46\\,\\Omega} = 5{,}0\\,\\mathrm{A}$, denn $1\\,\\frac{\\mathrm{V}}{\\Omega} = 1\\,\\mathrm{A}$"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Lämpchen leuchtet bei $3{,}5\\,\\mathrm{V}$, dabei fließen $0{,}20\\,\\mathrm{A}$. Berechne seinen Widerstand.",
+       "e": [
+        "$R = 17{,}5\\,\\Omega$",
+        "$U = R \\cdot I$ nach $R$ umstellen: $R = \\frac{U}{I} = \\frac{3{,}5\\,\\mathrm{V}}{0{,}20\\,\\mathrm{A}}$",
+        "der Wert gilt für diesen Betriebszustand; beim kalten Lämpchen wäre er kleiner"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Statt eines Widerstands wird bei gleicher Spannung ein Widerstand mit dem dreifachen Wert eingebaut. Begründe, wie sich die Stromstärke ändert.",
+       "e": [
+        "sie sinkt auf ein Drittel",
+        "$I = \\frac{U}{R}$: Bei festem $U$ ist $I$ antiproportional zu $R$",
+        "Beispiel: $6\\,\\mathrm{V}$ an $20\\,\\Omega$ ergibt $0{,}3\\,\\mathrm{A}$, an $60\\,\\Omega$ nur $0{,}1\\,\\mathrm{A}$"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Durch einen Widerstand mit $2{,}2\\,\\mathrm{k}\\Omega$ fließen $4{,}0\\,\\mathrm{mA}$. Berechne die Spannung am Widerstand.",
+       "e": [
+        "$U = 8{,}8\\,\\mathrm{V}$",
+        "umrechnen: $2{,}2\\,\\mathrm{k}\\Omega = 2\\,200\\,\\Omega$, $4{,}0\\,\\mathrm{mA} = 0{,}0040\\,\\mathrm{A}$",
+        "$U = R \\cdot I = 2\\,200\\,\\Omega \\cdot 0{,}0040\\,\\mathrm{A} = 8{,}8\\,\\mathrm{V}$",
+        "Abkürzung: Kilo und Milli heben sich auf, $2{,}2 \\cdot 4{,}0 = 8{,}8$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler rechnet: $R = U \\cdot I = 12\\,\\mathrm{V} \\cdot 0{,}4\\,\\mathrm{A} = 4{,}8\\,\\Omega$. Erläutere den Fehler.",
+       "e": [
+        "die Formel ist falsch umgestellt: Aus $U = R \\cdot I$ folgt $R = \\frac{U}{I}$",
+        "richtig: $R = \\frac{12\\,\\mathrm{V}}{0{,}4\\,\\mathrm{A}} = 30\\,\\Omega$",
+        "Einheitenkontrolle zeigt den Fehler: $1\\,\\Omega = 1\\,\\frac{\\mathrm{V}}{\\mathrm{A}}$, nicht $\\mathrm{V} \\cdot \\mathrm{A}$",
+        "Probe: $30\\,\\Omega \\cdot 0{,}4\\,\\mathrm{A} = 12\\,\\mathrm{V}$"
+       ]
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein ohmscher Widerstand lässt bei $3{,}0\\,\\mathrm{V}$ einen Strom von $25\\,\\mathrm{mA}$ durch. Das Amperemeter verträgt höchstens $200\\,\\mathrm{mA}$. Bestimme, bis zu welcher Spannung man gehen darf.",
+       "e": [
+        "bis $24\\,\\mathrm{V}$",
+        "$R = \\frac{3{,}0\\,\\mathrm{V}}{0{,}025\\,\\mathrm{A}} = 120\\,\\Omega$, dann $U = 120\\,\\Omega \\cdot 0{,}200\\,\\mathrm{A} = 24\\,\\mathrm{V}$",
+        "oder ohne $R$: Die Stromstärke darf auf das Achtfache steigen, also auch die Spannung: $8 \\cdot 3{,}0\\,\\mathrm{V} = 24\\,\\mathrm{V}$",
+        "vorausgesetzt, der Widerstand bleibt gleich (ohmsch, keine Erwärmung)"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „An $230\\,\\mathrm{V}$ fließt durch jedes Gerät ein größerer Strom als an $12\\,\\mathrm{V}$.“",
+       "e": [
+        "falsch: Die Stromstärke hängt nach $I = \\frac{U}{R}$ auch vom Widerstand des Geräts ab",
+        "Beispiel: Glühlampe an $230\\,\\mathrm{V}$ mit $2{,}3\\,\\mathrm{k}\\Omega$: $0{,}1\\,\\mathrm{A}$",
+        "Autoscheinwerfer an $12\\,\\mathrm{V}$ mit $2{,}4\\,\\Omega$: $5\\,\\mathrm{A}$",
+        "richtig ist nur: Für dasselbe Gerät (gleicher Widerstand) gilt mehr Spannung, mehr Strom"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "An einem unbeschrifteten Widerstand misst du $2{,}0\\,\\mathrm{V}$ und $0{,}91\\,\\mathrm{mA}$. Gib an, welcher der Werte $220\\,\\Omega$, $2{,}2\\,\\mathrm{k}\\Omega$ oder $22\\,\\mathrm{k}\\Omega$ wahrscheinlich auf ihm steht.",
+       "e": [
+        "$2{,}2\\,\\mathrm{k}\\Omega$",
+        "$R = \\frac{2{,}0\\,\\mathrm{V}}{0{,}00091\\,\\mathrm{A}} \\approx 2\\,200\\,\\Omega$",
+        "die kleine Abweichung liegt im Rahmen von Messabweichung und Bauteiltoleranz",
+        "wer mA nicht umrechnet, erhält $2{,}2\\,\\Omega$ – ein Wert, der um den Faktor $1\\,000$ danebenliegt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "An Bauteil A liegt die doppelte Spannung wie an Bauteil B, durch A fließt aber nur die halbe Stromstärke. Bestimme, wie sich die Widerstände der beiden Bauteile unterscheiden.",
+       "e": [
+        "A hat den vierfachen Widerstand von B",
+        "$R = \\frac{U}{I}$: Der Zähler wird doppelt so groß, der Nenner halb so groß",
+        "$R_A = \\frac{2 \\cdot U_B}{\\frac{1}{2} \\cdot I_B} = 4 \\cdot R_B$",
+        "allgemein: Faktor bei $U$ geteilt durch Faktor bei $I$ ergibt den Faktor bei $R$"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Deute $U = R \\cdot I$ für ein ideales Verbindungskabel mit dem Widerstand $0\\,\\Omega$.",
+       "e": [
+        "am Kabel liegt dann $0\\,\\mathrm{V}$, egal wie groß der Strom ist",
+        "deshalb misst man zwischen zwei Punkten auf einer Leitung fast keine Spannung; echte Kabel haben einen kleinen Widerstand und damit eine kleine Spannung",
+        "die Stromstärke bestimmt nicht das Kabel, sondern die übrigen Bauteile im Stromkreis",
+        "liegt nur ein solches Kabel an einer Quelle (Kurzschluss), sagt $I = \\frac{U}{R}$ einen riesigen Strom voraus – begrenzt nur durch die Quelle selbst"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Auf einem Widerstand steht „$100\\,\\Omega$, $\\pm 5\\,\\%$“. Bei $5{,}0\\,\\mathrm{V}$ misst du $47\\,\\mathrm{mA}$. Beurteile, ob der Widerstand die Angabe erfüllt.",
+       "e": [
+        "gemessen: $R = \\frac{5{,}0\\,\\mathrm{V}}{0{,}047\\,\\mathrm{A}} \\approx 106\\,\\Omega$",
+        "erlaubt sind $95\\,\\Omega$ bis $105\\,\\Omega$: knapp außerhalb",
+        "aber die Messgeräte haben selbst Messabweichungen von einigen Prozent; schon $49\\,\\mathrm{mA}$ statt $47\\,\\mathrm{mA}$ ergäbe etwa $102\\,\\Omega$",
+        "Urteil: Mit dieser Messung lässt sich ein Verstoß nicht sicher nachweisen; genauer messen oder mehrere Messungen machen"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Nach $U = R \\cdot I$ ist die Spannung umso größer, je größer der Widerstand ist. Schließt man an eine Batterie einen großen Widerstand an, liefert sie also mehr Spannung.“ Beurteile die Aussage.",
+       "e": [
+        "falsch: Die Spannung gibt die Quelle vor, sie hängt nicht vom angeschlossenen Widerstand ab",
+        "bei größerem Widerstand wird die Stromstärke kleiner, das Produkt $R \\cdot I$ bleibt gleich der Quellenspannung",
+        "„größerer Widerstand, größere Spannung“ gilt nur, wenn die Stromstärke festliegt, z. B. für zwei Widerstände in Reihe: Am größeren liegt die größere Teilspannung",
+        "aus einer Formel folgt nicht, welche Größe man verändern kann und welche festliegt"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c3-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Ihr sollt die Widerstände von vier Drähten vergleichen und legt dazu an alle dieselbe kleine Spannung. Begründe dieses Vorgehen.",
+       "e": [
+        "bei gleicher Spannung zeigt die kleinere Stromstärke sofort den größeren Widerstand – der Vergleich ist auf einen Blick möglich",
+        "den Widerstand berechnet ihr trotzdem für jeden Draht mit $R = \\frac{U}{I}$",
+        "kleine Spannung: Die Drähte erwärmen sich kaum, ihr Widerstand bleibt konstant, und durch dicke Drähte fließt kein zu großer Strom",
+        "bei ohmschen Drähten ergäbe sich auch mit anderen Spannungen derselbe Widerstand"
+       ]
+      },
+      {
+       "id": "c3-a-x-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei $2{,}0\\,\\mathrm{V}$ fließen durch einen $50\\,\\mathrm{cm}$ langen Draht $0{,}40\\,\\mathrm{A}$, durch einen $100\\,\\mathrm{cm}$ langen Draht gleicher Dicke und gleichen Materials $0{,}20\\,\\mathrm{A}$. Deute die Messwerte.",
+       "e": [
+        "Widerstände: $\\frac{2{,}0\\,\\mathrm{V}}{0{,}40\\,\\mathrm{A}} = 5{,}0\\,\\Omega$ und $\\frac{2{,}0\\,\\mathrm{V}}{0{,}20\\,\\mathrm{A}} = 10\\,\\Omega$",
+        "doppelte Länge ergibt doppelten Widerstand: Der Widerstand ist proportional zur Länge",
+        "der lange Draht wirkt wie zwei kurze Drähte hintereinander",
+        "für eine sichere Aussage braucht man mehr als zwei Längen"
+       ]
+      },
+      {
+       "id": "c3-a-x-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ihr messt an einem Draht bei eingestellten $2{,}0\\,\\mathrm{V}$ eine Stromstärke von $0{,}51\\,\\mathrm{A}$, die Nachbargruppe am gleichen Drahttyp $0{,}47\\,\\mathrm{A}$. Erläutere mögliche Ursachen.",
+       "e": [
+        "die Spannung am Draht ist nicht genau $2{,}0\\,\\mathrm{V}$: Die Anzeige am Netzgerät ist ungenau, ein Teil der Spannung liegt an Kabeln und Klemmen – deshalb mit dem Voltmeter direkt am Draht messen",
+        "die Klemmen sitzen nicht an denselben Stellen, die eingespannte Länge ist verschieden",
+        "Übergangswiderstände an schlecht sitzenden Klemmen",
+        "Messabweichungen der Geräte und kleine Unterschiede zwischen den Drähten"
+       ]
+      },
+      {
+       "id": "c3-a-x-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Bei gleicher Spannung fließt durch einen Draht mit doppeltem Durchmesser etwa viermal so viel Strom wie durch den dünnen Draht. Erkläre dieses Ergebnis.",
+       "e": [
+        "der dicke Draht hat nur ein Viertel des Widerstands",
+        "bei doppeltem Durchmesser ist die Querschnittsfläche viermal so groß",
+        "der dicke Draht wirkt wie vier dünne Drähte nebeneinander: Jeder führt denselben Strom",
+        "deshalb ist der Widerstand antiproportional zur Querschnittsfläche, nicht zum Durchmesser"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Widerstand und Kennlinien",
+   "titel": "Kennlinien, ohmsche und nicht ohmsche Bauteile",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie man die Kennlinie eines Bauteils aufnimmt.",
+       "e": [
+        "Schaltung: Amperemeter in Reihe zum Bauteil, Voltmeter parallel zum Bauteil, regelbares Netzgerät",
+        "die Spannung schrittweise erhöhen und zu jeder Spannung die Stromstärke messen",
+        "Messwerte in eine Tabelle, dann ins Diagramm: $U$ auf der Rechtsachse, $I$ auf der Hochachse",
+        "die Punkte zu einer Linie verbinden bzw. eine Ausgleichslinie zeichnen"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Die Kennlinie eines Bauteils ist eine Ursprungsgerade, die durch den Punkt $U = 8\\,\\mathrm{V}$, $I = 0{,}4\\,\\mathrm{A}$ geht. Bestimme die Stromstärke bei $3\\,\\mathrm{V}$.",
+       "e": [
+        "$I = 0{,}15\\,\\mathrm{A}$",
+        "Ursprungsgerade: $I$ ist proportional zu $U$, der Widerstand ist konstant: $R = \\frac{8\\,\\mathrm{V}}{0{,}4\\,\\mathrm{A}} = 20\\,\\Omega$",
+        "$I = \\frac{3\\,\\mathrm{V}}{20\\,\\Omega} = 0{,}15\\,\\mathrm{A}$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, woran man an der Kennlinie erkennt, dass ein Bauteil ohmsch ist.",
+       "e": [
+        "die Kennlinie ist eine Ursprungsgerade",
+        "dann ist die Stromstärke proportional zur Spannung: doppelte Spannung, doppelte Stromstärke",
+        "der Quotient $\\frac{U}{I}$, also der Widerstand, ist an jedem Punkt gleich",
+        "eine Gerade, die nicht durch den Ursprung geht, oder eine Kurve gehört zu einem nicht ohmschen Bauteil"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Nenne ein nicht ohmsches Bauteil und beschreibe seine Kennlinie.",
+       "e": [
+        "Glühlampe",
+        "die Kennlinie beginnt im Ursprung, ist anfangs steil und wird mit wachsender Spannung immer flacher",
+        "bei doppelter Spannung fließt weniger als die doppelte Stromstärke",
+        "der Widerstand steigt mit der Spannung, weil der Glühdraht heißer wird"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Lea trägt die Spannung nach oben und die Stromstärke nach rechts auf und schließt: „Die steilere Kennlinie gehört wie immer zum kleineren Widerstand.“ Erläutere den Fehler.",
+       "e": [
+        "die Merkregel gilt nur, wenn $I$ nach oben aufgetragen ist",
+        "in Leas Diagramm bedeutet steiler: zur gleichen Stromstärke gehört eine größere Spannung",
+        "$R = \\frac{U}{I}$ ist dann größer – die steilere Gerade gehört zum größeren Widerstand",
+        "bei vertauschten Achsen ist die Steigung gerade der Widerstand selbst"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "An einem Bauteil misst man bei $2\\,\\mathrm{V}$ eine Stromstärke von $40\\,\\mathrm{mA}$, bei $4\\,\\mathrm{V}$ $80\\,\\mathrm{mA}$ und bei $6\\,\\mathrm{V}$ $110\\,\\mathrm{mA}$. Deute diese Messwerte.",
+       "e": [
+        "bis $4\\,\\mathrm{V}$ verhält sich das Bauteil ohmsch: $\\frac{U}{I} = 50\\,\\Omega$, doppelte Spannung ergibt doppelte Stromstärke",
+        "bei $6\\,\\mathrm{V}$ wären $120\\,\\mathrm{mA}$ zu erwarten, gemessen sind nur $110\\,\\mathrm{mA}$: $\\frac{U}{I} \\approx 55\\,\\Omega$",
+        "der Widerstand steigt bei größerer Spannung, die Kennlinie wird flacher",
+        "mögliche Ursache: Das Bauteil erwärmt sich; ein Messfehler ist mit einem weiteren Messpunkt auszuschließen"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beschreibe, wie die Kennlinie eines kurzen Kupferkabels und die eines Kunststoffstabs im $I$-$U$-Diagramm verlaufen.",
+       "e": [
+        "Kupferkabel: sehr kleiner Widerstand, die Gerade verläuft fast senkrecht – schon bei winziger Spannung fließt ein großer Strom",
+        "Kunststoffstab: Nichtleiter, es fließt praktisch kein Strom, die Kennlinie liegt auf der $U$-Achse",
+        "je kleiner der Widerstand, desto näher liegt die Kennlinie an der $I$-Achse, je größer, desto näher an der $U$-Achse"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Bauteil mit gekrümmter Kennlinie ist defekt.“",
+       "e": [
+        "falsch: Viele Bauteile haben ganz normal eine gekrümmte Kennlinie, z. B. jede Glühlampe",
+        "die Krümmung zeigt nur, dass sich der Widerstand mit der Spannung ändert",
+        "bei der Glühlampe liegt das an der Erwärmung des Drahtes",
+        "ohmsches Verhalten ist ein Sonderfall, kein Qualitätsmerkmal"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein Konstantandraht gilt als ohmsches Bauteil. Beurteile, ob seine Kennlinie auch bei sehr großen Spannungen eine Gerade bleibt.",
+       "e": [
+        "„ohmsch“ gilt nur in einem bestimmten Bereich",
+        "bei großer Stromstärke wird jeder Draht heiß; bei Konstantan ändert sich der Widerstand dabei zwar nur wenig",
+        "bei noch größerer Stromstärke glüht und schmilzt der Draht – dann gibt es gar keine Kennlinie mehr",
+        "„ohmsches Bauteil“ ist also eine Beschreibung, die nur im untersuchten Bereich gilt"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Statt der Kennlinie wird der Widerstand $R$ über der Spannung $U$ aufgetragen. Beschreibe, wie die Graphen für einen Konstantandraht und für ein Glühlämpchen aussehen.",
+       "e": [
+        "Konstantandraht: waagerechte Linie, $R$ ist bei jeder Spannung gleich (z. B. immer $10\\,\\Omega$)",
+        "Glühlämpchen: steigende Kurve, z. B. von etwa $5\\,\\Omega$ bei $1\\,\\mathrm{V}$ auf $12{,}5\\,\\Omega$ bei $6\\,\\mathrm{V}$",
+        "sie beginnt beim Widerstand des kalten Drahtes, nicht bei null",
+        "in dieser Darstellung erkennt man ohmsches Verhalten an einer waagerechten Linie"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Die Kennlinie eines Glühlämpchens schneidet die Kennlinie eines $20$-$\\Omega$-Widerstands bei $6\\,\\mathrm{V}$. Beurteile die Aussage: „Die beiden Bauteile haben denselben Widerstand.“",
+       "e": [
+        "nur bei $6\\,\\mathrm{V}$ stimmt sie: Im Schnittpunkt gehören zu gleicher Spannung gleiche Stromstärken, also $\\frac{U}{I} = 20\\,\\Omega$ für beide",
+        "unter $6\\,\\mathrm{V}$ liegt die Lämpchen-Kennlinie höher: mehr Strom, kleinerer Widerstand",
+        "über $6\\,\\mathrm{V}$ liegt sie tiefer: weniger Strom, größerer Widerstand",
+        "beim nicht ohmschen Bauteil muss man zu einem Widerstand immer die Spannung angeben"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile, ob die Regel „Je steiler die Kennlinie, desto kleiner der Widerstand“ auch an einer gekrümmten Kennlinie gilt.",
+       "e": [
+        "nicht im Sinne „wie steil verläuft die Kurve an dieser Stelle“",
+        "der Widerstand ist $\\frac{U}{I}$ im jeweiligen Punkt, also durch die Lage des Punktes bestimmt, nicht durch die Krümmung",
+        "Beispiel Glühlämpchen: Bei $6\\,\\mathrm{V}$ ist die Kurve fast flach, der Widerstand ist mit $\\frac{6\\,\\mathrm{V}}{0{,}48\\,\\mathrm{A}} = 12{,}5\\,\\Omega$ aber nicht riesig",
+        "die Regel gilt sicher nur für Ursprungsgeraden; bei Kurven vergleicht man die Werte $\\frac{U}{I}$"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c4-a-x-1",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum ihr die Spannung in vielen gleichen Schritten von $0$ bis $6\\,\\mathrm{V}$ erhöht, statt nur bei zwei Spannungen zu messen.",
+       "e": [
+        "erst mit vielen Punkten erkennt man die Form der Kennlinie",
+        "durch zwei Punkte passt immer eine Gerade, eine Krümmung bliebe unentdeckt",
+        "gleiche Schritte verteilen die Punkte gleichmäßig über den ganzen Bereich",
+        "einzelne Ausreißer fallen auf und lassen sich wiederholen"
+       ]
+      },
+      {
+       "id": "c4-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe zeichnet durch die Messpunkte des Glühlämpchens eine Ausgleichsgerade durch den Ursprung und bestimmt damit einen Widerstand. Beurteile dieses Vorgehen.",
+       "e": [
+        "nicht sinnvoll: Die Punkte liegen erkennbar auf einer Kurve, die Abweichungen von der Geraden sind systematisch, nicht zufällig",
+        "eine Ausgleichsgerade passt nur, wenn die Punkte zufällig um eine Gerade streuen",
+        "einen einzigen Widerstand für das Lämpchen gibt es nicht; besser $\\frac{U}{I}$ für jeden Messpunkt berechnen",
+        "die gekrümmte Kennlinie mit einer glatten Kurve zeichnen"
+       ]
+      },
+      {
+       "id": "c4-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Für den Konstantandraht erhaltet ihr Werte für $\\frac{U}{I}$ zwischen $9{,}8\\,\\Omega$ und $10{,}3\\,\\Omega$. Deute diese Schwankung.",
+       "e": [
+        "die Werte sind im Rahmen der Messgenauigkeit gleich: Der Draht ist ohmsch, $R \\approx 10\\,\\Omega$",
+        "Ursachen: Ablesegenauigkeit, Messabweichungen der Geräte, schwankende Kontakte",
+        "bei kleinen Spannungen wirkt sich eine Abweichung in der letzten Stelle stärker aus",
+        "eine Ausgleichsgerade durch den Ursprung gleicht diese zufälligen Abweichungen aus"
+       ]
+      },
+      {
+       "id": "c4-a-x-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane einen Versuch, mit dem ihr prüft, ob die Krümmung der Lämpchen-Kennlinie an der Erwärmung des Glühdrahts liegt.",
+       "e": [
+        "einen Metalldraht (z. B. Eisen) an eine feste kleine Spannung legen und die Stromstärke beobachten",
+        "den Draht dann erhitzen, z. B. mit einer Flamme, oder abkühlen",
+        "sinkt die Stromstärke beim Erhitzen, steigt der Widerstand mit der Temperatur – das stützt die Vermutung",
+        "zum Vergleich: Am Lämpchen bei sehr kleinen Spannungen messen, wenn der Draht noch kalt bleibt; dort ist die Kennlinie fast gerade"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Widerstand und Kennlinien",
+   "titel": "Glühelektrischer Effekt und Elektronenmodell",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere mit dem Elektronenmodell, was den elektrischen Widerstand eines Metalldrahts ausmacht.",
+       "e": [
+        "im Metall sitzen Atomrümpfe auf festen Plätzen, dazwischen bewegen sich freie Elektronen",
+        "fließt ein Strom, stoßen die Elektronen auf ihrem Weg immer wieder mit den Atomrümpfen zusammen",
+        "diese Stöße bremsen die gerichtete Bewegung: Das ist der Widerstand",
+        "je mehr und je heftigere Stöße, desto größer der Widerstand"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Erkläre mit dem Elektronenmodell, warum ein Draht warm wird, wenn ein Strom durch ihn fließt.",
+       "e": [
+        "die Elektronen werden von der Spannung angetrieben und gewinnen Bewegungsenergie",
+        "bei den Stößen mit den Atomrümpfen geben sie diese Energie ab",
+        "die Atomrümpfe schwingen dadurch stärker um ihre Plätze: Der Draht wird wärmer",
+        "die Elektronen werden dabei nicht verbraucht, sie fließen weiter"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Metalldraht wird stark gekühlt. Begründe mit dem Elektronenmodell, wie sich sein Widerstand ändert.",
+       "e": [
+        "der Widerstand wird kleiner",
+        "im kalten Draht schwingen die Atomrümpfe schwächer",
+        "die Elektronen stoßen seltener mit ihnen zusammen und kommen leichter voran",
+        "bei gleicher Spannung fließt deshalb mehr Strom"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einer Modellzeichnung eines Drahts haben die Atomrümpfe kleine Zitterlinien, die Elektronen sind Punkte mit Pfeilen. Erläutere, was die Zitterlinien und die Pfeile darstellen.",
+       "e": [
+        "Zitterlinien: Die Atomrümpfe schwingen um ihre festen Plätze, je wärmer der Draht, desto stärker",
+        "Pfeile: Bewegung der freien Elektronen zwischen den Atomrümpfen",
+        "ohne Spannung zeigen die Pfeile ungeordnet in alle Richtungen, mit Spannung kommt eine gemeinsame Richtung hinzu (vom Minus- zum Pluspol)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Der Draht wird heiß, weil die Elektronen im Draht verbraucht werden und dabei Wärme entsteht.“ Erläutere den Fehler.",
+       "e": [
+        "Elektronen werden nicht verbraucht: Genauso viele fließen aus dem Draht heraus, wie hineinfließen",
+        "abgegeben wird Energie: Die Elektronen übertragen bei Stößen Bewegungsenergie auf die Atomrümpfe",
+        "die stärker schwingenden Atomrümpfe bedeuten eine höhere Temperatur",
+        "richtig wäre: „… weil die Elektronen bei Stößen Energie an die Atomrümpfe abgeben.“"
+       ],
+       "fv": "„Strom wird im Draht verbraucht.“"
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Begründe mit dem Elektronenmodell, warum Leitungen aus Kupfer bestehen, Heizdrähte aber z. B. aus Nickel-Chrom.",
+       "e": [
+        "im Kupfer stoßen die Elektronen vergleichsweise selten: kleiner Widerstand, die Leitung bleibt kühl, die Energie kommt beim Gerät an",
+        "in Nickel-Chrom stoßen sie viel häufiger: großer Widerstand, die Energie wird gerade dort im Draht abgegeben, wo es warm werden soll",
+        "dazu muss das Material hohe Temperaturen aushalten; Glühdrähte bestehen deshalb aus Wolfram, das erst bei über $3\\,000$ °C schmilzt"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Draht hat an einer Stelle eine dünne Engstelle. Wird die Stromstärke langsam erhöht, glüht er genau dort zuerst. Erkläre die Beobachtung.",
+       "e": [
+        "durch die Engstelle fließt derselbe Strom wie durch den übrigen Draht",
+        "die Elektronen müssen sich durch einen kleineren Querschnitt bewegen und stoßen dort viel häufiger mit Atomrümpfen",
+        "die Engstelle hat deshalb einen größeren Widerstand, dort wird mehr Energie abgegeben – und zwar in wenig Material",
+        "sie wird am heißesten, glüht zuerst und schmilzt zuerst durch"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Glühdraht leuchtet, weil die Elektronen in ihm leuchten.“",
+       "e": [
+        "irreführend: Der Draht leuchtet, weil er durch die Stöße sehr heiß wird (in einer Glühlampe über $2\\,000$ °C)",
+        "jeder genügend heiße Körper glüht, auch ohne Strom – z. B. eine Herdplatte oder ein glühendes Stück Eisen",
+        "die Elektronen sind nur die Ursache der Erwärmung; leuchten tut der heiße Draht als Ganzes",
+        "deshalb wird der größte Teil der Energie in einer Glühlampe zu Wärme statt zu Licht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Elektronen im Draht werden mit Kugeln verglichen, die über ein geneigtes Brett mit vielen Nägeln rollen. Beurteile dieses Modell.",
+       "e": [
+        "passt: Die Nägel bremsen die Kugeln wie die Atomrümpfe die Elektronen; bei jedem Stoß geht Energie an das Brett über (Erwärmung)",
+        "passt: mehr Nägel bzw. ein längeres Brett bedeuten mehr Stöße – größerer Widerstand; die Neigung entspricht dem Antrieb durch die Spannung",
+        "Grenze: Im Draht sind überall schon Elektronen, die sich auch ohne Spannung ungeordnet bewegen; auf dem Brett liegen die Kugeln ohne Neigung still",
+        "Grenze: Die Nägel schwingen nicht stärker, wenn das Brett warm wird – die Temperaturabhängigkeit des Widerstands zeigt das Modell nicht"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Manche Metalle verlieren bei sehr tiefen Temperaturen ihren Widerstand vollständig (Supraleitung). Beurteile, ob sich das mit dem Elektronenmodell aus dem Unterricht erklären lässt.",
+       "e": [
+        "teilweise: Das Modell sagt voraus, dass der Widerstand beim Abkühlen kleiner wird, weil die Atomrümpfe weniger schwingen",
+        "es erklärt aber nicht, warum er plötzlich ganz verschwindet: Auch ruhende Atomrümpfe stehen den Elektronen im Weg",
+        "Supraleitung braucht eine andere Physik (Quantenphysik)",
+        "das Modell ist also für normale Temperaturen brauchbar, hat aber Grenzen"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Von zwei Drähten wird immer der mit dem größeren Widerstand heißer.“",
+       "e": [
+        "stimmt nur in einer Reihenschaltung: Gleiche Stromstärke, am größeren Widerstand liegt die größere Spannung, jedes Coulomb gibt dort mehr Energie ab",
+        "Gegenbeispiel Parallelschaltung: Beide Drähte haben dieselbe Spannung, durch den kleineren Widerstand fließt mehr Ladung pro Sekunde – er gibt mehr Energie ab",
+        "außerdem zählt, wie gut der Draht die Wärme loswird: Ein dünner Draht hat wenig Material und wird schneller heiß",
+        "„immer“ ist also falsch, es kommt auf die Schaltung an"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründe, warum bei fast jedem elektrischen Gerät ein Teil der Energie als thermische Energie in den Leitungen und im Gerät frei wird.",
+       "e": [
+        "jeder Leiter hat einen Widerstand: Überall, wo Strom fließt, stoßen Elektronen mit Atomrümpfen",
+        "bei jedem Stoß wird Energie an das Material abgegeben, es erwärmt sich",
+        "verringern kann man das (dicke Kupferleitungen), vermeiden bei normalen Temperaturen nicht",
+        "deshalb werden auch Ladegeräte, Kabel und Motoren warm, obwohl sie nicht heizen sollen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Schaltungen berechnen",
+   "titel": "Reihenschaltung berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du die Stromstärke berechnest, wenn $40\\,\\Omega$ und $80\\,\\Omega$ in Reihe an $6{,}0\\,\\mathrm{V}$ liegen.",
+       "e": [
+        "Ergebnis: $I = 0{,}050\\,\\mathrm{A} = 50\\,\\mathrm{mA}$",
+        "zuerst den Gesamtwiderstand: In Reihe addieren, $R_{ges} = 40\\,\\Omega + 80\\,\\Omega = 120\\,\\Omega$",
+        "dann $I = \\frac{U}{R_{ges}} = \\frac{6{,}0\\,\\mathrm{V}}{120\\,\\Omega}$",
+        "diese Stromstärke fließt durch beide Widerstände"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "EG",
+       "f": "Erläutere, warum sich in einer Reihenschaltung die Widerstände addieren.",
+       "e": [
+        "der Strom muss nacheinander durch beide Widerstände, jeder hemmt ihn",
+        "zwei Widerstände hintereinander wirken wie ein längerer Draht",
+        "bei gleicher Spannung fließt deshalb weniger Strom als durch jeden einzelnen",
+        "$R_{ges} = R_1 + R_2$ ist also größer als jeder Einzelwiderstand"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Zwei Widerstände liegen in Reihe an $12\\,\\mathrm{V}$. Am ersten misst man $4{,}5\\,\\mathrm{V}$. Gib die Spannung am zweiten an.",
+       "e": [
+        "$U_2 = 7{,}5\\,\\mathrm{V}$",
+        "in der Reihenschaltung ergeben die Teilspannungen zusammen die Gesamtspannung: $U_1 + U_2 = U$",
+        "$U_2 = 12\\,\\mathrm{V} - 4{,}5\\,\\mathrm{V} = 7{,}5\\,\\mathrm{V}$"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Zwei verschiedene Widerstände liegen in Reihe. Begründe, an welchem die größere Spannung liegt.",
+       "e": [
+        "am größeren Widerstand",
+        "durch beide fließt dieselbe Stromstärke",
+        "nach $U = R \\cdot I$ ist bei gleichem $I$ die Spannung umso größer, je größer $R$ ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "$20\\,\\Omega$ und $30\\,\\Omega$ liegen in Reihe an $10\\,\\mathrm{V}$. Ein Schüler sagt: „An jedem Widerstand liegen $5\\,\\mathrm{V}$, die Spannung teilt sich ja auf.“ Erläutere den Fehler.",
+       "e": [
+        "die Spannung teilt sich auf, aber nur bei gleichen Widerständen zu gleichen Teilen",
+        "richtig: $R_{ges} = 50\\,\\Omega$, $I = \\frac{10\\,\\mathrm{V}}{50\\,\\Omega} = 0{,}20\\,\\mathrm{A}$",
+        "$U_1 = 20\\,\\Omega \\cdot 0{,}20\\,\\mathrm{A} = 4{,}0\\,\\mathrm{V}$, $U_2 = 6{,}0\\,\\mathrm{V}$",
+        "Probe: $4{,}0\\,\\mathrm{V} + 6{,}0\\,\\mathrm{V} = 10\\,\\mathrm{V}$"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Zwei Widerstände liegen in Reihe an $9{,}0\\,\\mathrm{V}$, es fließen $25\\,\\mathrm{mA}$. Der erste hat $120\\,\\Omega$. Bestimme den zweiten.",
+       "e": [
+        "$R_2 = 240\\,\\Omega$",
+        "Gesamtwiderstand: $R_{ges} = \\frac{9{,}0\\,\\mathrm{V}}{0{,}025\\,\\mathrm{A}} = 360\\,\\Omega$",
+        "$R_2 = 360\\,\\Omega - 120\\,\\Omega = 240\\,\\Omega$",
+        "oder: $U_1 = 120\\,\\Omega \\cdot 0{,}025\\,\\mathrm{A} = 3{,}0\\,\\mathrm{V}$, $U_2 = 6{,}0\\,\\mathrm{V}$, $R_2 = \\frac{6{,}0\\,\\mathrm{V}}{0{,}025\\,\\mathrm{A}}$"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Zu einer Lampe an einer Batterie wird ein Widerstand in Reihe geschaltet. Sage vorher, wie sich Stromstärke und Spannung an der Lampe ändern.",
+       "e": [
+        "beide werden kleiner, die Lampe leuchtet dunkler",
+        "der Gesamtwiderstand steigt, bei gleicher Batteriespannung sinkt die Stromstärke",
+        "ein Teil der Batteriespannung liegt jetzt am Widerstand, für die Lampe bleibt weniger",
+        "(vereinfacht: Lampe als fester Widerstand betrachtet)"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Wasserkocher mit $27\\,\\Omega$ hängt an einer langen Kabeltrommel, deren beide Leitungen zusammen $1{,}0\\,\\Omega$ haben. Bestimme die Spannung, die am Wasserkocher ankommt.",
+       "e": [
+        "$U_W \\approx 222\\,\\mathrm{V}$ statt $230\\,\\mathrm{V}$",
+        "die Leitungen liegen in Reihe zum Gerät: $R_{ges} = 28\\,\\Omega$, $I = \\frac{230\\,\\mathrm{V}}{28\\,\\Omega} \\approx 8{,}2\\,\\mathrm{A}$",
+        "$U_W = 27\\,\\Omega \\cdot 8{,}2\\,\\mathrm{A} \\approx 222\\,\\mathrm{V}$, an den Leitungen liegen etwa $8\\,\\mathrm{V}$",
+        "die Leitungen nehmen also etwas Energie auf und erwärmen sich – bei langen, dünnen Kabeln merklich"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründe, dass sich in einer Reihenschaltung die Spannungen im selben Verhältnis aufteilen wie die Widerstände.",
+       "e": [
+        "durch beide Widerstände fließt dieselbe Stromstärke $I$",
+        "$U_1 = R_1 \\cdot I$ und $U_2 = R_2 \\cdot I$",
+        "teilt man beide Gleichungen durcheinander, fällt $I$ weg: $\\frac{U_1}{U_2} = \\frac{R_1}{R_2}$",
+        "Beispiel: dreifacher Widerstand, dreifache Teilspannung – ohne die Stromstärke zu kennen"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "In einer Lichterkette liegen 16 gleiche Lämpchen in Reihe an $230\\,\\mathrm{V}$. Brennt ein Lämpchen durch, wird es von einem eingebauten Kontakt überbrückt. Beurteile die Werbeaussage: „Fällt ein Lämpchen aus, leuchten die anderen einfach weiter – kein Problem.“",
+       "e": [
+        "dass die anderen weiterleuchten, stimmt: Der Stromkreis bleibt durch die Überbrückung geschlossen",
+        "aber die Spannung verteilt sich jetzt auf 15 statt 16 Lämpchen: $\\frac{230\\,\\mathrm{V}}{15} \\approx 15{,}3\\,\\mathrm{V}$ statt $\\frac{230\\,\\mathrm{V}}{16} \\approx 14{,}4\\,\\mathrm{V}$",
+        "die übrigen Lämpchen leuchten heller und werden heißer, sie halten weniger lange",
+        "Urteil: kurzfristig praktisch, aber das defekte Lämpchen sollte bald ersetzt werden, sonst fällt eines nach dem anderen aus"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein kleines Gerät braucht $3\\,\\mathrm{V}$, du hast nur eine $9$-V-Batterie und Widerstände. Plane eine Reihenschaltung aus zwei Widerständen, mit der du für das Gerät $3\\,\\mathrm{V}$ erhältst.",
+       "e": [
+        "zwei Widerstände im Verhältnis $1 : 2$ in Reihe, z. B. $1\\,\\mathrm{k}\\Omega$ und $2\\,\\mathrm{k}\\Omega$",
+        "$I = \\frac{9\\,\\mathrm{V}}{3\\,\\mathrm{k}\\Omega} = 3\\,\\mathrm{mA}$, am Widerstand mit $1\\,\\mathrm{k}\\Omega$ liegen $3\\,\\mathrm{V}$, am anderen $6\\,\\mathrm{V}$",
+        "das Gerät wird an die beiden Anschlüsse des kleineren Widerstands angeschlossen",
+        "Grenze: Hat das Gerät selbst einen kleinen Widerstand, fließt ein Teil des Stroms hindurch und die Spannung sinkt deutlich unter $3\\,\\mathrm{V}$; es klappt nur bei Geräten mit sehr großem Widerstand"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Lämpchen lässt bei $6{,}0\\,\\mathrm{V}$ einen Strom von $0{,}48\\,\\mathrm{A}$ durch. Zwei solche Lämpchen werden in Reihe an $6{,}0\\,\\mathrm{V}$ angeschlossen. Die Rechnung ergibt $0{,}24\\,\\mathrm{A}$, gemessen werden aber $0{,}34\\,\\mathrm{A}$. Erkläre den Unterschied.",
+       "e": [
+        "die Rechnung nimmt an, dass jedes Lämpchen immer $\\frac{6{,}0\\,\\mathrm{V}}{0{,}48\\,\\mathrm{A}} = 12{,}5\\,\\Omega$ hat",
+        "in Reihe liegen an jedem Lämpchen nur $3{,}0\\,\\mathrm{V}$, der Glühdraht ist kälter",
+        "der kältere Draht hat einen kleineren Widerstand (hier etwa $8{,}8\\,\\Omega$), deshalb fließt mehr Strom",
+        "Rechnungen mit festen Widerständen sind bei Glühlampen nur Näherungen, weil sie nicht ohmsch sind"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c5-a-x-1",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "An drei Lämpchen in Reihe messt ihr $1{,}9\\,\\mathrm{V}$, $2{,}0\\,\\mathrm{V}$ und $1{,}9\\,\\mathrm{V}$, das Netzgerät zeigt $6{,}0\\,\\mathrm{V}$. Beurteile, ob die Messung die Regel $U_1 + U_2 + U_3 = U$ bestätigt.",
+       "e": [
+        "ja, im Rahmen der Messgenauigkeit: Die Summe $5{,}8\\,\\mathrm{V}$ weicht nur um gut $3\\,\\%$ ab",
+        "ein kleiner Teil der Spannung liegt an Kabeln, Klemmen und am Amperemeter",
+        "die Anzeige des Netzgeräts ist ungenau – besser die Gesamtspannung mit demselben Voltmeter direkt an den Ausgängen messen",
+        "die Lämpchen sind nie ganz gleich, deshalb weichen auch die Teilspannungen leicht voneinander ab"
+       ]
+      },
+      {
+       "id": "c5-a-x-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Ihr habt nur ein Voltmeter. Plant, wie ihr damit prüft, ob die Teilspannungen an zwei Lämpchen in Reihe zusammen die Gesamtspannung ergeben.",
+       "e": [
+        "nacheinander messen: an Lämpchen 1, an Lämpchen 2 und an beiden zusammen (bzw. am Netzgerät)",
+        "zwischen den Messungen nichts an der Schaltung und am Netzgerät verändern",
+        "das Voltmeter immer parallel an die jeweils zwei Punkte anschließen",
+        "die Messung bei mehreren Gesamtspannungen wiederholen, um eine Regel zu sichern"
+       ]
+      },
+      {
+       "id": "c5-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ein Lämpchen für $6\\,\\mathrm{V}$ und $50\\,\\mathrm{mA}$ und eines für $6\\,\\mathrm{V}$ und $450\\,\\mathrm{mA}$ liegen in Reihe an $6\\,\\mathrm{V}$. Nur das erste leuchtet. Erkläre die Beobachtung.",
+       "e": [
+        "durch beide fließt dieselbe Stromstärke, aber die Spannung teilt sich nach den Widerständen auf",
+        "Widerstände im Betrieb: $\\frac{6\\,\\mathrm{V}}{0{,}05\\,\\mathrm{A}} = 120\\,\\Omega$ und $\\frac{6\\,\\mathrm{V}}{0{,}45\\,\\mathrm{A}} \\approx 13\\,\\Omega$",
+        "am ersten liegen damit etwa $5{,}4\\,\\mathrm{V}$, am zweiten nur etwa $0{,}6\\,\\mathrm{V}$",
+        "die Stromstärke von höchstens etwa $50\\,\\mathrm{mA}$ reicht für das zweite Lämpchen bei Weitem nicht zum Leuchten"
+       ]
+      },
+      {
+       "id": "c5-a-x-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum man in einer Reihenschaltung aus drei Lämpchen ein Amperemeter, aber drei Voltmeter braucht, um alles gleichzeitig zu messen.",
+       "e": [
+        "die Stromstärke ist im unverzweigten Kreis überall gleich, eine Messstelle genügt",
+        "die Spannungen sind an den Lämpchen verschieden und liegen zwischen verschiedenen Punktpaaren",
+        "jede Teilspannung braucht deshalb ein eigenes Voltmeter an den Anschlüssen des jeweiligen Lämpchens",
+        "die Gesamtspannung kann man berechnen oder mit einem vierten Voltmeter prüfen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Schaltungen berechnen",
+   "titel": "Parallelschaltung berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du die Gesamtstromstärke berechnest, wenn $24\\,\\Omega$ und $8\\,\\Omega$ parallel an $12\\,\\mathrm{V}$ liegen.",
+       "e": [
+        "Ergebnis: $I = 2{,}0\\,\\mathrm{A}$",
+        "an jedem Zweig liegen die vollen $12\\,\\mathrm{V}$: $I_1 = \\frac{12\\,\\mathrm{V}}{24\\,\\Omega} = 0{,}50\\,\\mathrm{A}$, $I_2 = \\frac{12\\,\\mathrm{V}}{8\\,\\Omega} = 1{,}5\\,\\mathrm{A}$",
+        "die Teilströme addieren sich: $I = 0{,}50\\,\\mathrm{A} + 1{,}5\\,\\mathrm{A}$",
+        "daraus auch $R_{ges} = \\frac{12\\,\\mathrm{V}}{2{,}0\\,\\mathrm{A}} = 6\\,\\Omega$"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum an allen Zweigen einer Parallelschaltung dieselbe Spannung liegt.",
+       "e": [
+        "jeder Zweig ist über Leitungen direkt mit den beiden Polen der Quelle verbunden",
+        "die Zweige liegen alle zwischen denselben zwei Punkten",
+        "an den Leitungen dazwischen liegt praktisch keine Spannung",
+        "deshalb liegt an jedem Zweig die Spannung der Quelle"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "In der Zuleitung einer Parallelschaltung aus zwei Zweigen fließen $0{,}80\\,\\mathrm{A}$, durch Zweig 1 fließen $0{,}35\\,\\mathrm{A}$. Gib die Stromstärke in Zweig 2 an.",
+       "e": [
+        "$I_2 = 0{,}45\\,\\mathrm{A}$",
+        "die Teilströme ergeben zusammen die Gesamtstromstärke: $I_1 + I_2 = I$",
+        "$I_2 = 0{,}80\\,\\mathrm{A} - 0{,}35\\,\\mathrm{A} = 0{,}45\\,\\mathrm{A}$"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "EG",
+       "f": "Erläutere, warum der Gesamtwiderstand einer Parallelschaltung kleiner ist als jeder einzelne Widerstand.",
+       "e": [
+        "jeder weitere Zweig ist ein zusätzlicher Weg für den Strom",
+        "bei gleicher Spannung fließt deshalb insgesamt mehr Strom als durch jeden einzelnen Zweig",
+        "$R_{ges} = \\frac{U}{I_{ges}}$: größere Stromstärke bei gleicher Spannung heißt kleinerer Widerstand",
+        "zwei gleiche Widerstände parallel haben den halben Wert"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet den Gesamtwiderstand von $10\\,\\Omega$ und $40\\,\\Omega$ parallel als Mittelwert: $R_{ges} = \\frac{10\\,\\Omega + 40\\,\\Omega}{2} = 25\\,\\Omega$. Erläutere den Fehler.",
+       "e": [
+        "der Gesamtwiderstand muss kleiner als der kleinste Einzelwiderstand sein, also unter $10\\,\\Omega$",
+        "richtig: $\\frac{1}{R_{ges}} = \\frac{1}{10\\,\\Omega} + \\frac{1}{40\\,\\Omega} = \\frac{5}{40\\,\\Omega}$, also $R_{ges} = 8\\,\\Omega$",
+        "Kontrolle über Ströme, z. B. an $40\\,\\mathrm{V}$: $4\\,\\mathrm{A} + 1\\,\\mathrm{A} = 5\\,\\mathrm{A}$, $R_{ges} = \\frac{40\\,\\mathrm{V}}{5\\,\\mathrm{A}} = 8\\,\\Omega$"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Drei Lampen liegen parallel an $12\\,\\mathrm{V}$, durch sie fließen $0{,}25\\,\\mathrm{A}$, $0{,}25\\,\\mathrm{A}$ und $0{,}50\\,\\mathrm{A}$. Die dritte brennt durch. Sage vorher, was sich ändert.",
+       "e": [
+        "die Stromstärke in der Zuleitung sinkt von $1{,}0\\,\\mathrm{A}$ auf $0{,}50\\,\\mathrm{A}$",
+        "die beiden anderen Lampen leuchten unverändert: Sie haben weiter $12\\,\\mathrm{V}$ und ihren eigenen Stromkreis",
+        "der Gesamtwiderstand steigt von $\\frac{12\\,\\mathrm{V}}{1{,}0\\,\\mathrm{A}} = 12\\,\\Omega$ auf $\\frac{12\\,\\mathrm{V}}{0{,}50\\,\\mathrm{A}} = 24\\,\\Omega$"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Netzgerät mit $12\\,\\mathrm{V}$ darf höchstens $2{,}0\\,\\mathrm{A}$ liefern. Bestimme, wie viele Lämpchen mit je $40\\,\\Omega$ man parallel anschließen darf.",
+       "e": [
+        "höchstens 6 Lämpchen",
+        "jedes Lämpchen bekommt $12\\,\\mathrm{V}$: $I = \\frac{12\\,\\mathrm{V}}{40\\,\\Omega} = 0{,}30\\,\\mathrm{A}$",
+        "6 Lämpchen: $1{,}8\\,\\mathrm{A}$; 7 Lämpchen: $2{,}1\\,\\mathrm{A}$ – zu viel",
+        "Annahme: Die Lämpchen haben im Betrieb $40\\,\\Omega$"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "In einer Parallelschaltung aus zwei Widerständen zeigt das Amperemeter in Zweig 1 dreimal so viel wie in Zweig 2. Deute dieses Messergebnis.",
+       "e": [
+        "$R_2$ ist dreimal so groß wie $R_1$",
+        "beide Zweige haben dieselbe Spannung",
+        "$I = \\frac{U}{R}$: Bei gleicher Spannung fließt durch den kleineren Widerstand der größere Strom",
+        "die Ströme teilen sich umgekehrt wie die Widerstände auf"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründe, dass der Gesamtwiderstand zweier parallel geschalteter, sehr unterschiedlicher Widerstände fast genauso groß ist wie der kleinere.",
+       "e": [
+        "durch den großen Widerstand fließt bei gleicher Spannung nur ein winziger Teilstrom",
+        "der Gesamtstrom ist dann kaum größer als der Strom durch den kleinen Widerstand",
+        "Beispiel: $10\\,\\Omega$ parallel zu $10\\,\\mathrm{k}\\Omega$ ergibt $R_{ges} \\approx 9{,}99\\,\\Omega$",
+        "deshalb stört ein Voltmeter mit sehr großem Widerstand die Schaltung kaum; bei zwei gleichen Widerständen halbiert sich der Wert dagegen"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Je mehr Geräte an einer Steckdosenleiste hängen, desto kleiner ist der Gesamtwiderstand – das ist gut, denn weniger Widerstand heißt weniger Wärme.“",
+       "e": [
+        "der erste Teil stimmt: Die Geräte sind parallel geschaltet, jedes weitere senkt den Gesamtwiderstand",
+        "die Folgerung ist falsch: Kleinerer Gesamtwiderstand heißt größere Stromstärke in der gemeinsamen Zuleitung",
+        "durch die Zuleitung fließt die Summe aller Teilströme, sie wird heiß – Brandgefahr",
+        "deshalb gibt es eine Sicherung bzw. eine Höchstbelastung für Steckdosenleisten"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "In der Simulation leuchten parallel geschaltete Lampen gleich hell, egal wie viele man dazuschaltet. An einer echten Flachbatterie wird jede Lampe mit jeder weiteren etwas dunkler. Beurteile die Simulation.",
+       "e": [
+        "die Simulation nimmt eine ideale Quelle an, deren Spannung sich nie ändert",
+        "eine echte Batterie hat selbst einen kleinen Widerstand, der in Reihe zu allen Lampen liegt",
+        "mit jeder Lampe wächst der Gesamtstrom, ein größerer Teil der Spannung bleibt in der Batterie, an den Lampen liegt weniger",
+        "Urteil: Die Simulation ist eine gute Näherung bei kleinen Stromstärken, bei großen Stromstärken versagt sie"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Für zwei parallele Widerstände gilt die Abkürzung $R_{ges} = \\frac{R_1 \\cdot R_2}{R_1 + R_2}$. Beurteile, ob man für drei Widerstände entsprechend $R_{ges} = \\frac{R_1 \\cdot R_2 \\cdot R_3}{R_1 + R_2 + R_3}$ rechnen darf.",
+       "e": [
+        "nein",
+        "Gegenbeispiel: drei Widerstände mit je $30\\,\\Omega$ ergäben $\\frac{27\\,000}{90}\\,\\Omega = 300\\,\\Omega$ – mehr als jeder einzelne, das ist unmöglich",
+        "richtig: $\\frac{1}{R_{ges}} = \\frac{3}{30\\,\\Omega}$, also $R_{ges} = 10\\,\\Omega$",
+        "auch die Einheit verrät den Fehler: $\\frac{\\Omega \\cdot \\Omega \\cdot \\Omega}{\\Omega}$ ergibt $\\Omega^2$"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-a-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Ihr habt nur ein Amperemeter. Plant, wie ihr damit prüft, ob sich in einer Parallelschaltung aus zwei Lämpchen die Teilströme zur Gesamtstromstärke addieren.",
+       "e": [
+        "nacheinander messen: in der Zuleitung vor der Verzweigung, im Zweig von Lämpchen 1, im Zweig von Lämpchen 2",
+        "das Amperemeter jedes Mal in Reihe in die aufgetrennte Leitung setzen",
+        "zwischen den Messungen das Netzgerät nicht verstellen",
+        "Teilströme addieren und mit dem Gesamtstrom vergleichen"
+       ]
+      },
+      {
+       "id": "c6-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ihr messt in den Zweigen $0{,}24\\,\\mathrm{A}$ und $0{,}31\\,\\mathrm{A}$, in der Zuleitung $0{,}57\\,\\mathrm{A}$. Beurteile, ob das zur Regel $I = I_1 + I_2$ passt.",
+       "e": [
+        "ja: $0{,}55\\,\\mathrm{A}$ statt $0{,}57\\,\\mathrm{A}$ ist eine Abweichung von etwa $4\\,\\%$",
+        "Ursachen: Messabweichung des Geräts, Ablesen der letzten Stelle, Wackelkontakte beim Umbauen",
+        "das Amperemeter selbst verändert die Stromstärke etwas, je nachdem, in welchem Zweig es gerade sitzt",
+        "zur Sicherheit die Messung wiederholen"
+       ]
+      },
+      {
+       "id": "c6-a-x-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ihr schaltet ein drittes Lämpchen parallel dazu. Das Amperemeter in der Zuleitung zeigt mehr an, die ersten beiden Lämpchen leuchten aber genauso hell wie vorher. Deute diese Beobachtung.",
+       "e": [
+        "jedes Lämpchen liegt weiterhin an der vollen Spannung und hat seinen eigenen Teilstrom",
+        "der neue Zweig bringt einen zusätzlichen Teilstrom, die Gesamtstromstärke steigt",
+        "der Gesamtwiderstand der Schaltung ist kleiner geworden",
+        "so arbeiten auch die Geräte im Haushalt unabhängig voneinander"
+       ]
+      },
+      {
+       "id": "c6-a-x-4",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Ihr wollt den Gesamtwiderstand der Parallelschaltung bestimmen. Vergleiche zwei Wege: Rechnen mit den Einzelwiderständen oder Messen von Gesamtspannung und Gesamtstromstärke.",
+       "e": [
+        "Messen: $R_{ges} = \\frac{U}{I_{ges}}$ mit einem Voltmeter an der Quelle und einem Amperemeter in der Zuleitung – direkt und ohne Formel",
+        "Rechnen: $\\frac{1}{R_{ges}} = \\frac{1}{R_1} + \\frac{1}{R_2}$ – braucht die Einzelwiderstände, die man ebenfalls messen muss",
+        "stimmen beide Ergebnisse überein, ist das eine gute Kontrolle",
+        "bei Lämpchen weichen sie eher ab, weil deren Widerstand von der Spannung abhängt"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

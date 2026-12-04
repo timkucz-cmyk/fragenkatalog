@@ -1,0 +1,1900 @@
+{
+ "fach": "mathe",
+ "stufe": "10",
+ "titel": "Exponentialfunktionen",
+ "quelle": "Lerntheke 10/exponentialfunktionen (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Prozentuale Zu- und Abnahme mit Faktoren",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man eine Zunahme um 4 % mit dem Faktor $1{,}04$ berechnen kann.",
+       "e": [
+        "Der neue Wert ist 100 % + 4 % = 104 % des alten Werts",
+        "104 % sind $1{,}04$, also neuer Wert $=G\\cdot 1{,}04$",
+        "$G\\cdot 1{,}04=G+0{,}04\\cdot G$: alter Wert plus Zuwachs in einem Schritt"
+       ],
+       "fv": "Es wird mit $0{,}04$ multipliziert, das liefert nur den Zuwachs."
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib an, welche prozentuale Änderung zu den Faktoren $0{,}7$, $1{,}07$ und $0{,}07$ gehört.",
+       "e": [
+        "$0{,}7$: Abnahme um 30 %",
+        "$1{,}07$: Zunahme um 7 %",
+        "$0{,}07$: Abnahme um 93 %, es bleiben nur 7 % übrig",
+        "Faktor kleiner als 1 bedeutet Abnahme, größer als 1 Zunahme"
+       ],
+       "fv": "$0{,}07$ wird als Abnahme um 7 % gelesen."
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Ein Fahrrad kostet nach einer Preissenkung um 25 % noch 540 €. Beschreibe, wie du den ursprünglichen Preis berechnest.",
+       "e": [
+        "Ursprünglicher Preis: 720 €",
+        "Senkung um 25 % heißt Faktor $0{,}75$: alter Preis $\\cdot\\, 0{,}75=540$",
+        "rückwärts durch den Faktor teilen: $540:0{,}75=720$"
+       ],
+       "fv": "25 % von 540 € werden addiert (675 €), dabei bezieht sich die Senkung auf den alten Preis."
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Tuch lässt 60 % des Lichts durch. Berechne, wie viel Prozent des Lichts durch zwei solche Tücher übereinander gelangen.",
+       "e": [
+        "36 % des Lichts",
+        "das zweite Tuch lässt 60 % von dem durch, was nach dem ersten noch übrig ist",
+        "$0{,}6\\cdot 0{,}6=0{,}36$"
+       ],
+       "fv": "Es wird zweimal 40 % abgezogen, sodass nur 20 % übrig bleiben."
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Preis steigt von 80 € auf 100 €. Mia sagt: „Das sind 20 % mehr, denn 20 € von 100 € sind 20 %.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Die Zunahme beträgt 25 %",
+        "Grundwert ist der alte Preis 80 €, nicht der neue",
+        "Faktor $100:80=1{,}25$",
+        "20 % wäre die Abnahme von 100 € auf 80 €"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Preis steigt erst um 25 % und sinkt dann um 40 %. Beurteile die Aussage: „Umgekehrt, also erst minus 40 % und dann plus 25 %, kommt ein anderer Endpreis heraus.“",
+       "e": [
+        "Die Aussage ist falsch, der Endpreis ist gleich",
+        "beide Male wird mit denselben Faktoren multipliziert: $1{,}25\\cdot 0{,}6=0{,}6\\cdot 1{,}25=0{,}75$",
+        "beim Multiplizieren ist die Reihenfolge egal",
+        "der Preis sinkt in beiden Fällen insgesamt um 25 %"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Im Schlussverkauf gibt es auf eine schon um 30 % reduzierte Jacke noch einmal 20 % Rabatt. Bestimme, um wie viel Prozent der ursprüngliche Preis insgesamt gesenkt wird.",
+       "e": [
+        "Um 44 %, nicht um 50 %",
+        "Gesamtfaktor $0{,}7\\cdot 0{,}8=0{,}56$, es bleiben 56 % des Preises",
+        "die 20 % beziehen sich auf den schon reduzierten Preis"
+       ],
+       "fv": "Die Prozentsätze werden addiert: 30 % + 20 % = 50 %."
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Fischbestand ist um 60 % geschrumpft. Bestimme, um wie viel Prozent er wachsen muss, um wieder die alte Größe zu erreichen.",
+       "e": [
+        "Um 150 %",
+        "nach der Abnahme bleibt der Faktor $0{,}4$",
+        "gesuchter Faktor: $1:0{,}4=2{,}5$, also 250 % des jetzigen Bestands",
+        "die Zunahme bezieht sich auf den kleineren Wert, deshalb ist sie größer als 60 %"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Ein Umsatz steigt in einem Jahr um 10 % und im nächsten um 30 %. Lea sagt: „Das ist dasselbe wie zweimal 20 %.“ Beurteile Leas Aussage.",
+       "e": [
+        "Fast, aber nicht genau: $1{,}1\\cdot 1{,}3=1{,}43$, $\\ 1{,}2\\cdot 1{,}2=1{,}44$",
+        "zweimal 20 % ergibt etwas mehr",
+        "die gleichbleibende Zunahme mit demselben Ergebnis ist $\\sqrt{1{,}43}\\approx 1{,}196$, also etwa 19,6 %",
+        "allgemein: Prozentsätze darf man nicht einfach mitteln, entscheidend ist das Produkt der Faktoren"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, ob es eine Abnahme um mehr als 100 % geben kann.",
+       "e": [
+        "Bei Größen wie Anzahl, Masse oder Preis nicht",
+        "Abnahme um 100 % heißt Faktor 0, dann ist nichts mehr übrig",
+        "mehr als 100 % ergäbe einen negativen Faktor und damit einen negativen Wert",
+        "bei Größen mit Vorzeichen wie Gewinn oder Kontostand kommt es vor, z. B. Gewinn von 200 € auf −100 €"
+       ],
+       "fv": "Weil Zunahmen um mehr als 100 % möglich sind, werden auch Abnahmen um mehr als 100 % für möglich gehalten."
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Modelle vergleichen",
+       "k": "K4",
+       "f": "Ein Supermarkt wirbt mit „3 für 2“, ein anderer mit „30 % auf alles“. Beurteile, welches Angebot günstiger ist.",
+       "e": [
+        "Bei „3 für 2“ zahlt man $\\frac{2}{3}$ des Preises, das sind etwa 33,3 % Rabatt",
+        "rein rechnerisch ist „3 für 2“ etwas günstiger (Faktor $\\approx 0{,}67$ statt $0{,}7$)",
+        "aber nur, wenn man wirklich drei Stück braucht",
+        "kauft man eins oder zwei, gibt es bei „3 für 2“ gar keinen Rabatt"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Der Anteil der Schüler:innen, die mit dem Rad zur Schule kommen, steigt von 20 % auf 25 %. Tom sagt: „Das ist eine Zunahme um 5 %.“ Beurteile Toms Aussage.",
+       "e": [
+        "Missverständlich: Der Anteil steigt um 5 Prozentpunkte",
+        "bezogen auf den alten Anteil ist das eine Zunahme um 25 %, denn $25:20=1{,}25$",
+        "„Prozentpunkte“ beschreiben die Differenz zweier Prozentsätze, „Prozent“ die Änderung mit einem Faktor"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Potenzgesetze",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit einem Potenzgesetz, dass $2^{x+1}$ doppelt so groß ist wie $2^x$.",
+       "e": [
+        "$2^{x+1}=2^x\\cdot 2^1=2\\cdot 2^x$",
+        "Gesetz: $a^m\\cdot a^n=a^{m+n}$, hier rückwärts gelesen",
+        "wird der Exponent um 1 größer, kommt ein Faktor 2 dazu"
+       ],
+       "fv": "$2^{x+1}$ wird mit $2^x+1$ oder $2^x+2$ verwechselt."
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was der negative Exponent in $10^{-3}$ bedeutet.",
+       "e": [
+        "$10^{-3}=\\frac{1}{10^3}=0{,}001$",
+        "ein negativer Exponent bedeutet den Kehrwert der Potenz mit positivem Exponenten",
+        "das Ergebnis ist positiv, nur kleiner als 1"
+       ],
+       "fv": "$10^{-3}$ wird für eine negative Zahl wie $-1000$ gehalten."
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib $5^{\\frac{1}{2}}$, $5^{-1}$ und $5^0$ ohne Potenzschreibweise an.",
+       "e": [
+        "$5^{\\frac{1}{2}}=\\sqrt{5}\\approx 2{,}24$",
+        "$5^{-1}=\\frac{1}{5}=0{,}2$",
+        "$5^0=1$"
+       ],
+       "fv": "$5^{\\frac{1}{2}}$ wird als $5\\cdot\\frac{1}{2}=2{,}5$ gerechnet."
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Term $\\frac{x^7\\cdot x^{-2}}{x^3}$ vereinfachst.",
+       "e": [
+        "Ergebnis: $x^2$",
+        "Zähler: gleiche Basis, Exponenten addieren: $x^{7+(-2)}=x^5$",
+        "Bruch: Exponenten subtrahieren: $x^{5-3}=x^2$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ben rechnet $5^2\\cdot 5^3=25^5$. Nimm Stellung.",
+       "e": [
+        "Falsch: richtig ist $5^2\\cdot 5^3=5^5=3125$",
+        "bei gleicher Basis bleibt die Basis stehen, nur die Exponenten werden addiert",
+        "Ben hat die Basen multipliziert, $25^5$ ist viel zu groß (fast 10 Millionen)"
+       ]
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „$2^{10}+2^{10}=2^{20}$“.",
+       "e": [
+        "Falsch: $2^{10}+2^{10}=2\\cdot 2^{10}=2^{11}=2048$",
+        "$2^{20}$ ist über eine Million",
+        "die Potenzgesetze gelten für Produkte und Quotienten, nicht für Summen"
+       ],
+       "fv": "Beim Addieren von Potenzen werden die Exponenten addiert."
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Schreibe $8^x$ als Potenz mit der Basis 2.",
+       "e": [
+        "$8^x=\\left(2^3\\right)^x=2^{3x}$",
+        "Gesetz: $\\left(a^m\\right)^n=a^{m\\cdot n}$",
+        "Probe mit $x=2$: $8^2=64=2^6$"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für einen Bestand gilt $f(x)=500\\cdot 1{,}2^x$ ($x$ in Jahren ab heute). Deute $f(-1)$.",
+       "e": [
+        "$f(-1)=500\\cdot 1{,}2^{-1}=\\frac{500}{1{,}2}\\approx 417$",
+        "vor einem Jahr war der Bestand etwa 417, falls das Modell auch rückwärts gilt",
+        "der negative Exponent macht aus „mal $1{,}2$“ ein „durch $1{,}2$“"
+       ],
+       "fv": "$f(-1)$ wird als negativer Bestand oder als $500-1{,}2$ gedeutet."
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit dem Gesetz $a^m:a^n=a^{m-n}$, warum $a^{-2}=\\frac{1}{a^2}$ sein muss.",
+       "e": [
+        "Beispiel: $a^3:a^5=a^{3-5}=a^{-2}$",
+        "durch Kürzen gilt auch $\\frac{a^3}{a^5}=\\frac{a\\cdot a\\cdot a}{a\\cdot a\\cdot a\\cdot a\\cdot a}=\\frac{1}{a^2}$",
+        "damit das Gesetz auch hier gilt, muss $a^{-2}$ dasselbe sein wie $\\frac{1}{a^2}$",
+        "die Festlegung für negative Exponenten folgt also aus den Potenzgesetzen (für $a\\neq 0$)"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Eine Potenz mit negativem Exponenten ist immer kleiner als 1.“",
+       "e": [
+        "Falsch, Gegenbeispiel: $0{,}2^{-1}=\\frac{1}{0{,}2}=5$",
+        "die Aussage gilt nur für Basen größer als 1, z. B. $3^{-2}=\\frac{1}{9}$",
+        "bei einer Basis zwischen 0 und 1 wird der Kehrwert größer als 1"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Eine Bakterienkultur verdoppelt sich jede Stunde: $N(x)=100\\cdot 2^x$ ($x$ in Stunden). Beurteile die Aussage: „Nach einer halben Stunde sind es 150 Bakterien.“",
+       "e": [
+        "Falsch: $N(0{,}5)=100\\cdot 2^{\\frac{1}{2}}=100\\cdot\\sqrt{2}\\approx 141$",
+        "zweimal dieselbe Halbstunden-Vermehrung muss den Faktor 2 ergeben: $q\\cdot q=2$, also $q=\\sqrt{2}$",
+        "150 würde einen gleichmäßigen (linearen) Zuwachs innerhalb der Stunde bedeuten"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Entscheide mit den Potenzgesetzen ohne Taschenrechner, welche Zahl größer ist: $2^{30}$ oder $3^{20}$.",
+       "e": [
+        "$3^{20}$ ist größer",
+        "gleiche Exponenten herstellen: $2^{30}=\\left(2^3\\right)^{10}=8^{10}$ und $3^{20}=\\left(3^2\\right)^{10}=9^{10}$",
+        "bei gleichem Exponenten entscheidet die Basis: $9>8$",
+        "der größere Exponent allein entscheidet also nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Gleichungen und einfache Potenzgleichungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $2x^3+7=-9$ löst.",
+       "e": [
+        "Lösung: $x=-2$",
+        "zuerst die Potenz allein stellen: $-7$, dann $:2$, also $x^3=-8$",
+        "dann die dritte Wurzel ziehen: $x=\\sqrt[3]{-8}=-2$",
+        "Probe: $2\\cdot(-8)+7=-9$"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Zahl $\\sqrt[3]{20}$ bedeutet.",
+       "e": [
+        "Die Zahl, die hoch 3 genommen 20 ergibt",
+        "sie ist die Lösung der Gleichung $x^3=20$",
+        "Wert etwa $2{,}71$, liegt zwischen 2 und 3, weil $2^3=8$ und $3^3=27$",
+        "andere Schreibweise: $20^{\\frac{1}{3}}$"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Beschreibe, wie du die Lösungen der Gleichung $x^2=5$ am Graphen der Normalparabel ablesen kannst.",
+       "e": [
+        "Die Gerade $y=5$ einzeichnen und mit der Parabel schneiden",
+        "die $x$-Werte der beiden Schnittpunkte sind die Lösungen",
+        "$x=\\sqrt{5}\\approx 2{,}24$ und $x=-\\sqrt{5}\\approx -2{,}24$, symmetrisch zur $y$-Achse"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Gib alle Lösungen der Gleichungen $x^5=-32$ und $x^6=-64$ an.",
+       "e": [
+        "$x^5=-32$: genau eine Lösung $x=-2$, denn $(-2)^5=-32$",
+        "$x^6=-64$: keine Lösung",
+        "eine Zahl hoch 6 (gerader Exponent) ist nie negativ"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Jan sagt: „Die Gleichung $x^3=-27$ hat keine Lösung, weil man aus negativen Zahlen keine Wurzel ziehen kann.“ Nimm Stellung.",
+       "e": [
+        "Falsch: $x=-3$ ist eine Lösung, denn $(-3)^3=-27$",
+        "das Problem mit negativen Zahlen gibt es nur bei geraden Exponenten wie bei $x^2$",
+        "ein ungerader Exponent behält das Vorzeichen bei"
+       ],
+       "fv": "Die Regel „keine Wurzel aus negativen Zahlen“ wird von der Quadratwurzel auf alle Potenzgleichungen übertragen."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Gleichung der Form $x^n=c$ an, die genau die Lösungen $1{,}5$ und $-1{,}5$ hat.",
+       "e": [
+        "Zum Beispiel $x^2=2{,}25$",
+        "auch $x^4=5{,}0625$ ist möglich",
+        "der Exponent muss gerade sein, sonst gibt es nur eine Lösung",
+        "$c$ ist dann $1{,}5^n$"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Ben sagt: „Die Gleichung $x^3=10$ kann ich nicht lösen, weil 10 keine Kubikzahl ist.“ Beurteile Bens Aussage.",
+       "e": [
+        "Falsch: Die Lösung ist $x=\\sqrt[3]{10}\\approx 2{,}15$",
+        "sie ist nur keine ganze Zahl",
+        "mit dem Taschenrechner über die dritte Wurzel oder $10^{\\frac{1}{3}}$",
+        "Probe: $2{,}15^3\\approx 9{,}94$, also passend"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Vergleiche die Gleichungen $(x+2)^2=9$ und $x^2+2=9$.",
+       "e": [
+        "$(x+2)^2=9$: $x+2=3$ oder $x+2=-3$, also $x=1$ oder $x=-5$",
+        "$x^2+2=9$: zuerst $-2$, dann $x^2=7$, also $x=\\pm\\sqrt{7}\\approx\\pm 2{,}65$",
+        "bei der Klammer wird zuerst die Wurzel gezogen, ohne Klammer zuerst die 2 abgezogen",
+        "beide haben zwei Lösungen, aber verschiedene"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, wovon es abhängt, wie viele Lösungen eine Gleichung $x^n=c$ hat.",
+       "e": [
+        "Von $n$ gerade oder ungerade und vom Vorzeichen von $c$",
+        "$n$ ungerade: immer genau eine Lösung, mit demselben Vorzeichen wie $c$",
+        "$n$ gerade: für $c>0$ zwei Lösungen ($\\pm$), für $c=0$ nur $x=0$, für $c<0$ keine",
+        "am Graphen: $y=x^n$ mit geradem $n$ ist parabelförmig, mit ungeradem $n$ verläuft er von unten links nach oben rechts"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Quadriert man beide Seiten einer Gleichung, ändern sich ihre Lösungen nicht.“",
+       "e": [
+        "Falsch: Es können Lösungen hinzukommen",
+        "Beispiel: $x=3$ hat nur die Lösung 3, $x^2=9$ hat die Lösungen 3 und $-3$",
+        "Quadrieren ist keine Äquivalenzumformung, weil $a$ und $-a$ dasselbe Quadrat haben",
+        "deshalb nach dem Quadrieren eine Probe machen"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Ein Würfel soll doppelt so viel Volumen haben wie ein Würfel mit 10 cm Kantenlänge. Tom sagt: „Dann braucht er 20 cm lange Kanten.“ Beurteile Toms Aussage.",
+       "e": [
+        "Falsch: Mit 20 cm wird das Volumen 8-mal so groß ($8000\\,\\mathrm{cm^3}$ statt $1000\\,\\mathrm{cm^3}$)",
+        "gesucht ist $a^3=2000$, also $a=\\sqrt[3]{2000}\\approx 12{,}6\\,\\mathrm{cm}$",
+        "die Kante wächst nur mit dem Faktor $\\sqrt[3]{2}\\approx 1{,}26$"
+       ],
+       "fv": "Doppelte Kante wird mit doppeltem Volumen gleichgesetzt."
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, für welche Zahlen $a$ die Gleichung $a\\cdot x=a$ genau eine Lösung hat.",
+       "e": [
+        "Für jedes $a\\neq 0$: dann ist $x=1$ die einzige Lösung",
+        "für $a=0$ entsteht $0=0$, jede Zahl $x$ ist Lösung",
+        "durch $a$ teilen darf man nur, wenn $a\\neq 0$ ist"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Eigenschaften von Funktionen und Graphen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel $f(x)=x^2$ den Unterschied zwischen Definitionsmenge und Wertemenge.",
+       "e": [
+        "Definitionsmenge: alle $x$-Werte, die man einsetzen darf, hier $D=\\mathbb{R}$",
+        "Wertemenge: alle $y$-Werte, die herauskommen, hier $W=\\{\\,y\\mid y\\ge 0\\,\\}$",
+        "Quadrate sind nie negativ, deshalb ist die Wertemenge kleiner als $\\mathbb{R}$"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Schnittpunkte des Graphen von $f(x)=x^2-2x-8$ mit den Koordinatenachsen bestimmst.",
+       "e": [
+        "$y$-Achse: $x=0$ einsetzen, $S_y(0\\mid -8)$",
+        "$x$-Achse: $f(x)=0$ setzen und lösen, z. B. mit der $pq$-Formel",
+        "$x=1\\pm 3$, also $N_1(-2\\mid 0)$ und $N_2(4\\mid 0)$"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine nach unten geöffnete Parabel hat den Scheitelpunkt $S(-1\\mid 3)$. Gib die Wertemenge und das Monotonieverhalten an.",
+       "e": [
+        "$W=\\{\\,y\\mid y\\le 3\\,\\}$, der Scheitelpunkt ist der höchste Punkt",
+        "streng monoton steigend für $x\\le -1$",
+        "streng monoton fallend für $x\\ge -1$"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass die Funktion $f(x)=\\frac{1}{x}$ keine Nullstelle hat.",
+       "e": [
+        "Ein Bruch mit Zähler 1 kann nie 0 sein",
+        "für $x=0$ ist $f$ nicht definiert",
+        "der Graph nähert sich der $x$-Achse nur an, sie ist waagerechte Asymptote"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Mia sagt: „$f(x)=x^2$ ist streng monoton steigend, denn $f(3)$ ist größer als $f(1)$.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Zwei Werte reichen nicht, Monotonie muss für alle $x$-Werte im Bereich gelten",
+        "Gegenbeispiel: $f(-2)=4$, aber $f(0)=0$",
+        "richtig: fallend für $x\\le 0$, steigend für $x\\ge 0$"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Gib eine Funktion an, deren Graph die $y$-Achse bei 4 schneidet und keine Nullstelle hat.",
+       "e": [
+        "Zum Beispiel $f(x)=x^2+4$",
+        "oder die konstante Funktion $f(x)=4$",
+        "nicht möglich mit einer Geraden mit Steigung $m\\neq 0$, sie schneidet die $x$-Achse immer",
+        "Probe bei der Parabel: $x^2+4\\ge 4$, also nie 0"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für die Höhe eines senkrecht hochgeworfenen Balls gilt $h(t)=-5t^2+20t$ ($t$ in s, $h$ in m). Gib eine sinnvolle Definitionsmenge und Wertemenge an.",
+       "e": [
+        "$D$: $0\\le t\\le 4$, vom Abwurf bis zur Landung",
+        "Nullstellen: $-5t(t-4)=0$, also $t=0$ und $t=4$",
+        "$W$: $0\\le h\\le 20$, höchster Punkt bei $t=2$ mit $h(2)=20$",
+        "außerhalb davon ergibt der Term negative Höhen, die nicht sinnvoll sind"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimme Definitionsmenge und Asymptoten von $f(x)=\\frac{1}{x-2}$.",
+       "e": [
+        "$D=\\mathbb{R}\\setminus\\{2\\}$, denn für $x=2$ wird der Nenner 0",
+        "senkrechte Asymptote $x=2$",
+        "waagerechte Asymptote $y=0$, denn für große $|x|$ wird der Bruch fast 0",
+        "der Graph ist die Hyperbel von $\\frac{1}{x}$, um 2 nach rechts verschoben"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Ist die Definitionsmenge einer Funktion ganz $\\mathbb{R}$, dann ist auch ihre Wertemenge ganz $\\mathbb{R}$.“",
+       "e": [
+        "Falsch, Gegenbeispiel: $f(x)=x^2$ mit $D=\\mathbb{R}$, aber $W=\\{\\,y\\mid y\\ge 0\\,\\}$",
+        "auch eine konstante Funktion wie $f(x)=3$ hat nur einen einzigen Wert",
+        "die Aussage stimmt z. B. für lineare Funktionen mit $m\\neq 0$"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, ob eine Funktion zugleich monoton steigend und monoton fallend sein kann.",
+       "e": [
+        "Streng monoton steigend und streng monoton fallend zugleich: nein, die Werte müssten gleichzeitig größer und kleiner werden",
+        "ohne „streng“ geht es: Eine konstante Funktion wie $f(x)=5$ wird weder größer noch kleiner",
+        "auf verschiedenen Bereichen ist beides möglich, z. B. bei einer Parabel links und rechts vom Scheitelpunkt"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für eine 120 km lange Strecke gilt für die Fahrzeit $t(v)=\\frac{120}{v}$ ($v$ in km/h, $t$ in h). Beurteile, welche Definitionsmenge und welche Asymptoten im Sachzusammenhang sinnvoll sind.",
+       "e": [
+        "Sinnvoll nur $v>0$ bis zu einer Höchstgeschwindigkeit, nicht ganz $\\mathbb{R}\\setminus\\{0\\}$",
+        "senkrechte Asymptote $v=0$: bei sehr langsamer Fahrt wird die Fahrzeit beliebig groß",
+        "waagerechte Asymptote $t=0$: die Fahrzeit wird nie 0, egal wie schnell",
+        "die Asymptote $t=0$ ist real nicht erreichbar, weil die Geschwindigkeit begrenzt ist"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, wie viele Nullstellen eine nach oben geöffnete Parabel mit dem Scheitelpunkt $S(d\\mid e)$ hat.",
+       "e": [
+        "Es hängt nur vom Vorzeichen von $e$ ab",
+        "$e<0$: Scheitelpunkt unterhalb der $x$-Achse, zwei Nullstellen",
+        "$e=0$: Scheitelpunkt auf der $x$-Achse, genau eine Nullstelle $x=d$",
+        "$e>0$: ganze Parabel oberhalb der $x$-Achse, keine Nullstelle",
+        "$d$ verschiebt nur nach links oder rechts und spielt keine Rolle"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Geraden und Parabeln durch gegebene Punkte",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung der Parabel mit dem Scheitelpunkt $S(-1\\mid 2)$ bestimmst, die durch $P(1\\mid 10)$ geht.",
+       "e": [
+        "Scheitelpunktform ansetzen: $f(x)=a(x+1)^2+2$",
+        "$P$ einsetzen: $10=a\\cdot 2^2+2=4a+2$, also $a=2$",
+        "Ergebnis: $f(x)=2(x+1)^2+2$"
+       ],
+       "fv": "Beim Scheitelpunkt $S(-1\\mid 2)$ wird $(x-1)^2$ statt $(x+1)^2$ angesetzt."
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine Parabel hat die Nullstellen $-2$ und $4$. Gib die $x$-Koordinate ihres Scheitelpunkts an.",
+       "e": [
+        "$x_S=1$",
+        "eine Parabel ist symmetrisch zur senkrechten Geraden durch den Scheitelpunkt",
+        "der Scheitelpunkt liegt deshalb genau in der Mitte der Nullstellen: $\\frac{-2+4}{2}=1$"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man beim Ansatz $f(x)=a(x-3)^2-1$ nur noch einen weiteren Punkt braucht.",
+       "e": [
+        "Der Scheitelpunkt $S(3\\mid -1)$ ist schon eingebaut",
+        "unbekannt ist nur noch der Streckfaktor $a$",
+        "ein Punkt liefert eine Gleichung, und die reicht für eine Unbekannte"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Eine nach oben geöffnete Normalparabel hat den Scheitelpunkt $S(2\\mid -3)$. Gib ihre Funktionsgleichung in Scheitelpunktform und in Normalform an.",
+       "e": [
+        "Scheitelpunktform: $f(x)=(x-2)^2-3$",
+        "Ausmultiplizieren mit binomischer Formel: $x^2-4x+4-3$",
+        "Normalform: $f(x)=x^2-4x+1$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ole sucht die Parabel mit dem Scheitelpunkt $S(2\\mid -1)$ durch $P(1\\mid 1)$. Er setzt $f(x)=a(x+2)^2-1$ an und erhält $a=\\frac{2}{9}$. Nimm Stellung.",
+       "e": [
+        "Der Ansatz ist falsch: Zum Scheitelpunkt $S(2\\mid -1)$ gehört $(x-2)^2$",
+        "richtig: $1=a\\cdot(1-2)^2-1$, also $a=2$ und $f(x)=2(x-2)^2-1$",
+        "Oles Parabel hat den Scheitelpunkt $(-2\\mid -1)$",
+        "Kontrolle: Im Ansatz $x=2$ einsetzen, dann muss die Klammer 0 werden"
+       ]
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lea sagt: „Durch die Punkte $A(0\\mid 1)$ und $B(2\\mid 5)$ geht genau eine Parabel.“ Beurteile Leas Aussage.",
+       "e": [
+        "Falsch: Es gibt unendlich viele solche Parabeln",
+        "Beispiele: $f(x)=x^2+1$ und $g(x)=-x^2+4x+1$, beide gehen durch $A$ und $B$",
+        "eine Parabel hat drei Parameter (z. B. $a$, $d$, $e$), zwei Punkte liefern nur zwei Bedingungen",
+        "durch zwei Punkte geht genau eine Gerade, das lässt sich nicht übertragen"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Eine Parabel geht durch $A(-1\\mid 6)$ und $B(5\\mid 6)$, ihr Scheitelpunkt liegt auf der Höhe $y=-3$. Bestimme ihre Funktionsgleichung.",
+       "e": [
+        "$A$ und $B$ liegen gleich hoch, also liegt der Scheitelpunkt in der Mitte: $x_S=2$",
+        "Ansatz: $f(x)=a(x-2)^2-3$",
+        "$A$ einsetzen: $6=9a-3$, also $a=1$",
+        "Ergebnis: $f(x)=(x-2)^2-3$"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein parabelförmiger Brückenbogen ist am Boden 40 m breit und 10 m hoch. Bestimme eine Funktionsgleichung für den Bogen.",
+       "e": [
+        "Koordinatensystem günstig legen: Scheitelpunkt $S(0\\mid 10)$, Fußpunkte $(-20\\mid 0)$ und $(20\\mid 0)$",
+        "Ansatz: $f(x)=a\\cdot x^2+10$",
+        "$(20\\mid 0)$ einsetzen: $0=400a+10$, also $a=-0{,}025$",
+        "Ergebnis: $f(x)=-0{,}025x^2+10$ ($x$, $f(x)$ in m); andere Lage des Koordinatensystems ergibt eine andere, gleichwertige Gleichung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Modelle vergleichen",
+       "k": "K5",
+       "f": "Die Punkte $(0\\mid 2)$, $(1\\mid 4)$ und $(2\\mid 8)$ liegen auf dem Graphen von $f(x)=2\\cdot 2^x$. Beurteile, ob auch eine Parabel durch diese drei Punkte gehen kann.",
+       "e": [
+        "Ja: $g(x)=x^2+x+2$ geht ebenfalls durch alle drei Punkte",
+        "Ansatz $g(x)=ax^2+bx+2$, zwei Punkte einsetzen: $a+b=2$ und $4a+2b=6$, also $a=b=1$",
+        "eine Gerade passt nicht, die Zuwächse 2 und 4 sind verschieden",
+        "erst ein weiterer Punkt unterscheidet: $g(3)=14$, aber $f(3)=16$"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, ob es eine Parabel gibt, die durch $A(1\\mid 2)$, $B(2\\mid 3)$ und $C(3\\mid 4)$ geht.",
+       "e": [
+        "Nein",
+        "die drei Punkte liegen auf der Geraden $y=x+1$",
+        "eine Gerade schneidet eine Parabel höchstens in zwei Punkten",
+        "der Ansatz $ax^2+bx+c$ liefert $a=0$, also wieder nur die Gerade"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Kennt man den Scheitelpunkt einer Parabel und einen weiteren Punkt, liegt die Parabel immer fest.“",
+       "e": [
+        "Nicht immer: Der Punkt darf nicht dieselbe $x$- oder $y$-Koordinate wie der Scheitelpunkt haben",
+        "gleiche $x$-Koordinate: Es ist der Scheitelpunkt selbst (keine neue Information) oder ein Punkt, der auf keiner Parabel mit diesem Scheitelpunkt liegt",
+        "gleiche $y$-Koordinate: Einsetzen liefert $a=0$, das ist keine Parabel",
+        "in allen anderen Fällen gibt es genau ein $a$"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Ball wird in 2 m Höhe abgeworfen und erreicht nach 5 m waagerechter Strecke seine größte Höhe von 7 m. Ole bestimmt daraus eine Parabel und berechnet, dass der Ball nach etwa 10,9 m landet. Beurteile Oles Vorhersage.",
+       "e": [
+        "Rechnung stimmt: $f(x)=-0{,}2(x-5)^2+7$ mit $f(0)=2$, Nullstelle $x=5+\\sqrt{35}\\approx 10{,}9$",
+        "das Parabelmodell setzt voraus, dass die Bahn genau symmetrisch ist",
+        "durch Luftwiderstand fällt der Ball steiler ab und landet etwas früher",
+        "das Modell gilt nur zwischen Abwurf und Landung, also für $0\\le x\\le 10{,}9$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Exponentialfunktionen",
+   "titel": "Lineares und exponentielles Wachstum",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du an einer Wertetabelle mit gleich großen x-Schritten erkennst, ob lineares oder exponentielles Wachstum vorliegt.",
+       "e": [
+        "Linear: Alle Differenzen aufeinanderfolgender y-Werte sind gleich (gleicher Zuwachs $d$)",
+        "exponentiell: Alle Quotienten aufeinanderfolgender y-Werte sind gleich (gleicher Faktor $b$)",
+        "dabei alle Differenzen bzw. Quotienten prüfen, nicht nur die ersten beiden",
+        "ist weder das eine noch das andere konstant, liegt keines der beiden Wachstumsmodelle vor"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine Funktion hat für $x=0$, 1, 2, 3 die Werte 5, 15, 45 und 135. Gib eine passende Funktionsgleichung an.",
+       "e": [
+        "$f(x)=5\\cdot 3^x$",
+        "die Quotienten $15:5$, $45:15$, $135:45$ sind alle 3: exponentielles Wachstum mit $b=3$",
+        "Anfangswert $a=f(0)=5$",
+        "die Differenzen 10, 30, 90 sind nicht gleich, also nicht linear"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Bei linearem Wachstum bleibt der Zuwachs in jedem Schritt gleich. Erkläre, was bei exponentiellem Wachstum mit $b>1$ mit dem Zuwachs passiert.",
+       "e": [
+        "Der Zuwachs wird in jedem Schritt größer – er wächst mit dem Bestand mit",
+        "Beispiel $b=1{,}1$: $100\\to 110\\to 121\\to 133{,}1$, Zuwachs 10, 11, 12,1",
+        "der Zuwachs ist immer derselbe Anteil des aktuellen Bestands und wächst selbst mit dem Faktor $b$",
+        "deshalb wird der Graph immer steiler"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Begründen",
+       "k": "K4",
+       "f": "Jonas wirft jede Woche 5 € in sein Sparschwein, Lea bekommt auf ihr Konto jeden Monat 1 % Zinsen, die mitverzinst werden. Begründe, welche Art von Wachstum jeweils vorliegt.",
+       "e": [
+        "Sparschwein: lineares Wachstum – jede Woche kommt derselbe Betrag dazu ($d=5$ €)",
+        "Konto: exponentielles Wachstum – jeden Monat wird mit demselben Faktor $1{,}01$ multipliziert",
+        "die Zinsen beziehen sich auf den schon gewachsenen Kontostand, der Zuwachs wird also größer"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Tim sagt: „Die Werte 10, 20, 30, 40 wachsen exponentiell, denn von 10 auf 20 verdoppeln sie sich.“ Nimm Stellung.",
+       "e": [
+        "Tims Aussage ist falsch: Es liegt lineares Wachstum vor",
+        "die Differenzen sind alle 10, die Quotienten $2$; $1{,}5$; $1{,}33\\ldots$ sind verschieden",
+        "Tim hat nur den ersten Schritt geprüft",
+        "Funktionsgleichung: $f(x)=10+10x$"
+       ],
+       "fv": "Aus einem einzigen Quotienten wird auf exponentielles Wachstum geschlossen."
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Ein Verein hat 400 Mitglieder. Plan A: jedes Jahr 40 Mitglieder mehr, Plan B: jedes Jahr 8 % mehr. Lisa sagt: „Plan A liegt immer vorne, weil 40 mehr ist als 8 % von 400.“ Beurteile Lisas Aussage.",
+       "e": [
+        "Die Aussage ist falsch: Plan B überholt Plan A nach 7 Jahren",
+        "A: $400+40x$, B: $400\\cdot 1{,}08^x$; nach 6 Jahren 640 gegen etwa 635, nach 7 Jahren 680 gegen etwa 686",
+        "bei B wachsen die 8 % mit: Der jährliche Zuwachs ist anfangs 32, wird aber immer größer, bei A bleibt er 40",
+        "Lisa vergleicht nur das erste Jahr"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein linear und ein exponentiell wachsender Bestand haben bei $x=0$ beide den Wert 100 und bei $x=1$ beide den Wert 120. Beschreibe, wie die beiden Graphen zueinander verlaufen.",
+       "e": [
+        "Gerade $y=100+20x$ und Kurve $y=100\\cdot 1{,}2^x$ schneiden sich in $(0\\mid 100)$ und $(1\\mid 120)$",
+        "zwischen 0 und 1 liegt die Kurve knapp unter der Geraden (bei $x=0{,}5$: etwa 109,5 gegen 110)",
+        "für $x>1$ liegt die Kurve oberhalb, der Abstand wächst schnell: bei $x=5$ etwa 249 gegen 200",
+        "auch für $x<0$ liegt die Kurve oberhalb: bei $x=-1$ etwa 83,3 gegen 80"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Stadt hat 2000 Bäume und beschließt: „Jedes Jahr pflanzen wir 5 % der heutigen Baumzahl dazu.“ Entscheide, ob die Baumzahl linear oder exponentiell wächst.",
+       "e": [
+        "Linear: Jedes Jahr kommen $5\\,\\%$ von 2000, also immer 100 Bäume dazu",
+        "$f(x)=2000+100x$",
+        "exponentiell wäre es nur, wenn sich die 5 % jedes Jahr auf die aktuelle Baumzahl beziehen",
+        "entscheidend ist, worauf sich die Prozentangabe bezieht"
+       ],
+       "fv": "Jede Prozentangabe bedeute exponentielles Wachstum."
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Zwei Bestände beginnen bei 1000. Der eine wächst jedes Jahr um 1 %, der andere jedes Jahr um 1000. Beurteile die Aussage: „Der erste Bestand kann den zweiten nie einholen.“",
+       "e": [
+        "Die Aussage ist falsch: Nach etwa 650 Jahren überholt der exponentielle Bestand den linearen",
+        "der Zuwachs von 1 % wächst mit dem Bestand und wird irgendwann größer als 1000 pro Jahr, der lineare Zuwachs bleibt 1000",
+        "exponentielles Wachstum mit $b>1$ überholt jedes lineare Wachstum – es kann aber sehr lange dauern",
+        "für reale Vorgänge über so lange Zeiten taugen beide Modelle nicht"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Wenn ein Bestand immer schneller wächst, dann wächst er exponentiell.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiel: Quadratzahlen 1, 4, 9, 16, 25 – der Zuwachs 3, 5, 7, 9 wird immer größer",
+        "die Quotienten $4$; $2{,}25$; $1{,}78$; $1{,}56$ sind aber nicht gleich, also nicht exponentiell",
+        "exponentiell heißt: in gleichen Schritten immer derselbe Faktor – „immer schneller“ reicht nicht"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, ob ein Bestand zugleich linear und exponentiell wachsen kann.",
+       "e": [
+        "Nur im Randfall eines konstanten Bestands (Zuwachs $d=0$, Faktor $b=1$)",
+        "bei linearem Wachstum mit $d>0$ wird der Quotient immer kleiner, z. B. $100, 110, 120$: $1{,}1$, dann $1{,}09\\ldots$",
+        "gleicher Zuwachs auf einen größer werdenden Bestand ist ein immer kleinerer Anteil",
+        "umgekehrt wird bei gleichem Faktor $b>1$ der Zuwachs immer größer"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine App hatte vor einem Jahr 1 Million Nutzer, heute 2 Millionen. Eine Zeitung schreibt: „In 10 Jahren hat sie über 2 Milliarden Nutzer.“ Beurteile die Prognose.",
+       "e": [
+        "Die Rechnung setzt exponentielles Wachstum voraus: $2\\cdot 2^{10}=2048$ Millionen, also gut 2 Milliarden",
+        "mit nur zwei Werten lässt sich nicht entscheiden, ob das Wachstum linear oder exponentiell ist – linear wären es nur 12 Millionen",
+        "die Nutzerzahl ist nach oben begrenzt (Menschen mit Smartphone, Konkurrenz), jährliche Verdopplung kann nicht lange anhalten",
+        "die Prognose ist eine Annahme, keine sichere Vorhersage"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Exponentialfunktionen",
+   "titel": "Die natürliche Exponentialfunktion",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum jeder Graph einer Funktion $f(x)=b^x$ durch den Punkt $(0\\mid 1)$ geht.",
+       "e": [
+        "Für jede Basis $b>0$ gilt $b^0=1$, also $f(0)=1$",
+        "der Punkt hängt nicht von $b$ ab – alle Graphen gehen durch ihn",
+        "am Punkt $(1\\mid b)$ kann man dagegen die Basis ablesen"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von $f(x)=b^x$ geht durch den Punkt $(1\\mid 0{,}4)$. Beschreibe den Verlauf des Graphen.",
+       "e": [
+        "$b=f(1)=0{,}4$, also $0<b<1$: Der Graph fällt streng monoton",
+        "er geht durch $(0\\mid 1)$ und liegt ganz oberhalb der $x$-Achse",
+        "nach rechts nähert er sich der $x$-Achse, nach links wird er immer größer, z. B. $f(-2)=6{,}25$"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Beschreibe, wie die Graphen von $g(x)=2^{-x}$ und $h(x)=-2^x$ aus dem Graphen von $f(x)=2^x$ hervorgehen.",
+       "e": [
+        "$g$: Spiegelung an der $y$-Achse, denn $2^{-x}=0{,}5^x$; der Graph fällt und geht weiter durch $(0\\mid 1)$",
+        "$h$: Spiegelung an der $x$-Achse, denn alle Funktionswerte werden mit $-1$ multipliziert; der Graph fällt und geht durch $(0\\mid -1)$",
+        "$h$ verläuft ganz unterhalb der $x$-Achse, die $x$-Achse bleibt in beiden Fällen Asymptote"
+       ],
+       "fv": "$-2^x$ wird als $(-2)^x$ gelesen – das Minus gehört aber nicht zur Basis."
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Basis $b$ bei $f(x)=b^x$ über den Graphen aussagt, wenn $x$ um 1 größer wird.",
+       "e": [
+        "Wird $x$ um 1 größer, wird der Funktionswert mit $b$ multipliziert: $b^{x+1}=b^x\\cdot b$",
+        "$b$ ist der Wachstumsfaktor; $b>1$: Graph steigt, $0<b<1$: Graph fällt",
+        "Beispiel $b=3$: $f(2)=9$, $f(3)=27$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Jan zeichnet den Graphen von $f(x)=2^x$ und lässt ihn links von der $y$-Achse unter die $x$-Achse laufen, „weil negative $x$-Werte negative $y$-Werte ergeben“. Nimm Stellung.",
+       "e": [
+        "Jans Graph ist falsch: Alle Funktionswerte von $2^x$ sind positiv",
+        "ein negativer Exponent bedeutet einen Kehrwert, z. B. $2^{-3}=\\frac{1}{8}$",
+        "für $x\\to -\\infty$ nähert sich der Graph der $x$-Achse, schneidet sie aber nie",
+        "Wertemenge $W=\\{\\,y\\mid y>0\\,\\}$"
+       ],
+       "fv": "Negativer Exponent wird mit negativem Funktionswert verwechselt."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „$f(x)=x^3$ ist eine Exponentialfunktion, weil ein Exponent vorkommt.“",
+       "e": [
+        "Die Aussage ist falsch: $x^3$ ist eine Potenzfunktion",
+        "bei einer Exponentialfunktion steht die Variable im Exponenten und die Basis ist fest, z. B. $3^x$",
+        "bei $x^3$ ist der Exponent fest und die Variable steht in der Basis",
+        "Unterschied im Graphen: $x^3$ geht durch $(0\\mid 0)$ und hat negative Werte, $3^x$ geht durch $(0\\mid 1)$ und ist immer positiv"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Funktion $f(x)=b^x$ an, deren Graph durch den Punkt $(-1\\mid 4)$ geht.",
+       "e": [
+        "$f(x)=0{,}25^x$",
+        "$b^{-1}=\\frac{1}{b}=4$, also $b=\\frac{1}{4}$",
+        "Probe: $0{,}25^{-1}=4$",
+        "der Graph fällt, weil $0<b<1$; gleichwertig: $f(x)=4^{-x}$"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Begründe, dass die Graphen von $f(x)=2^x$ und $g(x)=0{,}5^x$ spiegelbildlich zur $y$-Achse liegen.",
+       "e": [
+        "$0{,}5^x=\\left(\\frac{1}{2}\\right)^x=2^{-x}$, also gilt $g(x)=f(-x)$",
+        "der Wert von $g$ an der Stelle $x$ ist der Wert von $f$ an der Stelle $-x$, z. B. $g(3)=f(-3)=\\frac{1}{8}$",
+        "jeder Punkt des einen Graphen hat sein Spiegelbild an der $y$-Achse auf dem anderen Graphen",
+        "beide gehen durch $(0\\mid 1)$, der Punkt auf der Spiegelachse"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Untersuche, warum man für die Basis von $f(x)=b^x$ keine negativen Zahlen wie $b=-2$ zulässt.",
+       "e": [
+        "Für ganze Zahlen geht es noch: $(-2)^1=-2$, $(-2)^2=4$, $(-2)^3=-8$ – die Werte springen zwischen positiv und negativ",
+        "für viele andere $x$ gibt es keinen Wert, z. B. $(-2)^{0{,}5}=\\sqrt{-2}$ existiert nicht",
+        "es entsteht kein zusammenhängender Graph und keine Funktion für alle reellen $x$",
+        "deshalb fordert man $b>0$ (und $b\\neq 1$)"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Je größer die Basis $b>1$ ist, desto steiler ist der Graph von $f(x)=b^x$ überall.“",
+       "e": [
+        "Die Aussage stimmt nur für $x>0$",
+        "für $x<0$ liegt der Graph mit der größeren Basis tiefer und näher an der $x$-Achse: $10^{-2}=0{,}01$, aber $2^{-2}=0{,}25$",
+        "dort verläuft er flacher, weil er sich schneller an die $x$-Achse anschmiegt",
+        "alle Graphen schneiden sich in $(0\\mid 1)$, links davon kehrt sich die Reihenfolge um"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Der Graph von $f(x)=-2^{-x}$ entsteht aus dem Graphen von $2^x$ durch eine Punktspiegelung am Ursprung.“",
+       "e": [
+        "Die Aussage ist richtig",
+        "$-2^{-x}$ bedeutet: an der $y$-Achse spiegeln (aus $x$ wird $-x$) und an der $x$-Achse spiegeln (Minus vor der Potenz)",
+        "beide Spiegelungen nacheinander bilden $(x\\mid y)$ auf $(-x\\mid -y)$ ab – das ist die Punktspiegelung am Ursprung",
+        "Kontrolle: $(1\\mid 2)$ liegt auf $2^x$, $(-1\\mid -2)$ auf $-2^{-x}$; der neue Graph steigt und geht durch $(0\\mid -1)$"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Lea behauptet: „Die Graphen von zwei verschiedenen Funktionen $f(x)=b^x$ haben keinen gemeinsamen Punkt.“ Nimm Stellung.",
+       "e": [
+        "Die Aussage ist falsch: Alle Graphen gehen durch $(0\\mid 1)$",
+        "Gegenbeispiel: $2^x$ und $3^x$ haben beide den Punkt $(0\\mid 1)$",
+        "mehr gemeinsame Punkte gibt es aber nicht: Für $x>0$ ist $3^x>2^x$, für $x<0$ ist $3^x<2^x$",
+        "zwei verschiedene Funktionen dieser Art schneiden sich also genau einmal"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Exponentialfunktionen",
+   "titel": "Parameter der Exponentialfunktion f(x) = a · bˣ + c",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutere die Bedeutung der Parameter in $f(x)=2\\cdot 3^x+1$.",
+       "e": [
+        "$a=2$: Streckung in $y$-Richtung mit dem Faktor 2",
+        "$b=3$: Wachstumsfaktor – wird $x$ um 1 größer, verdreifacht sich der Abstand zur Asymptote; der Graph steigt",
+        "$c=1$: Verschiebung um 1 nach oben, Asymptote $y=1$",
+        "zusammen: Schnittpunkt mit der $y$-Achse $(0\\mid a+c)=(0\\mid 3)$"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib den Schnittpunkt mit der $y$-Achse und die Asymptote des Graphen von $f(x)=-4\\cdot 0{,}5^x+6$ an.",
+       "e": [
+        "Schnittpunkt $(0\\mid 2)$, denn $f(0)=-4\\cdot 1+6=2$",
+        "Asymptote $y=6$, denn $0{,}5^x$ wird für große $x$ fast 0",
+        "wegen $a<0$ liegt der Graph unterhalb der Asymptote"
+       ],
+       "fv": "Der $y$-Achsenabschnitt wird mit $a=-4$ oder mit $c=6$ verwechselt."
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Der Graph von $f(x)=1{,}5^x$ wird an der $x$-Achse gespiegelt und danach um 4 nach oben verschoben. Gib die Funktionsgleichung des neuen Graphen an.",
+       "e": [
+        "$g(x)=-1{,}5^x+4$",
+        "Spiegeln an der $x$-Achse: $-1{,}5^x$ (alle Funktionswerte mal $-1$)",
+        "Verschieben um 4 nach oben: $+4$, Asymptote $y=4$",
+        "Kontrolle: $g(0)=-1+4=3$"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K3",
+       "f": "Beschreibe, wie du $a$ und $c$ in $f(x)=a\\cdot b^x+c$ bestimmst, wenn du die Asymptote und den Schnittpunkt mit der $y$-Achse eines Graphen kennst.",
+       "e": [
+        "$c$ ist der $y$-Wert der waagerechten Asymptote $y=c$",
+        "am Schnittpunkt mit der $y$-Achse gilt $f(0)=a\\cdot b^0+c=a+c$",
+        "also $a=y\\text{-Achsenabschnitt}-c$",
+        "für $b$ braucht man noch einen weiteren Punkt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ole liest an einem Graphen die Asymptote $y=2$ und den Schnittpunkt $(0\\mid 5)$ ab und schreibt $f(x)=5\\cdot b^x+2$. Nimm Stellung.",
+       "e": [
+        "Oles Ansatz ist falsch: Damit wäre $f(0)=5+2=7$",
+        "der $y$-Achsenabschnitt ist $a+c$, nicht $a$",
+        "richtig: $a=5-2=3$, also $f(x)=3\\cdot b^x+2$",
+        "$a$ gibt den Abstand des Schnittpunkts zur Asymptote an"
+       ],
+       "fv": "$a$ wird als $y$-Achsenabschnitt gedeutet, auch wenn $c\\neq 0$ ist."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimme eine Funktion $f(x)=a\\cdot b^x+c$, deren Graph fällt, die Asymptote $y=-1$ hat und die $y$-Achse in $(0\\mid 3)$ schneidet.",
+       "e": [
+        "z. B. $f(x)=4\\cdot 0{,}5^x-1$",
+        "$c=-1$ (Asymptote), $a=3-(-1)=4$",
+        "wegen $a>0$ fällt der Graph nur für $0<b<1$",
+        "jedes $b$ mit $0<b<1$ ist richtig – ohne weiteren Punkt ist $b$ nicht festgelegt"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Verdoppelt man in $f(x)=a\\cdot b^x+c$ den Parameter $a$, dann verdoppelt sich auch der $y$-Achsenabschnitt.“",
+       "e": [
+        "Die Aussage stimmt nur für $c=0$",
+        "der $y$-Achsenabschnitt ist $a+c$; Beispiel: $2\\cdot 3^x+4$ schneidet bei 6, $4\\cdot 3^x+4$ bei 8",
+        "verdoppelt wird der Abstand zur Asymptote, nicht der $y$-Wert",
+        "die Asymptote $y=c$ bleibt gleich"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Bestimme $c$ so, dass der Graph von $g(x)=2\\cdot 3^x+c$ durch den Punkt $(1\\mid 1)$ geht.",
+       "e": [
+        "$c=-5$",
+        "$g(1)=2\\cdot 3+c=6+c=1$",
+        "der Graph von $2\\cdot 3^x$ wird um 5 nach unten verschoben, Asymptote $y=-5$",
+        "$a$ und $b$ ändern sich nicht, Form und Steigen bleiben gleich"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „$g(x)=2^{x+3}$ hat nicht die Form $a\\cdot b^x+c$, weil der Graph von $2^x$ nach links verschoben ist.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Potenzgesetz: $2^{x+3}=2^x\\cdot 2^3=8\\cdot 2^x$, also $a=8$, $b=2$, $c=0$",
+        "bei Exponentialfunktionen wirkt eine Verschiebung um 3 nach links wie eine Streckung in $y$-Richtung mit dem Faktor $2^3=8$",
+        "Kontrolle: $g(0)=8$, und $2^x$ hat den Wert 8 bei $x=3$"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Untersuche, wie sich der Graph von $f(x)=a\\cdot b^x+c$ verändert, wenn man $b$ durch $\\frac{1}{b}$ ersetzt.",
+       "e": [
+        "Der Graph wird an der $y$-Achse gespiegelt, denn $\\left(\\frac{1}{b}\\right)^x=b^{-x}$",
+        "Schnittpunkt $(0\\mid a+c)$ und Asymptote $y=c$ bleiben gleich",
+        "die Monotonie kehrt sich um: Aus steigend wird fallend und umgekehrt",
+        "der Graph nähert sich der Asymptote jetzt von der anderen Seite: $2^x+1$ für $x\\to -\\infty$, $0{,}5^x+1$ für $x\\to +\\infty$"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein negatives $a$ wirkt in $f(x)=a\\cdot b^x+c$ genauso wie ein $b$ zwischen 0 und 1: Der Graph fällt.“",
+       "e": [
+        "Die Aussage ist nur teilweise richtig: Beides lässt einen steigenden Graphen fallen, aber auf verschiedene Weise",
+        "$a<0$ spiegelt an der $x$-Achse: Der Graph liegt danach unterhalb der Asymptote, z. B. $-2^x$ mit Werten unter 0",
+        "$0<b<1$ spiegelt an der $y$-Achse: Der Graph bleibt oberhalb der Asymptote, z. B. $0{,}5^x$",
+        "beides zusammen hebt sich bei der Monotonie auf: $-0{,}5^x$ steigt"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib zwei verschiedene Funktionen $f(x)=a\\cdot b^x+c$ an, deren Graphen beide durch $(0\\mid 5)$ und $(1\\mid 7)$ gehen.",
+       "e": [
+        "z. B. $f(x)=5\\cdot 1{,}4^x$ und $g(x)=2\\cdot 2^x+3$",
+        "weitere: $10\\cdot 1{,}2^x-5$ oder $-4\\cdot 0{,}5^x+9$",
+        "Vorgehen: $c$ wählen, dann $a=5-c$ und $b$ aus $a\\cdot b+c=7$",
+        "zwei Punkte legen die drei Parameter nicht fest – man braucht zusätzlich z. B. die Asymptote"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Exponentialfunktionen",
+   "titel": "Asymptote und Monotonie",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel $f(x)=3\\cdot 0{,}5^x+4$, was es bedeutet, dass die Gerade $y=4$ Asymptote des Graphen ist.",
+       "e": [
+        "Für große $x$ kommt der Graph der Geraden $y=4$ beliebig nahe: $0{,}5^x$ wird fast 0, z. B. $f(10)\\approx 4{,}003$",
+        "er erreicht sie nie, denn $3\\cdot 0{,}5^x$ ist immer größer als 0 – der Graph liegt ganz oberhalb",
+        "die Annäherung gibt es nur auf einer Seite: Nach links wächst $f$ über alle Grenzen"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, ob $f(x)=-2\\cdot 0{,}8^x+1$ streng monoton steigt oder fällt.",
+       "e": [
+        "$f$ steigt streng monoton",
+        "$0{,}8^x$ fällt wegen $0<b<1$",
+        "der Faktor $-2$ spiegelt an der $x$-Achse, aus fallend wird steigend; $+1$ ändert die Monotonie nicht",
+        "Kontrolle: $f(0)=-1$, $f(1)=-0{,}6$"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Wertemenge von $f(x)=a\\cdot b^x+c$ aus der Asymptote und dem Vorzeichen von $a$ ablesen kannst.",
+       "e": [
+        "Die Asymptote $y=c$ ist die Grenze, die nie erreicht wird",
+        "$a>0$: Graph liegt oberhalb, $W=\\{\\,y\\mid y>c\\,\\}$",
+        "$a<0$: Graph liegt unterhalb, $W=\\{\\,y\\mid y<c\\,\\}$",
+        "Beispiel: $-2\\cdot 3^x+5$ hat $W=\\{\\,y\\mid y<5\\,\\}$"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, auf welcher Seite sich der Graph von $f(x)=5\\cdot 1{,}2^x-2$ seiner Asymptote nähert.",
+       "e": [
+        "Auf der linken Seite, also für $x\\to -\\infty$",
+        "wegen $b=1{,}2>1$ wird $1{,}2^x$ für sehr kleine (negative) $x$ fast 0, dann ist $f(x)\\approx -2$",
+        "nach rechts wächst $1{,}2^x$ über alle Grenzen",
+        "allgemein: $b>1$ Annäherung links, $0<b<1$ Annäherung rechts"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ben sagt: „$f(x)=-2^x+10$ ist streng monoton fallend, weil die Funktionswerte negativ sind.“ Nimm Stellung.",
+       "e": [
+        "Das Ergebnis stimmt, die Begründung nicht",
+        "die Funktionswerte sind nicht alle negativ: $f(0)=9$, $f(3)=2$, erst ab etwa $x=3{,}3$ sind sie negativ",
+        "Monotonie beschreibt, ob die Werte bei wachsendem $x$ größer oder kleiner werden, nicht ihr Vorzeichen",
+        "richtige Begründung: $2^x$ steigt, das Minus spiegelt an der $x$-Achse, also fällt $f$"
+       ],
+       "fv": "Fallend wird mit „negative Funktionswerte“ verwechselt."
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Der Graph von $f(x)=a\\cdot b^x+c$ mit $a\\neq 0$ schneidet die Gerade $y=c$ an keiner Stelle.“",
+       "e": [
+        "Die Aussage ist richtig",
+        "$f(x)=c$ würde $a\\cdot b^x=0$ bedeuten",
+        "$b^x$ ist immer positiv und $a\\neq 0$, also ist $a\\cdot b^x$ nie 0",
+        "der Graph liegt deshalb ganz auf einer Seite seiner Asymptote"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Die Temperatur einer Pizza im Ofen wird durch $T(x)=220-200\\cdot 0{,}8^x$ beschrieben ($x$ in Minuten, $T$ in °C). Deute Asymptote und Monotonie im Sachzusammenhang.",
+       "e": [
+        "Asymptote $y=220$: Die Pizza nähert sich der Ofentemperatur von 220 °C, wird aber nicht heißer",
+        "streng monoton steigend: Die Pizza wird ständig wärmer",
+        "der Zuwachs wird immer kleiner: In den ersten 5 Minuten von 20 °C auf etwa 154 °C, danach viel langsamer",
+        "Start: $T(0)=20$ °C (Zimmertemperatur)"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib eine Exponentialfunktion an, deren Graph streng monoton fällt und ganz unterhalb der $x$-Achse liegt.",
+       "e": [
+        "z. B. $f(x)=-2^x$ oder $f(x)=-3\\cdot 2^x-1$",
+        "unterhalb der $x$-Achse: $a<0$ und Asymptote $y=c$ mit $c\\le 0$",
+        "fallend bei $a<0$: Basis $b>1$",
+        "mit $0<b<1$ würde der Graph steigen, z. B. $-0{,}5^x$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Eine streng monoton steigende Funktion wächst irgendwann über jede Grenze.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiel: $f(x)=-0{,}5^x+3$ steigt streng monoton, bleibt aber immer unter 3",
+        "der Graph nähert sich der Asymptote $y=3$ – beschränktes Wachstum",
+        "steigend heißt nur: größeres $x$, größerer Wert – nicht, wie stark"
+       ],
+       "fv": "Steigend wird mit unbegrenzt wachsend gleichgesetzt."
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, ob der Graph einer Funktion $f(x)=a\\cdot b^x+c$ zwei verschiedene waagerechte Asymptoten haben kann.",
+       "e": [
+        "Nein, es gibt genau eine waagerechte Asymptote $y=c$",
+        "auf der einen Seite wird $b^x$ fast 0, dort nähert sich $f$ dem Wert $c$",
+        "auf der anderen Seite wird $b^x$ beliebig groß, also wächst $f$ über alle Grenzen ($a>0$) oder fällt unter alle Grenzen ($a<0$)",
+        "Beispiel $2\\cdot 3^x+1$: links Annäherung an $y=1$, rechts unbegrenzt"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Besucherzahl einer neuen Website wird durch $B(x)=8000-6000\\cdot 0{,}8^x$ beschrieben ($x$ in Wochen). Beurteile, ob „streng monoton steigend“ zu den realen wöchentlichen Besucherzahlen passt.",
+       "e": [
+        "Das Modell steigt streng monoton und nähert sich 8000 Besuchern pro Woche",
+        "reale Zahlen schwanken: Ferien, Feiertage oder Werbeaktionen sorgen für Einbrüche und Spitzen",
+        "das Modell beschreibt nur den Trend, nicht jede einzelne Woche",
+        "auch die Obergrenze 8000 ist eine Annahme – neue Inhalte könnten sie verschieben"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Begründe, warum der Graph einer Funktion $f(x)=a\\cdot b^x+c$ keinen Hoch- oder Tiefpunkt hat.",
+       "e": [
+        "$f$ ist überall streng monoton: $b^x$ steigt ($b>1$) oder fällt ($0<b<1$) überall",
+        "der Faktor $a$ kann die Monotonie nur umkehren, $c$ verschiebt nur",
+        "ein Hoch- oder Tiefpunkt bräuchte einen Wechsel zwischen Steigen und Fallen",
+        "anders bei Parabeln: Dort wechselt die Monotonie am Scheitelpunkt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Logarithmus",
+   "titel": "Exponentialgleichungen und Logarithmus",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, welche Frage der Ausdruck $\\log_3(81)$ beantwortet.",
+       "e": [
+        "„3 hoch welche Zahl ergibt 81?“",
+        "Antwort: 4, denn $3^4=81$",
+        "der Logarithmus ist also ein Exponent",
+        "$3$ ist die Basis, $81$ der Potenzwert (Numerus)"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $5\\cdot 1{,}4^x=35$ löst.",
+       "e": [
+        "Zuerst die Potenz allein stellen: durch 5 teilen, $1{,}4^x=7$",
+        "dann den Logarithmus anwenden: $x=\\log_{1{,}4}(7)\\approx 5{,}78$",
+        "Probe: $5\\cdot 1{,}4^{5{,}78}\\approx 35$"
+       ],
+       "fv": "Es wird $7^x$ aus $5\\cdot 1{,}4^x$ gemacht."
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib ohne Taschenrechner den Wert von $\\log_2(0{,}5)$ an.",
+       "e": [
+        "$\\log_2(0{,}5)=-1$",
+        "denn $2^{-1}=\\frac{1}{2}=0{,}5$",
+        "ein Potenzwert zwischen 0 und 1 gehört bei einer Basis größer als 1 zu einem negativen Exponenten"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für eine Bakterienkultur liefert die Gleichung $200\\cdot 1{,}5^x=1000$ die Lösung $x\\approx 3{,}97$ ($x$ in Stunden). Deute das Ergebnis.",
+       "e": [
+        "Nach etwa 3,97 Stunden, also nach knapp 4 Stunden (rund 3 h 58 min), sind 1000 Bakterien vorhanden",
+        "200 ist der Anfangsbestand, stündlich wächst die Kultur um 50 %",
+        "die Gleichung fragt, wann der Bestand das Fünffache erreicht: $1{,}5^x=5$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Lena löst $1{,}2^x=3$ und tippt $\\log_3(1{,}2)$ in den Taschenrechner ein, heraus kommt $x\\approx 0{,}166$. Nimm Stellung.",
+       "e": [
+        "Lena hat Basis und Potenzwert vertauscht",
+        "richtig ist $x=\\log_{1{,}2}(3)\\approx 6{,}03$, denn die Basis der Potenz ist $1{,}2$",
+        "eine Probe zeigt den Fehler: $1{,}2^{0{,}166}\\approx 1{,}03$, nicht 3",
+        "Plausibilität: Mit Faktor $1{,}2$ dauert es mehrere Schritte bis zum Dreifachen"
+       ],
+       "fv": "Basis und Potenzwert werden beim Logarithmus vertauscht."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Vergleiche die Gleichungen $x^3=8$ und $3^x=8$.",
+       "e": [
+        "$x^3=8$ ist eine Potenzgleichung: Die Unbekannte steht in der Basis, Lösung mit der Wurzel, $x=\\sqrt[3]{8}=2$",
+        "$3^x=8$ ist eine Exponentialgleichung: Die Unbekannte steht im Exponenten, Lösung mit dem Logarithmus, $x=\\log_3(8)\\approx 1{,}89$",
+        "beide Male fragt man nach einer fehlenden Zahl in einer Potenz – nur an verschiedener Stelle"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Die Gleichung $0{,}5^x=4$ hat keine Lösung, weil $0{,}5^x$ immer kleiner als 1 ist.“",
+       "e": [
+        "Die Aussage ist falsch: $x=-2$ ist eine Lösung",
+        "$0{,}5^{-2}=2^2=4$",
+        "$0{,}5^x<1$ gilt nur für $x>0$; für negative $x$ ist $0{,}5^x>1$",
+        "$0{,}5^x$ nimmt jeden positiven Wert genau einmal an"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Bestimme die Stelle, an der der Graph von $f(x)=2\\cdot 1{,}1^x$ die Gerade $y=10$ schneidet.",
+       "e": [
+        "$x\\approx 16{,}89$, Schnittpunkt etwa $(16{,}89\\mid 10)$",
+        "Ansatz $2\\cdot 1{,}1^x=10$, also $1{,}1^x=5$",
+        "$x=\\log_{1{,}1}(5)\\approx 16{,}89$",
+        "eine Exponentialgleichung beantwortet die Frage, wann ein Graph einen bestimmten Wert erreicht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Verdoppelt man die Zahl $c$, dann wird $\\log_2(c)$ um 1 größer.“",
+       "e": [
+        "Die Aussage ist richtig",
+        "Beispiel: $\\log_2(8)=3$, $\\log_2(16)=4$",
+        "allgemein: Ist $2^x=c$, dann ist $2^{x+1}=2\\cdot 2^x=2c$",
+        "Malnehmen mit der Basis beim Potenzwert entspricht 1 Addieren beim Exponenten"
+       ],
+       "fv": "Man erwartet, dass sich auch der Logarithmus verdoppelt."
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, für welche Zahlen $c$ die Gleichung $3^x=c$ eine Lösung hat.",
+       "e": [
+        "Genau für $c>0$, dann gibt es genau eine Lösung $x=\\log_3(c)$",
+        "für $c\\le 0$ keine Lösung, weil $3^x$ immer positiv ist (Wertemenge $y>0$)",
+        "Sonderfälle: $c=1$ ergibt $x=0$; $0<c<1$ ergibt negative Lösungen, z. B. $\\log_3\\left(\\frac{1}{9}\\right)=-2$",
+        "deshalb ist auch $\\log_3(0)$ nicht definiert"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimme die Lösung der Gleichung $2^{x+1}=12$.",
+       "e": [
+        "$x\\approx 2{,}58$",
+        "Weg 1: $x+1=\\log_2(12)\\approx 3{,}58$, also $x\\approx 2{,}58$",
+        "Weg 2: $2^{x+1}=2\\cdot 2^x=12$, also $2^x=6$ und $x=\\log_2(6)\\approx 2{,}58$",
+        "Probe: $2^{3{,}58}\\approx 12$"
+       ],
+       "fv": "Es wird $x=\\log_2(12)$ angegeben und die $+1$ im Exponenten vergessen."
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Jede Gleichung, in der $x$ im Exponenten steht, kann man mit dem Logarithmus lösen.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiel: $2^x=x+3$ – $x$ steht auch außerhalb des Exponenten, der Logarithmus allein hilft nicht",
+        "solche Gleichungen löst man näherungsweise, z. B. als Schnittstellen der Graphen: $x\\approx -2{,}86$ und $x\\approx 2{,}44$",
+        "außerdem hat z. B. $2^x=-1$ gar keine Lösung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Anwenden",
+   "titel": "Halbwertszeit und Verdopplungszeit",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Ein Schmerzmittel hat im Blut eine Halbwertszeit von etwa 2 Stunden. Erkläre, was das bedeutet.",
+       "e": [
+        "Alle 2 Stunden halbiert sich die Menge des Wirkstoffs im Blut",
+        "das gilt immer, egal wie viel gerade im Blut ist und wann man zu zählen beginnt",
+        "Beispiel: 400 mg, nach 2 h 200 mg, nach 4 h 100 mg, nach 6 h 50 mg",
+        "nach 4 Stunden ist also nicht alles abgebaut"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph einer exponentiellen Abnahme geht durch $(0\\mid 60)$ und $(3\\mid 30)$. Gib den Funktionswert an der Stelle $x=9$ an.",
+       "e": [
+        "$f(9)=7{,}5$",
+        "von 60 auf 30 in 3 Einheiten: Die Halbwertszeit ist 3",
+        "9 sind drei Halbwertszeiten: $60\\cdot\\left(\\frac{1}{2}\\right)^3=60:8=7{,}5$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Verdopplungszeit für $f(x)=250\\cdot 1{,}08^x$ berechnest.",
+       "e": [
+        "Verdopplung heißt $1{,}08^x=2$ – der Anfangswert 250 fällt heraus",
+        "Logarithmus: $x=\\log_{1{,}08}(2)\\approx 9{,}01$",
+        "Probe: $250\\cdot 1{,}08^{9{,}01}\\approx 500$"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Eine Hefekultur verdoppelt sich alle 90 Minuten. Gib an, auf das Wievielfache sie in 6 Stunden wächst.",
+       "e": [
+        "Auf das 16-Fache",
+        "6 Stunden sind 360 Minuten, also $360:90=4$ Verdopplungszeiten",
+        "$2^4=16$"
+       ],
+       "fv": "Es wird mit 4 multipliziert statt viermal verdoppelt (Vierfaches statt 16-Faches)."
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Stoff hat eine Halbwertszeit von 10 Tagen. Paul sagt: „Nach 5 Tagen sind dann noch 75 % übrig.“ Nimm Stellung.",
+       "e": [
+        "Pauls Aussage ist falsch: Es sind noch etwa 70,7 % übrig",
+        "nach einer halben Halbwertszeit bleibt der Anteil $0{,}5^{0{,}5}=\\sqrt{0{,}5}\\approx 0{,}707$",
+        "Paul rechnet linear: Die Abnahme ist am Anfang schneller als im Durchschnitt",
+        "Kontrolle: zweimal 5 Tage ergibt $0{,}707^2=0{,}5$"
+       ],
+       "fv": "Die Hälfte der Halbwertszeit wird mit der Hälfte der Abnahme gleichgesetzt."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei einer größeren Anfangsmenge dauert es länger, bis die Hälfte abgebaut ist.“",
+       "e": [
+        "Die Aussage ist falsch (bei exponentieller Abnahme)",
+        "Halbwertszeit: $a\\cdot b^x=0{,}5\\cdot a$, nach Teilen durch $a$ bleibt $b^x=0{,}5$",
+        "die Halbwertszeit hängt also nur von $b$ ab, nicht vom Anfangswert $a$",
+        "bei doppelter Menge wird in derselben Zeit auch doppelt so viel abgebaut"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Wirkstoff hat eine Halbwertszeit von 4 Stunden. Bestimme, um wie viel Prozent die Menge pro Stunde abnimmt.",
+       "e": [
+        "Um etwa 15,9 % pro Stunde",
+        "Ansatz: $b^4=0{,}5$, also $b=\\sqrt[4]{0{,}5}\\approx 0{,}841$",
+        "Abnahme: $1-0{,}841=0{,}159$",
+        "nicht $50\\,\\%:4=12{,}5\\,\\%$ – die Prozente beziehen sich jede Stunde auf die neue Menge"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Zahl der Abonnenten eines Kanals wächst um 12 % pro Monat. Bestimme die Verdopplungszeit.",
+       "e": [
+        "Etwa 6,1 Monate",
+        "$b=1{,}12$; Ansatz $1{,}12^x=2$, also $x=\\log_{1{,}12}(2)\\approx 6{,}12$",
+        "die Anfangszahl der Abonnenten wird dafür nicht gebraucht",
+        "gilt nur, solange das Wachstum wirklich bei 12 % pro Monat bleibt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, ob es auch bei linearer Abnahme eine Halbwertszeit gibt.",
+       "e": [
+        "Nein, die Zeit bis zur Halbierung ist bei linearer Abnahme nicht konstant",
+        "Beispiel $f(x)=100-10x$: von 100 auf 50 dauert es 5 Zeiteinheiten, von 50 auf 25 nur noch 2,5",
+        "es wird immer derselbe Betrag abgezogen, der ist ein immer größerer Teil des Rests",
+        "eine feste Halbwertszeit ist ein Kennzeichen exponentieller Abnahme"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Banken nutzen die Faustregel: Bei $p$ % Zinsen verdoppelt sich ein Guthaben in etwa $72:p$ Jahren. Beurteile diese Faustregel.",
+       "e": [
+        "Für kleine Zinssätze passt sie gut: 3 % ergibt 24 Jahre (genau $\\log_{1{,}03}(2)\\approx 23{,}4$), 6 % ergibt 12 Jahre (genau etwa 11,9)",
+        "für große Zinssätze wird sie ungenau: 50 % ergibt 1,44 Jahre, genau $\\log_{1{,}5}(2)\\approx 1{,}71$",
+        "sie ist nur eine Näherung für den Kopf, der Logarithmus liefert den genauen Wert"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Für eine abkühlende Flüssigkeit gilt $T(x)=200\\cdot 0{,}8^x+20$. Beurteile die Aussage: „Die Temperatur halbiert sich etwa alle 3,1 Minuten.“",
+       "e": [
+        "Die Aussage ist falsch: Alle 3,1 Minuten halbiert sich nur der Abstand zur Raumtemperatur 20 °C",
+        "$\\log_{0{,}8}(0{,}5)\\approx 3{,}1$ gilt für den Teil $200\\cdot 0{,}8^x$",
+        "die Temperatur selbst: von 220 °C auf 110 °C nach etwa 3,6 min, von 110 °C auf 55 °C dauert es weitere 4,2 min",
+        "wegen der Asymptote $y=20$ halbiert sich $T$ nicht in festen Zeitabständen"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine Bakterienart verdoppelt sich unter guten Bedingungen alle 20 Minuten. Beurteile die Vorhersage, dass aus einer Bakterie nach 24 Stunden $2^{72}$ Bakterien werden.",
+       "e": [
+        "Rechnerisch stimmt es: 24 Stunden sind 72 Verdopplungszeiten, $2^{72}\\approx 4{,}7\\cdot 10^{21}$ Bakterien",
+        "bei etwa einem Billionstel Gramm pro Bakterium wären das mehrere tausend Tonnen – unrealistisch",
+        "Nährstoffe und Platz werden knapp, das exponentielle Wachstum endet",
+        "das Modell taugt nur für eine kurze Anfangszeit"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Anwenden",
+   "titel": "Modellieren mit Exponentialfunktionen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Auto kostet neu 30 000 € und verliert jedes Jahr 15 % seines Wertes. Stelle eine Funktionsgleichung für den Wert nach $x$ Jahren auf.",
+       "e": [
+        "$W(x)=30\\,000\\cdot 0{,}85^x$ ($W$ in €)",
+        "Anfangswert $a=30\\,000$",
+        "Abnahme um 15 %: Faktor $b=1-0{,}15=0{,}85$ pro Jahr",
+        "Beispiel: nach 4 Jahren etwa 15 660 €"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Die Zahl der Rehe in einem Wald wird durch $R(x)=120\\cdot 1{,}06^x$ beschrieben ($x$ in Jahren ab 2024). Erläutere die Bedeutung der Zahlen 120 und 1,06.",
+       "e": [
+        "120: Anfangsbestand, im Jahr 2024 leben 120 Rehe im Wald",
+        "1,06: Wachstumsfaktor, jedes Jahr wird der Bestand mit $1{,}06$ multipliziert",
+        "also wächst der Bestand jedes Jahr um 6 % des Vorjahresbestands"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K3",
+       "f": "Von einem exponentiellen Wachstum $f(x)=a\\cdot b^x$ kennst du nur $f(2)=36$ und $f(4)=81$. Beschreibe, wie du $a$ und $b$ bestimmst.",
+       "e": [
+        "Beide Punkte einsetzen und teilen: $\\frac{a\\cdot b^4}{a\\cdot b^2}=b^2=\\frac{81}{36}=2{,}25$, also $b=1{,}5$",
+        "dann einen Punkt einsetzen: $a\\cdot 1{,}5^2=36$, also $a=16$",
+        "$f(x)=16\\cdot 1{,}5^x$",
+        "Probe: $16\\cdot 1{,}5^4=81$"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Eine Kartoffel wird in kochendes Wasser gelegt und erwärmt sich, ihre Temperatur nähert sich 100 °C. Begründe, welcher Wert für $c$ und welches Vorzeichen von $a$ in $T(x)=a\\cdot b^x+c$ passen.",
+       "e": [
+        "$c=100$: Die Temperatur nähert sich 100 °C, das ist die Asymptote",
+        "$a<0$: Die Kartoffel startet unterhalb von 100 °C, der Graph liegt unter der Asymptote",
+        "dazu $0<b<1$, damit die Annäherung für wachsende Zeit geschieht",
+        "z. B. Start bei 20 °C: $a=20-100=-80$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "In einem Teich leben 50 Fische, zwei Jahre später 72. Mira modelliert: „$b=72:50=1{,}44$, also $f(x)=50\\cdot 1{,}44^x$ mit $x$ in Jahren.“ Nimm Stellung.",
+       "e": [
+        "Miras Modell ist falsch: $1{,}44$ ist der Faktor für zwei Jahre",
+        "pro Jahr gilt $b^2=1{,}44$, also $b=1{,}2$",
+        "richtig: $f(x)=50\\cdot 1{,}2^x$",
+        "Probe: $50\\cdot 1{,}2^2=72$; Miras Modell liefert für 2 Jahre $50\\cdot 1{,}44^2\\approx 104$"
+       ],
+       "fv": "Der Faktor zwischen zwei Messwerten wird als Faktor pro Zeitschritt genommen, obwohl mehrere Schritte dazwischen liegen."
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Flasche Saft aus dem Kühlschrank (6 °C) steht in einem 22 °C warmen Raum, nach 10 Minuten hat sie 14 °C. Stelle eine Funktion $T(x)=a\\cdot b^x+c$ auf ($x$ in Minuten).",
+       "e": [
+        "$T(x)=-16\\cdot 0{,}933^x+22$",
+        "$c=22$ (Raumtemperatur als Asymptote), $a=6-22=-16$",
+        "Punkt $(10\\mid 14)$: $-16\\cdot b^{10}+22=14$, also $b^{10}=0{,}5$ und $b=0{,}5^{0{,}1}\\approx 0{,}933$",
+        "der Abstand zur Raumtemperatur halbiert sich in 10 Minuten"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modelle vergleichen",
+       "k": "K3",
+       "f": "Bank A zahlt 4 % Zinsen pro Jahr. Bank B zahlt 2 % Zinsen pro Halbjahr, die mitverzinst werden. Entscheide, welches Angebot besser ist.",
+       "e": [
+        "Bank B ist etwas besser",
+        "A: Faktor $1{,}04$ pro Jahr",
+        "B: Faktor $1{,}02^2=1{,}0404$ pro Jahr, also 4,04 %",
+        "bei B werden die Zinsen des ersten Halbjahres im zweiten mitverzinst"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Modell beurteilen",
+       "k": "K1",
+       "f": "Eine Bakterienkultur wird durch $B(x)=500\\cdot 1{,}3^x$ beschrieben ($x$ in Stunden). Nach 5 Stunden werden 1700 Bakterien gezählt. Beurteile das Modell.",
+       "e": [
+        "Das Modell sagt $B(5)\\approx 1856$ voraus, etwa 9 % mehr als gezählt",
+        "für eine Zählung von Bakterien ist das eine brauchbare Übereinstimmung",
+        "die Kultur wächst aber etwas langsamer: aus 500 und 1700 ergibt sich $b\\approx 1{,}28$",
+        "mit weiteren Messwerten kann man das Modell verbessern"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Influencer hat 10 000 Follower und gewinnt jeden Monat 25 % dazu. Beurteile die Prognose: „In fünf Jahren folgt ihm fast die ganze Menschheit.“",
+       "e": [
+        "Rechnerisch: $10\\,000\\cdot 1{,}25^{60}\\approx 6{,}5$ Milliarden – das wären tatsächlich fast alle Menschen",
+        "unrealistisch: Nicht alle Menschen nutzen die Plattform, die Zahl möglicher Follower ist begrenzt",
+        "das Wachstum wird sich abschwächen, eher passt ein beschränktes Wachstum mit Obergrenze",
+        "ein exponentielles Modell taugt nur für kurze Zeiträume"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Modelle vergleichen",
+       "k": "K1",
+       "f": "Beurteile, ob für die Zahl der Haushalte eines Dorfes mit Glasfaseranschluss eher exponentielles oder beschränktes Wachstum passt.",
+       "e": [
+        "Beschränktes Wachstum passt besser",
+        "die Zahl der Haushalte im Dorf ist eine natürliche Obergrenze, sie wird zur Asymptote $y=c$",
+        "exponentielles Wachstum würde diese Grenze irgendwann überschreiten",
+        "am Anfang können beide Modelle ähnlich gut passen – Unterschiede zeigen sich erst später"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Die Zahl der Smartphone-Nutzer in Deutschland lässt sich für die Jahre 2010 bis 2015 gut mit einer Funktion $f(x)=a\\cdot b^x$ beschreiben. Beurteile, ob das Modell für das Jahr 1995 sinnvolle Werte liefert.",
+       "e": [
+        "Nein, das Modell liefert für 1995 eine kleine positive Zahl",
+        "Smartphones gab es damals noch nicht, richtig wäre 0",
+        "im Modell wird der Wert nie 0, weil die $x$-Achse Asymptote ist",
+        "ein Modell gilt nur in dem Bereich, für den es aufgestellt wurde – Rückwärtsrechnen ist genauso riskant wie Vorausrechnen"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Ein Kapital wächst um 12 % pro Jahr. Beurteile die Aussage: „Das sind 1 % pro Monat.“",
+       "e": [
+        "Die Aussage ist nicht ganz richtig",
+        "1 % pro Monat ergibt im Jahr $1{,}01^{12}\\approx 1{,}127$, also 12,7 % statt 12 %",
+        "richtig: Monatsfaktor $m$ mit $m^{12}=1{,}12$, also $m\\approx 1{,}0095$, etwa 0,95 % pro Monat",
+        "Prozentsätze darf man bei exponentiellem Wachstum nicht einfach teilen, weil die Zinsen mitverzinst werden"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

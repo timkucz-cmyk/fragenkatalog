@@ -1,0 +1,2220 @@
+{
+ "fach": "mathe",
+ "stufe": "10",
+ "titel": "Potenzen",
+ "quelle": "Lerntheke 10/potenzen (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Potenzen mit natürlichen Exponenten",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen $\\frac{2^3}{5}$ und $\\left(\\frac{2}{5}\\right)^3$.",
+       "e": [
+        "$\\frac{2^3}{5}=\\frac{8}{5}=1{,}6$: Nur der Zähler wird potenziert",
+        "$\\left(\\frac{2}{5}\\right)^3=\\frac{2\\cdot 2\\cdot 2}{5\\cdot 5\\cdot 5}=\\frac{8}{125}=0{,}064$: Zähler und Nenner werden potenziert",
+        "die Klammer zeigt, dass der ganze Bruch die Basis ist"
+       ],
+       "fv": "Beim Potenzieren eines Bruchs wird der Nenner vergessen."
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $\\left(1\\frac{1}{2}\\right)^3$ ohne Taschenrechner berechnest.",
+       "e": [
+        "Ergebnis: $\\frac{27}{8}=3\\frac{3}{8}=3{,}375$",
+        "zuerst die gemischte Zahl in einen Bruch umwandeln: $1\\frac{1}{2}=\\frac{3}{2}$",
+        "dann Zähler und Nenner potenzieren: $\\frac{3^3}{2^3}=\\frac{27}{8}$",
+        "alternativ mit Dezimalzahl: $1{,}5^3=1{,}5\\cdot 1{,}5\\cdot 1{,}5$"
+       ],
+       "fv": "Ganzer Teil und Bruchteil werden getrennt potenziert: $1^3+\\left(\\frac{1}{2}\\right)^3=1\\frac{1}{8}$."
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Lina tippt $-2^4$ ohne Klammer in den Taschenrechner und erhält $-16$. Erkläre das Ergebnis.",
+       "e": [
+        "Der Rechner beachtet, dass die Potenz vor dem Vorzeichen kommt: Nur die 2 wird potenziert",
+        "$-2^4=-(2\\cdot 2\\cdot 2\\cdot 2)=-16$",
+        "soll $-2$ die Basis sein, braucht man eine Klammer: $(-2)^4=16$"
+       ],
+       "fv": "$-2^4$ wird als $(-2)^4=16$ gelesen."
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Gib die Werte von $(-1)^{100}$ und $(-1)^{101}$ an.",
+       "e": [
+        "$(-1)^{100}=1$ und $(-1)^{101}=-1$",
+        "je zwei Faktoren $-1$ ergeben zusammen $+1$",
+        "gerader Exponent: positives Ergebnis, ungerader Exponent: negatives Ergebnis"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Paul rechnet $0{,}2^3=0{,}8$. Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist $0{,}2^3=0{,}008$",
+        "Paul hat $2^3=8$ gerechnet, das Komma aber wie bei $0{,}2$ gesetzt",
+        "drei Faktoren mit je einer Nachkommastelle ergeben drei Nachkommastellen",
+        "Kontrolle: $0{,}2^3=\\left(\\frac{2}{10}\\right)^3=\\frac{8}{1000}$"
+       ],
+       "fv": "Beim Potenzieren einer Dezimalzahl bleibt das Komma an derselben Stelle wie bei der Basis."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Hannah sagt: „Eine Potenz mit negativer Basis ist immer negativ.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch: Es kommt auf den Exponenten an",
+        "gerader Exponent: positiv, z. B. $(-3)^2=9$",
+        "ungerader Exponent: negativ, z. B. $(-3)^3=-27$",
+        "Grund: Je zwei negative Faktoren ergeben ein positives Produkt"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Potenz mit negativer Basis an, die den Wert $\\frac{1}{16}$ hat.",
+       "e": [
+        "Zum Beispiel $\\left(-\\frac{1}{2}\\right)^4=\\frac{1}{16}$ oder $\\left(-\\frac{1}{4}\\right)^2=\\frac{1}{16}$",
+        "der Exponent muss gerade sein, weil das Ergebnis positiv ist",
+        "$16=2^4=4^2$, deshalb passt der Nenner 2 mit Exponent 4 oder der Nenner 4 mit Exponent 2"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Fußboden wird mit quadratischen Fliesen mit $0{,}3\\,\\mathrm{m}$ Kantenlänge belegt. Bestimme, wie viele Fliesen man für $9\\,\\mathrm{m^2}$ braucht.",
+       "e": [
+        "100 Fliesen",
+        "eine Fliese: $0{,}3^2\\,\\mathrm{m^2}=0{,}09\\,\\mathrm{m^2}$",
+        "$9:0{,}09=900:9=100$",
+        "in der Praxis kommen Fugen und Verschnitt hinzu"
+       ],
+       "fv": "$0{,}3^2$ wird als $0{,}9$ gerechnet, dann ergeben sich nur 10 Fliesen."
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Ist der Exponent $n$ ungerade, kann man in $(-a)^n$ die Klammer weglassen.“",
+       "e": [
+        "Richtig: Für ungerades $n$ gilt $(-a)^n=-a^n$, für jede Zahl $a$",
+        "Beispiel: $(-2)^3=-8$ und $-2^3=-8$",
+        "bei ungeradem $n$ bleibt nach dem Paaren ein Faktor $-1$ übrig, das Minus bleibt also erhalten",
+        "bei geradem $n$ ist die Klammer nötig: $(-2)^4=16$, aber $-2^4=-16$"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Die Wahrscheinlichkeit, mit einem Würfel eine Sechs zu werfen, ist $\\frac{1}{6}$. Kerem sagt: „Bei sechs Würfen kommt deshalb sicher mindestens eine Sechs.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch: Mit der Wahrscheinlichkeit $\\left(\\frac{5}{6}\\right)^6\\approx 0{,}33$ kommt in sechs Würfen keine Sechs",
+        "Pfadregel: sechsmal hintereinander „keine Sechs“ mit je $\\frac{5}{6}$",
+        "mindestens eine Sechs gibt es also nur mit etwa $67\\,\\%$",
+        "sicher ist eine Sechs nie, weil $\\left(\\frac{5}{6}\\right)^n$ für kein $n$ den Wert 0 hat"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Emma sagt: „$0{,}5^n$ wird für große $n$ kleiner als $\\frac{1}{1000}$, $0{,}99^n$ aber nie, weil $0{,}99$ fast 1 ist.“ Beurteile ihre Aussage.",
+       "e": [
+        "Der erste Teil stimmt, der zweite nicht: Auch $0{,}99^n$ wird kleiner als $\\frac{1}{1000}$, nur viel später",
+        "$0{,}5^{10}\\approx 0{,}00098<0{,}001$",
+        "mit dem Taschenrechner: $0{,}99^{500}\\approx 0{,}0066$, $0{,}99^{700}\\approx 0{,}00088$",
+        "jede Basis zwischen 0 und 1 liefert irgendwann beliebig kleine Werte, bei $0{,}99$ ab $n=688$ unter $\\frac{1}{1000}$"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, wie $a$, $a^2$ und $a^3$ der Größe nach geordnet sind, wenn $a$ zwischen $-1$ und 0 liegt.",
+       "e": [
+        "$a<a^3<a^2$",
+        "$a^2$ ist positiv, $a$ und $a^3$ sind negativ",
+        "$a^3$ liegt näher an 0 als $a$, weil der Betrag beim Multiplizieren mit einer Zahl zwischen $-1$ und 1 kleiner wird",
+        "Beispiel $a=-0{,}5$: $-0{,}5<-0{,}125<0{,}25$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Rechenregeln für Terme",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, in welcher Reihenfolge du $20-2\\cdot 3^2$ berechnest.",
+       "e": [
+        "Ergebnis: 2",
+        "zuerst die Potenz: $3^2=9$",
+        "dann die Punktrechnung: $2\\cdot 9=18$",
+        "zuletzt die Strichrechnung: $20-18=2$"
+       ],
+       "fv": "Es wird von links nach rechts gerechnet, z. B. $(20-2)\\cdot 9=162$, oder erst multipliziert: $(2\\cdot 3)^2=36$."
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Schreibe die Rechenanweisung „Addiere 3 und 5, quadriere das Ergebnis und subtrahiere dann 4“ als einen Term.",
+       "e": [
+        "$(3+5)^2-4=60$",
+        "die Klammer ist nötig, weil die ganze Summe quadriert wird",
+        "ohne Klammer würde nur die 5 quadriert: $3+5^2-4=24$"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe durch Ausklammern, dass $9\\cdot 10^4+10^4=10^5$ ist.",
+       "e": [
+        "$9\\cdot 10^4+1\\cdot 10^4=(9+1)\\cdot 10^4$",
+        "$(9+1)\\cdot 10^4=10\\cdot 10^4=10^5$",
+        "Kontrolle: $90\\,000+10\\,000=100\\,000$"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, welche Rolle der Bruchstrich in $\\frac{2+6}{2^2}$ für die Rechenreihenfolge spielt.",
+       "e": [
+        "Der Bruchstrich wirkt wie eine Klammer um den Zähler und um den Nenner",
+        "$\\frac{2+6}{2^2}=(2+6):2^2=8:4=2$",
+        "ohne Klammern geschrieben wäre es falsch: $2+6:2^2=2+1{,}5=3{,}5$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Luca klammert in $5\\cdot 3^4+3^4$ den Faktor $3^4$ aus und schreibt $3^4\\cdot 5$. Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist $3^4\\cdot(5+1)=6\\cdot 81=486$",
+        "der zweite Summand ist $3^4=1\\cdot 3^4$, beim Ausklammern bleibt dort die 1 stehen",
+        "Luca hat einen Summanden verloren: $3^4\\cdot 5=405$",
+        "Kontrolle: Klammer wieder ausmultiplizieren, dann muss der Ausgangsterm herauskommen"
+       ],
+       "fv": "Ein Summand, der nur aus dem ausgeklammerten Faktor besteht, verschwindet beim Ausklammern."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib an, wo du in $2+3\\cdot 4^2$ Klammern setzen musst, damit der Wert 400 ist.",
+       "e": [
+        "$\\left((2+3)\\cdot 4\\right)^2=20^2=400$",
+        "ohne Klammern: $2+3\\cdot 16=50$",
+        "die äußere Klammer sorgt dafür, dass das ganze Produkt quadriert wird",
+        "andere Klammern liefern z. B. $(2+3)\\cdot 4^2=80$ oder $(2+3\\cdot 4)^2=196$"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Ida berechnet $7\\cdot 1{,}5^2+3\\cdot 1{,}5^2$ Summand für Summand, Mats klammert zuerst $1{,}5^2$ aus. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide erhalten $22{,}5$",
+        "Ida: $7\\cdot 2{,}25+3\\cdot 2{,}25=15{,}75+6{,}75=22{,}5$",
+        "Mats: $(7+3)\\cdot 1{,}5^2=10\\cdot 2{,}25=22{,}5$",
+        "Mats’ Weg ist kürzer: Die Potenz wird nur einmal berechnet, und mit 10 multipliziert man im Kopf"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Greta sagt: „$2^3+2^3+2^3+2^3=2^5$.“ Beurteile ihre Aussage.",
+       "e": [
+        "Richtig",
+        "vier gleiche Summanden: $4\\cdot 2^3=2^2\\cdot 2^3=2^5$",
+        "Kontrolle: $4\\cdot 8=32=2^5$",
+        "die Exponenten werden beim Addieren nicht addiert, $2^{12}$ wäre falsch"
+       ],
+       "fv": "Beim Addieren gleicher Potenzen werden die Exponenten addiert."
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Die Terme $a-b^2$ und $(a-b)^2$ haben nie denselben Wert.“",
+       "e": [
+        "Falsch: Gegenbeispiel $a=2$, $b=1$: $2-1^2=1$ und $(2-1)^2=1$",
+        "weitere Beispiele: $a=1$, $b=0$ oder $a=b=0$",
+        "meist sind die Werte aber verschieden, z. B. $a=5$, $b=2$: 1 und 9",
+        "eine Aussage mit „nie“ widerlegt schon ein einziges Gegenbeispiel"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Würfel aus $5\\cdot 5\\cdot 5$ kleinen Würfeln wird außen rot angemalt. Elif berechnet die Anzahl der kleinen Würfel ohne Farbe mit $5^3-6\\cdot 5^2$. Beurteile ihren Term.",
+       "e": [
+        "Falsch: Der Term ergibt $125-150=-25$, eine negative Anzahl ist unmöglich",
+        "die Würfel an Kanten und Ecken gehören zu mehreren Seitenflächen und werden mehrfach abgezogen",
+        "ohne Farbe bleibt der innere Würfel mit $5-2=3$ Würfeln Kantenlänge: $(5-2)^3=27$",
+        "angemalt sind also $125-27=98$ kleine Würfel"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Mila sagt: „Ausklammern geht nur, wenn in jedem Summanden derselbe Faktor zu sehen ist. In $6^2+3^2$ kann man deshalb nichts ausklammern.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch: $6^2=36=4\\cdot 3^2$, also $6^2+3^2=3^2\\cdot(4+1)=9\\cdot 5=45$",
+        "den gemeinsamen Faktor sieht man erst nach dem Zerlegen von $6=2\\cdot 3$",
+        "ausklammern kann man sogar jeden Faktor ungleich 0, in der Klammer stehen dann eventuell Brüche",
+        "sinnvoll ist es nur, wenn der Term dadurch einfacher wird"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Jakob rechnet im Kopf $99^2=9900-99=9801$. Beurteile, ob sein Rechenweg für jede Quadratzahl funktioniert.",
+       "e": [
+        "Ja: $n^2=n\\cdot(n+1)-n$ gilt für jede Zahl $n$",
+        "Begründung durch Ausklammern: $n\\cdot(n+1)-n=n\\cdot(n+1-1)=n\\cdot n$",
+        "bei 99: $99\\cdot 100-99=9900-99=9801$",
+        "praktisch ist der Weg nur, wenn $n+1$ eine runde Zahl ist"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Brüche und Dezimalzahlen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib $0{,}0025$ als vollständig gekürzten Bruch an.",
+       "e": [
+        "$0{,}0025=\\frac{25}{10\\,000}=\\frac{1}{400}$",
+        "vier Nachkommastellen, also Nenner $10\\,000=10^4$",
+        "dann mit 25 kürzen"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Doppelbruch $\\frac{1}{\\frac{2}{5}}$ vereinfachst.",
+       "e": [
+        "Ergebnis: $\\frac{5}{2}=2{,}5$",
+        "der Hauptbruchstrich bedeutet „geteilt durch“: $1:\\frac{2}{5}$",
+        "durch einen Bruch teilt man, indem man mit dem Kehrwert multipliziert: $1\\cdot\\frac{5}{2}$",
+        "1 geteilt durch eine Zahl ergibt immer ihren Kehrwert"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Gib alle Zahlen an, die gleich ihrem eigenen Kehrwert sind.",
+       "e": [
+        "1 und $-1$",
+        "denn $\\frac{1}{1}=1$ und $\\frac{1}{-1}=-1$",
+        "Zahl mal Kehrwert ergibt 1, also muss das Quadrat der Zahl 1 sein",
+        "0 hat keinen Kehrwert"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Kolibri braucht für einen Flügelschlag etwa $0{,}02$ Sekunden. Berechne, wie viele Flügelschläge er pro Sekunde macht.",
+       "e": [
+        "Etwa 50 Flügelschläge pro Sekunde",
+        "$1:0{,}02=100:2=50$",
+        "das ist der Kehrwert von $0{,}02=\\frac{1}{50}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Emil sagt: „Der Kehrwert von $0{,}5$ ist 5.“ Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist 2, denn $0{,}5=\\frac{1}{2}$",
+        "Emil hat $0{,}5$ mit $\\frac{1}{5}=0{,}2$ verwechselt",
+        "Probe: Zahl mal Kehrwert muss 1 ergeben, aber $0{,}5\\cdot 5=2{,}5$",
+        "sicherer Weg: erst in einen Bruch umwandeln, $0{,}5=\\frac{5}{10}$, dann Zähler und Nenner tauschen: $\\frac{10}{5}=2$"
+       ],
+       "fv": "$0{,}5$ wird als „ein Fünftel“ gelesen."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Berechne $\\left(\\frac{3}{4}\\right)^2:\\frac{9}{8}$ ohne Taschenrechner.",
+       "e": [
+        "Ergebnis: $\\frac{1}{2}$",
+        "zuerst die Potenz: $\\left(\\frac{3}{4}\\right)^2=\\frac{9}{16}$",
+        "dann mit dem Kehrwert multiplizieren: $\\frac{9}{16}\\cdot\\frac{8}{9}=\\frac{8}{16}=\\frac{1}{2}$",
+        "vor dem Ausmultiplizieren kürzen spart Arbeit"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Dezimalzahl an, deren Kehrwert zwischen 100 und 1000 liegt.",
+       "e": [
+        "Zum Beispiel $0{,}005$, denn $\\frac{1}{0{,}005}=200$",
+        "möglich sind alle Zahlen zwischen $0{,}001$ und $0{,}01$",
+        "Grenzen: $0{,}01=\\frac{1}{100}$ hat den Kehrwert 100, $0{,}001=\\frac{1}{1000}$ den Kehrwert 1000",
+        "je kleiner die positive Zahl, desto größer ihr Kehrwert"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Foto wird zweimal hintereinander auf $\\frac{2}{3}$ seiner Breite verkleinert. Bestimme den Faktor, mit dem man es in einem Schritt wieder auf die ursprüngliche Breite bringt.",
+       "e": [
+        "Faktor $\\frac{9}{4}=2{,}25$",
+        "nach zwei Verkleinerungen: $\\left(\\frac{2}{3}\\right)^2=\\frac{4}{9}$ der Breite",
+        "zurück mit dem Kehrwert: $\\frac{4}{9}\\cdot\\frac{9}{4}=1$",
+        "also eine Vergrößerung auf $225\\,\\%$"
+       ],
+       "fv": "Es wird nur einmal mit $\\frac{3}{2}$ vergrößert."
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Der Kehrwert einer Summe ist die Summe der Kehrwerte.“",
+       "e": [
+        "Falsch: Gegenbeispiel $\\frac{1}{2+3}=\\frac{1}{5}$, aber $\\frac{1}{2}+\\frac{1}{3}=\\frac{5}{6}$",
+        "bei einem Produkt stimmt es dagegen: $\\frac{1}{2\\cdot 3}=\\frac{1}{2}\\cdot\\frac{1}{3}=\\frac{1}{6}$",
+        "bei einer Summe muss man zuerst die Summe berechnen und dann den Kehrwert bilden"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Ein Läufer verbessert sich von 5 auf 4 Minuten pro Kilometer, eine Läuferin von 4 auf 3 Minuten pro Kilometer. Jana sagt: „Beide sind um gleich viel schneller geworden.“ Beurteile ihre Aussage.",
+       "e": [
+        "Für die Geschwindigkeit stimmt das nicht",
+        "die Geschwindigkeit ist der Kehrwert der Zeit pro Kilometer: $\\frac{1}{5}$ km pro Minute sind $12\\,\\mathrm{km/h}$",
+        "Läufer: von $12\\,\\mathrm{km/h}$ auf $15\\,\\mathrm{km/h}$, also $3\\,\\mathrm{km/h}$ mehr",
+        "Läuferin: von $15\\,\\mathrm{km/h}$ auf $20\\,\\mathrm{km/h}$, also $5\\,\\mathrm{km/h}$ mehr",
+        "gleich ist nur die eingesparte Zeit: eine Minute pro Kilometer"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Begründe, warum man durch einen Bruch teilt, indem man mit seinem Kehrwert multipliziert.",
+       "e": [
+        "$a:\\frac{2}{5}$ ist die Zahl, die mal $\\frac{2}{5}$ wieder $a$ ergibt (Teilen als Umkehrung des Malnehmens)",
+        "$a\\cdot\\frac{5}{2}$ erfüllt das: $a\\cdot\\frac{5}{2}\\cdot\\frac{2}{5}=a\\cdot 1=a$",
+        "anschaulich: In 1 passt $\\frac{1}{4}$ viermal, also $1:\\frac{1}{4}=4=1\\cdot\\frac{4}{1}$",
+        "allgemein: $a:\\frac{p}{q}=a\\cdot\\frac{q}{p}$"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Je größer eine Zahl ist, desto kleiner ist ihr Kehrwert.“",
+       "e": [
+        "Stimmt nur, wenn beide Zahlen positiv oder beide negativ sind",
+        "Gegenbeispiel: $-2<3$, und auch $-\\frac{1}{2}<\\frac{1}{3}$",
+        "positive Zahlen: $2<4$ und $\\frac{1}{2}>\\frac{1}{4}$",
+        "negative Zahlen: $-4<-2$ und $-\\frac{1}{4}>-\\frac{1}{2}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Quadratwurzeln",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum $\\sqrt{25}$ nur den Wert 5 hat, obwohl auch $(-5)^2=25$ ist.",
+       "e": [
+        "$\\sqrt{25}$ ist festgelegt als die nicht negative Zahl, deren Quadrat 25 ist",
+        "deshalb ist $\\sqrt{25}=5$ und nicht $-5$",
+        "die Gleichung $x^2=25$ hat dagegen zwei Lösungen: $x=\\sqrt{25}=5$ und $x=-\\sqrt{25}=-5$"
+       ],
+       "fv": "$\\sqrt{25}=\\pm 5$."
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $\\sqrt{3600}$ ohne Taschenrechner bestimmst.",
+       "e": [
+        "Ergebnis: 60",
+        "in Quadratzahlen zerlegen: $3600=36\\cdot 100$",
+        "Wurzelgesetz: $\\sqrt{36\\cdot 100}=\\sqrt{36}\\cdot\\sqrt{100}=6\\cdot 10$",
+        "Probe: $60^2=3600$"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Gib die Lösungen der Gleichungen $x^2=1{,}44$, $x^2=0$ und $x^2=-4$ an.",
+       "e": [
+        "$x^2=1{,}44$: $x=1{,}2$ oder $x=-1{,}2$",
+        "$x^2=0$: nur $x=0$",
+        "$x^2=-4$: keine Lösung, denn ein Quadrat ist nie negativ"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein quadratisches Beet hat den Flächeninhalt $20{,}25\\,\\mathrm{m^2}$. Gib seine Seitenlänge an.",
+       "e": [
+        "$4{,}5\\,\\mathrm{m}$",
+        "für die Seitenlänge $a$ gilt $a^2=20{,}25$, also $a=\\sqrt{20{,}25}=4{,}5$",
+        "Probe: $4{,}5^2=20{,}25$",
+        "die Lösung $-4{,}5$ ist als Länge sinnlos"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nils schreibt $\\sqrt{-9}=-3$. Erkläre seinen Fehler.",
+       "e": [
+        "$\\sqrt{-9}$ ist nicht definiert",
+        "$(-3)^2=9$ und nicht $-9$",
+        "jede Zahl hat ein nicht negatives Quadrat, also gibt es keine Zahl mit dem Quadrat $-9$",
+        "richtig wäre $-\\sqrt{9}=-3$, dort steht das Minus vor der Wurzel"
+       ],
+       "fv": "Das Minuszeichen wird einfach aus der Wurzel herausgezogen."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass $\\sqrt{50}=5\\cdot\\sqrt{2}$ ist.",
+       "e": [
+        "$50=25\\cdot 2$ mit der Quadratzahl 25",
+        "Wurzelgesetz: $\\sqrt{25\\cdot 2}=\\sqrt{25}\\cdot\\sqrt{2}=5\\cdot\\sqrt{2}$",
+        "Probe: $\\left(5\\cdot\\sqrt{2}\\right)^2=25\\cdot 2=50$",
+        "Kontrolle mit dem Taschenrechner: beide etwa $7{,}07$"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib zwei natürliche Zahlen an, die keine Quadratzahlen sind und deren Wurzeln miteinander multipliziert eine natürliche Zahl ergeben.",
+       "e": [
+        "Zum Beispiel 5 und 20: $\\sqrt{5}\\cdot\\sqrt{20}=\\sqrt{100}=10$",
+        "auch 3 und 27: $\\sqrt{3}\\cdot\\sqrt{27}=\\sqrt{81}=9$",
+        "Bedingung: Das Produkt der beiden Zahlen muss eine Quadratzahl sein",
+        "Grundlage ist das Wurzelgesetz $\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{a\\cdot b}$"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für den Fallweg eines Steins gilt ungefähr $s=5\\cdot t^2$ ($t$ in s, $s$ in m). Bestimme, wie lange der Stein für $45\\,\\mathrm{m}$ braucht.",
+       "e": [
+        "Etwa $3\\,\\mathrm{s}$",
+        "$5\\cdot t^2=45$, also $t^2=9$",
+        "$t=3$ oder $t=-3$, die negative Lösung ist als Fallzeit sinnlos",
+        "der Luftwiderstand ist dabei vernachlässigt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Der Taschenrechner zeigt $\\sqrt{2}=1{,}414213562$. Henri sagt: „Also ist $1{,}414213562^2=2$.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch: $1{,}414213562^2=1{,}99999999894\\ldots$, also etwas weniger als 2",
+        "der Taschenrechner zeigt nur einen gerundeten Wert",
+        "$\\sqrt{2}$ hat unendlich viele Nachkommastellen ohne Periode, man kann sie nie vollständig angeben",
+        "Kontrolle ohne Rechnen: Das Quadrat einer Zahl mit 9 Nachkommastellen, die auf 2 endet, hat 18 Nachkommastellen und endet auf 4, ist also nicht genau 2"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „$\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{a\\cdot b}$ gilt für alle Zahlen $a$ und $b$.“",
+       "e": [
+        "Falsch: Das Gesetz gilt nur für $a\\ge 0$ und $b\\ge 0$",
+        "Gegenbeispiel $a=b=-4$: $\\sqrt{(-4)\\cdot(-4)}=\\sqrt{16}=4$ ist definiert, $\\sqrt{-4}$ aber nicht",
+        "für nicht negative Zahlen stimmt es, z. B. $\\sqrt{4}\\cdot\\sqrt{9}=2\\cdot 3=6=\\sqrt{36}$"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, wie sich die Quadratwurzel ändert, wenn man das Komma der Zahl um zwei Stellen nach rechts verschiebt.",
+       "e": [
+        "Das Komma der Wurzel verschiebt sich um eine Stelle nach rechts",
+        "Beispiel: $\\sqrt{0{,}09}=0{,}3$, $\\sqrt{9}=3$, $\\sqrt{900}=30$",
+        "Begründung: $\\sqrt{100\\cdot a}=\\sqrt{100}\\cdot\\sqrt{a}=10\\cdot\\sqrt{a}$",
+        "bei einer Verschiebung um nur eine Stelle klappt das nicht: $\\sqrt{0{,}9}\\approx 0{,}95$, nicht $0{,}3$"
+       ],
+       "fv": "$\\sqrt{0{,}9}=0{,}3$, weil $\\sqrt{9}=3$ ist."
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Für den Bremsweg gilt die Faustformel $s=\\left(\\frac{v}{10}\\right)^2$ ($v$ in km/h, $s$ in m). Ein Auto hat einen viermal so langen Bremsweg wie ein anderes. Luis sagt: „Dann war es viermal so schnell.“ Beurteile seine Aussage.",
+       "e": [
+        "Falsch: Es war nur doppelt so schnell",
+        "umgestellt gilt $v=10\\cdot\\sqrt{s}$, und $\\sqrt{4\\cdot s}=2\\cdot\\sqrt{s}$",
+        "Beispiel: $25\\,\\mathrm{m}$ gehören zu $50\\,\\mathrm{km/h}$, $100\\,\\mathrm{m}$ zu $100\\,\\mathrm{km/h}$",
+        "die Faustformel gilt nur ungefähr, z. B. für trockene Straße und gute Bremsen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Einheiten umrechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib die Umrechnungszahl zwischen $\\mathrm{m^3}$ und $\\mathrm{cm^3}$ als Zehnerpotenz an.",
+       "e": [
+        "$1\\,\\mathrm{m^3}=10^6\\,\\mathrm{cm^3}$",
+        "$1\\,\\mathrm{m}=100\\,\\mathrm{cm}=10^2\\,\\mathrm{cm}$",
+        "beim Volumen wird in drei Richtungen umgerechnet: $100\\cdot 100\\cdot 100=10^6$"
+       ],
+       "fv": "Als Umrechnungszahl wird 100 oder 1000 genommen."
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $750\\,\\mathrm{ml}$ in $\\mathrm{cm^3}$ und in $\\mathrm{dm^3}$ umrechnest.",
+       "e": [
+        "$750\\,\\mathrm{ml}=750\\,\\mathrm{cm^3}=0{,}75\\,\\mathrm{dm^3}$",
+        "$1\\,\\mathrm{ml}=1\\,\\mathrm{cm^3}$ und $1\\,\\mathrm{l}=1\\,\\mathrm{dm^3}$",
+        "$1\\,\\mathrm{dm^3}=1000\\,\\mathrm{cm^3}$, also durch 1000 teilen"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man beim Umrechnen von Zeiten das Komma nicht einfach verschieben kann.",
+       "e": [
+        "Die Umrechnungszahlen sind keine Zehnerpotenzen: $1\\,\\mathrm{h}=60\\,\\mathrm{min}$, $1\\,\\mathrm{min}=60\\,\\mathrm{s}$, $1\\,\\mathrm{d}=24\\,\\mathrm{h}$",
+        "Komma verschieben bedeutet mal oder geteilt durch 10, 100, 1000",
+        "Beispiel: $1{,}5\\,\\mathrm{h}=90\\,\\mathrm{min}$, nicht $150\\,\\mathrm{min}$",
+        "man muss mit 60 oder 24 multiplizieren bzw. dividieren"
+       ],
+       "fv": "$1{,}5\\,\\mathrm{h}$ wird als 1 h 50 min gelesen."
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass ein Liter Wasser etwa $1\\,\\mathrm{kg}$ wiegt, wenn $1\\,\\mathrm{cm^3}$ Wasser etwa $1\\,\\mathrm{g}$ wiegt.",
+       "e": [
+        "$1\\,\\mathrm{l}=1\\,\\mathrm{dm^3}=1000\\,\\mathrm{cm^3}$",
+        "$1000\\,\\mathrm{cm^3}$ Wasser wiegen also etwa $1000\\,\\mathrm{g}$",
+        "$1000\\,\\mathrm{g}=1\\,\\mathrm{kg}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Moritz rechnet $5\\,\\mathrm{cm^3}=0{,}05\\,\\mathrm{dm^3}$. Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist $5\\,\\mathrm{cm^3}=0{,}005\\,\\mathrm{dm^3}$",
+        "Moritz hat mit der Umrechnungszahl 100 für Flächen gerechnet",
+        "bei Volumen ist sie $10^3=1000$, weil $1\\,\\mathrm{dm}=10\\,\\mathrm{cm}$ in drei Richtungen gilt",
+        "Kontrolle: $1\\,\\mathrm{dm^3}=1000\\,\\mathrm{cm^3}$, also sind $5\\,\\mathrm{cm^3}$ ein Zweihundertstel davon"
+       ],
+       "fv": "Bei allen Einheiten wird mit 10 oder 100 umgerechnet."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Sophie sagt: „Eine Million Milligramm sind ein Kilogramm.“ Beurteile ihre Aussage.",
+       "e": [
+        "Richtig",
+        "$1\\,\\mathrm{kg}=10^3\\,\\mathrm{g}$ und $1\\,\\mathrm{g}=10^3\\,\\mathrm{mg}$",
+        "also $1\\,\\mathrm{kg}=10^3\\cdot 10^3\\,\\mathrm{mg}=10^6\\,\\mathrm{mg}$, eine Million"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Gib als Zehnerpotenz an, wie viele Kubikmillimeter ein Kubikmeter hat.",
+       "e": [
+        "$1\\,\\mathrm{m^3}=10^9\\,\\mathrm{mm^3}$, eine Milliarde",
+        "$1\\,\\mathrm{m}=1000\\,\\mathrm{mm}=10^3\\,\\mathrm{mm}$",
+        "in drei Richtungen: $10^3\\cdot 10^3\\cdot 10^3=10^9$"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Kinofilm läuft mit 24 Bildern pro Sekunde und dauert 1 h 45 min. Bestimme, aus wie vielen Einzelbildern er besteht.",
+       "e": [
+        "$151\\,200$ Bilder, also etwa $1{,}5\\cdot 10^5$",
+        "Dauer in Sekunden: $105\\,\\mathrm{min}=105\\cdot 60\\,\\mathrm{s}=6300\\,\\mathrm{s}$",
+        "$6300\\cdot 24=151\\,200$"
+       ],
+       "fv": "1 h 45 min wird als $1{,}45\\,\\mathrm{h}$ gerechnet."
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Beurteile, ob eine Million Liter Wasser in ein Klassenzimmer passen.",
+       "e": [
+        "Nein, man bräuchte mehrere Klassenzimmer",
+        "$10^6\\,\\mathrm{l}=10^6\\,\\mathrm{dm^3}=1000\\,\\mathrm{m^3}$",
+        "Schätzung für ein Klassenzimmer: etwa $9\\,\\mathrm{m}\\cdot 8\\,\\mathrm{m}\\cdot 3\\,\\mathrm{m}\\approx 200\\,\\mathrm{m^3}$",
+        "eine Million Liter füllen also etwa 4 bis 5 Klassenzimmer"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Bei $\\mathrm{km^2}$ bezieht sich das Quadrat auch auf das Kilo, bei $3\\,\\mathrm{m^2}$ aber nicht auf die 3.“",
+       "e": [
+        "Richtig",
+        "$1\\,\\mathrm{km^2}$ ist ein Quadrat mit $1\\,\\mathrm{km}$ Seitenlänge: $(1000\\,\\mathrm{m})^2=10^6\\,\\mathrm{m^2}$",
+        "$3\\,\\mathrm{m^2}$ bedeutet $3\\cdot 1\\,\\mathrm{m^2}$, nicht $(3\\,\\mathrm{m})^2=9\\,\\mathrm{m^2}$",
+        "die Vorsilbe gehört zur Einheit, die Maßzahl nicht – ähnlich wie bei $-3^2$, wo der Exponent nur zur 3 gehört"
+       ],
+       "fv": "$1\\,\\mathrm{km^2}=1000\\,\\mathrm{m^2}$, weil Kilo 1000 bedeutet."
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Würfel mit $1\\,\\mathrm{m}$ Kantenlänge wird in Würfel mit $1\\,\\mathrm{cm}$ Kantenlänge zerlegt, die man in einer Reihe nebeneinanderlegt. Untersuche, wie lang die Reihe wird.",
+       "e": [
+        "$10\\,\\mathrm{km}$",
+        "Anzahl der kleinen Würfel: $100^3=10^6$",
+        "Länge: $10^6\\,\\mathrm{cm}=10^4\\,\\mathrm{m}=10\\,\\mathrm{km}$",
+        "das Volumen bleibt gleich, aber die Anzahl wächst mit der dritten Potenz des Verkleinerungsfaktors"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „$1\\,\\mathrm{l}=1\\,\\mathrm{dm^3}$, also ist $1\\,\\mathrm{ml}=1\\,\\mathrm{mm^3}$.“",
+       "e": [
+        "Falsch: $1\\,\\mathrm{ml}=1\\,\\mathrm{cm^3}=1000\\,\\mathrm{mm^3}$",
+        "Milli vor dem Liter bedeutet ein Tausendstel des Volumens: $\\frac{1}{1000}\\,\\mathrm{dm^3}=1\\,\\mathrm{cm^3}$",
+        "Milli vor dem Meter verkürzt die Kante: $1\\,\\mathrm{mm}=\\frac{1}{100}\\,\\mathrm{dm}$, das Volumen wird also $100^3=10^6$-mal kleiner als $1\\,\\mathrm{dm^3}$",
+        "$1\\,\\mathrm{mm^3}$ ist nur ein Millionstel Liter"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Die Potenz",
+   "titel": "Potenzschreibweise",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel $5^3$, was Basis, Exponent und Wert der Potenz sind.",
+       "e": [
+        "Basis 5: die Zahl, die mit sich selbst multipliziert wird",
+        "Exponent 3: gibt an, wie oft die Basis als Faktor vorkommt",
+        "Wert der Potenz: $5^3=5\\cdot 5\\cdot 5=125$",
+        "gesprochen: „5 hoch 3“"
+       ],
+       "fv": "$5^3$ wird als $5\\cdot 3=15$ gerechnet."
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Schreibe das Produkt $2\\cdot 2\\cdot 2\\cdot 2\\cdot 5\\cdot 5$ möglichst kurz mit Potenzen.",
+       "e": [
+        "$2^4\\cdot 5^2$",
+        "gleiche Faktoren werden jeweils zu einer Potenz zusammengefasst: vier Faktoren 2, zwei Faktoren 5",
+        "verschiedene Basen bleiben getrennt",
+        "Wert: $16\\cdot 25=400$"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Gib die Werte von $9^1$, $9^0$ und $1^9$ an.",
+       "e": [
+        "$9^1=9$: Exponent 1 ergibt die Basis selbst",
+        "$9^0=1$: Exponent 0 ergibt immer 1 (Basis ungleich 0)",
+        "$1^9=1$: Die Basis 1 ergibt mit jedem Exponenten 1"
+       ],
+       "fv": "$9^0$ wird für 0 oder für 9 gehalten."
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Gib das Volumen eines Würfels mit der Kantenlänge $4\\,\\mathrm{cm}$ als Potenz und als Zahl an.",
+       "e": [
+        "$V=4^3\\,\\mathrm{cm^3}=64\\,\\mathrm{cm^3}$",
+        "Volumen = Kante mal Kante mal Kante, also drei gleiche Faktoren",
+        "auch die Einheit steht „hoch 3“: $\\mathrm{cm}\\cdot\\mathrm{cm}\\cdot\\mathrm{cm}=\\mathrm{cm^3}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Bakterium teilt sich alle 20 Minuten in zwei Bakterien. Bestimme, wie viele Bakterien nach 3 Stunden aus einem einzigen Bakterium entstanden sind.",
+       "e": [
+        "$2^9=512$ Bakterien",
+        "3 Stunden sind 180 Minuten, also $180:20=9$ Teilungen",
+        "bei jeder Teilung verdoppelt sich die Anzahl: neun Faktoren 2",
+        "Annahme: Alle Bakterien teilen sich weiter, keines stirbt"
+       ],
+       "fv": "Es wird $2\\cdot 9=18$ oder $2^3$ (für 3 Stunden) gerechnet."
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mia fasst den Term $a\\cdot a\\cdot a+a+a+a$ zu $a^6$ zusammen. Erkläre ihren Fehler.",
+       "e": [
+        "Richtig ist $a^3+3a$",
+        "nur gleiche Faktoren darf man zu einer Potenz zusammenfassen: $a\\cdot a\\cdot a=a^3$",
+        "gleiche Summanden ergeben ein Vielfaches: $a+a+a=3a$",
+        "Probe mit $a=2$: $8+6=14$, aber $2^6=64$"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Schreibe die Zahl 64 auf drei verschiedene Arten als Potenz mit natürlichem Exponenten.",
+       "e": [
+        "Zum Beispiel $2^6$, $4^3$ und $8^2$",
+        "auch $64^1$ ist möglich, ebenso $(-2)^6$ oder $(-8)^2$",
+        "Kontrolle über die Faktoren: $64=2\\cdot 2\\cdot 2\\cdot 2\\cdot 2\\cdot 2$, je zwei oder drei Zweien lassen sich zu 4 oder 8 zusammenfassen"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Zahlenschloss hat 4 Räder mit den Ziffern 0 bis 9. Bestimme die Anzahl der möglichen Einstellungen als Potenz.",
+       "e": [
+        "$10^4=10\\,000$ Einstellungen",
+        "jedes Rad hat 10 Möglichkeiten, die Möglichkeiten werden multipliziert (Produktregel)",
+        "vier gleiche Faktoren 10 ergeben $10^4$",
+        "passt zu den Einstellungen 0000 bis 9999"
+       ],
+       "fv": "Die Möglichkeiten werden addiert ($4\\cdot 10=40$)."
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei einer Potenz darf man Basis und Exponent vertauschen, weil es beim Malnehmen auf die Reihenfolge nicht ankommt.“",
+       "e": [
+        "Die Aussage ist falsch: $3^4=81$, aber $4^3=64$",
+        "die Reihenfolge der Faktoren ist egal, aber Basis und Exponent haben verschiedene Rollen: Die Basis ist der Faktor, der Exponent die Anzahl",
+        "Ausnahmen bei natürlichen Zahlen: gleiche Zahlen und das Paar 2 und 4, denn $2^4=4^2=16$"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Eine Potenz ist immer größer als ihre Basis.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiele: $7^1=7$ (gleich), $7^0=1<7$, $1^5=1$, $0{,}5^2=0{,}25<0{,}5$, $(-2)^3=-8<-2$",
+        "sie stimmt nur für Basen größer als 1 und Exponenten ab 2"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Bestimme die letzte Ziffer von $3^{100}$.",
+       "e": [
+        "Die letzte Ziffer ist 1",
+        "die Endziffern von $3^1, 3^2, 3^3, 3^4, \\dots$ wiederholen sich: 3, 9, 7, 1, 3, 9, 7, 1, …",
+        "für die Endziffer zählt nur die Endziffer des vorigen Werts mal 3",
+        "100 ist durch 4 teilbar, also dieselbe Endziffer wie bei $3^4=81$",
+        "der Taschenrechner hilft nicht: Er zeigt nur gerundet etwa $5{,}15\\cdot 10^{47}$"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Auf das erste Feld eines Schachbretts legt man 1 Reiskorn, auf jedes weitere Feld doppelt so viele wie auf das vorige. Lea sagt: „Auf dem 64. Feld liegen $2^{64}$ Körner.“ Beurteile ihre Aussage.",
+       "e": [
+        "Die Aussage ist falsch: Auf dem 64. Feld liegen $2^{63}$ Körner (etwa $9{,}2\\cdot 10^{18}$)",
+        "Feld 1: $1=2^0$, Feld 2: $2^1$, Feld 3: $2^2$ – der Exponent ist immer um 1 kleiner als die Feldnummer",
+        "Lea hat nicht beachtet, dass auf dem ersten Feld noch nicht verdoppelt wird"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Die Potenz",
+   "titel": "Negative Exponenten",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib $5^{-2}$ als Bruch und als Dezimalzahl an.",
+       "e": [
+        "$5^{-2}=\\frac{1}{5^2}=\\frac{1}{25}=0{,}04$",
+        "negativer Exponent: Kehrwert der Potenz mit positivem Exponenten",
+        "das Ergebnis ist positiv"
+       ],
+       "fv": "$5^{-2}$ wird als $-25$ oder $-10$ gerechnet."
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Schreibe $\\frac{1}{81}$ als Potenz mit negativem Exponenten.",
+       "e": [
+        "Zum Beispiel $9^{-2}$, denn $9^2=81$",
+        "ebenso richtig: $3^{-4}$ oder $81^{-1}$",
+        "Weg: Nenner als Potenz schreiben, dann $\\frac{1}{a^n}=a^{-n}$"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $\\left(\\frac{1}{3}\\right)^{-3}$ ohne Taschenrechner berechnest.",
+       "e": [
+        "Ergebnis: 27",
+        "negativer Exponent: Kehrwert der Basis nehmen, $\\frac{1}{3}$ wird zu 3",
+        "dann mit positivem Exponenten rechnen: $3^3=27$",
+        "Kontrolle: $\\left(\\frac{1}{3}\\right)^3=\\frac{1}{27}$, davon der Kehrwert ist 27"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Pizza wird halbiert, dann wird jedes Stück halbiert und danach noch einmal jedes Stück. Gib den Anteil eines Stücks an der ganzen Pizza als Potenz mit negativem Exponenten an.",
+       "e": [
+        "$2^{-3}=\\frac{1}{8}$",
+        "jedes Halbieren bedeutet „mal $\\frac{1}{2}$“, also mal $2^{-1}$",
+        "drei Halbierungen: $\\left(\\frac{1}{2}\\right)^3=\\frac{1}{2^3}=2^{-3}$",
+        "es entstehen 8 gleich große Stücke"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Sara schreibt $2\\cdot 5^{-1}=\\frac{1}{10}$. Erkläre ihren Fehler.",
+       "e": [
+        "Richtig ist $2\\cdot 5^{-1}=2\\cdot\\frac{1}{5}=\\frac{2}{5}=0{,}4$",
+        "der Exponent $-1$ gehört nur zur Basis 5, nicht zur 2",
+        "Saras Ergebnis passt zu $(2\\cdot 5)^{-1}=\\frac{1}{10}$, dafür wäre eine Klammer nötig"
+       ],
+       "fv": "Ein Faktor vor der Potenz wird mitpotenziert."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ben sagt: „$(-3)^{-2}$ ist negativ, weil Basis und Exponent negativ sind.“ Beurteile seine Aussage.",
+       "e": [
+        "Die Aussage ist falsch: $(-3)^{-2}=\\frac{1}{(-3)^2}=\\frac{1}{9}$",
+        "das Minus im Exponenten bildet den Kehrwert, es ändert das Vorzeichen nicht",
+        "das Vorzeichen hängt nur von der Basis ab: negative Basis mit geradem Exponenten ergibt ein positives Ergebnis",
+        "bei ungeradem Exponenten wäre es negativ: $(-3)^{-3}=-\\frac{1}{27}$"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Schreibe $0{,}008$ einmal als Potenz mit der Basis 5 und einmal als Potenz mit der Basis $0{,}2$.",
+       "e": [
+        "$0{,}008=5^{-3}=0{,}2^3$",
+        "$0{,}008=\\frac{8}{1000}=\\frac{1}{125}=\\frac{1}{5^3}=5^{-3}$",
+        "$0{,}2=\\frac{1}{5}$, also $0{,}2^3=\\frac{1}{5^3}$",
+        "Basis und Kehrwert der Basis: Der Exponent wechselt das Vorzeichen"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Erkläre, warum die Wahrscheinlichkeit, mit einer Münze zehnmal hintereinander Kopf zu werfen, $2^{-10}$ beträgt.",
+       "e": [
+        "Jeder Wurf zeigt Kopf mit der Wahrscheinlichkeit $\\frac{1}{2}$",
+        "Pfadregel: Die Wahrscheinlichkeiten entlang des Pfades werden multipliziert, $\\left(\\frac{1}{2}\\right)^{10}=\\frac{1}{2^{10}}=2^{-10}$",
+        "$2^{-10}=\\frac{1}{1024}\\approx 0{,}001$, also etwa 0,1 %"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Wird der Exponent kleiner, wird auch der Wert der Potenz kleiner.“",
+       "e": [
+        "Die Aussage stimmt nur für Basen größer als 1, z. B. $2^1=2$, $2^0=1$, $2^{-1}=0{,}5$",
+        "für Basen zwischen 0 und 1 ist es umgekehrt: $0{,}5^2=0{,}25$, aber $0{,}5^{-2}=4$",
+        "bei der Basis 1 bleibt der Wert immer 1",
+        "bei negativen Basen wechselt das Vorzeichen, z. B. $(-2)^{-1}=-0{,}5$ und $(-2)^{-2}=0{,}25$"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, ob $2^{-n}$ für eine natürliche Zahl $n$ den Wert 0 annehmen kann.",
+       "e": [
+        "Nein, $2^{-n}$ ist nie 0",
+        "$2^{-n}=\\frac{1}{2^n}$, und ein Bruch mit dem Zähler 1 ist nie 0",
+        "die Werte werden aber beliebig klein: $2^{-10}\\approx 0{,}001$, $2^{-20}\\approx 0{,}000\\,001$",
+        "jede Halbierung einer positiven Zahl ergibt wieder eine positive Zahl"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Untersuche, ob man $\\frac{2}{3}$ als Potenz mit negativem Exponenten schreiben kann.",
+       "e": [
+        "Ja, mit einem Bruch als Basis: $\\frac{2}{3}=\\left(\\frac{3}{2}\\right)^{-1}$, auch $1{,}5^{-1}$",
+        "mit einer ganzen Zahl als Basis geht es nicht",
+        "denn $a^{-n}=\\frac{1}{a^n}$ hat dann immer den Zähler 1 (bis aufs Vorzeichen)",
+        "ein negativer Exponent bildet einen Kehrwert, also braucht man eine Basis, deren Kehrwert $\\frac{2}{3}$ ist"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Es gibt keine Zahl $x$, für die $x^{-1}=-x$ gilt.“",
+       "e": [
+        "Die Aussage stimmt",
+        "$x^{-1}=\\frac{1}{x}$ hat immer dasselbe Vorzeichen wie $x$, $-x$ das entgegengesetzte",
+        "für $x=0$ ist $x^{-1}$ nicht definiert",
+        "rechnerisch: $\\frac{1}{x}=-x$ ergibt $x^2=-1$, und kein Quadrat ist negativ"
+       ],
+       "fv": "$x^{-1}$ wird mit $-x$ verwechselt."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Die Potenz",
+   "titel": "Gebrochene Exponenten und n-te Wurzeln",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was $16^{\\frac{1}{4}}$ bedeutet.",
+       "e": [
+        "$16^{\\frac{1}{4}}=\\sqrt[4]{16}$, die vierte Wurzel aus 16",
+        "gesucht ist die positive Zahl, die hoch 4 genommen 16 ergibt",
+        "Wert: 2, denn $2^4=16$"
+       ],
+       "fv": "$16^{\\frac{1}{4}}$ wird als $16\\cdot\\frac{1}{4}=4$ oder $16:4$ gerechnet."
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Schreibe $\\sqrt[5]{x^2}$ als Potenz von $x$ (für $x\\ge 0$).",
+       "e": [
+        "$\\sqrt[5]{x^2}=x^{\\frac{2}{5}}$",
+        "der Wurzelexponent 5 wird zum Nenner",
+        "der Exponent 2 unter der Wurzel wird zum Zähler"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $8^{\\frac{2}{3}}$ ohne Taschenrechner berechnest.",
+       "e": [
+        "Ergebnis: 4",
+        "Nenner 3: dritte Wurzel ziehen, $\\sqrt[3]{8}=2$",
+        "Zähler 2: quadrieren, $2^2=4$",
+        "auch andersherum möglich: $8^2=64$, $\\sqrt[3]{64}=4$ – erst die Wurzel ist meist einfacher"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Der Taschenrechner zeigt für $10^{0{,}5}$ den Wert $3{,}162\\ldots$ an. Begründe, warum.",
+       "e": [
+        "$0{,}5=\\frac{1}{2}$, also $10^{0{,}5}=10^{\\frac{1}{2}}=\\sqrt{10}$",
+        "$\\sqrt{10}\\approx 3{,}162$, denn $3{,}162^2\\approx 9{,}998\\approx 10$",
+        "plausibel: $\\sqrt{10}$ liegt zwischen $\\sqrt{9}=3$ und $\\sqrt{16}=4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jonas rechnet $36^{\\frac{1}{2}}=18$. Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist $36^{\\frac{1}{2}}=\\sqrt{36}=6$",
+        "Jonas hat die Basis mit dem Exponenten $\\frac{1}{2}$ multipliziert, also halbiert",
+        "der Exponent $\\frac{1}{2}$ bedeutet Quadratwurzel",
+        "Probe: $6\\cdot 6=36$, aber $18\\cdot 18=324$"
+       ],
+       "fv": "Ein Bruch im Exponenten wird als Faktor behandelt."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Gib ohne Taschenrechner die beiden aufeinanderfolgenden ganzen Zahlen an, zwischen denen $\\sqrt[4]{100}$ liegt.",
+       "e": [
+        "Zwischen 3 und 4",
+        "$3^4=81<100$ und $4^4=256>100$",
+        "genauer: $\\sqrt[4]{100}=100^{\\frac{1}{4}}=\\sqrt{10}\\approx 3{,}16$"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Berechne $0{,}25^{1{,}5}$ ohne Taschenrechner.",
+       "e": [
+        "$0{,}25^{1{,}5}=0{,}125=\\frac{1}{8}$",
+        "$1{,}5=\\frac{3}{2}$ und $0{,}25=\\frac{1}{4}$",
+        "$\\left(\\sqrt{\\frac{1}{4}}\\right)^3=\\left(\\frac{1}{2}\\right)^3=\\frac{1}{8}$",
+        "Dezimalzahlen erst in Brüche umwandeln, dann Wurzel und Potenz"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Ball verliert bei jedem Aufprall denselben Anteil seiner Sprunghöhe. Nach drei Aufprallen springt er nur noch $0{,}512$-mal so hoch wie am Anfang. Bestimme den Faktor pro Aufprall.",
+       "e": [
+        "Faktor $0{,}8$, der Ball erreicht jedes Mal 80 % der vorigen Höhe",
+        "Ansatz: $q^3=0{,}512$",
+        "$q=0{,}512^{\\frac{1}{3}}=\\sqrt[3]{0{,}512}=0{,}8$",
+        "Probe: $0{,}8\\cdot 0{,}8\\cdot 0{,}8=0{,}512$"
+       ],
+       "fv": "Es wird $0{,}512:3$ gerechnet."
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Bruch im Exponenten macht eine Zahl immer kleiner.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "sie stimmt für Basen größer als 1 und Exponenten zwischen 0 und 1, z. B. $9^{\\frac{1}{2}}=3<9$",
+        "Gegenbeispiel Basis zwischen 0 und 1: $0{,}25^{\\frac{1}{2}}=0{,}5>0{,}25$",
+        "Gegenbeispiel Exponent größer als 1: $8^{\\frac{4}{3}}=16>8$",
+        "bei der Basis 1 und der Basis 0 ändert sich nichts"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, was mit dem Wert von $2^{\\frac{1}{n}}$ passiert, wenn $n$ immer größer wird.",
+       "e": [
+        "Die Werte werden kleiner und nähern sich 1",
+        "$2^{\\frac{1}{2}}\\approx 1{,}414$, $2^{\\frac{1}{10}}\\approx 1{,}072$, $2^{\\frac{1}{100}}\\approx 1{,}007$",
+        "sie bleiben aber immer größer als 1, weil $1^n=1$ kleiner als 2 ist",
+        "die gesuchte Zahl muss mit sehr vielen Faktoren nur 2 ergeben, also kaum größer als 1 sein"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Ein Guthaben verdoppelt sich mit Zinseszins in 10 Jahren. Mia sagt: „Dann gibt es jedes Jahr 10 % Zinsen.“ Beurteile ihre Aussage.",
+       "e": [
+        "Die Aussage ist falsch: Der Zinssatz beträgt nur etwa 7,2 %",
+        "Ansatz: $q^{10}=2$, also $q=2^{\\frac{1}{10}}=\\sqrt[10]{2}\\approx 1{,}072$",
+        "mit 10 % ergäbe sich $1{,}1^{10}\\approx 2{,}59$, also mehr als das Doppelte",
+        "Mia hat die Zinseszinsen nicht berücksichtigt und 100 % durch 10 geteilt"
+       ],
+       "fv": "Der Gesamtzuwachs wird gleichmäßig auf die Jahre verteilt."
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit dem Gesetz $a^m\\cdot a^n=a^{m+n}$, warum $a^{\\frac{1}{2}}=\\sqrt{a}$ eine sinnvolle Festlegung ist (für $a\\ge 0$).",
+       "e": [
+        "Nach dem Gesetz gilt $a^{\\frac{1}{2}}\\cdot a^{\\frac{1}{2}}=a^{\\frac{1}{2}+\\frac{1}{2}}=a^1=a$",
+        "$a^{\\frac{1}{2}}$ ist also eine Zahl, die mit sich selbst multipliziert $a$ ergibt",
+        "das ist genau die Eigenschaft von $\\sqrt{a}$",
+        "man nimmt die nicht negative Lösung, damit der Wert eindeutig ist"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Die Potenz",
+   "titel": "Festlegungen für a⁰ und a⁻ⁿ",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit der Folge $2^3=8$, $2^2=4$, $2^1=2$, welche Werte für $2^0$ und $2^{-1}$ sinnvoll sind.",
+       "e": [
+        "$2^0=1$ und $2^{-1}=\\frac{1}{2}$",
+        "wird der Exponent um 1 kleiner, wird der Wert jeweils durch 2 geteilt",
+        "Muster fortsetzen: $2:2=1$, dann $1:2=\\frac{1}{2}$",
+        "die Festlegungen setzen das Muster lückenlos fort"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Gib die Festlegungen für $a^0$ und $a^{-n}$ mit der Bedingung für die Basis an.",
+       "e": [
+        "$a^0=1$ für $a\\neq 0$",
+        "$a^{-n}=\\frac{1}{a^n}$ für $a\\neq 0$ und natürliche Zahlen $n$",
+        "Beispiele: $4^0=1$, $4^{-2}=\\frac{1}{16}$",
+        "es sind Festlegungen: „null Faktoren“ oder „minus zwei Faktoren“ kann man nicht ausrechnen"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Gib die Werte von $0^5$, $5^0$, $(-5)^0$ und $0^{-5}$ an, soweit sie definiert sind.",
+       "e": [
+        "$0^5=0$, denn ein Produkt mit dem Faktor 0 ist 0",
+        "$5^0=1$ und $(-5)^0=1$, auch eine negative Basis ergibt hoch 0 den Wert 1",
+        "$0^{-5}$ ist nicht definiert, denn $\\frac{1}{0^5}=\\frac{1}{0}$, und durch 0 kann man nicht teilen"
+       ],
+       "fv": "$0^5$ und $5^0$ werden verwechselt."
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Erkläre, welche Zehnerpotenzen zur Einerstelle und zur Zehntelstelle gehören.",
+       "e": [
+        "Einer: $10^0=1$, Zehntel: $10^{-1}=\\frac{1}{10}=0{,}1$",
+        "von Stelle zu Stelle nach rechts wird der Wert durch 10 geteilt und der Exponent um 1 kleiner: $10^2$, $10^1$, $10^0$, $10^{-1}$, $10^{-2}$",
+        "die Festlegungen für den Exponenten 0 und negative Exponenten passen genau ins Stellenwertsystem"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit dem Gesetz $a^m\\cdot a^n=a^{m+n}$, dass $5^0=1$ sein muss.",
+       "e": [
+        "Nach dem Gesetz gilt $5^0\\cdot 5^3=5^{0+3}=5^3$",
+        "das Malnehmen mit $5^0$ ändert $5^3$ also nicht",
+        "die einzige Zahl, die beim Malnehmen nichts ändert, ist 1",
+        "also muss $5^0=1$ sein, damit das Gesetz auch für den Exponenten 0 gilt"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Leon sagt: „$7^0=0$, denn wenn man 7 nullmal mit sich malnimmt, bleibt nichts übrig.“ Nimm Stellung.",
+       "e": [
+        "Die Aussage ist falsch: $7^0=1$",
+        "„nichts übrig“ passt zum Addieren (Startwert 0), beim Malnehmen ist der Startwert 1",
+        "Muster: $7^2=49$, $7^1=7$, $7^0=7:7=1$",
+        "mit $7^0=0$ würde das Gesetz $7^0\\cdot 7^2=7^2$ nicht mehr gelten"
+       ],
+       "fv": "Der Exponent 0 macht den Wert 0."
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Gib an, für welche Zahlen $x$ der Term $(x-3)^{-2}$ nicht definiert ist.",
+       "e": [
+        "Nur für $x=3$",
+        "$(x-3)^{-2}=\\frac{1}{(x-3)^2}$, und für $x=3$ ist die Basis 0",
+        "durch $0^2=0$ kann man nicht teilen",
+        "für alle anderen $x$ ist der Term definiert, auch wenn die Basis negativ ist"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ole sagt: „Eine Potenz mit negativem Exponenten ist nicht definiert, wenn die Basis negativ ist.“ Beurteile seine Aussage.",
+       "e": [
+        "Die Aussage ist falsch: $(-2)^{-3}=\\frac{1}{(-2)^3}=-\\frac{1}{8}$ ist definiert",
+        "bei negativen Exponenten ist nur die Basis 0 verboten, weil man durch 0 nicht teilen kann",
+        "Ole verwechselt das vermutlich mit gebrochenen Exponenten: $(-4)^{\\frac{1}{2}}$ ist nicht definiert"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Erkläre, warum man für $0^0$ keinen Wert festlegt.",
+       "e": [
+        "Zwei Muster passen nicht zusammen",
+        "$0^3=0$, $0^2=0$, $0^1=0$ – fortgesetzt wäre $0^0=0$",
+        "$3^0=1$, $2^0=1$, $1^0=1$ – fortgesetzt wäre $0^0=1$",
+        "auch die Begründung über $\\frac{a^1}{a^1}=a^0$ versagt, weil $\\frac{0}{0}$ nicht definiert ist",
+        "deshalb bleibt $0^0$ in der Schule undefiniert, der Taschenrechner meldet einen Fehler"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Man hätte genauso gut $a^{-n}=-a^n$ festlegen können.“",
+       "e": [
+        "Die Aussage ist falsch, die Festlegung wäre unpassend",
+        "das Gesetz $a^m\\cdot a^n=a^{m+n}$ würde nicht mehr gelten: $2^{-1}\\cdot 2^1$ müsste $2^0=1$ sein, ergäbe aber $-2\\cdot 2=-4$",
+        "das Muster bricht: $2^1=2$, $2^0=1$, danach müsste halbiert werden, nicht $-2$ folgen",
+        "Festlegungen wählt man so, dass bekannte Regeln weiter gelten"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Untersuche, ob die Festlegung $a^0=1$ zum Gesetz $\\left(a^m\\right)^n=a^{m\\cdot n}$ passt.",
+       "e": [
+        "Ja, sie passt",
+        "$\\left(a^0\\right)^n=1^n=1$ und nach dem Gesetz $a^{0\\cdot n}=a^0=1$",
+        "$\\left(a^m\\right)^0=1$ und nach dem Gesetz $a^{m\\cdot 0}=a^0=1$",
+        "Beispiel: $\\left(5^2\\right)^0=25^0=1=5^0$"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "In einer Kultur verdoppelt sich die Zahl der Bakterien jede Stunde, um 12 Uhr sind es 800. Lena beschreibt die Anzahl mit $800\\cdot 2^t$ ($t$ in Stunden ab 12 Uhr). Beurteile, ob die Formel auch für $t=-3$ und für $t=-10$ sinnvoll ist.",
+       "e": [
+        "$t=-3$ (9 Uhr): $800\\cdot 2^{-3}=800:8=100$ Bakterien, sinnvoll – rückwärts wird jede Stunde halbiert",
+        "$t=-10$: $800\\cdot 2^{-10}\\approx 0{,}78$, weniger als ein Bakterium – nicht sinnvoll",
+        "mathematisch ist $2^{-10}$ definiert, aber die Kultur gab es damals vermutlich noch nicht",
+        "$t=0$ liefert mit $2^0=1$ genau den Wert um 12 Uhr"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Potenzgesetze",
+   "titel": "Potenzgesetze: gleiche Basis",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $a^5\\cdot a^3$ und $a^5:a^3$ vereinfachst.",
+       "e": [
+        "$a^5\\cdot a^3=a^{5+3}=a^8$",
+        "$a^5:a^3=a^{5-3}=a^2$ (für $a\\neq 0$)",
+        "die Basis bleibt gleich; beim Multiplizieren werden die Exponenten addiert, beim Dividieren subtrahiert"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib $2^{-4}\\cdot 2^7$ als eine Potenz und als Zahl an.",
+       "e": [
+        "$2^{-4}\\cdot 2^7=2^{-4+7}=2^3=8$",
+        "gleiche Basis: Exponenten addieren, auch wenn einer negativ ist",
+        "Kontrolle: $\\frac{1}{16}\\cdot 128=8$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Schreibe $3^{10}$ als Produkt zweier Potenzen mit der Basis 3, von denen eine einen negativen Exponenten hat.",
+       "e": [
+        "Zum Beispiel $3^{12}\\cdot 3^{-2}$",
+        "die beiden Exponenten müssen zusammen 10 ergeben",
+        "weitere Möglichkeiten: $3^{15}\\cdot 3^{-5}$, $3^{11}\\cdot 3^{-1}$ – es gibt unendlich viele"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Aus einer Zelle sind durch 5 Teilungen $2^5$ Zellen entstanden. Gib als eine Potenz an, wie viele Zellen es nach 3 weiteren Teilungen sind.",
+       "e": [
+        "$2^5\\cdot 2^3=2^8=256$ Zellen",
+        "jede weitere Teilung verdoppelt die Anzahl: dreimal mit 2 malnehmen, also mit $2^3$",
+        "gleiche Basis: Exponenten addieren"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Kai rechnet $x^{12}:x^4=x^3$. Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist $x^{12}:x^4=x^{12-4}=x^8$",
+        "Kai hat die Exponenten dividiert statt subtrahiert",
+        "beim Kürzen fallen 4 der 12 Faktoren $x$ weg, es bleiben 8",
+        "Probe mit $x=2$: $4096:16=256=2^8$, nicht $2^3=8$"
+       ],
+       "fv": "Beim Dividieren von Potenzen werden die Exponenten dividiert."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lara sagt: „$2^5\\cdot 8$ kann man nicht als eine Potenz schreiben, weil 8 keine Potenz mit der Basis 2 ist.“ Beurteile ihre Aussage.",
+       "e": [
+        "Die Aussage ist falsch: $8=2^3$",
+        "damit gilt $2^5\\cdot 8=2^5\\cdot 2^3=2^8=256$",
+        "verschiedene Basen lassen sich manchmal auf eine gemeinsame Basis bringen"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Vereinfache $x^{\\frac{1}{3}}\\cdot x^{\\frac{1}{2}}$ zu einer Potenz (für $x\\ge 0$).",
+       "e": [
+        "$x^{\\frac{1}{3}}\\cdot x^{\\frac{1}{2}}=x^{\\frac{5}{6}}$",
+        "auch bei gebrochenen Exponenten gilt: gleiche Basis, Exponenten addieren",
+        "Brüche gleichnamig machen: $\\frac{1}{3}+\\frac{1}{2}=\\frac{2}{6}+\\frac{3}{6}=\\frac{5}{6}$"
+       ],
+       "fv": "Zähler und Nenner werden getrennt addiert: $\\frac{1+1}{3+2}=\\frac{2}{5}$."
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Bei einem K.-o.-Turnier treten $2^6$ Spieler an, nach jeder Runde scheidet die Hälfte aus. Deute den Term $2^6\\cdot 2^{-4}$ in diesem Zusammenhang.",
+       "e": [
+        "$2^6\\cdot 2^{-4}=2^2=4$: Nach 4 Runden sind noch 4 Spieler dabei (Halbfinale)",
+        "jede Runde halbiert die Anzahl, also Faktor $2^{-1}$, vier Runden ergeben $2^{-4}$",
+        "der Exponent zählt die verbleibenden Runden bis zum Sieger: Bei $2^0=1$ steht er fest"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, ob das Gesetz $a^m:a^n=a^{m-n}$ auch für die Basis $a=0$ gilt.",
+       "e": [
+        "Nein, für $a=0$ gilt es nicht",
+        "z. B. $0^5:0^2=0:0$ ist nicht definiert",
+        "außerdem kann $a^{m-n}$ einen negativen Exponenten haben, und $0^{-3}$ ist nicht definiert",
+        "das Gesetz für das Multiplizieren gilt bei positiven Exponenten auch für $a=0$: $0^2\\cdot 0^3=0=0^5$"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Verdoppelt man den Exponenten, verdoppelt sich auch der Wert der Potenz.“",
+       "e": [
+        "Die Aussage ist im Allgemeinen falsch: $3^2=9$, aber $3^4=81$",
+        "$a^{2n}=a^n\\cdot a^n$: Der Wert wird mit sich selbst multipliziert, also quadriert",
+        "zufällig richtig nur, wenn $a^n$ gleich 2 (oder 0) ist, z. B. $2^1=2$ und $2^2=4$"
+       ],
+       "fv": "Der Exponent wird wie ein Faktor behandelt."
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, wie viele Paare von ganzzahligen Exponenten $m$ und $n$ es gibt, für die $2^m:2^n=\\frac{1}{8}$ gilt.",
+       "e": [
+        "Es gibt unendlich viele Paare",
+        "$2^m:2^n=2^{m-n}$ und $\\frac{1}{8}=2^{-3}$, also muss $m-n=-3$ sein",
+        "Beispiele: $2^0:2^3$, $2^5:2^8$, $2^{-3}:2^0$",
+        "nur der Unterschied der Exponenten zählt, nicht ihre Größe"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Speicherstick fasst $2^{35}$ Byte, ein Foto braucht etwa $2^{22}$ Byte. Ali sagt: „Auf den Stick passen genau 8192 Fotos.“ Beurteile seine Aussage.",
+       "e": [
+        "Die Rechnung stimmt: $2^{35}:2^{22}=2^{13}=8192$",
+        "„genau“ ist aber zu viel gesagt: Die Fotogröße ist nur ungefähr, Fotos sind verschieden groß",
+        "außerdem belegt der Stick selbst etwas Speicher für die Verwaltung der Dateien",
+        "sinnvoll ist eine Angabe wie „etwa 8000 Fotos“"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Potenzgesetze",
+   "titel": "Potenzgesetze: gleiche Exponenten, Potenzen potenzieren",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $0{,}2^5\\cdot 5^5$ ohne Taschenrechner berechnest.",
+       "e": [
+        "Ergebnis: 1",
+        "gleiche Exponenten: erst die Basen multiplizieren, $0{,}2^5\\cdot 5^5=(0{,}2\\cdot 5)^5$",
+        "$0{,}2\\cdot 5=1$ und $1^5=1$",
+        "einzeln ausrechnen wäre viel mühsamer"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Verfahren vergleichen",
+       "k": "K6",
+       "f": "Gib $\\left(x^3\\right)^4$ und $x^3\\cdot x^4$ jeweils als eine Potenz an.",
+       "e": [
+        "$\\left(x^3\\right)^4=x^{3\\cdot 4}=x^{12}$: Potenz einer Potenz, Exponenten multiplizieren",
+        "$x^3\\cdot x^4=x^{3+4}=x^7$: Produkt mit gleicher Basis, Exponenten addieren",
+        "$\\left(x^3\\right)^4=x^3\\cdot x^3\\cdot x^3\\cdot x^3$, also $3+3+3+3=12$"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen $(2a)^3$ und $2a^3$.",
+       "e": [
+        "$(2a)^3=2^3\\cdot a^3=8a^3$: Die Klammer wird potenziert, also jeder Faktor",
+        "$2a^3=2\\cdot a\\cdot a\\cdot a$: Nur $a$ wird potenziert",
+        "Beispiel $a=1$: $(2a)^3=8$, aber $2a^3=2$"
+       ],
+       "fv": "Die Zahl vor der Variablen wird beim Potenzieren der Klammer vergessen."
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Gib das Volumen eines Würfels mit der Kantenlänge $3a$ als Term an.",
+       "e": [
+        "$V=(3a)^3=27a^3$",
+        "jeder Faktor der Klammer wird potenziert: $3^3\\cdot a^3$",
+        "das ist 27-mal so viel wie bei einem Würfel mit der Kantenlänge $a$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Finn rechnet $\\left(a^2\\right)^5=a^7$. Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist $\\left(a^2\\right)^5=a^{2\\cdot 5}=a^{10}$",
+        "Finn hat die Exponenten addiert wie bei $a^2\\cdot a^5$",
+        "$\\left(a^2\\right)^5$ sind fünf Faktoren $a^2$, also $2+2+2+2+2=10$ Faktoren $a$"
+       ],
+       "fv": "Potenzieren einer Potenz wird mit dem Multiplizieren gleicher Basen verwechselt."
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Weil $(a\\cdot b)^2=a^2\\cdot b^2$ gilt, gilt auch $(a+b)^2=a^2+b^2$.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiel: $(2+3)^2=25$, aber $2^2+3^2=13$",
+        "das Potenzgesetz gilt nur für Produkte (und Quotienten), nicht für Summen",
+        "richtig ist die binomische Formel: $(a+b)^2=a^2+2ab+b^2$"
+       ],
+       "fv": "Eine Summe wird wie ein Produkt gliedweise potenziert."
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Entscheide ohne Taschenrechner, ob $4^5$ oder $2^9$ größer ist.",
+       "e": [
+        "$4^5$ ist größer, und zwar doppelt so groß",
+        "gleiche Basis herstellen: $4^5=\\left(2^2\\right)^5=2^{10}$",
+        "$2^{10}=2\\cdot 2^9$",
+        "Kontrolle: $4^5=1024$, $2^9=512$"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Schreibe $16x^4$ als Potenz eines Produkts.",
+       "e": [
+        "$16x^4=(2x)^4$, denn $2^4=16$",
+        "auch $\\left(4x^2\\right)^2$ ist möglich",
+        "Probe durch Ausrechnen: $(2x)^4=2^4\\cdot x^4=16x^4$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Die falsche Rechnung $\\left(a^m\\right)^n=a^{m+n}$ liefert manchmal trotzdem das richtige Ergebnis. Untersuche, für welche natürlichen Zahlen $m,n\\ge 1$ das der Fall ist.",
+       "e": [
+        "Nur für $m=n=2$: $\\left(a^2\\right)^2=a^4=a^{2+2}$",
+        "richtig wäre $a^{m\\cdot n}$, also muss $m\\cdot n=m+n$ sein",
+        "Probieren: $2\\cdot 2=2+2$; ist ein Exponent 1, ist das Produkt kleiner als die Summe, bei größeren Zahlen wächst das Produkt schneller",
+        "für die Basen $a=0$ und $a=1$ stimmt es immer, weil alle Potenzen gleich sind"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei gleichem Exponenten ist die Potenz mit der größeren Basis immer größer.“",
+       "e": [
+        "Die Aussage stimmt für positive Basen und positive Exponenten, z. B. $3^4>2^4$",
+        "bei negativen Exponenten ist es umgekehrt: $3^{-1}=\\frac{1}{3}<2^{-1}=\\frac{1}{2}$",
+        "bei negativen Basen und geradem Exponenten auch nicht: $(-3)^2=9>2^2=4$",
+        "beim Exponenten 0 sind alle Potenzen gleich 1"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Pizzeria verkauft eine Pizza mit 30 cm Durchmesser für 8 € und eine mit 60 cm Durchmesser für 20 €. Beurteile, welches Angebot günstiger ist.",
+       "e": [
+        "Die große Pizza ist günstiger",
+        "doppelter Durchmesser: $\\pi\\cdot(2r)^2=4\\cdot\\pi r^2$, also die vierfache Fläche",
+        "der Preis steigt nur auf das 2,5-Fache ($20:8=2{,}5$)",
+        "pro Fläche kostet die große Pizza nur $\\frac{2{,}5}{4}$, also etwa 63 % der kleinen"
+       ],
+       "fv": "Doppelter Durchmesser wird mit doppelter Fläche gleichgesetzt."
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Untersuche, ob $\\left(a^{\\frac{1}{2}}\\right)^2$ und $\\left(a^2\\right)^{\\frac{1}{2}}$ für jede Zahl $a$ gleich sind.",
+       "e": [
+        "Für $a\\ge 0$ ergeben beide $a$, nach dem Gesetz $a^{\\frac{1}{2}\\cdot 2}=a^1$",
+        "für negative $a$ nicht: $\\left((-3)^{\\frac{1}{2}}\\right)^2$ ist nicht definiert, weil $(-3)^{\\frac{1}{2}}$ nicht definiert ist",
+        "$\\left((-3)^2\\right)^{\\frac{1}{2}}=\\sqrt{9}=3$, also nicht $-3$",
+        "das Gesetz $\\left(a^m\\right)^n=a^{m\\cdot n}$ gilt mit gebrochenen Exponenten nur für $a\\ge 0$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Potenzgesetze",
+   "titel": "Terme mit Potenzen vereinfachen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Term $2x^3\\cdot 5x^{-1}$ vereinfachst.",
+       "e": [
+        "Ergebnis: $10x^2$",
+        "Zahlen und Potenzen getrennt multiplizieren: $2\\cdot 5=10$",
+        "gleiche Basis $x$: Exponenten addieren, $3+(-1)=2$"
+       ],
+       "fv": "Die Zahlen werden in den Exponenten hineingerechnet oder potenziert."
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit ausgeschriebenen Faktoren, dass $(a\\cdot b)^3=a^3\\cdot b^3$ gilt.",
+       "e": [
+        "$(a\\cdot b)^3=(a\\cdot b)\\cdot(a\\cdot b)\\cdot(a\\cdot b)$",
+        "beim Multiplizieren darf man die Faktoren umordnen: $a\\cdot a\\cdot a\\cdot b\\cdot b\\cdot b$",
+        "das ist $a^3\\cdot b^3$"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Schreibe den Term $\\frac{\\sqrt{x}}{x^2}$ als eine Potenz von $x$ (für $x>0$).",
+       "e": [
+        "$\\frac{\\sqrt{x}}{x^2}=x^{-\\frac{3}{2}}$",
+        "zuerst die Wurzel als Potenz: $\\sqrt{x}=x^{\\frac{1}{2}}$",
+        "Division gleicher Basen: $\\frac{1}{2}-2=-\\frac{3}{2}$"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Prüfe mit einer Einsetzprobe, ob die Vereinfachung $\\frac{x^6}{x^2}=x^3$ stimmt.",
+       "e": [
+        "Sie stimmt nicht",
+        "mit $x=2$: $\\frac{64}{4}=16$, aber $2^3=8$",
+        "richtig ist $x^{6-2}=x^4$, Probe: $2^4=16$",
+        "Vorsicht bei der Probe: $x=0$ und $x=1$ sind ungeeignet"
+       ],
+       "fv": "Beim Dividieren werden die Exponenten dividiert."
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Tom vereinfacht $\\frac{x^2+x^5}{x^2}=x^5$. Erkläre seinen Fehler.",
+       "e": [
+        "Richtig ist $\\frac{x^2+x^5}{x^2}=\\frac{x^2}{x^2}+\\frac{x^5}{x^2}=1+x^3$",
+        "Tom hat aus einer Summe gekürzt, kürzen darf man nur gemeinsame Faktoren",
+        "alternativ ausklammern: $\\frac{x^2\\cdot(1+x^3)}{x^2}=1+x^3$",
+        "Probe mit $x=2$: $\\frac{4+32}{4}=9=1+8$, nicht 32"
+       ],
+       "fv": "Aus Summen wird gekürzt."
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Vereinfache den Term $\\frac{\\left(a^2b\\right)^3}{a^4b^{-1}}$.",
+       "e": [
+        "Ergebnis: $a^2b^4$",
+        "Zähler: jeden Faktor potenzieren, $\\left(a^2b\\right)^3=a^6b^3$",
+        "dann je Basis dividieren: $a^{6-4}=a^2$ und $b^{3-(-1)}=b^4$"
+       ],
+       "fv": "Bei $b^{3-(-1)}$ wird $b^2$ gerechnet."
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Taschenrechner, dass $5^{12}-5^{11}$ durch 4 teilbar ist.",
+       "e": [
+        "$5^{11}$ ausklammern: $5^{12}-5^{11}=5^{11}\\cdot 5-5^{11}\\cdot 1=5^{11}\\cdot(5-1)$",
+        "das ist $4\\cdot 5^{11}$, also ein Vielfaches von 4",
+        "dabei genutzt: $5^{12}=5^{11}\\cdot 5^1$ (gleiche Basis)"
+       ],
+       "fv": "Es wird $5^{12}-5^{11}=5^1$ gerechnet."
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „$\\left(\\frac{x}{2}\\right)^{-2}=\\frac{4}{x^2}$“.",
+       "e": [
+        "Die Aussage stimmt (für $x\\neq 0$)",
+        "negativer Exponent: Kehrwert, $\\left(\\frac{x}{2}\\right)^{-2}=\\left(\\frac{2}{x}\\right)^2$",
+        "Quotient potenzieren: $\\frac{2^2}{x^2}=\\frac{4}{x^2}$",
+        "Probe mit $x=4$: $2^{-2}=\\frac{1}{4}$ und $\\frac{4}{16}=\\frac{1}{4}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe allgemein, dass $\\left(a^m\\right)^n=a^{m\\cdot n}$ für natürliche Zahlen $m$ und $n$ gilt.",
+       "e": [
+        "$\\left(a^m\\right)^n$ ist ein Produkt aus $n$ Faktoren $a^m$",
+        "jeder dieser Faktoren besteht aus $m$ Faktoren $a$",
+        "zusammen sind es $n$-mal $m$, also $m\\cdot n$ Faktoren $a$",
+        "alternativ mit dem Gesetz für gleiche Basen: $a^m\\cdot a^m\\cdot\\ldots\\cdot a^m=a^{m+m+\\ldots+m}=a^{m\\cdot n}$"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Die Potenzgesetze gelten nur für natürliche Exponenten.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "die Festlegungen für $a^0$, $a^{-n}$ und $a^{\\frac{m}{n}}$ sind gerade so gewählt, dass die Gesetze weiter gelten",
+        "Beispiele: $2^{-1}\\cdot 2^3=0{,}5\\cdot 8=4=2^2$ und $\\left(9^{\\frac{1}{2}}\\right)^2=3^2=9$",
+        "einschränkende Bedingungen: Basis ungleich 0 bei negativen Exponenten, Basis nicht negativ bei gebrochenen Exponenten"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib einen Term an, in dem man mindestens zwei verschiedene Potenzgesetze braucht und der sich zu $x^{-1}$ vereinfachen lässt.",
+       "e": [
+        "Zum Beispiel $\\frac{\\left(x^2\\right)^3}{x^7}$: erst $x^6$, dann $x^{6-7}=x^{-1}$",
+        "weitere Möglichkeiten: $\\left(x^{-3}\\right)^2\\cdot x^5$ oder $\\frac{x^2\\cdot x^3}{x^6}$",
+        "Kontrolle durch Einsetzen, z. B. $x=2$: Der Term muss $\\frac{1}{2}$ ergeben"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für einen Würfel mit der Kantenlänge $a$ gilt $O=6a^2$ und $V=a^3$. Untersuche, wie das Verhältnis $O:V$ von der Kantenlänge abhängt.",
+       "e": [
+        "$O:V=\\frac{6a^2}{a^3}=6a^{-1}=\\frac{6}{a}$",
+        "je größer der Würfel, desto kleiner ist die Oberfläche im Verhältnis zum Volumen; doppelte Kante ergibt das halbe Verhältnis",
+        "kleine Würfel haben im Verhältnis viel Oberfläche: Zerstoßenes Eis schmilzt schneller, kleine Tiere kühlen schneller aus",
+        "das Verhältnis hat eine Einheit (z. B. $\\frac{1}{\\mathrm{cm}}$), der Zahlenwert hängt von der Einheit ab"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Wissenschaftliche Schreibweise",
+   "titel": "Wissenschaftliche Schreibweise",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, welche Bedingung die Zahl vor der Zehnerpotenz in der wissenschaftlichen Schreibweise erfüllen muss.",
+       "e": [
+        "Sie muss mindestens 1 und kleiner als 10 sein: $1\\le a<10$",
+        "also genau eine Ziffer ungleich 0 vor dem Komma",
+        "Beispiel: $3{,}7\\cdot 10^5$ ist richtig, $37\\cdot 10^4$ und $0{,}37\\cdot 10^6$ haben denselben Wert, sind aber nicht in wissenschaftlicher Schreibweise"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Der Mond ist im Mittel etwa 384 000 km von der Erde entfernt. Gib diese Entfernung in wissenschaftlicher Schreibweise an.",
+       "e": [
+        "$3{,}84\\cdot 10^5\\,\\mathrm{km}$",
+        "das Komma rückt um 5 Stellen nach links, bis eine Ziffer davor steht",
+        "Kontrolle: $3{,}84\\cdot 100\\,000=384\\,000$"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Ein Haar ist etwa $8\\cdot 10^{-5}\\,\\mathrm{m}$ dick. Beschreibe, wie du diese Angabe ausführlich als Dezimalzahl schreibst.",
+       "e": [
+        "$8\\cdot 10^{-5}\\,\\mathrm{m}=0{,}000\\,08\\,\\mathrm{m}$",
+        "negativer Exponent: Das Komma rückt um 5 Stellen nach links",
+        "die 8 steht an der fünften Stelle nach dem Komma (Hunderttausendstel)",
+        "das sind $0{,}08\\,\\mathrm{mm}$"
+       ],
+       "fv": "Es werden 5 Nullen nach dem Komma geschrieben: $0{,}000\\,008$."
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Gib die Einheitenvorsätze Kilo, Mega und Milli als Zehnerpotenzen an.",
+       "e": [
+        "Kilo: $10^3=1000$, z. B. $1\\,\\mathrm{km}=10^3\\,\\mathrm{m}$",
+        "Mega: $10^6$, eine Million, z. B. $1\\,\\mathrm{MW}=10^6\\,\\mathrm{W}$",
+        "Milli: $10^{-3}=0{,}001$, z. B. $1\\,\\mathrm{mm}=10^{-3}\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nele schreibt $0{,}000\\,6=6\\cdot 10^{-3}$. Erkläre ihren Fehler.",
+       "e": [
+        "Richtig ist $0{,}000\\,6=6\\cdot 10^{-4}$",
+        "Nele hat nur die Nullen nach dem Komma gezählt",
+        "der Exponent gibt an, um wie viele Stellen das Komma nach rechts rückt, bis es hinter der 6 steht: 4 Stellen",
+        "Kontrolle: $6\\cdot 10^{-3}=0{,}006$, das ist zehnmal zu groß"
+       ],
+       "fv": "Exponent = Anzahl der Nullen nach dem Komma."
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Zahl an, die in wissenschaftlicher Schreibweise den Exponenten $-3$ hat und größer als $0{,}005$ ist.",
+       "e": [
+        "Zum Beispiel $7\\cdot 10^{-3}=0{,}007$",
+        "alle Zahlen $a\\cdot 10^{-3}$ mit $5<a<10$ passen, also Zahlen zwischen $0{,}005$ und $0{,}01$",
+        "$0{,}01$ selbst gehört nicht dazu, denn $0{,}01=1\\cdot 10^{-2}$"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ordne nach der Größe: ein Bakterium mit $2\\cdot 10^{-6}\\,\\mathrm{m}$, ein Virus mit $0{,}000\\,000\\,1\\,\\mathrm{m}$ und ein rotes Blutkörperchen mit $7{,}5\\cdot 10^{-6}\\,\\mathrm{m}$.",
+       "e": [
+        "Virus < Bakterium < Blutkörperchen",
+        "Virus: $0{,}000\\,000\\,1\\,\\mathrm{m}=1\\cdot 10^{-7}\\,\\mathrm{m}$, kleinster Exponent",
+        "Bakterium und Blutkörperchen haben denselben Exponenten $-6$, dann entscheidet die Zahl davor: $2<7{,}5$"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Der Taschenrechner zeigt für $2^{50}$ das Ergebnis $1{,}125899907\\times 10^{15}$. Gib an, wie viele Ziffern die Zahl ausgeschrieben hat.",
+       "e": [
+        "16 Ziffern",
+        "$10^{15}$ verschiebt das Komma um 15 Stellen nach rechts, dazu kommt die Ziffer vor dem Komma",
+        "der Taschenrechner zeigt nur die ersten 10 Ziffern (gerundet), genau ist $2^{50}=1\\,125\\,899\\,906\\,842\\,624$"
+       ],
+       "fv": "Es werden 15 Ziffern angegeben."
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuche, ob man die Zahl 0 in wissenschaftlicher Schreibweise angeben kann.",
+       "e": [
+        "Nein, nicht in der Form $a\\cdot 10^n$ mit $1\\le a<10$",
+        "$a$ ist mindestens 1 und $10^n$ ist immer positiv, also ist das Produkt nie 0",
+        "$0\\cdot 10^n$ wäre zwar 0, erfüllt aber die Bedingung für $a$ nicht",
+        "man schreibt 0 einfach als 0"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Von zwei Zahlen in wissenschaftlicher Schreibweise ist immer die mit dem größeren Exponenten größer.“",
+       "e": [
+        "Für positive Zahlen stimmt das, weil die Zahl vor der Zehnerpotenz kleiner als 10 ist: $9{,}9\\cdot 10^3<1\\cdot 10^4$",
+        "nur bei gleichem Exponenten entscheidet die Zahl davor",
+        "für negative Zahlen ist es umgekehrt: $-5\\cdot 10^3=-5000<-2\\cdot 10^2=-200$",
+        "ohne die Bedingung $1\\le a<10$ gilt es nicht: $50\\cdot 10^2=5000$ ist größer als $2\\cdot 10^3=2000$"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Lexikon gibt die Entfernung Erde–Sonne mit $1{,}496\\cdot 10^8\\,\\mathrm{km}$ an, ein Schulbuch mit $1{,}5\\cdot 10^8\\,\\mathrm{km}$. Beurteile die beiden Angaben.",
+       "e": [
+        "Beide sind sinnvoll, sie unterscheiden sich in der Genauigkeit",
+        "die Zahl vor der Zehnerpotenz zeigt die Genauigkeit: vier gültige Ziffern gegen zwei",
+        "die Entfernung schwankt im Jahr etwa zwischen 147 und 152 Millionen km, $1{,}496\\cdot 10^8\\,\\mathrm{km}$ ist ein Mittelwert",
+        "für Überschläge reicht $1{,}5\\cdot 10^8\\,\\mathrm{km}$"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Begründe, warum man in der wissenschaftlichen Schreibweise $3{,}8\\cdot 10^5$ statt $38\\cdot 10^4$ schreibt, obwohl beide denselben Wert haben.",
+       "e": [
+        "Die Schreibweise ist dadurch eindeutig: Jede Zahl hat genau eine wissenschaftliche Schreibweise",
+        "der Exponent zeigt sofort die Größenordnung: $10^5$ bedeutet „mehrere Hunderttausend“",
+        "Zahlen lassen sich direkt über den Exponenten vergleichen",
+        "Taschenrechner und Fachtexte verwenden dieselbe Form, das vermeidet Missverständnisse"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Wissenschaftliche Schreibweise",
+   "titel": "Rechnen in wissenschaftlicher Schreibweise",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $\\left(3\\cdot 10^5\\right)\\cdot\\left(4\\cdot 10^{-2}\\right)$ ohne Taschenrechner berechnest.",
+       "e": [
+        "Ergebnis: $1{,}2\\cdot 10^4$",
+        "Zahlen multiplizieren: $3\\cdot 4=12$; Zehnerpotenzen multiplizieren: $10^{5+(-2)}=10^3$",
+        "$12\\cdot 10^3$ ist noch nicht in wissenschaftlicher Schreibweise: $12=1{,}2\\cdot 10^1$, also $1{,}2\\cdot 10^4$"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Blatt Papier ist etwa $1\\cdot 10^{-4}\\,\\mathrm{m}$ dick. Berechne die Höhe eines Stapels aus $5\\cdot 10^2$ Blättern.",
+       "e": [
+        "$5\\cdot 10^{-2}\\,\\mathrm{m}=0{,}05\\,\\mathrm{m}=5\\,\\mathrm{cm}$",
+        "Ansatz: Dicke mal Anzahl, $\\left(1\\cdot 10^{-4}\\right)\\cdot\\left(5\\cdot 10^2\\right)=5\\cdot 10^{-4+2}$",
+        "plausibel: Ein Paket mit 500 Blatt ist etwa 5 cm hoch"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein Mikrometer ist $10^{-6}\\,\\mathrm{m}$, ein Millimeter $10^{-3}\\,\\mathrm{m}$. Gib an, wie viele Mikrometer ein Millimeter hat.",
+       "e": [
+        "1000 Mikrometer",
+        "$10^{-3}:10^{-6}=10^{-3-(-6)}=10^3$",
+        "Kontrolle: Der Unterschied der Exponenten ist 3, also Faktor 1000"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man beim Addieren von $3\\cdot 10^4$ und $5\\cdot 10^3$ nicht einfach 3 und 5 addieren darf.",
+       "e": [
+        "Die Zahlen gehören zu verschiedenen Zehnerpotenzen: $30\\,000$ und $5000$",
+        "addieren darf man nur Vielfache derselben Zehnerpotenz, also zuerst angleichen: $3\\cdot 10^4+0{,}5\\cdot 10^4$",
+        "Ergebnis: $3{,}5\\cdot 10^4=35\\,000$, nicht $8\\cdot 10^4$ oder $8\\cdot 10^7$"
+       ],
+       "fv": "Beim Addieren werden die Zahlen addiert und die Exponenten addiert."
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mia rechnet $\\left(6\\cdot 10^8\\right):\\left(3\\cdot 10^{-2}\\right)=2\\cdot 10^6$. Erkläre ihren Fehler.",
+       "e": [
+        "Richtig ist $2\\cdot 10^{10}$",
+        "beim Dividieren werden die Exponenten subtrahiert: $8-(-2)=10$",
+        "Mia hat $8+(-2)$ oder $8-2$ gerechnet",
+        "Plausibilität: Durch eine kleine Zahl wie $0{,}03$ zu teilen macht das Ergebnis größer als $6\\cdot 10^8$"
+       ],
+       "fv": "Das Minus beim Subtrahieren eines negativen Exponenten geht verloren."
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Computer schafft $5\\cdot 10^9$ Rechenschritte pro Sekunde. Bestimme, wie lange er für $2\\cdot 10^{12}$ Rechenschritte braucht.",
+       "e": [
+        "400 Sekunden, also knapp 7 Minuten",
+        "Ansatz: Anzahl durch Schritte pro Sekunde, $\\frac{2\\cdot 10^{12}}{5\\cdot 10^9}=0{,}4\\cdot 10^3$",
+        "$0{,}4\\cdot 10^3=4\\cdot 10^2=400$"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Die Erde hat eine Masse von etwa $6\\cdot 10^{24}\\,\\mathrm{kg}$, der Mond von etwa $7{,}3\\cdot 10^{22}\\,\\mathrm{kg}$. Jonas sagt: „Die Erde ist nur wenig schwerer, weil 24 kaum größer als 22 ist.“ Beurteile seine Aussage.",
+       "e": [
+        "Die Aussage ist falsch: Die Erde ist etwa 80-mal so schwer",
+        "$\\frac{6\\cdot 10^{24}}{7{,}3\\cdot 10^{22}}=\\frac{6}{7{,}3}\\cdot 10^2\\approx 0{,}82\\cdot 100=82$",
+        "ein um 2 größerer Exponent bedeutet den Faktor $10^2=100$, nicht „etwas mehr“"
+       ],
+       "fv": "Exponenten werden wie die Zahlen selbst verglichen."
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Überschlage ohne Taschenrechner in wissenschaftlicher Schreibweise, wie viele Sekunden ein Jahr hat.",
+       "e": [
+        "Etwa $3\\cdot 10^7\\,\\mathrm{s}$ (genau $365\\cdot 24\\cdot 3600=31\\,536\\,000\\approx 3{,}2\\cdot 10^7$)",
+        "Überschlag mit gerundeten Faktoren: $3{,}6\\cdot 10^2$ Tage, $2{,}4\\cdot 10^1$ Stunden, $3{,}6\\cdot 10^3$ Sekunden",
+        "Zahlen: $3{,}6\\cdot 2{,}4\\cdot 3{,}6\\approx 31$; Exponenten: $2+1+3=6$; also etwa $31\\cdot 10^6=3{,}1\\cdot 10^7$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Beurteile die Aussage: „Würden sich alle Menschen der Erde nebeneinander aufstellen, reichte die Reihe einmal um den Äquator.“",
+       "e": [
+        "Die Aussage ist falsch: Die Reihe reicht etwa 100-mal um den Äquator",
+        "Annahmen: etwa $8\\cdot 10^9$ Menschen, je etwa $0{,}5\\,\\mathrm{m}$ breit",
+        "Länge: $8\\cdot 10^9\\cdot 0{,}5\\,\\mathrm{m}=4\\cdot 10^9\\,\\mathrm{m}=4\\cdot 10^6\\,\\mathrm{km}$; Äquator etwa $4\\cdot 10^4\\,\\mathrm{km}$",
+        "auch mit anderen Annahmen (z. B. Kinder schmaler) bleibt die Größenordnung: deutlich mehr als einmal"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Der Taschenrechner zeigt für $10^{20}+1$ dasselbe Ergebnis wie für $10^{20}$. Beurteile die Aussage: „Also ist $10^{20}+1=10^{20}$.“",
+       "e": [
+        "Die Aussage ist falsch: Die Zahlen unterscheiden sich um 1",
+        "der Taschenrechner rechnet und zeigt nur mit einer begrenzten Zahl von Stellen, die 1 an der 21. Stelle fällt weg",
+        "für viele Anwendungen ist der Unterschied bedeutungslos, weil er im Vergleich winzig ist ($1$ von $10^{20}$)",
+        "mathematisch exakt ist aber $10^{20}+1=100\\,000\\,000\\,000\\,000\\,000\\,001$"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Zwei Zahlen $a\\cdot 10^m$ und $b\\cdot 10^n$ stehen in wissenschaftlicher Schreibweise. Untersuche, welchen Exponenten ihr Produkt in wissenschaftlicher Schreibweise haben kann.",
+       "e": [
+        "Den Exponenten $m+n$ oder $m+n+1$",
+        "Produkt: $a\\cdot b\\cdot 10^{m+n}$, und wegen $1\\le a,b<10$ gilt $1\\le a\\cdot b<100$",
+        "ist $a\\cdot b<10$, bleibt der Exponent $m+n$, z. B. $2\\cdot 10^3\\cdot 3\\cdot 10^4=6\\cdot 10^7$",
+        "ist $a\\cdot b\\ge 10$, kommt 1 dazu, z. B. $3\\cdot 10^3\\cdot 4\\cdot 10^4=12\\cdot 10^7=1{,}2\\cdot 10^8$"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Wasserstoffatom ist etwa $1\\cdot 10^{-10}\\,\\mathrm{m}$ groß. Beurteile, ob eine Kette aus $6\\cdot 10^{23}$ Wasserstoffatomen von der Erde bis zur Sonne ($1{,}5\\cdot 10^{11}\\,\\mathrm{m}$) reichen würde.",
+       "e": [
+        "Ja, sogar etwa 400-mal",
+        "Länge der Kette: $6\\cdot 10^{23}\\cdot 1\\cdot 10^{-10}\\,\\mathrm{m}=6\\cdot 10^{13}\\,\\mathrm{m}$",
+        "Vergleich: $\\frac{6\\cdot 10^{13}}{1{,}5\\cdot 10^{11}}=4\\cdot 10^2=400$",
+        "winzig mal riesig kann wieder sehr groß sein – entscheidend ist die Summe der Exponenten"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

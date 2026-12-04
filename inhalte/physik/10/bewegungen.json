@@ -1,0 +1,2275 @@
+{
+ "fach": "physik",
+ "stufe": "10",
+ "titel": "Bewegungen",
+ "quelle": "Lerntheke 10/bewegungen (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Längen und Zeiten umrechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Nach einem $1\\,500$-m-Lauf zeigt die Stoppuhr „4:05,3“ (Minuten und Sekunden). Gib die Laufzeit in Sekunden an.",
+       "e": [
+        "$t = 245{,}3\\,\\mathrm{s}$",
+        "$4\\,\\mathrm{min} = 4 \\cdot 60\\,\\mathrm{s} = 240\\,\\mathrm{s}$, dazu $5{,}3\\,\\mathrm{s}$",
+        "der Doppelpunkt trennt Minuten und Sekunden, das Komma Sekunden und Zehntelsekunden"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du eine Fahrzeit von $2{,}35\\,\\mathrm{h}$ in Stunden und Minuten angibst.",
+       "e": [
+        "$2{,}35\\,\\mathrm{h} = 2\\,\\mathrm{h}\\ 21\\,\\mathrm{min}$",
+        "die ganzen Stunden bleiben stehen: $2\\,\\mathrm{h}$",
+        "nur der Teil hinter dem Komma wird umgerechnet: $0{,}35 \\cdot 60\\,\\mathrm{min} = 21\\,\\mathrm{min}$",
+        "nicht „2 h 35 min“: Eine Stunde hat 60 und nicht 100 Minuten"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man zwischen Stunden, Minuten und Sekunden mit 60 umrechnet, zwischen Millimeter, Zentimeter, Meter und Kilometer aber mit 10, 100 oder $1\\,000$.",
+       "e": [
+        "Längeneinheiten sind dezimal aufgebaut: Vorsätze wie milli ($\\frac{1}{1\\,000}$), zenti ($\\frac{1}{100}$) und kilo ($1\\,000$) stehen für Zehnerpotenzen",
+        "Zeiteinheiten sind historisch im 60er-System festgelegt worden: $1\\,\\mathrm{h} = 60\\,\\mathrm{min}$, $1\\,\\mathrm{min} = 60\\,\\mathrm{s}$",
+        "Folge: Bei Zeiten passt die Kommaverschiebung nicht, man muss mit 60 bzw. 3 600 rechnen",
+        "nur unterhalb der Sekunde wird wieder dezimal geteilt (Zehntel-, Hundertstelsekunden, $\\mathrm{ms}$)"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Gib an, welche der Zeitangaben $0{,}3\\,\\mathrm{h}$, $20\\,\\mathrm{min}$ und $1\\,000\\,\\mathrm{s}$ am längsten dauert.",
+       "e": [
+        "$20\\,\\mathrm{min}$ dauert am längsten",
+        "in Sekunden: $0{,}3\\,\\mathrm{h} = 0{,}3 \\cdot 3\\,600\\,\\mathrm{s} = 1\\,080\\,\\mathrm{s}$, $20\\,\\mathrm{min} = 1\\,200\\,\\mathrm{s}$",
+        "Reihenfolge: $1\\,000\\,\\mathrm{s} < 0{,}3\\,\\mathrm{h} < 20\\,\\mathrm{min}$",
+        "Vergleichen geht nur in derselben Einheit, nicht über die Zahlenwerte"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Navi zeigt für eine Fahrt $1{,}75\\,\\mathrm{h}$ an. Tom sagt: „Das ist eine Stunde und 75 Minuten.“ Erläutere seinen Fehler.",
+       "e": [
+        "richtig: $1{,}75\\,\\mathrm{h} = 1\\,\\mathrm{h}\\ 45\\,\\mathrm{min}$",
+        "Tom liest die Nachkommastellen als Minuten; $0{,}75\\,\\mathrm{h}$ ist aber drei Viertel einer Stunde: $0{,}75 \\cdot 60\\,\\mathrm{min} = 45\\,\\mathrm{min}$",
+        "„1 h 75 min“ wären sogar $2\\,\\mathrm{h}\\ 15\\,\\mathrm{min}$, also eine halbe Stunde zu viel"
+       ],
+       "fv": "Nachkommastellen von Stunden werden als Minuten gelesen."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Nachtzug fährt um 22:47 Uhr ab und kommt am nächsten Morgen um 6:15 Uhr an. Bestimme die Fahrzeit in Stunden als Kommazahl.",
+       "e": [
+        "$t = 7\\,\\mathrm{h}\\ 28\\,\\mathrm{min} \\approx 7{,}47\\,\\mathrm{h}$",
+        "bis Mitternacht $1\\,\\mathrm{h}\\ 13\\,\\mathrm{min}$, danach $6\\,\\mathrm{h}\\ 15\\,\\mathrm{min}$",
+        "$28\\,\\mathrm{min} = \\frac{28}{60}\\,\\mathrm{h} \\approx 0{,}47\\,\\mathrm{h}$",
+        "Uhrzeiten sind Zeitpunkte; die Fahrzeit ist ihre Differenz, über Mitternacht hinweg"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Die Kontinentalplatten auf beiden Seiten des Atlantiks entfernen sich etwa $2\\,\\mathrm{cm}$ pro Jahr voneinander. Bestimme, wie weit sie sich in einer Million Jahren auseinanderbewegen.",
+       "e": [
+        "etwa $20\\,\\mathrm{km}$",
+        "$2\\,\\mathrm{cm} \\cdot 1\\,000\\,000 = 2\\,000\\,000\\,\\mathrm{cm}$",
+        "$2\\,000\\,000\\,\\mathrm{cm} = 20\\,000\\,\\mathrm{m} = 20\\,\\mathrm{km}$ (erst durch 100, dann durch $1\\,000$)",
+        "Annahme: Die Platten bewegen sich die ganze Zeit gleich schnell"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Auf einer Wanderkarte im Maßstab $1 : 25\\,000$ ist ein Weg $12\\,\\mathrm{cm}$ lang. Bestimme die Länge des Weges in Kilometern.",
+       "e": [
+        "$3\\,\\mathrm{km}$",
+        "$12\\,\\mathrm{cm} \\cdot 25\\,000 = 300\\,000\\,\\mathrm{cm}$",
+        "$300\\,000\\,\\mathrm{cm} = 3\\,000\\,\\mathrm{m} = 3\\,\\mathrm{km}$",
+        "in Wirklichkeit etwas länger: kleine Kurven und Steigungen zeigt die Karte nicht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Beim Rechnen ist es egal, ob ich für die Fahrzeit $1{,}5\\,\\mathrm{h}$ oder $90\\,\\mathrm{min}$ einsetze.“",
+       "e": [
+        "stimmt nur, wenn man die Einheit mitrechnet: Beide Angaben beschreiben dieselbe Zeitdauer",
+        "Beispiel $30\\,\\mathrm{km}$: $\\frac{30\\,\\mathrm{km}}{1{,}5\\,\\mathrm{h}} = 20\\,\\frac{\\mathrm{km}}{\\mathrm{h}}$ und $\\frac{30\\,\\mathrm{km}}{90\\,\\mathrm{min}} \\approx 0{,}33\\,\\frac{\\mathrm{km}}{\\mathrm{min}}$ – das sind ebenfalls $20\\,\\frac{\\mathrm{km}}{\\mathrm{h}}$",
+        "falsch wird es, wenn man nur Zahlen einsetzt und am Ende eine feste Einheit (z. B. km/h) dazuschreibt",
+        "die Zahl allein ist keine Zeit: Zahlenwert und Einheit gehören zusammen"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Im Alltag sagt man „Bis zum Bahnhof sind es zehn Minuten“, in der Astronomie misst man Entfernungen in Lichtjahren. Beurteile, ob man eine Strecke durch eine Zeit angeben kann.",
+       "e": [
+        "ja, aber nur zusammen mit einer (oft unausgesprochenen) Geschwindigkeit",
+        "„zehn Minuten“ meint meist zu Fuß: bei etwa $5\\,\\mathrm{km/h}$ gut $800\\,\\mathrm{m}$, mit dem Rad wäre es viel weiter – die Angabe ist ungenau",
+        "ein Lichtjahr ist eine Länge: der Weg des Lichts in einem Jahr, etwa $9{,}5$ Billionen $\\mathrm{km}$",
+        "beim Lichtjahr ist die Angabe eindeutig, weil Licht im Vakuum immer gleich schnell ist"
+       ],
+       "fv": "Ein Lichtjahr ist eine Zeitangabe."
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteile die Regel: „Rechnet man in eine kleinere Einheit um, wird die Zahl größer.“",
+       "e": [
+        "für positive Werte stimmt sie: $1{,}2\\,\\mathrm{km} = 1\\,200\\,\\mathrm{m}$, $0{,}5\\,\\mathrm{h} = 30\\,\\mathrm{min}$",
+        "Randfall null: $0\\,\\mathrm{km} = 0\\,\\mathrm{m}$, die Zahl bleibt gleich",
+        "Randfall negative Orte (Ort hinter dem Bezugspunkt): $-1{,}2\\,\\mathrm{km} = -1\\,200\\,\\mathrm{m}$ – der Betrag wird größer, die Zahl selbst kleiner",
+        "genauer: Der Betrag wird größer, weil mehr kleine Einheiten in dieselbe Größe passen"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Eine Fahrzeit von $\\frac{1}{3}\\,\\mathrm{h}$ wird als $0{,}33\\,\\mathrm{h}$ notiert und später in $20\\,\\mathrm{min}$ zurückgerechnet. Beurteile dieses Vorgehen.",
+       "e": [
+        "$0{,}33\\,\\mathrm{h}$ sind genau genommen $19{,}8\\,\\mathrm{min} = 19\\,\\mathrm{min}\\ 48\\,\\mathrm{s}$, also $12\\,\\mathrm{s}$ weniger als $20\\,\\mathrm{min}$",
+        "ob das stört, hängt vom Zusammenhang ab: beim Busfahrplan nicht, bei einem Wettrennen oder beim Weiterrechnen schon",
+        "Beispiel: In $12\\,\\mathrm{s}$ fährt ein Auto mit $100\\,\\mathrm{km/h}$ etwa $330\\,\\mathrm{m}$",
+        "besser: mit $20\\,\\mathrm{min}$ oder dem Bruch $\\frac{1}{3}\\,\\mathrm{h}$ rechnen und erst am Ende runden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Tabellen und Graphen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "In der Kopfzeile einer Messtabelle steht „$t$ in $\\mathrm{min}$“, darunter der Wert $2{,}5$. Erläutere, welche Zeit gemeint ist.",
+       "e": [
+        "$t = 2{,}5\\,\\mathrm{min} = 2\\,\\mathrm{min}\\ 30\\,\\mathrm{s} = 150\\,\\mathrm{s}$",
+        "die Kopfzeile nennt Größe und Einheit, in den Zellen stehen nur noch die Zahlenwerte",
+        "so muss man die Einheit nicht in jede Zelle schreiben; Achsen werden genauso beschriftet"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Im t-s-Diagramm einer Joggerin entsprechen auf der Hochachse 5 Kästchen $100\\,\\mathrm{m}$. Ein Punkt liegt 3 Kästchen über der Linie bei $200\\,\\mathrm{m}$. Gib den Ort an.",
+       "e": [
+        "$s = 260\\,\\mathrm{m}$",
+        "ein Kästchen entspricht $100\\,\\mathrm{m} : 5 = 20\\,\\mathrm{m}$",
+        "$200\\,\\mathrm{m} + 3 \\cdot 20\\,\\mathrm{m} = 260\\,\\mathrm{m}$"
+       ],
+       "fv": "Ein Kästchen wird als eine Einheit oder als 10 gezählt."
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man in einem Diagramm zu einer Bewegung die Zeit auf der Rechtsachse und den Ort auf der Hochachse aufträgt.",
+       "e": [
+        "die Zeit ist die Größe, die man vorgibt oder die einfach weiterläuft (z. B. alle 10 s messen); der Ort hängt davon ab",
+        "Konvention: die vorgegebene (unabhängige) Größe nach rechts, die abhängige nach oben – wie $x$ und $y$ bei Funktionen",
+        "dann liest man den Ablauf von links nach rechts wie eine Zeitleiste",
+        "und die Steigung des t-s-Graphen ist die Geschwindigkeit"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Umkehrung",
+       "k": "K",
+       "f": "Beschreibe, wie du an einem t-s-Graphen abliest, zu welcher Zeit ein Körper einen bestimmten Ort erreicht.",
+       "e": [
+        "den Ort auf der Hochachse suchen",
+        "von dort waagerecht bis zum Graphen gehen",
+        "vom Treffpunkt senkrecht nach unten zur Rechtsachse gehen und die Zeit ablesen",
+        "umgekehrt zum üblichen Ablesen (Zeit gegeben, Ort gesucht)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Noah beschriftet die Achsen seines Diagramms nur mit „$t$“ und „$s$“ und schreibt an die Hochachse in gleichen Abständen die Zahlen 0, 50, 100, 200 und 400. Erläutere seine Fehler.",
+       "e": [
+        "die Einheiten fehlen: richtig z. B. „$t$ in $\\mathrm{s}$“ und „$s$ in $\\mathrm{m}$“",
+        "die Einteilung der Hochachse ist ungleichmäßig: gleiche Abstände müssen gleiche Wertschritte bedeuten (z. B. 0, 100, 200, 300, 400)",
+        "Folge: Der Graph wird verzerrt, eine gleichförmige Bewegung erscheint nicht mehr als Gerade",
+        "Steigungen lassen sich so nicht mehr ablesen"
+       ],
+       "fv": "Hauptsache, alle Werte passen auf die Achse."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Malte liest aus einem t-s-Diagramm, in dem ein Kästchen auf der Hochachse $50\\,\\mathrm{m}$ entspricht, den Ort $362{,}5\\,\\mathrm{m}$ ab. Beurteile diese Angabe.",
+       "e": [
+        "die Angabe ist zu genau: So fein kann man nicht ablesen",
+        "realistisch ist etwa ein Fünftel Kästchen, also etwa $\\pm 10\\,\\mathrm{m}$",
+        "sinnvoll: „etwa $360\\,\\mathrm{m}$“",
+        "genauere Werte liefert eine Rechnung oder eine Wertetabelle"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Tabelle gibt den Ort eines Zuges nur alle $10\\,\\mathrm{s}$ an: bei $20\\,\\mathrm{s}$ sind es $300\\,\\mathrm{m}$, bei $30\\,\\mathrm{s}$ sind es $500\\,\\mathrm{m}$. Bestimme einen sinnvollen Wert für den Ort bei $24\\,\\mathrm{s}$.",
+       "e": [
+        "etwa $380\\,\\mathrm{m}$",
+        "in $10\\,\\mathrm{s}$ kommen $200\\,\\mathrm{m}$ dazu, in $4\\,\\mathrm{s}$ also $80\\,\\mathrm{m}$",
+        "Annahme: Zwischen den Messzeiten fährt der Zug gleichförmig (Punkte geradlinig verbunden)",
+        "beschleunigt oder bremst der Zug dazwischen, weicht der wahre Wert ab"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Tabelle zu einem Radfahrer reicht von $0$ bis $40\\,\\mathrm{s}$ und von $0$ bis $240\\,\\mathrm{m}$. Auf deinem Blatt ist Platz für eine $12\\,\\mathrm{cm}$ lange Rechtsachse und eine $8\\,\\mathrm{cm}$ hohe Hochachse. Bestimme sinnvolle Maßstäbe für beide Achsen.",
+       "e": [
+        "Rechtsachse: $1\\,\\mathrm{cm}$ für $4\\,\\mathrm{s}$ ($10\\,\\mathrm{cm}$ lang) oder $1\\,\\mathrm{cm}$ für $5\\,\\mathrm{s}$ ($8\\,\\mathrm{cm}$)",
+        "Hochachse: $1\\,\\mathrm{cm}$ für $40\\,\\mathrm{m}$ ($6\\,\\mathrm{cm}$ hoch) oder $1\\,\\mathrm{cm}$ für $50\\,\\mathrm{m}$ ($4{,}8\\,\\mathrm{cm}$)",
+        "Kriterien: alle Werte passen drauf, der Platz wird gut genutzt, die Schritte sind „glatt“ (kein 1 cm für 7 s)",
+        "die beiden Achsen dürfen verschiedene Maßstäbe haben"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Diagramm ist immer genauer als eine Tabelle.“",
+       "e": [
+        "die Aussage ist falsch, es kommt auf den Zweck an",
+        "Tabelle: genaue Werte, aber nur an einzelnen Stellen; Zusammenhänge sieht man schlecht",
+        "Diagramm: Überblick, Verlauf, Zwischenwerte, Ausreißer und Steigungen auf einen Blick – aber die Ablesegenauigkeit ist durch Maßstab und Strichdicke begrenzt",
+        "zum Nachrechnen eignet sich die Tabelle, zum Erkennen der Bewegungsart das Diagramm"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Balkendiagramm zeigt die mittlere Geschwindigkeit im Stadtverkehr: 2015 $24\\,\\mathrm{km/h}$, 2025 $21\\,\\mathrm{km/h}$. Die Hochachse beginnt bei $20\\,\\mathrm{km/h}$. Beurteile diese Darstellung.",
+       "e": [
+        "die Darstellung übertreibt den Rückgang",
+        "die Balken sind 4 und 1 Einheit hoch: Es sieht aus, als sei die Geschwindigkeit auf ein Viertel gesunken",
+        "tatsächlich sank sie um $3\\,\\mathrm{km/h}$, also um $\\frac{3}{24} = 12{,}5\\,\\%$",
+        "abgeschnittene Achsen müssen deutlich gekennzeichnet sein (z. B. mit einer Bruchlinie), sonst täuschen sie"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Untersuche, ob man Messpunkte in einem Diagramm immer durch eine Linie verbinden darf.",
+       "e": [
+        "nein, nur wenn es auch zwischen den Messpunkten sinnvolle Werte gibt",
+        "Ort eines Busses über der Zeit: Der Bus ist zu jeder Zeit irgendwo, eine Linie ist sinnvoll",
+        "Zahl der Fahrgäste, die an jeder Haltestelle einsteigen: Zwischen zwei Haltestellen gibt es keinen Wert, eine Linie täuscht Zwischenwerte vor",
+        "auch eine Linie ist nur ein Modell: Wie die Bewegung zwischen den Punkten wirklich verläuft, weiß man nicht genau"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Randfall",
+       "k": "B",
+       "f": "Beim Marathon werden die Zeiten an festen Kilometermarken gemessen, der Ort ist also vorgegeben. Beurteile, ob man im Diagramm trotzdem die Zeit auf die Rechtsachse legen sollte.",
+       "e": [
+        "hier ist der Ort vorgegeben und die Zeit gemessen – die übliche Begründung „vorgegebene Größe nach rechts“ passt nicht",
+        "trotzdem sinnvoll: So entsteht das vertraute t-s-Diagramm, die Steigung ist die Geschwindigkeit und lässt sich mit anderen Diagrammen vergleichen",
+        "vertauscht man die Achsen, ist die Steigung die Zeit pro Strecke (z. B. $\\mathrm{min/km}$, im Laufsport „Pace“)",
+        "beides ist richtig; die Achsenwahl ist eine Vereinbarung, sie muss nur klar beschriftet sein"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Proportionale und lineare Funktionen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "In einer Schleusenkammer steigt das Wasser. Gemessen werden nach $0$, $2$, $4$ und $6\\,\\mathrm{min}$ die Wasserstände $1{,}0$, $2{,}2$, $3{,}4$ und $4{,}6\\,\\mathrm{m}$. Begründe, dass der Wasserstand linear, aber nicht proportional von der Zeit abhängt.",
+       "e": [
+        "linear: In gleichen Zeitschritten ($2\\,\\mathrm{min}$) steigt das Wasser immer um denselben Wert ($1{,}2\\,\\mathrm{m}$)",
+        "nicht proportional: Bei $t = 0$ ist der Wasserstand nicht null, sondern $1{,}0\\,\\mathrm{m}$; die Quotienten $\\frac{h}{t}$ ($1{,}1$; $0{,}85$; $0{,}77$) sind nicht gleich",
+        "Gleichung: $h = 0{,}6\\,\\frac{\\mathrm{m}}{\\mathrm{min}} \\cdot t + 1{,}0\\,\\mathrm{m}$",
+        "der Graph ist eine Gerade, aber nicht durch den Ursprung"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im Diagramm „Höhe eines Wetterballons über der Zeit“ geht ein Steigungsdreieck $5\\,\\mathrm{min}$ nach rechts und $1{,}5\\,\\mathrm{km}$ nach oben. Gib die Steigung mit Einheit an.",
+       "e": [
+        "$m = \\frac{1{,}5\\,\\mathrm{km}}{5\\,\\mathrm{min}} = 0{,}3\\,\\frac{\\mathrm{km}}{\\mathrm{min}}$",
+        "das sind $300\\,\\mathrm{m}$ pro Minute oder $5\\,\\mathrm{m/s}$",
+        "Bedeutung: So schnell steigt der Ballon nach oben",
+        "die Steigung hat die Einheit „Einheit der Hochachse durch Einheit der Rechtsachse“"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Umkehrung",
+       "k": "K",
+       "f": "Gib die Gleichungen einer proportionalen und einer linearen, nicht proportionalen Funktion an, deren Graphen beide die Steigung 4 haben.",
+       "e": [
+        "z. B. $y = 4 \\cdot x$ (proportional) und $y = 4 \\cdot x + 3$ (linear)",
+        "bei der linearen Funktion ist jeder y-Achsenabschnitt $b \\neq 0$ möglich",
+        "die Graphen sind parallele Geraden, die erste geht durch den Ursprung"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum der Graph einer proportionalen Funktion immer durch den Ursprung geht.",
+       "e": [
+        "bei $y = m \\cdot x$ gilt für $x = 0$: $y = m \\cdot 0 = 0$, also liegt $(0 \\mid 0)$ auf dem Graphen",
+        "anders gesagt: zum Nichts gehört Nichts – in null Sekunden legt man null Meter zurück",
+        "ein y-Achsenabschnitt ungleich null würde diese Eigenschaft zerstören"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Zu einer Funktion gehören die Wertepaare $(1 \\mid 5)$, $(2 \\mid 8)$ und $(3 \\mid 11)$. Mia sagt: „Die y-Werte wachsen immer um 3, also ist die Funktion proportional.“ Erläutere ihren Fehler.",
+       "e": [
+        "gleiche Zuwächse zeigen nur, dass die Funktion linear ist",
+        "proportional heißt zusätzlich: gleiche Quotienten $\\frac{y}{x}$, Graph durch den Ursprung – hier $5$; $4$; $3{,}67$",
+        "Gleichung: $y = 3 \\cdot x + 2$, der y-Achsenabschnitt $2$ ist nicht null",
+        "Probe: Zum doppelten x-Wert ($1 \\to 2$) gehört nicht der doppelte y-Wert ($5 \\to 8$)"
+       ],
+       "fv": "Gleichmäßiges Wachsen bedeutet schon Proportionalität."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bei einem E-Roller-Verleih kosten $10\\,\\mathrm{min}$ Fahrt 3,50 € und $30\\,\\mathrm{min}$ Fahrt 8,50 €. Bestimme Grundgebühr und Minutenpreis.",
+       "e": [
+        "Minutenpreis 0,25 €, Grundgebühr 1,00 €",
+        "Steigung aus zwei Punkten: $\\frac{8{,}50 - 3{,}50}{30 - 10} = \\frac{5}{20} = 0{,}25$ (Euro pro Minute)",
+        "y-Achsenabschnitt: $3{,}50 - 0{,}25 \\cdot 10 = 1{,}00$",
+        "Kosten in Euro: $K = 0{,}25 \\cdot t + 1$ ($t$ in Minuten)"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Begründe, dass sich bei $y = 1{,}5 \\cdot x + 4$ der y-Wert immer um 9 erhöht, wenn der x-Wert um 6 zunimmt – egal, bei welchem x-Wert man startet.",
+       "e": [
+        "die Steigung $1{,}5$ bedeutet: pro Einheit nach rechts $1{,}5$ nach oben, an jeder Stelle der Geraden",
+        "6 Einheiten nach rechts: $6 \\cdot 1{,}5 = 9$ nach oben",
+        "Beispiele: $x = 0 \\to y = 4$, $x = 6 \\to y = 13$; $x = 10 \\to y = 19$, $x = 16 \\to y = 28$",
+        "der y-Achsenabschnitt 4 spielt für die Änderung keine Rolle"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Um zu prüfen, ob Messwerte proportional sind, berechnet Hanna alle Quotienten, Emil trägt die Punkte in ein Diagramm ein. Vergleiche die beiden Verfahren.",
+       "e": [
+        "Quotienten: genau und schnell, aber Messwerte sind nie exakt gleich – man muss entscheiden, wie viel Abweichung noch „gleich“ ist",
+        "Diagramm: zeigt auf einen Blick, ob die Punkte ungefähr auf einer Ursprungsgeraden liegen, Ausreißer fallen auf",
+        "dafür ist das Diagramm ungenauer und hängt vom Maßstab ab",
+        "sinnvoll: beides – Diagramm für den Überblick, Quotienten für den Zahlenwert"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Untersuche, ob eine waagerechte Gerade zu einer proportionalen Funktion gehören kann.",
+       "e": [
+        "eine waagerechte Gerade hat die Steigung 0: $y = 0 \\cdot x + b$",
+        "für $b \\neq 0$ ist sie linear, aber nicht proportional, weil sie nicht durch den Ursprung geht",
+        "Randfall $b = 0$: Die Gerade ist die Rechtsachse, $y = 0 \\cdot x$ – formal proportional mit dem Faktor 0, aber meist nicht gemeint",
+        "Bewegung: Ein Körper, der am Ort $0$ ruht, hätte $s = 0 \\cdot t$"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Taxi kostet 4 € Grundgebühr, der Fahrpreis springt alle 100 m um 0,25 €. Beurteile, ob der Preis eine lineare Funktion der Fahrstrecke ist.",
+       "e": [
+        "streng genommen nicht: Der Graph ist eine Treppe, zwischen zwei Sprüngen bleibt der Preis gleich",
+        "die Gerade $y = 2{,}5 \\cdot x + 4$ ($x$ in km, $y$ in €) trifft die Treppe nur an den Sprungstellen",
+        "die Abweichung ist höchstens 0,25 €, für längere Fahrten ist die Gerade ein gutes Modell",
+        "lineare Funktionen beschreiben gleichmäßige Zunahmen; reale Preise und Messwerte erfüllen das oft nur näherungsweise"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Für die Höhe einer Bergbahn-Gondel gilt $h = 0{,}12\\,\\frac{\\mathrm{km}}{\\mathrm{min}} \\cdot t + 0{,}45\\,\\mathrm{km}$. Untersuche, wie sich Steigung und y-Achsenabschnitt ändern, wenn man die Höhe in Metern und die Zeit in Sekunden angibt.",
+       "e": [
+        "$h = 2\\,\\frac{\\mathrm{m}}{\\mathrm{s}} \\cdot t + 450\\,\\mathrm{m}$",
+        "Steigung: $0{,}12\\,\\frac{\\mathrm{km}}{\\mathrm{min}} = \\frac{120\\,\\mathrm{m}}{60\\,\\mathrm{s}} = 2\\,\\frac{\\mathrm{m}}{\\mathrm{s}}$ – beide Einheiten ändern sich, der Zahlenwert auch",
+        "y-Achsenabschnitt: $0{,}45\\,\\mathrm{km} = 450\\,\\mathrm{m}$, nur die Längeneinheit zählt",
+        "die Gondel bewegt sich gleich: Die Größen bleiben dieselben, nur Zahlenwerte und Einheiten ändern sich"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ein Wagen fährt gleichförmig und ist bei $t = 0$ an der Startmarke. Für die Messwerte ergibt sich die Ausgleichsgerade $s = 0{,}52\\,\\frac{\\mathrm{m}}{\\mathrm{s}} \\cdot t + 0{,}04\\,\\mathrm{m}$. Beurteile, ob der Ort proportional zur Zeit ist.",
+       "e": [
+        "im Rahmen der Messgenauigkeit ja",
+        "der y-Achsenabschnitt $4\\,\\mathrm{cm}$ ist klein gegenüber der Messstrecke (bei $2\\,\\mathrm{m}$ nur $2\\,\\%$)",
+        "mögliche Ursachen: Reaktionszeit beim Starten der Uhr – $0{,}1\\,\\mathrm{s}$ entsprechen schon etwa $5\\,\\mathrm{cm}$ – oder ungenau abgelesene Startmarke",
+        "streng mathematisch ist die Gerade nicht proportional; physikalisch entscheidet man mit Blick auf die Messabweichungen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Formeln umstellen und gleichsetzen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreibe, wie du das Bewegungsgesetz $s = v \\cdot t + s_0$ nach der Geschwindigkeit $v$ umstellst.",
+       "e": [
+        "Ergebnis: $v = \\frac{s - s_0}{t}$",
+        "1. Schritt: auf beiden Seiten $s_0$ subtrahieren: $s - s_0 = v \\cdot t$",
+        "2. Schritt: beide Seiten durch $t$ teilen",
+        "Kontrolle mit Zahlen: $s = 130\\,\\mathrm{m}$, $s_0 = 50\\,\\mathrm{m}$, $t = 20\\,\\mathrm{s}$ ergibt $v = 4\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Für die Entfernung $d$ einer Felswand gilt beim Echo $d = \\frac{v \\cdot t}{2}$. Stelle die Formel nach der Zeit $t$ um.",
+       "e": [
+        "$t = \\frac{2 \\cdot d}{v}$",
+        "mit 2 multiplizieren: $2 \\cdot d = v \\cdot t$, dann durch $v$ teilen",
+        "Probe: $d = 170\\,\\mathrm{m}$, $v = 340\\,\\mathrm{m/s}$ ergibt $t = 1\\,\\mathrm{s}$ – der Schall läuft $340\\,\\mathrm{m}$ hin und zurück"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Paddelboot ist $12\\,\\mathrm{m}$ vom Steg entfernt und fährt mit $1{,}5\\,\\mathrm{m/s}$ geradeaus vom Steg weg. Bestimme mit einer Gleichung, nach welcher Zeit es $30\\,\\mathrm{m}$ vom Steg entfernt ist.",
+       "e": [
+        "$1{,}5 \\cdot t + 12 = 30$ (in $\\mathrm{m}$ und $\\mathrm{s}$)",
+        "$1{,}5 \\cdot t = 18$, also $t = 12\\,\\mathrm{s}$",
+        "linke Seite: Ort des Bootes zur Zeit $t$; rechte Seite: gesuchter Ort"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im Heft steht: $7 \\cdot t + 4 = 3 \\cdot t + 24 \\quad \\mid -3 \\cdot t$. Erläutere, was die Angabe hinter dem Strich bedeutet.",
+       "e": [
+        "auf beiden Seiten wird $3 \\cdot t$ subtrahiert, damit $t$ nur noch auf einer Seite steht",
+        "neue Gleichung: $4 \\cdot t + 4 = 24$",
+        "weiter: $\\mid -4$ ergibt $4 \\cdot t = 20$, $\\mid :4$ ergibt $t = 5$",
+        "der Strich dokumentiert die Umformung, die auf beide Seiten gleich angewendet wird"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Elias stellt $s = v \\cdot t + s_0$ nach $t$ um und schreibt $t = \\frac{s}{v} - s_0$. Erläutere seinen Fehler.",
+       "e": [
+        "richtig: $t = \\frac{s - s_0}{v}$",
+        "Elias teilt nur $s$ durch $v$, aber $s_0$ nicht: Erst muss $s_0$ subtrahiert, dann die ganze Seite durch $v$ geteilt werden",
+        "Zahlenprobe: $s = 30\\,\\mathrm{m}$, $s_0 = 10\\,\\mathrm{m}$, $v = 2\\,\\mathrm{m/s}$ – richtig $10\\,\\mathrm{s}$, bei Elias $15 - 10 = 5$",
+        "Einheitenprobe: Bei Elias wird von einer Zeit eine Länge abgezogen – das kann nicht stimmen"
+       ],
+       "fv": "Die Reihenfolge der Umformungsschritte ist egal."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Für die Fahrzeit eines Busses gilt $t = \\frac{s}{v} + t_H$, dabei ist $t_H$ die gesamte Haltezeit an den Haltestellen. Stelle die Formel nach $v$ um.",
+       "e": [
+        "$v = \\frac{s}{t - t_H}$",
+        "$t_H$ subtrahieren: $t - t_H = \\frac{s}{v}$; dann mit $v$ multiplizieren und durch $(t - t_H)$ teilen",
+        "Bedeutung: $t - t_H$ ist die reine Fahrzeit ohne Halte",
+        "Probe: $s = 15\\,\\mathrm{km}$, $t = 0{,}5\\,\\mathrm{h}$, $t_H = 0{,}1\\,\\mathrm{h}$ ergibt $v = 37{,}5\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Sage ohne vollständige Rechnung begründet voraus, ob die Lösung von $0{,}9 \\cdot t + 300 = 1{,}2 \\cdot t$ größer oder kleiner als 300 ist.",
+       "e": [
+        "größer (genau: $t = 1\\,000$)",
+        "Test mit $t = 300$: links $570$, rechts $360$ – die rechte Seite ist noch zu klein",
+        "die rechte Seite wächst pro Schritt nur um $0{,}3$ mehr als die linke, sie muss $300$ aufholen: $300 : 0{,}3 = 1\\,000$"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "B",
+       "f": "Max löst $0{,}8 \\cdot t + 240 = 600$ und erhält $t = 1\\,050$. Beurteile sein Ergebnis, ohne die Gleichung neu zu lösen.",
+       "e": [
+        "das Ergebnis ist falsch",
+        "Probe: $0{,}8 \\cdot 1\\,050 + 240 = 1\\,080 \\neq 600$",
+        "Plausibilität: Schon $0{,}8 \\cdot t$ allein muss kleiner als $600$ sein, also $t < 750$",
+        "vermutlicher Fehler: $240$ addiert statt subtrahiert ($\\frac{600 + 240}{0{,}8} = 1\\,050$); richtig ist $t = 450$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Jannik hat sich gemerkt: „Bei einer Formel der Form $a = \\frac{b}{c}$ darf ich $a$ und $c$ einfach vertauschen.“ Beurteile diese Regel.",
+       "e": [
+        "die Regel stimmt: $a = \\frac{b}{c}$ ist gleichwertig zu $c = \\frac{b}{a}$ (für $a, c \\neq 0$), z. B. $v = \\frac{s}{t}$ und $t = \\frac{s}{v}$",
+        "Begründung: mit $c$ multiplizieren ($a \\cdot c = b$), dann durch $a$ teilen",
+        "$a$ und $b$ darf man aber nicht tauschen: aus $a = \\frac{b}{c}$ folgt $b = a \\cdot c$, nicht $b = \\frac{a}{c}$",
+        "für Formeln mit Summen wie $s = v \\cdot t + s_0$ gilt die Regel nicht, dort muss man schrittweise umformen"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Untersuche, was beim Umstellen von $s = v \\cdot t + s_0$ nach $v$ passiert, wenn man den Zeitpunkt $t = 0$ betrachtet.",
+       "e": [
+        "$v = \\frac{s - s_0}{t}$ liefert eine Division durch null – nicht erlaubt",
+        "bei $t = 0$ gilt $s = s_0$ für jede Geschwindigkeit: Die Gleichung wird $s_0 = s_0$ und sagt über $v$ nichts aus",
+        "physikalisch: Aus dem Ort zu einem einzigen Zeitpunkt kann man keine Geschwindigkeit bestimmen",
+        "man braucht zwei verschiedene Zeitpunkte mit zugehörigen Orten"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Multipliziere ich beide Seiten einer Gleichung mit derselben Zahl, ändert sich die Lösung nicht.“",
+       "e": [
+        "die Aussage stimmt nicht für die Zahl 0",
+        "Beispiel: $3 \\cdot t + 6 = 4 \\cdot t$ hat die Lösung $t = 6$; mal 0 ergibt $0 = 0$ – das gilt für jedes $t$",
+        "für jede andere Zahl stimmt die Aussage, denn die Umformung lässt sich durch Teilen rückgängig machen",
+        "durch 0 teilen ist ohnehin verboten; Umformungen müssen umkehrbar sein"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Beim Gleichsetzen kann ich die Einheiten weglassen, wenn ich am Ende die richtige Einheit dazuschreibe.“",
+       "e": [
+        "stimmt nur, wenn vorher alle Größen in zueinander passende Einheiten umgerechnet wurden (z. B. alles in m und s)",
+        "Gegenbeispiel: $5\\,\\frac{\\mathrm{m}}{\\mathrm{s}} \\cdot t + 2\\,\\mathrm{km} = 7\\,\\frac{\\mathrm{m}}{\\mathrm{s}} \\cdot t$ ohne Umrechnen ergibt $t = 1\\,\\mathrm{s}$",
+        "richtig mit $2\\,000\\,\\mathrm{m}$: $2 \\cdot t = 2\\,000$, also $t = 1\\,000\\,\\mathrm{s}$",
+        "sicherer: Einheiten mitschreiben oder vorher umrechnen und das Ergebnis auf Plausibilität prüfen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Kraftwirkungen und Kräftegleichgewicht",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Fußball prallt gegen den Pfosten und springt schräg zurück. Begründe, dass dabei alle drei Kraftwirkungen auftreten.",
+       "e": [
+        "Verformung: Der Ball wird beim Aufprall eingedellt (der Pfosten minimal auch)",
+        "Beschleunigung: Der Ball wird abgebremst und wieder schneller – sein Tempo ändert sich",
+        "Richtungsänderung: Er fliegt danach in eine andere Richtung",
+        "alle drei Wirkungen gehen von derselben Kraft des Pfostens auf den Ball aus"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Gib zu jeder der drei Kraftwirkungen ein Beispiel aus dem Straßenverkehr an.",
+       "e": [
+        "Verformung: Knautschzone bei einem Unfall, eingedrückter Reifen",
+        "Beschleunigung: Anfahren an der Ampel oder Bremsen (die Geschwindigkeit ändert sich)",
+        "Richtungsänderung: Lenken in einer Kurve oder im Kreisverkehr",
+        "bei vielen Vorgängen treten mehrere Wirkungen zugleich auf"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was man unter einem Kräftegleichgewicht versteht.",
+       "e": [
+        "mehrere Kräfte wirken auf denselben Körper und heben sich in ihrer Wirkung auf",
+        "bei zwei Kräften: gleich groß, entgegengesetzt gerichtet, auf derselben Wirkungslinie",
+        "der Körper verhält sich dann so, als wirke keine Kraft: Er bleibt in Ruhe oder bewegt sich gleichförmig geradlinig weiter",
+        "Beispiel: Ein Kind sitzt ruhig auf einer Schaukel – Gewichtskraft nach unten, die Kraft der Seile gleich groß nach oben"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Auf einen Schlitten wirken nur zwei waagerechte Kräfte. In einer Skizze ist der Pfeil nach rechts $4\\,\\mathrm{cm}$ lang, der nach links $3\\,\\mathrm{cm}$; dabei entspricht $1\\,\\mathrm{cm}$ einer Kraft von $50\\,\\mathrm{N}$. Gib an, ob ein Kräftegleichgewicht vorliegt.",
+       "e": [
+        "kein Kräftegleichgewicht",
+        "nach rechts $200\\,\\mathrm{N}$, nach links $150\\,\\mathrm{N}$",
+        "es bleibt ein Überschuss von $50\\,\\mathrm{N}$ nach rechts",
+        "Folge: Die Geschwindigkeit des Schlittens ändert sich (Kraftwirkung Beschleunigung)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Luis fährt mit konstant $20\\,\\mathrm{km/h}$ geradeaus und sagt: „Die Kräfte auf mein Fahrrad sind im Gleichgewicht, also könnte ich auch aufhören zu treten.“ Erläutere seinen Fehler.",
+       "e": [
+        "Gleichgewicht heißt nicht, dass keine Kräfte nötig sind: Die Antriebskraft hält Reibung und Luftwiderstand gerade die Waage",
+        "hört Luis auf zu treten, fehlt die Antriebskraft, die bremsenden Kräfte bleiben",
+        "dann überwiegen die bremsenden Kräfte: Das Fahrrad wird langsamer",
+        "für gleichbleibende Geschwindigkeit muss er also weiter treten"
+       ],
+       "fv": "Für eine gleichbleibende Bewegung braucht man keine Kraft."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Kran hebt eine Betonplatte ($800\\,\\mathrm{kg}$) mit konstanter Geschwindigkeit nach oben. Bestimme die Kraft, mit der das Seil an der Platte zieht.",
+       "e": [
+        "rund $7\\,850\\,\\mathrm{N}$ (knapp $7{,}9\\,\\mathrm{kN}$)",
+        "die Geschwindigkeit bleibt gleich, also herrscht Kräftegleichgewicht: Seilkraft = Gewichtskraft",
+        "$F_G = m \\cdot g = 800\\,\\mathrm{kg} \\cdot 9{,}81\\,\\frac{\\mathrm{N}}{\\mathrm{kg}} \\approx 7\\,850\\,\\mathrm{N}$",
+        "nur beim Anheben aus der Ruhe muss das Seil kurz stärker ziehen"
+       ],
+       "fv": "Damit die Platte nach oben fährt, muss die Seilkraft größer sein als die Gewichtskraft."
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Auf der Ladefläche eines Lkw steht ein ungesichertes Paket. Sage begründet voraus, was mit dem Paket passiert, wenn der Lkw stark bremst.",
+       "e": [
+        "das Paket rutscht auf der Ladefläche nach vorn",
+        "die Bremskraft wirkt auf den Lkw, nicht auf das Paket; das Paket wird nur durch die kleine Reibung abgebremst",
+        "ohne ausreichende Kraft behält das Paket seine Geschwindigkeit fast bei, während der Lkw langsamer wird",
+        "Spanngurte sorgen für die nötige Kraft, damit das Paket mit abbremst"
+       ],
+       "fv": "Das Paket wird von einer Kraft nach vorn geschleudert."
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein Kind zieht einen Bollerwagen waagerecht mit konstanter Geschwindigkeit über den Weg, ein Kraftmesser an der Deichsel zeigt $30\\,\\mathrm{N}$. Deute diesen Messwert.",
+       "e": [
+        "die Reibungskräfte auf den Wagen sind zusammen $30\\,\\mathrm{N}$ groß",
+        "Begründung: Die Geschwindigkeit bleibt gleich, also heben sich Zugkraft und Reibungskräfte auf",
+        "zieht das Kind stärker (z. B. $40\\,\\mathrm{N}$), wird der Wagen schneller",
+        "beim Anfahren aus der Ruhe muss es kurz stärker ziehen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wenn sich die Kräfte auf einen Körper aufheben, bleibt er stehen.“",
+       "e": [
+        "die Aussage stimmt nur für Körper, die schon ruhen",
+        "Kräftegleichgewicht heißt: Der Bewegungszustand ändert sich nicht – ein bewegter Körper bewegt sich gleichförmig geradlinig weiter",
+        "Beispiele: ein Auto mit Tempomat auf gerader Strecke, ein Backförmchen, das gleichförmig fällt",
+        "zum Anhalten braucht ein bewegter Körper eine Kraft gegen die Bewegungsrichtung"
+       ],
+       "fv": "Ohne resultierende Kraft kommt jeder Körper zur Ruhe."
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Zwei gleich große, entgegengesetzt gerichtete Kräfte heben sich immer auf.“",
+       "e": [
+        "die Aussage stimmt nicht immer",
+        "Gegenbeispiel Lenkrad: Eine Hand drückt oben nach rechts, die andere unten gleich stark nach links – das Lenkrad dreht sich",
+        "die Kräfte heben sich nur auf, wenn sie auf derselben Wirkungslinie liegen",
+        "außerdem müssen sie am selben Körper angreifen; Kräfte auf verschiedene Körper heben sich nie auf"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Ein Stein hängt in einem Fahrstuhl an einem Federkraftmesser. Untersuche, ob der Kraftmesser beim Anfahren nach oben dasselbe anzeigt wie im stehenden Fahrstuhl.",
+       "e": [
+        "beim Anfahren nach oben zeigt er mehr an",
+        "der Stein wird schneller (Kraftwirkung Beschleunigung), also kann kein Kräftegleichgewicht herrschen: Die Federkraft nach oben muss größer sein als die Gewichtskraft",
+        "bei gleichförmiger Fahrt herrscht wieder Gleichgewicht, die Anzeige ist wie im Stand",
+        "ein Kraftmesser zeigt die Gewichtskraft nur an, wenn Kräftegleichgewicht herrscht"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Beurteile die Aussage: „Ein Tisch, auf dem ein Buch liegt, wird nicht verformt – sonst würde man es sehen.“",
+       "e": [
+        "die Aussage ist falsch: Der Tisch wird ein winziges Stück elastisch verformt",
+        "durch diese Verformung entsteht die Kraft, mit der der Tisch das Buch trägt – der Tisch wirkt wie eine sehr harte Feder",
+        "nachweisbar z. B. mit einem Laserzeiger, der über einen Spiegel auf dem Tisch an die Wand leuchtet: Der Lichtfleck wandert",
+        "„nicht sichtbar“ heißt nicht „nicht vorhanden“"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Bewegung und Geschwindigkeit",
+   "titel": "Strecke, Zeit und Geschwindigkeit",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere, was die Angabe „Eine Schnecke kriecht mit $2\\,\\mathrm{mm/s}$“ bedeutet.",
+       "e": [
+        "die Schnecke legt in jeder Sekunde eine Strecke von $2\\,\\mathrm{mm}$ zurück",
+        "in einer Minute sind das $120\\,\\mathrm{mm} = 12\\,\\mathrm{cm}$, in einer Stunde $7{,}2\\,\\mathrm{m}$",
+        "Geschwindigkeit $v$ = Strecke $s$ pro Zeit $t$, deshalb steht in der Einheit eine Länge geteilt durch eine Zeit",
+        "die Angabe gilt nur, solange die Schnecke gleich schnell kriecht"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Auf einem Wanderschild steht „Burgruine 3,5 km – 50 min“. Gib an, welche Größen auf dem Schild stehen, mit Formelzeichen und Einheit.",
+       "e": [
+        "Strecke $s = 3{,}5\\,\\mathrm{km}$, SI-Einheit Meter ($s = 3\\,500\\,\\mathrm{m}$)",
+        "Zeit $t = 50\\,\\mathrm{min}$, SI-Einheit Sekunde",
+        "die Geschwindigkeit $v$ steht nicht auf dem Schild, das Schild rechnet aber mit etwa $v = \\frac{3{,}5\\,\\mathrm{km}}{50\\,\\mathrm{min}} = 4{,}2\\,\\mathrm{km/h}$ (Gehtempo)"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Heißluftballon treibt mit dem Wind über das Land. Begründe, dass die Fahrgäste im Korb zugleich ruhen und sich bewegen.",
+       "e": [
+        "im Bezugssystem Korb bleiben die Fahrgäste am selben Ort: Sie ruhen",
+        "im Bezugssystem Erdboden bewegen sie sich mit dem Ballon über das Land",
+        "ob ein Körper ruht oder sich bewegt, kann man nur zusammen mit einem Bezugssystem angeben",
+        "nebenbei: Im Korb spürt man kaum Wind, weil der Ballon mit der Luft mitfährt"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Eine Modelleisenbahn fährt auf einem geraden Gleis. Beschreibe, was man festlegen muss, damit eine Angabe wie „Die Lok ist am Ort $s = 30\\,\\mathrm{cm}$“ eindeutig ist.",
+       "e": [
+        "einen Bezugspunkt (Nullpunkt), z. B. das Prellbock-Ende des Gleises",
+        "eine positive Richtung längs des Gleises, damit klar ist, auf welcher Seite des Nullpunkts $30\\,\\mathrm{cm}$ liegen",
+        "Einheit und Maßstab, z. B. Zentimeter mit einem Maßband längs des Gleises",
+        "für eine Bewegung zusätzlich einen Zeitnullpunkt $t = 0$ (Start der Stoppuhr)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Im Heft steht: „Das Auto fährt $50\\,\\mathrm{km/h}$, also legt es $50\\,\\mathrm{km}$ zurück.“ Erläutere den Fehler.",
+       "e": [
+        "$50\\,\\mathrm{km/h}$ ist eine Geschwindigkeit, keine Strecke",
+        "wie weit das Auto kommt, hängt zusätzlich von der Fahrzeit ab: $s = v \\cdot t$",
+        "nur in genau einer Stunde sind es $50\\,\\mathrm{km}$, in $12\\,\\mathrm{min}$ z. B. nur $10\\,\\mathrm{km}$"
+       ],
+       "fv": "„Die Einheit km/h gibt eine Entfernung an.“"
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Wer schneller ist, braucht immer weniger Zeit.“",
+       "e": [
+        "so allgemein falsch: Die Zeit hängt von der Geschwindigkeit und von der Strecke ab ($t = \\frac{s}{v}$)",
+        "Gegenbeispiel: Ein Auto braucht mit $100\\,\\mathrm{km/h}$ für $200\\,\\mathrm{km}$ zwei Stunden, ein Radfahrer mit $20\\,\\mathrm{km/h}$ für $10\\,\\mathrm{km}$ eine halbe Stunde",
+        "richtig ist die Aussage nur für dieselbe Strecke"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Fähre fährt mit $4\\,\\mathrm{m/s}$ über einen See. Ein Fahrgast geht auf dem Deck mit $1{,}5\\,\\mathrm{m/s}$ einmal nach vorn und einmal nach hinten. Bestimme jeweils seine Geschwindigkeit im Bezugssystem Ufer.",
+       "e": [
+        "nach vorn: $4\\,\\mathrm{m/s} + 1{,}5\\,\\mathrm{m/s} = 5{,}5\\,\\mathrm{m/s}$",
+        "nach hinten: $4\\,\\mathrm{m/s} - 1{,}5\\,\\mathrm{m/s} = 2{,}5\\,\\mathrm{m/s}$ (er bewegt sich trotzdem in Fahrtrichtung)",
+        "im Bezugssystem Fähre ist er in beiden Fällen $1{,}5\\,\\mathrm{m/s}$ schnell",
+        "Geschwindigkeiten in dieselbe Richtung addieren sich, in Gegenrichtung subtrahiert man"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Ein Fahrradcomputer zeigt nach einer Tour „Strecke 24 km, Fahrzeit 1:20 h, Geschwindigkeit 18 km/h“. Prüfe, ob die drei Angaben zusammenpassen.",
+       "e": [
+        "sie passen: $1{:}20\\,\\mathrm{h} = 1\\,\\mathrm{h}\\ 20\\,\\mathrm{min} = \\frac{4}{3}\\,\\mathrm{h}$",
+        "$v = \\frac{s}{t} = \\frac{24\\,\\mathrm{km}}{\\frac{4}{3}\\,\\mathrm{h}} = 18\\,\\mathrm{km/h}$",
+        "wer $1{:}20\\,\\mathrm{h}$ als $1{,}2\\,\\mathrm{h}$ liest, erhält fälschlich $20\\,\\mathrm{km/h}$"
+       ],
+       "fv": "„1:20 h sind 1,2 h.“"
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Die Sonne geht im Osten auf und wandert über den Himmel. Beurteile die Aussage: „Also bewegt sich die Sonne um die Erde.“",
+       "e": [
+        "im Bezugssystem Erde stimmt die Beschreibung: Von hier aus bewegt sich die Sonne über den Himmel",
+        "im Bezugssystem Sonne (oder Fixsterne) dreht sich die Erde einmal am Tag um ihre Achse, das erzeugt die tägliche Bewegung",
+        "beide Beschreibungen sind möglich, die Bewegung hängt vom Bezugssystem ab",
+        "das Bezugssystem Sonne ist aber einfacher, weil sich darin auch die Bahnen der Planeten einfach beschreiben lassen"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Im Unterricht beschreibt man ein fahrendes Auto oft wie einen einzigen Punkt. Beurteile dieses Vorgehen.",
+       "e": [
+        "sinnvoll, wenn das Auto klein gegenüber der Strecke ist, z. B. bei einer Fahrt über $100\\,\\mathrm{km}$: Dann genügt ein Ort, um zu sagen, wo es ist",
+        "es versagt, wenn die Ausdehnung wichtig ist: beim Einparken, beim Überholen eines langen Lkw, beim Passieren einer Brücke",
+        "es versagt auch, wenn sich Teile verschieden bewegen, z. B. die Räder, die sich drehen",
+        "ein Modell ist nie „richtig“ oder „falsch“, sondern für eine Frage geeignet oder ungeeignet"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein Wettersatellit steht von der Erde aus gesehen immer über demselben Punkt des Äquators. Seine Bahn um die Erde ist etwa $265\\,000\\,\\mathrm{km}$ lang und wird in einem Tag einmal durchlaufen. Beurteile die Aussage: „Der Satellit hat die Geschwindigkeit null.“",
+       "e": [
+        "im Bezugssystem Erdoberfläche stimmt die Aussage: Der Satellit bleibt am selben Ort über dem Boden",
+        "im Bezugssystem, das sich nicht mit der Erde dreht (Erdmittelpunkt, Sterne), fliegt er auf einer Kreisbahn",
+        "dort gilt $v = \\frac{265\\,000\\,\\mathrm{km}}{24\\,\\mathrm{h}} \\approx 11\\,000\\,\\mathrm{km/h} \\approx 3\\,\\mathrm{km/s}$",
+        "eine Geschwindigkeit ist keine Eigenschaft des Körpers allein, sie gilt nur zusammen mit einem Bezugssystem"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Mitschüler sagt: „Ort und Strecke sind dasselbe, beides misst man in Metern.“ Beurteile die Aussage.",
+       "e": [
+        "falsch, nur die Einheit ist gleich",
+        "der Ort gibt an, wo sich der Körper bezogen auf den Nullpunkt befindet; er kann auch negativ sein",
+        "die Strecke ist der zurückgelegte Weg; sie wird beim Fahren immer größer",
+        "Beispiel: $100\\,\\mathrm{m}$ hin und $100\\,\\mathrm{m}$ zurück ergibt den Ort $0$, aber die Strecke $200\\,\\mathrm{m}$",
+        "beide stimmen nur überein, wenn der Körper im Nullpunkt startet und nur vorwärts fährt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Bewegung und Geschwindigkeit",
+   "titel": "Bewegungsarten",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutere am Beispiel einer S-Bahn, die auf gerader Strecke von einer Station zur nächsten fährt, wann sie sich gleichförmig und wann beschleunigt bewegt.",
+       "e": [
+        "Anfahren: Die Geschwindigkeit nimmt zu, die Bewegung ist beschleunigt",
+        "Fahrt mit konstantem Tempo: Die Geschwindigkeit bleibt gleich, die Bewegung ist gleichförmig",
+        "Bremsen: Die Geschwindigkeit nimmt ab, auch das ist eine beschleunigte Bewegung",
+        "auf der ganzen Fahrt ist die Bewegung geradlinig"
+       ],
+       "fv": "„Beschleunigt heißt nur schneller werden.“"
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Eine Straßenbahn fährt geradeaus. Der Tacho zeigt im Abstand von je einer Sekunde zuerst $36$, $36$, $36\\,\\mathrm{km/h}$ und später $36$, $30$, $24\\,\\mathrm{km/h}$. Gib für beide Abschnitte die Bewegungsart an.",
+       "e": [
+        "erster Abschnitt: geradlinig gleichförmig, die Geschwindigkeit bleibt gleich",
+        "zweiter Abschnitt: geradlinig beschleunigt, die Geschwindigkeit nimmt in jeder Sekunde um $6\\,\\mathrm{km/h}$ ab",
+        "die Straßenbahn bremst, auch das ist eine Änderung der Geschwindigkeit"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Gib je ein Beispiel für eine geradlinig gleichförmige und für eine krummlinig beschleunigte Bewegung an.",
+       "e": [
+        "geradlinig gleichförmig: z. B. ein Paket auf einem geraden Förderband, ein Auto mit Tempomat auf gerader Autobahn",
+        "krummlinig beschleunigt: z. B. ein geworfener Ball (gebogene Bahn, Tempo ändert sich), ein Fahrrad, das in einer Kurve abbremst",
+        "geradlinig/krummlinig beschreibt die Form der Bahn, gleichförmig/beschleunigt die Geschwindigkeit"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, woran du auf einem Video mit Standbildern im gleichen Zeitabstand erkennst, ob ein rollender Ball gleichförmig rollt.",
+       "e": [
+        "man markiert den Ort des Balls in jedem Bild und vergleicht die Abstände zwischen aufeinanderfolgenden Markierungen",
+        "gleiche Abstände in gleichen Zeitabständen: gleichförmig",
+        "wachsende oder schrumpfende Abstände: beschleunigt (schneller oder langsamer)",
+        "liegen alle Markierungen auf einer Linie, ist die Bewegung zusätzlich geradlinig"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Auto, das mit konstant $20\\,\\mathrm{km/h}$ durch einen Kreisverkehr fährt, bewegt sich gleichförmig.“",
+       "e": [
+        "richtig im Sinne unserer Einteilung: Das Tempo bleibt gleich, also gleichförmig",
+        "die Bahn ist aber gekrümmt, die Bewegung ist krummlinig gleichförmig",
+        "die Richtung ändert sich ständig, dafür ist eine Kraft nötig (Kraftwirkung Richtungsänderung)",
+        "in der Oberstufe zählt man auch die Richtungsänderung als Beschleunigung"
+       ]
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Jonas sagt: „Ein Ball, den ich senkrecht hochwerfe, wird immer langsamer. Das ist also keine beschleunigte Bewegung.“ Erläutere seinen Fehler.",
+       "e": [
+        "beschleunigt heißt: Die Geschwindigkeit ändert sich, ob sie zu- oder abnimmt",
+        "der Ball wird beim Steigen langsamer und beim Fallen schneller, seine Bewegung ist also beschleunigt",
+        "die Bahn ist gerade: geradlinig beschleunigt",
+        "Jonas verwendet „beschleunigen“ wie in der Alltagssprache (nur schneller werden)"
+       ],
+       "fv": "„Langsamer werden ist das Gegenteil von Beschleunigung.“"
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Achterbahnwagen fährt durch einen Looping. Oben ist er langsamer als unten. Begründe, welche Bewegungsart der Wagen ausführt.",
+       "e": [
+        "krummlinig beschleunigt",
+        "krummlinig: Die Bahn ist ein (fast) kreisförmiger Bogen",
+        "beschleunigt: Der Wagen wird auf dem Weg nach oben langsamer und danach wieder schneller",
+        "die Bewegungsart kann sich auf einer Fahrt abschnittsweise ändern"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Nach dem Öffnen des Fallschirms zeigt der Höhenmesser einer Springerin im Abstand von je einer Sekunde $800\\,\\mathrm{m}$, $795\\,\\mathrm{m}$, $790\\,\\mathrm{m}$ und $785\\,\\mathrm{m}$. Deute diese Messwerte.",
+       "e": [
+        "in jeder Sekunde verliert sie $5\\,\\mathrm{m}$ Höhe, also gleich viel",
+        "sie sinkt gleichförmig mit $v = 5\\,\\mathrm{m/s} = 18\\,\\mathrm{km/h}$, geradlinig, wenn kein Wind sie seitlich abtreibt",
+        "Erklärung: Luftwiderstand und Gewichtskraft sind gleich groß (Kräftegleichgewicht), deshalb ändert sich die Geschwindigkeit nicht",
+        "kurz nach dem Absprung und beim Öffnen des Schirms war die Bewegung dagegen beschleunigt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Eine Kraft kann einen Körper verformen, seine Geschwindigkeit ändern oder seine Bewegungsrichtung ändern. Beurteile damit die Aussage: „Ein Körper, der sich krummlinig gleichförmig bewegt, braucht keine Kraft.“",
+       "e": [
+        "falsch: Bei einer krummlinigen Bewegung ändert sich ständig die Richtung, dafür ist eine Kraft nötig",
+        "Beispiel: Ein Ball an einer Schnur wird auf einer Kreisbahn gehalten; reißt die Schnur, fliegt er geradeaus weiter",
+        "„gleichförmig“ bezieht sich bei uns nur auf das Tempo, nicht auf die Richtung",
+        "deshalb nennt man in der Oberstufe auch die Richtungsänderung eine Beschleunigung"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Wenn ein Körper gerade die Geschwindigkeit null hat, wird er in diesem Moment auch nicht beschleunigt.“",
+       "e": [
+        "falsch, Gegenbeispiel: Ein senkrecht hochgeworfener Ball hat am höchsten Punkt kurz die Geschwindigkeit null, wird aber sofort wieder schneller",
+        "weiteres Beispiel: Ein Auto, das an der Ampel anfährt, startet mit null und wird schneller",
+        "entscheidend ist, ob sich die Geschwindigkeit ändert, nicht wie groß sie gerade ist",
+        "nur wenn die Geschwindigkeit dauerhaft null bleibt, ruht der Körper und wird nicht beschleunigt"
+       ],
+       "fv": "„Geschwindigkeit null bedeutet Ruhe.“"
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Es gibt in Wirklichkeit gar keine gleichförmigen Bewegungen.“",
+       "e": [
+        "streng genommen richtig: Reibung, Wind, Steigungen oder kleine Unebenheiten ändern die Geschwindigkeit immer ein wenig",
+        "im Rahmen der Messgenauigkeit sind aber viele Bewegungen gleichförmig, z. B. ein Förderband, ein Fallschirm nach dem Öffnen, ein Auto mit Tempomat",
+        "„gleichförmig“ ist ein Modell, das man mit Messwerten prüft und das für viele Fragen gut genug ist",
+        "mit diesem einfachen Modell kann man rechnen und Vorhersagen machen"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Ein Radfahrer fährt gleichförmig geradeaus. Untersuche, welche Bewegungsart das Ventil am Vorderrad im Bezugssystem Fahrrad und im Bezugssystem Straße ausführt.",
+       "e": [
+        "Bezugssystem Fahrrad: Das Ventil läuft auf einer Kreisbahn mit gleichem Tempo um die Achse, also krummlinig gleichförmig",
+        "Bezugssystem Straße: Das Ventil beschreibt eine Bogenbahn; unten steht es kurz still, oben ist es doppelt so schnell wie das Fahrrad",
+        "dort ist die Bewegung also krummlinig beschleunigt",
+        "die Bewegungsart hängt vom Bezugssystem ab"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Bewegung und Geschwindigkeit",
+   "titel": "Geschwindigkeit berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Brieftaube fliegt mit $20\\,\\mathrm{m/s}$. Berechne, wie lange sie für $36\\,\\mathrm{km}$ braucht.",
+       "e": [
+        "$t = 1\\,800\\,\\mathrm{s} = 30\\,\\mathrm{min}$",
+        "$v = \\frac{s}{t}$ nach $t$ umgestellt: $t = \\frac{s}{v}$",
+        "in Meter umrechnen: $t = \\frac{36\\,000\\,\\mathrm{m}}{20\\,\\mathrm{m/s}} = 1\\,800\\,\\mathrm{s}$"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Laut Fahrplan fährt ein Zug um 10:12 Uhr in Elmshorn ab und kommt um 10:42 Uhr in Hamburg an. Die Bahnstrecke ist etwa $32\\,\\mathrm{km}$ lang. Berechne die Geschwindigkeit des Zuges.",
+       "e": [
+        "$v = 64\\,\\mathrm{km/h}$",
+        "Fahrzeit $t = 30\\,\\mathrm{min} = 0{,}5\\,\\mathrm{h}$, $v = \\frac{32\\,\\mathrm{km}}{0{,}5\\,\\mathrm{h}} = 64\\,\\mathrm{km/h}$",
+        "das ist ein Durchschnittswert: Unterwegs fährt der Zug zeitweise schneller und hält an Bahnhöfen"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du die Formel $v = \\frac{s}{t}$ nach der Zeit $t$ umstellst.",
+       "e": [
+        "beide Seiten mit $t$ multiplizieren: $v \\cdot t = s$",
+        "beide Seiten durch $v$ teilen: $t = \\frac{s}{v}$",
+        "Kontrolle mit Einheiten: $\\frac{\\mathrm{km}}{\\mathrm{km/h}} = \\mathrm{h}$, es kommt eine Zeit heraus",
+        "oder mit einem Zahlenbeispiel: $60\\,\\mathrm{km}$ bei $30\\,\\mathrm{km/h}$ dauern $2\\,\\mathrm{h}$"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ali läuft $100\\,\\mathrm{m}$ in $12{,}5\\,\\mathrm{s}$, Jakob läuft $200\\,\\mathrm{m}$ in $26\\,\\mathrm{s}$. Begründe, wer schneller ist.",
+       "e": [
+        "Ali ist schneller",
+        "Ali: $v = \\frac{100\\,\\mathrm{m}}{12{,}5\\,\\mathrm{s}} = 8\\,\\mathrm{m/s}$; Jakob: $v = \\frac{200\\,\\mathrm{m}}{26\\,\\mathrm{s}} \\approx 7{,}7\\,\\mathrm{m/s}$",
+        "ohne Rechner: Mit Alis Tempo würde man $200\\,\\mathrm{m}$ in $25\\,\\mathrm{s}$ schaffen, Jakob braucht länger",
+        "man darf nicht nur die Zeiten vergleichen, weil die Strecken verschieden sind"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Paul berechnet, wie lange ein Radfahrer mit $6\\,\\mathrm{m/s}$ für $3\\,\\mathrm{km}$ braucht: $t = \\frac{3}{6} = 0{,}5\\,\\mathrm{s}$. Erläutere seinen Fehler.",
+       "e": [
+        "er hat Kilometer und Meter pro Sekunde gemischt, ohne umzurechnen",
+        "richtig: $t = \\frac{3\\,000\\,\\mathrm{m}}{6\\,\\mathrm{m/s}} = 500\\,\\mathrm{s} \\approx 8\\,\\mathrm{min}\\ 20\\,\\mathrm{s}$",
+        "Plausibilitätsprüfung: In einer halben Sekunde fährt kein Radfahrer drei Kilometer"
+       ]
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Licht legt in jeder Sekunde etwa $300\\,000\\,\\mathrm{km}$ zurück und braucht von der Sonne zur Erde etwa $8\\,\\mathrm{min}\\ 20\\,\\mathrm{s}$. Bestimme die Entfernung zwischen Sonne und Erde.",
+       "e": [
+        "etwa $150\\,000\\,000\\,\\mathrm{km}$ (150 Millionen Kilometer)",
+        "$t = 8\\,\\mathrm{min}\\ 20\\,\\mathrm{s} = 500\\,\\mathrm{s}$",
+        "$s = v \\cdot t = 300\\,000\\,\\mathrm{km/s} \\cdot 500\\,\\mathrm{s} = 150\\,000\\,000\\,\\mathrm{km}$"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Lena fährt ihren $6\\,\\mathrm{km}$ langen Schulweg jetzt mit dem E-Bike mit $24\\,\\mathrm{km/h}$ statt mit dem Fahrrad mit $18\\,\\mathrm{km/h}$. Beurteile ihre Aussage: „Ich spare ein Viertel der Zeit.“",
+       "e": [
+        "die Aussage stimmt",
+        "Fahrrad: $t = \\frac{6\\,\\mathrm{km}}{18\\,\\mathrm{km/h}} = \\frac{1}{3}\\,\\mathrm{h} = 20\\,\\mathrm{min}$; E-Bike: $t = \\frac{6\\,\\mathrm{km}}{24\\,\\mathrm{km/h}} = 0{,}25\\,\\mathrm{h} = 15\\,\\mathrm{min}$",
+        "sie spart $5\\,\\mathrm{min}$, das ist ein Viertel von $20\\,\\mathrm{min}$",
+        "vorausgesetzt, sie kann die ganze Strecke so schnell fahren (Ampeln, Kreuzungen)"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein $400\\,\\mathrm{m}$ langer Güterzug fährt mit $20\\,\\mathrm{m/s}$ über eine $200\\,\\mathrm{m}$ lange Brücke. Bestimme, wie lange sich Teile des Zuges auf der Brücke befinden.",
+       "e": [
+        "$t = 30\\,\\mathrm{s}$",
+        "von der Lok an der Brückenauffahrt bis zum letzten Wagen am Brückenende fährt der Zug $200\\,\\mathrm{m} + 400\\,\\mathrm{m} = 600\\,\\mathrm{m}$",
+        "$t = \\frac{600\\,\\mathrm{m}}{20\\,\\mathrm{m/s}} = 30\\,\\mathrm{s}$",
+        "hier darf man den Zug nicht als Punkt betrachten, seine Länge ist entscheidend"
+       ],
+       "fv": "„Der Zug braucht $\\frac{200\\,\\mathrm{m}}{20\\,\\mathrm{m/s}} = 10\\,\\mathrm{s}$.“"
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteile, wann man mit $v = \\frac{s}{t}$ die Geschwindigkeit eines Körpers zu jedem Zeitpunkt der Bewegung erhält.",
+       "e": [
+        "nur bei einer gleichförmigen Bewegung, dann ist die Geschwindigkeit überall gleich",
+        "bei einer beschleunigten Bewegung liefert $\\frac{s}{t}$ nur einen Durchschnittswert für die ganze Strecke",
+        "die Geschwindigkeit in einem Moment (wie sie ein Tacho anzeigt) kann größer oder kleiner sein",
+        "je kürzer man Strecke und Zeit wählt, desto näher kommt man der Geschwindigkeit in diesem Moment"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Untersuche, was die Formel $t = \\frac{s}{v}$ ergibt, wenn die Geschwindigkeit immer kleiner wird und schließlich null ist.",
+       "e": [
+        "je kleiner $v$, desto größer wird $t$: Bei halber Geschwindigkeit braucht man die doppelte Zeit",
+        "für $v = 0$ kann man nicht rechnen, weil man nicht durch null teilen darf",
+        "physikalisch: Ein ruhender Körper kommt nie an, es gibt keine Fahrzeit",
+        "für $s = 0$ ergibt sich dagegen sinnvoll $t = 0$"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Ein Mensch läuft in seinem Leben ungefähr einmal um die Erde.“ (Erdumfang etwa $40\\,000\\,\\mathrm{km}$)",
+       "e": [
+        "die Aussage untertreibt eher, das Ergebnis hängt von Annahmen ab",
+        "Annahme z. B.: täglich etwa $1\\,\\mathrm{h}$ zu Fuß mit $5\\,\\mathrm{km/h}$, also $5\\,\\mathrm{km}$ am Tag",
+        "in $80$ Jahren: $5\\,\\mathrm{km} \\cdot 365 \\cdot 80 = 146\\,000\\,\\mathrm{km}$, das sind mehr als dreimal um die Erde",
+        "bei weniger Bewegung (z. B. $15\\,\\mathrm{min}$ am Tag) wäre es etwa einmal, die Aussage ist also nur für sehr wenig bewegte Menschen richtig"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteile die Aussage: „In $v = \\frac{s}{t}$ steht $s$ im Zähler, also ist ein Körper umso schneller, je größer die Strecke ist.“",
+       "e": [
+        "so falsch: Die Formel beschreibt einen Zusammenhang, die Strecke allein bestimmt nicht die Geschwindigkeit",
+        "bei einer gleichförmigen Bewegung wachsen Strecke und Zeit gemeinsam, der Quotient $\\frac{s}{t}$ bleibt gleich",
+        "richtig ist nur: Bei gleicher Zeit gehört zur größeren Strecke die größere Geschwindigkeit",
+        "Beispiel: Wer doppelt so lange gleich schnell fährt, legt die doppelte Strecke zurück, ist aber nicht schneller"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Bewegung und Geschwindigkeit",
+   "titel": "km/h und m/s",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man eine Geschwindigkeit in $\\mathrm{km/h}$ durch $3{,}6$ teilt, um sie in $\\mathrm{m/s}$ anzugeben.",
+       "e": [
+        "$1\\,\\mathrm{km/h}$ bedeutet $1\\,000\\,\\mathrm{m}$ in $3\\,600\\,\\mathrm{s}$",
+        "$1\\,\\mathrm{km/h} = \\frac{1\\,000\\,\\mathrm{m}}{3\\,600\\,\\mathrm{s}} = \\frac{1}{3{,}6}\\,\\mathrm{m/s}$",
+        "deshalb wird jede Angabe in $\\mathrm{km/h}$ durch $3{,}6$ geteilt, umgekehrt mit $3{,}6$ multipliziert"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, welcher Bewegung im Alltag eine Geschwindigkeit von $1\\,\\mathrm{m/s}$ entspricht.",
+       "e": [
+        "$1\\,\\mathrm{m/s} = 3{,}6\\,\\mathrm{km/h}$",
+        "das ist langsames Gehen (Schlendern): in jeder Sekunde einen Meter weiter",
+        "zügiges Gehen liegt bei etwa $5\\,\\mathrm{km/h} \\approx 1{,}4\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Windmesser zeigt $15\\,\\mathrm{m/s}$. Gib die Windgeschwindigkeit in $\\mathrm{km/h}$ an.",
+       "e": [
+        "$54\\,\\mathrm{km/h}$",
+        "von $\\mathrm{m/s}$ nach $\\mathrm{km/h}$ multipliziert man mit $3{,}6$: $15 \\cdot 3{,}6 = 54$",
+        "Kontrolle: Die Zahl in $\\mathrm{km/h}$ muss größer sein als die Zahl in $\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ordne die Geschwindigkeiten $20\\,\\mathrm{m/s}$, $60\\,\\mathrm{km/h}$ und $1\\,\\mathrm{km/min}$ der Größe nach.",
+       "e": [
+        "$60\\,\\mathrm{km/h} = 1\\,\\mathrm{km/min} < 20\\,\\mathrm{m/s}$",
+        "$20\\,\\mathrm{m/s} = 20 \\cdot 3{,}6\\,\\mathrm{km/h} = 72\\,\\mathrm{km/h}$",
+        "$1\\,\\mathrm{km/min}$ heißt $60\\,\\mathrm{km}$ in $60\\,\\mathrm{min}$, also $60\\,\\mathrm{km/h}$",
+        "zum Vergleichen alle Angaben in dieselbe Einheit umrechnen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Sara rechnet $54\\,\\mathrm{km/h}$ um: „$54 \\cdot 1\\,000 : 60 = 900$, also $900\\,\\mathrm{m/s}$.“ Erläutere ihren Fehler.",
+       "e": [
+        "sie hat durch $60$ geteilt, eine Stunde hat aber $3\\,600$ Sekunden",
+        "$900$ ist die Geschwindigkeit in Metern pro Minute",
+        "richtig: $\\frac{54\\,000\\,\\mathrm{m}}{3\\,600\\,\\mathrm{s}} = 15\\,\\mathrm{m/s}$ (oder $54 : 3{,}6 = 15$)",
+        "Plausibilitätsprüfung: $900\\,\\mathrm{m/s}$ wäre schneller als der Schall"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Usain Bolt lief $100\\,\\mathrm{m}$ in $9{,}58\\,\\mathrm{s}$. Beurteile die Aussage: „Er war schneller als ein Auto, das in der 30er-Zone erlaubt schnell fährt.“",
+       "e": [
+        "die Aussage stimmt",
+        "$v = \\frac{100\\,\\mathrm{m}}{9{,}58\\,\\mathrm{s}} \\approx 10{,}4\\,\\mathrm{m/s} \\approx 37{,}6\\,\\mathrm{km/h}$",
+        "das ist sogar nur seine Durchschnittsgeschwindigkeit, seine Höchstgeschwindigkeit lag noch darüber",
+        "zum Vergleichen muss man beide Angaben in dieselbe Einheit bringen"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Ameise läuft mit $5\\,\\mathrm{cm/s}$. Gib ihre Geschwindigkeit in $\\mathrm{km/h}$ an.",
+       "e": [
+        "$0{,}18\\,\\mathrm{km/h}$",
+        "erst in $\\mathrm{m/s}$: $5\\,\\mathrm{cm/s} = 0{,}05\\,\\mathrm{m/s}$",
+        "dann mit $3{,}6$ multiplizieren: $0{,}05 \\cdot 3{,}6 = 0{,}18$",
+        "oder direkt: $5\\,\\mathrm{cm} \\cdot 3\\,600 = 18\\,000\\,\\mathrm{cm} = 0{,}18\\,\\mathrm{km}$ in einer Stunde"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Ein Tennisaufschlag wird mit $216\\,\\mathrm{km/h}$ gemessen. Bestimme, wie lange der Ball etwa für die $24\\,\\mathrm{m}$ über den Platz braucht.",
+       "e": [
+        "etwa $0{,}4\\,\\mathrm{s}$",
+        "$216\\,\\mathrm{km/h} = 216 : 3{,}6\\,\\mathrm{m/s} = 60\\,\\mathrm{m/s}$",
+        "$t = \\frac{24\\,\\mathrm{m}}{60\\,\\mathrm{m/s}} = 0{,}4\\,\\mathrm{s}$",
+        "in Wirklichkeit etwas länger, weil der Ball langsamer wird; der Gegner hat also kaum Zeit zu reagieren"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „In $\\mathrm{km/h}$ steht immer die größere Zahl, also ist $\\mathrm{km/h}$ die größere Einheit.“",
+       "e": [
+        "falsch: Die Zahl ist in $\\mathrm{km/h}$ größer, gerade weil die Einheit kleiner ist",
+        "$1\\,\\mathrm{m/s} = 3{,}6\\,\\mathrm{km/h}$: Ein Meter pro Sekunde ist mehr als ein Kilometer pro Stunde",
+        "allgemein: Je größer die Einheit, desto kleiner die Maßzahl für dieselbe Größe (wie $1\\,\\mathrm{m} = 100\\,\\mathrm{cm}$)"
+       ],
+       "fv": "„km ist größer als m, also ist km/h größer als m/s.“"
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Eine Faustregel lautet: „Von km/h nach m/s: durch 4 teilen und dann 10 Prozent dazuzählen.“ Beurteile diese Regel.",
+       "e": [
+        "sehr gute Näherung, das Ergebnis ist nur etwa $1\\,\\%$ zu klein",
+        "Beispiel: $90 : 4 = 22{,}5$, plus $10\\,\\%$ ergibt $24{,}75$; genau sind $90 : 3{,}6 = 25\\,\\mathrm{m/s}$",
+        "allgemein: $\\frac{1}{4} \\cdot 1{,}1 = 0{,}275$ statt $\\frac{1}{3{,}6} \\approx 0{,}278$",
+        "praktisch zum Kopfrechnen, für genaue Rechnungen teilt man durch $3{,}6$"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Kind läuft $10\\,\\mathrm{m}$ vor einem Auto auf die Straße. Die Reaktionszeit des Fahrers beträgt $1\\,\\mathrm{s}$. Beurteile, wie wichtig es ist, ob das Auto $30\\,\\mathrm{km/h}$ oder $50\\,\\mathrm{km/h}$ fährt.",
+       "e": [
+        "sehr wichtig: Bei $50\\,\\mathrm{km/h}$ erreicht das Auto das Kind, bevor der Fahrer überhaupt bremst",
+        "$30\\,\\mathrm{km/h} \\approx 8{,}3\\,\\mathrm{m/s}$: In der Reaktionszeit fährt das Auto ungebremst $8{,}3\\,\\mathrm{m}$, es bleiben noch knapp $2\\,\\mathrm{m}$ zum Bremsen",
+        "$50\\,\\mathrm{km/h} \\approx 13{,}9\\,\\mathrm{m/s}$: Schon der Reaktionsweg ist mit $13{,}9\\,\\mathrm{m}$ länger als $10\\,\\mathrm{m}$",
+        "dazu kommt der Bremsweg, der bei höherer Geschwindigkeit noch stärker wächst; deshalb Tempo 30 vor Schulen"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Beurteile, in welcher Einheit man die Geschwindigkeit des Lichts ($300\\,000\\,\\mathrm{km/s}$), eines Autos und einer Schnecke sinnvollerweise angibt.",
+       "e": [
+        "man wählt die Einheit so, dass handliche Zahlen entstehen und sie zur Frage passt",
+        "Licht: $\\mathrm{km/s}$, in $\\mathrm{km/h}$ wären es über eine Milliarde",
+        "Auto: $\\mathrm{km/h}$, weil Strecken in Kilometern und Fahrzeiten in Stunden geplant werden; zum Rechnen mit Sekunden und Metern $\\mathrm{m/s}$",
+        "Schnecke: $\\mathrm{mm/s}$ oder $\\mathrm{cm/min}$, in $\\mathrm{km/h}$ wären es nur etwa $0{,}004$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Bewegung und Geschwindigkeit",
+   "titel": "Geschwindigkeit messen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreibe, wie du die Geschwindigkeit einer Mitschülerin bestimmst, die auf dem Schulhof joggt.",
+       "e": [
+        "eine gerade Messstrecke mit dem Maßband abmessen, z. B. $20\\,\\mathrm{m}$, und Start und Ziel markieren",
+        "die Zeit vom Überqueren der Startmarke bis zur Zielmarke stoppen",
+        "$v = \\frac{s}{t}$ berechnen",
+        "mehrmals messen und den Mittelwert der Zeiten verwenden"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum die Mitschülerin schon vor der Startmarke loslaufen sollte, statt dort aus dem Stand zu starten.",
+       "e": [
+        "beim Loslaufen wird sie erst schneller, die Bewegung ist dort beschleunigt",
+        "mit Anlauf überquert sie die Startmarke schon mit gleichbleibender Geschwindigkeit",
+        "so misst man die Geschwindigkeit der gleichförmigen Bewegung",
+        "aus dem Stand wäre das Ergebnis eine kleinere Durchschnittsgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Eine von Hand gestoppte Zeit wird auf der Stoppuhr als $4{,}37\\,\\mathrm{s}$ angezeigt. Erläutere, warum man nicht alle Ziffern ernst nehmen sollte.",
+       "e": [
+        "die Reaktionszeit beim Starten und Stoppen verfälscht die Zeit um etwa $0{,}1$ bis $0{,}2\\,\\mathrm{s}$",
+        "die Hundertstel sind deshalb zufällig, schon die Zehntel sind unsicher",
+        "sinnvoll ist die Angabe $4{,}4\\,\\mathrm{s}$",
+        "die Uhr zeigt genauer an, als die Messung tatsächlich ist"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Eine Gruppe misst für eine Strecke von $5{,}0\\,\\mathrm{m}$ die Zeiten $2{,}4\\,\\mathrm{s}$, $2{,}6\\,\\mathrm{s}$ und $2{,}5\\,\\mathrm{s}$. Gib an, welche Geschwindigkeit sie als Ergebnis angeben sollte.",
+       "e": [
+        "$v = 2{,}0\\,\\mathrm{m/s}$",
+        "Mittelwert der Zeiten: $\\frac{2{,}4\\,\\mathrm{s} + 2{,}6\\,\\mathrm{s} + 2{,}5\\,\\mathrm{s}}{3} = 2{,}5\\,\\mathrm{s}$",
+        "$v = \\frac{5{,}0\\,\\mathrm{m}}{2{,}5\\,\\mathrm{s}} = 2{,}0\\,\\mathrm{m/s}$",
+        "die Einzelwerte streuen um etwa $\\pm 0{,}1\\,\\mathrm{s}$, das Ergebnis ist also nicht genauer als etwa $\\pm 0{,}1\\,\\mathrm{m/s}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "EG",
+       "f": "Beim Abmessen der Messstrecke merkt niemand, dass beim Zollstock vorne $2\\,\\mathrm{cm}$ abgebrochen sind. Erläutere, wie sich das auf die berechnete Geschwindigkeit auswirkt.",
+       "e": [
+        "der Zollstock beginnt erst bei der Marke „$2\\,\\mathrm{cm}$“: Jede abgelesene Strecke ist um $2\\,\\mathrm{cm}$ zu groß",
+        "Beispiel: Abgelesen $2{,}00\\,\\mathrm{m}$, tatsächlich $1{,}98\\,\\mathrm{m}$",
+        "die berechnete Geschwindigkeit ist dadurch etwa $1\\,\\%$ zu groß",
+        "der Fehler geht immer in dieselbe Richtung, mehrmaliges Messen und Mitteln hilft nicht"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Zwei Gruppen messen dasselbe Spielzeugauto (etwa $0{,}5\\,\\mathrm{m/s}$): Gruppe A stoppt die Zeit auf $0{,}5\\,\\mathrm{m}$, Gruppe B auf $3\\,\\mathrm{m}$. Beurteile, welche Messung genauer ist.",
+       "e": [
+        "die Messung von Gruppe B ist genauer",
+        "die Ungenauigkeit beim Stoppen von etwa $0{,}2\\,\\mathrm{s}$ ist bei beiden gleich groß",
+        "A misst nur etwa $1\\,\\mathrm{s}$, der Fehler macht dort etwa $20\\,\\%$ aus",
+        "B misst etwa $6\\,\\mathrm{s}$, der Fehler macht nur etwa $3\\,\\%$ aus"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Gruppe erhält bei drei Durchgängen drei verschiedene Zeiten und sagt: „Unsere Messung ist falsch.“ Beurteile die Aussage.",
+       "e": [
+        "nicht unbedingt: Messwerte streuen immer etwas, z. B. wegen der Reaktionszeit",
+        "diese zufälligen Abweichungen gleichen sich im Mittelwert teilweise aus",
+        "bedenklich ist es erst, wenn ein Wert deutlich aus der Reihe fällt; dann nach der Ursache suchen und nachmessen",
+        "gleiche Werte bei jedem Durchgang wären eher verdächtig (z. B. zu grob abgelesen)"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Gruppe bestimmt die Geschwindigkeit eines Fußgängers und erhält $v = 14\\,\\mathrm{m/s}$. Deute dieses Ergebnis.",
+       "e": [
+        "das Ergebnis ist unplausibel: $14\\,\\mathrm{m/s} \\approx 50\\,\\mathrm{km/h}$, so schnell geht niemand",
+        "übliches Gehtempo: etwa $1{,}4\\,\\mathrm{m/s} \\approx 5\\,\\mathrm{km/h}$",
+        "vermutlich ein Rechen- oder Einheitenfehler, z. B. Komma verrutscht, Zentimeter statt Meter oder eine falsch notierte Zeit",
+        "Rechnung und Messwerte prüfen, gegebenenfalls nachmessen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Messung beurteilen",
+       "k": "FW",
+       "f": "Bei einem $100$-m-Lauf steht die Zeitnehmerin am Ziel und startet ihre Uhr erst, wenn sie den Startschuss hört. Beurteile, wie sich das auf die gemessene Geschwindigkeit auswirkt.",
+       "e": [
+        "der Schall braucht für $100\\,\\mathrm{m}$ etwa $\\frac{100\\,\\mathrm{m}}{340\\,\\mathrm{m/s}} \\approx 0{,}3\\,\\mathrm{s}$",
+        "die Uhr startet zu spät, die gemessene Zeit ist immer um etwa $0{,}3\\,\\mathrm{s}$ zu kurz",
+        "die berechnete Geschwindigkeit ist zu groß, z. B. bei $12{,}0\\,\\mathrm{s}$ Laufzeit $8{,}5\\,\\mathrm{m/s}$ statt $8{,}3\\,\\mathrm{m/s}$",
+        "Abhilfe: auf den Lichtblitz oder Rauch der Startpistole starten, Licht ist praktisch sofort da"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Eine gemessene Geschwindigkeit ist nie genau, deshalb kann man damit nichts sicher entscheiden.“",
+       "e": [
+        "so falsch: Jede Messung hat eine Ungenauigkeit, aber man kann abschätzen, wie groß sie ist",
+        "eine Entscheidung ist sicher, wenn der Unterschied größer ist als die Messungenauigkeit",
+        "Beispiel: Bei Geschwindigkeitskontrollen wird deshalb vom Messwert eine Toleranz abgezogen, bevor jemand bestraft wird",
+        "liegt der Unterschied innerhalb der Ungenauigkeit, muss man genauer messen"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Emma stoppt beim Start und beim Ziel jeweils etwas zu spät. Beurteile, wie sich das auf die gemessene Zeit auswirkt.",
+       "e": [
+        "sind beide Verzögerungen gleich groß, heben sie sich auf: Die gemessene Zeitspanne stimmt",
+        "meist sind sie aber verschieden: Den Start muss sie abwarten (Reaktionszeit), das Ziel sieht sie kommen und stoppt eher pünktlich",
+        "dann ist die gemessene Zeit zu kurz und die Geschwindigkeit zu groß",
+        "besser: Start und Ziel gleich behandeln, z. B. mit Anlauf, sodass auch das Überqueren der Startmarke vorhersehbar ist"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane, wie du vom Klassenfenster aus die Geschwindigkeit eines vorbeifahrenden Zuges bestimmst, ohne an die Gleise zu gehen.",
+       "e": [
+        "einen festen Punkt wählen (z. B. einen Mast) und die Zeit stoppen, die der Zug braucht, um vollständig daran vorbeizufahren",
+        "die Zuglänge abschätzen (z. B. Anzahl der Wagen mal Wagenlänge) und $v = \\frac{s}{t}$ berechnen, z. B. $\\frac{100\\,\\mathrm{m}}{4\\,\\mathrm{s}} = 25\\,\\mathrm{m/s} = 90\\,\\mathrm{km/h}$",
+        "alternativ: zwei Masten mit bekanntem Abstand (Karte) und die Zeit der Zugspitze von Mast zu Mast",
+        "Fehlerquellen: geschätzte Länge, schräger Blickwinkel, Reaktionszeit"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c5-a-x-1",
+       "art": "Experiment planen",
+       "k": "FW",
+       "f": "Begründe, warum die erste Marke A ein Stück unterhalb der Stelle liegt, an der ihr das Förmchen loslasst.",
+       "e": [
+        "direkt nach dem Loslassen wird das Förmchen erst schneller, die Bewegung ist beschleunigt",
+        "nach einer kurzen Strecke ist der Luftwiderstand so groß wie die Gewichtskraft, ab dann fällt es gleichförmig",
+        "gemessen werden soll nur dieser gleichförmige Teil",
+        "würde man ab der Hand messen, erhielte man eine kleinere Durchschnittsgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "c5-a-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe misst für die Strecke von A nach B die Zeiten $0{,}95\\,\\mathrm{s}$, $0{,}88\\,\\mathrm{s}$ und $1{,}40\\,\\mathrm{s}$. Beurteile diese Messreihe.",
+       "e": [
+        "der Wert $1{,}40\\,\\mathrm{s}$ fällt deutlich aus der Reihe",
+        "mögliche Ursachen: Förmchen ist gekippt oder seitlich abgetrieben, Uhr zu spät gestoppt",
+        "Mittelwert mit allen Werten etwa $1{,}08\\,\\mathrm{s}$, ohne den auffälligen Wert etwa $0{,}92\\,\\mathrm{s}$",
+        "den Wert nur weglassen, wenn eine Ursache erkennbar ist; besser nachmessen"
+       ]
+      },
+      {
+       "id": "c5-a-x-3",
+       "art": "Aussage beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe misst nur die Zeit von Marke A bis zum Boden und schließt daraus, dass das Förmchen gleichförmig fällt. Beurteile diesen Schluss.",
+       "e": [
+        "der Schluss ist mit dieser Messung nicht möglich",
+        "aus einer Strecke und einer Zeit erhält man nur eine Durchschnittsgeschwindigkeit",
+        "für die Prüfung braucht man eine Zwischenmarke: Gleiche Teilstrecken müssen gleiche Zeiten ergeben (doppelte Strecke, doppelte Zeit)",
+        "oder die Geschwindigkeit auf zwei Teilstrecken vergleichen"
+       ]
+      },
+      {
+       "id": "c5-a-x-4",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Ihr könntet die Fallzeit auch aus einem Zeitlupenvideo mit $240$ Bildern pro Sekunde bestimmen. Vergleiche dieses Verfahren mit dem Stoppen per Hand.",
+       "e": [
+        "Video: Die Zeit ergibt sich aus der Zahl der Bilder, ein Bild entspricht $\\frac{1}{240}\\,\\mathrm{s} \\approx 0{,}004\\,\\mathrm{s}$",
+        "keine Reaktionszeit, und man kann die Aufnahme mehrmals auswerten",
+        "nötig: Marken gut sichtbar im Bild, Kamera auf Höhe der Strecke (nicht schräg), Bilder sorgfältig zählen",
+        "Stoppuhr: schneller und einfacher, aber ungenauer (etwa $0{,}1$ bis $0{,}2\\,\\mathrm{s}$)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Diagramme und Bewegungsgesetz",
+   "titel": "t-s-Diagramme",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Der t-s-Graph einer gleichförmigen Bewegung ist eine Ursprungsgerade durch den Punkt $(5\\,\\mathrm{s} \\mid 20\\,\\mathrm{m})$. Bestimme die Geschwindigkeit.",
+       "e": [
+        "$v = 4\\,\\mathrm{m/s}$",
+        "Steigungsdreieck vom Ursprung bis zum Punkt: $v = \\frac{\\Delta s}{\\Delta t} = \\frac{20\\,\\mathrm{m}}{5\\,\\mathrm{s}} = 4\\,\\mathrm{m/s}$",
+        "die Steigung des t-s-Graphen ist die Geschwindigkeit"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum der t-s-Graph einer gleichförmigen Bewegung eine Gerade ist.",
+       "e": [
+        "gleichförmig heißt: In gleichen Zeitabschnitten werden gleiche Strecken zurückgelegt",
+        "der Ort nimmt deshalb in jeder Sekunde um denselben Betrag zu",
+        "die Punkte steigen gleichmäßig an, die Steigung ist überall gleich: eine Gerade",
+        "gleiche Steigung bedeutet gleiche Geschwindigkeit"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreibe, wie du das t-s-Diagramm für ein Fahrrad zeichnest, das $20\\,\\mathrm{s}$ lang mit $5\\,\\mathrm{m/s}$ vom Startpunkt wegfährt.",
+       "e": [
+        "Rechtsachse: Zeit $t$ in $\\mathrm{s}$ von $0$ bis $20\\,\\mathrm{s}$; Hochachse: Ort $s$ in $\\mathrm{m}$ von $0$ bis $100\\,\\mathrm{m}$",
+        "Punkte berechnen, z. B. $(0 \\mid 0)$, $(10\\,\\mathrm{s} \\mid 50\\,\\mathrm{m})$ und $(20\\,\\mathrm{s} \\mid 100\\,\\mathrm{m})$",
+        "Punkte eintragen und mit dem Lineal zu einer Geraden verbinden",
+        "Achsen mit Größe und Einheit beschriften, gleichmäßige Einteilung wählen"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Hund läuft $6\\,\\mathrm{s}$ lang mit $3\\,\\mathrm{m/s}$ von seiner Hütte weg. Gib zwei Punkte an, durch die sein t-s-Graph verläuft (Hütte als Nullpunkt).",
+       "e": [
+        "$(0 \\mid 0)$: zu Beginn ist der Hund an der Hütte",
+        "$(6\\,\\mathrm{s} \\mid 18\\,\\mathrm{m})$, weil $3\\,\\mathrm{m/s} \\cdot 6\\,\\mathrm{s} = 18\\,\\mathrm{m}$",
+        "jeder andere Punkt der Geraden geht auch, z. B. $(2\\,\\mathrm{s} \\mid 6\\,\\mathrm{m})$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein t-s-Graph ist eine Ursprungsgerade durch $(4\\,\\mathrm{s} \\mid 10\\,\\mathrm{m})$. Jan berechnet: $v = \\frac{4\\,\\mathrm{s}}{10\\,\\mathrm{m}} = 0{,}4\\,\\mathrm{m/s}$. Erläutere seinen Fehler.",
+       "e": [
+        "er hat Zeit durch Strecke geteilt, also den Kehrwert gebildet",
+        "die Einheit wäre dann $\\mathrm{s/m}$, nicht $\\mathrm{m/s}$",
+        "richtig: $v = \\frac{\\Delta s}{\\Delta t} = \\frac{10\\,\\mathrm{m}}{4\\,\\mathrm{s}} = 2{,}5\\,\\mathrm{m/s}$",
+        "Steigung = Änderung auf der Hochachse geteilt durch Änderung auf der Rechtsachse"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Messwerte für einen Wagen: $(0\\,\\mathrm{s} \\mid 0\\,\\mathrm{m})$, $(2\\,\\mathrm{s} \\mid 3{,}1\\,\\mathrm{m})$, $(4\\,\\mathrm{s} \\mid 5{,}9\\,\\mathrm{m})$, $(6\\,\\mathrm{s} \\mid 9{,}0\\,\\mathrm{m})$. Deute diese Messwerte.",
+       "e": [
+        "die Punkte liegen fast, aber nicht genau auf einer Ursprungsgeraden",
+        "die kleinen Abweichungen sind Messfehler; die Bewegung ist im Rahmen der Messgenauigkeit gleichförmig",
+        "man zeichnet eine Gerade möglichst mittig durch die Punkte, statt die Punkte zu verbinden",
+        "aus der Geraden: $v \\approx \\frac{9{,}0\\,\\mathrm{m}}{6\\,\\mathrm{s}} = 1{,}5\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Der t-s-Graph eines Wanderers ist eine Gerade durch $(10\\,\\mathrm{min} \\mid 1{,}4\\,\\mathrm{km})$ und $(40\\,\\mathrm{min} \\mid 3{,}8\\,\\mathrm{km})$. Bestimme seine Geschwindigkeit in $\\mathrm{km/h}$.",
+       "e": [
+        "$v = 4{,}8\\,\\mathrm{km/h}$",
+        "Steigungsdreieck zwischen den beiden Punkten: $\\Delta s = 2{,}4\\,\\mathrm{km}$, $\\Delta t = 30\\,\\mathrm{min} = 0{,}5\\,\\mathrm{h}$",
+        "$v = \\frac{2{,}4\\,\\mathrm{km}}{0{,}5\\,\\mathrm{h}} = 4{,}8\\,\\mathrm{km/h}$",
+        "nicht $\\frac{3{,}8\\,\\mathrm{km}}{40\\,\\mathrm{min}}$ rechnen: Die Gerade geht nicht durch den Ursprung"
+       ],
+       "fv": "„Ich teile einfach den Ort durch die Zeit eines Punktes.“"
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein t-s-Graph ist eine Ursprungsgerade durch $(8\\,\\mathrm{s} \\mid 40\\,\\mathrm{m})$. Beschreibe, wie der Graph aussieht, wenn derselbe Körper nur halb so schnell fährt.",
+       "e": [
+        "wieder eine Ursprungsgerade, aber nur halb so steil",
+        "$v = 5\\,\\mathrm{m/s}$ wird zu $2{,}5\\,\\mathrm{m/s}$",
+        "sie geht durch $(8\\,\\mathrm{s} \\mid 20\\,\\mathrm{m})$ und erreicht $40\\,\\mathrm{m}$ erst bei $16\\,\\mathrm{s}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Anna und Ben zeichnen dieselbe Bewegung in ein t-s-Diagramm. Bei Anna ist die Gerade viel steiler als bei Ben. Beurteile Annas Aussage: „Bei mir ist die Bewegung schneller.“",
+       "e": [
+        "falsch: Beide haben dieselbe Bewegung dargestellt, also dieselbe Geschwindigkeit",
+        "wie steil die Gerade auf dem Papier aussieht, hängt von der Einteilung der Achsen ab",
+        "die Geschwindigkeit bestimmt man mit Einheiten aus $\\frac{\\Delta s}{\\Delta t}$, nicht aus dem Winkel im Bild",
+        "nur im selben Diagramm (gleiche Achsen) kann man Steigungen mit dem Auge vergleichen"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteile die Regel „Je steiler der Graph, desto schneller der Körper“ für ein Diagramm, in dem die Zeit nach oben und der Ort nach rechts aufgetragen ist.",
+       "e": [
+        "dort gilt die Regel umgekehrt: Je steiler der Graph, desto langsamer der Körper",
+        "die Steigung ist dann $\\frac{\\Delta t}{\\Delta s}$, also die Zeit pro Meter",
+        "ein schneller Körper braucht für einen Meter wenig Zeit, sein Graph ist flach",
+        "Regeln zum Ablesen gelten nur zusammen mit der vereinbarten Achsenlage (bei uns: Zeit nach rechts, Ort nach oben)"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Untersuche, ob der t-s-Graph einer Bewegung senkrecht verlaufen kann.",
+       "e": [
+        "nein: Senkrecht hieße, der Körper wäre zur selben Zeit an vielen Orten",
+        "er würde eine Strecke in null Zeit zurücklegen, das wäre eine unendlich große Geschwindigkeit",
+        "je schneller ein Körper, desto steiler der Graph, aber nie ganz senkrecht",
+        "waagerecht ist dagegen möglich: Der Körper ruht"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Begründe, dass man an einer Geraden im t-s-Diagramm mit jedem beliebigen Steigungsdreieck dieselbe Geschwindigkeit erhält.",
+       "e": [
+        "bei einer Geraden ändert sich der Ort in gleichen Zeitabschnitten immer um gleich viel",
+        "ein doppelt so langes Dreieck hat auch einen doppelt so hohen Anstieg, der Quotient $\\frac{\\Delta s}{\\Delta t}$ bleibt gleich",
+        "die Dreiecke haben dieselbe Form, sie sind nur verschieden groß",
+        "praktisch: große Dreiecke wählen, weil sich dann Ablesefehler weniger auswirken"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Diagramme und Bewegungsgesetz",
+   "titel": "Bewegungsgesetz s(t) = v · t + s₀",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Für eine Radfahrerin gilt $s(t) = 6\\,\\mathrm{m/s} \\cdot t + 150\\,\\mathrm{m}$, wobei $s$ der Ort ab dem Ortsschild ist. Erläutere die Bedeutung von $6\\,\\mathrm{m/s}$ und $150\\,\\mathrm{m}$.",
+       "e": [
+        "$v = 6\\,\\mathrm{m/s}$: Sie fährt gleichförmig und entfernt sich in jeder Sekunde $6\\,\\mathrm{m}$ weiter vom Ortsschild",
+        "$s_0 = 150\\,\\mathrm{m}$: Zur Zeit $t = 0$ ist sie schon $150\\,\\mathrm{m}$ hinter dem Ortsschild (Startort)",
+        "z. B. nach $10\\,\\mathrm{s}$: $s(10\\,\\mathrm{s}) = 60\\,\\mathrm{m} + 150\\,\\mathrm{m} = 210\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Ein Schwimmer ist bei $t = 0$ schon $10\\,\\mathrm{m}$ vom Startblock entfernt und schwimmt gleichförmig mit $1{,}6\\,\\mathrm{m/s}$ weiter. Gib das Bewegungsgesetz an.",
+       "e": [
+        "$s(t) = 1{,}6\\,\\mathrm{m/s} \\cdot t + 10\\,\\mathrm{m}$",
+        "$v = 1{,}6\\,\\mathrm{m/s}$ ist die Steigung, $s_0 = 10\\,\\mathrm{m}$ der Startort",
+        "Kontrolle: Nach $25\\,\\mathrm{s}$ ist er bei $s = 40\\,\\mathrm{m} + 10\\,\\mathrm{m} = 50\\,\\mathrm{m}$, am Ende einer $50$-m-Bahn"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Ein t-s-Graph ist eine Gerade, die bei $t = 0$ bei $40\\,\\mathrm{m}$ beginnt und nach $10\\,\\mathrm{s}$ die Rechtsachse erreicht. Gib das Bewegungsgesetz an.",
+       "e": [
+        "$s(t) = -4\\,\\mathrm{m/s} \\cdot t + 40\\,\\mathrm{m}$",
+        "Startort an der Hochachse: $s_0 = 40\\,\\mathrm{m}$",
+        "Steigung: $v = \\frac{0\\,\\mathrm{m} - 40\\,\\mathrm{m}}{10\\,\\mathrm{s}} = -4\\,\\mathrm{m/s}$",
+        "negativ, weil der Körper auf den Nullpunkt zufährt"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Umkehrung",
+       "k": "K",
+       "f": "Beschreibe eine Alltagssituation, die zum Bewegungsgesetz $s(t) = -2\\,\\mathrm{m/s} \\cdot t + 50\\,\\mathrm{m}$ passt.",
+       "e": [
+        "z. B. eine Joggerin, die $50\\,\\mathrm{m}$ vor dem Schultor ist und mit $2\\,\\mathrm{m/s}$ darauf zuläuft (Schultor als Nullpunkt)",
+        "$s_0 = 50\\,\\mathrm{m}$: Abstand zum Nullpunkt bei $t = 0$",
+        "$v = -2\\,\\mathrm{m/s}$: Sie bewegt sich mit $2\\,\\mathrm{m/s}$ gegen die positive Richtung, der Abstand wird kleiner",
+        "nach $25\\,\\mathrm{s}$ ist sie am Nullpunkt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Auto ist bei $t = 0$ schon $2\\,\\mathrm{km}$ hinter dem Ortsschild und fährt mit $72\\,\\mathrm{km/h}$ weiter. Paul schreibt $s(t) = 72 \\cdot t + 2$ und erhält für $t = 10\\,\\mathrm{s}$ den Ort $722$. Erläutere seinen Fehler.",
+       "e": [
+        "er hat Einheiten gemischt: Geschwindigkeit in $\\mathrm{km/h}$, Zeit in Sekunden",
+        "vorher einheitlich umrechnen: $72\\,\\mathrm{km/h} = 20\\,\\mathrm{m/s}$, $2\\,\\mathrm{km} = 2\\,000\\,\\mathrm{m}$",
+        "$s(t) = 20\\,\\mathrm{m/s} \\cdot t + 2\\,000\\,\\mathrm{m}$, also $s(10\\,\\mathrm{s}) = 2\\,200\\,\\mathrm{m}$",
+        "Einheiten im Gesetz mitschreiben verhindert den Fehler"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Für ein Containerschiff gilt $s(t) = 5\\,\\mathrm{m/s} \\cdot t + 800\\,\\mathrm{m}$ (Ort ab der Hafeneinfahrt). Bestimme, wo das Schiff $2\\,\\mathrm{min}$ vor dem Zeitpunkt $t = 0$ war.",
+       "e": [
+        "$200\\,\\mathrm{m}$ hinter der Hafeneinfahrt",
+        "$2\\,\\mathrm{min}$ vorher heißt $t = -120\\,\\mathrm{s}$",
+        "$s(-120\\,\\mathrm{s}) = 5\\,\\mathrm{m/s} \\cdot (-120\\,\\mathrm{s}) + 800\\,\\mathrm{m} = 200\\,\\mathrm{m}$",
+        "das Gesetz gilt auch für negative Zeiten, solange das Schiff schon gleichförmig fuhr (an der Einfahrt war es bei $t = -160\\,\\mathrm{s}$)"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beschreibe das t-s-Diagramm und das t-v-Diagramm zum Gesetz $s(t) = -3\\,\\mathrm{m/s} \\cdot t + 90\\,\\mathrm{m}$ für die ersten $30\\,\\mathrm{s}$.",
+       "e": [
+        "t-s-Diagramm: fallende Gerade von $(0 \\mid 90\\,\\mathrm{m})$ bis $(30\\,\\mathrm{s} \\mid 0)$",
+        "t-v-Diagramm: waagerechte Linie bei $v = -3\\,\\mathrm{m/s}$, also unterhalb der Rechtsachse",
+        "beide zeigen eine gleichförmige Bewegung auf den Nullpunkt zu"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründe, warum man aus dem t-v-Diagramm einer gleichförmigen Bewegung allein das Bewegungsgesetz nicht aufstellen kann.",
+       "e": [
+        "das t-v-Diagramm liefert nur die Geschwindigkeit $v$ (Höhe der waagerechten Linie)",
+        "der Startort $s_0$ ist darin nicht zu sehen",
+        "Beispiel: $s(t) = 2\\,\\mathrm{m/s} \\cdot t + 10\\,\\mathrm{m}$ und $s(t) = 2\\,\\mathrm{m/s} \\cdot t + 30\\,\\mathrm{m}$ haben dasselbe t-v-Diagramm",
+        "man braucht zusätzlich einen Ort zu einer bekannten Zeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteile die Aussage: „Für einen ruhenden Körper gibt es kein Bewegungsgesetz.“",
+       "e": [
+        "falsch: Ruhe ist der Sonderfall $v = 0$",
+        "dann gilt $s(t) = 0 \\cdot t + s_0 = s_0$, der Ort bleibt immer gleich",
+        "t-s-Diagramm: waagerechte Gerade bei $s_0$; t-v-Diagramm: Linie auf der Rechtsachse",
+        "das Gesetz der gleichförmigen Bewegung schließt die Ruhe also ein"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Für einen Aufzug in einem $60\\,\\mathrm{m}$ hohen Gebäude wird $s(t) = 2\\,\\mathrm{m/s} \\cdot t$ angegeben ($s$ = Höhe über dem Erdgeschoss). Beurteile, für welche Zeiten dieses Gesetz die Bewegung beschreibt.",
+       "e": [
+        "höchstens von $t = 0$ bis $t = 30\\,\\mathrm{s}$, dann wäre das Dach erreicht",
+        "genau genommen nur in der Mitte der Fahrt: Beim Anfahren und Abbremsen ist die Bewegung beschleunigt",
+        "für $t < 0$ stand der Aufzug im Erdgeschoss, das Gesetz würde fälschlich einen Ort unter dem Erdgeschoss liefern",
+        "ein Bewegungsgesetz gilt nur in dem Zeitraum, in dem die Bewegung wirklich gleichförmig ist"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Ein Bewegungsgesetz enthält mehr Information als eine Wertetabelle.“",
+       "e": [
+        "für gleichförmige Bewegungen meist richtig: Das Gesetz liefert den Ort zu jeder Zeit, auch zwischen den Tabellenwerten und für Vorhersagen",
+        "es ist kurz und zeigt $v$ und $s_0$ direkt",
+        "aber: Das Gesetz setzt voraus, dass die Bewegung gleichförmig ist; eine Tabelle mit Messwerten gilt auch für unregelmäßige Bewegungen",
+        "aus einer Tabelle kann man prüfen, ob ein Gesetz überhaupt passt"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Eine negative Geschwindigkeit gibt es nicht, ein Tacho zeigt nie etwas Negatives an.“",
+       "e": [
+        "der Tacho zeigt nur, wie schnell man fährt, nicht in welche Richtung",
+        "im Bewegungsgesetz gibt das Vorzeichen von $v$ die Richtung an: negativ heißt entgegen der festgelegten positiven Richtung",
+        "ohne Minuszeichen würde der Ort bei einer Rückfahrt im Gesetz zunehmen statt abnehmen",
+        "welche Richtung positiv ist, legt man selbst fest; dieselbe Fahrt kann also positive oder negative Geschwindigkeit haben"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Diagramme und Bewegungsgesetz",
+   "titel": "Zusammengesetzte Bewegungen und Durchschnittsgeschwindigkeit",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Der t-s-Graph eines Schulwegs steigt von $(0 \\mid 0)$ gerade bis $(5\\,\\mathrm{min} \\mid 1\\,200\\,\\mathrm{m})$, verläuft bis $8\\,\\mathrm{min}$ waagerecht und steigt dann gerade bis $(12\\,\\mathrm{min} \\mid 2\\,000\\,\\mathrm{m})$. Beschreibe die Bewegung.",
+       "e": [
+        "erster Abschnitt: $1\\,200\\,\\mathrm{m}$ in $5\\,\\mathrm{min}$, also $4\\,\\mathrm{m/s} = 14{,}4\\,\\mathrm{km/h}$ (z. B. mit dem Rad)",
+        "von $5$ bis $8\\,\\mathrm{min}$: Halt, z. B. an einer Ampel oder Schranke ($v = 0$)",
+        "letzter Abschnitt: $800\\,\\mathrm{m}$ in $4\\,\\mathrm{min}$, also etwa $3{,}3\\,\\mathrm{m/s} = 12\\,\\mathrm{km/h}$, etwas langsamer",
+        "alle Fahrabschnitte sind im Modell gleichförmig"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erläutere den Unterschied zwischen der Durchschnittsgeschwindigkeit einer Fahrt und der Geschwindigkeit, die der Tacho anzeigt.",
+       "e": [
+        "Durchschnittsgeschwindigkeit: gesamte Strecke geteilt durch gesamte Zeit, Pausen eingeschlossen",
+        "Tacho: Geschwindigkeit in diesem Moment",
+        "während der Fahrt kann der Tacho mehr oder weniger als den Durchschnitt anzeigen, bei Halten null",
+        "nur bei einer gleichförmigen Bewegung ohne Pause stimmen beide überein"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Wanderer ist $3\\,\\mathrm{h}$ lang gegangen, hat zusätzlich $30\\,\\mathrm{min}$ Pause gemacht und insgesamt $14\\,\\mathrm{km}$ zurückgelegt. Berechne seine Durchschnittsgeschwindigkeit.",
+       "e": [
+        "$v = 4\\,\\mathrm{km/h}$",
+        "gesamte Zeit mit Pause: $3{,}5\\,\\mathrm{h}$",
+        "$v = \\frac{14\\,\\mathrm{km}}{3{,}5\\,\\mathrm{h}} = 4\\,\\mathrm{km/h}$",
+        "beim Gehen selbst war er schneller: $\\frac{14\\,\\mathrm{km}}{3\\,\\mathrm{h}} \\approx 4{,}7\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutere, was ein Knick im t-s-Graphen einer zusammengesetzten Bewegung bedeutet.",
+       "e": [
+        "an einem Knick ändert sich die Steigung, also die Geschwindigkeit",
+        "wird der Graph steiler, wird der Körper schneller; wird er flacher, langsamer",
+        "waagerecht nach dem Knick: Der Körper hält an; fallend: Er bewegt sich zurück",
+        "im Modell ändert sich die Geschwindigkeit am Knick sprunghaft, in Wirklichkeit dauert das Abbremsen oder Anfahren etwas"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Lukas fährt $20\\,\\mathrm{min}$ lang mit $30\\,\\mathrm{km/h}$ und danach $40\\,\\mathrm{min}$ lang mit $15\\,\\mathrm{km/h}$. Er rechnet als Durchschnittsgeschwindigkeit $\\frac{30 + 15}{2}\\,\\mathrm{km/h} = 22{,}5\\,\\mathrm{km/h}$. Erläutere seinen Fehler.",
+       "e": [
+        "der Mittelwert der Geschwindigkeiten berücksichtigt nicht, dass er doppelt so lange langsam fährt",
+        "Strecken: $30\\,\\mathrm{km/h} \\cdot \\frac{1}{3}\\,\\mathrm{h} = 10\\,\\mathrm{km}$ und $15\\,\\mathrm{km/h} \\cdot \\frac{2}{3}\\,\\mathrm{h} = 10\\,\\mathrm{km}$",
+        "richtig: $\\frac{20\\,\\mathrm{km}}{1\\,\\mathrm{h}} = 20\\,\\mathrm{km/h}$",
+        "der langsame Abschnitt zählt stärker, weil er länger dauert"
+       ],
+       "fv": "„Die Durchschnittsgeschwindigkeit ist der Mittelwert der Geschwindigkeiten.“"
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Radgruppe will eine $60\\,\\mathrm{km}$ lange Tour einschließlich einer Stunde Pause in $5\\,\\mathrm{h}$ schaffen. Bestimme, wie schnell sie beim Fahren sein muss.",
+       "e": [
+        "$15\\,\\mathrm{km/h}$",
+        "reine Fahrzeit: $5\\,\\mathrm{h} - 1\\,\\mathrm{h} = 4\\,\\mathrm{h}$",
+        "$v = \\frac{60\\,\\mathrm{km}}{4\\,\\mathrm{h}} = 15\\,\\mathrm{km/h}$",
+        "die Durchschnittsgeschwindigkeit mit Pause beträgt nur $12\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Joggerin läuft $10\\,\\mathrm{min}$ lang mit $3\\,\\mathrm{m/s}$ von zu Hause weg, dehnt sich $2\\,\\mathrm{min}$ lang und läuft dann mit $2{,}5\\,\\mathrm{m/s}$ zurück. Beschreibe den t-s-Graphen.",
+       "e": [
+        "steigende Gerade von $(0 \\mid 0)$ bis $(10\\,\\mathrm{min} \\mid 1\\,800\\,\\mathrm{m})$",
+        "waagerechtes Stück bis $12\\,\\mathrm{min}$",
+        "fallende Gerade, etwas flacher als der Anstieg, bis $(24\\,\\mathrm{min} \\mid 0)$, denn der Rückweg dauert $\\frac{1\\,800\\,\\mathrm{m}}{2{,}5\\,\\mathrm{m/s}} = 720\\,\\mathrm{s} = 12\\,\\mathrm{min}$"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine Fahrrad-App zeigt nach einer Tour „Ø 18 km/h, max. 42 km/h“. Deute die beiden Angaben.",
+       "e": [
+        "$18\\,\\mathrm{km/h}$ ist die Durchschnittsgeschwindigkeit: gesamte Strecke durch Zeit",
+        "$42\\,\\mathrm{km/h}$ war die größte Geschwindigkeit in einem Moment, z. B. bei einer Abfahrt",
+        "die Fahrt war also nicht gleichförmig, es gab schnellere und langsamere Abschnitte",
+        "viele Apps zählen Pausen nicht mit; dann ist die Durchschnittsgeschwindigkeit mit Pausen noch kleiner"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Begründe, warum der Mittelwert zweier Geschwindigkeiten die Durchschnittsgeschwindigkeit richtig liefert, wenn beide Abschnitte gleich lange dauern.",
+       "e": [
+        "bei gleicher Dauer $t$ sind die Strecken $v_1 \\cdot t$ und $v_2 \\cdot t$",
+        "Durchschnitt: $\\frac{v_1 \\cdot t + v_2 \\cdot t}{2t} = \\frac{v_1 + v_2}{2}$, also genau der Mittelwert",
+        "dauert ein Abschnitt länger, zählt seine Geschwindigkeit stärker, der Mittelwert passt nicht mehr",
+        "Beispiel: $1\\,\\mathrm{h}$ mit $10\\,\\mathrm{km/h}$ und $1\\,\\mathrm{h}$ mit $20\\,\\mathrm{km/h}$ ergibt $30\\,\\mathrm{km}$ in $2\\,\\mathrm{h}$, also $15\\,\\mathrm{km/h}$"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteile die Aussage: „Die Durchschnittsgeschwindigkeit liegt immer zwischen der kleinsten und der größten Geschwindigkeit während der Fahrt.“",
+       "e": [
+        "richtig",
+        "wäre man immer mit der größten Geschwindigkeit gefahren, hätte man in derselben Zeit die größte Strecke geschafft; mehr geht nicht",
+        "entsprechend kann der Durchschnitt nicht unter der kleinsten Geschwindigkeit liegen",
+        "zählen Pausen mit, ist die kleinste Geschwindigkeit null; wo genau der Durchschnitt liegt, hängt davon ab, wie lange man wie schnell war"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Ein Regionalzug braucht für $60\\,\\mathrm{km}$ eine Stunde und hält unterwegs an acht Bahnhöfen; zwischen den Halten fährt er bis zu $140\\,\\mathrm{km/h}$. Beurteile die Forderung: „Damit er schneller ankommt, muss er eine höhere Höchstgeschwindigkeit bekommen.“",
+       "e": [
+        "die Durchschnittsgeschwindigkeit ($60\\,\\mathrm{km/h}$) liegt weit unter der Höchstgeschwindigkeit: Viel Zeit geht für Halte, Anfahren und Bremsen verloren",
+        "eine höhere Höchstgeschwindigkeit hilft nur auf den Abschnitten, auf denen er sie auch erreicht",
+        "Beispiel: $30\\,\\mathrm{km}$ mit $160$ statt $140\\,\\mathrm{km/h}$ sparen nur knapp $2\\,\\mathrm{min}$",
+        "kürzere Haltezeiten oder weniger Halte bringen oft mehr, nützen aber nicht allen Fahrgästen"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "EG",
+       "f": "Beurteile die Aussage: „Im t-s-Diagramm ist die Durchschnittsgeschwindigkeit die Steigung der Strecke vom Anfangspunkt zum Endpunkt des Graphen.“",
+       "e": [
+        "richtig, wenn sich der Körper nur in eine Richtung bewegt: Dann ist die Ortsänderung gleich der zurückgelegten Strecke",
+        "falsch bei Hin- und Rückweg: Endet der Graph wieder beim Startort, hat die Verbindungsstrecke die Steigung null",
+        "die Durchschnittsgeschwindigkeit ist aber gesamte Strecke durch gesamte Zeit und damit nicht null",
+        "dann muss man die Strecken der einzelnen Abschnitte addieren"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Bewegungen modellieren",
+   "titel": "Überholen und Entgegenkommen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründe, warum man zum Bestimmen eines Treffpunkts die beiden Bewegungsgesetze gleichsetzt.",
+       "e": [
+        "treffen heißt: zur selben Zeit am selben Ort",
+        "gesucht ist also die Zeit $t$, zu der $s_A(t) = s_B(t)$ gilt",
+        "die Gleichung nach $t$ auflösen liefert den Zeitpunkt des Treffens",
+        "diesen Zeitpunkt in eines der beiden Gesetze einsetzen liefert den Treffpunkt"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Zwei Fahrzeuge kommen sich entgegen. Beschreibe, wie du für das zweite Fahrzeug das Bewegungsgesetz aufstellst.",
+       "e": [
+        "einen gemeinsamen Nullpunkt wählen, z. B. den Startort des ersten Fahrzeugs, und dessen Fahrtrichtung als positiv festlegen",
+        "Startort des zweiten Fahrzeugs: sein Abstand vom Nullpunkt bei $t = 0$, also $s_0 > 0$",
+        "es fährt gegen die positive Richtung, seine Geschwindigkeit bekommt ein Minuszeichen",
+        "vorher beide Geschwindigkeiten in dieselbe Einheit umrechnen"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Im t-s-Diagramm ist A eine Ursprungsgerade, B beginnt bei $300\\,\\mathrm{m}$ und steigt flacher an. Beide Geraden schneiden sich bei $(60\\,\\mathrm{s} \\mid 600\\,\\mathrm{m})$. Gib an, was die Graphen über die Bewegungen aussagen.",
+       "e": [
+        "B hat $300\\,\\mathrm{m}$ Vorsprung, A ist schneller",
+        "A holt B nach $60\\,\\mathrm{s}$ ein, $600\\,\\mathrm{m}$ vom Startort von A entfernt",
+        "$v_A = \\frac{600\\,\\mathrm{m}}{60\\,\\mathrm{s}} = 10\\,\\mathrm{m/s}$, $v_B = \\frac{300\\,\\mathrm{m}}{60\\,\\mathrm{s}} = 5\\,\\mathrm{m/s}$",
+        "danach liegt der Graph von A oberhalb: A ist vorn"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Zwei Kajaks sind $900\\,\\mathrm{m}$ voneinander entfernt und fahren mit $4\\,\\mathrm{m/s}$ und $5\\,\\mathrm{m/s}$ aufeinander zu. Bestimme, nach welcher Zeit sie sich treffen.",
+       "e": [
+        "nach $100\\,\\mathrm{s}$",
+        "der Abstand wird in jeder Sekunde um $4\\,\\mathrm{m} + 5\\,\\mathrm{m} = 9\\,\\mathrm{m}$ kleiner: $\\frac{900\\,\\mathrm{m}}{9\\,\\mathrm{m/s}} = 100\\,\\mathrm{s}$",
+        "mit Gesetzen: $4\\,\\mathrm{m/s} \\cdot t = -5\\,\\mathrm{m/s} \\cdot t + 900\\,\\mathrm{m}$",
+        "Treffpunkt: $400\\,\\mathrm{m}$ vom Start des langsameren Kajaks"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Radfahrer fährt um 8:00 Uhr mit $5\\,\\mathrm{m/s}$ los, seine Schwester folgt ihm $2\\,\\mathrm{min}$ später mit $7\\,\\mathrm{m/s}$. Finn setzt für das Einholen $5 \\cdot t = 7 \\cdot t$ an. Erläutere seinen Fehler.",
+       "e": [
+        "er hat den Vorsprung vergessen; seine Gleichung hat nur die Lösung $t = 0$",
+        "in $2\\,\\mathrm{min} = 120\\,\\mathrm{s}$ fährt der Bruder $600\\,\\mathrm{m}$ voraus",
+        "richtig (Zeit ab dem Start der Schwester): $7 \\cdot t = 5 \\cdot t + 600$, also $t = 300\\,\\mathrm{s} = 5\\,\\mathrm{min}$",
+        "sie holt ihn um 8:07 Uhr ein, $2\\,100\\,\\mathrm{m}$ vom Start entfernt"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Zwei Dörfer liegen $12\\,\\mathrm{km}$ auseinander. Um 9:00 Uhr fährt ein Radfahrer mit $18\\,\\mathrm{km/h}$ los, um 9:10 Uhr läuft ihm vom anderen Dorf eine Joggerin mit $9\\,\\mathrm{km/h}$ entgegen. Bestimme, wann und wo sie sich treffen.",
+       "e": [
+        "um 9:30 Uhr, $9\\,\\mathrm{km}$ vom Startdorf des Radfahrers",
+        "bis 9:10 Uhr fährt der Radfahrer $18\\,\\mathrm{km/h} \\cdot \\frac{1}{6}\\,\\mathrm{h} = 3\\,\\mathrm{km}$, es bleiben $9\\,\\mathrm{km}$",
+        "ab dann nähern sie sich mit $18 + 9 = 27\\,\\mathrm{km/h}$: $\\frac{9\\,\\mathrm{km}}{27\\,\\mathrm{km/h}} = \\frac{1}{3}\\,\\mathrm{h} = 20\\,\\mathrm{min}$",
+        "Kontrolle: Die Joggerin läuft in $20\\,\\mathrm{min}$ genau $3\\,\\mathrm{km}$, $12 - 3 = 9$"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteile die Aussage: „Wenn zwei aufeinander zufahren, treffen sie sich in der Mitte.“",
+       "e": [
+        "nur richtig, wenn beide gleichzeitig losfahren und gleich schnell sind",
+        "sonst liegt der Treffpunkt näher am Startort des Langsameren bzw. des später Startenden",
+        "Beispiel: $800\\,\\mathrm{m}$ Abstand, $2\\,\\mathrm{m/s}$ und $6\\,\\mathrm{m/s}$: Treffen nach $100\\,\\mathrm{s}$, nur $200\\,\\mathrm{m}$ vom Start des Langsameren",
+        "die Strecken bis zum Treffpunkt stehen im Verhältnis der Geschwindigkeiten"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Mann geht mit $1{,}5\\,\\mathrm{m/s}$ und hat $60\\,\\mathrm{m}$ Vorsprung vor seinem Hund. Bestimme, wie schnell der Hund laufen muss, um ihn nach $20\\,\\mathrm{s}$ einzuholen.",
+       "e": [
+        "$4{,}5\\,\\mathrm{m/s}$",
+        "in $20\\,\\mathrm{s}$ kommt der Mann bis $60\\,\\mathrm{m} + 1{,}5\\,\\mathrm{m/s} \\cdot 20\\,\\mathrm{s} = 90\\,\\mathrm{m}$",
+        "der Hund muss in $20\\,\\mathrm{s}$ diese $90\\,\\mathrm{m}$ laufen: $v = \\frac{90\\,\\mathrm{m}}{20\\,\\mathrm{s}} = 4{,}5\\,\\mathrm{m/s}$",
+        "oder: Er muss pro Sekunde $\\frac{60\\,\\mathrm{m}}{20\\,\\mathrm{s}} = 3\\,\\mathrm{m/s}$ aufholen, also $1{,}5 + 3 = 4{,}5\\,\\mathrm{m/s}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beim Gleichsetzen zweier Bewegungsgesetze erhält eine Schülerin $0 \\cdot t = 200\\,\\mathrm{m}$. Deute dieses Ergebnis.",
+       "e": [
+        "die Gleichung hat keine Lösung: Die beiden treffen sich nie",
+        "$0 \\cdot t$ entsteht, weil beide dieselbe Geschwindigkeit haben",
+        "im t-s-Diagramm: zwei parallele Geraden, die sich nicht schneiden",
+        "der Abstand bleibt immer $200\\,\\mathrm{m}$; bei $0 \\cdot t = 0$ wären sie dagegen ständig am selben Ort"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Begründe, dass sich zwei Fahrzeuge bei gleichem Abstand schneller treffen, wenn sie aufeinander zufahren, als wenn das schnellere das langsamere einholen muss.",
+       "e": [
+        "beim Entgegenkommen nimmt der Abstand pro Sekunde um die Summe der Geschwindigkeiten ab",
+        "beim Einholen nur um die Differenz",
+        "die Summe ist immer größer als die Differenz, also wird der Abstand schneller null",
+        "Beispiel: $600\\,\\mathrm{m}$, $8\\,\\mathrm{m/s}$ und $6\\,\\mathrm{m/s}$: entgegen etwa $43\\,\\mathrm{s}$, einholen $300\\,\\mathrm{s}$"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Plane einen Versuch mit zwei Spielzeugautos verschiedener Geschwindigkeit, mit dem du einen berechneten Überholpunkt überprüfst.",
+       "e": [
+        "zuerst die Geschwindigkeit jedes Autos einzeln messen ($v = \\frac{s}{t}$, mehrmals)",
+        "dem langsameren Auto einen Vorsprung geben, Überholpunkt mit Bewegungsgesetzen berechnen und markieren",
+        "beide gleichzeitig starten (mit Anlauf, damit sie gleichförmig fahren) und beobachten, wo überholt wird",
+        "Abweichungen deuten: Anfahren, ungleichmäßige Geschwindigkeit, nicht gleichzeitiger Start"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "B",
+       "f": "Bei einem Lauf über $200\\,\\mathrm{m}$ startet B mit $50\\,\\mathrm{m}$ Vorsprung und läuft $5\\,\\mathrm{m/s}$, A läuft $6\\,\\mathrm{m/s}$. Beurteile die Aussage: „Der Schnellere gewinnt immer.“",
+       "e": [
+        "hier gewinnt B: B braucht für die restlichen $150\\,\\mathrm{m}$ nur $30\\,\\mathrm{s}$, A für $200\\,\\mathrm{m}$ etwa $33\\,\\mathrm{s}$",
+        "rechnerisch würde A den Läufer B erst nach $50\\,\\mathrm{s}$ bei $300\\,\\mathrm{m}$ einholen",
+        "dieser Treffpunkt liegt hinter dem Ziel, er hat für das Rennen keine Bedeutung",
+        "ein berechneter Treffpunkt muss immer mit der Situation abgeglichen werden"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

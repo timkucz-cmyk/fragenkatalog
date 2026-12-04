@@ -1,0 +1,2122 @@
+{
+ "fach": "physik",
+ "stufe": "q2",
+ "titel": "Quantenmechanisches Atommodell",
+ "quelle": "Lerntheke q2/atommodell (Checkliste)",
+ "niveaus": [
+  "gN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Photonen: Energie, Frequenz, Wellenlänge",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Bedeutung der Gleichung $E_{Ph}=h\\cdot f$ für das Licht einer Lampe.",
+       "e": [
+        "Licht besteht aus Photonen; jedes Photon trägt die Energie $E_{Ph}=h\\cdot f$",
+        "die Energie eines Photons hängt nur von der Frequenz (Farbe) ab; $h=6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}$ ist das Planck’sche Wirkungsquantum",
+        "eine hellere Lampe derselben Farbe sendet mehr Photonen pro Sekunde aus, nicht energiereichere",
+        "mit $c=\\lambda\\cdot f$ gilt auch $E_{Ph}=\\frac{h\\cdot c}{\\lambda}$: größere Wellenlänge, kleinere Photonenenergie"
+       ]
+      },
+      {
+       "id": "g1-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum UV-Licht einen Sonnenbrand auslösen kann, sichtbares Licht gleicher Intensität dagegen nicht.",
+       "e": [
+        "ein UV-Photon hat mehr Energie als jedes Photon des sichtbaren Lichts, z. B. $300\\,\\mathrm{nm}$: $E_{Ph}\\approx4{,}1\\,\\mathrm{eV}$, sichtbar höchstens etwa $3{,}3\\,\\mathrm{eV}$",
+        "ein einzelnes UV-Photon reicht, um ein Molekül in der Haut (z. B. die DNA) zu verändern",
+        "jedes Photon gibt seine Energie einzeln ab; die Energien vieler energiearmer Photonen addieren sich nicht",
+        "größere Intensität bedeutet nur mehr Photonen, nicht energiereichere"
+       ]
+      },
+      {
+       "id": "g1-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Geben Sie den Bereich der Photonenenergien des sichtbaren Lichts ($380\\,\\mathrm{nm}$ bis $780\\,\\mathrm{nm}$) in Elektronenvolt an.",
+       "e": [
+        "etwa $1{,}6\\,\\mathrm{eV}$ (rot) bis $3{,}3\\,\\mathrm{eV}$ (violett)",
+        "$E_{Ph}=\\frac{h\\cdot c}{\\lambda}=\\frac{1{,}9865\\cdot10^{-25}\\,\\mathrm{J\\,m}}{7{,}80\\cdot10^{-7}\\,\\mathrm{m}}\\approx2{,}55\\cdot10^{-19}\\,\\mathrm{J}\\approx1{,}59\\,\\mathrm{eV}$; bei $380\\,\\mathrm{nm}$ entsprechend $3{,}26\\,\\mathrm{eV}$",
+        "die kleinste Wellenlänge gehört zur größten Energie",
+        "Merkwert: Liegt eine Photonenenergie zwischen etwa $1{,}6$ und $3{,}3\\,\\mathrm{eV}$, ist das Licht sichtbar"
+       ]
+      },
+      {
+       "id": "g1-g-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Photon hat die Energie $2{,}0\\,\\mathrm{eV}$. Geben Sie seine Frequenz und seine Wellenlänge an.",
+       "e": [
+        "$f=\\frac{E_{Ph}}{h}=\\frac{2{,}0\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{J}}{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}\\approx4{,}8\\cdot10^{14}\\,\\mathrm{Hz}$",
+        "$\\lambda=\\frac{c}{f}\\approx6{,}2\\cdot10^{-7}\\,\\mathrm{m}=620\\,\\mathrm{nm}$ (orangerot, sichtbar)",
+        "vorher die Energie in Joule umrechnen: $1\\,\\mathrm{eV}=1{,}602\\cdot10^{-19}\\,\\mathrm{J}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet die Energie eines Photons von $650\\,\\mathrm{nm}$ mit $E_{Ph}=\\frac{h\\cdot c}{\\lambda}$ und erhält $3{,}1\\cdot10^{-28}\\,\\mathrm{J}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $E_{Ph}\\approx3{,}1\\cdot10^{-19}\\,\\mathrm{J}\\approx1{,}9\\,\\mathrm{eV}$",
+        "er hat $\\lambda=650$ statt $650\\cdot10^{-9}\\,\\mathrm{m}$ eingesetzt; das Ergebnis ist um den Faktor $10^{9}$ zu klein",
+        "Plausibilitätsprüfung: Photonen sichtbaren Lichts haben einige $10^{-19}\\,\\mathrm{J}$, also wenige Elektronenvolt"
+       ]
+      },
+      {
+       "id": "g1-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein heller roter Laser sendet energiereichere Photonen aus als eine schwache blaue LED.“",
+       "e": [
+        "falsch: Die Energie eines Photons hängt nur von seiner Frequenz ab, nicht von der Helligkeit",
+        "rot ($650\\,\\mathrm{nm}$): etwa $1{,}9\\,\\mathrm{eV}$, blau ($450\\,\\mathrm{nm}$): etwa $2{,}8\\,\\mathrm{eV}$ je Photon",
+        "der helle Laser sendet viel mehr Photonen pro Sekunde aus und gibt deshalb insgesamt mehr Energie pro Sekunde ab"
+       ],
+       "fv": "Helleres Licht besteht aus energiereicheren Photonen."
+      },
+      {
+       "id": "g1-g-2-3",
+       "art": "Modellieren",
+       "k": "B",
+       "f": "Für die Photosynthese zählt die Anzahl der absorbierten Photonen. Vergleichen Sie rotes ($660\\,\\mathrm{nm}$) und blaues Licht ($450\\,\\mathrm{nm}$) gleicher Leistung.",
+       "e": [
+        "rotes Licht liefert bei gleicher Leistung etwa $1{,}5$-mal so viele Photonen",
+        "Photonen pro Sekunde $N=\\frac{P}{E_{Ph}}=\\frac{P\\cdot\\lambda}{h\\cdot c}$ sind proportional zur Wellenlänge: $\\frac{660}{450}\\approx1{,}47$",
+        "je Watt: rot etwa $3{,}3\\cdot10^{18}$, blau etwa $2{,}3\\cdot10^{18}$ Photonen pro Sekunde",
+        "bei gleicher Leistung ist rotes Licht also ergiebiger, sofern die Pflanze beide Farben gleich gut absorbiert"
+       ]
+      },
+      {
+       "id": "g1-g-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie die Photonenenergie in Abhängigkeit von der Frequenz und in Abhängigkeit von der Wellenlänge.",
+       "e": [
+        "$E_{Ph}(f)$: Ursprungsgerade mit der Steigung $h$ (proportional)",
+        "$E_{Ph}(\\lambda)$: Hyperbelast, denn $E_{Ph}\\cdot\\lambda=h\\cdot c$ ist konstant (antiproportional)",
+        "doppelte Frequenz bedeutet doppelte Energie, doppelte Wellenlänge halbe Energie",
+        "für große Wellenlängen nähert sich die Hyperbel der Achse: Infrarot- und Radiophotonen haben sehr kleine Energien"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Eine Mitschülerin rechnet mit der Faustregel $E_{Ph}\\approx\\frac{1240}{\\lambda}$ ($E_{Ph}$ in eV, $\\lambda$ in nm). Beurteilen Sie diese Faustregel.",
+       "e": [
+        "brauchbar und genau: $h\\cdot c=1{,}9865\\cdot10^{-25}\\,\\mathrm{J\\,m}$ entspricht $1240\\,\\mathrm{eV}\\cdot\\mathrm{nm}$ (durch $1{,}602\\cdot10^{-19}\\,\\mathrm{J/eV}$ teilen, Meter in Nanometer umrechnen)",
+        "Beispiel: $620\\,\\mathrm{nm}$ ergibt $2{,}0\\,\\mathrm{eV}$, wie mit der vollständigen Rechnung",
+        "Grenze: Es ist eine Zahlenwertgleichung; sie gilt nur, wenn man in nm einsetzt und das Ergebnis in eV liest",
+        "gut geeignet zur schnellen Kontrolle einer ausführlichen Rechnung mit Einheiten"
+       ]
+      },
+      {
+       "id": "g1-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Erläutern Sie, warum man bei Radiowellen kaum von Photonen spricht, obwohl auch sie aus Photonen bestehen.",
+       "e": [
+        "ein UKW-Photon ($100\\,\\mathrm{MHz}$) hat nur $E_{Ph}=h\\cdot f\\approx6{,}6\\cdot10^{-26}\\,\\mathrm{J}\\approx4\\cdot10^{-7}\\,\\mathrm{eV}$",
+        "ein Sender mit $1\\,\\mathrm{W}$ gibt damit etwa $1{,}5\\cdot10^{25}$ Photonen pro Sekunde ab; die Portionierung fällt nicht auf, die Welle wirkt kontinuierlich",
+        "einzelne Radiophotonen lassen sich kaum nachweisen: Ihre Energie ist viel kleiner als die thermische Energie der Teilchen bei Zimmertemperatur (etwa $0{,}03\\,\\mathrm{eV}$)",
+        "der Teilchencharakter wird umso deutlicher, je größer die Photonenenergie ist (sichtbar, UV, Röntgen)"
+       ]
+      },
+      {
+       "id": "g1-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Licht von $600\\,\\mathrm{nm}$ tritt aus Luft in Glas ein; dort ist seine Wellenlänge nur noch $400\\,\\mathrm{nm}$. Beurteilen Sie, ob seine Photonen dabei energiereicher werden.",
+       "e": [
+        "nein: Die Photonenenergie $E_{Ph}=h\\cdot f$ hängt von der Frequenz ab, und die bleibt beim Übergang gleich",
+        "im Glas ist die Lichtgeschwindigkeit kleiner; bei gleicher Frequenz ist deshalb die Wellenlänge kleiner",
+        "$E_{Ph}=\\frac{h\\cdot c}{\\lambda}$ gilt nur mit Vakuumlichtgeschwindigkeit und Vakuumwellenlänge (Luft näherungsweise)"
+       ]
+      },
+      {
+       "id": "g1-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Weißes Licht besteht aus weißen Photonen.“",
+       "e": [
+        "falsch: Es gibt keine „weißen“ Photonen; jedes nachgewiesene Photon gibt eine bestimmte Energie ab, die zu einer bestimmten Frequenz gehört",
+        "weißes Licht ist ein Gemisch aus Photonen aller sichtbaren Energien (etwa $1{,}6$ bis $3{,}3\\,\\mathrm{eV}$)",
+        "„Weiß“ ist ein Farbeindruck, der im Auge durch die Mischung entsteht; ein Gitter zerlegt das Gemisch in ein Spektrum",
+        "genau genommen hat auch ein „rotes“ Photon keine Farbe: Es hat eine Energie, die Farbe ist eine Wahrnehmung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Energiebilanz beim Photoeffekt",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Größen in der Energiebilanz $E_{kin,max}=h\\cdot f-W_A$ beim Photoeffekt.",
+       "e": [
+        "$h\\cdot f$: Energie eines Photons; es gibt sie vollständig an genau ein Elektron ab",
+        "$W_A$: Austrittsarbeit, die Energie, die ein Elektron mindestens braucht, um das Metall zu verlassen; sie hängt vom Metall ab",
+        "$E_{kin,max}$: größte Bewegungsenergie der ausgelösten Elektronen; Elektronen, die beim Austritt mehr Energie verlieren, sind langsamer",
+        "die Gleichung ist der Energieerhaltungssatz für ein Photon und ein Elektron"
+       ]
+      },
+      {
+       "id": "g2-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Blaues Licht ($450\\,\\mathrm{nm}$) fällt auf die Kaliumkathode einer Photozelle ($W_A=2{,}25\\,\\mathrm{eV}$). Bestimmen Sie die maximale Bewegungsenergie der ausgelösten Elektronen.",
+       "e": [
+        "$E_{kin,max}\\approx0{,}51\\,\\mathrm{eV}\\approx8{,}1\\cdot10^{-20}\\,\\mathrm{J}$",
+        "$E_{Ph}=\\frac{h\\cdot c}{\\lambda}=\\frac{1{,}9865\\cdot10^{-25}\\,\\mathrm{J\\,m}}{4{,}50\\cdot10^{-7}\\,\\mathrm{m}}\\approx4{,}41\\cdot10^{-19}\\,\\mathrm{J}\\approx2{,}76\\,\\mathrm{eV}$",
+        "$E_{kin,max}=E_{Ph}-W_A=2{,}76\\,\\mathrm{eV}-2{,}25\\,\\mathrm{eV}=0{,}51\\,\\mathrm{eV}$"
+       ]
+      },
+      {
+       "id": "g2-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Trägt man für eine Photozelle $E_{kin,max}$ über der Frequenz $f$ auf, liegen die Messpunkte auf einer Geraden. Geben Sie die Bedeutung ihrer Steigung und ihrer Achsenschnittpunkte an.",
+       "e": [
+        "Steigung: das Planck’sche Wirkungsquantum $h$, für jedes Metall gleich",
+        "Schnittpunkt mit der $f$-Achse: Grenzfrequenz $f_G=\\frac{W_A}{h}$; darunter werden keine Elektronen ausgelöst",
+        "bis zur senkrechten Achse verlängert: Achsenabschnitt $-W_A$",
+        "Geradengleichung: $E_{kin,max}=h\\cdot f-W_A$"
+       ]
+      },
+      {
+       "id": "g2-g-1-4",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie mit der Energiebilanz, dass es für jedes Metall eine Grenzwellenlänge gibt.",
+       "e": [
+        "ein Elektron wird nur ausgelöst, wenn ein einzelnes Photon mindestens $W_A$ mitbringt: $\\frac{h\\cdot c}{\\lambda}\\ge W_A$",
+        "also nur für $\\lambda\\le\\lambda_G=\\frac{h\\cdot c}{W_A}$; bei Kalium ($2{,}25\\,\\mathrm{eV}$) etwa $551\\,\\mathrm{nm}$ (grün)",
+        "oberhalb von $\\lambda_G$ hilft auch größere Intensität nicht, weil sich die Energien mehrerer Photonen nicht addieren"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Verdoppelt man die Frequenz des Lichts, verdoppelt sich die maximale Bewegungsenergie der Photoelektronen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $E_{kin,max}$ wächst auf mehr als das Doppelte",
+        "die Photonenenergie verdoppelt sich, die Austrittsarbeit wird aber unverändert abgezogen",
+        "Beispiel $W_A=2{,}0\\,\\mathrm{eV}$: $h\\cdot f=3{,}0\\,\\mathrm{eV}$ ergibt $1{,}0\\,\\mathrm{eV}$, $h\\cdot f=6{,}0\\,\\mathrm{eV}$ ergibt $4{,}0\\,\\mathrm{eV}$",
+        "$E_{kin,max}$ hängt linear, aber nicht proportional von $f$ ab (Gerade nicht durch den Ursprung)"
+       ],
+       "fv": "Linear heißt proportional."
+      },
+      {
+       "id": "g2-g-2-2",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Bei Licht der Quecksilberlinie $365\\,\\mathrm{nm}$ verschwindet der Photostrom einer Photozelle ab der Gegenspannung $U_0=1{,}15\\,\\mathrm{V}$. Bestimmen Sie die Austrittsarbeit des Kathodenmaterials.",
+       "e": [
+        "$W_A\\approx2{,}25\\,\\mathrm{eV}$ (passt zu Kalium)",
+        "$E_{Ph}=\\frac{h\\cdot c}{\\lambda}=\\frac{1{,}9865\\cdot10^{-25}\\,\\mathrm{J\\,m}}{3{,}65\\cdot10^{-7}\\,\\mathrm{m}}\\approx5{,}44\\cdot10^{-19}\\,\\mathrm{J}\\approx3{,}40\\,\\mathrm{eV}$",
+        "die schnellsten Elektronen werden von $U_0$ gerade gestoppt: $E_{kin,max}=e\\cdot U_0=1{,}15\\,\\mathrm{eV}$",
+        "$W_A=E_{Ph}-e\\cdot U_0=3{,}40\\,\\mathrm{eV}-1{,}15\\,\\mathrm{eV}=2{,}25\\,\\mathrm{eV}$"
+       ]
+      },
+      {
+       "id": "g2-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Beim Photoeffekt haben alle ausgelösten Elektronen die Bewegungsenergie $h\\cdot f-W_A$.“",
+       "e": [
+        "falsch: $h\\cdot f-W_A$ ist nur der Höchstwert",
+        "viele Elektronen verlieren auf dem Weg zur Oberfläche oder beim Austritt mehr Energie als $W_A$ und sind langsamer",
+        "die Bewegungsenergien sind zwischen null und $E_{kin,max}$ verteilt",
+        "deshalb misst die Gegenfeldmethode $E_{kin,max}$: Der Strom verschwindet erst, wenn auch die schnellsten Elektronen gestoppt werden"
+       ]
+      },
+      {
+       "id": "g2-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Photozelle mit Kaliumkathode wird nacheinander mit violettem ($400\\,\\mathrm{nm}$) und grünem Licht ($500\\,\\mathrm{nm}$) gleicher Leistung bestrahlt. Sagen Sie begründet voraus, bei welchem Licht der Photostrom größer ist.",
+       "e": [
+        "beim grünen Licht, wenn jedes Photon mit gleicher Wahrscheinlichkeit ein Elektron auslöst",
+        "beide Photonenenergien liegen über $W_A=2{,}25\\,\\mathrm{eV}$: violett $3{,}10\\,\\mathrm{eV}$, grün $2{,}48\\,\\mathrm{eV}$",
+        "bei gleicher Leistung treffen $\\frac{500}{400}=1{,}25$-mal so viele grüne Photonen pro Sekunde ein, also werden mehr Elektronen ausgelöst",
+        "die violetten Photonen liefern dafür schnellere Elektronen (größeres $E_{kin,max}$)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Licht mit genau der Grenzfrequenz fällt auf die Kathode einer Photozelle. Beurteilen Sie, ob ein Photostrom fließt.",
+       "e": [
+        "laut Energiebilanz ist $E_{kin,max}=h\\cdot f_G-W_A=0$: Die günstigsten Elektronen verlassen das Metall gerade so, ohne Bewegungsenergie",
+        "ohne Spannung zur Anode hin erreichen sie die Anode nicht; mit einer kleinen Beschleunigungsspannung könnte ein winziger Strom fließen",
+        "real ist die Grenze nicht scharf: Wärmebewegung (etwa $0{,}03\\,\\mathrm{eV}$) und unterschiedliche Stellen der Oberfläche verwischen sie",
+        "Folge: Die Grenzfrequenz bestimmt man besser aus der Geraden im $E_{kin,max}$-$f$-Diagramm als durch Suchen der Schwelle"
+       ]
+      },
+      {
+       "id": "g2-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Mit einem genügend starken roten Laser kann man aus jedem Metall Elektronen herauslösen.“",
+       "e": [
+        "nach dem Photonenmodell nein: Rotes Licht ($650\\,\\mathrm{nm}$) hat nur etwa $1{,}9\\,\\mathrm{eV}$ je Photon, weniger als die Austrittsarbeit der meisten Metalle",
+        "mehr Intensität bedeutet nur mehr Photonen; jedes Photon gibt seine Energie allein an ein Elektron ab",
+        "Grenze des Modells: Bei extrem intensiven Laserpulsen kann ein Elektron zwei oder mehr Photonen fast gleichzeitig aufnehmen (Mehrphotonenabsorption)",
+        "außerdem erhitzt starkes Licht das Metall; heiße Metalle geben auch ohne Photoeffekt Elektronen ab (Glühemission)"
+       ]
+      },
+      {
+       "id": "g2-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Die Geraden im $E_{kin,max}$-$f$-Diagramm haben für alle Metalle dieselbe Steigung. Erläutern Sie, warum dieser Befund für das Photonenmodell spricht.",
+       "e": [
+        "die Steigung ist $h$, eine Naturkonstante; sie hängt nicht vom Metall ab, ist also eine Eigenschaft des Lichts",
+        "das Metall bestimmt nur die Lage der Geraden (Austrittsarbeit $W_A$)",
+        "derselbe Wert von $h$ ergibt sich auch in ganz anderen Experimenten (z. B. Elektronenbeugung über $\\lambda=\\frac{h}{p}$)",
+        "im Wellenmodell gäbe es keinen Grund für einen linearen, vom Material unabhängigen Zusammenhang zwischen Frequenz und Elektronenenergie"
+       ]
+      },
+      {
+       "id": "g2-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Ein Sachbuch schreibt: „Das Photon schlägt das Elektron wie eine Billardkugel aus dem Metall.“ Beurteilen Sie diese Formulierung.",
+       "e": [
+        "irreführend: Das Photon prallt nicht ab, es wird absorbiert und existiert danach nicht mehr",
+        "es überträgt seine gesamte Energie $h\\cdot f$ auf ein Elektron; bei einem Stoß zweier Kugeln behielte die stoßende Kugel meist einen Teil der Energie",
+        "richtig am Bild: Die Wechselwirkung ist punktuell und betrifft genau ein Elektron, nicht alle gleichmäßig",
+        "besser: „Ein Elektron absorbiert ein Photon und erhält dessen Energie; reicht sie, verlässt es das Metall.“"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Zufall und Determiniertheit bei Quantenobjekten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g3-g-1-1",
+       "art": "Vorhersage begründen",
+       "k": "K",
+       "f": "Ein einzelnes Photon trifft auf einen Strahlteiler (50 : 50); in beiden Wegen dahinter steht ein Detektor. Geben Sie an, was sich über das Ergebnis vorhersagen lässt.",
+       "e": [
+        "genau ein Detektor spricht an; das Photon wird nicht geteilt",
+        "welcher Detektor anspricht, ist zufällig und lässt sich nicht vorhersagen",
+        "vorhersagbar ist die Wahrscheinlichkeit: je $50\\,\\%$; bei vielen Photonen spricht jeder Detektor etwa bei der Hälfte an",
+        "das Teilungsverhältnis legt der Strahlteiler fest, die Verteilung ist also determiniert"
+       ]
+      },
+      {
+       "id": "g3-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, welche Rolle die Wellenfunktion $\\psi$ für Vorhersagen am Doppelspalt spielt.",
+       "e": [
+        "$\\psi$ beschreibt den Zustand des Quantenobjekts abstrakt; sie selbst ist nicht messbar",
+        "ihr Quadrat $|\\psi|^2$ gibt an, mit welcher Wahrscheinlichkeit das Objekt an einer Stelle des Schirms nachgewiesen wird",
+        "$\\psi$ ist durch den Versuchsaufbau festgelegt (Spaltabstand, Wellenlänge); deshalb ist die Verteilung determiniert",
+        "wo das einzelne Objekt nachgewiesen wird, legt $\\psi$ nicht fest – das bleibt zufällig"
+       ]
+      },
+      {
+       "id": "g3-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Bei einem Doppelspaltversuch mit einzelnen Elektronen landet an einer bestimmten Stelle des Schirms auch nach Stunden kein einziges Elektron. Deuten Sie die Beobachtung.",
+       "e": [
+        "dort liegt ein Minimum: Die Nachweiswahrscheinlichkeit ist (nahezu) null",
+        "das folgt aus der determinierten Verteilung, die der Aufbau festlegt (destruktive Interferenz)",
+        "die Elektronen sprechen sich nicht ab: Jedes Elektron ist allein in der Apparatur",
+        "verdeckt man einen der Spalte, werden an dieser Stelle wieder Elektronen nachgewiesen"
+       ]
+      },
+      {
+       "id": "g3-g-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Beschreiben Sie, wie man experimentell prüft, ob die Verteilung der Nachweise am Doppelspalt determiniert ist.",
+       "e": [
+        "den Versuch mit unverändertem Aufbau mehrfach durchführen, jeweils mit sehr vielen einzelnen Quantenobjekten",
+        "die Trefferverteilungen vergleichen, z. B. die Häufigkeiten in den einzelnen Streifen",
+        "erwartetes Ergebnis: Reihenfolge und einzelne Trefferorte sind jedes Mal anders, die Verteilungen stimmen im Rahmen zufälliger Schwankungen überein",
+        "je mehr Nachweise, desto kleiner die relativen Schwankungen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-g-2-1",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Bei $10$ einzelnen Photonen an einem Strahlteiler (50 : 50) spricht zehnmal derselbe Detektor an. Beurteilen Sie, ob der Strahlteiler defekt sein muss.",
+       "e": [
+        "nicht zwingend: Auch zehnmal derselbe Detektor ist ein mögliches Zufallsergebnis",
+        "Wahrscheinlichkeit, dass alle zehn bei demselben Detektor landen: $2\\cdot0{,}5^{10}\\approx0{,}2\\,\\%$ – selten, aber möglich",
+        "Prüfung: viel mehr Photonen messen; bei einem intakten Strahlteiler nähert sich der Anteil jedes Detektors $50\\,\\%$",
+        "erst eine dauerhaft abweichende Verteilung weist auf einen Defekt (anderes Teilungsverhältnis) hin"
+       ]
+      },
+      {
+       "id": "g3-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Die Elektronen am Doppelspalt stoßen sich gegenseitig ab und verteilen sich dadurch in Streifen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Das Streifenmuster entsteht auch, wenn sich immer nur ein Elektron in der Apparatur befindet",
+        "das Muster ist eine Eigenschaft der Wahrscheinlichkeitsverteilung jedes einzelnen Elektrons",
+        "die Verteilung ist durch Spaltabstand und de-Broglie-Wellenlänge festgelegt; der einzelne Nachweisort bleibt zufällig"
+       ]
+      },
+      {
+       "id": "g3-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Über ein einzelnes Photon am Doppelspalt kann man überhaupt nichts vorhersagen.“",
+       "e": [
+        "zu pauschal: Zufällig ist nur der genaue Nachweisort",
+        "sicher vorhersagbar: Das Photon wird als Ganzes an genau einer Stelle nachgewiesen, und (praktisch) nie in einem Minimum",
+        "für jeden Bereich des Schirms lässt sich die Wahrscheinlichkeit angeben; in einem hellen Streifen ist sie groß",
+        "diese Wahrscheinlichkeiten sind durch den Aufbau festgelegt (determiniert)"
+       ]
+      },
+      {
+       "id": "g3-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Bei einem Doppelspaltversuch mit einzelnen Photonen wird der Spaltabstand halbiert. Sagen Sie begründet voraus, was sich am Trefferbild ändert und was nicht.",
+       "e": [
+        "die Verteilung ändert sich: Die Streifen liegen doppelt so weit auseinander ($\\Delta x=\\frac{\\lambda\\cdot a}{d}$)",
+        "die Verteilung ist durch den Aufbau festgelegt; ein anderer Aufbau ergibt eine andere, wieder reproduzierbare Verteilung",
+        "unverändert: Jedes Photon wird an einer zufälligen Stelle punktförmig nachgewiesen, das Muster baut sich erst aus vielen Treffern auf"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Zeitungsartikel behauptet: „Die Quantenphysik zeigt, dass in der Natur alles vom Zufall abhängt.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "überzogen: Zufällig ist das Ergebnis einer einzelnen Messung an einem Quantenobjekt",
+        "die Wahrscheinlichkeitsverteilungen sind streng festgelegt; man kann sie berechnen und reproduzieren (z. B. Interferenzmuster)",
+        "bei sehr vielen Quantenobjekten gleichen sich die Zufälle aus; Alltagsvorgänge verlaufen deshalb praktisch vorhersagbar",
+        "richtig an der Aussage: Der Zufall im Einzelfall ist grundsätzlich, nicht nur eine Folge ungenauer Messung"
+       ]
+      },
+      {
+       "id": "g3-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Erläutern Sie, warum man beim Doppelspaltversuch mit einer gewöhnlichen Lampe sofort das fertige Streifenmuster sieht und vom Zufall nichts bemerkt.",
+       "e": [
+        "die Lampe sendet ungeheuer viele Photonen: Schon $1\\,\\mathrm{mW}$ grünes Licht sind etwa $3\\cdot10^{15}$ Photonen pro Sekunde",
+        "bei so vielen Nachweisen geben die Häufigkeiten die Wahrscheinlichkeiten sehr genau wieder; die relativen Schwankungen sind winzig",
+        "das sichtbare Muster ist also die determinierte Verteilung selbst",
+        "den Zufall bemerkt man erst bei sehr geringer Intensität, wenn einzelne Treffer nacheinander registriert werden"
+       ]
+      },
+      {
+       "id": "g3-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein Schüler meint: „Der Zufall am Doppelspalt ist wie beim Würfeln: Wüsste man die Startbedingungen jedes Photons genau, könnte man den Auftreffort vorhersagen.“ Beurteilen Sie diese Vorstellung.",
+       "e": [
+        "Gemeinsamkeit: Das Einzelergebnis ist unvorhersagbar, die Verteilung festgelegt (beim Würfel je $\\frac{1}{6}$)",
+        "Unterschied: Beim Würfel liegt der Zufall an fehlender Kenntnis; seine Bewegung ist im Prinzip berechenbar",
+        "beim Quantenobjekt gibt es nach heutigem Verständnis keine verborgenen Startbedingungen, die den Ort festlegen; der Zufall ist grundsätzlich",
+        "außerdem passt die Vorstellung schlecht zum Interferenzmuster: Ein Photon auf einer festen Bahn durch einen Spalt dürfte vom zweiten Spalt nichts bemerken"
+       ]
+      },
+      {
+       "id": "g3-g-3-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Lehrbuch formuliert: „Jedes Elektron interferiert mit sich selbst.“ Ein Schüler folgert: „Also erzeugt schon ein einzelnes Elektron ein Interferenzmuster.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Folgerung ist falsch: Ein einzelnes Elektron hinterlässt nur einen Punkt auf dem Schirm; das Muster entsteht erst aus vielen Nachweisen",
+        "richtig an der Lehrbuchformulierung: Die Wahrscheinlichkeitsverteilung jedes einzelnen Elektrons hat die Streifenstruktur",
+        "deshalb bauen auch einzeln nacheinander geschickte Elektronen dasselbe Muster auf",
+        "„Interferenz“ beschreibt hier die Verteilung (Wahrscheinlichkeiten), nicht ein sichtbares Bild eines Elektrons"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "De-Broglie-Wellenlänge",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g4-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was die de-Broglie-Wellenlänge eines Elektrons angibt.",
+       "e": [
+        "$\\lambda=\\frac{h}{p}$ ordnet jedem Quantenobjekt mit dem Impuls $p$ eine Wellenlänge zu",
+        "sie bestimmt das Interferenzmuster, das viele Elektronen z. B. am Doppelspalt oder an einem Kristall bilden (Lage der Maxima)",
+        "je größer der Impuls, desto kleiner die Wellenlänge",
+        "sie beschreibt keine Schwingung des Elektrons auf einer Bahn, sondern die Wahrscheinlichkeitsverteilung seiner Nachweise"
+       ]
+      },
+      {
+       "id": "g4-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man die de-Broglie-Wellenlänge eines Elektrons bestimmt, das aus der Ruhe mit der Spannung $U$ beschleunigt wurde.",
+       "e": [
+        "Energiebilanz: $E_{kin}=e\\cdot U$",
+        "Impuls aus der Bewegungsenergie: $p=\\sqrt{2\\cdot m_e\\cdot E_{kin}}$ (oder erst $v$ bestimmen, dann $p=m_e\\cdot v$)",
+        "$\\lambda=\\frac{h}{p}=\\frac{h}{\\sqrt{2\\cdot m_e\\cdot e\\cdot U}}$",
+        "gilt, solange das Elektron deutlich langsamer als das Licht ist (Spannungen bis zu einigen kV)"
+       ]
+      },
+      {
+       "id": "g4-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein mit $150\\,\\mathrm{V}$ beschleunigtes Elektron hat die de-Broglie-Wellenlänge $0{,}10\\,\\mathrm{nm}$. Deuten Sie, warum man mit solchen Elektronen Kristalle untersuchen kann.",
+       "e": [
+        "$0{,}10\\,\\mathrm{nm}$ liegt in der Größenordnung der Atomabstände in Kristallen",
+        "ein Kristall wirkt deshalb für die Elektronen wie ein Gitter; es entstehen deutliche Beugungsmaxima, aus denen man die Atomabstände bestimmen kann",
+        "Kontrolle: $\\lambda=\\frac{6{,}626\\cdot10^{-34}\\,\\mathrm{J\\,s}}{\\sqrt{2\\cdot9{,}109\\cdot10^{-31}\\,\\mathrm{kg}\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{C}\\cdot150\\,\\mathrm{V}}}\\approx1{,}0\\cdot10^{-10}\\,\\mathrm{m}$",
+        "für sichtbares Licht ($380$ bis $780\\,\\mathrm{nm}$) ist das Kristallgitter dagegen viel zu fein"
+       ]
+      },
+      {
+       "id": "g4-g-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein Neutron und ein Elektron haben dieselbe de-Broglie-Wellenlänge. Vergleichen Sie ihre Geschwindigkeiten.",
+       "e": [
+        "das Elektron ist etwa $1840$-mal so schnell wie das Neutron",
+        "gleiche Wellenlänge bedeutet wegen $\\lambda=\\frac{h}{p}$ gleichen Impuls $m\\cdot v$",
+        "das Neutron ist etwa $1840$-mal so schwer wie das Elektron, also entsprechend langsamer"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet die de-Broglie-Wellenlänge eines mit $50\\,\\mathrm{V}$ beschleunigten Elektrons mit $\\lambda=\\frac{h\\cdot c}{E}$ und erhält $24{,}8\\,\\mathrm{nm}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch, richtig ist $\\lambda\\approx0{,}17\\,\\mathrm{nm}$",
+        "$\\lambda=\\frac{h\\cdot c}{E}$ gilt nur für Photonen (dort ist $p=\\frac{E}{c}$)",
+        "für das Elektron: $p=\\sqrt{2\\cdot m_e\\cdot e\\cdot U}\\approx3{,}8\\cdot10^{-24}\\,\\mathrm{kg\\,m/s}$, $\\lambda=\\frac{h}{p}\\approx1{,}7\\cdot10^{-10}\\,\\mathrm{m}$",
+        "allgemein gilt $\\lambda=\\frac{h}{p}$; nur der Zusammenhang zwischen Energie und Impuls ist bei Photon und Elektron verschieden"
+       ],
+       "fv": "$\\lambda=\\frac{h\\cdot c}{E}$ gilt für alle Quantenobjekte."
+      },
+      {
+       "id": "g4-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "An einer Elektronenbeugungsröhre wird die Beschleunigungsspannung von $3\\,\\mathrm{kV}$ auf $6\\,\\mathrm{kV}$ erhöht. Sagen Sie begründet voraus, wie sich die Ringe auf dem Schirm ändern.",
+       "e": [
+        "die Ringe werden kleiner, ihr Radius sinkt etwa auf das $0{,}71$-Fache",
+        "$\\lambda=\\frac{h}{\\sqrt{2\\cdot m_e\\cdot e\\cdot U}}$, also $\\lambda\\sim\\frac{1}{\\sqrt{U}}$: doppelte Spannung ergibt das $\\frac{1}{\\sqrt{2}}\\approx0{,}71$-Fache der Wellenlänge ($22{,}4\\,\\mathrm{pm}$ statt $15{,}8\\,\\mathrm{pm}$)",
+        "kleinere Wellenlänge, kleinere Beugungswinkel am selben Kristallgitter; bei kleinen Winkeln ist der Ringradius etwa proportional zu $\\lambda$"
+       ],
+       "fv": "Doppelte Spannung halbiert die Wellenlänge."
+      },
+      {
+       "id": "g4-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Fußball hat keine de-Broglie-Wellenlänge, weil er kein Quantenobjekt ist.“",
+       "e": [
+        "formal lässt sich jedem Körper eine Wellenlänge zuordnen: $0{,}43\\,\\mathrm{kg}$ bei $20\\,\\mathrm{m/s}$ ergibt $\\lambda=\\frac{h}{m\\cdot v}\\approx8\\cdot10^{-35}\\,\\mathrm{m}$",
+        "diese Wellenlänge ist unvorstellbar klein, viel kleiner als ein Atomkern; Interferenz ist nicht beobachtbar",
+        "deshalb verhält sich der Ball wie ein klassisches Teilchen auf einer Bahn",
+        "treffender: Seine Welleneigenschaften sind unmessbar klein"
+       ]
+      },
+      {
+       "id": "g4-g-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "FW",
+       "f": "Ein Photon und ein Elektron haben beide die Wellenlänge $0{,}10\\,\\mathrm{nm}$. Vergleichen Sie ihre Energien.",
+       "e": [
+        "gleicher Impuls: $p=\\frac{h}{\\lambda}\\approx6{,}6\\cdot10^{-24}\\,\\mathrm{kg\\,m/s}$",
+        "Photon: $E=p\\cdot c=\\frac{h\\cdot c}{\\lambda}\\approx2{,}0\\cdot10^{-15}\\,\\mathrm{J}\\approx12\\,\\mathrm{keV}$ (Röntgenbereich)",
+        "Elektron: $E_{kin}=\\frac{p^2}{2\\cdot m_e}\\approx2{,}4\\cdot10^{-17}\\,\\mathrm{J}\\approx150\\,\\mathrm{eV}$",
+        "das Photon hat bei gleicher Wellenlänge etwa die $80$-fache Energie"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Deuten Sie den Grenzfall $v\\to0$ in der Gleichung $\\lambda=\\frac{h}{m\\cdot v}$.",
+       "e": [
+        "$\\lambda$ wird beliebig groß: Sehr langsame Teilchen zeigen ihre Welleneigenschaften auf großen Längen",
+        "sie werden schon an breiten Öffnungen deutlich gebeugt; die Vorstellung eines Teilchens auf einer Bahn passt immer schlechter",
+        "für $v=0$ selbst verliert die Gleichung ihren Sinn (Division durch null)",
+        "real bewegen sich Teilchen immer (Wärmebewegung); erst extrem gekühlte Atome erreichen Wellenlängen in der Größenordnung der Lichtwellenlänge"
+       ]
+      },
+      {
+       "id": "g4-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Vorstellung, ein Elektron bewege sich mit seiner de-Broglie-Wellenlänge auf einer Wellenlinie durch den Raum.",
+       "e": [
+        "falsch: Die de-Broglie-Welle ist keine Bahnkurve; das Elektron hat zwischen Quelle und Schirm keine festgelegte Bahn",
+        "die Wellenlänge zeigt sich nur in der Verteilung vieler Nachweise (Interferenzmuster)",
+        "die Welle beschreibt Wahrscheinlichkeiten für den Nachweisort, nicht die Bewegung eines Teilchens",
+        "jeder einzelne Nachweis ist punktförmig"
+       ],
+       "fv": "Das Elektron schlängelt sich auf einer Wellenbahn."
+      },
+      {
+       "id": "g4-g-3-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Begründen Sie, warum man in Elektronenmikroskopen mit hohen Beschleunigungsspannungen arbeitet.",
+       "e": [
+        "wie beim Lichtmikroskop lassen sich nur Strukturen auflösen, die nicht viel kleiner als die verwendete Wellenlänge sind",
+        "höhere Spannung, größerer Impuls, kleinere de-Broglie-Wellenlänge: $\\lambda\\sim\\frac{1}{\\sqrt{U}}$",
+        "bei $50\\,\\mathrm{kV}$ etwa $5\\cdot10^{-12}\\,\\mathrm{m}$, rund $10^{5}$-mal kleiner als die Wellenlänge sichtbaren Lichts",
+        "Grenze: Bei so hohen Spannungen sind die Elektronen so schnell, dass man genau genommen relativistisch rechnen muss"
+       ]
+      },
+      {
+       "id": "g4-g-3-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Mit der Elektronenbeugungsröhre bestimmt eine Gruppe aus dem Ringdurchmesser eine Wellenlänge, die $8\\,\\%$ über dem Wert $\\frac{h}{\\sqrt{2\\cdot m_e\\cdot e\\cdot U}}$ liegt. Beurteilen Sie, ob die de-Broglie-Beziehung damit widerlegt ist.",
+       "e": [
+        "nein: $8\\,\\%$ liegen im Bereich der Messunsicherheiten dieses Versuchs",
+        "die Ringe sind breit; bei etwa $25\\,\\mathrm{mm}$ Durchmesser bedeutet $1\\,\\mathrm{mm}$ Ableseunsicherheit schon $4\\,\\%$",
+        "weitere Quellen: gewölbter Glaskolben statt ebenem Schirm, ungenau bekannter Abstand zwischen Graphitfolie und Schirm, Spannungsanzeige",
+        "aussagekräftiger: bei mehreren Spannungen messen und prüfen, ob $\\lambda$ proportional zu $\\frac{1}{\\sqrt{U}}$ ist"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Wellenlängen mit dem Gitter",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g5-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, wie hinter einem Gitter in der Richtung $\\alpha$ ein helles Maximum entsteht.",
+       "e": [
+        "Licht aus benachbarten Spalten hat in Richtung $\\alpha$ den Gangunterschied $\\Delta s=d\\cdot\\sin\\alpha$",
+        "ist er ein ganzzahliges Vielfaches der Wellenlänge, $d\\cdot\\sin\\alpha=k\\cdot\\lambda$, verstärken sich die Wellen aller Spalte (konstruktive Interferenz)",
+        "in allen anderen Richtungen löschen sich die Beiträge der vielen Spalte nahezu aus",
+        "deshalb sind die Maxima beim Gitter hell und scharf"
+       ]
+      },
+      {
+       "id": "g5-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Gitter mit $300$ Linien pro mm lenkt Licht in 1. Ordnung um $10{,}0^\\circ$ ab. Bestimmen Sie, welche Farbe das Licht hat.",
+       "e": [
+        "gelb, $\\lambda\\approx579\\,\\mathrm{nm}$",
+        "Gitterkonstante $d=\\frac{1\\,\\mathrm{mm}}{300}\\approx3{,}33\\cdot10^{-6}\\,\\mathrm{m}$",
+        "$\\lambda=d\\cdot\\sin\\alpha=3{,}33\\cdot10^{-6}\\,\\mathrm{m}\\cdot\\sin(10{,}0^\\circ)\\approx5{,}79\\cdot10^{-7}\\,\\mathrm{m}$",
+        "Einordnung mit dem Spektrum im Formeldokument: $579\\,\\mathrm{nm}$ liegt im Gelben"
+       ]
+      },
+      {
+       "id": "g5-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Weißes Licht fällt auf ein Gitter. Auf dem Schirm erscheint in der Mitte ein weißer Streifen, daneben beidseitig Spektren, innen violett und außen rot. Erklären Sie dieses Bild.",
+       "e": [
+        "Mitte (0. Ordnung): Gangunterschied null für alle Wellenlängen; alle Farben überlagern sich zu Weiß",
+        "1. Ordnung: $\\sin\\alpha=\\frac{\\lambda}{d}$; kleinere Wellenlänge, kleinerer Winkel, also violett innen, rot außen",
+        "symmetrisch, weil der Gangunterschied nach beiden Seiten gleich wächst",
+        "in höheren Ordnungen werden die Spektren breiter und können sich überlappen"
+       ]
+      },
+      {
+       "id": "g5-g-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man mit Gitter und Schirm die Wellenlänge eines Lasers bestimmt.",
+       "e": [
+        "Abstand $a$ zwischen Gitter und Schirm messen, ebenso den Abstand $x$ des Maximums 1. Ordnung von der Mitte (genauer: Abstand der beiden Maxima 1. Ordnung halbieren)",
+        "Winkel aus $\\tan\\alpha=\\frac{x}{a}$",
+        "$\\lambda=\\frac{d\\cdot\\sin\\alpha}{k}$ mit $d=\\frac{1\\,\\mathrm{mm}}{N}$ bei $N$ Linien pro mm",
+        "beim Gitter sind die Winkel groß; die Kleinwinkelnäherung $\\sin\\alpha\\approx\\frac{x}{a}$ ist meist nicht zulässig"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler bestimmt mit einem Gitter ($600$ Linien pro mm) die Wellenlänge eines Lasers. Der Schirm steht $1{,}00\\,\\mathrm{m}$ entfernt, das Maximum 1. Ordnung liegt $40\\,\\mathrm{cm}$ neben der Mitte. Er rechnet $\\lambda=\\frac{d\\cdot x}{a}=667\\,\\mathrm{nm}$. Nehmen Sie Stellung.",
+       "e": [
+        "Ergebnis knapp $8\\,\\%$ zu groß, richtig ist $\\lambda\\approx619\\,\\mathrm{nm}$",
+        "$\\lambda=\\frac{d\\cdot x}{a}$ nutzt die Kleinwinkelnäherung $\\sin\\alpha\\approx\\tan\\alpha$; hier ist aber $\\alpha=\\arctan(0{,}40)\\approx21{,}8^\\circ$",
+        "richtig: $\\lambda=d\\cdot\\sin\\alpha=1{,}667\\cdot10^{-6}\\,\\mathrm{m}\\cdot\\sin(21{,}8^\\circ)\\approx619\\,\\mathrm{nm}$",
+        "beim Doppelspalt passt die Näherung meist, weil die Winkel dort sehr klein sind"
+       ]
+      },
+      {
+       "id": "g5-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Sagen Sie begründet voraus, in welchen Ordnungen ein Gitter mit $1000$ Linien pro mm violettes ($400\\,\\mathrm{nm}$) und rotes Licht ($700\\,\\mathrm{nm}$) zeigt.",
+       "e": [
+        "violett: 1. und 2. Ordnung; rot: nur 1. Ordnung (jeweils auf beiden Seiten)",
+        "$\\sin\\alpha=\\frac{k\\cdot\\lambda}{d}$ kann höchstens $1$ sein, also $k\\le\\frac{d}{\\lambda}$",
+        "$d=1{,}0\\,\\mu\\mathrm{m}$: $\\frac{d}{\\lambda}=2{,}5$ für violett, $1{,}43$ für rot",
+        "feine Gitter zeigen also wenige Ordnungen; Wellenlängen über $d$ erscheinen gar nicht"
+       ]
+      },
+      {
+       "id": "g5-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Gitter mit mehr Linien pro mm trennt zwei nah beieinanderliegende Spektrallinien besser.“",
+       "e": [
+        "im Wesentlichen richtig: Bei kleinerem $d$ sind die Ablenkwinkel und ihre Unterschiede größer",
+        "Beispiel $500\\,\\mathrm{nm}$ und $502\\,\\mathrm{nm}$ in 1. Ordnung: bei $300$ Linien pro mm etwa $0{,}03^\\circ$ Unterschied, bei $1000$ Linien pro mm etwa $0{,}13^\\circ$",
+        "außerdem sind die Maxima umso schärfer, je mehr Linien beleuchtet werden",
+        "Nachteil: weniger Ordnungen; lange Wellenlängen fallen eventuell ganz heraus ($\\lambda\\le d$ nötig)"
+       ]
+      },
+      {
+       "id": "g5-g-2-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ein grüner Laser ($532\\,\\mathrm{nm}$) wird an einer CD reflektiert, die wie ein Gitter wirkt. Das Maximum 1. Ordnung erscheint unter $19{,}4^\\circ$. Bestimmen Sie den Spurabstand der CD.",
+       "e": [
+        "$d=\\frac{\\lambda}{\\sin\\alpha}=\\frac{532\\cdot10^{-9}\\,\\mathrm{m}}{\\sin(19{,}4^\\circ)}\\approx1{,}6\\cdot10^{-6}\\,\\mathrm{m}=1{,}6\\,\\mu\\mathrm{m}$",
+        "die Spuren wirken wie die Linien eines Gitters (Reflexionsgitter)",
+        "das sind gut $600$ Spuren pro mm; deshalb schillert eine CD im weißen Licht farbig"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteilen Sie, ob man mit einem Gitter die Wellenlänge von Infrarotstrahlung ($1500\\,\\mathrm{nm}$) bestimmen kann.",
+       "e": [
+        "grundsätzlich ja, wenn $d>\\lambda$ ist: Mit $600$ Linien pro mm ist $\\sin\\alpha=0{,}90$, also $\\alpha\\approx64^\\circ$",
+        "mit $1000$ Linien pro mm nicht: $\\sin\\alpha$ müsste $1{,}5$ sein, es gibt kein Maximum 1. Ordnung",
+        "das Auge sieht die Strahlung nicht; man braucht einen infrarotempfindlichen Sensor",
+        "die Gittergleichung gilt für alle Wellenlängen; die Grenzen liegen bei der Gitterkonstante und beim Nachweis"
+       ]
+      },
+      {
+       "id": "g5-g-3-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe misst den Winkel einer Spektrallinie und rechnet ohne Prüfung mit $k=1$. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "riskant: In derselben Richtung können Maxima verschiedener Ordnungen liegen, denn es zählt nur das Produkt $k\\cdot\\lambda$",
+        "Beispiel: $600\\,\\mathrm{nm}$ in 2. Ordnung und $400\\,\\mathrm{nm}$ in 3. Ordnung erscheinen unter demselben Winkel",
+        "bei weißem Licht überlappen die Spektren 2. und 3. Ordnung deshalb immer",
+        "Absicherung: Ordnungen von der Mitte aus abzählen, auf beiden Seiten messen, Farbe mit der berechneten Wellenlänge vergleichen"
+       ]
+      },
+      {
+       "id": "g5-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Begründen Sie, warum ein Gitter Wellenlängen viel genauer bestimmen lässt als ein Doppelspalt mit gleichem Spaltabstand.",
+       "e": [
+        "die Maxima liegen bei beiden unter denselben Winkeln, $d\\cdot\\sin\\alpha=k\\cdot\\lambda$",
+        "beim Doppelspalt sind die Maxima breit, die Helligkeit nimmt allmählich zum Minimum ab; die Mitte ist schlecht abzulesen",
+        "beim Gitter löschen sich die Beiträge vieler Spalte schon bei kleiner Abweichung von der Maximumsrichtung aus: schmale, helle Linien",
+        "so lassen sich auch nahe beieinanderliegende Wellenlängen trennen, wichtig für Linienspektren"
+       ]
+      },
+      {
+       "id": "g5-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Am Gitter zeigt Licht Welleneigenschaften, also kann man mit einem Gitter nichts über Photonen herausfinden.“",
+       "e": [
+        "falsch: Das Gitter liefert die Wellenlänge, daraus folgt die Photonenenergie $E_{Ph}=\\frac{h\\cdot c}{\\lambda}$",
+        "so bestimmt man in der Spektroskopie die Energien der Photonen, die eine Lichtquelle aussendet",
+        "Wellen- und Teilchenaspekt gehören zum selben Licht; welcher sichtbar wird, hängt vom Experiment ab",
+        "auch am Gitter kommen Photonen einzeln an; bei sehr schwachem Licht baut sich das Muster aus einzelnen Treffern auf"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Energie geladener Teilchen im elektrischen Feld",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g6-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie die Energieeinheit Elektronenvolt.",
+       "e": [
+        "$1\\,\\mathrm{eV}$ ist die Energie, die ein Teilchen mit der Ladung $e$ beim Durchlaufen der Spannung $1\\,\\mathrm{V}$ aufnimmt",
+        "$W=q\\cdot U=1{,}602\\cdot10^{-19}\\,\\mathrm{C}\\cdot1\\,\\mathrm{V}=1{,}602\\cdot10^{-19}\\,\\mathrm{J}$",
+        "praktisch für Elektronen, Photonen und Atome: Die Werte liegen bei wenigen eV statt bei $10^{-19}\\,\\mathrm{J}$",
+        "ein Teilchen mit der Ladung $2e$ gewinnt bei $1\\,\\mathrm{V}$ entsprechend $2\\,\\mathrm{eV}$"
+       ]
+      },
+      {
+       "id": "g6-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Elektron wird aus der Ruhe mit $2{,}0\\,\\mathrm{kV}$ beschleunigt. Bestimmen Sie seine Geschwindigkeit.",
+       "e": [
+        "$v\\approx2{,}7\\cdot10^{7}\\,\\mathrm{m/s}$ (knapp $9\\,\\%$ der Lichtgeschwindigkeit)",
+        "Energiebilanz: $e\\cdot U=\\frac{1}{2}\\cdot m_e\\cdot v^2$ mit $e\\cdot U=2000\\,\\mathrm{eV}\\approx3{,}20\\cdot10^{-16}\\,\\mathrm{J}$",
+        "$v=\\sqrt{\\frac{2\\cdot e\\cdot U}{m_e}}=\\sqrt{\\frac{2\\cdot3{,}20\\cdot10^{-16}\\,\\mathrm{J}}{9{,}109\\cdot10^{-31}\\,\\mathrm{kg}}}\\approx2{,}65\\cdot10^{7}\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "g6-g-1-3",
+       "art": "Verfahren vergleichen",
+       "k": "FW",
+       "f": "Ein Elektron und ein Proton durchlaufen jeweils aus der Ruhe die Spannung $100\\,\\mathrm{V}$. Vergleichen Sie ihre Energien und Geschwindigkeiten.",
+       "e": [
+        "gleiche Bewegungsenergie $100\\,\\mathrm{eV}$, denn der Betrag der Ladung ist gleich",
+        "wegen $v=\\sqrt{\\frac{2\\cdot E_{kin}}{m}}$ ist das Elektron etwa $\\sqrt{1836}\\approx43$-mal so schnell",
+        "Elektron etwa $5{,}9\\cdot10^{6}\\,\\mathrm{m/s}$, Proton etwa $1{,}4\\cdot10^{5}\\,\\mathrm{m/s}$",
+        "das Proton durchläuft das Feld in umgekehrter Richtung (von Plus nach Minus)"
+       ]
+      },
+      {
+       "id": "g6-g-1-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Elektronen werden mit $50\\,\\mathrm{V}$ beschleunigt und laufen danach gegen eine Gegenspannung von $30\\,\\mathrm{V}$. Geben Sie ihre Bewegungsenergie hinter dem Gegenfeld an.",
+       "e": [
+        "$E_{kin}=50\\,\\mathrm{eV}-30\\,\\mathrm{eV}=20\\,\\mathrm{eV}$",
+        "im Beschleunigungsfeld nehmen sie $e\\cdot50\\,\\mathrm{V}$ auf, im Gegenfeld geben sie $e\\cdot30\\,\\mathrm{V}$ wieder ab",
+        "bei einer Gegenspannung über $50\\,\\mathrm{V}$ kehren sie vorher um",
+        "so misst man Bewegungsenergien von Elektronen (Gegenfeldmethode)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Bei gleicher Spannung gewinnt ein Elektron im Kondensator mit großem Plattenabstand mehr Energie, weil der Weg länger ist.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die aufgenommene Energie ist $W=q\\cdot U$, unabhängig vom Plattenabstand",
+        "bei größerem Abstand $d$ ist die Feldstärke $E=\\frac{U}{d}$ und damit die Kraft $F=q\\cdot E$ kleiner",
+        "die Arbeit $W=F\\cdot d=q\\cdot\\frac{U}{d}\\cdot d=q\\cdot U$ bleibt gleich",
+        "der Abstand beeinflusst nur, wie lange die Beschleunigung dauert"
+       ]
+      },
+      {
+       "id": "g6-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Elektron, das im Kondensator zur Plusplatte fliegt, ist wie ein fallender Stein: Es verliert Lageenergie und gewinnt gleich viel Bewegungsenergie.“",
+       "e": [
+        "als Energiebilanz richtig: Die potentielle Energie im Feld nimmt um $e\\cdot U$ ab, die Bewegungsenergie um denselben Betrag zu",
+        "das homogene Feld im Kondensator entspricht dem näherungsweise homogenen Schwerefeld nahe der Erdoberfläche",
+        "Unterschied: Die Richtung der elektrischen Kraft hängt vom Vorzeichen der Ladung ab; für ein Proton ginge es zur Plusplatte „bergauf“",
+        "die Masse spielt für die Energie keine Rolle ($W=q\\cdot U$), anders als beim Stein ($m\\cdot g\\cdot h$)"
+       ]
+      },
+      {
+       "id": "g6-g-2-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Elektron soll aus der Ruhe die Geschwindigkeit $1{,}0\\cdot10^{7}\\,\\mathrm{m/s}$ erreichen. Bestimmen Sie die nötige Beschleunigungsspannung.",
+       "e": [
+        "$U\\approx284\\,\\mathrm{V}$",
+        "$e\\cdot U=\\frac{1}{2}\\cdot m_e\\cdot v^2$, also $U=\\frac{m_e\\cdot v^2}{2\\cdot e}$",
+        "$U=\\frac{9{,}109\\cdot10^{-31}\\,\\mathrm{kg}\\cdot(1{,}0\\cdot10^{7}\\,\\mathrm{m/s})^2}{2\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{C}}\\approx284\\,\\mathrm{V}$"
+       ]
+      },
+      {
+       "id": "g6-g-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Elektronenstrahl ($U=5{,}0\\,\\mathrm{kV}$, $I=2{,}0\\,\\mathrm{mA}$) trifft auf eine Metallplatte. Bestimmen Sie die Leistung, die dort in Wärme umgesetzt wird.",
+       "e": [
+        "$P=10\\,\\mathrm{W}$",
+        "pro Sekunde treffen $N=\\frac{I}{e}=\\frac{2{,}0\\cdot10^{-3}\\,\\mathrm{A}}{1{,}602\\cdot10^{-19}\\,\\mathrm{C}}\\approx1{,}25\\cdot10^{16}$ Elektronen ein",
+        "jedes bringt $5{,}0\\,\\mathrm{keV}\\approx8{,}0\\cdot10^{-16}\\,\\mathrm{J}$ mit",
+        "$P=N\\cdot e\\cdot U=U\\cdot I=10\\,\\mathrm{W}$, wenn die gesamte Bewegungsenergie in Wärme übergeht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob man die Geschwindigkeit eines mit $1{,}0\\,\\mathrm{MV}$ beschleunigten Elektrons mit $e\\cdot U=\\frac{1}{2}\\cdot m_e\\cdot v^2$ berechnen darf.",
+       "e": [
+        "nein: Die Rechnung ergibt $v\\approx5{,}9\\cdot10^{8}\\,\\mathrm{m/s}$, etwa die doppelte Lichtgeschwindigkeit – unmöglich",
+        "die Energiebilanz $E_{kin}=e\\cdot U$ stimmt weiterhin; nur der Term $\\frac{1}{2}\\cdot m\\cdot v^2$ für die Bewegungsenergie gilt nicht mehr",
+        "die Formel ist nur brauchbar, solange $v$ deutlich kleiner als $c$ ist (bei Elektronen bis zu einigen kV)",
+        "relativistisch gerechnet erreicht das Elektron etwa $0{,}94\\,c$"
+       ]
+      },
+      {
+       "id": "g6-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Für die potentielle Energie eines Elektrons im Kondensator legt eine Gruppe das Nullniveau an die Plusplatte, eine andere an die Minusplatte. Beurteilen Sie, welche Wahl richtig ist.",
+       "e": [
+        "beide Wahlen sind zulässig; das Nullniveau ist frei wählbar",
+        "physikalisch bedeutsam sind nur Energiedifferenzen, und die sind in beiden Fällen gleich ($e\\cdot U$)",
+        "mit dem Nullniveau an der Minusplatte hat das Elektron an der Plusplatte die Energie $-e\\cdot U$; negativ heißt nur „unter dem Nullniveau“",
+        "man wählt das Nullniveau so, dass die Rechnung einfach wird (im Atom: Elektron weit vom Kern entfernt)"
+       ]
+      },
+      {
+       "id": "g6-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Elektron fliegt senkrecht zu den Feldlinien in einen Kondensator. Beurteilen Sie die Aussage: „Seine Bewegungsenergie bleibt gleich, weil die Kraft senkrecht zur Anfangsgeschwindigkeit wirkt.“",
+       "e": [
+        "falsch: Das Elektron wird zur Plusplatte hin abgelenkt und bewegt sich damit auch in Feldrichtung",
+        "dabei durchläuft es eine Spannung $\\Delta U$ und gewinnt die Energie $e\\cdot\\Delta U$",
+        "Beispiel: $100\\,\\mathrm{V}$ bei $2{,}0\\,\\mathrm{cm}$ Plattenabstand, Ablenkung $2{,}0\\,\\mathrm{mm}$: Gewinn $e\\cdot10\\,\\mathrm{V}=10\\,\\mathrm{eV}$",
+        "die Kraft steht nur am Anfang senkrecht zur Bewegung; gleich bleibt nur die Geschwindigkeitskomponente parallel zu den Platten"
+       ]
+      },
+      {
+       "id": "g6-g-3-4",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Begründen Sie mit einer Energiebilanz, dass die Röntgenstrahlung einer mit $30\\,\\mathrm{kV}$ betriebenen Röntgenröhre keine Wellenlängen unter $0{,}041\\,\\mathrm{nm}$ enthält.",
+       "e": [
+        "jedes Elektron nimmt beim Beschleunigen $e\\cdot U=30\\,\\mathrm{keV}$ auf",
+        "beim Abbremsen in der Anode kann es höchstens seine ganze Energie an ein einziges Photon abgeben: $E_{Ph}\\le30\\,\\mathrm{keV}$",
+        "$\\lambda_{min}=\\frac{h\\cdot c}{e\\cdot U}=\\frac{1{,}9865\\cdot10^{-25}\\,\\mathrm{J\\,m}}{30\\,000\\cdot1{,}602\\cdot10^{-19}\\,\\mathrm{J}}\\approx4{,}1\\cdot10^{-11}\\,\\mathrm{m}$",
+        "umgekehrt lässt sich aus $\\lambda_{min}$ und $U$ das Planck’sche Wirkungsquantum bestimmen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Das Atom quantenmechanisch",
+   "titel": "Orbital als Aufenthaltswahrscheinlichkeit",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Im Lehrbuch ist das 1s-Orbital des Wasserstoffatoms als Kugel gezeichnet. Erläutern Sie, was die Kugeloberfläche bedeutet.",
+       "e": [
+        "Grenzfläche eines Raumbereichs: Bei einer Ortsmessung wird das Elektron mit großer Wahrscheinlichkeit (meist $90\\,\\%$) innerhalb nachgewiesen",
+        "die Grenze ist eine Festlegung – mit $95\\,\\%$ wäre die Kugel größer",
+        "keine Wand und keine Hülle: Auch außerhalb wird das Elektron nachgewiesen, nur selten"
+       ],
+       "fv": "„Das Orbital ist eine Hülle, in der das Elektron eingesperrt ist.“"
+      },
+      {
+       "id": "c1-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie ein Punktbild (Punktwolke) eines Orbitals entsteht.",
+       "e": [
+        "an sehr vielen gleich präparierten Atomen (gleicher Zustand) je eine Ortsmessung des Elektrons",
+        "jede Messung liefert genau einen Nachweisort, der als Punkt eingetragen wird",
+        "alle Punkte übereinander gezeichnet: Wo sie dicht liegen, ist die Aufenthaltswahrscheinlichkeit groß",
+        "die Punkte stammen von verschiedenen Atomen bzw. Messungen – sie zeigen keinen Weg"
+       ]
+      },
+      {
+       "id": "c1-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Punktbild liegen in einem kleinen Würfel nahe am Kern 40 Punkte, in einem gleich großen Würfel weiter außen 4 Punkte. Geben Sie an, was das für eine Ortsmessung bedeutet.",
+       "e": [
+        "ein Nachweis im inneren Würfel ist etwa zehnmal so wahrscheinlich wie im äußeren",
+        "Punktdichte (Punkte je Volumen) entspricht der Aufenthaltswahrscheinlichkeit pro Volumen",
+        "wo das Elektron bei der nächsten einzelnen Messung nachgewiesen wird, bleibt trotzdem zufällig"
+       ]
+      },
+      {
+       "id": "c1-g-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Erläutern Sie den Zusammenhang zwischen der Wellenfunktion $\\psi$ des Elektrons und dem Orbital.",
+       "e": [
+        "$\\psi$ beschreibt den Zustand des Elektrons abstrakt; sie selbst ist nicht messbar",
+        "ihr Quadrat $|\\psi|^2$ gibt an, mit welcher Wahrscheinlichkeit das Elektron an einem Ort nachgewiesen wird",
+        "das Orbital ist der Raumbereich, in dem $|\\psi|^2$ groß ist – das Punktbild macht diese Verteilung sichtbar"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Das Elektron ist $90\\,\\%$ der Zeit innerhalb der Orbitalgrenze und $10\\,\\%$ der Zeit außerhalb.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Aussage setzt voraus, dass sich das Elektron auf einem Weg hin und her bewegt – das ist ein Bahnbild",
+        "richtig: Bei $90\\,\\%$ der Ortsmessungen an gleich präparierten Atomen wird es innerhalb nachgewiesen",
+        "über den Aufenthalt zwischen den Messungen macht das Orbital keine Aussage"
+       ],
+       "fv": "Wahrscheinlichkeit als Zeitanteil einer Bewegung deuten."
+      },
+      {
+       "id": "c1-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei einer Ortsmessung an einem Wasserstoffatom im Grundzustand wird das Elektron $0{,}2\\,\\mathrm{nm}$ vom Kern entfernt nachgewiesen – außerhalb der üblichen Orbitalgrenze. Deuten Sie das Ergebnis.",
+       "e": [
+        "kein Widerspruch zum Orbital: Ein Nachweis außerhalb der $90\\,\\%$-Grenze ($\\approx0{,}14\\,\\mathrm{nm}$) ist selten, aber möglich (hier etwa $2\\,\\%$ der Messungen)",
+        "der einzelne Nachweisort ist zufällig; erst viele Messungen zeigen die Verteilung",
+        "man kann nicht folgern, dass das Elektron sich vorher dort „aufgehalten“ hat oder dorthin geflogen ist"
+       ]
+      },
+      {
+       "id": "c1-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Zwei Gruppen erstellen mit einer Simulation je ein Punktbild aus $10\\,000$ Ortsmessungen an Wasserstoffatomen im Grundzustand. Sagen Sie begründet voraus, wie sich die beiden Bilder unterscheiden.",
+       "e": [
+        "die einzelnen Punkte liegen an anderen Stellen, weil jeder Nachweis zufällig ist",
+        "die Punktdichte – dicht am Kern, nach außen abnehmend, kugelsymmetrisch – ist praktisch gleich, weil die Verteilung durch den Zustand festgelegt ist",
+        "mit nur 20 Messungen wären die Bilder deutlich verschieden; die Verteilung zeigt sich erst bei vielen Nachweisen"
+       ]
+      },
+      {
+       "id": "c1-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Beim 1s-Zustand ist die Punktdichte am Kern am größten, also wird das Elektron am häufigsten im Abstand null vom Kern nachgewiesen.“",
+       "e": [
+        "falsch: Die Punktdichte ist eine Wahrscheinlichkeit pro Volumen",
+        "zu einem Abstand $r$ gehört eine ganze Kugelschale; ihr Volumen wächst mit $r^2$ und ist am Kern winzig",
+        "der häufigste Abstand liegt deshalb bei $0{,}053\\,\\mathrm{nm}$ (Bohr’scher Radius), nicht bei null"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Manche Bücher stellen das Orbital als „Elektronenwolke“ dar, in der die Ladung des Elektrons verschmiert ist. Beurteilen Sie dieses Bild.",
+       "e": [
+        "brauchbar für Größe und Form des Atoms und für die mittlere Ladungsverteilung (z. B. in der Chemie)",
+        "irreführend: Bei einer Messung wird das Elektron immer ganz und an einem Ort nachgewiesen, nie ein Teil davon",
+        "die „Wolke“ ist eine Wahrscheinlichkeitsverteilung, kein Stoff, aus dem das Elektron besteht",
+        "Urteil: als Veranschaulichung nützlich, wenn man die Wahrscheinlichkeitsdeutung dazusagt"
+       ]
+      },
+      {
+       "id": "c1-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie, ob man die Grenzfläche des 1s-Orbitals statt bei $90\\,\\%$ auch bei $100\\,\\%$ festlegen könnte.",
+       "e": [
+        "nein: Die Aufenthaltswahrscheinlichkeit nimmt nach außen ab, wird aber nie ganz null",
+        "eine $100\\,\\%$-Grenze läge unendlich weit draußen – sie wäre nutzlos",
+        "deshalb wählt man einen Prozentsatz; das Atom hat keine scharfe Oberfläche und keinen eindeutigen Radius"
+       ]
+      },
+      {
+       "id": "c1-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "EG",
+       "f": "Eine Schülerin schlägt vor, den Ort des Elektrons in einem Atom zweimal kurz nacheinander zu messen und daraus seine Geschwindigkeit im Orbital zu berechnen. Beurteilen Sie den Vorschlag.",
+       "e": [
+        "nicht sinnvoll: Die erste Ortsmessung verändert den Zustand (bei starkem Eingriff wird das Atom sogar ionisiert)",
+        "die zweite Messung gehört nicht mehr zum ursprünglichen Orbital",
+        "die beiden Orte sind keine Punkte einer Bahn; „Geschwindigkeit auf der Bahn“ setzt einen Weg voraus, den das Orbital nicht beschreibt"
+       ]
+      },
+      {
+       "id": "c1-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Vergleichen Sie das Punktbild eines Orbitals mit dem Trefferbild einzelner Photonen am Doppelspalt.",
+       "e": [
+        "gemeinsam: Jeder Punkt ist ein einzelner, zufälliger Nachweis; erst viele Nachweise zeigen die feste Verteilung",
+        "gemeinsam: Die Verteilung ergibt sich aus dem Quadrat der Wellenfunktion; ein Weg wird nicht beschrieben",
+        "Unterschied: Das Orbital ist eine räumliche Verteilung um den Kern in einem gebundenen Zustand, das Doppelspaltmuster entsteht auf einem Schirm durch Interferenz"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Das Atom quantenmechanisch",
+   "titel": "Quantenmechanisches Atommodell qualitativ",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c2-g-1-1",
+       "art": "Modelle vergleichen",
+       "k": "K",
+       "f": "Vergleichen Sie das Bohr’sche und das quantenmechanische Atommodell des Wasserstoffatoms in zwei Merkmalen.",
+       "e": [
+        "Bohr: Elektron auf festen Kreisbahnen mit festem Radius; quantenmechanisch: keine Bahn, nur eine Aufenthaltswahrscheinlichkeit (Orbital)",
+        "Grundzustand: bei Bohr immer genau $r_1=0{,}053\\,\\mathrm{nm}$, quantenmechanisch ist das nur der häufigste Abstand",
+        "gemeinsam: diskrete Energieniveaus $E_n=-13{,}6\\,\\mathrm{eV}\\cdot\\frac{1}{n^2}$ und Photonen beim Übergang mit $h\\cdot f=E_m-E_n$"
+       ]
+      },
+      {
+       "id": "c2-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was im quantenmechanischen Atommodell mit dem „Zustand“ eines Atoms gemeint ist.",
+       "e": [
+        "ein Zustand legt die Energie (beim Wasserstoff über $n$) und die Verteilung der Aufenthaltswahrscheinlichkeit (Orbital) fest",
+        "solange das Atom ungestört in einem Zustand ist, ändert sich diese Verteilung zeitlich nicht",
+        "ein Wechsel des Zustands ist nur als Übergang möglich, z. B. durch Absorption oder Emission eines Photons oder durch einen Stoß"
+       ]
+      },
+      {
+       "id": "c2-g-1-3",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Nennen Sie zwei Befunde, die das Bohr’sche Atommodell nicht erklären kann.",
+       "e": [
+        "Stabilität: Ein kreisendes Elektron müsste nach der Elektrodynamik strahlen und in den Kern stürzen; Bohr verbietet das nur",
+        "Elektronen zeigen Interferenz (Elektronenbeugungsröhre); eine feste Bahn passt nicht zu Quantenobjekten",
+        "Formen der Orbitale und die Spektren von Atomen mit mehreren Elektronen"
+       ]
+      },
+      {
+       "id": "c2-g-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Erläutern Sie, warum die Energien des Elektrons im Wasserstoffatom negativ angegeben werden.",
+       "e": [
+        "Nullpunkt: Elektron gerade vom Kern gelöst und in Ruhe (Ionisierungsgrenze $E=0$)",
+        "das Elektron wird vom Proton elektrisch angezogen; um es zu lösen, muss man Energie zuführen",
+        "ein gebundenes Elektron hat also weniger Energie als null, z. B. $E_1=-13{,}6\\,\\mathrm{eV}$; der Betrag ist die Ionisierungsenergie"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-g-2-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein freies Elektron kann jede Energie haben, ein Elektron im Atom nicht. Begründen Sie den Unterschied mit dem Wellenmodell des Elektrons.",
+       "e": [
+        "das gebundene Elektron wird durch eine stehende Welle beschrieben; nur bestimmte Wellenlängen „passen“ – wie bei einer eingespannten Saite",
+        "zu jeder Wellenlänge gehört nach $\\lambda=\\frac{h}{p}$ ein Impuls und damit eine Energie: nur diskrete Energien $E_n$",
+        "das freie Elektron ist nicht eingeschränkt: jede Wellenlänge, jede Energie möglich"
+       ]
+      },
+      {
+       "id": "c2-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Im angeregten Zustand kreist das Elektron auf einer größeren Bahn um den Kern.“",
+       "e": [
+        "„kreist auf einer Bahn“ ist falsch: Quantenobjekten kann man keine Bahn zuschreiben",
+        "richtig ist: Im angeregten Zustand ist das Orbital größer, das Elektron wird im Mittel weiter vom Kern entfernt nachgewiesen",
+        "die Energie ist größer (weniger negativ); bei der Anregung ändert sich der Zustand des Atoms, das Elektron wechselt nicht die Bahn"
+       ]
+      },
+      {
+       "id": "c2-g-2-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Nach der Elektrodynamik strahlt eine beschleunigte Ladung. Also müsste das Elektron auch im quantenmechanischen Modell ständig Licht abgeben und in den Kern stürzen.“ Nehmen Sie Stellung.",
+       "e": [
+        "das Argument trifft das Bohr-Modell: Dort kreist eine Ladung, ändert also ständig ihre Richtung",
+        "quantenmechanisch gibt es keine Bahn und keine kreisende Ladung; die Verteilung im Zustand ändert sich zeitlich nicht",
+        "ohne zeitlich veränderliche Ladungsverteilung keine Abstrahlung; Licht entsteht nur beim Übergang zwischen Zuständen"
+       ]
+      },
+      {
+       "id": "c2-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Ein Wasserstoffatom ist im Zustand $n=3$ und wird nicht gestört. Sagen Sie begründet voraus, ob sich das Punktbild seines Orbitals mit der Zeit ändert.",
+       "e": [
+        "solange es in diesem Zustand bleibt: nein – der Zustand ist stationär, die Verteilung zeitlich konstant",
+        "nach sehr kurzer Zeit (Bruchteile einer Mikrosekunde) geht das Atom von selbst in einen tieferen Zustand über und sendet ein Photon aus",
+        "danach gehört zum neuen Zustand ein anderes, kleineres Orbital – die Änderung geschieht beim Übergang, nicht allmählich"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Der Protonenradius beträgt etwa $0{,}84\\,\\mathrm{fm}$, der häufigste Abstand des Elektrons $0{,}053\\,\\mathrm{nm}$. Beurteilen Sie damit die Aussage: „Ein Atom ist fast leer.“",
+       "e": [
+        "Verhältnis der Längen etwa $6\\cdot10^4$, der Volumina etwa $2{,}5\\cdot10^{14}$: fast die ganze Masse sitzt in einem winzigen Kern",
+        "für die Masse stimmt die Aussage, im Bild eines kleinen Elektron-Kügelchens auf einer Bahn ebenfalls",
+        "quantenmechanisch füllt der Zustand des Elektrons den Raum um den Kern aus; er bestimmt Größe und Form des Atoms",
+        "Urteil: „leer“ nur bezogen auf die Masse; das Atom ist kein leerer Raum mit zwei Kügelchen"
+       ]
+      },
+      {
+       "id": "c2-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Das Bohr’sche Modell liefert für Wasserstoff die richtigen Energieniveaus. Beurteilen Sie die Folgerung, dass damit auch die Vorstellung von Elektronenbahnen bestätigt ist.",
+       "e": [
+        "nicht zulässig: Richtige Vorhersagen bestätigen ein Modell nur in diesem Bereich, nicht jede seiner Annahmen",
+        "das quantenmechanische Modell liefert dieselben Energien ganz ohne Bahnen",
+        "andere Befunde widersprechen den Bahnen: Interferenz von Elektronen, Stabilität der Atome, Orbitalformen",
+        "Bohr bleibt brauchbar für die Energien des Wasserstoffs, nicht für die Vorstellung vom Aufbau"
+       ]
+      },
+      {
+       "id": "c2-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Im Atom führt die Bindung des Elektrons zu diskreten Energien. Erläutern Sie an einem anderen Beispiel aus der Physik, dass Begrenzung allgemein zu diskreten Zuständen führt.",
+       "e": [
+        "Saite oder Luftsäule einer Pfeife: Nur Eigenschwingungen mit passenden Wellenlängen sind möglich, also nur bestimmte Frequenzen",
+        "gemeinsames Prinzip: Eine Welle in einem begrenzten Bereich hat nur bestimmte stehende Wellen",
+        "beim Atom ist die „Welle“ die Wellenfunktion des Elektrons; aus den erlaubten Zuständen folgen die Energieniveaus",
+        "ohne Begrenzung (freies Elektron, unendlich lange Saite) gibt es keine Auswahl"
+       ]
+      },
+      {
+       "id": "c2-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Im Unterricht wurde das quantenmechanische Modell nur am Wasserstoffatom ausgearbeitet. Erläutern Sie, welche Aussagen sich auf andere Atome übertragen lassen und welche nicht.",
+       "e": [
+        "übertragbar: keine Bahnen, Zustände mit Orbitalen, diskrete Energieniveaus, Photonen bei Übergängen mit $h\\cdot f=E_m-E_n$, Linienspektren",
+        "nicht übertragbar: die Formel $E_n=-13{,}6\\,\\mathrm{eV}\\cdot\\frac{1}{n^2}$ und damit die Lage der Linien",
+        "bei mehreren Elektronen beeinflussen sich diese gegenseitig; Energie und Orbitale ändern sich, z. B. hängt die Energie nicht mehr nur von $n$ ab"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Das Atom quantenmechanisch",
+   "titel": "Orbitale des Wasserstoffatoms",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c3-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Beschreiben Sie anhand der Punktbilder die Unterschiede zwischen dem 1s- und dem 2s-Orbital.",
+       "e": [
+        "beide kugelsymmetrisch, Punktdichte direkt am Kern groß",
+        "das 2s-Orbital ist deutlich größer, es reicht viel weiter hinaus",
+        "das 2s-Orbital hat eine kugelförmige Knotenfläche (im Bild ein leerer Ring) zwischen innerem und äußerem Bereich, das 1s-Orbital keine",
+        "Energie: $E_1=-13{,}6\\,\\mathrm{eV}$, $E_2=-3{,}40\\,\\mathrm{eV}$"
+       ]
+      },
+      {
+       "id": "c3-g-1-2",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erläutern Sie, was die Bezeichnung „2p“ über ein Orbital des Wasserstoffatoms aussagt.",
+       "e": [
+        "„2“: Hauptquantenzahl $n=2$, also Energie $E_2=-3{,}40\\,\\mathrm{eV}$ und Größe wie beim 2s-Orbital",
+        "„p“: Form – zwei Bereiche großer Aufenthaltswahrscheinlichkeit auf einer Achse (Hantel)",
+        "dazwischen eine Knotenebene durch den Kern, auf der das Elektron nie nachgewiesen wird",
+        "es gibt drei gleichwertige p-Orbitale, entlang der drei Raumrichtungen"
+       ]
+      },
+      {
+       "id": "c3-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Vergleichen Sie die Energien eines Wasserstoffatoms in den Zuständen 3s, 3p und 3d.",
+       "e": [
+        "alle gleich: $E_3=-13{,}6\\,\\mathrm{eV}\\cdot\\frac{1}{9}\\approx-1{,}51\\,\\mathrm{eV}$",
+        "beim Wasserstoffatom hängt die Energie nur von $n$ ab, nicht von der Form des Orbitals",
+        "aus jedem dieser Zustände braucht man $1{,}51\\,\\mathrm{eV}$ zur Ionisierung"
+       ]
+      },
+      {
+       "id": "c3-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Geben Sie für die Orbitale 1s, 2s und 2p jeweils die Knotenflächen an.",
+       "e": [
+        "Knotenfläche: Fläche, auf der die Aufenthaltswahrscheinlichkeit null ist – dort wird das Elektron nie nachgewiesen",
+        "1s: keine",
+        "2s: eine Kugelfläche um den Kern",
+        "2p: eine Ebene durch den Kern, senkrecht zur Achse der Hantel"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Das 2p-Orbital hat eine höhere Energie als das 2s-Orbital, weil es eine andere Form hat.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch für das Wasserstoffatom: Beide gehören zu $n=2$ und haben dieselbe Energie $E_2=-3{,}40\\,\\mathrm{eV}$",
+        "die Form allein legt die Energie nicht fest",
+        "bei Atomen mit mehreren Elektronen unterscheiden sich 2s und 2p tatsächlich – dort stimmt die Aussage näherungsweise, aber nicht wegen der Form allein"
+       ]
+      },
+      {
+       "id": "c3-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Vergleichen Sie die Ionisierungsenergie eines Wasserstoffatoms im 4s-Zustand mit der im Grundzustand.",
+       "e": [
+        "4s: $E_4=-13{,}6\\,\\mathrm{eV}\\cdot\\frac{1}{16}=-0{,}850\\,\\mathrm{eV}$, also $0{,}850\\,\\mathrm{eV}$ zur Ionisierung – ein Sechzehntel von $13{,}6\\,\\mathrm{eV}$",
+        "im großen 4s-Orbital ist das Elektron viel schwächer gebunden",
+        "Folge: Jedes Photon des sichtbaren Lichts ($1{,}6$ bis $3{,}3\\,\\mathrm{eV}$) kann ein Atom im 4s-Zustand ionisieren, eines im Grundzustand nicht"
+       ]
+      },
+      {
+       "id": "c3-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Im 2s-Zustand wird das Elektron nie nahe am Kern nachgewiesen, weil die Knotenfläche es nach außen abschirmt.“",
+       "e": [
+        "falsch: Das 2s-Orbital hat innerhalb der Knotenfläche einen Bereich großer Punktdichte direkt am Kern",
+        "die Knotenfläche (etwa bei $0{,}11\\,\\mathrm{nm}$) ist keine Wand, sondern nur die Fläche, auf der nie ein Nachweis erfolgt",
+        "das Elektron wird innen und außen nachgewiesen; „abschirmen“ und „durchqueren“ sind Bahnvorstellungen"
+       ],
+       "fv": "Knotenflächen als Wände oder Schalen deuten."
+      },
+      {
+       "id": "c3-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Sagen Sie begründet voraus, wie ein Punktbild des 3s-Orbitals aussieht.",
+       "e": [
+        "kugelsymmetrisch wie 1s und 2s, aber noch größer (höheres $n$, schwächer gebunden)",
+        "zwei kugelförmige Knotenflächen: im Schnittbild ein innerer Bereich und zwei Ringe, getrennt durch zwei leere Ringe",
+        "Begründung über das Muster: 1s ohne, 2s mit einer Knotenfläche – wie bei stehenden Wellen kommt mit jeder Stufe ein Knoten hinzu"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Erläutern Sie, was mit Energie und Größe der Orbitale des Wasserstoffatoms geschieht, wenn $n$ sehr groß wird.",
+       "e": [
+        "$E_n=-13{,}6\\,\\mathrm{eV}\\cdot\\frac{1}{n^2}$ nähert sich null: Das Elektron ist kaum noch gebunden",
+        "die Niveaus rücken immer dichter zusammen",
+        "die Orbitale werden riesig (etwa mit $n^2$): bei $n=100$ etwa $0{,}5\\,\\mu\\mathrm{m}$ statt $0{,}053\\,\\mathrm{nm}$",
+        "Grenzfall $n\\to\\infty$: Ionisierung, das Elektron ist frei"
+       ]
+      },
+      {
+       "id": "c3-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Wasserstoffatom hat keine feste Form – mal ist es eine Kugel, mal eine Hantel.“",
+       "e": [
+        "teilweise richtig: Die Form der Verteilung hängt vom Zustand ab (1s, 2s kugelförmig, 2p hantelförmig)",
+        "in einem festen Zustand ist die Form fest; sie ändert sich nur beim Übergang in einen anderen Zustand",
+        "im Grundzustand, in dem fast alle Atome eines kalten Gases sind, ist das Atom kugelsymmetrisch",
+        "„Form“ meint immer die Verteilung der Aufenthaltswahrscheinlichkeit, keine feste Oberfläche"
+       ]
+      },
+      {
+       "id": "c3-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Prüfen Sie an den Orbitalen 1s, 2s und 2p die Regel: „Je mehr Knotenflächen ein Orbital hat, desto höher ist seine Energie.“",
+       "e": [
+        "1s: keine Knotenfläche, $-13{,}6\\,\\mathrm{eV}$; 2s und 2p: je eine (Kugel bzw. Ebene), beide $-3{,}40\\,\\mathrm{eV}$ – die Regel passt",
+        "Deutung wie bei stehenden Wellen: Mehr Knoten bedeuten kürzere Wellenlänge und mehr Energie",
+        "beim Wasserstoff hat jedes Orbital zu $n$ genau $n-1$ Knotenflächen, die Art der Fläche spielt keine Rolle",
+        "drei Beispiele belegen die Regel nicht allgemein; für Atome mit mehreren Elektronen gilt sie nur grob"
+       ]
+      },
+      {
+       "id": "c3-g-3-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler beschreibt die Emission so: „Beim Übergang von 2p nach 1s springt das Elektron aus der Hantel in die Kugel.“ Nehmen Sie Stellung.",
+       "e": [
+        "Energie richtig erfasst: Das Atom geht in den Grundzustand über und sendet ein Photon mit $10{,}2\\,\\mathrm{eV}$ aus",
+        "„springt aus … in …“ beschreibt eine Bewegung von Ort zu Ort; Orbitale sind keine Behälter",
+        "richtig: Der Zustand des Atoms ändert sich, damit die Verteilung der Aufenthaltswahrscheinlichkeit – von der Hantel zur kleineren Kugel"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Emission und Absorption",
+   "titel": "Emission und Absorption",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c4-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, was in einem Atom geschieht, wenn es ein Photon emittiert.",
+       "e": [
+        "das Atom ist vorher in einem angeregten Zustand",
+        "es geht in einen Zustand niedrigerer Energie über; die Differenz trägt das Photon: $h\\cdot f=E_m-E_n$",
+        "der Zeitpunkt des Übergangs und die Richtung des Photons sind zufällig"
+       ]
+      },
+      {
+       "id": "c4-g-1-2",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Nennen Sie zwei Möglichkeiten, ein Atom anzuregen.",
+       "e": [
+        "Absorption eines Photons, dessen Energie genau zu einem Übergang aus dem besetzten Zustand passt",
+        "Stoß mit einem schnellen Teilchen, z. B. einem Elektron in einer Gasentladung oder mit Atomen in einer heißen Flamme",
+        "beim Stoß muss die Bewegungsenergie mindestens die Anregungsenergie erreichen"
+       ]
+      },
+      {
+       "id": "c4-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ein Wasserstoffatom im Grundzustand absorbiert ein Photon und ist danach im Zustand $n=4$. Geben Sie die Energie des Photons an.",
+       "e": [
+        "$E_{Ph}=E_4-E_1=-0{,}850\\,\\mathrm{eV}-(-13{,}6\\,\\mathrm{eV})=12{,}75\\,\\mathrm{eV}$",
+        "das entspricht $\\lambda\\approx97\\,\\mathrm{nm}$, also UV-Strahlung",
+        "jedes andere Photon führt nicht in diesen Zustand; ein Photon wird nur als Ganzes absorbiert"
+       ]
+      },
+      {
+       "id": "c4-g-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Natriumdampf leuchtet gelb bei $589\\,\\mathrm{nm}$ und absorbiert auch Licht von $589\\,\\mathrm{nm}$. Begründen Sie, warum Emission und Absorption hier dieselbe Wellenlänge haben.",
+       "e": [
+        "beide Vorgänge verbinden dieselben zwei Zustände: Grundzustand und ersten angeregten Zustand",
+        "Absorption: Anregung nach oben, Emission: Übergang nach unten – die Energiedifferenz ist dieselbe",
+        "gleiche Photonenenergie $h\\cdot f=\\Delta E$ bedeutet gleiche Wellenlänge"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-g-2-1",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Ein Photon mit $11{,}0\\,\\mathrm{eV}$ und ein Elektron mit $11{,}0\\,\\mathrm{eV}$ Bewegungsenergie treffen je auf ein Wasserstoffatom im Grundzustand. Vergleichen Sie, was jeweils geschehen kann.",
+       "e": [
+        "Photon: wird nicht absorbiert, weil $11{,}0\\,\\mathrm{eV}$ zu keinem Übergang passt ($10{,}2$ bzw. $12{,}1\\,\\mathrm{eV}$); es fliegt unverändert weiter",
+        "Elektron: kann das Atom nach $n=2$ anregen und fliegt mit $0{,}8\\,\\mathrm{eV}$ weiter",
+        "Grund: Das Photon wird bei der Absorption vernichtet und muss seine ganze Energie abgeben; das Elektron bleibt erhalten und behält den Rest",
+        "das angeregte Atom sendet danach ein Photon mit $10{,}2\\,\\mathrm{eV}$ ($122\\,\\mathrm{nm}$) aus"
+       ]
+      },
+      {
+       "id": "c4-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Ein Wasserstoffatom im Zustand $n=3$ sendet beim Übergang in den Grundzustand immer ein Photon mit $12{,}1\\,\\mathrm{eV}$ aus.“ Nehmen Sie Stellung.",
+       "e": [
+        "nur eine von zwei Möglichkeiten: direkter Übergang $3\\to1$ mit $12{,}1\\,\\mathrm{eV}$",
+        "oder in zwei Schritten $3\\to2$ ($1{,}89\\,\\mathrm{eV}$, rotes Hα-Licht) und $2\\to1$ ($10{,}2\\,\\mathrm{eV}$)",
+        "die Summe der Photonenenergien ist in beiden Fällen gleich (Energieerhaltung); welcher Weg auftritt, ist für das einzelne Atom zufällig"
+       ]
+      },
+      {
+       "id": "c4-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Textmarker leuchtet unter einer UV-Lampe hellgrün. Erklären Sie die Beobachtung mit Absorption und Emission.",
+       "e": [
+        "der Farbstoff absorbiert UV-Photonen mit großer Energie und wird angeregt",
+        "ein Teil der Energie geht als Wärme an die Umgebung, bevor das Photon ausgesandt wird",
+        "das emittierte Photon hat deshalb weniger Energie, also eine größere Wellenlänge: grünes Licht",
+        "umgekehrt geht es nicht: Aus einem grünen Photon kann kein UV-Photon werden"
+       ]
+      },
+      {
+       "id": "c4-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Gelbes Licht einer Natriumdampflampe durchläuft ein Glasgefäß mit kühlem Natriumdampf. Beurteilen Sie die Aussage: „Das Licht geht ungeschwächt hindurch, denn der Dampf sendet genau dieses Licht ja selbst aus.“",
+       "e": [
+        "falsch: Natriumatome im Grundzustand absorbieren genau diese Photonen, weil ihre Energie zum Übergang passt",
+        "die angeregten Atome senden die Energie nach kurzer Zeit wieder aus, aber in zufällige Richtungen",
+        "in Durchstrahlrichtung ist das Licht geschwächt (Schatten), von der Seite sieht man den Dampf gelb leuchten"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Im Modell wird ein Photon nur absorbiert, wenn seine Energie „genau“ zu einem Übergang passt. Beurteilen Sie das Wort „genau“.",
+       "e": [
+        "im Modell sind die Niveaus scharfe Striche, real haben Spektrallinien eine kleine Breite",
+        "z. B. durch die Bewegung der Atome im Gas: Bei Natriumdampf sind es nur wenige Millionstel der Photonenenergie",
+        "„genau“ heißt also: innerhalb dieser sehr kleinen Breite; schon $2\\,\\%$ Abweichung (z. B. $2{,}07$ statt $2{,}11\\,\\mathrm{eV}$) verhindern die Absorption",
+        "Urteil: für Unterrichtsrechnungen mit drei Stellen ist „genau“ eine gute Näherung"
+       ]
+      },
+      {
+       "id": "c4-g-3-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Bei Zimmertemperatur bringt ein Stoß zwischen Gasteilchen typischerweise $0{,}04\\,\\mathrm{eV}$ mit. Erläutern Sie damit, warum Natriumdampf bei Zimmertemperatur nicht leuchtet, in einer Gasentladungslampe aber schon.",
+       "e": [
+        "für die Anregung von Natrium sind $2{,}1\\,\\mathrm{eV}$ nötig, rund 50-mal so viel wie $0{,}04\\,\\mathrm{eV}$: Stöße untereinander regen praktisch nie an",
+        "in der Gasentladung beschleunigt das elektrische Feld freie Elektronen; zwischen zwei Stößen gewinnen sie einige eV ($E=e\\cdot U$)",
+        "diese Elektronen regen die Atome beim Stoß an, die dann Photonen aussenden",
+        "eine Flamme wirkt ähnlich, nur über die höhere Temperatur: Einige Teilchen sind dort schnell genug"
+       ]
+      },
+      {
+       "id": "c4-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Mit hellerem Licht kann man Atome stärker anregen.“",
+       "e": [
+        "helleres Licht derselben Farbe bedeutet mehr Photonen, nicht mehr Energie je Photon",
+        "jedes Photon wirkt einzeln: Passt seine Energie zu keinem Übergang, regt es kein Atom an – egal wie viele es sind",
+        "mehr Licht kann nur mehr Atome in denselben Zustand anregen; höhere Zustände erreicht man nur mit größerer Photonenenergie",
+        "Parallele zum Photoeffekt: Entscheidend ist die Frequenz, nicht die Intensität"
+       ]
+      },
+      {
+       "id": "c4-g-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Ein Atom kann nur Photonen aussenden, die es vorher absorbiert hat.“",
+       "e": [
+        "falsch, Gegenbeispiel Gasentladung oder Flamme: Anregung durch Stöße, ganz ohne absorbiertes Photon",
+        "auch nach einer Absorption kann das Atom andere Photonen aussenden: in mehreren Schritten über Zwischenniveaus (z. B. $3\\to2\\to1$ statt $3\\to1$)",
+        "es gilt nur die Energiebilanz: Ausgesandt wird insgesamt höchstens so viel Energie, wie vorher zugeführt wurde"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Emission und Absorption",
+   "titel": "Linienspektrum und Energieniveauschema",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c5-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Ein Atom hat über dem Grundzustand zwei angeregte Niveaus bei $2{,}0\\,\\mathrm{eV}$ und $3{,}0\\,\\mathrm{eV}$. Geben Sie alle Photonenenergien an, die es aussenden kann.",
+       "e": [
+        "drei Übergänge nach unten: $3{,}0\\,\\mathrm{eV}$, $2{,}0\\,\\mathrm{eV}$ und $1{,}0\\,\\mathrm{eV}$",
+        "Photonenenergie = Abstand der beiden Niveaus",
+        "Wellenlängen: $413\\,\\mathrm{nm}$ (violett), $620\\,\\mathrm{nm}$ (orangerot), $1240\\,\\mathrm{nm}$ (infrarot)"
+       ]
+      },
+      {
+       "id": "c5-g-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie für ein Atom mit vier Energieniveaus alle möglichen Emissionsübergänge.",
+       "e": [
+        "vier waagerechte Striche, Abstände ungleich, nach oben enger",
+        "Pfeile nach unten von jedem Niveau zu jedem tieferen: $3+2+1=6$ Pfeile",
+        "höchstens sechs verschiedene Linien im Emissionsspektrum"
+       ]
+      },
+      {
+       "id": "c5-g-1-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum die Spektrallinie mit der größten Wellenlänge zum kleinsten Abstand im Energieniveauschema gehört.",
+       "e": [
+        "Photonenenergie gleich Abstand der Niveaus: $E_{Ph}=\\Delta E$",
+        "$\\lambda=\\frac{h\\cdot c}{\\Delta E}$: Wellenlänge und Energiedifferenz sind umgekehrt proportional",
+        "kleinster Abstand, kleinste Photonenenergie, größte Wellenlänge"
+       ],
+       "fv": "„Großer Sprung, große Wellenlänge.“"
+      },
+      {
+       "id": "c5-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, wie Emission und Absorption im Energieniveauschema dargestellt werden.",
+       "e": [
+        "senkrechte Pfeile zwischen zwei Niveaus; die Pfeillänge entspricht der Photonenenergie",
+        "Emission: Pfeil nach unten, Absorption: Pfeil nach oben",
+        "Absorptionspfeile beginnen auf einem besetzten Niveau, im kalten Gas fast immer auf dem Grundzustand"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-g-2-1",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ein Gas zeigt drei Emissionslinien mit den Photonenenergien $1{,}5\\,\\mathrm{eV}$, $2{,}5\\,\\mathrm{eV}$ und $4{,}0\\,\\mathrm{eV}$. Entwerfen Sie ein passendes Energieniveauschema.",
+       "e": [
+        "drei Niveaus genügen, weil $1{,}5\\,\\mathrm{eV}+2{,}5\\,\\mathrm{eV}=4{,}0\\,\\mathrm{eV}$",
+        "z. B. Grundzustand $0$, Niveaus bei $2{,}5\\,\\mathrm{eV}$ und $4{,}0\\,\\mathrm{eV}$ – Übergänge $4{,}0\\to2{,}5$, $2{,}5\\to0$, $4{,}0\\to0$",
+        "ebenso passt $0$; $1{,}5\\,\\mathrm{eV}$; $4{,}0\\,\\mathrm{eV}$ – das Emissionsspektrum allein entscheidet nicht",
+        "entscheiden kann das Absorptionsspektrum des kalten Gases: Es zeigt nur die Linien, die im Grundzustand beginnen"
+       ]
+      },
+      {
+       "id": "c5-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Atom hat Niveaus bei $-5{,}0\\,\\mathrm{eV}$, $-2{,}0\\,\\mathrm{eV}$ und $-1{,}0\\,\\mathrm{eV}$. Ein Schüler folgert, es sende Photonen mit $5{,}0\\,\\mathrm{eV}$, $2{,}0\\,\\mathrm{eV}$ und $1{,}0\\,\\mathrm{eV}$ aus. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Beträge der Niveaus sind Ionisierungsenergien, keine Photonenenergien",
+        "ein Photon trägt die Differenz zweier Niveaus",
+        "richtig: $3{,}0\\,\\mathrm{eV}$, $4{,}0\\,\\mathrm{eV}$ und $1{,}0\\,\\mathrm{eV}$"
+       ],
+       "fv": "Die Energie eines Niveaus mit der Energie eines Photons verwechseln."
+      },
+      {
+       "id": "c5-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Atom hat über dem Grundzustand Niveaus bei $1{,}6\\,\\mathrm{eV}$ und $3{,}1\\,\\mathrm{eV}$. Sagen Sie begründet voraus, welche Linien im Absorptionsspektrum des kalten Gases auftreten.",
+       "e": [
+        "nur $1{,}6\\,\\mathrm{eV}$ und $3{,}1\\,\\mathrm{eV}$",
+        "im kalten Gas sind fast alle Atome im Grundzustand; absorbiert werden nur Photonen für Übergänge von dort aus",
+        "die Emissionslinie mit $1{,}5\\,\\mathrm{eV}$ fehlt: Ihr unteres Niveau ($1{,}6\\,\\mathrm{eV}$) ist nicht besetzt",
+        "Absorptionsspektrum: weniger Linien als das Emissionsspektrum"
+       ]
+      },
+      {
+       "id": "c5-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Die gelbe Natriumlinie besteht bei genauer Messung aus zwei Linien bei $589{,}0\\,\\mathrm{nm}$ und $589{,}6\\,\\mathrm{nm}$. Deuten Sie das im Energieniveauschema.",
+       "e": [
+        "zwei angeregte Niveaus dicht nebeneinander, beide mit einem Übergang zum Grundzustand",
+        "Photonenenergien etwa $2{,}105\\,\\mathrm{eV}$ und $2{,}103\\,\\mathrm{eV}$",
+        "die beiden Niveaus liegen nur etwa $0{,}002\\,\\mathrm{eV}$ auseinander – im groben Schema erscheinen sie als ein Niveau"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Aus dem Emissionsspektrum eines Gases kann man sein Energieniveauschema eindeutig ablesen.“",
+       "e": [
+        "nicht eindeutig: Verschiedene Schemata können dieselben Photonenenergien liefern (z. B. Reihenfolge der Abstände vertauscht)",
+        "das Spektrum zeigt nur Differenzen; wo die Ionisierungsgrenze liegt, folgt nicht direkt daraus",
+        "Linien außerhalb des gemessenen Bereichs (UV, IR) fehlen, schwache Linien gehen unter",
+        "Hilfe: Absorptionsspektrum (Übergänge aus dem Grundzustand) und die Prüfung, welche Linienenergien sich addieren"
+       ]
+      },
+      {
+       "id": "c5-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Ein gedachtes Atom hat nur zwei Energieniveaus. Vergleichen Sie sein Emissions- und sein Absorptionsspektrum.",
+       "e": [
+        "beide bestehen aus genau einer Linie bei derselben Wellenlänge",
+        "es gibt nur einen Übergang; nach oben ist er Absorption, nach unten Emission",
+        "allgemein: Bei mehr Niveaus enthält das Absorptionsspektrum des kalten Gases nur einen Teil der Emissionslinien"
+       ]
+      },
+      {
+       "id": "c5-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Im Energieniveauschema liegen die Niveaus als Striche übereinander. Beurteilen Sie, was an dieser Darstellung physikalisch bedeutsam ist und was nicht.",
+       "e": [
+        "bedeutsam: nur die Höhe der Striche, also die Energie auf der senkrechten Achse, und damit die Abstände",
+        "ohne Bedeutung: Länge der Striche, waagerechte Lage der Pfeile",
+        "die Höhe ist kein Abstand vom Kern; „oben“ heißt nicht „außen auf einer Bahn“",
+        "beim Wasserstoff gehört zu höherem Niveau zwar ein größeres Orbital – das zeigt das Schema aber nicht"
+       ],
+       "fv": "Das Niveauschema als Bild von Bahnen oder Schalen lesen."
+      },
+      {
+       "id": "c5-g-3-4",
+       "art": "Gegenbeispiel",
+       "k": "EG",
+       "f": "Ein Atom sendet Linien mit $2{,}0\\,\\mathrm{eV}$ und $1{,}0\\,\\mathrm{eV}$ aus. Beurteilen Sie die Aussage: „Dann muss es auch eine Linie mit $3{,}0\\,\\mathrm{eV}$ geben.“",
+       "e": [
+        "nicht zwingend: Nur wenn eine der beiden Linien auf dem Niveau endet, auf dem die andere beginnt, gibt es zwei Niveaus im Abstand $3{,}0\\,\\mathrm{eV}$",
+        "Gegenbeispiel: Niveaus bei $0$, $1{,}0$ und $2{,}0\\,\\mathrm{eV}$ liefern $1{,}0$; $1{,}0$; $2{,}0\\,\\mathrm{eV}$ – keine $3{,}0\\,\\mathrm{eV}$-Linie",
+        "auch bei passenden Niveaus kann ein Übergang sehr schwach sein; Linien addieren sich nur über gemeinsame Niveaus"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Emission und Absorption",
+   "titel": "Spektralanalyse: Stoffe bestimmen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c7-g-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Unterscheiden Sie das Emissions- und das Absorptionsspektrum eines Gases.",
+       "e": [
+        "Emissionsspektrum: helle farbige Linien auf dunklem Grund; das Gas ist angeregt (Gasentladung, Flamme) und sendet Photonen aus",
+        "Absorptionsspektrum: dunkle Linien in einem kontinuierlichen Spektrum; kühles Gas vor einer hellen Lichtquelle absorbiert passende Photonen",
+        "die Absorptionslinien liegen bei Wellenlängen, die auch im Emissionsspektrum vorkommen (kaltes Gas: nur Übergänge aus dem Grundzustand)"
+       ]
+      },
+      {
+       "id": "c7-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, warum man das Linienspektrum als „Fingerabdruck“ eines Elements bezeichnet.",
+       "e": [
+        "jedes Element hat eigene Energieniveaus, also ein eigenes Muster von Linien",
+        "kein anderes Element hat dasselbe Muster; erkannt wird es am ganzen Muster, nicht an einer Linie",
+        "die Lage der Linien hängt nicht von der Menge des Stoffes ab – schon Spuren lassen sich nachweisen"
+       ]
+      },
+      {
+       "id": "c7-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man feststellt, welche Elemente in einer unbekannten Gasentladungslampe leuchten.",
+       "e": [
+        "Licht mit Gitter oder Spektrometer zerlegen",
+        "Wellenlängen der Linien bestimmen (z. B. über den Ablenkwinkel)",
+        "mit Tabellen der Linien bekannter Elemente vergleichen",
+        "ein Element gilt als nachgewiesen, wenn seine kräftigen Linien alle auftreten"
+       ]
+      },
+      {
+       "id": "c7-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Eine alte Straßenlaterne zeigt durch das Gitter nur eine einzige gelbe Linie. Geben Sie an, was man daraus über die Lampe schließen kann.",
+       "e": [
+        "es ist eine Gasentladungslampe mit Natriumdampf (Linie bei $589\\,\\mathrm{nm}$)",
+        "kein Glühdraht und keine LED: Diese hätten ein breites, zusammenhängendes Spektrum",
+        "Folge im Alltag: Unter dieser Lampe lassen sich Farben kaum unterscheiden, alles wirkt gelb oder grau"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-g-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Fehlen im Spektrum die Linien eines Elements, ist das Element nicht in der Probe.“",
+       "e": [
+        "nicht zwingend: Eine Linie entsteht nur, wenn genügend Atome im Ausgangszustand des Übergangs sind",
+        "Emission: Die Atome müssen angeregt werden; reicht die Temperatur oder Energie nicht, fehlen die Linien",
+        "Absorption: Kalte Atome absorbieren nur aus dem Grundzustand, oft im UV außerhalb des Messbereichs",
+        "außerdem kann die Menge unter der Nachweisgrenze liegen; umgekehrt ist ein vollständiges Linienmuster ein starker Nachweis"
+       ]
+      },
+      {
+       "id": "c7-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Zieht ein Exoplanet vor seinem Stern vorbei, fehlt im Sternlicht bei $589\\,\\mathrm{nm}$ etwas mehr Licht als sonst. Deuten Sie die Beobachtung.",
+       "e": [
+        "ein Teil des Sternlichts durchquert dabei die Atmosphäre des Planeten",
+        "Natriumatome in dieser Atmosphäre absorbieren Photonen mit $589\\,\\mathrm{nm}$ und strahlen sie in alle Richtungen ab",
+        "Folgerung: Die Planetenatmosphäre enthält Natrium",
+        "Voraussetzung: Vergleich mit dem Sternspektrum ohne Planeten davor"
+       ]
+      },
+      {
+       "id": "c7-g-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Ein Salz färbt die Brennerflamme gelb. Begründen Sie, warum ein Spektroskop eine sicherere Aussage über das Element liefert als das Auge.",
+       "e": [
+        "das Auge sieht nur eine Mischfarbe: Gelb kann eine Linie bei $589\\,\\mathrm{nm}$ sein oder eine Mischung aus Rot und Grün",
+        "das Spektroskop zeigt einzelne Linien und ihre Wellenlänge – das Muster ist eindeutig",
+        "eine kräftige Natriumlinie überdeckt für das Auge die Farben anderer Elemente; im Spektrum bleiben deren Linien sichtbar"
+       ]
+      },
+      {
+       "id": "c7-g-2-4",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Gruppe findet in einer Lampe eine rote Linie bei $656\\,\\mathrm{nm}$ und schließt auf Wasserstoff, obwohl bei $486\\,\\mathrm{nm}$ keine Linie auftritt. Nehmen Sie Stellung.",
+       "e": [
+        "der Schluss ist voreilig: Wasserstoff zeigt immer das ganze Balmer-Muster, Hβ bei $486\\,\\mathrm{nm}$ ist deutlich sichtbar",
+        "eine einzelne Linie kann auch zu einem anderen Element gehören, viele Elemente haben Linien im Roten",
+        "bei einer Messunsicherheit von einigen Nanometern lässt sich eine einzelne Linie nicht sicher einem Element zuschreiben",
+        "richtig: alle Linien bestimmen und das ganze Muster mit Tabellen vergleichen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie, ob man aus der Helligkeit einer Spektrallinie auf die Menge des Elements in der Probe schließen kann.",
+       "e": [
+        "nur eingeschränkt: Mehr Atome liefern bei sonst gleichen Bedingungen eine hellere Linie",
+        "die Helligkeit hängt aber auch von der Temperatur bzw. Anregung ab und davon, wie leicht der Übergang stattfindet",
+        "verschiedene Elemente lassen sich über ihre Linienhelligkeit nicht direkt vergleichen",
+        "für Mengenangaben vergleicht man mit Proben bekannter Zusammensetzung unter gleichen Bedingungen (Kalibrierung)"
+       ]
+      },
+      {
+       "id": "c7-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Begründen Sie, warum man aus dem Spektrum einer Glühlampe nicht ablesen kann, aus welchem Metall der Glühdraht besteht.",
+       "e": [
+        "der Draht ist ein Festkörper: Die Atome sind dicht gepackt und beeinflussen sich, es gibt keine scharfen Niveaus einzelner Atome",
+        "er sendet ein kontinuierliches Spektrum, dessen Verlauf vor allem von der Temperatur abhängt",
+        "Spektralanalyse braucht freie Atome im Gas – z. B. den Stoff verdampfen und in einer Flamme, einem Funken oder einem Plasma anregen"
+       ]
+      },
+      {
+       "id": "c7-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "1868 fanden Astronomen im Licht der Sonnenatmosphäre eine gelbe Linie, die zu keinem bekannten Element passte, und schlossen auf ein neues Element. Beurteilen Sie diesen Schluss.",
+       "e": [
+        "gut begründet, wenn die Linienmuster aller bekannten Elemente bekannt sind: Jedes Element hat seinen eigenen Fingerabdruck",
+        "hier richtig: Helium, auf der Erde erst 1895 gefunden",
+        "aber kein sicherer Schluss: Bekannte Elemente können unter extremen Bedingungen (z. B. stark ionisiert) neue Linien zeigen",
+        "Gegenbeispiel: Eine grüne Linie der Sonnenkorona galt lange als neues Element „Coronium“ – sie stammt von hochgradig ionisiertem Eisen"
+       ]
+      },
+      {
+       "id": "c7-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K",
+       "f": "Beurteilen Sie, ob man mit der Flammenfärbung bzw. dem Linienspektrum Kochsalz ($\\mathrm{NaCl}$) von Soda ($\\mathrm{Na_2CO_3}$) unterscheiden kann.",
+       "e": [
+        "über die Natriumlinie nicht: In der Flamme werden die Verbindungen zerlegt, beide liefern freie Natriumatome mit derselben Linie",
+        "höchstens über Linien der anderen Elemente (Cl bzw. C, O); diese liegen meist im UV oder sind in der Flamme schwach",
+        "allgemein: Atomlinien zeigen Elemente, nicht Verbindungen – dafür braucht man andere Verfahren"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c7-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie mit Gitter und iPad-Kamera prüfen, ob eine Leuchtstofflampe Quecksilber enthält.",
+       "e": [
+        "Gitter direkt vor die Kamera halten, Spektrum neben der Lampe fotografieren",
+        "nach dem Muster der Quecksilberlinien suchen: violett $405\\,\\mathrm{nm}$, blau $436\\,\\mathrm{nm}$, grün $546\\,\\mathrm{nm}$, gelbes Paar $577/579\\,\\mathrm{nm}$",
+        "Lage der Linien über eine Bezugslinie oder den Ablenkwinkel bestimmen, nicht nur nach Farbe",
+        "zum Vergleich eine weiße LED oder Glühlampe fotografieren: dort keine scharfen Linien"
+       ]
+      },
+      {
+       "id": "c7-g-x-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Auf dem Foto erscheint die grüne Quecksilberlinie als breiter Streifen statt als schmale Linie. Nennen Sie mögliche Ursachen.",
+       "e": [
+        "die Lampe ist breit: Jede Linie ist ein farbiges Bild der ganzen Leuchtröhre",
+        "Abhilfe: Lampe durch einen schmalen Spalt betrachten oder den Abstand vergrößern",
+        "Überbelichtung lässt helle Linien breiter erscheinen; Belichtung verringern",
+        "Unschärfe oder verwackelte Kamera; die Linie selbst ist physikalisch sehr schmal"
+       ]
+      },
+      {
+       "id": "c7-g-x-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Eine Gruppe ordnet die Linien im Foto nur nach ihrer Farbe den Elementen zu. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "unsicher: Die Kamera gibt Farben nur aus drei Farbkanälen wieder, ähnliche Wellenlängen sehen gleich aus",
+        "„gelb“ kann $577\\,\\mathrm{nm}$ (Quecksilber) oder $589\\,\\mathrm{nm}$ (Natrium) sein",
+        "zuverlässig ist die Lage der Linien: Wellenlänge über Ablenkwinkel oder Bezugslinien bestimmen",
+        "zusätzlich das ganze Muster vergleichen, nicht einzelne Linien"
+       ]
+      },
+      {
+       "id": "c7-g-x-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Im Foto lässt sich kein Winkel messen. Beschreiben Sie, wie Sie trotzdem die Wellenlänge einer unbekannten Linie bestimmen.",
+       "e": [
+        "eine Bezugslichtquelle mit bekannten Linien im selben Foto mit abbilden, z. B. Quecksilber $436$ und $546\\,\\mathrm{nm}$ oder einen grünen Laserpointer ($532\\,\\mathrm{nm}$) auf einen Schirm",
+        "Abstände der Linien vom ungebeugten Bild der Lampe (0. Ordnung) im Foto messen",
+        "der Abstand wächst näherungsweise proportional zur Wellenlänge; zwischen zwei nahen Bezugslinien interpolieren",
+        "Kamera und Gitter dürfen zwischen den Aufnahmen nicht verschoben werden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Linienspektren berechnen",
+   "titel": "Linienspektren des Wasserstoffs berechnen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c6-g-1-1",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Prüfen Sie rechnerisch, ob die Wasserstofflinie zum Übergang $6\\to2$ im sichtbaren Bereich liegt.",
+       "e": [
+        "$E_6=-13{,}6\\,\\mathrm{eV}\\cdot\\frac{1}{36}\\approx-0{,}378\\,\\mathrm{eV}$, $\\Delta E=E_6-E_2\\approx3{,}02\\,\\mathrm{eV}\\approx4{,}84\\cdot10^{-19}\\,\\mathrm{J}$",
+        "$\\lambda=\\frac{h\\cdot c}{\\Delta E}\\approx410\\,\\mathrm{nm}$",
+        "ja, knapp: violett, am kurzwelligen Rand des Sichtbaren (Hδ, vierte Balmer-Linie)"
+       ]
+      },
+      {
+       "id": "c6-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Bedeutung von $n$ und $m$ in der Formel $f=c\\cdot R\\cdot\\left(\\frac{1}{n^2}-\\frac{1}{m^2}\\right)$ für die Wasserstofflinien.",
+       "e": [
+        "$m$: Nummer des Ausgangsniveaus (oben), $n$: Nummer des Endniveaus (unten), also $m>n$",
+        "die Klammer entspricht $\\frac{E_m-E_n}{13{,}6\\,\\mathrm{eV}}$; $f$ ist die Frequenz des ausgesandten Photons",
+        "festes $n$ legt die Serie fest, z. B. $n=2$ Balmer-Serie mit $m=3,4,5,\\dots$"
+       ]
+      },
+      {
+       "id": "c6-g-1-3",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Eine Wasserstofflinie hat die Wellenlänge $102{,}6\\,\\mathrm{nm}$. Bestimmen Sie den zugehörigen Übergang.",
+       "e": [
+        "$E_{Ph}=\\frac{h\\cdot c}{\\lambda}\\approx1{,}94\\cdot10^{-18}\\,\\mathrm{J}\\approx12{,}1\\,\\mathrm{eV}$",
+        "so viel Energie hat nur ein Übergang in den Grundzustand (UV, Lyman-Serie)",
+        "$E_3-E_1=-1{,}51\\,\\mathrm{eV}+13{,}6\\,\\mathrm{eV}\\approx12{,}1\\,\\mathrm{eV}$: Übergang $3\\to1$ (Lyman-β)"
+       ]
+      },
+      {
+       "id": "c6-g-1-4",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Ordnen Sie der Lyman-, der Balmer- und der Paschen-Serie jeweils das Endniveau und den Spektralbereich zu.",
+       "e": [
+        "Lyman: Endniveau $n=1$, ultraviolett ($91$ bis $122\\,\\mathrm{nm}$)",
+        "Balmer: Endniveau $n=2$, sichtbar und nahes UV ($365$ bis $656\\,\\mathrm{nm}$)",
+        "Paschen: Endniveau $n=3$, infrarot (ab $820\\,\\mathrm{nm}$)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-g-2-1",
+       "art": "Verfahren vergleichen",
+       "k": "EG",
+       "f": "Die Wellenlänge von Hβ ($4\\to2$) lässt sich über die Energieniveaus oder mit der Rydberg-Formel des Formeldokuments berechnen. Vergleichen Sie die beiden Wege.",
+       "e": [
+        "Niveaus: $\\Delta E=E_4-E_2=2{,}55\\,\\mathrm{eV}$, in J umrechnen, $\\lambda=\\frac{h\\cdot c}{\\Delta E}\\approx486\\,\\mathrm{nm}$",
+        "Formel: $f=c\\cdot R\\cdot\\left(\\frac{1}{4}-\\frac{1}{16}\\right)\\approx6{,}17\\cdot10^{14}\\,\\mathrm{Hz}$, dann $\\lambda=\\frac{c}{f}\\approx486\\,\\mathrm{nm}$",
+        "dieselbe Physik: Beide beruhen auf $E_n\\sim-\\frac{1}{n^2}$; die Formel spart die Umrechnung über eV",
+        "kleine Abweichungen in der letzten Stelle kommen vom gerundeten Wert $13{,}6\\,\\mathrm{eV}$"
+       ]
+      },
+      {
+       "id": "c6-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Zeigen Sie, dass alle Linien der Paschen-Serie im Infraroten liegen.",
+       "e": [
+        "Paschen-Linien enden in $n=3$; die größte Photonenenergie hat der Grenzfall $m\\to\\infty$: $\\Delta E=0-E_3=1{,}51\\,\\mathrm{eV}$",
+        "kleinste Wellenlänge: $\\lambda=\\frac{h\\cdot c}{1{,}51\\,\\mathrm{eV}}\\approx820\\,\\mathrm{nm}$",
+        "alle anderen Paschen-Linien haben kleinere Energie, also größere Wellenlänge (bis $1876\\,\\mathrm{nm}$ für $4\\to3$)",
+        "alle liegen über $780\\,\\mathrm{nm}$: infrarot"
+       ]
+      },
+      {
+       "id": "c6-g-2-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler rechnet für Hα: „$\\Delta E=13{,}6\\,\\mathrm{eV}\\cdot\\left(\\frac{1}{2}-\\frac{1}{3}\\right)=2{,}27\\,\\mathrm{eV}$.“ Nehmen Sie Stellung.",
+       "e": [
+        "Fehler: Die Quadrate fehlen, richtig ist $\\frac{1}{2^2}-\\frac{1}{3^2}$",
+        "richtig: $\\Delta E=13{,}6\\,\\mathrm{eV}\\cdot\\left(\\frac{1}{4}-\\frac{1}{9}\\right)\\approx1{,}89\\,\\mathrm{eV}$, also $656\\,\\mathrm{nm}$",
+        "Plausibilitätsprüfung: $2{,}27\\,\\mathrm{eV}$ ergäbe $547\\,\\mathrm{nm}$, also grünes Licht – Hα ist aber die rote Linie"
+       ]
+      },
+      {
+       "id": "c6-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Linien der Balmer-Serie liegen umso dichter, je kürzer ihre Wellenlänge ist.“",
+       "e": [
+        "richtig: Abstände Hα–Hβ etwa $170\\,\\mathrm{nm}$, Hβ–Hγ etwa $52\\,\\mathrm{nm}$, Hγ–Hδ etwa $24\\,\\mathrm{nm}$",
+        "Grund: Die oberen Niveaus rücken zusammen, weil sich $\\frac{1}{m^2}$ bei großem $m$ kaum noch ändert",
+        "die Linien häufen sich vor der Seriengrenze bei $365\\,\\mathrm{nm}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-g-3-1",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Deuten Sie den Randfall $m\\to\\infty$ in der Formel $f=c\\cdot R\\cdot\\left(\\frac{1}{n^2}-\\frac{1}{m^2}\\right)$.",
+       "e": [
+        "$f\\to\\frac{c\\cdot R}{n^2}$: größte Frequenz, kürzeste Wellenlänge der Serie (Seriengrenze), z. B. Balmer $365\\,\\mathrm{nm}$, Lyman $91\\,\\mathrm{nm}$",
+        "physikalisch: Ausgangszustand ist die Ionisierungsgrenze $E=0$ – ein ruhendes freies Elektron wird eingefangen",
+        "jenseits der Grenze keine Linien mehr: Freie Elektronen können jede Bewegungsenergie haben, beim Einfang entsteht ein kontinuierliches Spektrum",
+        "umgekehrt ist die Grenzenergie die Ionisierungsenergie aus dem Niveau $n$"
+       ]
+      },
+      {
+       "id": "c6-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „An der Wellenlänge einer Wasserstofflinie erkennt man sofort, zu welcher Serie sie gehört.“",
+       "e": [
+        "für die drei bekannten Serien richtig: Lyman $91$–$122\\,\\mathrm{nm}$, Balmer $365$–$656\\,\\mathrm{nm}$, Paschen $820$–$1876\\,\\mathrm{nm}$ überlappen nicht",
+        "für höhere Serien falsch: Die Serie mit Endniveau $n=4$ reicht von etwa $1459$ bis $4052\\,\\mathrm{nm}$ und überlappt mit der Paschen-Serie",
+        "dann muss man rechnen und mehrere passende Übergänge prüfen",
+        "Grund: Mit wachsendem Endniveau überdeckt jede Serie einen immer breiteren Wellenlängenbereich"
+       ]
+      },
+      {
+       "id": "c6-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Je höher die beteiligten Niveaus liegen, desto größer ist die Wellenlänge der Linie.“",
+       "e": [
+        "richtig für Übergänge zwischen benachbarten hohen Niveaus: $6\\to5$ etwa $7{,}5\\,\\mu\\mathrm{m}$, $11\\to10$ etwa $53\\,\\mu\\mathrm{m}$ – bei sehr großem $n$ sogar Radiowellen",
+        "falsch, wenn nur das Ausgangsniveau steigt: Bei Übergängen nach $n=2$ wird die Wellenlänge mit wachsendem $m$ kleiner (Hα $656\\,\\mathrm{nm}$, Hδ $410\\,\\mathrm{nm}$)",
+        "entscheidend ist allein der Abstand der beiden Niveaus, nicht ihre Höhe",
+        "Folge: Eine größte Wellenlänge gibt es nicht, eine kleinste schon ($91\\,\\mathrm{nm}$)"
+       ]
+      },
+      {
+       "id": "c6-g-3-4",
+       "art": "Modellieren",
+       "k": "K",
+       "f": "Eine Wasserstoff-Spektralröhre leuchtet für das Auge rosa bis violett. Erklären Sie die Farbe mit den Balmer-Linien.",
+       "e": [
+        "sichtbar sind nur Balmer-Linien: Hα rot ($656\\,\\mathrm{nm}$), Hβ blaugrün ($486\\,\\mathrm{nm}$), Hγ und Hδ violett ($434$, $410\\,\\mathrm{nm}$)",
+        "die Mischung aus kräftigem Rot und Blau/Violett wirkt rosa bis magenta – eine Mischfarbe, die im kontinuierlichen Spektrum nicht vorkommt",
+        "Lyman- (UV) und Paschen-Linien (IR) tragen zur Farbe nichts bei"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Die Lehrkraft betreibt eine Wasserstoff-Spektralröhre. Planen Sie, wie Sie mit einem Gitter ($500$ Linien pro mm) prüfen, ob die sichtbaren Linien zu den berechneten Balmer-Linien passen.",
+       "e": [
+        "abgedunkelter Raum, Gitter vor der Röhre, Spektrum auf einem Schirm im Abstand $L$ (oder Winkel direkt ablesen)",
+        "für jede Linie den Abstand $a$ von der Mitte links und rechts messen und mitteln, $\\tan\\alpha=\\frac{a}{L}$",
+        "$\\lambda=d\\cdot\\sin\\alpha$ mit $d=2{,}0\\cdot10^{-6}\\,\\mathrm{m}$ (1. Ordnung)",
+        "Vergleich mit $656$, $486$ und $434\\,\\mathrm{nm}$ aus $\\Delta E=E_m-E_2$ – passt das ganze Muster, nicht nur eine Linie?"
+       ]
+      },
+      {
+       "id": "c6-g-x-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Hα erscheint mit dem Gitter ($500$ Linien pro mm) in 1. Ordnung bei etwa $19^\\circ$. Sagen Sie begründet voraus, wo Hβ erscheint.",
+       "e": [
+        "näher an der Mitte, bei etwa $14^\\circ$",
+        "$\\sin\\alpha=\\frac{\\lambda}{d}=\\frac{486\\,\\mathrm{nm}}{2000\\,\\mathrm{nm}}\\approx0{,}243$, also $\\alpha\\approx14{,}1^\\circ$",
+        "kürzere Wellenlänge, kleinerer Ablenkwinkel; Hγ folgt bei etwa $12{,}5^\\circ$, Hδ bei etwa $11{,}8^\\circ$ – die Linien rücken zur Seriengrenze hin zusammen"
+       ]
+      },
+      {
+       "id": "c6-g-x-3",
+       "art": "Messung beurteilen",
+       "k": "B",
+       "f": "Neben den hellen Balmer-Linien sieht man im Spektrum der Wasserstoffröhre viele schwache Linien, z. B. im Grünen und Gelben. Beurteilen Sie, ob das der Berechnung widerspricht.",
+       "e": [
+        "nein: Die Berechnung gilt für einzelne Wasserstoffatome",
+        "die Röhre enthält vor allem $\\mathrm{H_2}$-Moleküle; nur ein Teil wird in Atome gespalten",
+        "Moleküle haben eigene, viel zahlreichere Niveaus und senden ein Spektrum aus vielen schwachen Linien aus; dazu kommen mögliche Verunreinigungen",
+        "zum Vergleich mit der Rechnung nur die hellen, scharfen Linien heranziehen"
+       ]
+      },
+      {
+       "id": "c6-g-x-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Im Spektrum der Wasserstoffröhre sieht man Hα hell, Hβ deutlich, Hγ schwach und Hδ kaum. Deuten Sie, warum man nicht mehr Balmer-Linien und keine Lyman-Linien sieht.",
+       "e": [
+        "das Auge ist für Violett wenig empfindlich; Hδ ($410\\,\\mathrm{nm}$) und die folgenden Linien bis $365\\,\\mathrm{nm}$ liegen am Rand bzw. im UV",
+        "höhere Niveaus werden seltener angeregt; die Linien werden schwächer",
+        "Lyman-Linien ($91$ bis $122\\,\\mathrm{nm}$) sind ultraviolett: unsichtbar und vom Glas der Röhre absorbiert",
+        "die Rechnung sagt alle Linien vorher; was man sieht, hängt auch vom Nachweisgerät ab"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

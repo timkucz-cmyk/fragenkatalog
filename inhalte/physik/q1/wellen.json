@@ -1,0 +1,2768 @@
+{
+ "fach": "physik",
+ "stufe": "q1",
+ "titel": "Mechanische Wellen",
+ "quelle": "Lerntheke q1/wellen (Checkliste)",
+ "niveaus": [
+  "gN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Schwingungsgrößen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie am Beispiel einer Seilwelle den Unterschied zwischen der Auslenkung und der Amplitude eines Oszillators.",
+       "e": [
+        "Auslenkung $y$: momentaner Abstand von der Ruhelage mit Vorzeichen (oben positiv, unten negativ), ändert sich ständig",
+        "Amplitude $\\hat{y}$: Betrag der größten Auslenkung, bei ungedämpfter Schwingung konstant – sie kennzeichnet die ganze Schwingung",
+        "auf dem Seil haben zu einem Zeitpunkt alle Seilpunkte verschiedene Auslenkungen, aber (ohne Dämpfung) dieselbe Amplitude",
+        "eine Momentaufnahme des Seils zeigt also Auslenkungen; die Amplitude ist die Höhe der Wellenberge"
+       ],
+       "fv": "Die Amplitude wird mit dem Abstand von Wellenberg zu Wellental verwechselt; das ist die doppelte Amplitude."
+      },
+      {
+       "id": "g1-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Der Erreger einer Wellenmaschine führt in $8{,}0\\,\\mathrm{s}$ genau 10 Schwingungen aus. Begründen Sie, mit welcher Periodendauer der 20. Oszillator schwingt, sobald die Welle ihn erreicht hat.",
+       "e": [
+        "$T=0{,}80\\,\\mathrm{s}$, wie der Erreger",
+        "Erreger: $f=\\frac{n}{t}=\\frac{10}{8{,}0\\,\\mathrm{s}}=1{,}25\\,\\mathrm{Hz}$, $T=\\frac{1}{f}=0{,}80\\,\\mathrm{s}$",
+        "jeder Oszillator wird über die Kopplung von seinem Vorgänger im Takt mitgenommen und gibt diesen Takt an den Nachfolger weiter",
+        "der 20. Oszillator schwingt nur später, nicht langsamer; Dämpfung kann höchstens die Amplitude verringern"
+       ]
+      },
+      {
+       "id": "g1-g-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Oszillator schwingt mit der Periodendauer $T=2{,}5\\,\\mathrm{ms}$. Bestimmen Sie, wie viele Schwingungen er in einer Minute ausführt.",
+       "e": [
+        "$24\\,000$ Schwingungen",
+        "$f=\\frac{1}{T}=\\frac{1}{2{,}5\\cdot10^{-3}\\,\\mathrm{s}}=400\\,\\mathrm{Hz}$",
+        "$f=\\frac{n}{t}$ umgestellt: $n=f\\cdot t=400\\,\\mathrm{Hz}\\cdot60\\,\\mathrm{s}=24\\,000$",
+        "alternativ direkt $n=\\frac{t}{T}=\\frac{60\\,\\mathrm{s}}{2{,}5\\,\\mathrm{ms}}$"
+       ]
+      },
+      {
+       "id": "g1-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im $y$-$t$-Diagramm eines Oszillators folgt auf einen Hochpunkt bei $+3{,}0\\,\\mathrm{cm}$ nach $0{,}75\\,\\mathrm{s}$ der nächste Tiefpunkt bei $-3{,}0\\,\\mathrm{cm}$. Bestimmen Sie Amplitude und Frequenz.",
+       "e": [
+        "$\\hat{y}=3{,}0\\,\\mathrm{cm}$, $f\\approx0{,}67\\,\\mathrm{Hz}$",
+        "Amplitude ist die größte Auslenkung aus der Ruhelage, nicht der Abstand von Hoch- zu Tiefpunkt ($6{,}0\\,\\mathrm{cm}$)",
+        "von einem Hochpunkt zum nächsten Tiefpunkt vergeht eine halbe Periode: $T=2\\cdot0{,}75\\,\\mathrm{s}=1{,}5\\,\\mathrm{s}$",
+        "$f=\\frac{1}{T}=\\frac{1}{1{,}5\\,\\mathrm{s}}\\approx0{,}67\\,\\mathrm{Hz}$"
+       ],
+       "fv": "Der Abstand Hochpunkt–Tiefpunkt wird als Periodendauer genommen."
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-g-2-1",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Sie beobachten einen Korken auf einem Teich, zählen, dass er in $10\\,\\mathrm{s}$ siebenmal angehoben wird, und geben $f=0{,}7\\,\\mathrm{Hz}$ an. Beurteilen Sie die Genauigkeit dieses Ergebnisses.",
+       "e": [
+        "ungenau: Die Frequenz liegt irgendwo zwischen etwa $0{,}6\\,\\mathrm{Hz}$ und $0{,}8\\,\\mathrm{Hz}$",
+        "zwischen dem ersten und dem siebten Anheben liegen nur 6 volle Perioden; vor dem ersten und nach dem letzten Anheben fehlen Bruchteile einer Periode",
+        "6 Perioden dauern höchstens $10\\,\\mathrm{s}$ ($f\\geq0{,}6\\,\\mathrm{Hz}$), 8 Perioden dauern länger als $10\\,\\mathrm{s}$ ($f<0{,}8\\,\\mathrm{Hz}$)",
+        "besser: Zeit vom ersten bis zum $n$-ten Anheben stoppen, $f=\\frac{n-1}{t}$, und über viele Perioden messen"
+       ]
+      },
+      {
+       "id": "g1-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler bewegt das Ende eines langen Seils im Takt eines Metronoms erst mit kleinem, dann mit großem Ausschlag auf und ab. Er sagt: „Bei großem Ausschlag ist die Periodendauer der Seilpunkte größer, weil sie einen längeren Weg zurücklegen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Periodendauer bleibt gleich",
+        "der Takt (die Frequenz) wird vom Erreger vorgegeben, hier vom Metronom, und an alle Seilpunkte weitergegeben",
+        "die Amplitude ist größer; dafür bewegen sich die Seilpunkte schneller, sodass sie den längeren Weg in derselben Zeit schaffen",
+        "Amplitude und Periodendauer sind unabhängige Größen"
+       ]
+      },
+      {
+       "id": "g1-g-2-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ein Erreger startet bei $t=0$ aus der Ruhelage nach oben und schwingt mit $T=0{,}40\\,\\mathrm{s}$. Ein weit entfernter Oszillator beginnt erst bei $t=1{,}1\\,\\mathrm{s}$ zu schwingen. Geben Sie an, in welchem Zustand der Erreger in diesem Moment ist.",
+       "e": [
+        "der Erreger ist gerade im unteren Umkehrpunkt",
+        "bis dahin hat er $\\frac{1{,}1\\,\\mathrm{s}}{0{,}40\\,\\mathrm{s}}=2{,}75$ Schwingungen ausgeführt",
+        "nach 2 vollen Schwingungen ist er wieder in der Ruhelage auf dem Weg nach oben; $\\frac{3}{4}$ Periode später ist er unten",
+        "der entfernte Oszillator startet dagegen wie der Erreger aus der Ruhelage nach oben – er hinkt ihm um $2{,}75$ Perioden hinterher"
+       ]
+      },
+      {
+       "id": "g1-g-2-4",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, warum zur Angabe des Schwingungszustands eines Oszillators die Auslenkung allein nicht ausreicht.",
+       "e": [
+        "jede Auslenkung zwischen $-\\hat{y}$ und $+\\hat{y}$ (außer den Umkehrpunkten) wird in jeder Periode zweimal erreicht",
+        "einmal bewegt sich der Oszillator dabei nach oben, einmal nach unten",
+        "Schwingungszustand = Auslenkung und Bewegungsrichtung (bzw. Geschwindigkeit)",
+        "wichtig für Wellen: Oszillatoren mit gleichem Schwingungszustand haben den Abstand einer Wellenlänge"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-g-3-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Bei einer Welle schwingt jeder Oszillator mit seiner Eigenfrequenz.“",
+       "e": [
+        "falsch",
+        "jeder Oszillator wird von seinem Nachbarn über die Kopplung periodisch angetrieben – er führt eine erzwungene Schwingung aus",
+        "erzwungene Schwingungen erfolgen mit der Frequenz des Antriebs, also letztlich mit der Erregerfrequenz",
+        "die Eigenfrequenz eines einzelnen Oszillators (z. B. eines Pendels der Wellenmaschine) bestimmt höchstens, wie stark er mitschwingt, nicht wie schnell",
+        "deshalb haben alle Oszillatoren einer Welle dieselbe Frequenz"
+       ]
+      },
+      {
+       "id": "g1-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Zwei Oszillatoren mit gleicher Amplitude und gleicher Frequenz führen dieselbe Schwingung aus.“",
+       "e": [
+        "nur teilweise richtig",
+        "Form und Takt der Bewegung stimmen überein, die beiden Graphen im $y$-$t$-Diagramm sind deckungsgleich",
+        "sie können aber zeitlich gegeneinander verschoben sein: Ein Oszillator kann oben sein, während der andere in der Ruhelage oder unten ist",
+        "zur vollständigen Beschreibung gehört deshalb der Startzustand (die Phase)",
+        "genau das unterscheidet die Oszillatoren einer Welle: gleiche Amplitude, gleiche Frequenz, verschiedener Zeitversatz"
+       ]
+      },
+      {
+       "id": "g1-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Der Wasserstand an der Nordseeküste steigt und fällt etwa alle $12\\,\\mathrm{h}\\,25\\,\\mathrm{min}$. Beurteilen Sie die Aussage: „Ebbe und Flut sind eine Schwingung mit der Frequenz $2{,}2\\cdot10^{-5}\\,\\mathrm{Hz}$.“",
+       "e": [
+        "als Näherung zutreffend",
+        "$T\\approx12{,}4\\,\\mathrm{h}=44\\,700\\,\\mathrm{s}$, $f=\\frac{1}{T}\\approx2{,}2\\cdot10^{-5}\\,\\mathrm{Hz}$: periodischer Wechsel um einen mittleren Wasserstand",
+        "Grenzen: Die Amplitude (Tidenhub) ist nicht konstant (Spring- und Nippzeit, Wind), der Verlauf ist nicht genau sinusförmig",
+        "die Einheit Hz passt auch für so langsame Vorgänge, ist dort aber unüblich; man gibt die Periodendauer an"
+       ]
+      },
+      {
+       "id": "g1-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Ein lauter Ton hat eine große Amplitude, ein hoher Ton eine kleine Periodendauer – mehr muss man über einen Ton nicht wissen.“",
+       "e": [
+        "für einen reinen Sinuston weitgehend richtig, im Allgemeinen nicht",
+        "Lautstärke hängt mit der Amplitude, Tonhöhe mit der Frequenz zusammen",
+        "Instrumente und Stimmen schwingen nicht sinusförmig: Bei gleicher Amplitude und Periodendauer klingen Geige und Flöte verschieden (Klangfarbe = Form der Schwingung)",
+        "außerdem hängt die empfundene Lautstärke auch von der Frequenz ab (das Ohr ist im mittleren Bereich am empfindlichsten)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Harmonische Schwingung und Startzustand",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, welchen Startzustand die Phase $\\varphi_0$ in $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t+\\varphi_0)$ für $\\varphi_0=0$, $\\varphi_0=\\frac{\\pi}{2}$ und $\\varphi_0=\\pi$ beschreibt.",
+       "e": [
+        "$\\varphi_0=0$: Start in der Ruhelage, Bewegung nach oben",
+        "$\\varphi_0=\\frac{\\pi}{2}$: Start im oberen Umkehrpunkt ($y(0)=\\hat{y}$)",
+        "$\\varphi_0=\\pi$: Start in der Ruhelage, Bewegung nach unten",
+        "die Phase gibt an, wie weit die Schwingung bei $t=0$ schon fortgeschritten ist; $2\\pi$ entspricht einer ganzen Periode"
+       ]
+      },
+      {
+       "id": "g2-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie mit dem Taschenrechner die Auslenkung $y(0{,}15\\,\\mathrm{s})$ für $y(t)=5{,}0\\,\\mathrm{cm}\\cdot\\sin(10\\,\\mathrm{s^{-1}}\\cdot t)$ berechnen.",
+       "e": [
+        "Taschenrechner auf Bogenmaß (RAD) stellen",
+        "Argument berechnen: $10\\,\\mathrm{s^{-1}}\\cdot0{,}15\\,\\mathrm{s}=1{,}5$ (ohne Einheit, im Bogenmaß)",
+        "$y=5{,}0\\,\\mathrm{cm}\\cdot\\sin(1{,}5)\\approx5{,}0\\,\\mathrm{cm}\\cdot0{,}997\\approx5{,}0\\,\\mathrm{cm}$, also fast im oberen Umkehrpunkt",
+        "im Gradmaß erhielte man $\\sin(1{,}5^\\circ)\\approx0{,}026$, also falsch etwa $0{,}13\\,\\mathrm{cm}$"
+       ],
+       "fv": "Der Taschenrechner bleibt im Gradmaß, weil man aus der Mittelstufe Winkel in Grad gewohnt ist."
+      },
+      {
+       "id": "g2-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Ein Oszillator schwingt nach $y(t)=3{,}0\\,\\mathrm{cm}\\cdot\\sin(5\\pi\\,\\mathrm{s^{-1}}\\cdot t+\\pi)$. Geben Sie Amplitude, Periodendauer und Startzustand an.",
+       "e": [
+        "$\\hat{y}=3{,}0\\,\\mathrm{cm}$",
+        "$\\omega=5\\pi\\,\\mathrm{s^{-1}}$, also $T=\\frac{2\\pi}{\\omega}=0{,}40\\,\\mathrm{s}$",
+        "$\\varphi_0=\\pi$: Start in der Ruhelage mit Bewegung nach unten",
+        "gleichwertig: $y(t)=-3{,}0\\,\\mathrm{cm}\\cdot\\sin(5\\pi\\,\\mathrm{s^{-1}}\\cdot t)$"
+       ]
+      },
+      {
+       "id": "g2-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Oszillator mit $\\hat{y}=2{,}0\\,\\mathrm{cm}$ und $T=0{,}50\\,\\mathrm{s}$ startet bei $t=0$ im unteren Umkehrpunkt. Geben Sie eine Schwingungsgleichung an.",
+       "e": [
+        "$\\omega=\\frac{2\\pi}{T}=4\\pi\\,\\mathrm{s^{-1}}\\approx12{,}6\\,\\mathrm{s^{-1}}$",
+        "Start unten: $\\varphi_0=\\frac{3\\pi}{2}$ (oder $-\\frac{\\pi}{2}$)",
+        "$y(t)=2{,}0\\,\\mathrm{cm}\\cdot\\sin\\left(4\\pi\\,\\mathrm{s^{-1}}\\cdot t+\\frac{3\\pi}{2}\\right)$",
+        "gleichwertig: $y(t)=-2{,}0\\,\\mathrm{cm}\\cdot\\cos(4\\pi\\,\\mathrm{s^{-1}}\\cdot t)$; Probe: $y(0)=-2{,}0\\,\\mathrm{cm}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Oszillator A schwingt nach $y_A(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t)$ mit $T=0{,}40\\,\\mathrm{s}$. Oszillator B führt dieselbe Bewegung $0{,}10\\,\\mathrm{s}$ später aus. Ein Schüler schreibt $y_B(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t+0{,}10\\,\\mathrm{s})$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Zu $\\omega\\cdot t$ (ohne Einheit) kann man keine Zeit addieren",
+        "B ist zur Zeit $t$ dort, wo A zur Zeit $t-0{,}10\\,\\mathrm{s}$ war: $y_B(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot(t-0{,}10\\,\\mathrm{s}))$",
+        "mit $\\omega=\\frac{2\\pi}{0{,}40\\,\\mathrm{s}}=5\\pi\\,\\mathrm{s^{-1}}$: $\\omega\\cdot0{,}10\\,\\mathrm{s}=\\frac{\\pi}{2}$, also $y_B(t)=\\hat{y}\\cdot\\sin\\left(\\omega\\cdot t-\\frac{\\pi}{2}\\right)$",
+        "Verspätung bedeutet negative Phase; der Zeitversatz ist eine Viertelperiode"
+       ],
+       "fv": "Eine Verspätung wird mit „plus“ in die Klammer geschrieben."
+      },
+      {
+       "id": "g2-g-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Neun Oszillatoren mit Nummern $n=0$ bis $n=8$ schwingen mit gleicher Amplitude und Frequenz nach $y_n(t)=\\hat{y}\\cdot\\sin\\left(\\omega\\cdot t-n\\cdot\\frac{\\pi}{4}\\right)$. Beschreiben Sie eine Momentaufnahme aller Auslenkungen bei $t=0$.",
+       "e": [
+        "Auslenkungen $\\hat{y}\\cdot\\sin\\left(-n\\cdot\\frac{\\pi}{4}\\right)$: $0$; $-0{,}71\\,\\hat{y}$; $-\\hat{y}$; $-0{,}71\\,\\hat{y}$; $0$; $0{,}71\\,\\hat{y}$; $\\hat{y}$; $0{,}71\\,\\hat{y}$; $0$",
+        "nebeneinander aufgetragen ergibt das eine an der Achse gespiegelte Sinuskurve über eine volle Periode",
+        "Oszillator 8 hat die Phase $-2\\pi$ und ist im selben Schwingungszustand wie Oszillator 0",
+        "genau so sieht das Momentbild einer Welle aus, deren Oszillatoren nacheinander mit gleichem Zeitversatz starten"
+       ]
+      },
+      {
+       "id": "g2-g-2-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Oszillator ist bei $t=0$ bei der halben Amplitude und bewegt sich nach unten. Bestimmen Sie die Phase $\\varphi_0$ in $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t+\\varphi_0)$.",
+       "e": [
+        "$\\varphi_0=\\frac{5\\pi}{6}$",
+        "Bedingung $\\sin(\\varphi_0)=0{,}5$; der Taschenrechner liefert nur $\\varphi_0=\\frac{\\pi}{6}$",
+        "bei $\\frac{\\pi}{6}$ ist der Oszillator auf dem Weg nach oben (vor dem oberen Umkehrpunkt bei $\\frac{\\pi}{2}$)",
+        "auf dem Weg nach unten (nach dem Umkehrpunkt) liegt die zweite Lösung $\\pi-\\frac{\\pi}{6}=\\frac{5\\pi}{6}$"
+       ],
+       "fv": "Der Taschenrechnerwert wird ohne Blick auf die Bewegungsrichtung übernommen."
+      },
+      {
+       "id": "g2-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Für einen Oszillator mit $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t)$ ergibt sich zu einem Zeitpunkt $\\omega\\cdot t=7{,}5$. Deuten Sie diesen Wert.",
+       "e": [
+        "$7{,}5$ ist ein Winkel im Bogenmaß; $\\frac{7{,}5}{2\\pi}\\approx1{,}19$: Der Oszillator hat seit dem Start etwa $1{,}19$ Schwingungen ausgeführt",
+        "nach einer vollen Schwingung ($2\\pi\\approx6{,}28$) bleiben $1{,}22$ (etwa $70^\\circ$), also knapp vor dem oberen Umkehrpunkt ($\\frac{\\pi}{2}\\approx1{,}57$)",
+        "$y=\\hat{y}\\cdot\\sin(7{,}5)\\approx0{,}94\\,\\hat{y}$, Bewegung nach oben"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Phase $\\varphi_0$ eines einzelnen Oszillators hat keine physikalische Bedeutung, sie hängt nur davon ab, wann man die Stoppuhr startet.“",
+       "e": [
+        "für einen einzelnen Oszillator richtig",
+        "startet man die Uhr um $\\Delta t$ später, ändert sich $\\varphi_0$ um $\\omega\\cdot\\Delta t$; die Bewegung selbst bleibt dieselbe",
+        "man wählt $t=0$ meist so, dass $\\varphi_0=0$ wird",
+        "bei zwei oder mehr Oszillatoren ist der Phasenunterschied dagegen physikalisch bedeutsam, er ändert sich nicht mit der Wahl des Nullpunkts – etwa bei den Oszillatoren einer Welle"
+       ]
+      },
+      {
+       "id": "g2-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Ein Seilende wird bei $t=0$ von Hand aus der Ruhe heraus in eine gleichmäßige Auf-und-ab-Bewegung versetzt. Beurteilen Sie, ob $y(t)=\\hat{y}\\cdot\\sin(\\omega\\cdot t)$ ab $t=0$ diese Bewegung beschreibt.",
+       "e": [
+        "nur näherungsweise, für den Anfang nicht",
+        "nach der Gleichung hat das Seilende bei $t=0$ sofort die Höchstgeschwindigkeit $\\hat{y}\\cdot\\omega$; es ruht aber vorher – ein Geschwindigkeitssprung ist so nicht möglich",
+        "in Wirklichkeit gibt es einen kurzen Einschwingvorgang, erst danach passt die Sinusfunktion gut",
+        "für Wellen heißt das: Der vorderste Teil (die Wellenfront) sieht nicht genau sinusförmig aus"
+       ]
+      },
+      {
+       "id": "g2-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Die Phasen $\\varphi_0=0$ und $\\varphi_0=2\\pi$ beschreiben dieselbe Schwingung.“",
+       "e": [
+        "rechnerisch richtig: $\\sin(\\omega\\cdot t+2\\pi)=\\sin(\\omega\\cdot t)$, beide Oszillatoren sind ständig im gleichen Schwingungszustand",
+        "die Gleichung beschreibt aber eine Schwingung, die schon immer läuft",
+        "bei einer Welle unterscheiden sich zwei Oszillatoren mit Phasenunterschied $2\\pi$ sehr wohl: Der zweite beginnt eine volle Periode später zu schwingen",
+        "im eingeschwungenen Zustand sind sie im Gleichtakt; ihr Abstand ist eine Wellenlänge"
+       ]
+      },
+      {
+       "id": "g2-g-3-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Federpendel wird $2{,}0\\,\\mathrm{cm}$ nach oben ausgelenkt und bei $t=0$ zusätzlich nach oben angestoßen. Beurteilen Sie die Aussage: „Es schwingt mit $\\hat{y}=2{,}0\\,\\mathrm{cm}$ und startet im oberen Umkehrpunkt, also $\\varphi_0=\\frac{\\pi}{2}$.“",
+       "e": [
+        "falsch",
+        "wegen des Anstoßes hat der Körper bei $t=0$ eine Geschwindigkeit, ist also nicht im Umkehrpunkt",
+        "er bewegt sich über $2{,}0\\,\\mathrm{cm}$ hinaus: Die Amplitude ist größer (zusätzliche Bewegungsenergie)",
+        "Start oberhalb der Ruhelage mit Bewegung nach oben: $0<\\varphi_0<\\frac{\\pi}{2}$",
+        "Amplitude und Phase werden gemeinsam durch Startauslenkung und Startgeschwindigkeit festgelegt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Gleichförmige Bewegung und Laufzeiten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g3-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, unter welchen Voraussetzungen man eine Laufzeit mit $s=v\\cdot t$ berechnen darf.",
+       "e": [
+        "die Bewegung muss gleichförmig sein: Betrag und Richtung der Geschwindigkeit bleiben konstant",
+        "$s$ ist der in der Zeit $t$ zurückgelegte Weg, gezählt ab dem Start",
+        "für Wellen: Ausbreitungsgeschwindigkeit $c$ konstant, also gleichbleibendes Medium (z. B. Luft gleicher Temperatur), und gerader Weg",
+        "ändert sich die Geschwindigkeit unterwegs, muss man in Abschnitte zerlegen"
+       ]
+      },
+      {
+       "id": "g3-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Ultraschall-Einparksensor empfängt das Echo seines Signals $6{,}0\\,\\mathrm{ms}$ nach dem Aussenden. Bestimmen Sie den Abstand zum Hindernis ($c=343\\,\\mathrm{m/s}$).",
+       "e": [
+        "$s\\approx1{,}0\\,\\mathrm{m}$",
+        "in $6{,}0\\,\\mathrm{ms}$ legt der Schall Hin- und Rückweg zurück: $2s=c\\cdot t$",
+        "$s=\\frac{343\\,\\mathrm{m/s}\\cdot6{,}0\\cdot10^{-3}\\,\\mathrm{s}}{2}\\approx1{,}03\\,\\mathrm{m}$"
+       ],
+       "fv": "Die Laufzeit wird nicht halbiert; man erhält den doppelten Abstand."
+      },
+      {
+       "id": "g3-g-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Bestimmen Sie, wie lange ein Funksignal ($c=3{,}0\\cdot10^{8}\\,\\mathrm{m/s}$) zu einem $36\\,000\\,\\mathrm{km}$ entfernten Satelliten braucht.",
+       "e": [
+        "$t=0{,}12\\,\\mathrm{s}$",
+        "$s=c\\cdot t$ nach $t$ umgestellt: $t=\\frac{s}{c}$",
+        "$t=\\frac{3{,}6\\cdot10^{7}\\,\\mathrm{m}}{3{,}0\\cdot10^{8}\\,\\mathrm{m/s}}=0{,}12\\,\\mathrm{s}$",
+        "bei Hin- und Rückweg (Telefonat über Satellit) doppelt so lange – die Verzögerung ist hörbar"
+       ]
+      },
+      {
+       "id": "g3-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Im $s$-$t$-Diagramm eines Schallsignals ist eine Ursprungsgerade durch den Punkt $(0{,}50\\,\\mathrm{s}\\mid170\\,\\mathrm{m})$ eingezeichnet. Erläutern Sie, was die Steigung bedeutet, und geben Sie ihren Wert an.",
+       "e": [
+        "Steigung $=\\frac{\\Delta s}{\\Delta t}=\\frac{170\\,\\mathrm{m}}{0{,}50\\,\\mathrm{s}}=340\\,\\mathrm{m/s}$",
+        "sie ist die Ausbreitungsgeschwindigkeit des Schalls",
+        "Ursprungsgerade: gleichförmige Ausbreitung, Start bei $t=0$ am Ort $s=0$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler steht $85\\,\\mathrm{m}$ vor einer Hauswand, klatscht und hört das Echo nach $0{,}50\\,\\mathrm{s}$. Er rechnet $c=\\frac{85\\,\\mathrm{m}}{0{,}50\\,\\mathrm{s}}=170\\,\\mathrm{m/s}$ und folgert, dass Schall bei Kälte nur halb so schnell ist. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Schall legt in $0{,}50\\,\\mathrm{s}$ Hin- und Rückweg zurück, also $170\\,\\mathrm{m}$",
+        "$c=\\frac{2\\cdot85\\,\\mathrm{m}}{0{,}50\\,\\mathrm{s}}=340\\,\\mathrm{m/s}$, ein normaler Wert",
+        "Temperatur verändert die Schallgeschwindigkeit nur wenig (bei $0\\,^\\circ\\mathrm{C}$ etwa $331\\,\\mathrm{m/s}$), nie um die Hälfte",
+        "ein unplausibles Ergebnis ist ein Hinweis auf einen Rechenfehler"
+       ]
+      },
+      {
+       "id": "g3-g-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Bei Sprengarbeiten unter Wasser registriert eine Messstation am Ufer den Knall zuerst mit einem Unterwassermikrofon ($c=1480\\,\\mathrm{m/s}$) und $0{,}50\\,\\mathrm{s}$ später mit einem Mikrofon in der Luft ($c=343\\,\\mathrm{m/s}$). Bestimmen Sie die Entfernung der Sprengstelle.",
+       "e": [
+        "$s\\approx220\\,\\mathrm{m}$",
+        "gleicher Weg $s$, verschiedene Laufzeiten: $\\frac{s}{343\\,\\mathrm{m/s}}-\\frac{s}{1480\\,\\mathrm{m/s}}=0{,}50\\,\\mathrm{s}$",
+        "$s=\\frac{0{,}50\\,\\mathrm{s}}{\\frac{1}{343\\,\\mathrm{m/s}}-\\frac{1}{1480\\,\\mathrm{m/s}}}\\approx223\\,\\mathrm{m}$",
+        "Annahmen: beide Wege gleich lang und geradlinig, Schallgeschwindigkeiten konstant"
+       ]
+      },
+      {
+       "id": "g3-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Ein Auto fährt mit $20\\,\\mathrm{m/s}$ auf eine Felswand zu und hupt, als es noch $400\\,\\mathrm{m}$ entfernt ist. Bestimmen Sie, nach welcher Zeit der Fahrer das Echo hört ($c=343\\,\\mathrm{m/s}$).",
+       "e": [
+        "nach etwa $2{,}2\\,\\mathrm{s}$",
+        "Schall und Auto zusammen legen bis zum Treffen den doppelten Abstand zurück: $c\\cdot t+v\\cdot t=2\\cdot400\\,\\mathrm{m}$",
+        "$t=\\frac{800\\,\\mathrm{m}}{363\\,\\mathrm{m/s}}\\approx2{,}20\\,\\mathrm{s}$; das Auto ist dann noch etwa $356\\,\\mathrm{m}$ von der Wand entfernt",
+        "ohne Berücksichtigung der Autobewegung erhielte man $2{,}33\\,\\mathrm{s}$"
+       ],
+       "fv": "Man rechnet mit der Wand als festem Empfangsort und vergisst, dass der Fahrer dem Echo entgegenfährt."
+      },
+      {
+       "id": "g3-g-2-4",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Das Ohr nimmt zwei Schallereignisse nur dann getrennt wahr, wenn mindestens etwa $0{,}1\\,\\mathrm{s}$ zwischen ihnen liegen. Begründen Sie damit, warum man in einem Klassenraum kein Echo hört.",
+       "e": [
+        "für ein getrenntes Echo muss der Umweg mindestens $343\\,\\mathrm{m/s}\\cdot0{,}1\\,\\mathrm{s}\\approx34\\,\\mathrm{m}$ betragen",
+        "die reflektierende Wand müsste also mindestens etwa $17\\,\\mathrm{m}$ entfernt sein",
+        "im Klassenraum sind die Wände näher: Die Reflexionen kommen zu früh und verschmelzen mit dem direkten Schall",
+        "man hört stattdessen Nachhall (der Ton klingt länger nach)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Faustregel: „Die Zahl der Sekunden zwischen Blitz und Donner, geteilt durch 3, ist die Entfernung des Gewitters in Kilometern.“",
+       "e": [
+        "brauchbare Näherung",
+        "bei $c=343\\,\\mathrm{m/s}$ braucht der Schall für $1\\,\\mathrm{km}$ etwa $2{,}9\\,\\mathrm{s}$; die Regel liefert etwa $3\\,\\%$ zu wenig Entfernung",
+        "die Laufzeit des Lichts ($\\approx3\\,\\mu\\mathrm{s}$ pro km) ist vernachlässigbar",
+        "Ungenauigkeiten: Temperatur (bei $0\\,^\\circ\\mathrm{C}$ etwa $3{,}0\\,\\mathrm{s}$ pro km), Wind, Reaktionszeit beim Zählen; der Blitzkanal ist kilometerlang, man misst die Entfernung zum nächsten Teil"
+       ]
+      },
+      {
+       "id": "g3-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Ein Einparksensor sendet Ultraschallpulse von etwa $1\\,\\mathrm{ms}$ Dauer. Beurteilen Sie die Aussage: „Mit $s=\\frac{c\\cdot t}{2}$ kann der Sensor auch einen Abstand von $5\\,\\mathrm{cm}$ messen.“",
+       "e": [
+        "nicht zuverlässig",
+        "bei $5\\,\\mathrm{cm}$ käme das Echo schon nach $\\frac{0{,}10\\,\\mathrm{m}}{343\\,\\mathrm{m/s}}\\approx0{,}3\\,\\mathrm{ms}$ zurück, während der Sensor noch sendet",
+        "Sendepuls und Echo überlappen; erst ab etwa $\\frac{c\\cdot1\\,\\mathrm{ms}}{2}\\approx17\\,\\mathrm{cm}$ ist das Echo vom Puls getrennt",
+        "die Gleichung gilt weiter, aber die Messung von $t$ braucht ein vom Sendepuls getrenntes Echo (deshalb haben Parksensoren einen Mindestabstand)"
+       ]
+      },
+      {
+       "id": "g3-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Hupt ein Auto, das mit $30\\,\\mathrm{m/s}$ auf mich zufährt, kommt der Schall mit $373\\,\\mathrm{m/s}$ bei mir an.“",
+       "e": [
+        "falsch: Der Schall kommt mit etwa $343\\,\\mathrm{m/s}$ an",
+        "die Schallgeschwindigkeit ist eine Eigenschaft des Mediums Luft, nicht der Quelle",
+        "anders als bei einem aus dem Auto geworfenen Ball addiert sich die Geschwindigkeit der Quelle nicht",
+        "die Bewegung der Quelle verändert stattdessen die Abstände der Wellenberge und damit die gehörte Frequenz (Dopplereffekt)"
+       ],
+       "fv": "Schall wird wie ein geworfener Körper behandelt, dessen Geschwindigkeit sich zu der der Quelle addiert."
+      },
+      {
+       "id": "g3-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Bei einer Echomessung ist die Zeitmessung auf $1\\,\\mathrm{ms}$ genau, die Schallgeschwindigkeit auf $1\\,\\%$. Beurteilen Sie, welche der beiden Unsicherheiten bei kleinen und welche bei großen Entfernungen überwiegt.",
+       "e": [
+        "$1\\,\\mathrm{ms}$ bewirkt immer denselben absoluten Fehler $\\Delta s=\\frac{343\\,\\mathrm{m/s}\\cdot1\\,\\mathrm{ms}}{2}\\approx17\\,\\mathrm{cm}$",
+        "$1\\,\\%$ in $c$ bewirkt wegen $s\\sim c$ immer $1\\,\\%$ in $s$, absolut also umso mehr, je größer $s$ ist",
+        "bei kleinen Entfernungen (unter etwa $17\\,\\mathrm{m}$) überwiegt die Zeitmessung, bei großen die Schallgeschwindigkeit",
+        "für genaue Messungen auf große Entfernung muss man $c$ genau kennen (Temperatur messen)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Pythagoras und Abstandsdifferenzen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g4-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie in einer Skizze mit Koordinaten den Abstand eines Punktes $P$ von einer Wellenquelle $Q$ bestimmen.",
+       "e": [
+        "Differenzen der $x$- und der $y$-Koordinaten von $P$ und $Q$ bilden",
+        "sie sind die Katheten eines rechtwinkligen Dreiecks, die Strecke $\\overline{PQ}$ ist die Hypotenuse",
+        "Satz des Pythagoras: $\\overline{PQ}=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}$",
+        "Einheiten bzw. Maßstab der Skizze beachten"
+       ]
+      },
+      {
+       "id": "g4-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Lautsprecher steht in einer Ecke eines Raums. Ein Mikrofon steht $5{,}0\\,\\mathrm{m}$ entlang der einen und $3{,}0\\,\\mathrm{m}$ entlang der anderen Wand von dieser Ecke entfernt, in derselben Höhe. Bestimmen Sie den Abstand zwischen Lautsprecher und Mikrofon.",
+       "e": [
+        "$s\\approx5{,}8\\,\\mathrm{m}$",
+        "die Wände stehen senkrecht aufeinander, die beiden Strecken sind Katheten",
+        "$s=\\sqrt{(5{,}0\\,\\mathrm{m})^2+(3{,}0\\,\\mathrm{m})^2}=\\sqrt{34}\\,\\mathrm{m}\\approx5{,}83\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "g4-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Zwei Quellen senden gleichzeitig ein Signal aus, ein Punkt $P$ ist von ihnen verschieden weit entfernt. Erläutern Sie, welche Bedeutung die Abstandsdifferenz $\\Delta s=s_1-s_2$ für die Ankunft der Signale in $P$ hat.",
+       "e": [
+        "$\\Delta s$ ist der Umweg, den das Signal von Quelle 1 gegenüber dem von Quelle 2 zurücklegen muss",
+        "bei gleicher Ausbreitungsgeschwindigkeit kommt es um $\\Delta t=\\frac{\\Delta s}{c}$ später an",
+        "$\\Delta s>0$: Signal 1 kommt später, $\\Delta s=0$: beide gleichzeitig",
+        "es kommt nur auf die Differenz an, nicht auf die einzelnen Abstände"
+       ]
+      },
+      {
+       "id": "g4-g-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Punkt ist $13\\,\\mathrm{m}$ von einer Schallquelle entfernt und liegt $5{,}0\\,\\mathrm{m}$ seitlich neben der Linie, die von der Quelle geradeaus führt. Bestimmen Sie, wie weit er in Geradeaus-Richtung von der Quelle entfernt ist.",
+       "e": [
+        "$12\\,\\mathrm{m}$",
+        "der Abstand $13\\,\\mathrm{m}$ ist die Hypotenuse, gesucht ist eine Kathete",
+        "$a=\\sqrt{(13\\,\\mathrm{m})^2-(5{,}0\\,\\mathrm{m})^2}=\\sqrt{144}\\,\\mathrm{m}=12\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Punkt liegt $3{,}0\\,\\mathrm{m}$ vor und $1{,}0\\,\\mathrm{m}$ neben einer Quelle. Ein Schüler rechnet $\\sqrt{(3{,}0\\,\\mathrm{m})^2+(1{,}0\\,\\mathrm{m})^2}=3{,}0\\,\\mathrm{m}+1{,}0\\,\\mathrm{m}=4{,}0\\,\\mathrm{m}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: richtig ist $\\sqrt{10}\\,\\mathrm{m}\\approx3{,}16\\,\\mathrm{m}$",
+        "die Wurzel aus einer Summe ist nicht die Summe der Wurzeln",
+        "Plausibilität: Die direkte Strecke (Hypotenuse) ist kürzer als der Umweg entlang der beiden Katheten ($4{,}0\\,\\mathrm{m}$), aber länger als die längere Kathete"
+       ],
+       "fv": "$\\sqrt{a^2+b^2}=a+b$"
+      },
+      {
+       "id": "g4-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Zwei Mikrofone A und B stehen $100\\,\\mathrm{m}$ auseinander. Ein Knall kommt bei A $0{,}10\\,\\mathrm{s}$ früher an als bei B ($c=343\\,\\mathrm{m/s}$). Deuten Sie, was man daraus über den Ort der Schallquelle weiß.",
+       "e": [
+        "die Quelle ist um $\\Delta s=343\\,\\mathrm{m/s}\\cdot0{,}10\\,\\mathrm{s}\\approx34\\,\\mathrm{m}$ weiter von B als von A entfernt",
+        "sie liegt also auf der Seite von A",
+        "der Ort ist damit nicht eindeutig: Viele Punkte haben dieselbe Abstandsdifferenz, sie liegen auf einer gekrümmten Linie",
+        "erst ein drittes Mikrofon (eine weitere Abstandsdifferenz) legt den Ort fest"
+       ]
+      },
+      {
+       "id": "g4-g-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Lautsprecher und ein Mikrofon stehen $4{,}0\\,\\mathrm{m}$ auseinander, beide $1{,}5\\,\\mathrm{m}$ vor einer Wand. Bestimmen Sie, um wie viel länger der Weg des an der Wand reflektierten Schalls ist als der direkte Weg.",
+       "e": [
+        "Umweg $1{,}0\\,\\mathrm{m}$",
+        "Reflexion (Einfallswinkel = Ausfallswinkel) in der Mitte: zwei gleiche Teilstrecken mit Katheten $2{,}0\\,\\mathrm{m}$ und $1{,}5\\,\\mathrm{m}$",
+        "reflektierter Weg: $2\\cdot\\sqrt{(2{,}0\\,\\mathrm{m})^2+(1{,}5\\,\\mathrm{m})^2}=2\\cdot2{,}5\\,\\mathrm{m}=5{,}0\\,\\mathrm{m}$",
+        "$\\Delta s=5{,}0\\,\\mathrm{m}-4{,}0\\,\\mathrm{m}=1{,}0\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "g4-g-2-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Sie messen mit einem Maßband die Abstände $s_1=3{,}46\\,\\mathrm{m}$ und $s_2=3{,}21\\,\\mathrm{m}$, jeweils auf $2\\,\\mathrm{cm}$ genau. Beurteilen Sie die Genauigkeit der Abstandsdifferenz.",
+       "e": [
+        "$\\Delta s=0{,}25\\,\\mathrm{m}$, aber bis zu $\\pm4\\,\\mathrm{cm}$ unsicher, weil sich die Unsicherheiten im ungünstigsten Fall addieren",
+        "relativ: Einzelmessung etwa $0{,}6\\,\\%$, Differenz etwa $16\\,\\%$",
+        "die Differenz zweier fast gleich großer Werte ist relativ viel ungenauer als die Werte selbst",
+        "Abhilfe: sorgfältig messen, möglichst große Abstandsdifferenzen nutzen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Bei Rechnungen mit Abstandsdifferenzen zeichnet man Lautsprecher als Punkte. Beurteilen Sie dieses Modell für Lautsprecher mit $20\\,\\mathrm{cm}$ großer Membran.",
+       "e": [
+        "brauchbar, wenn die Abstände groß gegen die Membrangröße sind",
+        "verschiedene Stellen der Membran sind unterschiedlich weit vom Mikrofon entfernt; der „Abstand“ ist auf einige Zentimeter unscharf",
+        "das ist nur dann unerheblich, wenn auch die betrachteten Abstandsdifferenzen deutlich größer sind",
+        "in der Nähe der Lautsprecher und bei kleinen Abstandsdifferenzen versagt das Punktmodell"
+       ]
+      },
+      {
+       "id": "g4-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Zwei kleine Lautsprecher stehen $0{,}40\\,\\mathrm{m}$ auseinander. Beurteilen Sie die Aussage: „Für einen $50\\,\\mathrm{m}$ entfernten Zuhörer ist die Abstandsdifferenz praktisch null, weil die Lautsprecher von dort aus fast am selben Ort stehen.“",
+       "e": [
+        "falsch: Es kommt auf die Richtung an, nicht nur auf die Entfernung",
+        "genau vor einem Lautsprecher: $\\sqrt{(50\\,\\mathrm{m})^2+(0{,}40\\,\\mathrm{m})^2}-50\\,\\mathrm{m}\\approx1{,}6\\,\\mathrm{mm}$, vor der Mitte exakt null",
+        "$30\\,\\mathrm{m}$ seitlich und $40\\,\\mathrm{m}$ vor den Lautsprechern (Abstand ebenfalls $50\\,\\mathrm{m}$): $\\Delta s\\approx0{,}24\\,\\mathrm{m}$",
+        "auf der Verlängerung der Verbindungslinie ist $\\Delta s=0{,}40\\,\\mathrm{m}$, der volle Lautsprecherabstand"
+       ]
+      },
+      {
+       "id": "g4-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Mit dem Satz des Pythagoras kann man nur Abstände in einer Ebene berechnen, nicht im Raum.“",
+       "e": [
+        "falsch: Man wendet ihn zweimal an",
+        "zuerst die Diagonale in der Grundfläche: $d=\\sqrt{a^2+b^2}$, dann mit dem Höhenunterschied: $s=\\sqrt{d^2+h^2}=\\sqrt{a^2+b^2+h^2}$",
+        "Beispiel: Lautsprecher $1{,}5\\,\\mathrm{m}$ höher, $5{,}0\\,\\mathrm{m}$ und $3{,}0\\,\\mathrm{m}$ versetzt: $s=\\sqrt{36{,}25}\\,\\mathrm{m}\\approx6{,}0\\,\\mathrm{m}$ statt $5{,}8\\,\\mathrm{m}$ in der Ebene",
+        "Voraussetzung: rechte Winkel zwischen den drei Richtungen"
+       ]
+      },
+      {
+       "id": "g4-g-3-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Die Ohren eines Menschen sind etwa $20\\,\\mathrm{cm}$ voneinander entfernt; das Gehirn wertet die Laufzeitdifferenz zwischen beiden Ohren aus. Beurteilen Sie die Aussage: „Damit kann man unterscheiden, ob eine Schallquelle links oder rechts ist, aber nicht, ob sie vorn oder hinten ist.“",
+       "e": [
+        "weitgehend richtig",
+        "die größte Abstandsdifferenz ist etwa $20\\,\\mathrm{cm}$ (Quelle seitlich), also höchstens $\\frac{0{,}20\\,\\mathrm{m}}{343\\,\\mathrm{m/s}}\\approx0{,}6\\,\\mathrm{ms}$ Laufzeitdifferenz",
+        "eine Quelle vorn und ihr Spiegelbild hinten haben zu beiden Ohren dieselben Abstände, also dieselbe Abstandsdifferenz",
+        "vorn und hinten unterscheidet man trotzdem, z. B. durch Kopfdrehen und die Form der Ohrmuscheln"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Graphen verschieben und addieren",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g5-g-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum der Graph von $g(x)=f(x-2)$ gegenüber dem Graphen von $f$ um 2 nach rechts und nicht nach links verschoben ist.",
+       "e": [
+        "$g$ nimmt an der Stelle $x+2$ den Wert an, den $f$ an der Stelle $x$ hat: $g(x+2)=f(x)$",
+        "jeder Punkt $(x\\mid f(x))$ des Graphen von $f$ erscheint beim Graphen von $g$ als $(x+2\\mid f(x))$",
+        "Beispiel: Hat $f$ bei $x=0$ einen Hochpunkt, hat $g$ ihn bei $x=2$",
+        "das Minus sorgt dafür, dass man 2 Einheiten weiter rechts gehen muss, um denselben Funktionswert zu erhalten"
+       ],
+       "fv": "„Minus heißt nach links“."
+      },
+      {
+       "id": "g5-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Sie haben nur die Graphen von $f$ und $g$ vor sich. Geben Sie an, an welchen Stellen der Graph von $f+g$ die $x$-Achse schneidet.",
+       "e": [
+        "dort, wo $f(x)=-g(x)$ ist",
+        "an diesen Stellen liegen die beiden Graphen gleich weit über bzw. unter der $x$-Achse",
+        "dazu gehören auch gemeinsame Nullstellen von $f$ und $g$",
+        "an einer Nullstelle nur von $f$ liegt der Summengraph dagegen auf dem Graphen von $g$"
+       ]
+      },
+      {
+       "id": "g5-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bestimmen Sie die Funktionswerte von $s(x)=\\sin(x)+\\cos(x)$ an den Stellen $0$, $\\frac{\\pi}{4}$ und $\\frac{\\pi}{2}$.",
+       "e": [
+        "$s(0)=0+1=1$",
+        "$s\\left(\\frac{\\pi}{4}\\right)=0{,}71+0{,}71\\approx1{,}41$",
+        "$s\\left(\\frac{\\pi}{2}\\right)=1+0=1$",
+        "der Summenwert bei $\\frac{\\pi}{4}$ ist größer als jeder einzelne Höchstwert, weil dort beide Summanden positiv sind"
+       ]
+      },
+      {
+       "id": "g5-g-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Der Graph von $g$ entsteht durch Verschieben des Graphen von $f$ in $x$-Richtung. Der Hochpunkt von $f$ liegt bei $(1\\mid3)$, der von $g$ bei $(-2\\mid3)$. Geben Sie $g(x)$ mithilfe von $f$ an.",
+       "e": [
+        "$g(x)=f(x+3)$",
+        "der Hochpunkt ist um 3 nach links gewandert",
+        "Probe: $g(-2)=f(-2+3)=f(1)=3$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Wellenberg hat bei $t=0$ die Form $y=f(x)$ und läuft mit $c=2{,}0\\,\\mathrm{m/s}$ nach rechts. Ein Schüler beschreibt ihn nach $1{,}5\\,\\mathrm{s}$ mit $y=f(x+3{,}0\\,\\mathrm{m})$. Nehmen Sie Stellung.",
+       "e": [
+        "die Strecke stimmt: $c\\cdot t=2{,}0\\,\\mathrm{m/s}\\cdot1{,}5\\,\\mathrm{s}=3{,}0\\,\\mathrm{m}$",
+        "das Vorzeichen ist falsch: $f(x+3{,}0\\,\\mathrm{m})$ ist um $3{,}0\\,\\mathrm{m}$ nach links verschoben",
+        "richtig: $y=f(x-3{,}0\\,\\mathrm{m})$",
+        "Probe: Lag das Maximum bei $x_0$, liegt es jetzt bei $x_0+3{,}0\\,\\mathrm{m}$"
+       ],
+       "fv": "„Plus heißt nach rechts“."
+      },
+      {
+       "id": "g5-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K",
+       "f": "Zwei Schwingungen $y_1(t)=2{,}0\\,\\mathrm{cm}\\cdot\\sin(\\omega\\cdot t)$ und $y_2(t)=1{,}0\\,\\mathrm{cm}\\cdot\\sin(\\omega\\cdot t-\\pi)$ überlagern sich. Bestimmen Sie die resultierende Schwingung und deuten Sie das Ergebnis.",
+       "e": [
+        "$y_2(t)=-1{,}0\\,\\mathrm{cm}\\cdot\\sin(\\omega\\cdot t)$, also $y_1+y_2=1{,}0\\,\\mathrm{cm}\\cdot\\sin(\\omega\\cdot t)$",
+        "die beiden schwingen im Gegentakt: An jeder Stelle haben die Werte entgegengesetzte Vorzeichen",
+        "weil die Amplituden verschieden sind, bleibt eine Schwingung mit $1{,}0\\,\\mathrm{cm}$ übrig, im Takt der größeren",
+        "vollständige Auslöschung gäbe es nur bei gleichen Amplituden"
+       ]
+      },
+      {
+       "id": "g5-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Beim Verschieben eines Graphen in $x$-Richtung ändern sich die Funktionswerte nicht, nur ihre Lage.“",
+       "e": [
+        "richtig im Sinne von Form und Wertebereich: Höchst- und Tiefstwerte, Abstände und Form bleiben gleich",
+        "an einer festen Stelle $x$ ändert sich der Funktionswert aber im Allgemeinen: $f(x-a)\\neq f(x)$",
+        "für Wellen: Beim Fortschreiten behält das Momentbild seine Form, an einem festen Ort ändert sich die Auslenkung – der Ort schwingt"
+       ]
+      },
+      {
+       "id": "g5-g-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Die Funktion $f$ hat zwischen $x=0$ und $x=2$ den Wert $2$, die Funktion $g$ zwischen $x=1$ und $x=3$ den Wert $-1$; sonst sind beide null. Skizzieren Sie den Graphen von $f+g$.",
+       "e": [
+        "$0<x<1$: nur $f$, Summe $2$",
+        "$1<x<2$: beide, Summe $2+(-1)=1$",
+        "$2<x<3$: nur $g$, Summe $-1$",
+        "außerhalb null: eine Treppe mit den Stufen $2$; $1$; $-1$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Addiert man zwei Sinuskurven mit gleicher Periode, erhält man wieder eine Sinuskurve mit dieser Periode.“",
+       "e": [
+        "richtig (ohne Beweis)",
+        "Beispiel: $\\sin(x)+\\cos(x)$ hat die Periode $2\\pi$, den Höchstwert $\\sqrt{2}\\approx1{,}41$ bei $\\frac{\\pi}{4}$ und ist ein um $\\frac{\\pi}{4}$ nach links verschobener Sinus",
+        "die Amplitude der Summe hängt von der Verschiebung der beiden Kurven ab: höchstens die Summe, mindestens die Differenz der Amplituden",
+        "Randfall: gleiche Amplituden im Gegentakt ergeben die Nullfunktion",
+        "bei verschiedenen Perioden gilt die Aussage nicht"
+       ]
+      },
+      {
+       "id": "g5-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Der Graph von $f(x)=\\sin(x)$ wird um $a$ nach rechts verschoben und zum ursprünglichen Graphen addiert. Untersuchen Sie, für welche Verschiebungen $a$ die Summe am größten wird und für welche sie verschwindet.",
+       "e": [
+        "am größten für $a=0,\\,2\\pi,\\,4\\pi,\\,\\dots$: Die Graphen decken sich, die Summe ist $2\\cdot\\sin(x)$",
+        "null für $a=\\pi,\\,3\\pi,\\,5\\pi,\\,\\dots$: Die Graphen liegen spiegelbildlich, an jeder Stelle heben sich die Werte auf",
+        "allgemein: ganzzahlige Vielfache der Periode verstärken, ungerade Vielfache der halben Periode löschen aus; dazwischen entsteht eine Amplitude zwischen 0 und 2",
+        "Grundlage für die Interferenz: Gangunterschied als Verschiebung um Vielfache der Wellenlänge"
+       ]
+      },
+      {
+       "id": "g5-g-3-3",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Die Summe $\\sin(x)+\\sin(2x)$ hat die Periode $\\pi$, weil $\\sin(2x)$ die Periode $\\pi$ hat.“",
+       "e": [
+        "falsch: Die Periode ist $2\\pi$",
+        "$\\sin(x)$ wiederholt sich erst nach $2\\pi$; nach $\\pi$ ist nur $\\sin(2x)$ wieder gleich, $\\sin(x)$ hat das Vorzeichen gewechselt",
+        "Gegenbeispiel: $x=\\frac{\\pi}{2}$ gibt $1+0=1$, $x=\\frac{3\\pi}{2}$ gibt $-1+0=-1$",
+        "die Summe wiederholt sich nach dem kleinsten gemeinsamen Vielfachen der Perioden; sie ist außerdem keine Sinuskurve (Höchstwert etwa $1{,}76$)"
+       ]
+      },
+      {
+       "id": "g5-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Beurteilen Sie die Annahme, dass ein Wellenberg, der zur Zeit $t=0$ die Form $y=f(x)$ hat, zu jeder späteren Zeit durch $y=f(x-c\\cdot t)$ beschrieben wird.",
+       "e": [
+        "gutes Modell für die ungestörte Ausbreitung: Die Form wird mit $c$ unverändert verschoben",
+        "Voraussetzungen: keine Dämpfung (sonst wird der Berg niedriger), alle Anteile gleich schnell (sonst verformt er sich), gleichbleibendes Medium",
+        "an Enden (Reflexion) und bei Begegnung mit anderen Wellen (Überlagerung) gilt es nicht mehr allein",
+        "bei echten Seilen und Wasserwellen sieht man nach längerer Strecke deutliche Abweichungen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Wellen beschreiben",
+   "titel": "Entstehung von Wellen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Rolle von Erreger und Kopplung bei der Entstehung einer Welle.",
+       "e": [
+        "der Erreger gibt die Schwingung vor (Frequenz, Amplitude, Start); er führt dem System Energie zu",
+        "die Kopplung verbindet benachbarte Oszillatoren: Wird einer ausgelenkt, zieht oder schiebt er den Nachbarn mit",
+        "so übernimmt jeder Oszillator die Bewegung seines Nachbarn etwas später",
+        "ohne Erreger keine Schwingung, ohne Kopplung keine Ausbreitung"
+       ]
+      },
+      {
+       "id": "c1-g-1-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie, warum man eine Welle einen zeitlich und räumlich periodischen Vorgang nennt, eine Schwingung dagegen nur einen zeitlich periodischen.",
+       "e": [
+        "zeitlich periodisch: Jeder Oszillator wiederholt seine Bewegung nach der Periodendauer $T$ – das gilt für Schwingung und Welle",
+        "räumlich periodisch: Bei der Welle wiederholt sich der Schwingungszustand auch längs der Ausbreitungsrichtung nach der Wellenlänge $\\lambda$",
+        "eine einzelne Schwingung findet nur an einem Ort statt; es gibt keine räumliche Wiederholung"
+       ]
+      },
+      {
+       "id": "c1-g-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Ordnen Sie begründet als Schwingung oder Welle ein: das Pendel einer Standuhr, die Membran eines Lautsprechers und den Ton, der vom Lautsprecher zum Ohr gelangt.",
+       "e": [
+        "Pendel: Schwingung – ein einzelner Oszillator bewegt sich periodisch um seine Ruhelage",
+        "Membran: ebenfalls Schwingung; sie ist der Erreger der Schallwelle",
+        "Ton auf dem Weg zum Ohr: Welle – gekoppelte Luftteilchen übernehmen nacheinander die Schwingung der Membran"
+       ],
+       "fv": "Weil der Lautsprecher „Schall macht“, wird oft schon die Membranbewegung als Welle bezeichnet."
+      },
+      {
+       "id": "c1-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "EG",
+       "f": "Der erste Oszillator einer Wellenmaschine wird einmal kurz nach oben ausgelenkt und wieder losgelassen. Skizzieren Sie die Auslenkung des ersten, fünften und zehnten Oszillators über der Zeit.",
+       "e": [
+        "drei gleich geformte Pulse im $y$-$t$-Diagramm, zeitlich nacheinander",
+        "der Abstand vom ersten zum fünften und vom fünften zum zehnten Puls entspricht der Laufzeit über die jeweilige Strecke (gleich weit entfernt, gleich lange Verzögerung)",
+        "jeder Oszillator ist vor und nach seinem Puls in Ruhe",
+        "real: die späteren Pulse etwas niedriger (Dämpfung)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Schülerin sagt: „Je weiter ein Oszillator vom Erreger entfernt ist, desto kleiner ist seine Frequenz, weil die Welle unterwegs Energie verliert.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Alle Oszillatoren schwingen mit der Frequenz des Erregers",
+        "jeder übernimmt die Bewegung seines Nachbarn nur zeitversetzt; dabei bleibt der Takt erhalten",
+        "der Energieverlust (Dämpfung) verringert die Amplitude, nicht die Frequenz"
+       ],
+       "fv": "Energie und Frequenz werden gleichgesetzt."
+      },
+      {
+       "id": "c1-g-2-2",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Ein Motorboot fährt in $200\\,\\mathrm{m}$ Entfernung vorbei; kurz darauf schaukelt ein am Steg festgemachtes Ruderboot heftig. Erläutern Sie das mit dem Wellenmodell.",
+       "e": [
+        "das Motorboot ist der Erreger der Bugwelle; die gekoppelten Wasserteilchen geben die Bewegung weiter",
+        "beim Steg kommt Energie an, die das Ruderboot schaukeln lässt",
+        "das Wasser vom Motorboot strömt nicht zum Steg; die Teilchen schwingen nur um ihren Platz",
+        "„kurz darauf“: Die Welle braucht Laufzeit für die $200\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c1-g-2-3",
+       "art": "Randfall",
+       "k": "EG",
+       "f": "Zehn gleiche Fadenpendel hängen nebeneinander, ohne miteinander verbunden zu sein. Das erste wird angestoßen. Begründen Sie, warum keine Welle entsteht.",
+       "e": [
+        "es fehlt die Kopplung: Das erste Pendel übt auf das zweite keine Kraft aus",
+        "es entsteht nur eine Schwingung des ersten Pendels; Energie wird nicht weitergegeben",
+        "verbindet man die Pendel z. B. mit Gummifäden, übernehmen sie die Bewegung nacheinander – dann entsteht eine Welle"
+       ]
+      },
+      {
+       "id": "c1-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "K",
+       "f": "Der Erreger einer langen Seilwelle hört nach einigen Perioden auf zu schwingen und bleibt in der Ruhelage. Beschreiben Sie, was danach auf dem Seil geschieht.",
+       "e": [
+        "der bereits erzeugte Wellenzug läuft unverändert weiter",
+        "die Seilstücke schwingen weiter, bis das Ende des Wellenzugs bei ihnen ankommt; dann kommen sie zur Ruhe",
+        "der Ruhezustand breitet sich vom Erreger aus mit derselben Ausbreitungsgeschwindigkeit aus",
+        "jedes Seilstück führt genauso viele Schwingungen aus wie der Erreger"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Eine Welle ist nichts anderes als viele Schwingungen nebeneinander.“",
+       "e": [
+        "teilweise richtig: Jeder Oszillator einer Welle schwingt",
+        "entscheidend ist aber die Kopplung: Die Oszillatoren übernehmen die Schwingung des Erregers nacheinander, mit wachsender Verzögerung",
+        "Gegenbeispiel: viele Metronome, die unabhängig voneinander ticken, sind viele Schwingungen, aber keine Welle – nichts breitet sich aus",
+        "erst durch die Kopplung wird Energie weitergegeben und entsteht ein räumlich periodisches Bild"
+       ]
+      },
+      {
+       "id": "c1-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Ein einzelner Wellenberg läuft über ein langes Seil. Beurteilen Sie, ob das nach der Definition aus dem Unterricht eine Welle ist.",
+       "e": [
+        "streng nach der Definition nicht: Ein einzelner Puls ist weder zeitlich noch räumlich periodisch",
+        "alle übrigen Merkmale sind erfüllt: Erreger, gekoppelte Oszillatoren, die die Bewegung nacheinander ausführen und in ihre Ruhelage zurückkehren, Energietransport ohne Materietransport",
+        "man spricht deshalb von einem Wellenpuls; die Definition beschreibt den periodischen Fall",
+        "für Reflexion und Überlagerung arbeitet man gerade mit Pulsen – es ist sinnvoll, sie als Wellen zu behandeln"
+       ]
+      },
+      {
+       "id": "c1-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Ein Tsunami ist auf offenem Meer nur etwa einen Meter hoch; an der Küste strömt das Wasser weit ins Land. Beurteilen Sie die Aussage: „Der Tsunami zeigt, dass Wellen doch Materie transportieren.“",
+       "e": [
+        "auf offenem Meer verhält er sich wie eine Welle: Die Wasserteilchen bewegen sich nur um ihre Lage, die Energie läuft sehr schnell (in $4\\,\\mathrm{km}$ Tiefe etwa $700\\,\\mathrm{km/h}$) über tausende Kilometer",
+        "an der Küste wird die Welle im flachen Wasser langsamer und viel höher und bricht; das Modell der Welle mit kleinen Auslenkungen gilt dort nicht mehr",
+        "an Land strömt Wasser aus dem Küstenbereich, nicht Wasser vom Entstehungsort des Bebens",
+        "Urteil: kein Widerspruch – die Welle bringt die Energie, die an der Küste das Wasser in Bewegung setzt"
+       ]
+      },
+      {
+       "id": "c1-g-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "In einem Science-Fiction-Film hört die Besatzung eines Raumschiffs den Knall einer Explosion, die sich weit entfernt im All ereignet. Beurteilen Sie diese Szene.",
+       "e": [
+        "unrealistisch: Im Vakuum gibt es keine Oszillatoren und keine Kopplung, also keine Schallwelle",
+        "das Licht der Explosion kommt an – es ist keine mechanische Welle und braucht kein Medium",
+        "erreichen später Gas und Trümmer das Schiff, regen sie die Hülle zum Schwingen an; das wäre im Schiff hörbar, aber verzögert und nicht als Schall durch das All"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c1-g-x-1",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Erläutern Sie, woran man an der Wellenmaschine erkennt, dass eine Welle Energie, aber keine Materie transportiert.",
+       "e": [
+        "jeder Oszillator bleibt an seinem Platz und schwingt nur um seine Ruhelage",
+        "trotzdem wird der letzte Oszillator ausgelenkt, ohne dass ihn jemand berührt – dort kommt Energie an",
+        "weitergegeben wird nur der Bewegungszustand (Berg, Tal), nicht die Oszillatoren selbst"
+       ]
+      },
+      {
+       "id": "c1-g-x-2",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Sie wollen an der Wellenmaschine zeigen, dass alle Oszillatoren mit der Frequenz des Erregers schwingen. Planen Sie das Vorgehen.",
+       "e": [
+        "Erreger gleichmäßig periodisch anregen, z. B. im Takt eines Metronoms",
+        "Zeit für 10 Schwingungen am Erreger und an einem weit entfernten Oszillator messen (oder Schwingungen in gleicher Zeit zählen)",
+        "zum Vergleich einen anderen Takt wählen: Der entfernte Oszillator folgt dem neuen Takt",
+        "erst messen, wenn die Welle das Ende erreicht hat und Reflexionen nicht stören bzw. am Ende gedämpft wird"
+       ]
+      },
+      {
+       "id": "c1-g-x-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Sie erzeugen an der Wellenmaschine einmal mit einer schnellen und einmal mit einer langsamen Handbewegung einen Puls. Sagen Sie vorher, worin sich die beiden Pulse unterscheiden.",
+       "e": [
+        "die schnelle Bewegung erzeugt einen schmalen, die langsame einen breiten Puls",
+        "beide laufen gleich schnell: Die Ausbreitungsgeschwindigkeit hängt von Kopplung und Trägheit der Oszillatoren ab, nicht von der Hand",
+        "die Breite ist die Strecke, die der Puls während der Handbewegung zurücklegt"
+       ]
+      },
+      {
+       "id": "c1-g-x-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Wellenmaschine als Modell für die Entstehung von Wellen.",
+       "e": [
+        "Stärken: Oszillatoren einzeln sichtbar, Kopplung erkennbar, Ausbreitung langsam genug zum Beobachten",
+        "in realen Medien sind die Oszillatoren Teilchen und die Kopplung sind Kräfte zwischen ihnen; sie sind dicht an dicht statt einzeln",
+        "Grenzen: nur eine Ausbreitungsrichtung, nur Querbewegung der Oszillatoren, deutliche Dämpfung",
+        "für das Grundprinzip (gekoppelte Oszillatoren, Verzögerung, Energietransport) ein gutes Modell"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Wellen beschreiben",
+   "titel": "Wellengrößen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Bedeutung der Wellenlänge $\\lambda$ einer Welle.",
+       "e": [
+        "kleinster Abstand zweier Oszillatoren, die im gleichen Schwingungszustand sind",
+        "z. B. Abstand zweier benachbarter Wellenberge oder zweier benachbarter Wellentäler",
+        "zugleich die Strecke, um die sich die Welle während einer Periodendauer $T$ ausbreitet",
+        "ablesbar im $y$-$x$-Diagramm (Momentbild), nicht im $y$-$t$-Diagramm"
+       ]
+      },
+      {
+       "id": "c2-g-1-2",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Begründen Sie die Gleichung $c=\\lambda\\cdot f$.",
+       "e": [
+        "während einer Periodendauer $T$ führt der Erreger eine volle Schwingung aus; in dieser Zeit rückt die Welle um genau eine Wellenlänge vor",
+        "also $c=\\frac{\\lambda}{T}$",
+        "mit $f=\\frac{1}{T}$ folgt $c=\\lambda\\cdot f$"
+       ]
+      },
+      {
+       "id": "c2-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Auf einem See haben benachbarte Wellenkämme einen Abstand von $1{,}8\\,\\mathrm{m}$; eine Schwimmerin wird alle $1{,}2\\,\\mathrm{s}$ angehoben. Bestimmen Sie die Ausbreitungsgeschwindigkeit der Wellen.",
+       "e": [
+        "$\\lambda=1{,}8\\,\\mathrm{m}$, $T=1{,}2\\,\\mathrm{s}$",
+        "$c=\\frac{\\lambda}{T}=\\frac{1{,}8\\,\\mathrm{m}}{1{,}2\\,\\mathrm{s}}=1{,}5\\,\\mathrm{m/s}$",
+        "die Schwimmerin ist ein Oszillator: Ihr Auf und Ab liefert die Periodendauer"
+       ]
+      },
+      {
+       "id": "c2-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Im $y$-$x$-Diagramm einer Welle liegen zwischen dem ersten und dem vierten Wellenberg $6{,}0\\,\\mathrm{m}$. Bestimmen Sie die Wellenlänge.",
+       "e": [
+        "zwischen dem ersten und dem vierten Berg liegen drei Wellenlängen",
+        "$\\lambda=\\frac{6{,}0\\,\\mathrm{m}}{3}=2{,}0\\,\\mathrm{m}$",
+        "über mehrere Wellenlängen messen verringert den Ablesefehler"
+       ],
+       "fv": "Es wird durch 4 (Anzahl der Berge) statt durch 3 (Anzahl der Abstände) geteilt."
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Die Ausbreitungsgeschwindigkeit einer Seilwelle ist die Geschwindigkeit, mit der sich die Seilstücke auf und ab bewegen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $c$ gibt an, wie schnell der Schwingungszustand (z. B. ein Berg) längs des Seils wandert",
+        "die Seilstücke bewegen sich quer dazu; ihre Geschwindigkeit ändert sich ständig (null in den Umkehrpunkten, am größten in der Ruhelage)",
+        "Beispiel: Bei $\\hat{y}=5{,}0\\,\\mathrm{cm}$ und $f=2{,}0\\,\\mathrm{Hz}$ sind die Seilstücke höchstens $2\\pi\\cdot f\\cdot\\hat{y}\\approx0{,}63\\,\\mathrm{m/s}$ schnell, unabhängig davon, ob die Welle mit $3\\,\\mathrm{m/s}$ oder $10\\,\\mathrm{m/s}$ läuft"
+       ],
+       "fv": "Die Bewegung der Oszillatoren wird mit der Ausbreitung der Welle verwechselt."
+      },
+      {
+       "id": "c2-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Ton mit $440\\,\\mathrm{Hz}$ läuft von der Luft ($c=343\\,\\mathrm{m/s}$) ins Wasser ($c=1480\\,\\mathrm{m/s}$). Bestimmen Sie, wie sich Frequenz und Wellenlänge ändern.",
+       "e": [
+        "die Frequenz bleibt $440\\,\\mathrm{Hz}$: Sie wird vom Erreger festgelegt, an der Grenze schwingt das Wasser im Takt der Luft",
+        "Luft: $\\lambda=\\frac{343\\,\\mathrm{m/s}}{440\\,\\mathrm{Hz}}\\approx0{,}78\\,\\mathrm{m}$",
+        "Wasser: $\\lambda=\\frac{1480\\,\\mathrm{m/s}}{440\\,\\mathrm{Hz}}\\approx3{,}4\\,\\mathrm{m}$, also etwa 4,3-mal so lang"
+       ],
+       "fv": "Man nimmt an, dass sich mit dem Medium auch die Frequenz (Tonhöhe) ändert."
+      },
+      {
+       "id": "c2-g-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Das $y$-$t$-Diagramm eines Seilpunkts zeigt eine Sinusschwingung mit $T=0{,}40\\,\\mathrm{s}$ und $\\hat{y}=3{,}0\\,\\mathrm{cm}$; die Welle läuft mit $c=2{,}5\\,\\mathrm{m/s}$. Beschreiben Sie das zugehörige $y$-$x$-Diagramm.",
+       "e": [
+        "ebenfalls eine Sinuskurve mit derselben Amplitude $\\hat{y}=3{,}0\\,\\mathrm{cm}$",
+        "Wellenlänge $\\lambda=c\\cdot T=2{,}5\\,\\mathrm{m/s}\\cdot0{,}40\\,\\mathrm{s}=1{,}0\\,\\mathrm{m}$",
+        "wo die Kurve zu einem bestimmten Zeitpunkt beginnt (Lage der Berge), ist ohne weitere Angabe offen"
+       ]
+      },
+      {
+       "id": "c2-g-2-4",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ein Ultraschallgerät soll im Körpergewebe ($c\\approx1540\\,\\mathrm{m/s}$) Strukturen von $0{,}5\\,\\mathrm{mm}$ Größe auflösen; dazu darf die Wellenlänge höchstens so groß sein. Bestimmen Sie die nötige Frequenz.",
+       "e": [
+        "$f=\\frac{c}{\\lambda}=\\frac{1540\\,\\mathrm{m/s}}{0{,}5\\cdot10^{-3}\\,\\mathrm{m}}\\approx3{,}1\\cdot10^{6}\\,\\mathrm{Hz}$",
+        "mindestens etwa $3\\,\\mathrm{MHz}$",
+        "kleinere Strukturen erfordern höhere Frequenzen (kürzere Wellen)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Nach $c=\\lambda\\cdot f$ ist die Ausbreitungsgeschwindigkeit proportional zur Frequenz.“",
+       "e": [
+        "mathematisch nur richtig, wenn $\\lambda$ fest wäre – das ist bei einer laufenden Welle nicht der Fall",
+        "physikalisch legt das Medium $c$ fest (z. B. Schall in Luft), der Erreger legt $f$ fest; die Wellenlänge stellt sich ein: $\\lambda=\\frac{c}{f}$",
+        "doppelte Frequenz bedeutet deshalb halbe Wellenlänge bei gleichem $c$",
+        "allgemein: Eine Gleichung zeigt einen Zusammenhang, aber nicht, welche Größe von welcher abhängt"
+       ],
+       "fv": "Aus einer Gleichung wird eine Ursache-Wirkungs-Beziehung herausgelesen."
+      },
+      {
+       "id": "c2-g-3-2",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie mit einer Beobachtung bei einem Open-Air-Konzert, dass hohe und tiefe Töne in Luft gleich schnell sind.",
+       "e": [
+        "auch in großer Entfernung von der Bühne klingen Akkorde und Rhythmus unverändert",
+        "liefen tiefe und hohe Töne verschieden schnell, kämen gleichzeitig gespielte Töne nacheinander an; die Musik klänge mit wachsender Entfernung immer verschmierter",
+        "die Ausbreitungsgeschwindigkeit des Schalls hängt also (praktisch) nicht von der Frequenz ab"
+       ]
+      },
+      {
+       "id": "c2-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Nach einem weit entfernten Sturm erreichen zuerst lange, flache Wellen den Strand, erst später kürzere. Beurteilen Sie damit die Aussage: „Die Ausbreitungsgeschwindigkeit einer Welle hängt nur vom Medium ab.“",
+       "e": [
+        "die Beobachtung widerspricht der Aussage: Lange Wasserwellen laufen schneller als kurze",
+        "bei Wasserwellen auf tiefem Wasser hängt $c$ von der Wellenlänge ab",
+        "für Schall in Luft und für Seilwellen gilt die Aussage dagegen in guter Näherung",
+        "Urteil: Die Aussage ist eine Regel für viele, aber nicht für alle Wellen"
+       ]
+      },
+      {
+       "id": "c2-g-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Ohne Dämpfung bleibt die Amplitude einer Welle beim Fortschreiten immer gleich.“",
+       "e": [
+        "für eine Seilwelle (eine Ausbreitungsrichtung) richtig",
+        "bei Kreiswellen auf Wasser falsch: Die Energie verteilt sich auf immer größere Kreisumfänge, auf jedes Stück der Wellenfront entfällt weniger",
+        "da die Energie mit $\\hat{y}^2$ wächst, sinkt die Amplitude bei doppeltem Abstand auf etwa $71\\,\\%$",
+        "bei Kugelwellen (Schall im Raum) nimmt sie noch schneller ab"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Wellen beschreiben",
+   "titel": "Transversal- und Longitudinalwellen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c3-g-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erläutern Sie den Unterschied zwischen einer Transversal- und einer Longitudinalwelle.",
+       "e": [
+        "Transversalwelle (Querwelle): Die Oszillatoren schwingen senkrecht zur Ausbreitungsrichtung; es entstehen Berge und Täler",
+        "Longitudinalwelle (Längswelle): Die Oszillatoren schwingen parallel zur Ausbreitungsrichtung; es entstehen Verdichtungen und Verdünnungen",
+        "Beispiele: Seilwelle (transversal), Schall in Luft (longitudinal)"
+       ]
+      },
+      {
+       "id": "c3-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Beschreiben Sie, woran man in einer Momentaufnahme einer Schraubenfeder erkennt, dass eine Longitudinalwelle durch sie läuft.",
+       "e": [
+        "die Feder bleibt gerade, keine Windung ist seitlich ausgelenkt",
+        "Bereiche mit eng liegenden Windungen (Verdichtungen) und mit weit auseinanderliegenden Windungen (Verdünnungen) wechseln sich regelmäßig ab",
+        "der Abstand zweier benachbarter Verdichtungen ist die Wellenlänge"
+       ]
+      },
+      {
+       "id": "c3-g-1-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Eine gezupfte Gitarrensaite erzeugt Schall. Ordnen Sie die Welle auf der Saite und die Schallwelle in der Luft begründet als Transversal- oder Longitudinalwelle ein.",
+       "e": [
+        "Saite: transversal – die Saitenstücke schwingen quer zur Saite, die Welle läuft längs der Saite",
+        "Schall in Luft: longitudinal – die Luftteilchen werden in Ausbreitungsrichtung hin und her geschoben (Verdichtungen und Verdünnungen)",
+        "dieselbe Schwingung kann also je nach Medium eine andere Wellenart erzeugen"
+       ]
+      },
+      {
+       "id": "c3-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was man unter der Polarisation einer Welle versteht.",
+       "e": [
+        "eine Transversalwelle ist polarisiert, wenn alle Oszillatoren in derselben Richtung (Ebene) quer zur Ausbreitung schwingen",
+        "ein Spalt lässt nur die Schwingung parallel zum Spalt durch: Er polarisiert die Welle bzw. sperrt die Querrichtung",
+        "bei Longitudinalwellen gibt es keine Querrichtung – sie lassen sich nicht polarisieren",
+        "Polarisierbarkeit ist deshalb ein Nachweis für eine Transversalwelle"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Eine Longitudinalwelle hat keine Amplitude, weil nichts nach oben oder unten ausgelenkt wird.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Auch bei einer Längswelle werden die Oszillatoren aus ihrer Ruhelage ausgelenkt – nur in Ausbreitungsrichtung",
+        "die Amplitude ist die größte Verschiebung längs der Ausbreitungsrichtung",
+        "im $y$-$x$-Diagramm trägt man diese Längsverschiebung nach oben auf; daher sieht es wie bei einer Querwelle aus",
+        "beim Schall äußert sich die Amplitude auch als Druckschwankung"
+       ]
+      },
+      {
+       "id": "c3-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Seilwelle läuft nacheinander durch zwei Spalte: Der erste steht senkrecht, der zweite waagerecht. Begründen Sie, was hinter dem zweiten Spalt ankommt.",
+       "e": [
+        "hinter dem zweiten Spalt kommt (fast) nichts an",
+        "der erste Spalt lässt nur die senkrechte Schwingung durch, die Welle ist danach senkrecht polarisiert",
+        "der waagerechte Spalt sperrt genau diese senkrechte Schwingung",
+        "dreht man den zweiten Spalt in die senkrechte Stellung, läuft die Welle durch"
+       ]
+      },
+      {
+       "id": "c3-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Bei einem Erdbeben kommen an einer Messstation zuerst Longitudinalwellen (P-Wellen) und später Transversalwellen (S-Wellen) an. Transversalwellen durchqueren den flüssigen äußeren Erdkern nicht. Erläutern Sie das.",
+       "e": [
+        "die Längswelle ist im Gestein schneller und kommt deshalb zuerst an",
+        "eine Querwelle braucht eine Kopplung quer zur Ausbreitung: Eine seitliche Verschiebung muss den Nachbarn seitlich mitziehen",
+        "festes Gestein kann das, eine Flüssigkeit nicht – ihre Teilchen sind gegeneinander verschiebbar, sie übertragen nur Druck",
+        "im flüssigen Kern laufen deshalb nur Längswellen"
+       ]
+      },
+      {
+       "id": "c3-g-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Longitudinalwelle wird im $y$-$x$-Diagramm als Sinuskurve dargestellt; $y$ ist die Verschiebung in Ausbreitungsrichtung. Erläutern Sie, wo im Diagramm die Verdichtungen liegen.",
+       "e": [
+        "an den Nullstellen, an denen die Kurve fällt",
+        "links davon sind die Teilchen nach rechts verschoben ($y>0$), rechts davon nach links ($y<0$): Sie rücken zusammen",
+        "an den steigenden Nullstellen liegen die Verdünnungen",
+        "an Bergen und Tälern sind die Teilchen zwar am weitesten verschoben, ihre Nachbarn aber fast gleich weit – dort normale Dichte"
+       ],
+       "fv": "Verdichtungen werden bei den Wellenbergen vermutet."
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Wasserwellen sind Transversalwellen.“",
+       "e": [
+        "als Vereinfachung brauchbar: Die Oberfläche bildet Berge und Täler, Wellenlänge, Frequenz und Ausbreitung lassen sich so beschreiben",
+        "genauer bewegen sich die Wasserteilchen auf (annähernd) Kreisbahnen: auf und ab und zugleich vor und zurück",
+        "Wasserwellen sind also eine Mischform aus Quer- und Längsbewegung",
+        "Urteil: für die Wellengrößen ein gutes Modell, für die Bewegung der Wasserteilchen nicht"
+       ]
+      },
+      {
+       "id": "c3-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Läuft eine Welle ungehindert durch einen schmalen Spalt, ist sie eine Longitudinalwelle.“",
+       "e": [
+        "nicht zwingend: Eine Transversalwelle, die parallel zum Spalt schwingt, läuft auch ungehindert hindurch",
+        "aussagekräftig wird der Versuch erst, wenn man den Spalt dreht",
+        "läuft die Welle in jeder Stellung ungehindert durch, ist sie longitudinal; wird sie in einer Stellung gesperrt, ist sie transversal"
+       ]
+      },
+      {
+       "id": "c3-g-3-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Mit einer Polarisationsbrille kann man Spiegelungen auf einer Wasseroberfläche abschwächen. Beurteilen Sie, was das über die Art der Lichtwelle aussagt.",
+       "e": [
+        "Licht lässt sich polarisieren, also ist es eine Transversalwelle",
+        "das an der Wasseroberfläche gespiegelte Licht schwingt überwiegend in einer Richtung; die Brille sperrt diese Richtung wie ein quer gestellter Spalt",
+        "eine Longitudinalwelle wie Schall ließe sich so nicht abschwächen",
+        "Licht ist allerdings keine mechanische Welle; das Unterscheidungsmerkmal Polarisation gilt trotzdem"
+       ]
+      },
+      {
+       "id": "c3-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Schall ist eine Longitudinalwelle und lässt sich deshalb grundsätzlich nicht polarisieren.“",
+       "e": [
+        "für Gase und Flüssigkeiten richtig: Dort gibt es nur Längswellen",
+        "in Festkörpern können sich zusätzlich Querwellen ausbreiten (z. B. S-Wellen bei Erdbeben, Ultraschall in Stahl)",
+        "diese Querwellen lassen sich polarisieren",
+        "Urteil: Die Aussage verallgemeinert den Schall in Luft unzulässig"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Wellen beschreiben",
+   "titel": "Momentbild und Schwingung eines Ortes",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c4-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Eine Welle hat zu einem Zeitpunkt das Momentbild $y(x)=3{,}0\\,\\mathrm{cm}\\cdot\\sin\\left(2\\pi\\cdot\\frac{x}{0{,}80\\,\\mathrm{m}}\\right)$. Geben Sie Amplitude und Wellenlänge an.",
+       "e": [
+        "Amplitude $\\hat{y}=3{,}0\\,\\mathrm{cm}$ (Faktor vor dem Sinus)",
+        "Wellenlänge $\\lambda=0{,}80\\,\\mathrm{m}$ (Nenner im Bruch)",
+        "der erste Wellenberg liegt bei $x=\\frac{\\lambda}{4}=0{,}20\\,\\mathrm{m}$"
+       ]
+      },
+      {
+       "id": "c4-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum im Momentbild $y(x)=\\hat{y}\\cdot\\sin\\left(2\\pi\\cdot\\frac{x}{\\lambda}\\right)$ der Bruch $\\frac{x}{\\lambda}$ mit $2\\pi$ multipliziert wird.",
+       "e": [
+        "das Momentbild muss sich nach einer Wellenlänge wiederholen",
+        "die Sinusfunktion hat die Periode $2\\pi$; bei $x=\\lambda$ ist das Argument genau $2\\pi$",
+        "$\\frac{x}{\\lambda}$ zählt, wie viele Wellenlängen man vom Ursprung entfernt ist",
+        "entspricht $\\omega\\cdot t=2\\pi\\cdot\\frac{t}{T}$ bei der Schwingung"
+       ]
+      },
+      {
+       "id": "c4-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, was bei der Schwingung eines Ortes $y(t)$ und beim Momentbild $y(x)$ einer Welle jeweils festgehalten wird und was sich ändert.",
+       "e": [
+        "$y(t)$: Der Ort ist fest, die Zeit läuft – Bewegung eines einzelnen Oszillators, Periode $T$",
+        "$y(x)$: Der Zeitpunkt ist fest, der Ort ändert sich – „Foto“ der ganzen Welle, Periode $\\lambda$",
+        "beide sind bei einer harmonischen Welle Sinusfunktionen mit derselben Amplitude"
+       ]
+      },
+      {
+       "id": "c4-g-1-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Welle hat die Amplitude $2{,}0\\,\\mathrm{cm}$ und die Wellenlänge $0{,}50\\,\\mathrm{m}$; zum betrachteten Zeitpunkt liegt bei $x=0$ ein Wellenberg. Stellen Sie die Gleichung des Momentbilds auf.",
+       "e": [
+        "$y(x)=2{,}0\\,\\mathrm{cm}\\cdot\\cos\\left(2\\pi\\cdot\\frac{x}{0{,}50\\,\\mathrm{m}}\\right)$",
+        "Kosinus, weil der Graph bei $x=0$ im Maximum beginnt",
+        "gleichwertig: $y(x)=2{,}0\\,\\mathrm{cm}\\cdot\\sin\\left(2\\pi\\cdot\\frac{x}{0{,}50\\,\\mathrm{m}}+\\frac{\\pi}{2}\\right)$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-g-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Der Erreger einer Seilwelle schwingt nach $y(t)=4{,}0\\,\\mathrm{cm}\\cdot\\sin\\left(2\\pi\\cdot\\frac{t}{0{,}50\\,\\mathrm{s}}\\right)$, die Welle läuft mit $c=1{,}2\\,\\mathrm{m/s}$. Geben Sie die Gleichung der Schwingung eines Seilpunkts in $0{,}30\\,\\mathrm{m}$ Entfernung an.",
+       "e": [
+        "Laufzeit bis zum Seilpunkt: $\\frac{0{,}30\\,\\mathrm{m}}{1{,}2\\,\\mathrm{m/s}}=0{,}25\\,\\mathrm{s}=\\frac{T}{2}$ (bzw. $\\lambda=0{,}60\\,\\mathrm{m}$, Abstand $\\frac{\\lambda}{2}$)",
+        "der Seilpunkt macht dieselbe Bewegung eine halbe Periode später, also gegenphasig zum Erreger",
+        "$y(t)=-4{,}0\\,\\mathrm{cm}\\cdot\\sin\\left(2\\pi\\cdot\\frac{t}{0{,}50\\,\\mathrm{s}}\\right)$ für $t\\ge0{,}25\\,\\mathrm{s}$",
+        "vorher ist er in Ruhe: $y=0$"
+       ]
+      },
+      {
+       "id": "c4-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine nach rechts laufende Welle hat bei $t=0$ das Momentbild $y(x)=\\hat{y}\\cdot\\sin\\left(2\\pi\\cdot\\frac{x}{\\lambda}\\right)$. Für das Momentbild eine Viertelperiode später verschiebt ein Schüler die Kurve um $\\frac{\\lambda}{4}$ nach links. Nehmen Sie Stellung.",
+       "e": [
+        "die Weite der Verschiebung stimmt: In $\\frac{T}{4}$ läuft die Welle $\\frac{\\lambda}{4}$ weit",
+        "die Richtung ist falsch: Die Kurve muss in Ausbreitungsrichtung, also nach rechts, verschoben werden",
+        "richtig: $y(x)=-\\hat{y}\\cdot\\cos\\left(2\\pi\\cdot\\frac{x}{\\lambda}\\right)$ (bei $x=0$ ein Tal); der Schüler erhält dagegen bei $x=0$ einen Berg"
+       ]
+      },
+      {
+       "id": "c4-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Eine Seilwelle läuft nach links. Im Momentbild ist ein Seilpunkt P gerade in der Ruhelage, rechts neben ihm liegt ein Wellenberg. Geben Sie begründet an, wohin sich P gerade bewegt.",
+       "e": [
+        "P bewegt sich nach oben",
+        "da die Welle nach links läuft, kommt bei P als Nächstes der Zustand an, der jetzt rechts von ihm ist – der Berg",
+        "P ist in der Ruhelage, also gerade am schnellsten",
+        "bei einer nach rechts laufenden Welle würde sich P nach unten bewegen"
+       ],
+       "fv": "Die Bewegungsrichtung wird ohne Blick auf die Ausbreitungsrichtung aus dem Bild abgelesen."
+      },
+      {
+       "id": "c4-g-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Erreger bei $x=0$ startet bei $t=0$ aus der Ruhelage nach oben und schwingt harmonisch. Beschreiben Sie das Momentbild nach $1{,}5$ Perioden.",
+       "e": [
+        "die Welle reicht bis $x=1{,}5\\cdot\\lambda$; davor ist das Seil noch in Ruhe",
+        "ganz vorn liegt ein Wellenberg (die erste halbe Schwingung des Erregers ging nach oben)",
+        "zwischen Erreger und Front gilt $y(x)=\\hat{y}\\cdot\\sin\\left(2\\pi\\cdot\\frac{x}{\\lambda}\\right)$: anderthalb Wellenlängen",
+        "der Erreger ist gerade in der Ruhelage und bewegt sich nach unten"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Momentbild einer Seilwelle ist immer eine Sinuskurve.“",
+       "e": [
+        "nur, wenn der Erreger harmonisch schwingt",
+        "jeder Seilpunkt wiederholt die Bewegung des Erregers zeitversetzt; das Momentbild zeigt deshalb die Form der Erregerbewegung, gestreckt mit $c$",
+        "dabei liegt vorn, was der Erreger zuerst ausgeführt hat – das Bild ist gegenüber dem $y$-$t$-Diagramm des Erregers gespiegelt",
+        "bewegt man die Hand ruckartig auf und ab, entsteht eine entsprechend kantige Welle (real etwas verrundet)"
+       ]
+      },
+      {
+       "id": "c4-g-3-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "In einem Video einer Seilwelle mit 25 Bildern pro Sekunde scheint die Welle stillzustehen. Deuten Sie die Beobachtung.",
+       "e": [
+        "zwischen zwei Bildern ($0{,}04\\,\\mathrm{s}$) läuft die Welle genau eine oder mehrere Wellenlängen weiter",
+        "jeder Seilpunkt macht in dieser Zeit eine ganze Zahl von Schwingungen: $f=25\\,\\mathrm{Hz}$, $50\\,\\mathrm{Hz}$, …",
+        "die Momentbilder sehen deshalb gleich aus, obwohl sich die Welle bewegt",
+        "Folge: Aus zwei Momentbildern kann man $c$ nur bestimmen, wenn sicher ist, dass die Welle dazwischen weniger als eine Wellenlänge läuft"
+       ]
+      },
+      {
+       "id": "c4-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Im Momentbild einer Welle steckt die Energie in den Bergen und Tälern.“",
+       "e": [
+        "falsch: In Bergen und Tälern sind die Seilstücke im Umkehrpunkt, also gerade in Ruhe",
+        "am schnellsten sind die Seilstücke in der Ruhelage; dort ist auch das Seil am steilsten und am stärksten gedehnt",
+        "die Energie steckt also vor allem in den Flanken zwischen Berg und Tal",
+        "die Energie wandert mit der Welle; über eine Wellenlänge gemittelt ist sie gleichmäßig verteilt"
+       ]
+      },
+      {
+       "id": "c4-g-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Zwei Seilpunkte, die im Momentbild gleich weit ausgelenkt sind, schwingen im Gleichtakt.“",
+       "e": [
+        "falsch: Gegenbeispiel zwei Punkte auf den beiden Flanken desselben Bergs, z. B. bei $\\frac{\\lambda}{8}$ und $\\frac{3\\lambda}{8}$ in $y(x)=\\hat{y}\\cdot\\sin\\left(2\\pi\\cdot\\frac{x}{\\lambda}\\right)$",
+        "beide haben dieselbe Auslenkung, aber der eine bewegt sich nach oben, der andere nach unten",
+        "im Gleichtakt schwingen nur Punkte mit gleichem Schwingungszustand (Auslenkung und Bewegungsrichtung), also im Abstand eines Vielfachen von $\\lambda$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Überlagerung und stehende Wellen",
+   "titel": "Reflexion am festen und losen Ende",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c5-g-1-1",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie ein Wellenberg an einem festen und an einem losen Ende reflektiert wird.",
+       "e": [
+        "festes Ende: Der Berg kommt als Tal zurück (Reflexion mit Phasenumkehr)",
+        "loses Ende: Der Berg kommt als Berg zurück (Reflexion ohne Phasenumkehr)",
+        "in beiden Fällen läuft die Welle mit gleicher Geschwindigkeit und (fast) gleicher Amplitude zurück"
+       ],
+       "fv": "Am festen Ende werde die Welle „verschluckt“ oder komme unverändert zurück."
+      },
+      {
+       "id": "c5-g-1-2",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum ein Wellenberg am festen Ende als Wellental zurückläuft.",
+       "e": [
+        "das Seil zieht die Befestigung nach oben; das Ende kann sich aber nicht bewegen",
+        "nach dem Wechselwirkungsprinzip zieht die Befestigung das Seil gleich stark nach unten",
+        "diese Kraft erzeugt eine nach unten gerichtete Auslenkung, die zurückläuft: ein Tal"
+       ]
+      },
+      {
+       "id": "c5-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie den Begriff Phasenumkehr bei der Reflexion einer Welle.",
+       "e": [
+        "nach der Reflexion haben alle Auslenkungen das umgekehrte Vorzeichen: Aus Bergen werden Täler und umgekehrt",
+        "bei einer Sinuswelle entspricht das einem Sprung um eine halbe Periode",
+        "sie tritt am festen Ende auf, am losen Ende nicht"
+       ]
+      },
+      {
+       "id": "c5-g-1-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Ein Wellental läuft auf das feste Ende eines Seils zu. Geben Sie begründet an, was zurückläuft.",
+       "e": [
+        "ein Wellenberg",
+        "am festen Ende kehrt sich jede Auslenkung um – das gilt für Täler genauso wie für Berge"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Am festen Ende wird die Welle nicht reflektiert, sondern verschluckt, weil sich das Ende nicht bewegen kann.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Welle wird (fast) vollständig reflektiert, nur mit Phasenumkehr",
+        "gerade weil sich das Ende nicht bewegt, verrichtet das Seil an der Befestigung keine Arbeit; die Energie kann dort nicht abgegeben werden",
+        "die Energie läuft mit der reflektierten Welle zurück",
+        "verschluckt würde die Welle nur von einem Ende, das nachgibt und dabei Energie aufnimmt (z. B. Dämpfer)"
+       ]
+      },
+      {
+       "id": "c5-g-2-2",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Seil ist an einer Wand befestigt. Sie schicken einen Wellenberg los und halten danach Ihre Hand ruhig fest. Beschreiben Sie, was mit dem Puls geschieht.",
+       "e": [
+        "auch die ruhige Hand ist ein festes Ende: Der Puls läuft zwischen Wand und Hand hin und her",
+        "an der Wand wird der Berg zum Tal, an der Hand das Tal wieder zum Berg",
+        "zwischen zwei Ankünften an der Hand vergeht jeweils die Zeit $\\frac{2L}{c}$ ($L$: Seillänge)",
+        "durch Dämpfung wird der Puls mit jedem Durchlauf flacher"
+       ]
+      },
+      {
+       "id": "c5-g-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Wellenberg mit steiler Vorderflanke und flacher Rückflanke läuft auf ein festes Ende zu. Beschreiben Sie die Form des zurücklaufenden Pulses.",
+       "e": [
+        "es läuft ein Tal zurück",
+        "die steile Flanke ist auch beim reflektierten Puls vorn, also in der neuen Laufrichtung",
+        "das Bild ist gegenüber dem ankommenden Puls um $180^\\circ$ gedreht (oben und unten sowie vorn und hinten vertauscht)",
+        "am losen Ende bliebe der Berg oben, die steile Flanke ebenfalls vorn"
+       ]
+      },
+      {
+       "id": "c5-g-2-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Eine Wasserwelle läuft in einem Schwimmbecken auf die senkrechte Beckenwand zu. Begründen Sie, ob die Wand für die Wasseroberfläche ein festes oder ein loses Ende ist.",
+       "e": [
+        "ein loses Ende",
+        "die Wand verhindert nur eine Bewegung in Laufrichtung; der Wasserspiegel an der Wand kann frei steigen und fallen",
+        "ein Wellenberg läuft deshalb als Wellenberg zurück"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Festes und loses Ende sind nur Grenzfälle; reale Enden liegen irgendwo dazwischen.“",
+       "e": [
+        "richtig: Eine reale Befestigung gibt etwas nach, ein reales loses Ende hat Masse und Reibung",
+        "dann wird nur ein Teil reflektiert, der Rest wird aufgenommen oder läuft weiter",
+        "allgemein wird eine Welle an jeder Stelle reflektiert, an der sich das Medium ändert: Läuft sie von einem leichten in ein schweres Seil, wirkt der Übergang wie ein festes Ende (Tal zurück), umgekehrt wie ein loses Ende (Berg zurück)",
+        "die Grenzfälle sind trotzdem nützlich, weil sie das Vorzeichen der Reflexion festlegen"
+       ]
+      },
+      {
+       "id": "c5-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Am losen Ende schlägt das Seilende doppelt so weit aus, wie der ankommende Wellenberg hoch ist.“",
+       "e": [
+        "richtig (ohne Verluste): Am Ende überlagern sich ankommender und reflektierter Berg, beide nach oben",
+        "die Auslenkungen addieren sich dort kurzzeitig zur doppelten Höhe",
+        "am festen Ende überlagern sich Berg und Tal; die Summe ist null – passend dazu, dass sich das Ende nicht bewegt",
+        "der Vergleich der Endbewegung ist eine einfache Probe, welche Art von Ende vorliegt"
+       ]
+      },
+      {
+       "id": "c5-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei einem Echo an einer Felswand wird der Schall mit Phasenumkehr reflektiert, deshalb klingt das Echo anders als der Ruf.“",
+       "e": [
+        "für die Bewegung der Luftteilchen ist die Wand ein festes Ende: Die Auslenkung kehrt sich um",
+        "für den Druck gilt das nicht: Eine Verdichtung kommt als Verdichtung zurück",
+        "die Phase eines einzelnen Echos kann das Ohr ohnehin nicht wahrnehmen",
+        "Urteil: Phasenumkehr nur je nach betrachteter Größe; anders klingt das Echo nur, weil es leiser ist und Teile des Schalls verschluckt werden"
+       ]
+      },
+      {
+       "id": "c5-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Eine fortlaufende Sinuswelle wird am Ende eines langen Seils reflektiert. Beurteilen Sie die Aussage: „An einer Momentaufnahme der zurücklaufenden Welle allein kann man erkennen, ob das Ende fest oder lose ist.“",
+       "e": [
+        "falsch: Bei einer Sinuswelle wirkt die Phasenumkehr wie eine Verschiebung um $\\frac{\\lambda}{2}$",
+        "die zurücklaufende Welle ist in beiden Fällen eine Sinuswelle mit gleicher Wellenlänge und Amplitude",
+        "unterscheiden kann man nur mit Zusatzinformation: Bewegung des Endpunkts (Ruhe oder doppelte Auslenkung), Vergleich mit der ankommenden Welle am Ende oder ein einzelner Puls"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c5-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie mit einem langen Seil die Reflexion an einem losen Ende zeigen.",
+       "e": [
+        "das Seilende muss sich quer zur Seilrichtung frei bewegen können, aber das Seil gespannt bleiben",
+        "z. B. Seilende an einem leichten Ring, der reibungsarm an einer senkrechten Stange gleitet, oder an einem langen, dünnen Faden",
+        "einen einzelnen Wellenberg losschicken und beobachten, ob ein Berg zurückkommt",
+        "zum Vergleich dasselbe mit fest angebundenem Ende"
+       ]
+      },
+      {
+       "id": "c5-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Der reflektierte Puls ist deutlich niedriger als der ankommende. Beurteilen Sie die Folgerung: „Das Ende ist nicht richtig fest.“",
+       "e": [
+        "nicht zwingend: Der Puls verliert schon auf dem Hin- und Rückweg Energie (Reibung, Luftwiderstand, Schleifen am Boden)",
+        "ein nachgiebiges Ende würde zusätzlich Energie aufnehmen",
+        "Prüfung: die Pulshöhe kurz vor und kurz nach der Reflexion nah am Ende vergleichen",
+        "ist der Unterschied dort klein, liegt es an der Dämpfung auf dem Weg"
+       ]
+      },
+      {
+       "id": "c5-g-x-3",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "Der Puls läuft so schnell, dass man kaum erkennt, ob ein Berg oder ein Tal zurückkommt. Beschreiben Sie, wie Sie die Beobachtung verbessern.",
+       "e": [
+        "mit dem Smartphone in Zeitlupe filmen und Bild für Bild auswerten",
+        "das Seil weniger stark spannen oder ein schwereres Seil verwenden – dann läuft der Puls langsamer",
+        "einen hohen, deutlichen Puls erzeugen und eine Bezugslinie (Ruhelage) markieren, z. B. vor einer Wand mit Raster"
+       ]
+      },
+      {
+       "id": "c5-g-x-4",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, warum der Puls deutlich kürzer als das Seil sein sollte.",
+       "e": [
+        "ankommender und reflektierter Puls sollen getrennt zu sehen sein",
+        "ist der Puls fast so lang wie das Seil, überlagern sie sich die meiste Zeit; die Form ist dann schwer zu deuten",
+        "einen kurzen Puls erzeugt man mit einer schnellen, kurzen Handbewegung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Überlagerung und stehende Wellen",
+   "titel": "Überlagerung und Interferenz",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c6-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie das Superpositionsprinzip für zwei Wellen, die sich auf einem Seil begegnen.",
+       "e": [
+        "wo sich die Wellen treffen, addieren sich ihre momentanen Auslenkungen (mit Vorzeichen)",
+        "die Wellen durchdringen sich ungestört",
+        "nach der Begegnung laufen beide unverändert weiter, als hätte es die andere nicht gegeben"
+       ]
+      },
+      {
+       "id": "c6-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie in einem $y$-$x$-Diagramm die resultierende Welle zweier Wellen konstruieren.",
+       "e": [
+        "an vielen Stellen $x$ die Auslenkungen beider Wellen ablesen und mit Vorzeichen addieren",
+        "besonders geeignet: Nullstellen (dort gilt der Wert der anderen Welle), Hoch- und Tiefpunkte, Schnittpunkte der beiden Kurven",
+        "die Summenpunkte zu einer glatten Kurve verbinden"
+       ]
+      },
+      {
+       "id": "c6-g-1-3",
+       "art": "Begriffe unterscheiden",
+       "k": "FW",
+       "f": "Erläutern Sie den Unterschied zwischen konstruktiver und destruktiver Interferenz.",
+       "e": [
+        "konstruktiv: Die Wellen treffen gleichphasig zusammen (Berg auf Berg), die Auslenkungen verstärken sich",
+        "destruktiv: Die Wellen treffen gegenphasig zusammen (Berg auf Tal), sie schwächen sich ab – bei gleicher Amplitude Auslöschung",
+        "bei gleichphasigen Quellen: konstruktiv für $\\Delta s=k\\cdot\\lambda$, destruktiv für $\\Delta s=\\left(k-\\frac{1}{2}\\right)\\cdot\\lambda$"
+       ]
+      },
+      {
+       "id": "c6-g-1-4",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Zwei kohärente, gleichphasig erzeugte Wellen mit $\\lambda=2{,}5\\,\\mathrm{cm}$ treffen sich an einem Punkt mit einem Gangunterschied von $10\\,\\mathrm{cm}$. Geben Sie an, ob sie sich dort verstärken oder abschwächen.",
+       "e": [
+        "$\\frac{\\Delta s}{\\lambda}=\\frac{10\\,\\mathrm{cm}}{2{,}5\\,\\mathrm{cm}}=4$: ein ganzzahliges Vielfaches der Wellenlänge",
+        "Berg trifft auf Berg: konstruktive Interferenz, Verstärkung",
+        "bei einem Gangunterschied von z. B. $8{,}75\\,\\mathrm{cm}=3{,}5\\cdot\\lambda$ wäre es destruktiv"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin sagt: „Zwei Wellen können sich nur auslöschen, wenn sie aus entgegengesetzten Richtungen kommen.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Entscheidend ist, dass sie an einem Ort gegenphasig ankommen, nicht ihre Laufrichtung",
+        "auch zwei Wellen in gleicher Richtung löschen sich aus, wenn sie um $\\frac{\\lambda}{2}$ gegeneinander verschoben sind",
+        "Beispiel: zwei nebeneinander stehende Lautsprecher, gegenphasig angeschlossen – geradeaus vor ihnen ist es leise"
+       ]
+      },
+      {
+       "id": "c6-g-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Erläutern Sie, wie ein Kopfhörer mit aktiver Geräuschunterdrückung funktioniert.",
+       "e": [
+        "ein Mikrofon am Kopfhörer nimmt das Umgebungsgeräusch auf",
+        "die Elektronik erzeugt daraus eine Schallwelle gleicher Frequenz und Amplitude, aber gegenphasig (Gegenschall)",
+        "am Ohr überlagern sich Geräusch und Gegenschall destruktiv – das Geräusch wird stark abgeschwächt",
+        "die Musik wird nicht mit umgekehrt und bleibt hörbar"
+       ]
+      },
+      {
+       "id": "c6-g-2-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, warum man bei Interferenzexperimenten mit Schall beide Lautsprecher an denselben Tongenerator anschließt.",
+       "e": [
+        "so schwingen beide mit exakt derselben Frequenz und in fester Phasenbeziehung: Sie sind kohärent",
+        "nur dann liegen Verstärkung und Abschwächung an festen Orten",
+        "zwei getrennte Generatoren weichen in der Frequenz immer etwas ab; die Phasenbeziehung ändert sich ständig, und das Muster wandert"
+       ]
+      },
+      {
+       "id": "c6-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Zwei Wasserwellen gleicher Frequenz überlagern sich auf einem Teich. Beurteilen Sie die Aussage: „Wo sich ihre Berge treffen, entsteht ein doppelt so hoher Berg, der dort stehen bleibt.“",
+       "e": [
+        "der doppelte Berg entsteht nur für einen Moment; die Berge durchdringen sich und laufen weiter",
+        "ortsfest sind die Stellen, an denen immer Berg auf Berg und Tal auf Tal trifft",
+        "dort schwingt das Wasser mit doppelter Amplitude auf und ab – es bleibt kein Berg stehen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Bei der Überlagerung zweier Wellen gibt es nur Verstärkung oder Auslöschung.“",
+       "e": [
+        "falsch: Das sind nur die beiden Extremfälle (Gangunterschied $k\\cdot\\lambda$ bzw. $\\left(k-\\frac{1}{2}\\right)\\cdot\\lambda$)",
+        "Gegenbeispiel: Zwei gleiche Sinuswellen, um $\\frac{\\lambda}{3}$ gegeneinander verschoben, ergeben eine Sinuswelle mit derselben Amplitude wie jede einzelne",
+        "allgemein liegt die resultierende Amplitude zwischen der Differenz und der Summe der Einzelamplituden"
+       ]
+      },
+      {
+       "id": "c6-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Annahme, dass sich zwei sehr hohe Wasserwellen beim Zusammentreffen einfach addieren.",
+       "e": [
+        "das Superpositionsprinzip ist ein Modell für kleine Auslenkungen",
+        "bei sehr hohen Wellen ist das Wasser nicht mehr „gutmütig“: Die Wellen werden steil und brechen; die Summe stimmt dann nicht mehr",
+        "für kleine Wellen (und z. B. normale Lautstärken beim Schall) beschreibt die Addition die Wirklichkeit sehr gut",
+        "Urteil: brauchbar als Abschätzung, aber nicht für das Verhalten beim Brechen"
+       ]
+      },
+      {
+       "id": "c6-g-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Zwei Stimmgabeln mit $440\\,\\mathrm{Hz}$ und $442\\,\\mathrm{Hz}$ klingen gleichzeitig. Beurteilen Sie, ob ihre Wellen am Ohr konstruktiv oder destruktiv interferieren.",
+       "e": [
+        "weder dauerhaft das eine noch das andere: Die Wellen sind nicht kohärent, ihre Phasenbeziehung ändert sich ständig",
+        "nach $0{,}25\\,\\mathrm{s}$ hat die eine Gabel eine halbe Schwingung mehr gemacht (gegenphasig, leise), nach $0{,}5\\,\\mathrm{s}$ eine ganze (gleichphasig, laut)",
+        "man hört den Ton zweimal pro Sekunde an- und abschwellen (Schwebung)"
+       ]
+      },
+      {
+       "id": "c6-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Ob sich zwei Wellen an einem Ort verstärken oder abschwächen, hängt nur vom Gangunterschied ab.“",
+       "e": [
+        "nur unter Bedingungen richtig: gleiche Frequenz, kohärente und gleichphasig schwingende Quellen",
+        "schwingen die Quellen gegenphasig oder erfährt eine Welle eine Phasenumkehr bei der Reflexion, vertauschen sich die Bedingungen ($\\frac{\\lambda}{2}$ zusätzlich)",
+        "vollständige Auslöschung gibt es außerdem nur bei gleichen Amplituden",
+        "der Gangunterschied ist also entscheidend, aber nicht allein"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c6-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie, wie Sie an der Wellenmaschine zeigen, dass sich zwei Pulse ungestört durchdringen.",
+       "e": [
+        "von beiden Enden gleichzeitig je einen Puls losschicken",
+        "die Pulse unterscheidbar machen, z. B. verschieden hoch oder einen Berg und ein Tal",
+        "beobachten (am besten im Zeitlupenvideo): Nach der Begegnung läuft jeder Puls mit seiner ursprünglichen Form und Richtung weiter",
+        "die Enden so wählen bzw. dämpfen, dass Reflexionen die Beobachtung nicht stören"
+       ]
+      },
+      {
+       "id": "c6-g-x-2",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Ein gleich hoher Wellenberg und ein Wellental laufen aufeinander zu; im Moment der Begegnung ist die Wellenmaschine für einen Augenblick fast gerade. Deuten Sie die Beobachtung.",
+       "e": [
+        "die Auslenkungen von Berg und Tal heben sich an jeder Stelle auf (destruktive Überlagerung)",
+        "die Oszillatoren bewegen sich in diesem Moment aber – die Energie steckt als Bewegungsenergie in ihnen",
+        "deshalb tauchen Berg und Tal danach wieder auf und laufen weiter"
+       ],
+       "fv": "Im geraden Moment seien beide Pulse vernichtet."
+      },
+      {
+       "id": "c6-g-x-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Bei der Begegnung zweier gleich hoher Wellenberge messen Sie im Video nur etwa das 1,7-Fache der ursprünglichen Höhe. Beurteilen Sie mögliche Ursachen.",
+       "e": [
+        "Dämpfung: Bis zur Begegnung sind beide Pulse schon niedriger geworden",
+        "die Pulse waren beim Erzeugen nicht genau gleich hoch",
+        "das Video zeigt vielleicht nicht genau den Moment der vollständigen Überlappung (Bildrate)",
+        "Prüfung: Höhe jedes Pulses kurz vor der Begegnung messen und erst dann vergleichen"
+       ]
+      },
+      {
+       "id": "c6-g-x-4",
+       "art": "Verfahren vergleichen",
+       "k": "B",
+       "f": "Beurteilen Sie, was eine Simulation zur Überlagerung gegenüber dem Experiment an der Wellenmaschine leistet.",
+       "e": [
+        "Simulation: Einzelwellen und Summe gleichzeitig sichtbar, beliebig verlangsamt, ohne Dämpfung, mit genauen Werten",
+        "Experiment: Man sieht nur die Summe, mit Dämpfung und Ungenauigkeiten",
+        "die Simulation rechnet mit dem Superpositionsprinzip – sie kann es nicht beweisen",
+        "dass reale Wellen sich so verhalten, zeigt nur das Experiment; beides ergänzt sich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Überlagerung und stehende Wellen",
+   "titel": "Zwei Wellenquellen: Gangunterschied",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c7-g-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum auf der Mittellinie zwischen zwei gleichphasigen Wellenquellen immer ein Maximum liegt.",
+       "e": [
+        "jeder Punkt der Mittellinie ist von beiden Quellen gleich weit entfernt: $\\Delta s=0$",
+        "die Wellen kommen gleichphasig an, Berg trifft auf Berg, Tal auf Tal – konstruktive Interferenz",
+        "das gilt unabhängig von Frequenz, Wellenlänge und Abstand der Quellen (Maximum 0. Ordnung)"
+       ]
+      },
+      {
+       "id": "c7-g-1-2",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ein Punkt ist $2{,}40\\,\\mathrm{m}$ von einem und $2{,}00\\,\\mathrm{m}$ von einem zweiten gleichphasigen Lautsprecher entfernt; dort liegt das erste Minimum neben der Mittellinie. Bestimmen Sie Wellenlänge und Frequenz des Tons.",
+       "e": [
+        "$\\lambda=0{,}80\\,\\mathrm{m}$, $f\\approx429\\,\\mathrm{Hz}$",
+        "erstes Minimum: $\\Delta s=(1-\\frac{1}{2})\\cdot\\lambda=\\frac{\\lambda}{2}$",
+        "$\\Delta s=2{,}40\\,\\mathrm{m}-2{,}00\\,\\mathrm{m}=0{,}40\\,\\mathrm{m}$, also $\\lambda=2\\cdot0{,}40\\,\\mathrm{m}$",
+        "$f=\\frac{c}{\\lambda}=\\frac{343\\,\\mathrm{m/s}}{0{,}80\\,\\mathrm{m}}\\approx429\\,\\mathrm{Hz}$"
+       ],
+       "fv": "Mit $\\Delta s=\\lambda$ gerechnet: Das gilt für das erste Maximum, nicht für das erste Minimum."
+      },
+      {
+       "id": "c7-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, was die Zahl $k$ in der Bedingung $\\Delta s=k\\cdot\\lambda$ über die Lage eines Maximums aussagt.",
+       "e": [
+        "$k$ ist die Ordnung des Maximums: Der Weg zur einen Quelle ist um $k$ ganze Wellenlängen länger als zur anderen",
+        "$k=0$: Maximum auf der Mittellinie; $k=1$: erstes Maximum daneben, usw.",
+        "die Maxima gleicher Ordnung liegen symmetrisch auf beiden Seiten der Mittellinie",
+        "je größer $k$, desto weiter liegt das Maximum außen"
+       ]
+      },
+      {
+       "id": "c7-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Im Bild einer Wellenwanne mit zwei gleichphasigen Erregern liegt ein Punkt $P$ auf der zweiten Knotenlinie neben der Mittellinie. Geben Sie den Gangunterschied in $P$ an.",
+       "e": [
+        "$\\Delta s=1{,}5\\cdot\\lambda$",
+        "Knotenlinien sind Linien destruktiver Interferenz: $\\Delta s=(k-\\frac{1}{2})\\cdot\\lambda$",
+        "erste Knotenlinie $k=1$: $\\frac{\\lambda}{2}$, zweite Knotenlinie $k=2$: $\\frac{3}{2}\\lambda$"
+       ],
+       "fv": "„Zweite Knotenlinie, also $\\Delta s=2\\cdot\\lambda$“ – das ist die Bedingung für das zweite Maximum."
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-g-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Zwei gleichphasige Lautsprecher stehen $1{,}0\\,\\mathrm{m}$ auseinander und senden $1200\\,\\mathrm{Hz}$. Ein Mikrofon steht $4{,}0\\,\\mathrm{m}$ vor der Mitte zwischen ihnen, $1{,}2\\,\\mathrm{m}$ zur Seite versetzt. Ermitteln Sie, ob es ein Maximum oder ein Minimum misst.",
+       "e": [
+        "Maximum 1. Ordnung",
+        "Abstände mit Pythagoras: $s_1=\\sqrt{(4{,}0\\,\\mathrm{m})^2+(1{,}7\\,\\mathrm{m})^2}\\approx4{,}346\\,\\mathrm{m}$, $s_2=\\sqrt{(4{,}0\\,\\mathrm{m})^2+(0{,}7\\,\\mathrm{m})^2}\\approx4{,}061\\,\\mathrm{m}$",
+        "$\\Delta s\\approx0{,}285\\,\\mathrm{m}$",
+        "$\\lambda=\\frac{343\\,\\mathrm{m/s}}{1200\\,\\mathrm{Hz}}\\approx0{,}286\\,\\mathrm{m}$, also $\\Delta s\\approx1\\cdot\\lambda$"
+       ],
+       "fv": "Mit $1{,}2\\,\\mathrm{m}$ seitlich von beiden Lautsprechern gerechnet – die Lautsprecher sitzen aber $0{,}5\\,\\mathrm{m}$ links und rechts der Mitte."
+      },
+      {
+       "id": "c7-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "In der Wellenwanne liegt die erste Knotenlinie auf einer Messlinie $3\\,\\mathrm{cm}$ neben der Mittellinie. Ein Schüler schließt daraus $\\lambda=6\\,\\mathrm{cm}$. Nehmen Sie Stellung.",
+       "e": [
+        "der Schluss ist falsch: Der seitliche Abstand zur Mittellinie ist nicht der Gangunterschied",
+        "der seitliche Abstand hängt vom Abstand der Erreger und von der Entfernung der Messlinie ab",
+        "richtig: die Abstände des Punkts zu beiden Erregern messen; ihre Differenz ist $\\frac{\\lambda}{2}$, also $\\lambda=2\\cdot\\Delta s$"
+       ]
+      },
+      {
+       "id": "c7-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Der Abstand zweier gleichphasiger Lautsprecher wird bei gleicher Frequenz verdoppelt. Begründen Sie, wie sich die Lage der Maxima auf einer weit entfernten Messlinie ändert.",
+       "e": [
+        "die Maxima rücken enger zusammen, es gibt mehr davon",
+        "geht man seitlich, ändert sich der Gangunterschied bei größerem Quellenabstand schneller: $\\Delta s=\\lambda$ ist schon näher an der Mittellinie erreicht",
+        "der Gangunterschied kann höchstens so groß wie der Quellenabstand werden; bei doppeltem Abstand passen doppelt so viele Werte $k\\cdot\\lambda$ hinein",
+        "Beispiel ($\\lambda\\approx0{,}29\\,\\mathrm{m}$, Messlinie in $4\\,\\mathrm{m}$): erstes Maximum bei $1{,}0\\,\\mathrm{m}$ Abstand etwa $1{,}2\\,\\mathrm{m}$, bei $2{,}0\\,\\mathrm{m}$ Abstand etwa $0{,}6\\,\\mathrm{m}$ neben der Mitte"
+       ]
+      },
+      {
+       "id": "c7-g-2-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Bei $2{,}0\\,\\mathrm{kHz}$ hat das dritte Minimum neben der Mittellinie die Abstände $3{,}62\\,\\mathrm{m}$ und $3{,}18\\,\\mathrm{m}$ zu den beiden gleichphasigen Lautsprechern. Beurteilen Sie, ob die Messung zu $c=343\\,\\mathrm{m/s}$ passt.",
+       "e": [
+        "ja, im Rahmen der Messgenauigkeit",
+        "drittes Minimum: $\\Delta s=(3-\\frac{1}{2})\\cdot\\lambda=2{,}5\\cdot\\lambda$; $\\Delta s=0{,}44\\,\\mathrm{m}$, also $\\lambda=0{,}176\\,\\mathrm{m}$",
+        "$c=\\lambda\\cdot f=0{,}176\\,\\mathrm{m}\\cdot2000\\,\\mathrm{Hz}\\approx352\\,\\mathrm{m/s}$, etwa $3\\,\\%$ zu groß",
+        "schon $1\\,\\mathrm{cm}$ Messfehler bei $\\Delta s$ ändert $c$ um etwa $8\\,\\mathrm{m/s}$; die Lage eines Minimums ist nur auf einige Zentimeter genau bestimmbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Zwei gleichphasige Lautsprecher stehen $1{,}0\\,\\mathrm{m}$ auseinander, der Ton hat $\\lambda\\approx0{,}29\\,\\mathrm{m}$. Beurteilen Sie die Aussage: „Geht man auf einer Linie parallel zu den Lautsprechern immer weiter zur Seite, wechseln laut und leise in gleichen Abständen beliebig oft.“",
+       "e": [
+        "die Aussage ist falsch",
+        "der Gangunterschied wächst nach außen immer langsamer und kann den Quellenabstand $1{,}0\\,\\mathrm{m}\\approx3{,}5\\cdot\\lambda$ nicht überschreiten: Es gibt nur drei Maxima auf jeder Seite",
+        "die Abstände der Maxima werden nach außen größer (auf einer Linie in $4\\,\\mathrm{m}$ Entfernung etwa bei $1{,}2\\,\\mathrm{m}$, $2{,}8\\,\\mathrm{m}$ und $6{,}7\\,\\mathrm{m}$)",
+        "nur nahe der Mittellinie sind die Abstände annähernd gleich; die Linien gleichen Gangunterschieds sind gekrümmt (Hyperbeln)"
+       ]
+      },
+      {
+       "id": "c7-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Zwei gleichphasige Lautsprecher stehen nur $10\\,\\mathrm{cm}$ auseinander und senden einen Ton mit $\\lambda=0{,}50\\,\\mathrm{m}$. Beurteilen Sie, ob es irgendwo im Raum ein Minimum gibt.",
+       "e": [
+        "nein, es gibt kein Minimum",
+        "der Gangunterschied ist nirgends größer als der Quellenabstand: $\\Delta s\\le0{,}10\\,\\mathrm{m}$",
+        "für das erste Minimum wäre $\\Delta s=\\frac{\\lambda}{2}=0{,}25\\,\\mathrm{m}$ nötig",
+        "die Wellen verstärken sich überall, am stärksten auf der Mittellinie, am schwächsten in Richtung der Verbindungslinie – die beiden Lautsprecher wirken fast wie eine einzige Quelle"
+       ]
+      },
+      {
+       "id": "c7-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Bei einem Konzert spielen zwei Lautsprechertürme dasselbe Signal. Beurteilen Sie, ob Zuhörer an bestimmten Plätzen völlige Stille bemerken.",
+       "e": [
+        "nein, völlige Stille gibt es praktisch nicht",
+        "Musik enthält viele Frequenzen; die Minima liegen für jede Wellenlänge an anderen Orten – an einem Platz fehlen höchstens einzelne Frequenzen",
+        "die Amplituden sind meist ungleich (verschiedene Abstände), dann löschen sich auch einzelne Töne nicht ganz aus",
+        "Reflexionen an Wänden und Boden überlagern das Muster zusätzlich; man hört eher eine leicht veränderte Klangfarbe"
+       ]
+      },
+      {
+       "id": "c7-g-3-4",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Mit zwei gleichphasigen Lautsprechern an einem Tongenerator, einem Mikrofon und einem Maßband soll die Schallgeschwindigkeit bestimmt werden. Entwickeln Sie ein Vorgehen.",
+       "e": [
+        "Frequenz $f$ am Generator einstellen und ablesen",
+        "Mikrofon seitlich verschieben und ein Minimum suchen (Minima lassen sich schärfer finden als Maxima)",
+        "Abstände des Mikrofons zu beiden Lautsprechern messen: $\\Delta s=(k-\\frac{1}{2})\\cdot\\lambda$ ergibt $\\lambda$; höhere Ordnung verringert den relativen Messfehler",
+        "$c=\\lambda\\cdot f$; mit mehreren Frequenzen wiederholen und mitteln, Reflexionen vermeiden (großer Raum oder im Freien)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Überlagerung und stehende Wellen",
+   "titel": "Stehende Wellen und Eigenfrequenzen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c8-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, wie sich die Punkte einer stehenden Seilwelle an einem Knoten und an einem Bauch bewegen.",
+       "e": [
+        "Knoten: Der Seilpunkt bleibt dauernd in Ruhe, dort löschen sich hin- und rücklaufende Welle immer aus",
+        "Bauch: Der Seilpunkt schwingt mit der größten Amplitude (doppelt so groß wie die der Einzelwelle)",
+        "alle Punkte zwischen zwei benachbarten Knoten schwingen gleichphasig, Punkte jenseits eines Knotens gegenphasig",
+        "Knoten und Bäuche bleiben an ihrem Ort, das Muster wandert nicht"
+       ]
+      },
+      {
+       "id": "c8-g-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Die A-Saite eines Cellos schwingt auf $69\\,\\mathrm{cm}$ Länge in der Grundwelle mit $220\\,\\mathrm{Hz}$. Berechnen Sie die Ausbreitungsgeschwindigkeit der Welle auf der Saite.",
+       "e": [
+        "$c\\approx304\\,\\mathrm{m/s}$",
+        "beide Enden fest (gleichartige Reflexion), Grundwelle: $L=\\frac{\\lambda_1}{2}$, also $\\lambda_1=1{,}38\\,\\mathrm{m}$",
+        "$c=\\lambda_1\\cdot f_1=1{,}38\\,\\mathrm{m}\\cdot220\\,\\mathrm{Hz}\\approx304\\,\\mathrm{m/s}$"
+       ],
+       "fv": "Mit $\\lambda=L$ gerechnet: Bei der Grundwelle passt nur eine halbe Wellenlänge auf die Saite."
+      },
+      {
+       "id": "c8-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Auf einem zwischen zwei Haken gespannten Seil zählen Sie bei einer stehenden Welle vier Bäuche. Geben Sie an, welche Schwingungsform das ist.",
+       "e": [
+        "dritte Oberwelle ($k=4$), Frequenz $f_4=4\\cdot f_1$",
+        "jeder Bauch gehört zu einer halben Wellenlänge: $L=4\\cdot\\frac{\\lambda}{2}=2\\cdot\\lambda$",
+        "es gibt 5 Knoten, zwei davon an den Haken"
+       ]
+      },
+      {
+       "id": "c8-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Seil hat ein festes und ein loses Ende. Beschreiben Sie die Schwingungsform der zweiten Oberwelle.",
+       "e": [
+        "am festen Ende ein Knoten, am losen Ende ein Bauch",
+        "zweite Oberwelle: $L=5\\cdot\\frac{\\lambda}{4}$, Frequenz $5\\cdot f_1$",
+        "drei Knoten (im Abstand $\\frac{\\lambda}{2}$, der erste am festen Ende) und drei Bäuche, der letzte am losen Ende"
+       ],
+       "fv": "Die zweite Oberwelle wird mit $3\\cdot f_1$ gleichgesetzt – bei verschiedenartiger Reflexion fehlen die geradzahligen Vielfachen."
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler will eine Gitarrensaite höher stimmen und spannt sie lockerer, „damit sie schneller schwingen kann“. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Lockern macht den Ton tiefer",
+        "die Ausbreitungsgeschwindigkeit $c$ auf der Saite wächst mit der Spannkraft",
+        "die Wellenlänge der Grundwelle liegt durch die Länge fest ($\\lambda_1=2L$); mit $f_1=\\frac{c}{2L}$ steigt die Frequenz nur, wenn $c$ größer wird",
+        "richtig: die Saite stärker spannen"
+       ]
+      },
+      {
+       "id": "c8-g-2-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Eine Gitarrensaite schwingt auf $65\\,\\mathrm{cm}$ Länge mit $110\\,\\mathrm{Hz}$. Bestimmen Sie, wie lang der schwingende Teil sein muss, damit sie $165\\,\\mathrm{Hz}$ erzeugt.",
+       "e": [
+        "$L\\approx43\\,\\mathrm{cm}$",
+        "$c$ bleibt gleich (gleiche Saite, gleiche Spannung), $f_1=\\frac{c}{2L}$: Frequenz und Länge sind antiproportional",
+        "$L=65\\,\\mathrm{cm}\\cdot\\frac{110\\,\\mathrm{Hz}}{165\\,\\mathrm{Hz}}\\approx43{,}3\\,\\mathrm{cm}$, also zwei Drittel der Länge"
+       ]
+      },
+      {
+       "id": "c8-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein $2{,}4\\,\\mathrm{m}$ langes Seil ist zwischen zwei Haken gespannt; die Wellen laufen mit $c=12\\,\\mathrm{m/s}$. Ein Motor regt es mit $7{,}5\\,\\mathrm{Hz}$ an. Begründen Sie, welche stehende Welle zu sehen ist.",
+       "e": [
+        "drei Bäuche (zweite Oberwelle)",
+        "$\\lambda=\\frac{c}{f}=\\frac{12\\,\\mathrm{m/s}}{7{,}5\\,\\mathrm{Hz}}=1{,}6\\,\\mathrm{m}$, $\\frac{\\lambda}{2}=0{,}8\\,\\mathrm{m}$",
+        "$L=2{,}4\\,\\mathrm{m}=3\\cdot\\frac{\\lambda}{2}$: Die Bedingung $L=k\\cdot\\frac{\\lambda}{2}$ ist mit $k=3$ erfüllt",
+        "Grundfrequenz $f_1=\\frac{c}{2L}=2{,}5\\,\\mathrm{Hz}$, $7{,}5\\,\\mathrm{Hz}=3\\cdot f_1$"
+       ]
+      },
+      {
+       "id": "c8-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein $3{,}0\\,\\mathrm{m}$ langes Seil wird einmal an beiden Enden fest eingespannt, einmal an einem Ende lose geführt. Beurteilen Sie die Aussage: „Mit losem Ende sind alle Eigenfrequenzen halb so groß.“",
+       "e": [
+        "nur für die Grundfrequenz richtig",
+        "beide Enden fest: $L=k\\cdot\\frac{\\lambda}{2}$, Eigenfrequenzen $f_1,\\,2f_1,\\,3f_1,\\,\\dots$ mit $f_1=\\frac{c}{2L}$",
+        "ein Ende lose: $L=(2k-1)\\cdot\\frac{\\lambda}{4}$, Eigenfrequenzen $\\frac{1}{2}f_1,\\,\\frac{3}{2}f_1,\\,\\frac{5}{2}f_1,\\,\\dots$",
+        "Beispiel $c=6{,}0\\,\\mathrm{m/s}$: $1{,}0$; $2{,}0$; $3{,}0\\,\\mathrm{Hz}$ gegenüber $0{,}5$; $1{,}5$; $2{,}5\\,\\mathrm{Hz}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Eine stehende Welle ist eigentlich gar keine Welle, weil sich nichts ausbreitet.“",
+       "e": [
+        "teilweise richtig: Das Muster wandert nicht, Energie wird nicht längs des Seils transportiert",
+        "die stehende Welle entsteht aber aus zwei fortschreitenden Wellen, die sich überlagern",
+        "sie ist zeitlich und räumlich periodisch (Wellenlänge $\\lambda$, Frequenz $f$), erfüllt also einen Teil der Definition",
+        "anders als bei der fortschreitenden Welle schwingen die Oszillatoren nicht nacheinander, sondern zwischen zwei Knoten gleichphasig mit verschiedener Amplitude"
+       ]
+      },
+      {
+       "id": "c8-g-3-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Vergleichen Sie die Eigenfrequenzen eines gespannten Seils mit der Eigenfrequenz eines Federpendels.",
+       "e": [
+        "gemeinsam: Regt man mit einer Eigenfrequenz an, wird die Amplitude groß (Resonanz)",
+        "das Federpendel hat genau eine Eigenfrequenz, das Seil unendlich viele (Grundwelle und Oberwellen)",
+        "beim Pendel bestimmen Masse und Federhärte die Eigenfrequenz, beim Seil Länge, Ausbreitungsgeschwindigkeit und die Art der Enden",
+        "das Seil kann man sich als Kette vieler gekoppelter Oszillatoren vorstellen – daher die vielen Schwingungsformen"
+       ]
+      },
+      {
+       "id": "c8-g-3-3",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Ein beidseitig offenes Rohr von $50\\,\\mathrm{cm}$ Länge müsste mit $343\\,\\mathrm{Hz}$ tönen, man misst aber etwa $330\\,\\mathrm{Hz}$. Beurteilen Sie mögliche Ursachen.",
+       "e": [
+        "die Temperatur erklärt das kaum: $c=330\\,\\mathrm{m/s}$ gälte erst bei etwa $-2\\,^{\\circ}\\mathrm{C}$",
+        "das Modell „Bauch genau an der Öffnung“ ist zu grob: Die Luft vor der Öffnung schwingt mit, die Luftsäule wirkt etwas länger",
+        "$L_{\\mathrm{eff}}=\\frac{343\\,\\mathrm{m/s}}{2\\cdot330\\,\\mathrm{Hz}}\\approx52\\,\\mathrm{cm}$, also etwa $1\\,\\mathrm{cm}$ je Ende – plausibel für ein Rohr mit einigen Zentimetern Durchmesser",
+        "Ablesefehler der Frequenzmessung sind bei einer Abweichung von fast $4\\,\\%$ wenig wahrscheinlich"
+       ]
+      },
+      {
+       "id": "c8-g-3-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Gitarristin berührt die Saite bei einem Drittel ihrer Länge nur leicht mit dem Finger und zupft. Begründen Sie, welcher Ton erklingt.",
+       "e": [
+        "der Ton mit der dreifachen Grundfrequenz $3\\cdot f_1$ (Flageolett-Ton)",
+        "der Finger erzwingt an dieser Stelle einen Knoten; alle Schwingungsformen mit einem Bauch dort werden sofort gedämpft",
+        "übrig bleiben die Schwingungsformen mit Knoten bei $\\frac{L}{3}$, also $k=3,\\,6,\\,9,\\,\\dots$",
+        "da der Finger die Saite nicht niederdrückt, schwingt weiterhin die ganze Saite; die tiefste erlaubte Frequenz ist $3\\cdot f_1$"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c8-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Mit einem Gummiseil, einem Motor mit einstellbarer Frequenz und einem Maßband soll die Ausbreitungsgeschwindigkeit auf dem Seil bestimmt werden. Planen Sie die Messung.",
+       "e": [
+        "Frequenz langsam erhöhen, bis eine stehende Welle mit großer Amplitude entsteht; Frequenz ablesen",
+        "Bäuche zählen und Seillänge messen: $\\lambda=\\frac{2L}{k}$",
+        "$c=\\lambda\\cdot f$",
+        "für mehrere Eigenfrequenzen wiederholen: $c$ sollte jedes Mal gleich sein, Mittelwert bilden"
+       ]
+      },
+      {
+       "id": "c8-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Der Motor bewegt das Seilende nur etwa $1\\,\\mathrm{cm}$ auf und ab, die Bäuche schwingen $15\\,\\mathrm{cm}$ weit. Ein Schüler meint, am Motorende liege dann kein Knoten und $L=k\\cdot\\frac{\\lambda}{2}$ gelte nicht. Nehmen Sie Stellung.",
+       "e": [
+        "das Motorende ist näherungsweise ein Knoten: Seine Amplitude ist klein gegen die der Bäuche",
+        "die große Amplitude der Bäuche entsteht durch Resonanz – die kleinen Anstöße im Takt einer Eigenfrequenz summieren sich",
+        "der Fehler in der Lage des Knotens ist klein gegen die Seillänge; die Gleichung gilt in guter Näherung"
+       ]
+      },
+      {
+       "id": "c8-g-x-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "In der Simulation mit Dämpfung $0\\,\\%$ wächst die Amplitude bei einer Eigenfrequenz immer weiter, am echten Seil nicht. Erläutern Sie den Unterschied.",
+       "e": [
+        "der Erreger führt in jeder Periode Energie zu",
+        "ohne Dämpfung geht keine Energie verloren, die Amplitude wächst unbegrenzt",
+        "am echten Seil gehen durch Reibung im Seil, Luftwiderstand und an den Halterungen Energie verloren; die Amplitude wächst, bis Zufuhr und Verlust gleich groß sind",
+        "die Simulation ohne Dämpfung ist ein Idealmodell; für die Lage der Knoten und die Eigenfrequenzen ist sie trotzdem brauchbar"
+       ]
+      },
+      {
+       "id": "c8-g-x-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Im Kundt’schen Rohr sammelt sich das Korkmehl in Häufchen. Deuten Sie, ob die Häufchen an den Knoten oder an den Bäuchen der Teilchenbewegung liegen.",
+       "e": [
+        "an den Knoten der Teilchenbewegung",
+        "an den Bäuchen schwingt die Luft stark hin und her und wirbelt das Korkmehl auf",
+        "an den Knoten ruht die Luft; dorthin geschobenes Korkmehl bleibt liegen",
+        "der Abstand benachbarter Häufchen ist deshalb $\\frac{\\lambda}{2}$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Dopplereffekt, Huygens und Beugung",
+   "titel": "Dopplereffekt",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c9-g-1-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Nennen Sie zwei Anwendungen des Dopplereffekts mit der Größe, die jeweils gemessen wird.",
+       "e": [
+        "Geschwindigkeitsmessung im Straßenverkehr (Radar): Geschwindigkeit eines Autos",
+        "Ultraschall-Doppler in der Medizin: Fließgeschwindigkeit des Blutes",
+        "Wetterradar: Bewegung von Regentropfen, also Windgeschwindigkeiten",
+        "Echoortung bei Fledermäusen: ob und wie schnell sich ein Beutetier nähert oder entfernt"
+       ]
+      },
+      {
+       "id": "c9-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Rettungswagen mit einem $440$-$\\mathrm{Hz}$-Ton fährt mit $54\\,\\mathrm{km/h}$ von Ihnen weg. Berechnen Sie die Frequenz, die Sie hören.",
+       "e": [
+        "$f'\\approx422\\,\\mathrm{Hz}$",
+        "bewegte Quelle, Entfernen: $f'=f\\cdot\\frac{c}{c+v_S}$",
+        "$v_S=54\\,\\mathrm{km/h}=15\\,\\mathrm{m/s}$: $f'=440\\,\\mathrm{Hz}\\cdot\\frac{343}{343+15}\\approx422\\,\\mathrm{Hz}$"
+       ],
+       "fv": "$54$ statt $15$ eingesetzt – die Geschwindigkeiten müssen dieselbe Einheit haben."
+      },
+      {
+       "id": "c9-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie die Größen in der Gleichung $f'=f\\cdot\\frac{c}{c-v_S}$.",
+       "e": [
+        "$f$: Frequenz, mit der die Quelle sendet; $f'$: Frequenz, die der ruhende Beobachter empfängt",
+        "$c$: Schallgeschwindigkeit relativ zur Luft",
+        "$v_S$: Geschwindigkeit der Quelle relativ zur Luft in Richtung zum Beobachter",
+        "das Minuszeichen gilt bei Annäherung: Der Nenner wird kleiner, $f'$ größer als $f$"
+       ]
+      },
+      {
+       "id": "c9-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "Ein Mikrofon am Straßenrand zeichnet die Frequenz eines vorbeifahrenden Autos auf: erst konstant $520\\,\\mathrm{Hz}$, dann ein rascher Abfall, danach konstant $460\\,\\mathrm{Hz}$. Beschreiben Sie, was die drei Abschnitte bedeuten.",
+       "e": [
+        "$520\\,\\mathrm{Hz}$: Das Auto nähert sich mit konstanter Geschwindigkeit",
+        "rascher Abfall: Das Auto fährt am Mikrofon vorbei",
+        "$460\\,\\mathrm{Hz}$: Das Auto entfernt sich",
+        "die Frequenz des Motorgeräuschs selbst liegt dazwischen"
+       ],
+       "fv": "„Je näher das Auto kommt, desto höher der Ton“ – bei gleichförmiger Fahrt bleibt die Frequenz beim Nähern konstant."
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-g-2-1",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ein Motorrad mit gleichbleibendem Motorton fährt an Ihnen vorbei: Beim Nähern hören Sie $330\\,\\mathrm{Hz}$, beim Entfernen $270\\,\\mathrm{Hz}$. Ermitteln Sie die Geschwindigkeit des Motorrads.",
+       "e": [
+        "$v_S\\approx34\\,\\mathrm{m/s}\\approx123\\,\\mathrm{km/h}$",
+        "Verhältnis der beiden Gleichungen: $\\frac{330}{270}=\\frac{c+v_S}{c-v_S}$, die unbekannte Frequenz $f$ fällt heraus",
+        "$330\\cdot(c-v_S)=270\\cdot(c+v_S)$, also $v_S=\\frac{60}{600}\\cdot c=0{,}1\\cdot c$",
+        "Kontrolle: $f=330\\,\\mathrm{Hz}\\cdot0{,}9=297\\,\\mathrm{Hz}$ ergibt beim Entfernen $297\\,\\mathrm{Hz}\\cdot\\frac{343}{377{,}3}=270\\,\\mathrm{Hz}$"
+       ],
+       "fv": "Die Motorfrequenz wird als Mittelwert $300\\,\\mathrm{Hz}$ angenommen – sie liegt etwas tiefer."
+      },
+      {
+       "id": "c9-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler erklärt: „Fahre ich auf eine ruhende Sirene zu, liegen die Wellenfronten vor mir enger, deshalb höre ich einen höheren Ton.“ Nehmen Sie Stellung.",
+       "e": [
+        "das Ergebnis stimmt, die Begründung nicht",
+        "bei ruhender Quelle haben die Wellenfronten überall denselben Abstand $\\lambda$",
+        "der Beobachter läuft den Fronten entgegen und trifft sie mit der Relativgeschwindigkeit $c+v_B$: Pro Sekunde treffen mehr Fronten ein",
+        "$f'=\\frac{c+v_B}{\\lambda}=f\\cdot\\frac{c+v_B}{c}$; enger liegende Fronten gibt es nur vor einer bewegten Quelle"
+       ]
+      },
+      {
+       "id": "c9-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Fledermaus fliegt mit $6{,}0\\,\\mathrm{m/s}$ auf eine Felswand zu und ruft mit $40\\,\\mathrm{kHz}$. Ermitteln Sie die Frequenz des Echos, das sie hört.",
+       "e": [
+        "etwa $41{,}4\\,\\mathrm{kHz}$",
+        "1. Schritt – die Wand als ruhender Empfänger, die Fledermaus als bewegte Quelle: $f_W=40\\,\\mathrm{kHz}\\cdot\\frac{343}{343-6{,}0}\\approx40{,}71\\,\\mathrm{kHz}$",
+        "2. Schritt – die Wand sendet $f_W$ zurück, die Fledermaus ist bewegter Beobachter: $f''=f_W\\cdot\\frac{343+6{,}0}{343}\\approx41{,}42\\,\\mathrm{kHz}$",
+        "die Verschiebung ist etwa doppelt so groß wie bei einem einfachen Weg"
+       ]
+      },
+      {
+       "id": "c9-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Fährt ein Auto mit $50\\,\\mathrm{km/h}$ an mir vorbei, sinkt sein Ton um mehr als einen Halbton (etwa $6\\,\\%$).“",
+       "e": [
+        "die Aussage stimmt",
+        "$v_S\\approx13{,}9\\,\\mathrm{m/s}$; Nähern: $f'=f\\cdot\\frac{343}{329{,}1}\\approx1{,}042\\cdot f$, Entfernen: $f'=f\\cdot\\frac{343}{356{,}9}\\approx0{,}961\\cdot f$",
+        "beim Vorbeifahren sinkt die Frequenz um etwa $8\\,\\%$, also um gut einen Halbton",
+        "das ist deutlich hörbar – auch schon bei Stadtgeschwindigkeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Fährt ein Rettungswagen doppelt so schnell auf mich zu, ist die Frequenzerhöhung doppelt so groß.“",
+       "e": [
+        "nur näherungsweise für Geschwindigkeiten klein gegen $c$",
+        "relative Erhöhung: $\\frac{f'-f}{f}=\\frac{v_S}{c-v_S}$; bei $20\\,\\mathrm{m/s}$ etwa $6{,}2\\,\\%$, bei $40\\,\\mathrm{m/s}$ etwa $13{,}2\\,\\%$ – gut das Doppelte",
+        "bei großen Geschwindigkeiten wächst die Erhöhung viel stärker: $150\\,\\mathrm{m/s}$ ergibt etwa $78\\,\\%$, $300\\,\\mathrm{m/s}$ fast $700\\,\\%$",
+        "Ursache: Der Nenner $c-v_S$ geht gegen null, wenn sich $v_S$ der Schallgeschwindigkeit nähert"
+       ]
+      },
+      {
+       "id": "c9-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Eine Schallquelle bewegt sich schnell auf einer Kreisbahn um einen Beobachter, der im Mittelpunkt steht. Beurteilen Sie, ob er einen Dopplereffekt hört.",
+       "e": [
+        "nein, die Tonhöhe bleibt unverändert",
+        "die Quelle bewegt sich immer senkrecht zur Verbindungslinie zum Beobachter; ihr Geschwindigkeitsanteil in seine Richtung ist null",
+        "jede Wellenfront legt bis zum Mittelpunkt denselben Weg $r$ zurück und braucht gleich lang: Die Fronten kommen im selben Takt an, in dem sie ausgesandt werden",
+        "ein Beobachter außerhalb des Kreises hört dagegen abwechselnd höhere und tiefere Töne"
+       ]
+      },
+      {
+       "id": "c9-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Weht starker Wind von einer ruhenden Sirene zu mir, höre ich sie höher.“",
+       "e": [
+        "die Aussage ist falsch, die Tonhöhe bleibt gleich",
+        "der Wind trägt die Wellenfronten mit: Ihr Abstand $\\lambda$ wird größer, ihre Geschwindigkeit gegenüber dem Boden aber im gleichen Verhältnis auch",
+        "Quelle und Beobachter ruhen zueinander; pro Sekunde kommen genauso viele Fronten an, wie die Sirene aussendet",
+        "der Dopplereffekt verlangt eine Bewegung von Quelle oder Beobachter relativ zur Luft, bei der sich ihr Abstand ändert"
+       ]
+      },
+      {
+       "id": "c9-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Sie wollen nur mit einer Frequenz-App die Geschwindigkeit vorbeifahrender Autos aus den Tönen beim Nähern und Entfernen bestimmen. Beurteilen Sie, welche Annahmen das Verfahren macht.",
+       "e": [
+        "konstante Geschwindigkeit und gleichbleibende Frequenz des Motors während der Messung (kein Gaswechsel, kein Schalten)",
+        "nur der Geschwindigkeitsanteil in Richtung Mikrofon zählt: Man muss messen, solange das Auto noch weit entfernt ist; steht man weit neben der Straße, ergibt sich eine zu kleine Geschwindigkeit",
+        "ruhende Luft und bekannte Schallgeschwindigkeit (Temperatur)",
+        "ein eindeutig erkennbarer Ton im Geräusch; Reflexionen an Häusern können zusätzliche Frequenzen vortäuschen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Dopplereffekt, Huygens und Beugung",
+   "titel": "Huygens’sches Prinzip: Reflexion und Brechung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c10-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Eine kreisförmige Wellenfront hat den Radius $10\\,\\mathrm{cm}$, die Welle läuft mit $c=25\\,\\mathrm{cm/s}$. Beschreiben Sie, wie man mit dem Huygens’schen Prinzip die Wellenfront $0{,}2\\,\\mathrm{s}$ später konstruiert.",
+       "e": [
+        "mehrere Punkte der Front als Zentren von Elementarwellen wählen",
+        "um jeden Punkt einen Kreis mit dem Radius $c\\cdot\\Delta t=25\\,\\mathrm{cm/s}\\cdot0{,}2\\,\\mathrm{s}=5\\,\\mathrm{cm}$ zeichnen",
+        "die äußere Einhüllende aller Kreise ist die neue Front: ein Kreis mit Radius $15\\,\\mathrm{cm}$ um dasselbe Zentrum"
+       ]
+      },
+      {
+       "id": "c10-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, was in einer Skizze Wellenfronten und was Wellenstrahlen darstellen.",
+       "e": [
+        "Wellenfronten: Linien, auf denen die Oszillatoren im selben Schwingungszustand sind, z. B. alle Wellenberge",
+        "benachbarte Fronten gleicher Art haben den Abstand $\\lambda$",
+        "Wellenstrahlen zeigen die Ausbreitungsrichtung und stehen senkrecht auf den Fronten",
+        "bei Kreiswellen laufen die Strahlen radial vom Zentrum weg, bei ebenen Wellen parallel"
+       ]
+      },
+      {
+       "id": "c10-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In einer Wellenwanne liegen die Wellenfronten im flachen Bereich enger als im tiefen. Geben Sie an, welche Größen sich beim Übergang ändern und welche gleich bleiben.",
+       "e": [
+        "gleich bleibt die Frequenz (und die Periodendauer), sie ist durch den Erreger festgelegt",
+        "kleiner werden Wellenlänge und Ausbreitungsgeschwindigkeit: $c=\\lambda\\cdot f$",
+        "bei schrägem Auftreffen ändert sich außerdem die Ausbreitungsrichtung (Brechung)"
+       ]
+      },
+      {
+       "id": "c10-g-1-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum eine ebene Welle, die senkrecht auf die Grenze zu flacherem Wasser trifft, nicht abknickt, obwohl sie langsamer wird.",
+       "e": [
+        "alle Punkte der Front erreichen die Grenze gleichzeitig",
+        "ihre Elementarwellen sind im flachen Wasser alle gleich klein",
+        "die Einhüllende bleibt eine Gerade parallel zur Grenze; nur der Abstand der Fronten (die Wellenlänge) wird kleiner"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-g-2-1",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Die Wellenstrahlen einer ebenen Wasserwelle treffen unter $30^{\\circ}$ zum Lot auf eine gerade Mauer. Geben Sie an, wie die einfallenden und die reflektierten Wellenfronten zur Mauer liegen.",
+       "e": [
+        "beide Fronten schließen mit der Mauer einen Winkel von $30^{\\circ}$ ein, aber spiegelbildlich zueinander",
+        "die Fronten stehen senkrecht auf den Strahlen: Der Winkel zwischen Front und Mauer ist gleich dem Winkel zwischen Strahl und Lot",
+        "Reflexionsgesetz: Der reflektierte Strahl verläuft ebenfalls unter $30^{\\circ}$ zum Lot, auf der anderen Seite"
+       ],
+       "fv": "Der Winkel der Front zur Mauer wird mit $60^{\\circ}$ angegeben, weil Strahl- und Frontwinkel verwechselt werden."
+      },
+      {
+       "id": "c10-g-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin konstruiert die Reflexion einer schräg einfallenden ebenen Welle an einer Wand. Sie zeichnet um viele Wandpunkte gleich große Elementarwellen und erhält eine reflektierte Front parallel zur Wand. Nehmen Sie Stellung.",
+       "e": [
+        "die Konstruktion ist falsch",
+        "die schräge Front erreicht die Wandpunkte nacheinander; jeder Punkt beginnt erst dann, eine Elementarwelle auszusenden",
+        "die zuerst getroffenen Punkte haben größere Elementarwellen als die zuletzt getroffenen",
+        "die Einhüllende verläuft deshalb schräg zur Wand und erfüllt das Reflexionsgesetz"
+       ]
+      },
+      {
+       "id": "c10-g-2-3",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "In einer Wellenwanne misst man im tiefen Bereich $\\lambda=1{,}2\\,\\mathrm{cm}$, im flachen Bereich $\\lambda=0{,}8\\,\\mathrm{cm}$. Bestimmen Sie das Verhältnis der Ausbreitungsgeschwindigkeiten.",
+       "e": [
+        "$\\frac{c_{\\mathrm{flach}}}{c_{\\mathrm{tief}}}=\\frac{2}{3}$",
+        "die Frequenz ist in beiden Bereichen gleich, also $\\frac{c_{\\mathrm{flach}}}{c_{\\mathrm{tief}}}=\\frac{\\lambda_{\\mathrm{flach}}\\cdot f}{\\lambda_{\\mathrm{tief}}\\cdot f}=\\frac{0{,}8\\,\\mathrm{cm}}{1{,}2\\,\\mathrm{cm}}$",
+        "die Frequenz muss man dafür nicht kennen; bei z. B. $f=15\\,\\mathrm{Hz}$ wären es $18\\,\\mathrm{cm/s}$ und $12\\,\\mathrm{cm/s}$"
+       ]
+      },
+      {
+       "id": "c10-g-2-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "An windstillen Abenden ist die Luft über einem See unten kälter als weiter oben, und Schall ist in kalter Luft langsamer. Begründen Sie mit dem Huygens’schen Prinzip, warum man dann Geräusche vom anderen Ufer besonders gut hört.",
+       "e": [
+        "der obere Teil einer Schallfront läuft in der wärmeren Luft schneller als der untere",
+        "die Elementarwellen oben sind in gleicher Zeit größer: Die Front kippt nach unten, der Schall wird zum Wasser hin gebrochen",
+        "Schall, der sonst schräg nach oben entweicht, wird zum Boden zurückgelenkt und erreicht das andere Ufer",
+        "die ruhige Wasserfläche reflektiert ihn zusätzlich"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Huygens’sche Prinzip ist nur eine Zeichenhilfe. Es müsste sonst auch eine Welle nach hinten geben, weil jede Elementarwelle ein ganzer Kreis ist.“",
+       "e": [
+        "teilweise richtig: Elementarwellen sind ein Modell; man verwendet nur die vorwärts gerichtete Einhüllende",
+        "das Modell hat einen physikalischen Kern: Jeder Oszillator wird angeregt und regt seine Nachbarn in alle Richtungen an",
+        "nach hinten verstärken sich die Elementarwellen nicht zu einer neuen Front; eine rücklaufende Welle entsteht nur an Grenzflächen (Reflexion)",
+        "das Modell erklärt Reflexion, Brechung und Beugung richtig – als Werkzeug ist es mehr als eine Zeichenhilfe"
+       ]
+      },
+      {
+       "id": "c10-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Leiten Sie aus der Konstruktion mit Elementarwellen eine allgemeine Regel ab, wann eine Welle zum Lot hin und wann vom Lot weg gebrochen wird.",
+       "e": [
+        "wird die Welle im zweiten Medium langsamer, wird sie zum Lot hin gebrochen; wird sie schneller, vom Lot weg",
+        "der Teil der Front, der zuerst ins zweite Medium kommt, hat dort kleinere (bzw. größere) Elementarwellen als der Rest der Front",
+        "je stärker sich die Geschwindigkeiten unterscheiden, desto stärker knickt die Front ab",
+        "bei senkrechtem Einfall gibt es keine Richtungsänderung, nur eine andere Wellenlänge"
+       ]
+      },
+      {
+       "id": "c10-g-3-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "In Kohlenstoffdioxid ist Schall langsamer als in Luft ($c\\approx267\\,\\mathrm{m/s}$). Beurteilen Sie, ob ein großer, mit diesem Gas gefüllter Ballon Schall wie eine Linse bündeln kann.",
+       "e": [
+        "ja, er wirkt wie eine Sammellinse für Schall",
+        "der Teil der Front, der durch die dicke Mitte des Ballons läuft, ist länger im langsameren Gas als die Randteile und bleibt zurück",
+        "die Front wird dadurch nach innen gekrümmt; ihre Strahlen laufen hinter dem Ballon aufeinander zu",
+        "das klappt nur für Wellenlängen, die klein gegen den Ballon sind (hohe Töne); tiefe Töne werden um den Ballon gebeugt"
+       ]
+      },
+      {
+       "id": "c10-g-3-4",
+       "art": "Vorhersage begründen",
+       "k": "K",
+       "f": "Eine ebene Welle trifft schräg in eine Ecke aus zwei senkrecht aufeinander stehenden Wänden. Begründen Sie, in welche Richtung sie nach beiden Reflexionen läuft.",
+       "e": [
+        "genau in die Richtung zurück, aus der sie kam (parallel versetzt)",
+        "bei jeder Reflexion gilt Einfallswinkel gleich Reflexionswinkel",
+        "die erste Reflexion kehrt die Richtungskomponente senkrecht zur ersten Wand um, die zweite die senkrecht zur zweiten Wand; zusammen ist die Richtung vollständig umgekehrt",
+        "Anwendung: Rückstrahler, z. B. Radarreflektoren an Booten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Dopplereffekt, Huygens und Beugung",
+   "titel": "Beugung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c11-g-1-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum man ein Gespräch hinter einer Hausecke hört, die Sprechenden aber nicht sieht.",
+       "e": [
+        "Schall wird an der Hausecke gebeugt und gelangt in den Schattenraum, Licht praktisch nicht",
+        "die Wellenlängen der Sprache liegen etwa zwischen einigen Zentimetern und rund $3\\,\\mathrm{m}$ ($c=343\\,\\mathrm{m/s}$, $100\\,\\mathrm{Hz}$ bis einige $\\mathrm{kHz}$) – vergleichbar mit Hindernissen und Öffnungen im Alltag",
+        "Licht hat eine viel kleinere Wellenlänge (unter $1\\,\\mathrm{\\mu m}$); an alltäglichen Kanten ist seine Beugung unmerklich",
+        "zusätzlich gelangt Schall durch Reflexion an Wänden um die Ecke"
+       ]
+      },
+      {
+       "id": "c11-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie den Unterschied zwischen Beugung und Brechung.",
+       "e": [
+        "Beugung: Eine Welle breitet sich an einem Hindernis oder einer Öffnung in den geometrischen Schattenraum aus; sie bleibt im selben Medium, $c$ und $\\lambda$ ändern sich nicht",
+        "Brechung: Eine Welle ändert beim schrägen Übergang in ein Medium mit anderer Ausbreitungsgeschwindigkeit ihre Richtung; $\\lambda$ ändert sich",
+        "beide lassen sich mit dem Huygens’schen Prinzip erklären"
+       ]
+      },
+      {
+       "id": "c11-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "EG",
+       "f": "In der Simulation läuft eine ebene Welle auf einen Spalt; dahinter breiten sich fast halbkreisförmige Wellen aus. Geben Sie an, was Sie daraus über Spaltbreite und Wellenlänge schließen.",
+       "e": [
+        "der Spalt ist etwa so breit wie die Wellenlänge oder schmaler",
+        "dann wirkt der Spalt wie ein einziges Zentrum einer Elementarwelle",
+        "bei einem Spalt, der viel breiter ist als $\\lambda$, liefe die ebene Front fast ungestört hindurch"
+       ]
+      },
+      {
+       "id": "c11-g-1-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Ein Lautsprecher spielt einen $8$-$\\mathrm{kHz}$-Ton vor einer Wand mit einem $30\\,\\mathrm{cm}$ breiten Durchbruch. Begründen Sie, ob der Ton hinter der Wand seitlich neben dem Durchbruch gut zu hören ist.",
+       "e": [
+        "nein, er ist dort nur schwach zu hören",
+        "$\\lambda=\\frac{343\\,\\mathrm{m/s}}{8000\\,\\mathrm{Hz}}\\approx4{,}3\\,\\mathrm{cm}$, viel kleiner als die Öffnung",
+        "die Welle läuft fast geradeaus durch den Durchbruch, seitlich entsteht ein ausgeprägter Schattenraum"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler sagt: „Ist ein Spalt breiter als die Wellenlänge, gibt es keine Beugung.“ Nehmen Sie Stellung.",
+       "e": [
+        "die Aussage ist zu streng",
+        "Beugung tritt an jeder Öffnung und jeder Kante auf; bei breiten Öffnungen nur an den Rändern",
+        "in der Mitte setzen sich die Elementarwellen wieder zu einer ebenen Front zusammen, an den Rändern biegt sie sich etwas in den Schattenraum",
+        "je größer die Öffnung im Vergleich zu $\\lambda$, desto kleiner ist der Anteil, der gebeugt wird"
+       ]
+      },
+      {
+       "id": "c11-g-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Lange Dünung ($\\lambda\\approx100\\,\\mathrm{m}$) läuft auf eine $40\\,\\mathrm{m}$ breite Hafeneinfahrt zu. Beurteilen Sie den Vorschlag, die Einfahrt schmaler zu bauen, damit die Wellen nicht mehr hinter die Molen gelangen.",
+       "e": [
+        "der Vorschlag erreicht sein Ziel nicht",
+        "schon jetzt ist die Einfahrt schmaler als $\\lambda$; die Welle breitet sich dahinter halbkreisförmig im ganzen Becken aus, auch hinter die Molen",
+        "eine schmalere Einfahrt beugt eher noch stärker",
+        "sie lässt aber weniger Energie hinein: Die Wellen im Becken werden niedriger – das ist der eigentliche Nutzen"
+       ]
+      },
+      {
+       "id": "c11-g-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Erklären Sie mit dem Huygens’schen Prinzip, wie eine Wasserwelle hinter das Ende einer langen Mole gelangt.",
+       "e": [
+        "jeder Punkt der Front ist Zentrum einer Elementarwelle",
+        "im offenen Wasser sorgen die Nachbarpunkte dafür, dass sich die Elementarwellen nur zur geraden Front verstärken",
+        "am Molenende fehlen die Nachbarn auf der Schattenseite; die Elementarwelle des Randpunkts breitet sich als Kreiswelle um das Molenende herum aus",
+        "hinter der Mole kommt deshalb eine schwächere, gekrümmte Welle an"
+       ]
+      },
+      {
+       "id": "c11-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Anwohner hinter einer $4\\,\\mathrm{m}$ hohen Lärmschutzwand hören das Abrollgeräusch der Reifen kaum, das tiefe Brummen der Lkw-Motoren aber deutlich. Deuten Sie die Beobachtung.",
+       "e": [
+        "das Brummen hat große Wellenlängen (bei $100\\,\\mathrm{Hz}$ etwa $3{,}4\\,\\mathrm{m}$), vergleichbar mit der Wandhöhe: Es wird stark über die Wandkante in den Schattenraum gebeugt",
+        "das Reifengeräusch liegt bei etwa $1\\,\\mathrm{kHz}$ ($\\lambda\\approx34\\,\\mathrm{cm}$) und darüber; es wird kaum gebeugt, hinter der Wand entsteht ein Schallschatten",
+        "Lärmschutzwände wirken deshalb vor allem gegen hohe Frequenzen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "In der Optik beschreibt man Licht mit geradlinigen Strahlen. Beurteilen Sie, wann man auch Schall- oder Wasserwellen so beschreiben darf.",
+       "e": [
+        "nur wenn alle Hindernisse und Öffnungen groß gegen die Wellenlänge sind; dann ist die Beugung vernachlässigbar",
+        "Beispiele: Ultraschall bei Echolot und Medizin, hohe Töne an großen Gebäuden",
+        "bei tiefen Tönen in Räumen oder Wasserwellen an Hafeneinfahrten versagt das Strahlenmodell, weil die Welle in den Schattenraum läuft",
+        "das Strahlenmodell ist ein Grenzfall des Wellenmodells für kleine Wellenlängen"
+       ]
+      },
+      {
+       "id": "c11-g-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie die Regel „Je schmaler der Spalt, desto stärker die Beugung“ für einen Spalt, der immer weiter verengt wird.",
+       "e": [
+        "die Regel stimmt, bis der Spalt etwa so breit wie die Wellenlänge ist",
+        "ab dann wirkt der Spalt als einzelnes Zentrum einer Elementarwelle, dahinter läuft eine Halbkreiswelle – stärker als „in alle Richtungen“ geht nicht",
+        "wird der Spalt noch schmaler, ändert sich die Form kaum, aber es gelangt immer weniger Energie hindurch",
+        "im Grenzfall ist der Spalt geschlossen und hinter ihm kommt gar nichts an"
+       ]
+      },
+      {
+       "id": "c11-g-3-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Sprache aus dem Nebenraum hört man durch die offene Tür gut, versteht sie aber schlecht, wenn man seitlich neben der Tür steht. Deuten Sie die Beobachtung.",
+       "e": [
+        "die tiefen Anteile der Stimme (Grundtöne um $100$ bis $250\\,\\mathrm{Hz}$, $\\lambda\\approx1{,}4$ bis $3{,}4\\,\\mathrm{m}$) werden an der Tür stark gebeugt und erreichen den Schattenraum",
+        "Zischlaute wie „s“ oder „f“ haben Frequenzen von einigen $\\mathrm{kHz}$ ($\\lambda$ nur wenige Zentimeter); sie werden kaum gebeugt",
+        "seitlich neben der Tür fehlen deshalb gerade die hohen Anteile, die für die Verständlichkeit wichtig sind: Die Sprache klingt dumpf"
+       ]
+      },
+      {
+       "id": "c11-g-3-4",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Vom Nachbarn hört man durch die geschlossene Wand vor allem den Bass, weil tiefe Töne stärker gebeugt werden.“",
+       "e": [
+        "die Beobachtung stimmt, die Begründung nicht",
+        "Beugung braucht eine Öffnung oder Kante; durch eine geschlossene Wand gelangt Schall nur, indem er die Wand selbst zum Schwingen anregt",
+        "eine Wand lässt sich von tiefen Frequenzen leichter zum Mitschwingen anregen; sie dämmt hohe Töne besser als tiefe",
+        "Beugung spielt nur bei Spalten, offenen Fenstern oder Türen eine Rolle"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c11-g-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Ein Lautsprecher im Fachraum spielt Töne, eine Person steht im Flur seitlich neben der offenen Tür. Planen Sie, wie Sie zeigen, dass der Schall dort vor allem durch Beugung und nicht durch Reflexion an Wänden ankommt.",
+       "e": [
+        "Schallpegel mit einer Smartphone-App an festen Punkten im Schattenraum messen, für tiefe und hohe Töne",
+        "Vorhersage Beugung: Tiefe Töne kommen im Schattenraum deutlich besser an als hohe",
+        "Reflexionen verringern: Wände und Türflügel in der Nähe mit Decken oder Schaumstoff abhängen und prüfen, ob sich der Pegel stark ändert",
+        "Vergleich mit geschlossener Tür: So sieht man, wie viel Schall auf anderem Weg ankommt"
+       ]
+      },
+      {
+       "id": "c11-g-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe vergleicht im Schattenraum die Lautstärke eines $200$-$\\mathrm{Hz}$- und eines $4$-$\\mathrm{kHz}$-Tons nach Gehör. Beurteilen Sie dieses Vorgehen.",
+       "e": [
+        "nur bedingt aussagekräftig",
+        "der Lautsprecher gibt verschiedene Frequenzen unterschiedlich laut ab, und das Ohr ist für tiefe Töne weniger empfindlich",
+        "besser: für jede Frequenz den Pegel vor der Tür (direkt) und im Schattenraum messen und die beiden Werte vergleichen",
+        "erst dieser Vergleich zeigt, welcher Ton im Schattenraum relativ stärker ankommt"
+       ]
+      },
+      {
+       "id": "c11-g-x-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Bei $200\\,\\mathrm{Hz}$ ist der Ton im Flur neben der etwa $1\\,\\mathrm{m}$ breiten Tür fast so laut wie im Raum, bei $4\\,\\mathrm{kHz}$ deutlich leiser. Deuten Sie das Ergebnis.",
+       "e": [
+        "$200\\,\\mathrm{Hz}$: $\\lambda\\approx1{,}7\\,\\mathrm{m}$, größer als die Türbreite – starke Beugung, der Schall breitet sich hinter der Tür fast halbkreisförmig aus",
+        "$4\\,\\mathrm{kHz}$: $\\lambda\\approx8{,}6\\,\\mathrm{cm}$, klein gegen die Tür – der Schall läuft fast geradeaus, seitlich liegt ein Schattenraum",
+        "was bei $4\\,\\mathrm{kHz}$ noch ankommt, stammt größtenteils aus Reflexionen"
+       ]
+      },
+      {
+       "id": "c11-g-x-4",
+       "art": "Verfahren beschreiben",
+       "k": "EG",
+       "f": "In der Simulation lassen sich Spaltbreite und Frequenz einstellen. Beschreiben Sie, wie Sie prüfen, ob das Beugungsbild nur vom Verhältnis Spaltbreite zu Wellenlänge abhängt.",
+       "e": [
+        "zuerst ein Bild bei einer Spaltbreite und Wellenlänge festhalten (Screenshot)",
+        "dann Spaltbreite verdoppeln und Frequenz halbieren (Wellenlänge verdoppelt): Das Verhältnis bleibt gleich",
+        "stimmt die Vermutung, sieht das Bild bis auf den Maßstab gleich aus",
+        "zur Kontrolle nur eine der beiden Größen ändern: Dann muss sich das Bild deutlich ändern"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

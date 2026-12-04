@@ -1,0 +1,3132 @@
+{
+ "fach": "mathe",
+ "stufe": "7",
+ "titel": "Winkel, Dreiecke und Konstruktionen",
+ "quelle": "Lerntheke 7/geometrie (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Winkel messen und Winkelarten",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib beim Winkel $\\angle KLM$ den Scheitel und die Schenkel an.",
+       "e": [
+        "Scheitel ist L – der mittlere Buchstabe steht immer für den Scheitel",
+        "Schenkel sind die beiden Strahlen, die in L beginnen: der Strahl durch K und der Strahl durch M",
+        "Statt $\\angle KLM$ schreibt man oft einen griechischen Buchstaben wie $\\alpha$ und markiert den Winkel mit einem Winkelbogen"
+       ],
+       "fv": "Der erste Buchstabe wird für den Scheitel gehalten."
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Gib an, welche Winkelart die beiden Zeiger einer Uhr um 3 Uhr, um 5 Uhr und um 6 Uhr bilden.",
+       "e": [
+        "3 Uhr: rechter Winkel (90°)",
+        "5 Uhr: stumpfer Winkel (150°)",
+        "6 Uhr: gestreckter Winkel (180°)",
+        "Zwischen zwei benachbarten Stundenzahlen liegen $360° : 12 = 30°$; gemeint ist jeweils der kleinere Winkel, auf der anderen Seite liegt ein überstumpfer (270° bzw. 210°)"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du ohne Geodreieck entscheidest, ob ein gezeichneter Winkel spitz oder stumpf ist.",
+       "e": [
+        "Mit einem rechten Winkel vergleichen, z. B. mit der Ecke eines Blattes Papier",
+        "Die Ecke an den Scheitel legen und eine Kante auf einen Schenkel",
+        "Liegt der zweite Schenkel innerhalb der Ecke, ist der Winkel spitz; liegt er außerhalb, ist er stumpf; liegt er genau auf der Kante, ist er ein rechter Winkel",
+        "So eine Schätzung ist auch eine gute Kontrolle nach dem Messen"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum ein gestreckter Winkel 180° groß ist.",
+       "e": [
+        "Eine volle Drehung um den Scheitel ist als 360° festgelegt (Vollwinkel)",
+        "Beim gestreckten Winkel bilden die beiden Schenkel eine Gerade – das ist genau eine halbe Drehung",
+        "Also $360° : 2 = 180°$; entsprechend ist ein rechter Winkel eine Vierteldrehung, also 90°"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Tom misst einen Winkel, der deutlich größer aussieht als ein rechter Winkel, und liest 35° ab. Erkläre seinen Fehler.",
+       "e": [
+        "Er hat auf der falschen Skala abgelesen: Das Geodreieck hat zwei Skalen, die in entgegengesetzte Richtungen laufen",
+        "Richtig ist die Skala, die am ersten Schenkel mit 0° beginnt",
+        "Der Winkel ist $180° - 35° = 145°$ groß",
+        "Kontrolle durch Schätzen vorher: Der Winkel ist stumpf, der Wert muss also zwischen 90° und 180° liegen"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Beschreibe, wie du mit dem Geodreieck einen Winkel von 250° zeichnest.",
+       "e": [
+        "Das Geodreieck reicht nur bis 180°, deshalb nutzt man einen Umweg",
+        "Weg 1: den Rest zum Vollwinkel zeichnen, $360° - 250° = 110°$, und dann den äußeren Winkel mit dem Winkelbogen markieren",
+        "Weg 2: den ersten Schenkel über den Scheitel hinaus verlängern (180°) und daran noch 70° antragen, denn $180° + 70° = 250°$",
+        "Der Winkelbogen muss den überstumpfen Winkel kennzeichnen, sonst liest man 110°"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Mia sagt: „Wenn ich die Schenkel eines Winkels doppelt so lang zeichne, wird der Winkel doppelt so groß.“ Beurteile ihre Aussage.",
+       "e": [
+        "Falsch",
+        "Die Größe eines Winkels gibt an, wie weit die Schenkel gegeneinander gedreht sind, nicht wie lang sie sind",
+        "Schenkel sind eigentlich Strahlen ohne Ende, gezeichnet wird nur ein Stück davon",
+        "Beispiel: Die Ecke eines Heftes und die Ecke einer Tafel sind beide 90° groß"
+       ],
+       "fv": "Längere Schenkel oder ein größerer Winkelbogen werden für einen größeren Winkel gehalten."
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Lisa schaut nach Norden und dreht sich im Uhrzeigersinn, bis sie nach Südwesten schaut. Bestimme, um welchen Winkel sie sich gedreht hat.",
+       "e": [
+        "225°, ein überstumpfer Winkel",
+        "Bis Osten sind es 90°, bis Süden 180°; Südwesten liegt genau zwischen Süden und Westen, also noch 45° weiter",
+        "$180° + 45° = 225°$",
+        "Gegen den Uhrzeigersinn wären es nur $360° - 225° = 135°$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei spitze Winkel ergeben zusammen immer einen stumpfen Winkel.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $30° + 40° = 70°$, das ist spitz",
+        "Auch ein rechter Winkel ist möglich: $50° + 40° = 90°$",
+        "Sicher ist nur: Die Summe ist kleiner als 180°, weil jeder der beiden Winkel kleiner als 90° ist – sie kann spitz, recht oder stumpf sein"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Halbiert man einen stumpfen Winkel, sind die beiden Hälften immer spitz.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Ein stumpfer Winkel liegt zwischen 90° und 180°",
+        "Seine Hälfte liegt deshalb zwischen 45° und 90°, ist also immer spitz",
+        "Beispiele: 100° ergibt 50°, 170° ergibt 85° (knapp spitz)",
+        "Bei einem überstumpfen Winkel wären die Hälften dagegen stumpf"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Zwei Strahlen mit demselben Anfangspunkt S bilden einen Winkel von 70°. Beurteile die Aussage: „Diese beiden Strahlen bilden nur einen einzigen Winkel.“",
+       "e": [
+        "Falsch: Sie bilden zwei Winkel, 70° und den überstumpfen Winkel $360° - 70° = 290°$",
+        "Beide zusammen ergeben den Vollwinkel",
+        "Welcher Winkel gemeint ist, zeigt erst der Winkelbogen oder die Bezeichnung",
+        "Deshalb gehört zu jedem Winkel in einer Zeichnung ein Winkelbogen"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine Eiskunstläuferin dreht sich zweieinhalbmal um sich selbst. Beurteile die Aussage: „Sie hat sich um einen gestreckten Winkel gedreht.“",
+       "e": [
+        "Als Drehung stimmt das nicht: Sie hat sich um $2{,}5 \\cdot 360° = 900°$ gedreht",
+        "Vergleicht man nur Anfangs- und Endstellung, passt es: Sie schaut am Ende genau in die Gegenrichtung, das entspricht 180°",
+        "Ein Winkel zwischen zwei Schenkeln in einer Figur ist höchstens 360° groß, ein Drehwinkel kann größer sein (z. B. beim Skateboarden oder Turmspringen)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Senkrechte, Parallelen, Abstand",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was man unter dem Abstand eines Punktes P von einer Geraden g versteht.",
+       "e": [
+        "Der Abstand ist die Länge der kürzesten Verbindung von P zu g",
+        "Diese Verbindung steht senkrecht auf g; sie heißt Lot, ihr Endpunkt auf g heißt Lotfußpunkt F",
+        "Jede schräge Strecke von P zu g ist länger als das Lot",
+        "Liegt P auf g, ist der Abstand 0"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Im Karoheft liegt die Gerade g auf einer Kästchenlinie, der Punkt P liegt 7 Kästchen senkrecht über g. Gib den Abstand von P zu g in cm an.",
+       "e": [
+        "3,5 cm",
+        "Zwei Kästchen sind 1 cm, ein Kästchen also 0,5 cm: $7 \\cdot 0{,}5\\,\\mathrm{cm} = 3{,}5\\,\\mathrm{cm}$",
+        "Weil die Kästchenlinien senkrecht aufeinander stehen, ist das Abzählen hier dasselbe wie das Messen des Lots"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du mit dem Geodreieck prüfst, ob zwei gezeichnete Geraden g und h senkrecht zueinander sind.",
+       "e": [
+        "Die Mittellinie des Geodreiecks (durch den Nullpunkt, senkrecht zur langen Kante) auf g legen",
+        "Das Geodreieck auf g verschieben, bis die lange Kante durch den Schnittpunkt von g und h geht",
+        "Verläuft h genau entlang der langen Kante, gilt $g \\perp h$",
+        "Alternativ den Winkel zwischen g und h messen: Er muss 90° groß sein"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Schwimmer ist an einer Stelle P im See und will auf kürzestem Weg zum geraden Ufer. Gib an, in welche Richtung er schwimmen muss.",
+       "e": [
+        "Senkrecht zum Ufer",
+        "Der kürzeste Weg von einem Punkt zu einer Geraden ist das Lot",
+        "Die Länge dieses Weges ist der Abstand von P zum Ufer; jeder schräge Weg ist länger"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Ole hat zwei Geraden g und h gezeichnet, die sich auf seinem Blatt nicht treffen, und schreibt $g \\parallel h$. Erkläre, warum das nicht reicht.",
+       "e": [
+        "Gezeichnet ist nur ein Stück der Geraden; Geraden sind in beide Richtungen unbegrenzt",
+        "Verlängert man g und h, können sie sich außerhalb des Blattes schneiden",
+        "Prüfen kann man es z. B. mit dem Geodreieck: Hilfslinie auf g legen und schauen, ob h entlang einer parallelen Linie verläuft, oder den Abstand an zwei Stellen senkrecht messen"
+       ],
+       "fv": "Was sich auf dem Blatt nicht schneidet, wird für parallel gehalten."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei zwei parallelen Geraden ist es egal, an welcher Stelle man ihren Abstand misst.“",
+       "e": [
+        "Die Aussage stimmt, wenn man senkrecht zu den Geraden misst",
+        "Parallele Geraden haben überall denselben Abstand – deshalb schneiden sie sich nie",
+        "Jede schräge Strecke zwischen den beiden Geraden ist länger als der Abstand",
+        "Beispiel: Die Linien im Schreibheft haben überall denselben Abstand"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Beschreibe, wie du zu einer gezeichneten Geraden g einen Punkt P findest, der von g den Abstand 4 cm hat.",
+       "e": [
+        "Einen beliebigen Punkt F auf g wählen und in F die Senkrechte zu g zeichnen",
+        "Auf der Senkrechten von F aus 4 cm abmessen: Dort liegt P",
+        "Es gibt unendlich viele solche Punkte: Sie liegen auf zwei Parallelen zu g im Abstand 4 cm, auf jeder Seite eine"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Ein langes Beet soll parallel zu einer Hauswand angelegt werden. Beschreibe, wie man das mit einem Zollstock prüfen kann.",
+       "e": [
+        "An zwei möglichst weit auseinanderliegenden Stellen den Abstand vom Beetrand zur Wand messen",
+        "Dabei jeweils senkrecht zur Wand messen, sonst misst man zu viel",
+        "Sind beide Abstände gleich, verläuft der Beetrand parallel zur Wand",
+        "Weit auseinanderliegende Messstellen machen auch eine kleine Schräglage sichtbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Der Abstand eines Punktes P von einer Strecke $\\overline{AB}$ ist immer die Länge des Lots von P auf die Gerade AB.“",
+       "e": [
+        "Nicht immer",
+        "Trifft das Lot die Gerade AB innerhalb der Strecke, stimmt die Aussage",
+        "Trifft das Lot die Gerade außerhalb der Strecke (P liegt schräg neben B), ist der nächste Punkt der Strecke der Endpunkt B",
+        "Dann ist der Abstand zur Strecke die Länge von $\\overline{PB}$, und die ist größer als das Lot"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Zwei Geraden, die sich nicht schneiden, sind parallel.“",
+       "e": [
+        "In einer Ebene, z. B. auf dem Blatt, stimmt die Aussage",
+        "Im Raum stimmt sie nicht: Die Kante zwischen Tafelwand und Decke und eine senkrechte Kante in einer hinteren Ecke des Klassenraums schneiden sich nie, sind aber nicht parallel",
+        "Solche Geraden heißen windschief",
+        "Parallel heißt: Die Geraden liegen in einer Ebene, schneiden sich nicht und haben überall denselben Abstand"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Beurteile die Aussage: „Die beiden Schienen eines Bahngleises sind parallel.“",
+       "e": [
+        "Auf geraden Strecken stimmt das: Die Schienen haben überall denselben Abstand (bei der Normalspur 1435 mm) und treffen sich nie",
+        "In Kurven sind die Schienen Bögen, keine Geraden; ihr Abstand bleibt gleich, aber „parallel“ ist in der Mathematik für Geraden festgelegt",
+        "Das Modell „parallele Geraden“ passt also für gerade Abschnitte, für Kurven nur im übertragenen Sinn",
+        "Dass sich die Schienen auf Fotos in der Ferne zu treffen scheinen, liegt an der Perspektive, nicht an den Schienen"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Der Punkt P hat von der Geraden g den Abstand 3 cm. Beurteile die Aussage: „Auf g gibt es genau zwei Punkte, die von P genau 5 cm entfernt sind.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Die gesuchten Punkte liegen auf dem Kreis um P mit dem Radius 5 cm",
+        "Weil 5 cm mehr ist als der Abstand 3 cm, reicht der Kreis über g hinaus und schneidet g zweimal, je einmal links und rechts vom Lotfußpunkt",
+        "Bei einem Radius von genau 3 cm gäbe es nur einen Punkt (den Lotfußpunkt), bei weniger als 3 cm keinen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Dreiecke einteilen und beschriften",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, welche Seite im Dreieck ABC mit b bezeichnet wird und welcher Winkel ihr gegenüberliegt.",
+       "e": [
+        "b ist die Seite $\\overline{AC}$",
+        "Sie liegt der Ecke B gegenüber, also auch dem Winkel $\\beta$",
+        "Regel: Eine Seite heißt wie die gegenüberliegende Ecke, nur klein geschrieben; der Winkel an einer Ecke bekommt den passenden griechischen Buchstaben ($\\alpha$ bei A, $\\beta$ bei B, $\\gamma$ bei C)"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Im Dreieck ABC ist $a = 5\\,\\mathrm{cm}$, $b = 5\\,\\mathrm{cm}$ und $c = 3\\,\\mathrm{cm}$. Gib an, welche Seite die Basis und welche Ecke die Spitze ist.",
+       "e": [
+        "Das Dreieck ist gleichschenklig, die gleich langen Seiten a und b sind die Schenkel",
+        "Die Basis ist die dritte Seite $c = \\overline{AB}$",
+        "Die Spitze ist die Ecke, an der die beiden Schenkel zusammentreffen: $a = \\overline{BC}$ und $b = \\overline{AC}$ treffen sich in C"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du entscheidest, ob ein Dreieck spitz-, recht- oder stumpfwinklig ist, wenn du seine drei Winkel kennst.",
+       "e": [
+        "Es genügt, den größten Winkel anzusehen",
+        "Ist er kleiner als 90°, sind alle drei Winkel spitz: spitzwinklig",
+        "Ist er genau 90°: rechtwinklig; ist er größer als 90°: stumpfwinklig",
+        "Beispiel: Ein Dreieck mit 25°, 40° und 115° ist stumpfwinklig"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Von einem DIN-A4-Blatt wird eine Ecke gerade abgeschnitten: Der Schnitt beginnt 5 cm von der Ecke entfernt an der einen Kante und endet 8 cm von der Ecke entfernt an der anderen. Gib an, wie das abgeschnittene Dreieck nach den Winkeln und nach den Seiten heißt.",
+       "e": [
+        "Nach den Winkeln: rechtwinklig, denn die Blattecke ist ein rechter Winkel",
+        "Nach den Seiten: weder gleichschenklig noch gleichseitig",
+        "Die Seiten sind 5 cm, 8 cm und die Schnittkante (etwa 9,4 cm) – alle verschieden lang"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Paul beschriftet ein Dreieck: Die Ecken A, B und C setzt er im Uhrzeigersinn, und die Seite von A nach B nennt er a. Erkläre seine Fehler.",
+       "e": [
+        "Die Ecken werden gegen den Uhrzeigersinn beschriftet",
+        "Die Seite a liegt der Ecke A gegenüber, sie ist also $\\overline{BC}$, nicht $\\overline{AB}$",
+        "$\\overline{AB}$ heißt c, weil sie der Ecke C gegenüberliegt"
+       ],
+       "fv": "Die Seite a wird für die Seite gehalten, die bei A beginnt."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein rechtwinkliges Dreieck kann nicht gleichschenklig sein.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Halbiert man ein Quadrat entlang einer Diagonalen, hat jedes Dreieck einen rechten Winkel und zwei gleich lange Seiten (die Quadratseiten)",
+        "Auch das Geodreieck hat diese Form: gleichschenklig und rechtwinklig",
+        "Jedes Dreieck hat zwei Namen, einen nach den Seiten und einen nach den Winkeln"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein gleichschenkliges Dreieck hat den Umfang 20 cm, eine Seite ist 8 cm lang. Bestimme die Längen der beiden anderen Seiten.",
+       "e": [
+        "Zwei Lösungen, je nachdem, ob die 8-cm-Seite die Basis oder ein Schenkel ist",
+        "8 cm ist die Basis: Die Schenkel sind je $(20 - 8) : 2 = 6\\,\\mathrm{cm}$ lang",
+        "8 cm ist ein Schenkel: Der andere Schenkel ist auch 8 cm lang, die Basis $20 - 16 = 4\\,\\mathrm{cm}$",
+        "Beide Dreiecke (8, 6, 6 und 8, 8, 4) lassen sich zeichnen"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Gib Maße für ein Dreieck an, das gleichschenklig und stumpfwinklig ist.",
+       "e": [
+        "Beispiel: zwei Seiten je 4 cm lang, der Winkel zwischen ihnen 120°",
+        "Gleichschenklig, weil zwei Seiten gleich lang sind",
+        "Stumpfwinklig, weil ein Winkel größer als 90° ist",
+        "Im Beispiel liegt der stumpfe Winkel an der Spitze, zwischen den beiden Schenkeln"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Dreieck kann genau zwei Symmetrieachsen haben.“",
+       "e": [
+        "Falsch: Ein Dreieck hat keine, genau eine oder drei Symmetrieachsen",
+        "Eine Symmetrieachse geht durch eine Ecke und spiegelt die beiden Seiten an dieser Ecke aufeinander – diese sind also gleich lang",
+        "Gibt es zwei Achsen (durch zwei verschiedene Ecken), sind zweimal zwei Seiten gleich lang, also alle drei: Das Dreieck ist gleichseitig und hat dann sogar drei Achsen",
+        "Gleichschenklig, aber nicht gleichseitig: eine Achse; weder gleichschenklig noch gleichseitig: keine"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Messung beurteilen",
+       "k": "K5",
+       "f": "Mira misst in einem gezeichneten Dreieck die Seiten 5,0 cm, 5,1 cm und 7,0 cm und sagt: „Das Dreieck ist nicht gleichschenklig.“ Beurteile ihre Aussage.",
+       "e": [
+        "Durch Messen lässt sich das nicht sicher entscheiden",
+        "Beim Zeichnen und Messen entstehen Ungenauigkeiten von etwa 1 mm (Strichdicke, Ablesen)",
+        "Der Unterschied von 1 mm kann also ein Messfehler sein – das Dreieck kann gleichschenklig gemeint sein",
+        "Sicher entscheiden kann man nur mit den Angaben der Aufgabe oder mit einer Begründung; deshalb wird in der Geometrie begründet und nicht nur gemessen"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Lena sortiert Dreiecke nach den Seiten in drei Kästen: „gleichseitig“, „gleichschenklig“ und „weder gleichschenklig noch gleichseitig“. Beurteile, ob jedes Dreieck in genau einen Kasten passt.",
+       "e": [
+        "Nicht ganz: Ein gleichseitiges Dreieck hat auch (mindestens) zwei gleich lange Seiten und passt deshalb in zwei Kästen",
+        "Eindeutig wird die Sortierung, wenn der mittlere Kasten „gleichschenklig, aber nicht gleichseitig“ heißt",
+        "Bei der Einteilung nach den Winkeln klappt es dagegen: Jedes Dreieck ist genau eins von spitz-, recht- oder stumpfwinklig, weil es nur auf den größten Winkel ankommt"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Hausgiebel ist von vorn gesehen ein gleichschenkliges Dreieck. Hannah fotografiert das Haus schräg von der Seite. Beurteile, ob der Giebel auf dem Foto auch gleichschenklig ist.",
+       "e": [
+        "Im Allgemeinen nicht",
+        "Auf einem schrägen Foto wirkt die näher liegende Dachkante länger als die entferntere, gleich lange Strecken erscheinen verschieden lang",
+        "Auch Winkel werden verzerrt: Ein rechter Winkel kann auf dem Foto spitz oder stumpf aussehen",
+        "Die Dreiecksart gehört zum echten Giebel; ablesen kann man sie nur aus einer Ansicht genau von vorn"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Kreise",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass man mit einem Zirkel einen Kreis zeichnet.",
+       "e": [
+        "Die Zirkelspitze bleibt fest im Mittelpunkt M stehen",
+        "Der Abstand zwischen Spitze und Mine bleibt beim Drehen gleich, er ist der Radius r",
+        "Also haben alle gezeichneten Punkte von M denselben Abstand r – genau das ist ein Kreis"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Gib an, wo man an einem Fahrrad-Rad den Mittelpunkt, einen Radius und einen Durchmesser findet.",
+       "e": [
+        "Mittelpunkt: die Achse in der Mitte der Nabe",
+        "Radius: eine Strecke von der Achse bis zum äußeren Rand des Reifens, ungefähr entlang einer Speiche",
+        "Durchmesser: eine Strecke von Rand zu Rand durch die Achse, doppelt so lang wie der Radius",
+        "Die Radgröße (z. B. 28 Zoll, etwa 71 cm) gibt den Durchmesser an"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen Kreislinie und Kreisfläche am Beispiel eines Hula-Hoop-Reifens und einer Pizza.",
+       "e": [
+        "Kreislinie: alle Punkte, die von M genau den Abstand r haben – wie der Reifen",
+        "Kreisfläche: alle Punkte, die von M höchstens den Abstand r haben – wie die Pizza",
+        "Mit „Kreis“ ist in der Geometrie meist die Kreislinie gemeint"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du mit dem Zirkel auf einer Geraden g von einem Punkt A aus eine Strecke von 4 cm abträgst.",
+       "e": [
+        "Den Zirkel am Lineal auf 4 cm öffnen",
+        "Die Zirkelspitze in A einstechen und einen Bogen schlagen, der g schneidet",
+        "Für den Schnittpunkt B gilt $\\overline{AB} = 4\\,\\mathrm{cm}$; auf g gibt es zwei solche Punkte, auf jeder Seite von A einen",
+        "So überträgt man bei Konstruktionen Längen, ohne jedes Mal neu zu messen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Kreis soll den Durchmesser 10 cm haben. Ben öffnet den Zirkel auf 10 cm. Erkläre seinen Fehler.",
+       "e": [
+        "Die Zirkelöffnung ist der Radius, nicht der Durchmesser",
+        "Bens Kreis hat den Radius 10 cm, also den Durchmesser 20 cm – doppelt so groß wie verlangt",
+        "Richtig: Zirkel auf $10 : 2 = 5\\,\\mathrm{cm}$ öffnen"
+       ],
+       "fv": "Zirkelöffnung und Durchmesser werden verwechselt."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Die Punkte A und B liegen auf einem Kreis mit dem Mittelpunkt M. Begründe, dass das Dreieck ABM gleichschenklig ist.",
+       "e": [
+        "$\\overline{MA}$ und $\\overline{MB}$ sind beide Radien desselben Kreises",
+        "Alle Radien eines Kreises sind gleich lang, also $\\overline{MA} = \\overline{MB}$",
+        "Damit hat das Dreieck zwei gleich lange Seiten: M ist die Spitze, $\\overline{AB}$ die Basis",
+        "Randfall: Ist $\\overline{AB}$ ein Durchmesser, liegen A, M und B auf einer Geraden – dann gibt es kein Dreieck"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Rasensprenger spritzt 6 m weit in alle Richtungen. Beet X liegt 4 m nördlich, Beet Y 7 m östlich des Sprengers. Beurteile, welche Beete Wasser bekommen.",
+       "e": [
+        "X bekommt Wasser, Y nicht",
+        "Der bewässerte Bereich ist die Kreisfläche um den Sprenger mit dem Radius 6 m",
+        "X ist 4 m entfernt und liegt innerhalb, Y ist 7 m entfernt und liegt außerhalb",
+        "Im Modell zählt nur der Abstand, nicht die Richtung; in Wirklichkeit kann z. B. Wind den Bereich verschieben"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Beschreibe, wie man auf dem Schulhof ohne Zirkel einen Kreis mit 3 m Radius aufzeichnen kann.",
+       "e": [
+        "Ein 3 m langes Seil nehmen, ein Ende hält jemand im Mittelpunkt fest",
+        "Am anderen Ende eine Kreide halten und das Seil straff gespannt einmal herumführen",
+        "Das gespannte Seil ersetzt den Zirkel: Jeder Kreidepunkt ist 3 m vom Mittelpunkt entfernt",
+        "Hängt das Seil durch, wird der Abstand kleiner und der Kreis ungenau"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Der Durchmesser ist die längste Strecke zwischen zwei Punkten eines Kreises.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Für zwei Punkte P und Q auf dem Kreis ist der Weg von P über M nach Q genau $r + r = d$ lang",
+        "Die direkte Strecke $\\overline{PQ}$ ist nie länger als dieser Umweg über M",
+        "Gleich lang ist sie nur, wenn M auf $\\overline{PQ}$ liegt – dann ist $\\overline{PQ}$ ein Durchmesser"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Begründe, warum ein runder Kanaldeckel nicht in seinen Schacht fallen kann, ein quadratischer aber schon.",
+       "e": [
+        "Der runde Deckel ist in jeder Richtung genau einen Durchmesser breit, die runde Öffnung ist etwas kleiner",
+        "Wie man ihn auch dreht oder kippt, er ist überall breiter als die Öffnung",
+        "Beim Quadrat ist die Diagonale länger als die Seite: Kippt man den quadratischen Deckel hochkant, passt er schräg entlang der Diagonalen durch die Öffnung"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Beschreibe, wo die Mittelpunkte aller Kreise mit dem Radius 3 cm liegen, die durch einen festen Punkt P gehen.",
+       "e": [
+        "Auf dem Kreis um P mit dem Radius 3 cm",
+        "Geht ein Kreis mit dem Radius 3 cm durch P, ist sein Mittelpunkt M genau 3 cm von P entfernt",
+        "Umgekehrt ist jeder Punkt dieses Kreises um P Mittelpunkt eines passenden Kreises – es gibt also unendlich viele solche Kreise",
+        "Die Rollen tauschen: P liegt auf jedem dieser Kreise, und alle Mittelpunkte liegen auf einem Kreis um P"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Beurteile die Aussage: „Die Erde ist eine Kugel. Trotzdem wirkt der Boden um uns herum flach, weil ihr Radius so groß ist.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Je größer der Radius, desto weniger ist ein gleich langes Stück der Kreislinie gekrümmt",
+        "Der Erdradius ist etwa 6400 km, wir überblicken meist nur wenige Kilometer – dieses Stück ist kaum von einer Geraden zu unterscheiden",
+        "Vergleich: Auf einem Kreis mit 1 m Radius sieht ein 1 cm langes Stück fast gerade aus, auf einem Kreis mit 1 cm Radius nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Koordinatensystem",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du den Punkt $P(-3 \\mid 2)$ in ein Koordinatensystem einträgst.",
+       "e": [
+        "Im Ursprung $O(0 \\mid 0)$ beginnen",
+        "Die erste Zahl (x-Koordinate) gibt an, wie weit nach rechts oder links: $-3$ heißt 3 LE nach links",
+        "Die zweite Zahl (y-Koordinate) gibt an, wie weit nach oben oder unten: 2 LE nach oben",
+        "P liegt also links von der y-Achse und oberhalb der x-Achse"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, auf welcher Achse die Punkte $A(0 \\mid -4)$ und $B(5 \\mid 0)$ liegen.",
+       "e": [
+        "A liegt auf der y-Achse, weil seine x-Koordinate 0 ist (4 LE unter dem Ursprung)",
+        "B liegt auf der x-Achse, weil seine y-Koordinate 0 ist (5 LE rechts vom Ursprung)"
+       ],
+       "fv": "Ein Punkt wird auf die Achse gesetzt, deren Koordinate 0 ist, also A auf die x-Achse."
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum es bei $P(2 \\mid 5)$ auf die Reihenfolge der beiden Zahlen ankommt.",
+       "e": [
+        "Die erste Zahl ist immer die x-Koordinate (nach rechts), die zweite die y-Koordinate (nach oben)",
+        "$P(2 \\mid 5)$ liegt 2 LE rechts und 5 LE oben, $Q(5 \\mid 2)$ liegt 5 LE rechts und 2 LE oben – das sind verschiedene Punkte",
+        "Nur wenn beide Zahlen gleich sind, z. B. bei $(3 \\mid 3)$, spielt die Reihenfolge keine Rolle"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Gib die Koordinaten des Punktes an, der 2 LE links vom Ursprung und 3 LE darunter liegt.",
+       "e": [
+        "$(-2 \\mid -3)$",
+        "Links vom Ursprung bedeutet eine negative x-Koordinate, unterhalb eine negative y-Koordinate",
+        "Die x-Koordinate steht zuerst"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Jana soll $Q(4 \\mid -1)$ eintragen und geht vom Ursprung 4 LE nach oben und 1 LE nach links. Erkläre ihren Fehler.",
+       "e": [
+        "Sie hat die Rollen der beiden Zahlen vertauscht",
+        "Richtig: Die erste Zahl gibt rechts/links an, also 4 LE nach rechts; die zweite gibt oben/unten an, also 1 LE nach unten",
+        "Janas Punkt ist $(-1 \\mid 4)$ – ein ganz anderer Punkt"
+       ],
+       "fv": "Die erste Zahl wird als „nach oben“ gelesen."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Modelle vergleichen",
+       "k": "K2",
+       "f": "Beim Schach heißen die Felder z. B. „e4“. Erkläre, was dabei anders ist als bei einem Punkt wie $P(5 \\mid 4)$ im Koordinatensystem.",
+       "e": [
+        "Gemeinsam: Auch beim Schach steht zuerst die Spalte (nach rechts), dann die Zeile (nach oben); e ist die 5. Spalte",
+        "„e4“ bezeichnet ein ganzes Feld, $P(5 \\mid 4)$ dagegen genau einen Punkt, den Schnittpunkt zweier Gitterlinien",
+        "Koordinaten können auch negativ oder Kommazahlen sein, z. B. $(-2{,}5 \\mid 1)$; das Schachbrett hat nur 8 mal 8 Felder"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "$A(-2 \\mid 1)$, $B(3 \\mid 1)$ und $C(3 \\mid 4)$ sind drei Ecken eines Rechtecks ABCD. Bestimme die Koordinaten von D.",
+       "e": [
+        "$D(-2 \\mid 4)$",
+        "$\\overline{AB}$ ist waagerecht (gleiche y-Koordinate), $\\overline{BC}$ senkrecht (gleiche x-Koordinate)",
+        "D liegt über A so wie C über B: x-Koordinate von A, y-Koordinate von C",
+        "Das Rechteck ist 5 LE breit und 3 LE hoch"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Bestimme die Länge der Strecke von $A(-3 \\mid 2)$ bis $B(4 \\mid 2)$.",
+       "e": [
+        "7 LE",
+        "Beide Punkte haben die y-Koordinate 2, die Strecke ist waagerecht",
+        "Von $-3$ bis 0 sind es 3 LE, von 0 bis 4 noch 4 LE: zusammen $4 - (-3) = 7$"
+       ],
+       "fv": "Es wird $4 - 3 = 1$ gerechnet und das Minuszeichen übersehen."
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Alle Punkte, die von der x-Achse den Abstand 3 LE haben, haben die y-Koordinate 3.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $(1 \\mid -3)$ liegt 3 LE unterhalb der x-Achse, hat also auch den Abstand 3 LE",
+        "Die Punkte liegen auf zwei Parallelen zur x-Achse: eine mit der y-Koordinate 3, eine mit $-3$",
+        "Ein Abstand ist nie negativ, eine Koordinate kann es sein"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Spiegelt man einen Punkt an der y-Achse, ändert sich nur das Vorzeichen seiner x-Koordinate.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Beispiele: $(3 \\mid 2)$ wird zu $(-3 \\mid 2)$, $(-1 \\mid -4)$ wird zu $(1 \\mid -4)$",
+        "Der Bildpunkt ist gleich weit von der y-Achse entfernt, nur auf der anderen Seite; seine Höhe bleibt gleich",
+        "Randfall: Punkte auf der y-Achse (x-Koordinate 0) bleiben, wo sie sind – das passt, denn $-0 = 0$"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Haben zwei Ecken eines Dreiecks dieselbe x-Koordinate und zwei Ecken dieselbe y-Koordinate, dann ist das Dreieck rechtwinklig.“",
+       "e": [
+        "Die Aussage stimmt",
+        "Gleiche x-Koordinate: Die Seite zwischen diesen Ecken ist senkrecht; gleiche y-Koordinate: Die Seite ist waagerecht",
+        "Die beiden Paare haben genau eine Ecke gemeinsam, dort treffen eine waagerechte und eine senkrechte Seite zusammen – z. B. bei $A(-1 \\mid 2)$, $B(4 \\mid 2)$, $C(-1 \\mid 5)$ ein rechter Winkel bei A",
+        "Wäre es zweimal dasselbe Eckenpaar, fielen die beiden Ecken zusammen – dann gäbe es kein Dreieck"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Auf einem Stadtplan mit Kästchengitter liegt die Schule bei $(1 \\mid 1)$ und das Schwimmbad bei $(4 \\mid 5)$. Beurteile die Aussage: „Die Entfernung beträgt $3 + 4 = 7$ Kästchen.“",
+       "e": [
+        "7 Kästchen ist die Länge eines Weges entlang der Gitterlinien, z. B. 3 nach rechts und 4 nach oben",
+        "Das passt, wenn man nur auf rechtwinklig angelegten Straßen gehen kann",
+        "Die Luftlinie ist die schräge Strecke und kürzer: gemessen 5 Kästchen",
+        "Welche Entfernung sinnvoll ist, hängt davon ab, ob man durch die Straßen geht oder z. B. eine Drohne fliegen lässt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Winkel an Geraden und Winkelsummen",
+   "titel": "Winkel an geschnittenen Geraden",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, wie die Namen „Nebenwinkel“ und „Scheitelwinkel“ zur Lage der beiden Winkel an einer Geradenkreuzung passen.",
+       "e": [
+        "Nebenwinkel liegen direkt nebeneinander: Sie haben denselben Scheitel und einen gemeinsamen Schenkel",
+        "Nebenwinkel bilden zusammen einen gestreckten Winkel, also 180°",
+        "Scheitelwinkel haben nur den Scheitel gemeinsam und liegen sich dort gegenüber",
+        "Scheitelwinkel sind gleich groß"
+       ],
+       "fv": "Nebenwinkel seien gleich groß, weil sie „nebeneinander“ liegen."
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Zwei Geraden schneiden sich. Die vier Winkel heißen im Uhrzeigersinn der Reihe nach $\\alpha$, $\\beta$, $\\gamma$ und $\\delta$. Gib alle Paare von Scheitelwinkeln an.",
+       "e": [
+        "Scheitelwinkel: $\\alpha$ und $\\gamma$ sowie $\\beta$ und $\\delta$",
+        "Sie liegen in der Reihenfolge jeweils einen Winkel auseinander, also am Scheitel gegenüber",
+        "Direkt benachbarte Winkel sind Nebenwinkel: $\\alpha$ und $\\beta$, $\\beta$ und $\\gamma$, $\\gamma$ und $\\delta$, $\\delta$ und $\\alpha$"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Zwei parallele Geraden g und h werden von einer Geraden t geschnitten. Beschreibe, woran du Stufenwinkel und Wechselwinkel unterscheidest.",
+       "e": [
+        "Beide liegen an verschiedenen Schnittpunkten, einer an g und einer an h",
+        "Stufenwinkel liegen in derselben Lage: auf derselben Seite von t und beide über (oder beide unter) ihrer Geraden",
+        "Wechselwinkel liegen auf verschiedenen Seiten von t und beide zwischen g und h, also „über Kreuz“",
+        "An Parallelen sind Stufenwinkel und Wechselwinkel jeweils gleich groß"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Bei einer Schere kreuzen sich die beiden Teile im Drehpunkt. Gib an, welche Winkelart der Winkel zwischen den Griffen und der Winkel zwischen den Klingen bilden.",
+       "e": [
+        "Scheitelwinkel: Sie haben den Drehpunkt als gemeinsamen Scheitel und liegen sich gegenüber",
+        "Deshalb sind sie gleich groß – öffnet man die Griffe weiter, öffnen sich die Klingen genauso weit",
+        "Annahme: Griff und Klinge eines Scherenteils liegen auf einer Geraden"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Zwei Winkel, die denselben Scheitel haben und gleich groß sind, sind Scheitelwinkel.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Stehen zwei Geraden senkrecht aufeinander, sind zwei benachbarte Winkel beide 90° groß – sie sind aber Nebenwinkel",
+        "Ebenso teilt eine Winkelhalbierende einen Winkel in zwei gleich große Teile mit gleichem Scheitel, die nebeneinanderliegen",
+        "Scheitelwinkel erkennt man an der Lage (gegenüber, kein gemeinsamer Schenkel), nicht an der Größe"
+       ]
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Eine Gerade t schneidet die Gerade g. Jonas nennt den Winkel oben rechts und den Winkel unten rechts an diesem Schnittpunkt „Stufenwinkel“. Erkläre seinen Fehler.",
+       "e": [
+        "Beide Winkel liegen am selben Schnittpunkt und haben einen gemeinsamen Schenkel – es sind Nebenwinkel",
+        "Stufenwinkel liegen an zwei verschiedenen Schnittpunkten, zum Beispiel einer an g und einer an einer zweiten Geraden h",
+        "Die Verwechslung führt zu falschen Rechnungen: Nebenwinkel ergeben zusammen 180°, Stufenwinkel an Parallelen sind gleich groß"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit Stufenwinkeln und Scheitelwinkeln, dass Wechselwinkel an zwei geschnittenen Parallelen gleich groß sind.",
+       "e": [
+        "Der Wechselwinkel zu einem Winkel $\\alpha$ an g ist der Scheitelwinkel des Stufenwinkels von $\\alpha$ an h",
+        "Stufenwinkel an Parallelen sind gleich groß, Scheitelwinkel sind gleich groß",
+        "Also ist der Wechselwinkel genauso groß wie $\\alpha$",
+        "Beispiel: $\\alpha = 70°$, Stufenwinkel an h 70°, dessen Scheitelwinkel 70°"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Im Großbuchstaben Z sind der obere und der untere Strich parallel. Gib an, welche Winkelbeziehung zwischen den beiden spitzen Winkeln des Z besteht.",
+       "e": [
+        "Die beiden spitzen Winkel sind Wechselwinkel",
+        "Der Schrägstrich ist die schneidende Gerade, die beiden Querstriche sind die Parallelen",
+        "Die Winkel liegen auf verschiedenen Seiten des Schrägstrichs und zwischen den Querstrichen",
+        "Weil die Querstriche parallel sind, sind die beiden Winkel gleich groß"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Wenn eine Gerade t zwei Parallelen g und h schneidet, entstehen immer acht Winkel.“",
+       "e": [
+        "Fast immer richtig: An jedem der zwei Schnittpunkte entstehen vier Winkel",
+        "Randfall: Ist t selbst parallel zu g und h, gibt es keinen Schnittpunkt und damit keine Winkel",
+        "Ist t eine der beiden Geraden (zum Beispiel $t = g$), gibt es ebenfalls keine Kreuzung",
+        "Die Aussage stimmt also nur, wenn t nicht parallel zu g und h ist"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Stufenwinkel sind immer gleich groß.“",
+       "e": [
+        "Falsch, sie sind nur an parallelen Geraden gleich groß",
+        "„Stufenwinkel“ beschreibt die Lage zweier Winkel – die gibt es auch an nicht parallelen Geraden g und h",
+        "Beispiel: g und h laufen schräg aufeinander zu, dann ist ein Stufenwinkel etwa 60°, der andere 70°",
+        "Richtig formuliert: Wenn g und h parallel sind, dann sind Stufenwinkel gleich groß"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Messen, dass Scheitelwinkel immer gleich groß sind.",
+       "e": [
+        "$\\alpha$ und $\\gamma$ seien Scheitelwinkel, $\\beta$ liegt dazwischen und ist zu beiden ein Nebenwinkel",
+        "Nebenwinkel ergeben 180°: $\\alpha = 180° - \\beta$ und $\\gamma = 180° - \\beta$",
+        "Also $\\alpha = \\gamma$, egal wie groß $\\beta$ ist",
+        "Beispiel: $\\beta = 130°$ ergibt $\\alpha = \\gamma = 50°$; Messen zeigt nur Einzelfälle"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Wenn zwei Winkel zusammen 180° ergeben, dann sind sie Nebenwinkel.“",
+       "e": [
+        "Falsch – das ist die Umkehrung des Satzes über Nebenwinkel, und sie gilt nicht",
+        "Gegenbeispiel: Ein Winkel von 120° an einer Straßenkreuzung und ein Winkel von 60° an einer anderen Kreuzung ergeben zusammen 180°",
+        "Sie haben aber weder denselben Scheitel noch einen gemeinsamen Schenkel",
+        "Ebenso: zwei benachbarte Ecken eines Rechtecks (90° und 90°)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Winkel an Geraden und Winkelsummen",
+   "titel": "Winkel mit Winkelsätzen berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Zwei parallele Geraden g und h werden von t geschnitten. An g ist ein Winkel 118° groß. Beschreibe, wie du die übrigen sieben Winkel bestimmst.",
+       "e": [
+        "Ergebnis: vier Winkel sind 118°, vier Winkel sind 62°",
+        "An g: Scheitelwinkel 118°, die beiden Nebenwinkel $180° - 118° = 62°$",
+        "An h: Jeder Winkel ist Stufenwinkel zu einem Winkel an g ($g \\parallel h$) und genauso groß",
+        "Jeden Schritt mit dem Satz begründen: Scheitelwinkel, Nebenwinkel, Stufenwinkel"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "An einer Geradenkreuzung ist ein Winkel 90° groß. Begründe, dass dann alle vier Winkel 90° groß sind.",
+       "e": [
+        "Der Scheitelwinkel ist ebenfalls 90° (Scheitelwinkel sind gleich groß)",
+        "Die beiden Nebenwinkel sind $180° - 90° = 90°$ (Nebenwinkel ergeben 180°)",
+        "Die Geraden stehen senkrecht aufeinander"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Lukas berechnet zu einem Winkel von 72° an einer Geradenkreuzung den Nebenwinkel und erhält 118°. Prüfe sein Ergebnis mit einer Probe.",
+       "e": [
+        "Falsch: $72° + 118° = 190°$, Nebenwinkel müssen zusammen 180° ergeben",
+        "Richtig: $180° - 72° = 108°$",
+        "Probe: $72° + 108° = 180°$"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine Gerade t schneidet die Parallelen g und h. Der Winkel $\\alpha = 64°$ liegt an g oben rechts, der Winkel $\\beta$ an h unten links. Bestimme $\\beta$ mit Begründung.",
+       "e": [
+        "$\\beta = 64°$",
+        "Der Winkel an h oben rechts ist Stufenwinkel zu $\\alpha$, also 64° ($g \\parallel h$)",
+        "$\\beta$ ist sein Scheitelwinkel, also ebenfalls 64°"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "An einer Geradenkreuzung ist ein Winkel um 40° größer als sein Nebenwinkel. Bestimme die beiden Winkel.",
+       "e": [
+        "70° und 110°",
+        "Zusammen ergeben sie 180° (Nebenwinkel)",
+        "Ohne den Unterschied bleiben $180° - 40° = 140°$, die Hälfte davon ist 70°",
+        "Probe: $70° + 110° = 180°$ und $110° - 70° = 40°$"
+       ]
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Ben rechnet $\\beta = 180° - 65° = 115°$ und schreibt als Begründung „Scheitelwinkel“. Nimm Stellung.",
+       "e": [
+        "Die Rechnung passt zu Nebenwinkeln, die Begründung ist falsch",
+        "Scheitelwinkel sind gleich groß – dann wäre $\\beta = 65°$",
+        "Richtig: „Nebenwinkel ergeben zusammen 180°“",
+        "Begründung und Rechenschritt müssen zusammenpassen, sonst ist die Lösung nicht vollständig"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K1",
+       "f": "Ein Parallelogramm hat einen Winkel von 70°. Bestimme die anderen drei Winkel mit Winkelsätzen.",
+       "e": [
+        "70°, 110°, 110° (und der gegebene 70°)",
+        "Die Seiten bilden zwei Paare paralleler Geraden; jede Seite schneidet zwei Parallelen",
+        "Nachbarwinkel: Stufenwinkel zu 70° und dessen Nebenwinkel, also $180° - 70° = 110°$",
+        "Gegenüberliegender Winkel: auf dieselbe Weise wieder 70°"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Auf einem Parkplatz sind die Trennlinien der Schrägparkplätze parallel und treffen den geraden Bordstein im Winkel von 60°. Bestimme mit Begründung die Winkel, die jede Trennlinie mit dem Bordstein bildet.",
+       "e": [
+        "An jeder Trennlinie: 60° und 120°",
+        "120° ist der Nebenwinkel: $180° - 60° = 120°$",
+        "Der Bordstein schneidet alle parallelen Trennlinien, die Winkel sind Stufenwinkel und deshalb überall gleich",
+        "Annahme: Bordstein gerade, Linien exakt parallel"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Zwei Parallelen g und h werden von t geschnitten. Begründe, dass die beiden Winkel, die zwischen g und h auf derselben Seite von t liegen, zusammen immer 180° ergeben.",
+       "e": [
+        "Der Winkel an h hat an g einen Stufenwinkel gleicher Größe ($g \\parallel h$)",
+        "Dieser Stufenwinkel ist Nebenwinkel zum Winkel an g zwischen den Parallelen",
+        "Nebenwinkel ergeben 180°, also auch die beiden Winkel zwischen g und h",
+        "Beispiel: 65° und 115°"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Drei Geraden schneiden sich in einem Punkt, dabei entstehen sechs Winkel. Beurteile die Aussage: „Wenn ich einen der sechs Winkel kenne, kann ich alle berechnen.“",
+       "e": [
+        "Falsch",
+        "Bekannt ist nur der Scheitelwinkel des gegebenen Winkels",
+        "Die beiden anderen Winkel auf derselben Seite ergeben mit ihm zusammen 180°, ihre Aufteilung ist offen",
+        "Beispiel 50°: Der Rest von 130° kann 60° und 70° oder 30° und 100° sein – man braucht einen zweiten Winkel"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "An zwei geschnittenen Parallelen bestimmt Lea einen Winkel über den Wechselwinkel, Max über Stufenwinkel und Scheitelwinkel. Beurteile die beiden Wege.",
+       "e": [
+        "Beide Wege sind richtig und führen zum selben Ergebnis",
+        "Leas Weg ist kürzer (ein Schritt)",
+        "Max nutzt nur Stufen- und Scheitelwinkel – genau so begründet man, dass Wechselwinkel gleich groß sind",
+        "Entscheidend ist, dass jeder Schritt mit dem passenden Satz begründet wird"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Zwei parallele Geraden werden von einer dritten Geraden geschnitten. Zwei der acht Winkel sind zusammen 100° groß. Bestimme alle acht Winkel.",
+       "e": [
+        "Vier Winkel sind 50°, vier Winkel sind 130°",
+        "An geschnittenen Parallelen gibt es nur zwei Größen: $\\alpha$ und $180° - \\alpha$",
+        "Zwei verschieden große Winkel wären $\\alpha$ und $180° - \\alpha$, zusammen also 180° – bei 100° müssen beide gleich groß sein: $100° : 2 = 50°$",
+        "Die übrigen: $180° - 50° = 130°$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Winkel an Geraden und Winkelsummen",
+   "titel": "Umkehrung des Stufenwinkelsatzes",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Formuliere den Satz vom Stufenwinkel und seine Umkehrung jeweils als Wenn-dann-Satz.",
+       "e": [
+        "Satz: Wenn g und h parallel sind, dann sind die Stufenwinkel an g und h gleich groß",
+        "Umkehrung: Wenn die Stufenwinkel an g und h gleich groß sind, dann sind g und h parallel",
+        "Bei der Umkehrung tauschen Voraussetzung und Behauptung die Plätze",
+        "Hier sind beide Aussagen wahr"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit Winkeln entscheidest, ob zwei Geraden g und h, die von t geschnitten werden, parallel sind.",
+       "e": [
+        "Ein Paar Stufenwinkel an g und h bestimmen (gegeben, berechnet oder gemessen)",
+        "Gleich groß: g und h sind parallel (Umkehrung des Satzes vom Stufenwinkel)",
+        "Verschieden groß: g und h sind nicht parallel (wären sie parallel, müssten die Stufenwinkel gleich sein)",
+        "Statt Stufenwinkeln gehen auch Wechselwinkel"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Die Gerade t schneidet g und h, zwei Stufenwinkel sind 58° und 62° groß. Begründe, dass g und h nicht parallel sind.",
+       "e": [
+        "Wären g und h parallel, müssten die Stufenwinkel nach dem Satz vom Stufenwinkel gleich groß sein",
+        "$58° \\neq 62°$, also sind g und h nicht parallel",
+        "Hier hilft der Satz selbst, nicht seine Umkehrung"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Zwischen zwei Regalbrettern ist eine schräge Leiste befestigt. Erkläre, wie ein Tischler mit dieser Leiste prüfen kann, ob die Bretter parallel sind.",
+       "e": [
+        "Die Leiste ist die schneidende Gerade, die Bretter sind g und h",
+        "Er misst oder überträgt den Winkel zwischen Leiste und oberem Brett und den Stufenwinkel am unteren Brett",
+        "Sind beide gleich groß, sind die Bretter parallel (Umkehrung des Satzes vom Stufenwinkel)",
+        "Kleine Unterschiede können Messungenauigkeit sein"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Nele schreibt: „Die Stufenwinkel sind beide 70°, also sind g und h nach dem Satz vom Stufenwinkel parallel.“ Nimm Stellung.",
+       "e": [
+        "Das Ergebnis stimmt, die Begründung nennt den falschen Satz",
+        "Der Satz vom Stufenwinkel setzt voraus, dass g und h parallel sind – das soll hier erst gezeigt werden",
+        "Richtig: „nach der Umkehrung des Satzes vom Stufenwinkel“",
+        "Voraussetzung und Behauptung sind vertauscht"
+       ]
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Begründen",
+       "k": "K3",
+       "f": "Die Gerade t schneidet g und h. Zwei Wechselwinkel an g und h sind beide 47° groß. Begründe mit der Umkehrung des Satzes vom Stufenwinkel, dass g und h parallel sind.",
+       "e": [
+        "Der Scheitelwinkel des Wechselwinkels an h ist ebenfalls 47° (Scheitelwinkel)",
+        "Er ist Stufenwinkel zum 47°-Winkel an g",
+        "Die Stufenwinkel sind gleich groß, also $g \\parallel h$ (Umkehrung des Satzes vom Stufenwinkel)"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Die Gerade t schneidet g und h. An g ist ein Winkel 64° groß. An h kennst du den Nebenwinkel seines Stufenwinkels. Bestimme, wie groß dieser Nebenwinkel sein muss, damit g und h parallel sind.",
+       "e": [
+        "116°",
+        "Für $g \\parallel h$ muss der Stufenwinkel an h auch 64° groß sein (Umkehrung des Satzes vom Stufenwinkel)",
+        "Sein Nebenwinkel: $180° - 64° = 116°$"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Beschreibe, wie du eine Parallele zu g durch einen Punkt P zeichnest, indem du nur einen Winkel mit dem Geodreieck misst und überträgst.",
+       "e": [
+        "Eine Hilfsgerade t durch P zeichnen, die g schneidet",
+        "Den Winkel zwischen t und g am Schnittpunkt messen",
+        "Bei P denselben Winkel in derselben Lage an t antragen und die Gerade zeichnen",
+        "Die Stufenwinkel sind gleich groß, also ist die Gerade parallel zu g (Umkehrung des Satzes vom Stufenwinkel)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine gerade Straße kreuzt zwei Bahnschienen. Leon misst die Stufenwinkel an den beiden Schienen mit dem Geodreieck und erhält 62° und 63°. Er folgert, dass die Schienen nicht parallel sind. Beurteile seine Folgerung.",
+       "e": [
+        "Rein rechnerisch hätte er recht: $62° \\neq 63°$",
+        "Gemessene Winkel sind aber ungenau, mit dem Geodreieck etwa ± 1° bis 2°",
+        "1° Unterschied liegt in der Messungenauigkeit – die Messung entscheidet die Frage nicht",
+        "Umgekehrt beweisen auch zwei gleiche Messwerte die Parallelität nicht genau; Schienen sind in Wirklichkeit parallel gebaut"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Eine senkrechte Gerade t schneidet oben g und unten h. Rechts über g ist der Winkel zwischen t und g 58° groß, rechts über h der Winkel zwischen t und h 62°. Entscheide, auf welcher Seite von t sich g und h schneiden.",
+       "e": [
+        "Auf der linken Seite",
+        "Links liegen zwischen g und h die Winkel 58° (Scheitelwinkel an g) und $180° - 62° = 118°$ (Nebenwinkel an h)",
+        "Zusammen $176°$ – ein Dreieck mit dem Schnittpunkt passt: dritter Winkel $180° - 176° = 4°$ (IWS)",
+        "Rechts ergäben die Winkel $122° + 62° = 184°$, mehr als 180° – dort entsteht kein Dreieck"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Die Gerade t schneidet g und h. Die beiden Winkel zwischen g und h auf derselben Seite von t ergeben zusammen 180°. Begründe, dass g und h parallel sind.",
+       "e": [
+        "Der Winkel an g zwischen den Geraden sei $\\alpha$, der an h dann $180° - \\alpha$",
+        "Der Nebenwinkel von $\\alpha$ an g ist $180° - \\alpha$ und liegt in derselben Lage wie der Winkel an h",
+        "Die Stufenwinkel sind gleich groß, also $g \\parallel h$ (Umkehrung des Satzes vom Stufenwinkel)",
+        "Beispiel: 75° und 105°"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei Geraden, die beide senkrecht auf derselben Geraden t stehen, sind parallel.“",
+       "e": [
+        "Richtig (in der Ebene)",
+        "Beide bilden mit t einen Winkel von 90°; diese Stufenwinkel sind gleich groß, also sind die Geraden parallel (Umkehrung des Satzes vom Stufenwinkel)",
+        "So entstehen auch die parallelen Hilfslinien auf dem Geodreieck: Alle stehen senkrecht auf der Mittellinie",
+        "Ausblick: Auf der Erdkugel stehen zwei Längenkreise senkrecht auf dem Äquator und treffen sich trotzdem an den Polen – die Umkehrung gilt nur in der Ebene"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Winkel an Geraden und Winkelsummen",
+   "titel": "Innenwinkelsumme im Dreieck",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du in einem Dreieck mit $\\alpha = 46°$ und $\\beta = 79°$ den Winkel $\\gamma$ berechnest.",
+       "e": [
+        "$\\gamma = 55°$",
+        "Die Innenwinkel ergeben zusammen 180° (IWS)",
+        "$\\gamma = 180° - 46° - 79° = 55°$",
+        "Probe: $46° + 79° + 55° = 180°$"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutere den Innenwinkelsummensatz (IWS) an einem Beispiel.",
+       "e": [
+        "In jedem Dreieck ergeben die drei Innenwinkel zusammen 180°",
+        "Das gilt für jede Form und Größe des Dreiecks",
+        "Beispiel: 50°, 60° und 70° oder 90°, 45° und 45°",
+        "Kennt man zwei Winkel, kann man den dritten berechnen"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass ein Dreieck nicht zwei rechte Winkel haben kann.",
+       "e": [
+        "Zwei rechte Winkel ergeben schon $90° + 90° = 180°$",
+        "Für den dritten Winkel bliebe 0° – dann gibt es kein Dreieck",
+        "Die beiden Seiten an den rechten Winkeln wären parallel und träfen sich nie"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Das Geodreieck ist ein Dreieck mit einem rechten Winkel und zwei gleich großen Winkeln. Gib an, wie groß diese beiden Winkel sind.",
+       "e": [
+        "Je 45°",
+        "Für die beiden gleich großen Winkel bleiben $180° - 90° = 90°$ (IWS)",
+        "$90° : 2 = 45°$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe mit einer Parallelen zu $\\overline{AB}$ durch C, dass die Innenwinkel eines Dreiecks ABC zusammen 180° ergeben.",
+       "e": [
+        "An der Parallelen p entstehen bei C links und rechts von $\\gamma$ zwei Winkel $\\alpha'$ und $\\beta'$",
+        "$\\alpha' = \\alpha$ und $\\beta' = \\beta$ (Wechselwinkel an den Parallelen p und AB)",
+        "$\\alpha'$, $\\gamma$ und $\\beta'$ bilden zusammen einen gestreckten Winkel: 180°",
+        "Also $\\alpha + \\beta + \\gamma = 180°$"
+       ]
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jan rechnet für ein Dreieck mit $\\alpha = 35°$ und $\\beta = 105°$: $\\gamma = 180° - 35° + 105° = 250°$. Erkläre seinen Fehler.",
+       "e": [
+        "Er zieht nur $35°$ ab und addiert $105°$ – beide Winkel müssen abgezogen werden",
+        "Richtig: $\\gamma = 180° - 35° - 105° = 40°$ oder $180° - (35° + 105°) = 40°$ (Minusklammer)",
+        "Kontrolle: Ein Innenwinkel kann nie größer als 180° sein"
+       ],
+       "fv": "$180° - (35° + 105°)$ wird zu $180° - 35° + 105°$ – die Minusklammerregel vergessen."
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "In einem Dreieck ist $\\beta$ doppelt so groß wie $\\alpha$ und $\\gamma$ dreimal so groß wie $\\alpha$. Bestimme die drei Winkel.",
+       "e": [
+        "$\\alpha = 30°$, $\\beta = 60°$, $\\gamma = 90°$",
+        "Zusammen sind es $1 + 2 + 3 = 6$ gleiche Teile von 180° (IWS)",
+        "Ein Teil: $180° : 6 = 30°$",
+        "Das Dreieck ist rechtwinklig"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Leiter lehnt an einer senkrechten Wand und bildet mit dem waagerechten Boden einen Winkel von 70°. Bestimme den Winkel zwischen Leiter und Wand.",
+       "e": [
+        "20°",
+        "Leiter, Wand und Boden bilden ein Dreieck mit einem rechten Winkel zwischen Wand und Boden",
+        "$180° - 90° - 70° = 20°$ (IWS)",
+        "Annahme: Wand genau senkrecht, Boden genau waagerecht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Verlängert man in einem Dreieck ABC die Seite $\\overline{AB}$ über B hinaus, entsteht bei B ein Außenwinkel. Begründe, dass dieser Außenwinkel so groß ist wie $\\alpha$ und $\\gamma$ zusammen.",
+       "e": [
+        "Der Außenwinkel ist Nebenwinkel zu $\\beta$: $180° - \\beta$",
+        "Nach dem IWS gilt $\\alpha + \\gamma = 180° - \\beta$",
+        "Beide sind also gleich groß – für jedes Dreieck",
+        "Beispiel: $\\alpha = 50°$, $\\gamma = 60°$, $\\beta = 70°$, Außenwinkel $110° = 50° + 60°$"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „In jedem Dreieck ist der größte Winkel mindestens 60° groß.“",
+       "e": [
+        "Richtig",
+        "Wären alle drei Winkel kleiner als 60°, ergäben sie zusammen weniger als $3 \\cdot 60° = 180°$ – Widerspruch zum IWS",
+        "Genau 60° hat der größte Winkel nur, wenn alle drei 60° sind (gleichseitiges Dreieck)"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Die Seite $\\overline{AB}$ eines Dreiecks bleibt fest, die Ecke C wandert senkrecht über der Mitte von $\\overline{AB}$ immer weiter nach oben. Beschreibe, wie sich die Winkel des Dreiecks verändern.",
+       "e": [
+        "$\\gamma$ wird immer kleiner und nähert sich 0°",
+        "$\\alpha$ und $\\beta$ werden größer und nähern sich je 90°, zusammen also 180°",
+        "Die Summe bleibt immer 180° (IWS)",
+        "Im Grenzfall stünden AC und BC senkrecht auf AB und wären parallel – kein Dreieck mehr"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Max sagt: „Ich habe zehn Dreiecke gezeichnet und die Winkel gemessen, immer kamen ungefähr 180° heraus. Damit ist der IWS bewiesen.“ Beurteile seine Aussage.",
+       "e": [
+        "Kein Beweis: Messen zeigt nur einzelne Beispiele und ist ungenau",
+        "Es könnte ein Dreieck geben, das er nicht gezeichnet hat",
+        "Eine Begründung muss für alle Dreiecke gelten, zum Beispiel mit der Parallelen durch C und Wechselwinkeln",
+        "Das Messen ist trotzdem sinnvoll, um eine Vermutung zu finden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Winkel an Geraden und Winkelsummen",
+   "titel": "Winkelsumme in Vielecken",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du die Winkelsumme eines Fünfecks durch Zerlegen in Dreiecke bestimmst.",
+       "e": [
+        "Winkelsumme: 540°",
+        "Von einer Ecke aus die beiden Diagonalen zeichnen, das Fünfeck zerfällt in 3 Dreiecke",
+        "Die Winkel der Dreiecke bilden zusammen genau die Innenwinkel des Fünfecks",
+        "$3 \\cdot 180° = 540°$ (IWS)"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Viereck hat die Winkel 88°, 102° und 75°. Berechne den vierten Winkel.",
+       "e": [
+        "95°",
+        "Winkelsumme im Viereck: 360° (zwei Dreiecke)",
+        "$360° - 88° - 102° - 75° = 95°$"
+       ],
+       "fv": "Mit 180° gerechnet – das gilt nur im Dreieck."
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Stoppschild hat die Form eines regelmäßigen Achtecks. Bestimme die Größe eines Innenwinkels.",
+       "e": [
+        "135°",
+        "Das Achteck zerfällt von einer Ecke aus in $8 - 2 = 6$ Dreiecke: $6 \\cdot 180° = 1080°$",
+        "Regelmäßig: alle 8 Winkel gleich, $1080° : 8 = 135°$"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, in wie viele Dreiecke ein Siebeneck zerfällt, wenn du alle Diagonalen von einer Ecke aus zeichnest.",
+       "e": [
+        "In 5 Dreiecke",
+        "Von einer Ecke gehen keine Diagonalen zu ihr selbst und zu ihren beiden Nachbarecken, also $7 - 3 = 4$ Diagonalen",
+        "4 Diagonalen teilen das Siebeneck in 5 Dreiecke, allgemein $n - 2$",
+        "Winkelsumme: $5 \\cdot 180° = 900°$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Finn zieht von einem Punkt im Inneren eines Fünfecks Strecken zu allen fünf Ecken. Er erhält 5 Dreiecke und rechnet $5 \\cdot 180° = 900°$. Erkläre seinen Fehler.",
+       "e": [
+        "Die Winkel am inneren Punkt gehören nicht zu den Innenwinkeln des Fünfecks",
+        "Sie bilden zusammen einen Vollwinkel von 360°, der abgezogen werden muss",
+        "Richtig: $900° - 360° = 540°$",
+        "Kontrolle: Von einer Ecke aus ergeben sich $3 \\cdot 180° = 540°$"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Vieleck hat die Winkelsumme 1800°. Bestimme die Anzahl seiner Ecken.",
+       "e": [
+        "12 Ecken",
+        "$1800° : 180° = 10$ Dreiecke",
+        "Ein n-Eck zerfällt in $n - 2$ Dreiecke, also $n = 10 + 2 = 12$"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Viereck kann vier stumpfe Winkel haben.“",
+       "e": [
+        "Falsch",
+        "Vier stumpfe Winkel wären jeder größer als 90°, zusammen also mehr als $4 \\cdot 90° = 360°$",
+        "Die Winkelsumme im Viereck ist aber genau 360°",
+        "Drei stumpfe Winkel sind möglich, zum Beispiel 100°, 100°, 100° und 60°"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Bienenwaben sind regelmäßige Sechsecke, an jeder Ecke treffen drei Waben zusammen. Begründe, dass die Waben dort ohne Lücke aneinanderpassen.",
+       "e": [
+        "Winkelsumme im Sechseck: $4 \\cdot 180° = 720°$",
+        "Regelmäßig: jeder Winkel $720° : 6 = 120°$",
+        "Drei Waben an einer Ecke: $3 \\cdot 120° = 360°$, genau ein Vollwinkel – keine Lücke, keine Überlappung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Ein Viereck hat eine nach innen gedrückte Ecke mit einem überstumpfen Innenwinkel von 210°. Beurteile, ob auch hier die Winkelsumme 360° beträgt.",
+       "e": [
+        "Ja, auch dann 360°",
+        "Die Diagonale von der eingedrückten Ecke zur gegenüberliegenden Ecke verläuft im Inneren und zerlegt das Viereck in zwei Dreiecke",
+        "Die andere Diagonale liegt außerhalb und eignet sich nicht zum Zerlegen",
+        "Beispiel: $210° + 30° + 40° + 80° = 360°$"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Je mehr Ecken ein regelmäßiges Vieleck hat, desto näher kommt jeder Innenwinkel an 180° heran, erreicht ihn aber nie.“",
+       "e": [
+        "Richtig",
+        "Beispiele: Dreieck 60°, Viereck 90°, Fünfeck 108°, Sechseck 120°, Achteck 135°, Zehneck 144°",
+        "Jeder Innenwinkel ist $(n - 2) \\cdot 180° : n = 180° - 360° : n$; der Abzug $360° : n$ wird immer kleiner, aber nie 0",
+        "100-Eck: 176,4° – das Vieleck sieht fast wie ein Kreis aus"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Fußball ist aus regelmäßigen Fünfecken und Sechsecken genäht, an jeder Ecke treffen ein Fünfeck und zwei Sechsecke zusammen. Erkläre, warum diese Flicken flach auf dem Tisch nicht lückenlos zusammenpassen.",
+       "e": [
+        "Winkel an einer Ecke: $108° + 120° + 120° = 348°$",
+        "Für eine flache Ecke ohne Lücke müssten es genau 360° sein – es fehlen 12°",
+        "Schließt man die Lücke, wölbt sich die Fläche – so entsteht die Kugelform"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Mara läuft einmal um einen Platz in Form eines Fünfecks herum und dreht sich an jeder Ecke um den Außenwinkel ($180°$ minus Innenwinkel). Begründe, dass sie sich insgesamt um 360° dreht.",
+       "e": [
+        "Summe der Außenwinkel: $5 \\cdot 180° - 540° = 900° - 540° = 360°$",
+        "Am Ende schaut sie wieder in die Startrichtung, hat sich also einmal ganz gedreht",
+        "Allgemein für jedes n-Eck: $n \\cdot 180° - (n - 2) \\cdot 180° = 2 \\cdot 180° = 360°$",
+        "Regelmäßiges Fünfeck: jeder Außenwinkel $180° - 108° = 72°$, $5 \\cdot 72° = 360°$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Gleichschenklige Dreiecke und Thales",
+   "titel": "Basiswinkelsatz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, welche Winkel in einem gleichschenkligen Dreieck „Basiswinkel“ heißen.",
+       "e": [
+        "Die beiden Winkel an der Basis, also an der Seite, die kein Schenkel ist",
+        "Sie liegen jeweils einem der gleich langen Schenkel gegenüber",
+        "Nach dem Basiswinkelsatz (BWS) sind sie gleich groß",
+        "Der Winkel zwischen den Schenkeln ist der Winkel an der Spitze"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du in einem gleichschenkligen Dreieck die Basiswinkel berechnest, wenn der Winkel an der Spitze 54° groß ist.",
+       "e": [
+        "Jeder Basiswinkel ist 63°",
+        "Für die beiden Basiswinkel bleiben $180° - 54° = 126°$ (IWS)",
+        "Sie sind gleich groß (BWS): $126° : 2 = 63°$",
+        "Probe: $63° + 63° + 54° = 180°$"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass in einem gleichseitigen Dreieck jeder Winkel 60° groß ist.",
+       "e": [
+        "Ein gleichseitiges Dreieck ist gleichschenklig – egal, welche Seite man als Basis nimmt",
+        "Nach dem BWS sind deshalb je zwei Winkel gleich groß, also alle drei",
+        "IWS: $180° : 3 = 60°$"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Im Dreieck ABC gilt $\\overline{AC} = \\overline{BC}$. Gib an, welche beiden Winkel gleich groß sind.",
+       "e": [
+        "$\\alpha = \\beta$",
+        "Die gleich langen Seiten treffen sich in C – C ist die Spitze, $\\overline{AB}$ die Basis",
+        "Basiswinkel sind die Winkel an A und B (BWS)"
+       ],
+       "fv": "$\\gamma$ wird für einen Basiswinkel gehalten, obwohl C als Treffpunkt der gleich langen Seiten die Spitze ist."
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Ein gleichschenkliges Dreieck hat einen Basiswinkel von 50°. Emil rechnet für die beiden anderen Winkel $(180° - 50°) : 2 = 65°$. Erkläre seinen Fehler.",
+       "e": [
+        "Emil behandelt den 50°-Winkel wie den Winkel an der Spitze",
+        "Der zweite Basiswinkel ist auch 50° (BWS)",
+        "Spitze: $180° - 50° - 50° = 80°$ (IWS)",
+        "Richtig: 50°, 50° und 80°"
+       ]
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein gleichschenkliges Dreieck hat einen Winkel von 100°. Bestimme die beiden anderen Winkel.",
+       "e": [
+        "Beide sind 40°",
+        "Der 100°-Winkel kann kein Basiswinkel sein: Zwei Basiswinkel von 100° ergäben schon 200°",
+        "Also ist er die Spitze: $(180° - 100°) : 2 = 40°$ (IWS, BWS)"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein symmetrisches Satteldach hat am First einen Winkel von 110°. Bestimme die Dachneigung, also den Winkel zwischen Dachfläche und Waagerechter.",
+       "e": [
+        "35°",
+        "Im Giebel bilden die beiden gleich langen Dachseiten und die Waagerechte ein gleichschenkliges Dreieck mit der Spitze am First",
+        "$(180° - 110°) : 2 = 35°$ (IWS, BWS)",
+        "Annahme: beide Dachseiten gleich lang"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "A und B liegen auf einem Kreis mit dem Mittelpunkt M, der Winkel $\\angle AMB$ ist 80° groß. Berechne den Winkel $\\angle MAB$.",
+       "e": [
+        "$\\angle MAB = 50°$",
+        "$\\overline{MA} = \\overline{MB}$ (beides Radien), das Dreieck ABM ist gleichschenklig mit der Spitze M",
+        "$(180° - 80°) : 2 = 50°$ (BWS, IWS)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „In einem gleichschenkligen Dreieck sind die Basiswinkel immer spitz.“",
+       "e": [
+        "Richtig",
+        "Die Basiswinkel sind gleich groß (BWS)",
+        "Wären sie 90° oder größer, ergäben sie zusammen schon mindestens 180° – für die Spitze bliebe nichts (IWS)",
+        "Rechte oder stumpfe Winkel kann es im gleichschenkligen Dreieck nur an der Spitze geben"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe: Wird der Winkel an der Spitze eines gleichschenkligen Dreiecks um 20° größer, dann wird jeder Basiswinkel um 10° kleiner.",
+       "e": [
+        "Beide Basiswinkel zusammen sind immer $180°$ minus Spitze (IWS)",
+        "Wird die Spitze 20° größer, haben die Basiswinkel zusammen 20° weniger",
+        "Sie sind gleich groß (BWS), also verliert jeder 10°",
+        "Beispiel: Spitze 40° → Basiswinkel 70°; Spitze 60° → Basiswinkel 60°"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Beschreibe, was mit den Basiswinkeln eines gleichschenkligen Dreiecks passiert, wenn der Winkel an der Spitze immer größer wird und sich 180° nähert.",
+       "e": [
+        "Die Basiswinkel werden immer kleiner und nähern sich 0°",
+        "Sie bleiben dabei gleich groß (BWS) und teilen sich den Rest $180°$ minus Spitze",
+        "Das Dreieck wird immer flacher, die Spitze rückt an die Basis heran",
+        "Bei genau 180° gibt es kein Dreieck mehr – die Schenkel liegen auf der Basis"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Ein gleichschenkliges Dreieck hat einen Winkel von 50°. Lea sagt: „Dann sind die Winkel 50°, 50° und 80°.“ Beurteile Leas Aussage.",
+       "e": [
+        "Nicht eindeutig, es gibt zwei Möglichkeiten",
+        "50° ist ein Basiswinkel: 50°, 50°, 80°",
+        "50° ist die Spitze: $(180° - 50°) : 2 = 65°$, also 50°, 65°, 65°",
+        "Erst die Angabe, ob der Winkel an der Basis oder an der Spitze liegt, legt die Winkel fest"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Gleichschenklige Dreiecke und Thales",
+   "titel": "Umkehrung des Basiswinkelsatzes",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen dem Basiswinkelsatz und seiner Umkehrung.",
+       "e": [
+        "BWS: Wenn ein Dreieck zwei gleich lange Seiten hat, dann sind die gegenüberliegenden Winkel gleich groß",
+        "Umkehrung: Wenn ein Dreieck zwei gleich große Winkel hat, dann sind die gegenüberliegenden Seiten gleich lang – es ist gleichschenklig",
+        "Voraussetzung und Behauptung sind vertauscht",
+        "Den BWS nutzt man zum Berechnen von Winkeln, die Umkehrung zum Nachweis, dass ein Dreieck gleichschenklig ist"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein Dreieck ABC hat die Winkel $\\alpha = 36°$ und $\\beta = 72°$. Begründe, ob es gleichschenklig ist.",
+       "e": [
+        "Ja, es ist gleichschenklig",
+        "$\\gamma = 180° - 36° - 72° = 72°$ (IWS)",
+        "$\\beta = \\gamma$, also sind die gegenüberliegenden Seiten gleich lang: $\\overline{AC} = \\overline{AB}$ (Umkehrung des BWS)",
+        "Die Spitze ist A"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "In einem Dreieck ABC ist $\\alpha = \\beta$. Gib an, welche beiden Seiten gleich lang sind.",
+       "e": [
+        "$a = b$, also $\\overline{BC} = \\overline{AC}$",
+        "Gleich lang sind die Seiten, die den gleich großen Winkeln gegenüberliegen (Umkehrung des BWS)",
+        "$\\overline{AB}$ ist die Basis, C die Spitze"
+       ],
+       "fv": "Man nimmt die Seite zwischen A und B, weil dort die gleichen Winkel liegen."
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Umkehrung",
+       "k": "K2",
+       "f": "Entscheide, ob die Umkehrung des Satzes „Wenn eine Zahl durch 10 teilbar ist, dann ist sie gerade.“ wahr ist.",
+       "e": [
+        "Umkehrung: „Wenn eine Zahl gerade ist, dann ist sie durch 10 teilbar.“",
+        "Falsch – Gegenbeispiel: 4 ist gerade, aber nicht durch 10 teilbar",
+        "Der ursprüngliche Satz ist wahr: Ein Satz kann wahr sein, obwohl seine Umkehrung falsch ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "In einem Dreieck ist $\\alpha = \\beta = 55°$. Mila schreibt: „Das Dreieck ist gleichschenklig, nach dem Basiswinkelsatz.“ Nimm Stellung.",
+       "e": [
+        "Die Folgerung stimmt, aber der Satz ist falsch genannt",
+        "Der BWS schließt von gleich langen Seiten auf gleich große Winkel",
+        "Hier schließt man von gleichen Winkeln auf gleich lange Seiten – das ist die Umkehrung des BWS",
+        "Richtig: $\\overline{AC} = \\overline{BC}$ nach der Umkehrung des BWS"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "In einem Dreieck ABC ist $\\gamma = 40°$, und der Nebenwinkel von $\\alpha$ ist 110° groß. Begründe, dass das Dreieck gleichschenklig ist.",
+       "e": [
+        "$\\alpha = 180° - 110° = 70°$ (Nebenwinkel)",
+        "$\\beta = 180° - 70° - 40° = 70°$ (IWS)",
+        "$\\alpha = \\beta$, also $\\overline{BC} = \\overline{AC}$ (Umkehrung des BWS)"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Dreieck mit einem Winkel von 120° kann nicht gleichschenklig sein.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: 120°, 30° und 30° – die Winkelsumme stimmt",
+        "Zwei gleich große Winkel, also gleichschenklig (Umkehrung des BWS); der 120°-Winkel liegt an der Spitze",
+        "Das Dreieck ist stumpfwinklig und gleichschenklig zugleich"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Im gleichseitigen Dreieck sind alle Winkel 60° groß. Begründe, dass auch die Umkehrung gilt: Ein Dreieck mit drei 60°-Winkeln ist gleichseitig.",
+       "e": [
+        "$\\alpha = \\beta$, also $\\overline{AC} = \\overline{BC}$ (Umkehrung des BWS)",
+        "$\\beta = \\gamma$, also $\\overline{AB} = \\overline{AC}$ (Umkehrung des BWS)",
+        "Damit sind alle drei Seiten gleich lang – das Dreieck ist gleichseitig"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Schiff fährt geradeaus und sieht einen Leuchtturm unter 30° zur Fahrtrichtung. Nach 5 km sieht es ihn unter 60° zur Fahrtrichtung. Begründe, dass das Schiff jetzt 5 km vom Leuchtturm entfernt ist.",
+       "e": [
+        "Erster Ort A, zweiter Ort B, Leuchtturm L: Im Dreieck ABL ist der Winkel bei A 30°",
+        "Bei B ist der Innenwinkel der Nebenwinkel von 60°: $180° - 60° = 120°$",
+        "Bei L: $180° - 30° - 120° = 30°$ (IWS)",
+        "Die Winkel bei A und L sind gleich, also $\\overline{BL} = \\overline{AB} = 5\\,\\mathrm{km}$ (Umkehrung des BWS)"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Wenn ein Satz wahr ist, dann ist auch seine Umkehrung wahr.“",
+       "e": [
+        "Falsch, man muss die Umkehrung jedes Mal eigens prüfen",
+        "Gegenbeispiel: „Scheitelwinkel sind gleich groß“ ist wahr; „Gleich große Winkel sind Scheitelwinkel“ ist falsch (zum Beispiel die Basiswinkel)",
+        "Beispiele, bei denen beide wahr sind: Basiswinkelsatz und Satz vom Stufenwinkel mit ihren Umkehrungen"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Durch die Ecke C eines Dreiecks ABC wird die Parallele zu $\\overline{AB}$ gezeichnet. Die Parallele bildet mit den Seiten AC und BC gleich große Winkel. Begründe, dass das Dreieck gleichschenklig ist.",
+       "e": [
+        "Der Winkel zwischen der Parallelen und AC ist Wechselwinkel zu $\\alpha$, also gleich $\\alpha$",
+        "Ebenso ist der Winkel zwischen der Parallelen und BC gleich $\\beta$ (Wechselwinkel)",
+        "Die beiden Winkel sind gleich, also $\\alpha = \\beta$",
+        "Nach der Umkehrung des BWS ist $\\overline{AC} = \\overline{BC}$"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Dreieck, in dem alle drei Winkel verschieden groß sind, hat auch drei verschieden lange Seiten.“",
+       "e": [
+        "Richtig",
+        "Hätte es zwei gleich lange Seiten, wären nach dem BWS zwei Winkel gleich groß",
+        "Das widerspricht den drei verschiedenen Winkeln",
+        "Hier hilft der BWS selbst, nicht seine Umkehrung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Gleichschenklige Dreiecke und Thales",
+   "titel": "Satz des Thales anwenden",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum es zu einer Strecke $\\overline{AB}$ unendlich viele Dreiecke ABC mit einem rechten Winkel bei C gibt.",
+       "e": [
+        "Jeder Punkt C auf dem Thaleskreis über $\\overline{AB}$ (außer A und B) liefert einen rechten Winkel bei C (Satz des Thales)",
+        "Der Thaleskreis hat unendlich viele Punkte",
+        "Die Dreiecke sehen verschieden aus, die Seite $\\overline{AB}$ liegt immer dem rechten Winkel gegenüber"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du zu einer Strecke $\\overline{AB} = 6\\,\\mathrm{cm}$ den Thaleskreis zeichnest.",
+       "e": [
+        "Mittelpunkt M von $\\overline{AB}$ bestimmen: 3 cm von A abmessen (oder mit der Mittelsenkrechten konstruieren)",
+        "Zirkel auf 3 cm öffnen, Spitze in M",
+        "Kreis um M zeichnen; er geht durch A und B, $\\overline{AB}$ ist ein Durchmesser"
+       ],
+       "fv": "Der Kreis wird um A mit dem Radius 6 cm gezeichnet."
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "C liegt auf dem Thaleskreis über $\\overline{AB}$, und es ist $\\beta = 41°$. Berechne $\\alpha$.",
+       "e": [
+        "$\\alpha = 49°$",
+        "$\\gamma = 90°$ (Satz des Thales)",
+        "$\\alpha = 180° - 90° - 41° = 49°$ (IWS)"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K1",
+       "f": "Die Punkte A, B und C liegen auf einem Kreis, und der Mittelpunkt M liegt auf der Strecke $\\overline{AB}$. Begründe, welcher Winkel des Dreiecks ABC ein rechter Winkel ist.",
+       "e": [
+        "Der Winkel bei C, also $\\gamma = 90°$",
+        "Weil M auf $\\overline{AB}$ liegt, ist $\\overline{AB}$ ein Durchmesser, der Kreis ist der Thaleskreis über $\\overline{AB}$",
+        "Nach dem Satz des Thales liegt der rechte Winkel bei dem dritten Punkt auf dem Kreis, nicht bei A oder B"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Lukas soll ein Dreieck mit $\\overline{AB} = 7\\,\\mathrm{cm}$ und $\\gamma = 90°$ zeichnen. Er zeichnet $\\overline{AB}$ und legt bei A mit dem Geodreieck einen rechten Winkel an. Beurteile sein Vorgehen.",
+       "e": [
+        "Falsch: Der rechte Winkel soll bei C liegen, nicht bei A",
+        "Bei Lukas wird $\\alpha = 90°$, und $\\overline{AB}$ liegt neben dem rechten Winkel statt ihm gegenüber",
+        "Richtig: Thaleskreis über $\\overline{AB}$ (Radius 3,5 cm um die Mitte M), C auf diesem Kreis wählen"
+       ]
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Beschreibe, wie du ein Dreieck ABC mit $\\overline{AB} = 10\\,\\mathrm{cm}$, $\\gamma = 90°$ und dem Abstand 4 cm von C zur Seite $\\overline{AB}$ konstruierst.",
+       "e": [
+        "Thaleskreis über $\\overline{AB}$: Kreis um die Mitte M mit dem Radius 5 cm",
+        "Parallele zu AB im Abstand 4 cm zeichnen",
+        "Ihre Schnittpunkte mit dem Thaleskreis sind mögliche Punkte C (auf einer Seite zwei, spiegelbildlich)",
+        "Kontrolle: Die Seiten AC und BC messen etwa 4,5 cm und 8,9 cm"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "C liegt auf dem Thaleskreis über $\\overline{AB}$, und $\\alpha$ ist viermal so groß wie $\\beta$. Bestimme $\\alpha$ und $\\beta$.",
+       "e": [
+        "$\\beta = 18°$, $\\alpha = 72°$",
+        "$\\gamma = 90°$ (Thales), also $\\alpha + \\beta = 90°$ (IWS)",
+        "$4 + 1 = 5$ gleiche Teile: $90° : 5 = 18°$"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein gerader Steg führt quer über einen kreisrunden Teich durch dessen Mitte. Lina steht irgendwo am Ufer. Bestimme, unter welchem Winkel sie die beiden Enden des Stegs sieht.",
+       "e": [
+        "Unter 90°, egal wo sie am Ufer steht",
+        "Der Steg ist ein Durchmesser, das Ufer der Thaleskreis darüber",
+        "Lina und die beiden Stegenden bilden ein Dreieck mit dem rechten Winkel bei Lina (Satz des Thales)",
+        "Annahme: Teich genau kreisrund, Steg geht genau durch die Mitte"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "C wandert auf dem Thaleskreis über $\\overline{AB}$ immer näher an A heran. Beschreibe, wie sich die Winkel des Dreiecks ABC dabei verändern.",
+       "e": [
+        "$\\gamma$ bleibt immer 90° (Satz des Thales)",
+        "$\\alpha$ wird immer größer und nähert sich 90°, $\\beta$ wird immer kleiner und nähert sich 0°",
+        "$\\alpha + \\beta$ bleibt 90° (IWS)",
+        "Fällt C mit A zusammen, gibt es kein Dreieck mehr – deshalb sind A und B im Satz ausgeschlossen"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "C liegt auf dem Thaleskreis über $\\overline{AB}$. Beurteile die Aussage: „Dann ist $\\overline{AB}$ die längste Seite des Dreiecks ABC.“",
+       "e": [
+        "Richtig",
+        "$\\overline{AB}$ ist ein Durchmesser mit der Mitte M; $\\overline{MA}$, $\\overline{MB}$ und $\\overline{MC}$ sind Radien",
+        "Der Weg von A über M nach C ist $\\overline{AM} + \\overline{MC}$, also so lang wie $\\overline{AB}$ – die direkte Strecke $\\overline{AC}$ ist kürzer",
+        "Ebenso ist $\\overline{BC}$ kürzer als $\\overline{AB}$"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Gärtner schlägt zwei Pflöcke A und B im Abstand von 6 m ein. Mit einem 3 m langen Seil, das in der Mitte zwischen A und B befestigt ist, markiert er Punkte C. Beurteile seine Aussage: „Bei jedem dieser Punkte C entsteht ein rechter Winkel zwischen den Richtungen zu A und zu B.“",
+       "e": [
+        "Mathematisch richtig: Alle Punkte C haben von der Mitte M den Abstand 3 m, liegen also auf dem Thaleskreis über $\\overline{AB}$ (Satz des Thales)",
+        "Ausgenommen sind A und B selbst",
+        "In der Praxis nur ungefähr: Das Seil dehnt sich oder hängt durch, Pflöcke sind dick, der Boden ist uneben",
+        "Für ein Beet reicht diese Genauigkeit meistens"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "C und D liegen auf dem Kreis mit dem Durchmesser $\\overline{AB}$, und zwar auf verschiedenen Seiten von $\\overline{AB}$. Bestimme die Summe der Winkel des Vierecks ACBD bei A und bei B.",
+       "e": [
+        "180°",
+        "Die Winkel bei C und bei D sind je 90° (Satz des Thales für die Dreiecke ABC und ABD)",
+        "Winkelsumme im Viereck: 360°, also bleiben $360° - 90° - 90° = 180°$ für A und B",
+        "Wie die 180° auf A und B verteilt sind, hängt von der Lage von C und D ab"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Gleichschenklige Dreiecke und Thales",
+   "titel": "Beweis des Satzes des Thales",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Gib für den Satz des Thales an, was die Voraussetzung und was die Behauptung ist.",
+       "e": [
+        "Voraussetzung (Wenn-Teil): C liegt auf dem Halbkreis über dem Durchmesser $\\overline{AB}$, C ist dabei weder A noch B",
+        "Behauptung (Dann-Teil): Das Dreieck ABC hat bei C einen rechten Winkel, $\\gamma = 90°$",
+        "Die Voraussetzung darf man im Beweis benutzen, die Behauptung soll erst herauskommen"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, welche Hilfslinie man für den Beweis des Satzes des Thales einzeichnet und welche Teildreiecke dabei entstehen.",
+       "e": [
+        "Die Strecke $\\overline{MC}$ vom Mittelpunkt M des Durchmessers zum Punkt C",
+        "Sie zerlegt das Dreieck ABC in die Dreiecke AMC und MBC",
+        "$\\overline{MA}$, $\\overline{MB}$ und $\\overline{MC}$ sind Radien, also gleich lang",
+        "Deshalb sind beide Teildreiecke gleichschenklig"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Gib an, welche Sätze im Beweis des Satzes des Thales benutzt werden und wofür man jeden braucht.",
+       "e": [
+        "Basiswinkelsatz (BWS) im Dreieck AMC: $\\alpha' = \\alpha$",
+        "Basiswinkelsatz im Dreieck MBC: $\\beta' = \\beta$",
+        "Innenwinkelsumme (IWS) im Dreieck ABC: $\\alpha + \\beta + \\alpha' + \\beta' = 180°$",
+        "Dazu die Eigenschaft des Kreises: Alle Radien sind gleich lang"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Im Beweis steht zum Schluss $2 \\cdot \\alpha' + 2 \\cdot \\beta' = 180°$. Erkläre, wie man daraus $\\gamma = 90°$ erhält.",
+       "e": [
+        "Beide Seiten durch 2 teilen: $\\alpha' + \\beta' = 90°$",
+        "Die Strecke $\\overline{MC}$ teilt den Winkel bei C genau in $\\alpha'$ und $\\beta'$",
+        "Also ist $\\gamma = \\alpha' + \\beta' = 90°$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Mia schreibt im Beweis: „Weil der Winkel bei C ein rechter Winkel ist, gilt $\\alpha + \\beta = 90°$.“ Nimm Stellung.",
+       "e": [
+        "Der Schritt ist im Beweis nicht erlaubt",
+        "Mia benutzt die Behauptung ($\\gamma = 90°$) als Begründung – genau das soll aber erst bewiesen werden",
+        "Begründen darf man nur mit der Voraussetzung und mit Sätzen, die schon bewiesen sind (Radien, BWS, IWS)"
+       ],
+       "fv": "Was man beweisen will, wird schon als Begründung benutzt (Zirkelschluss)."
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Pia sagt: „Im Thales-Beweis muss C genau in der Mitte des Halbkreises liegen, sonst sind die Teildreiecke nicht gleichschenklig.“ Beurteile Pias Aussage.",
+       "e": [
+        "Falsch",
+        "Gleichschenklig sind die Teildreiecke, weil $\\overline{MA}$, $\\overline{MB}$ und $\\overline{MC}$ Radien sind – das gilt für jede Lage von C",
+        "Liegt C nicht in der Mitte, sind die beiden Teildreiecke verschieden geformt, aber jedes für sich gleichschenklig",
+        "Nur in der Mitte sind sie gleich (je 45° an der Basis)"
+       ],
+       "fv": "Gleichschenklig wird mit „beide Teildreiecke sind gleich“ verwechselt."
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib für die beiden gleichschenkligen Teildreiecke im Thales-Beweis jeweils an, welche Seite die Basis ist und wo die Basiswinkel liegen.",
+       "e": [
+        "Dreieck AMC: Schenkel $\\overline{MA}$ und $\\overline{MC}$, Basis $\\overline{AC}$, Basiswinkel bei A ($\\alpha$) und bei C ($\\alpha'$)",
+        "Dreieck MBC: Schenkel $\\overline{MB}$ und $\\overline{MC}$, Basis $\\overline{BC}$, Basiswinkel bei B ($\\beta$) und bei C ($\\beta'$)",
+        "Die Spitze ist in beiden Dreiecken M"
+       ],
+       "fv": "Die Basiswinkel werden bei M gesucht, weil dort die beiden Dreiecke aneinanderstoßen."
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "In der Thales-Figur ist $\\alpha = 25°$. Bestimme mit den Schritten des Beweises $\\alpha'$, $\\beta$ und $\\beta'$.",
+       "e": [
+        "$\\alpha' = 25°$ (BWS im Dreieck AMC)",
+        "$\\angle AMC = 180° - 25° - 25° = 130°$ (IWS), $\\angle BMC = 180° - 130° = 50°$ (Nebenwinkel)",
+        "$\\beta = \\beta' = (180° - 50°) : 2 = 65°$ (BWS und IWS im Dreieck MBC)",
+        "Probe: $\\gamma = \\alpha' + \\beta' = 25° + 65° = 90°$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Erkläre, warum der Beweis für jede Lage von C auf dem Halbkreis gilt, obwohl man nur eine einzige Figur zeichnet.",
+       "e": [
+        "Im Beweis wird nichts gemessen, die Winkel heißen nur $\\alpha$, $\\alpha'$, $\\beta$, $\\beta'$",
+        "Jeder Schritt nutzt nur Eigenschaften, die für jede Lage von C gelten: gleich lange Radien, BWS, IWS",
+        "Die Figur dient nur der Übersicht – mit einem anderen C laufen dieselben Schritte genauso"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Der Beweis funktioniert genauso, wenn C außerhalb des Halbkreises liegt.“",
+       "e": [
+        "Falsch",
+        "Dann ist $\\overline{MC}$ kein Radius, sondern länger als $\\overline{MA}$ und $\\overline{MB}$",
+        "Die Teildreiecke sind nicht gleichschenklig, der BWS darf nicht angewendet werden",
+        "Gegenbeispiel: gleichseitiges Dreieck über $\\overline{AB}$ – C liegt außerhalb, $\\gamma = 60°$"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Jan sagt: „Im Thales-Beweis braucht man die Innenwinkelsumme gar nicht, die beiden Basiswinkelsätze reichen.“ Beurteile Jans Aussage.",
+       "e": [
+        "Falsch",
+        "Die Basiswinkelsätze liefern nur $\\alpha' = \\alpha$ und $\\beta' = \\beta$, aber keine Zahl",
+        "Erst die IWS im Dreieck ABC bringt die 180° ins Spiel: $2 \\cdot \\alpha' + 2 \\cdot \\beta' = 180°$",
+        "Ohne die IWS käme man nie auf 90°"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "In der Beweisfigur ist $\\angle BMC$ der Winkel bei M im Dreieck MBC. Begründe mit den Bausteinen des Beweises, dass $\\angle BMC = 2 \\cdot \\alpha$ gilt.",
+       "e": [
+        "Im Dreieck AMC ist $\\alpha' = \\alpha$ (BWS), also $\\angle AMC = 180° - 2 \\cdot \\alpha$ (IWS)",
+        "$\\angle BMC$ ist Nebenwinkel zu $\\angle AMC$: $180° - (180° - 2 \\cdot \\alpha) = 2 \\cdot \\alpha$",
+        "Beispiel: $\\alpha = 25°$ ergibt $\\angle BMC = 50°$",
+        "Der Winkel bei M ist doppelt so groß wie der Winkel bei A, der auf dieselbe Strecke $\\overline{BC}$ schaut"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Konstruktionen und besondere Linien",
+   "titel": "Grundkonstruktionen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was „konstruieren“ im Unterschied zu „zeichnen“ bedeutet.",
+       "e": [
+        "Konstruieren: nur mit Zirkel und Lineal, das Geodreieck nur als Lineal",
+        "Es wird nichts gemessen – keine Längen mit der Skala, keine Winkel mit dem Winkelmesser",
+        "Die Kreisbögen bleiben stehen, damit man die Konstruktion nachvollziehen kann",
+        "Zeichnen darf messen, z. B. einen rechten Winkel mit dem Geodreieck"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Der Punkt P liegt auf der Geraden g. Beschreibe, wie du mit Zirkel und Lineal die Senkrechte zu g durch P konstruierst.",
+       "e": [
+        "Kreis um P, er schneidet g in zwei Punkten A und B",
+        "Kreise um A und um B mit demselben, größeren Radius; sie schneiden sich in Q",
+        "Die Gerade PQ ist die Senkrechte zu g durch P",
+        "Im Grunde ist das die Mittelsenkrechte von $\\overline{AB}$, denn P ist die Mitte von $\\overline{AB}$"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Auf einem Blatt siehst du eine Strecke $\\overline{AB}$ und zwei gleich große Kreisbögen um A und um B, die sich oberhalb und unterhalb der Strecke schneiden. Gib an, welche Konstruktion begonnen wurde und wie sie zu Ende geht.",
+       "e": [
+        "Die Mittelsenkrechte von $\\overline{AB}$",
+        "Die beiden Schnittpunkte der Kreisbögen mit dem Lineal zu einer Geraden verbinden",
+        "Diese Gerade steht senkrecht auf $\\overline{AB}$ und geht durch die Mitte der Strecke"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum der Radius bei der Konstruktion der Mittelsenkrechten größer als die halbe Strecke $\\overline{AB}$ sein muss.",
+       "e": [
+        "Sonst schneiden sich die beiden Kreise nicht",
+        "Ist der Radius kleiner als die halbe Strecke, reichen die Kreise nicht bis zueinander",
+        "Ist er genau halb so groß, berühren sie sich nur in der Mitte – ein Punkt reicht nicht für eine Gerade",
+        "Erst bei einem größeren Radius gibt es zwei Schnittpunkte"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Lara konstruiert die Mittelsenkrechte einer 6 cm langen Strecke $\\overline{AB}$ und nimmt für den Kreis um A den Radius 4 cm und für den Kreis um B den Radius 5 cm. Erkläre ihren Fehler.",
+       "e": [
+        "Die Radien müssen gleich sein",
+        "Die Schnittpunkte sind von A 4 cm und von B 5 cm entfernt – nicht gleich weit",
+        "Ihre Gerade steht zwar senkrecht auf $\\overline{AB}$, geht aber nicht durch die Mitte: Sie schneidet die Strecke 2,25 cm statt 3 cm von A entfernt"
+       ],
+       "fv": "Es kommt nur darauf an, dass die Kreise sich schneiden, nicht auf gleiche Radien."
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Beschreibe, wie du nur mit Zirkel und Lineal einen Winkel von 45° konstruierst.",
+       "e": [
+        "Erst einen rechten Winkel: Senkrechte zu einer Geraden g durch einen Punkt S auf g konstruieren",
+        "Dann diesen 90°-Winkel mit der Konstruktion der Winkelhalbierenden halbieren",
+        "Jeder Teilwinkel ist $90° : 2 = 45°$",
+        "Nochmals halbieren ergäbe 22,5°"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Bei der Senkrechten zu g durch einen Punkt P außerhalb von g schneidet ein Kreis um P die Gerade g in A und B. Erkläre, warum der Rest der Konstruktion eine Mittelsenkrechten-Konstruktion ist.",
+       "e": [
+        "P ist von A und B gleich weit entfernt (beides Radien), liegt also auf der Mittelsenkrechten von $\\overline{AB}$",
+        "Die Kreise um A und B mit gleichem Radius liefern einen zweiten Punkt Q dieser Mittelsenkrechten",
+        "Die Gerade PQ ist die Mittelsenkrechte von $\\overline{AB}$ und steht deshalb senkrecht auf g"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Auf dem Sportplatz soll mit Seil, Pflöcken und Kreide eine Linie genau senkrecht zur Seitenlinie markiert werden. Beschreibe, wie man vorgeht.",
+       "e": [
+        "Ein Seil, an einem Pflock festgehalten und gespannt herumgeführt, ersetzt den Zirkel",
+        "Pflock im gewünschten Punkt P der Seitenlinie: Bogen schneidet die Seitenlinie in A und B",
+        "Mit einem längeren Seil um A und um B je einen Bogen schlagen, Schnittpunkt Q markieren",
+        "Linie von P nach Q ziehen – sie steht senkrecht zur Seitenlinie"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Bei der Winkelhalbierenden schneidet ein Kreis um den Scheitel S die Schenkel in P und Q, gleich große Kreise um P und Q schneiden sich in T. Begründe, dass die Halbgerade ST den Winkel halbiert.",
+       "e": [
+        "S ist von P und Q gleich weit entfernt, T auch – beide liegen auf der Mittelsenkrechten von $\\overline{PQ}$",
+        "ST ist also die Mittelsenkrechte von $\\overline{PQ}$ und damit eine Symmetrieachse",
+        "Die Spiegelung an ST tauscht P und Q, also auch die beiden Schenkel",
+        "Gespiegelte Winkel sind gleich groß, also ist der Winkel halbiert"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Mit Zirkel und Lineal kann man einen Winkel von 60° konstruieren, also auch Winkel von 30°, 15° und 120°.“",
+       "e": [
+        "Richtig",
+        "60°: gleichseitiges Dreieck – Kreise um A und um B mit dem Radius $\\overline{AB}$",
+        "30° und 15° durch ein- und zweimaliges Halbieren mit der Winkelhalbierenden",
+        "120°: Nebenwinkel von 60°, dazu einen Schenkel über den Scheitel hinaus verlängern"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Erläutere, was herauskommt, wenn man die Konstruktion der Winkelhalbierenden auf einen gestreckten Winkel (180°) anwendet.",
+       "e": [
+        "Die Senkrechte zur Geraden durch den Scheitel S",
+        "Der Kreis um S schneidet die beiden Schenkel in zwei Punkten auf einer Geraden, rechts und links von S",
+        "Die gleich großen Kreise um diese Punkte schneiden sich senkrecht über S",
+        "Es ist genau die Konstruktion der Senkrechten durch einen Punkt auf der Geraden: $180° : 2 = 90°$"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Die Parallele zu g durch P kann man über eine Raute konstruieren oder, indem man zweimal eine Senkrechte konstruiert. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide sind exakt",
+        "Zwei Senkrechte: erst das Lot s von P auf g, dann die Senkrechte zu s durch P – zwei Geraden, die senkrecht auf s stehen, sind parallel (Stufenwinkel 90°)",
+        "Raute: Die Gerade PQ ist Gegenseite der Raute PABQ, gegenüberliegende Seiten einer Raute sind parallel",
+        "Der Rautenweg braucht weniger Kreisbögen, der andere nutzt nur schon bekannte Konstruktionen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Konstruktionen und besondere Linien",
+   "titel": "Konstruktionsbeschreibungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c11-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutere, woran man eine vollständige Konstruktionsbeschreibung erkennt.",
+       "e": [
+        "Die Schritte sind nummeriert und stehen in der Reihenfolge, in der man sie ausführt",
+        "Jeder Schritt nennt genau, was gezeichnet wird: „Kreis um A mit dem Radius 4 cm“, „Gerade durch P und Q“",
+        "Neue Punkte bekommen einen Namen",
+        "Jemand anderes kann die Konstruktion damit ausführen, ohne die Zeichnung zu sehen"
+       ]
+      },
+      {
+       "id": "c11-a-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Führe die Beschreibung im Kopf aus und gib an, welche Figur entsteht: „1. Zeichne $\\overline{AB}$ mit 5 cm. 2. Zeichne Kreise um A und um B mit dem Radius 5 cm. 3. Ein Schnittpunkt heißt C. 4. Verbinde A, B und C.“",
+       "e": [
+        "Ein gleichseitiges Dreieck mit der Seitenlänge 5 cm",
+        "C ist von A und von B je 5 cm entfernt, $\\overline{AB}$ ist auch 5 cm lang",
+        "Alle Winkel sind 60° groß"
+       ]
+      },
+      {
+       "id": "c11-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Verfasse eine Konstruktionsbeschreibung für ein Dreieck ABC mit $c = 6\\,\\mathrm{cm}$, $b = 4\\,\\mathrm{cm}$ und $a = 5\\,\\mathrm{cm}$.",
+       "e": [
+        "1. Zeichne die Strecke $\\overline{AB}$ mit der Länge $c = 6\\,\\mathrm{cm}$",
+        "2. Zeichne einen Kreis um A mit dem Radius $b = 4\\,\\mathrm{cm}$",
+        "3. Zeichne einen Kreis um B mit dem Radius $a = 5\\,\\mathrm{cm}$; ein Schnittpunkt der Kreise ist C",
+        "4. Verbinde C mit A und mit B"
+       ],
+       "fv": "Seite a wird an A angetragen – a liegt aber gegenüber von A, also zwischen B und C."
+      },
+      {
+       "id": "c11-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man in einer Konstruktionsbeschreibung jeden neuen Punkt benennt.",
+       "e": [
+        "Spätere Schritte beziehen sich auf ihn: „Kreis um S“, „Gerade durch S und T“",
+        "Oft entstehen zwei Schnittpunkte – mit dem Namen ist klar, welcher gemeint ist",
+        "Ohne Namen wird die Beschreibung ungenau oder lang („der obere Schnittpunkt der beiden Kreise“)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Finn beschreibt die Konstruktion der Mittelsenkrechten von $\\overline{AB}$ so: „Ich mache zwei Kreise und verbinde die Punkte.“ Nimm Stellung.",
+       "e": [
+        "Die Idee stimmt, die Beschreibung ist unvollständig",
+        "Es fehlt, um welche Punkte die Kreise gehen (A und B) und dass die Radien gleich und größer als die halbe Strecke sind",
+        "Es fehlt, welche Punkte verbunden werden: die beiden Schnittpunkte der Kreise, am besten mit Namen",
+        "Es entsteht eine Gerade, keine Strecke; die Schritte gehören nummeriert untereinander"
+       ]
+      },
+      {
+       "id": "c11-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Verfasse eine Konstruktionsbeschreibung für ein Quadrat mit der Seitenlänge 4 cm, bei der der rechte Winkel nicht mit dem Geodreieck gezeichnet wird.",
+       "e": [
+        "1. Zeichne $\\overline{AB}$ mit 4 cm und verlängere sie über A hinaus zur Geraden g",
+        "2. Konstruiere die Senkrechte zu g durch A (Kreis um A, gleich große Kreise um die beiden Schnittpunkte mit g)",
+        "3. Ein Kreis um A mit 4 cm schneidet die Senkrechte in D",
+        "4. Kreise um B und um D mit 4 cm schneiden sich in C; verbinde B mit C und C mit D"
+       ]
+      },
+      {
+       "id": "c11-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Emma sagt: „Bei einer Konstruktionsbeschreibung ist die Reihenfolge egal, Hauptsache alle Schritte stehen da.“ Beurteile Emmas Aussage.",
+       "e": [
+        "Im Allgemeinen falsch",
+        "Viele Schritte brauchen Punkte aus früheren Schritten: Einen Schnittpunkt gibt es erst, wenn beide Kreise gezeichnet sind",
+        "Nur unabhängige Schritte darf man tauschen, z. B. „Kreis um A“ und „Kreis um B“"
+       ]
+      },
+      {
+       "id": "c11-a-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Führe die Beschreibung im Kopf aus: „Zeichne $\\overline{AB}$ mit 6 cm und ihre Mittelsenkrechte, die $\\overline{AB}$ in M schneidet. Der Kreis um M durch A schneidet die Mittelsenkrechte oberhalb von $\\overline{AB}$ in C.“ Gib an, welches Dreieck ABC entsteht.",
+       "e": [
+        "Ein rechtwinkliges und gleichschenkliges Dreieck",
+        "C liegt auf dem Kreis mit dem Durchmesser $\\overline{AB}$, also $\\gamma = 90°$ (Satz des Thales)",
+        "C liegt auf der Mittelsenkrechten, also $\\overline{AC} = \\overline{BC}$, und $\\alpha = \\beta = 45°$",
+        "C liegt 3 cm über M"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Eine Konstruktionsbeschreibung ist vollständig, wenn jeder damit genau meine Zeichnung erhält.“",
+       "e": [
+        "Als Prüfung gut, aber zu streng",
+        "Lage und Richtung auf dem Blatt legt die Beschreibung meist nicht fest – die Figur darf verschoben oder gedreht sein",
+        "Ohne „oberhalb“ oder „unterhalb“ kann auch das Spiegelbild entstehen",
+        "Vollständig heißt: Form und Größe der Figur sind festgelegt"
+       ]
+      },
+      {
+       "id": "c11-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Beurteile die Beschreibung: „Zeichne $\\overline{AB}$ mit 8 cm, einen Kreis um A mit dem Radius 3 cm und einen Kreis um B mit dem Radius 4 cm. Der Schnittpunkt der Kreise heißt C.“",
+       "e": [
+        "Die Beschreibung lässt sich nicht ausführen",
+        "Die Kreise reichen zusammen nur $3 + 4 = 7$ cm weit, die Strecke ist aber 8 cm lang",
+        "Die Kreise schneiden sich nicht, es gibt keinen Punkt C und kein Dreieck",
+        "Für ein Dreieck müssen zwei Seiten zusammen länger sein als die dritte"
+       ]
+      },
+      {
+       "id": "c11-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K2",
+       "f": "Ole sagt: „Eine Konstruktionsbeschreibung ist wie ein Kochrezept.“ Beurteile den Vergleich.",
+       "e": [
+        "Teilweise passend",
+        "Gemeinsam: Schritte in fester Reihenfolge, vorher gegebene „Zutaten“ (Strecken, Winkel) und Werkzeuge",
+        "Unterschied: Ein Rezept erlaubt „eine Prise“ oder „nach Gefühl“, eine Konstruktion ist genau festgelegt",
+        "Unterschied: In der Konstruktion bekommen Zwischenergebnisse Namen, auf die man später zugreift"
+       ]
+      },
+      {
+       "id": "c11-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "In Lisas Beschreibung steht: „Zeichne einen Kreis um P, der g in zwei Punkten schneidet.“ Paul, ihr Sitznachbar, meint, das sei unvollständig, weil der Radius fehlt. Beurteile den Einwand.",
+       "e": [
+        "Der Einwand ist hier unberechtigt",
+        "Der Radius darf frei gewählt werden, weil das Ergebnis nicht von ihm abhängt",
+        "Lisa nennt die Bedingung, auf die es ankommt: Der Kreis muss g zweimal schneiden",
+        "Einen Radius muss man nur angeben, wenn er das Ergebnis bestimmt, z. B. eine Seitenlänge"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c12",
+   "phase": "Konstruktionen und besondere Linien",
+   "titel": "Besondere Linien im Dreieck",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c12-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen der Seitenhalbierenden $s_c$ und der Höhe $h_c$ im Dreieck ABC.",
+       "e": [
+        "Beide gehen von der Ecke C zur Seite c (bzw. ihrer Verlängerung)",
+        "$s_c$ endet in der Mitte von $\\overline{AB}$",
+        "$h_c$ steht senkrecht auf der Seite c und ist der Abstand von C zur Geraden AB",
+        "Im Allgemeinen sind es zwei verschiedene Linien"
+       ]
+      },
+      {
+       "id": "c12-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit Zirkel und Lineal die Seitenhalbierende $s_a$ eines Dreiecks ABC konstruierst.",
+       "e": [
+        "Die Mittelsenkrechte von $\\overline{BC}$ konstruieren",
+        "Ihr Schnittpunkt mit $\\overline{BC}$ ist die Mitte der Seite a",
+        "Diese Mitte mit der gegenüberliegenden Ecke A verbinden"
+       ]
+      },
+      {
+       "id": "c12-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Dreieck hat die Ecken $A(0\\mid 0)$, $B(8\\mid 0)$ und $C(2\\mid 6)$. Gib an, in welchen Punkten die Seitenhalbierenden $s_c$ und $s_a$ enden.",
+       "e": [
+        "$s_c$ endet in der Mitte von $\\overline{AB}$: $(4\\mid 0)$",
+        "$s_a$ endet in der Mitte von $\\overline{BC}$: $(5\\mid 3)$",
+        "Mitte: jeweils genau zwischen den x-Werten und zwischen den y-Werten"
+       ]
+      },
+      {
+       "id": "c12-a-1-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Gib für jede der vier Arten besonderer Linien im Dreieck an, wie ihr gemeinsamer Schnittpunkt heißt.",
+       "e": [
+        "Mittelsenkrechten: Umkreismittelpunkt U",
+        "Winkelhalbierende: Inkreismittelpunkt I",
+        "Seitenhalbierende: Schwerpunkt S",
+        "Höhen (oder ihre Verlängerungen): Höhenschnittpunkt H"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c12-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Im Dreieck ABC liegt die Seite a schräg auf dem Blatt. Emil zeichnet die Höhe $h_a$ von A aus senkrecht nach unten zum Blattrand. Erkläre seinen Fehler.",
+       "e": [
+        "$h_a$ muss senkrecht auf der Seite a stehen, nicht auf dem Blattrand",
+        "Richtig: Geodreieck mit der Mittellinie auf $\\overline{BC}$ legen und durch A zeichnen (oder das Lot konstruieren)",
+        "Nur wenn a waagerecht liegt, geht $h_a$ zufällig „senkrecht nach unten“"
+       ],
+       "fv": "„Höhe“ wird als senkrecht zum Blattrand verstanden, nicht als senkrecht zur Seite."
+      },
+      {
+       "id": "c12-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Die Seitenhalbierende $s_c$ halbiert auch den Winkel $\\gamma$.“",
+       "e": [
+        "Im Allgemeinen falsch",
+        "Gegenbeispiel: $A(0\\mid 0)$, $B(8\\mid 0)$, $C(0\\mid 6)$ – $s_c$ endet in $(4\\mid 0)$ und teilt $\\gamma$ (etwa 53°) in etwa 34° und 19°",
+        "Richtig ist sie nur, wenn $\\overline{AC} = \\overline{BC}$ ist (gleichschenkliges Dreieck mit Basis c)"
+       ]
+      },
+      {
+       "id": "c12-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Dreieck ABC ist gleichschenklig mit der Basis c. Gib an, welche besonderen Linien zur Basis zusammenfallen, und begründe.",
+       "e": [
+        "Alle vier: Mittelsenkrechte von $\\overline{AB}$, Winkelhalbierende von $\\gamma$, Seitenhalbierende $s_c$ und Höhe $h_c$",
+        "C ist von A und B gleich weit entfernt, liegt also auf der Mittelsenkrechten von $\\overline{AB}$",
+        "Diese Gerade ist die Symmetrieachse: Sie geht durch C und die Mitte von $\\overline{AB}$, steht senkrecht auf c und halbiert $\\gamma$"
+       ]
+      },
+      {
+       "id": "c12-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein dreieckiges Holzbrett soll waagerecht auf einer Bleistiftspitze balancieren. Erkläre, wie du den passenden Punkt findest.",
+       "e": [
+        "Der Punkt ist der Schwerpunkt S",
+        "Zwei Seitenhalbierende konstruieren, ihr Schnittpunkt ist S (die dritte geht auch hindurch)",
+        "Annahme: Das Brett ist überall gleich dick und aus demselben Holz"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c12-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Die Höhen eines Dreiecks schneiden sich immer innerhalb des Dreiecks.“",
+       "e": [
+        "Falsch, es hängt von der Dreiecksart ab",
+        "Spitzwinklig: Höhenschnittpunkt innerhalb",
+        "Rechtwinklig: genau in der Ecke mit dem rechten Winkel – die beiden Seiten am rechten Winkel sind selbst Höhen",
+        "Stumpfwinklig: außerhalb, man muss die Höhen verlängern"
+       ]
+      },
+      {
+       "id": "c12-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Die Winkelhalbierenden von $\\alpha$ und $\\beta$ schneiden sich im Punkt I. Begründe, dass der Winkel $\\angle AIB$ immer größer als 90° ist.",
+       "e": [
+        "Im Dreieck ABI ist $\\angle AIB = 180° - \\frac{\\alpha}{2} - \\frac{\\beta}{2}$ (IWS)",
+        "Weil $\\alpha + \\beta < 180°$, ist $\\frac{\\alpha}{2} + \\frac{\\beta}{2} < 90°$",
+        "Also bleibt für $\\angle AIB$ mehr als 90° übrig",
+        "Beispiel: $\\alpha = 70°$, $\\beta = 50°$ ergibt $180° - 35° - 25° = 120°$"
+       ]
+      },
+      {
+       "id": "c12-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Die Seitenhalbierende $s_c$ ist immer länger als die Höhe $h_c$.“",
+       "e": [
+        "Fast richtig: $s_c$ ist nie kürzer als $h_c$",
+        "$h_c$ ist das Lot von C auf die Gerade AB, also die kürzeste Verbindung von C zu dieser Geraden",
+        "Gleich lang sind beide, wenn sie zusammenfallen – im gleichschenkligen Dreieck mit Basis c",
+        "Richtig wäre: „… immer mindestens so lang wie …“"
+       ]
+      },
+      {
+       "id": "c12-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K5",
+       "f": "Lina sagt: „Der Schwerpunkt eines Dreiecks liegt genau auf halber Höhe.“ Beurteile Linas Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $A(0\\mid 0)$, $B(6\\mid 0)$, $C(0\\mid 6)$ – die Seitenhalbierenden schneiden sich in $S(2\\mid 2)$",
+        "Die Höhe auf $\\overline{AB}$ ist 6 LE lang, S liegt aber nur 2 LE über AB, also auf einem Drittel der Höhe",
+        "Anschaulich: Unten ist das Dreieck breiter, dort liegt mehr „Masse“"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c13",
+   "phase": "Konstruktionen und besondere Linien",
+   "titel": "Umkreis und Inkreis",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c13-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutere den Unterschied zwischen dem Umkreis und dem Inkreis eines Dreiecks.",
+       "e": [
+        "Der Umkreis geht durch alle drei Ecken, sein Mittelpunkt U ist von den Ecken gleich weit entfernt",
+        "U ist der Schnittpunkt der Mittelsenkrechten",
+        "Der Inkreis berührt alle drei Seiten von innen, sein Mittelpunkt I ist von den Seiten gleich weit entfernt",
+        "I ist der Schnittpunkt der Winkelhalbierenden"
+       ]
+      },
+      {
+       "id": "c13-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Inkreis eines Dreiecks ABC konstruierst.",
+       "e": [
+        "Die Winkelhalbierenden von zwei Winkeln konstruieren, z. B. von $\\alpha$ und $\\beta$",
+        "Ihr Schnittpunkt ist der Inkreismittelpunkt I",
+        "Das Lot von I auf eine Seite konstruieren; der Abstand von I zum Lotfußpunkt ist der Radius",
+        "Kreis um I mit diesem Radius zeichnen – er berührt alle drei Seiten"
+       ]
+      },
+      {
+       "id": "c13-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Dreieck hat die Ecken $A(0\\mid 0)$, $B(6\\mid 0)$ und $C(0\\mid 8)$. Gib den Umkreismittelpunkt U an.",
+       "e": [
+        "$U(3\\mid 4)$",
+        "Mittelsenkrechte von $\\overline{AB}$: die Gerade $x = 3$; Mittelsenkrechte von $\\overline{AC}$: die Gerade $y = 4$",
+        "U ist ihr Schnittpunkt; er ist die Mitte von $\\overline{BC}$",
+        "Der Radius ist 5 cm bei 1 LE = 1 cm (nachmessen)"
+       ]
+      },
+      {
+       "id": "c13-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Drei Dörfer wollen ein gemeinsames Feuerwehrhaus bauen, das von allen drei Dörfern gleich weit entfernt ist. Gib an, wie man den Standort auf der Karte findet.",
+       "e": [
+        "Die Dörfer als Ecken A, B, C eines Dreiecks auffassen",
+        "Gesucht ist der Umkreismittelpunkt U: Mittelsenkrechten von zwei Verbindungsstrecken konstruieren",
+        "Ihr Schnittpunkt ist der Standort",
+        "Annahme: Es zählt die Luftlinie, nicht der Weg über die Straßen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c13-a-2-1",
+       "art": "Verfahren übertragen",
+       "k": "K1",
+       "f": "Für den Inkreismittelpunkt konstruiert man nur zwei Winkelhalbierende. Begründe, dass die dritte auch durch I geht.",
+       "e": [
+        "I liegt auf $w_\\alpha$, ist also von den Seiten b und c gleich weit entfernt",
+        "I liegt auf $w_\\beta$, ist also von den Seiten a und c gleich weit entfernt",
+        "Dann ist I auch von a und b gleich weit entfernt",
+        "Ein Punkt im Dreieck, der von a und b gleich weit entfernt ist, liegt auf $w_\\gamma$"
+       ]
+      },
+      {
+       "id": "c13-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Sara hat den Inkreismittelpunkt I richtig konstruiert und zeichnet dann den Kreis um I durch die Ecke A. Erkläre, was dabei schiefgeht.",
+       "e": [
+        "Der Kreis wird zu groß und schneidet die Seiten, statt sie zu berühren",
+        "I ist von den Seiten gleich weit entfernt, nicht von den Ecken",
+        "Der Radius ist der Abstand von I zu einer Seite: das Lot von I auf die Seite"
+       ],
+       "fv": "Inkreis und Umkreis werden verwechselt: Der Kreis wird durch eine Ecke gelegt."
+      },
+      {
+       "id": "c13-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Bei einem Dreieck liegt der Umkreismittelpunkt U außerhalb, jenseits der Seite c. Gib an, was du daraus über die Winkel des Dreiecks schließt.",
+       "e": [
+        "Der Winkel $\\gamma$ ist stumpf",
+        "Läge U auf c, wäre c ein Durchmesser und $\\gamma = 90°$ (Thales); liegt U innerhalb, ist das Dreieck spitzwinklig",
+        "Die anderen beiden Winkel sind spitz, c ist die längste Seite"
+       ]
+      },
+      {
+       "id": "c13-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Der Inkreis eines Dreiecks ist immer kleiner als sein Umkreis.“",
+       "e": [
+        "Richtig",
+        "Der Inkreis liegt ganz im Dreieck",
+        "Das Dreieck liegt ganz im Umkreis, seine Ecken liegen auf dem Umkreis",
+        "Also liegt der Inkreis im Umkreis und füllt ihn nicht aus"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c13-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Durch drei beliebige Punkte kann man immer einen Kreis zeichnen.“",
+       "e": [
+        "Fast richtig – nicht, wenn die drei Punkte auf einer Geraden liegen",
+        "Bilden die Punkte ein Dreieck, ist der Umkreis der gesuchte Kreis",
+        "Liegen sie auf einer Geraden, sind die Mittelsenkrechten parallel und schneiden sich nicht",
+        "Dann gibt es keinen Punkt, der von allen drei gleich weit entfernt ist"
+       ]
+      },
+      {
+       "id": "c13-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Dörfer A und B liegen 10 km auseinander, das Dorf C liegt 1 km neben der Mitte ihrer Verbindungsstraße. Ein Funkmast für alle drei soll am Umkreismittelpunkt stehen. Beurteile diesen Plan.",
+       "e": [
+        "Ungünstig: Das Dreieck ist stark stumpfwinklig, U liegt 12 km von der Straße entfernt auf der anderen Seite",
+        "Der Mast müsste dann 13 km weit reichen",
+        "Besser: Mast in der Mitte von $\\overline{AB}$ – A und B sind 5 km entfernt, C nur 1 km",
+        "„Gleich weit“ ist hier nicht nötig, es reicht „höchstens so weit“"
+       ]
+      },
+      {
+       "id": "c13-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Der Inkreis berührt jede Seite genau in ihrer Mitte.“",
+       "e": [
+        "Im Allgemeinen falsch, nur im gleichseitigen Dreieck richtig",
+        "Gegenbeispiel: $A(0\\mid 0)$, $B(8\\mid 0)$, $C(0\\mid 6)$ hat den Inkreismittelpunkt $I(2\\mid 2)$ mit dem Radius 2",
+        "Der Inkreis berührt $\\overline{AB}$ in $(2\\mid 0)$, die Mitte ist aber $(4\\mid 0)$"
+       ],
+       "fv": "Inkreis und Mittelsenkrechten werden vermischt."
+      },
+      {
+       "id": "c13-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei Dreiecke mit demselben Umkreis haben auch dieselben Winkel.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Über dem Durchmesser $\\overline{AB}$ eines Kreises liegen Dreiecke mit C auf dem Halbkreis",
+        "Je nach Lage von C hat man z. B. 90°, 45°, 45° oder 90°, 60°, 30° – beide haben denselben Umkreis",
+        "Zu einem Kreis gibt es unendlich viele verschiedene Dreiecke"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c14",
+   "phase": "Konstruktionen und besondere Linien",
+   "titel": "Kongruenz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c14-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was es bedeutet, dass zwei Figuren kongruent sind.",
+       "e": [
+        "Sie sind deckungsgleich: Ausgeschnitten kann man sie genau aufeinanderlegen",
+        "Dazu darf man verschieben, drehen und auch umklappen (spiegeln)",
+        "Entsprechende Seiten sind gleich lang, entsprechende Winkel gleich groß",
+        "Die Lage auf dem Blatt spielt keine Rolle"
+       ]
+      },
+      {
+       "id": "c14-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Es gilt $\\triangle ABC \\cong \\triangle DEF$. Gib an, welche Seite so lang ist wie $\\overline{BC}$ und welcher Winkel so groß ist wie $\\alpha$.",
+       "e": [
+        "Die Reihenfolge der Buchstaben zeigt, welche Ecken sich entsprechen: A zu D, B zu E, C zu F",
+        "$\\overline{BC}$ entspricht $\\overline{EF}$",
+        "$\\alpha$ (bei A) entspricht dem Winkel bei D"
+       ]
+      },
+      {
+       "id": "c14-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein Rechteck wird durch eine Diagonale in zwei Dreiecke zerlegt. Begründe, dass die beiden Dreiecke kongruent sind.",
+       "e": [
+        "Eine halbe Drehung (um 180°) um den Mittelpunkt des Rechtecks bringt das Rechteck mit sich selbst zur Deckung",
+        "Dabei geht das eine Dreieck genau in das andere über",
+        "Auch sichtbar: Beide haben einen rechten Winkel zwischen denselben zwei Seitenlängen und die Diagonale gemeinsam"
+       ]
+      },
+      {
+       "id": "c14-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K3",
+       "f": "Beschreibe, wie du ohne Messen prüfst, ob zwei ausgeschnittene Papierdreiecke kongruent sind.",
+       "e": [
+        "Ein Dreieck auf das andere legen",
+        "Verschieben und drehen, bis zwei Ecken passen – notfalls umdrehen",
+        "Decken sie sich vollständig, sind sie kongruent",
+        "Gelingt das in keiner Lage, sind sie nicht kongruent"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c14-a-2-1",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Kongruente Figuren haben denselben Umfang. Beurteile die Umkehrung dieses Satzes.",
+       "e": [
+        "Umkehrung: „Wenn zwei Figuren denselben Umfang haben, dann sind sie kongruent.“",
+        "Falsch",
+        "Gegenbeispiel: Ein Rechteck mit 2 cm und 4 cm und ein Quadrat mit 3 cm haben beide 12 cm Umfang",
+        "Sie sind nicht deckungsgleich"
+       ]
+      },
+      {
+       "id": "c14-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Lukas sagt: „Ein Dreieck und sein Spiegelbild sind nicht kongruent, weil man das Spiegelbild umdrehen muss.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Sie sind kongruent",
+        "Beim Prüfen auf Kongruenz darf man die Figur auch umklappen",
+        "Alle Seiten und Winkel bleiben beim Spiegeln gleich groß, nur der Umlaufsinn der Ecken kehrt sich um"
+       ],
+       "fv": "Kongruent heißt nur „durch Verschieben und Drehen deckungsgleich“."
+      },
+      {
+       "id": "c14-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K5",
+       "f": "Das Dreieck mit $A(1\\mid 1)$, $B(4\\mid 1)$, $C(1\\mid 3)$ wird auf das Dreieck mit $D(9\\mid 1)$, $E(6\\mid 1)$, $F(9\\mid 3)$ abgebildet. Gib an, durch welche Bewegung das geht.",
+       "e": [
+        "Spiegelung an der senkrechten Geraden $x = 5$",
+        "A und D, B und E, C und F liegen jeweils gleich weit links und rechts von $x = 5$ auf gleicher Höhe",
+        "Also sind die Dreiecke kongruent",
+        "Verschieben oder Drehen allein reicht nicht: Die Ecken laufen im Bild andersherum"
+       ]
+      },
+      {
+       "id": "c14-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei Kreise sind genau dann kongruent, wenn sie denselben Radius haben.“",
+       "e": [
+        "Richtig",
+        "Gleicher Radius: Mittelpunkt auf Mittelpunkt schieben, dann decken sich die Kreise",
+        "Kongruente Kreise sind deckungsgleich, also auch gleich groß – der Radius muss übereinstimmen",
+        "Beim Kreis legt eine einzige Größe die ganze Form fest"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c14-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Puzzleteil wird gespiegelt nachgebaut. Beurteile die Aussage: „Das neue Teil ist kongruent zum alten, also passt es ins Puzzle.“",
+       "e": [
+        "Mathematisch kongruent: Spiegelbilder sind deckungsgleich",
+        "Trotzdem passt es nicht: Zum Umklappen müsste man das Teil umdrehen, dann liegt das Bild unten",
+        "Im Puzzle sind nur Verschieben und Drehen möglich",
+        "Das Modell „kongruent heißt passt“ übersieht diese Einschränkung"
+       ]
+      },
+      {
+       "id": "c14-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Zwei Rechtecke mit gleich langen Diagonalen sind kongruent.“",
+       "e": [
+        "Falsch",
+        "Ein Rechteck mit 3 cm und 4 cm hat eine 5 cm lange Diagonale",
+        "Ein Quadrat mit der Diagonale 5 cm hat aber Seiten von etwa 3,5 cm",
+        "Alle Rechtecke mit derselben Diagonale passen in denselben Thaleskreis – es gibt unendlich viele verschiedene"
+       ]
+      },
+      {
+       "id": "c14-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Spiegelt man eine Figur zweimal nacheinander, erhält man eine Figur, die man auch durch Verschieben oder Drehen bekommt.“",
+       "e": [
+        "Richtig",
+        "Zwei Spiegelungen machen das Umklappen wieder rückgängig, der Umlaufsinn ist wie vorher",
+        "Parallele Spiegelachsen: Das Ergebnis ist eine Verschiebung",
+        "Sich schneidende Spiegelachsen: Das Ergebnis ist eine Drehung um den Schnittpunkt"
+       ]
+      },
+      {
+       "id": "c14-a-3-4",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Begründe mit einer Spiegelung, dass im gleichschenkligen Dreieck ABC mit der Basis $\\overline{AB}$ die Basiswinkel gleich groß sind.",
+       "e": [
+        "Wegen $\\overline{AC} = \\overline{BC}$ liegt C auf der Mittelsenkrechten von $\\overline{AB}$",
+        "Die Spiegelung an dieser Mittelsenkrechten tauscht A und B und lässt C fest",
+        "Das Dreieck geht in sich selbst über, $\\alpha$ wird auf $\\beta$ abgebildet",
+        "Gespiegelte Winkel sind gleich groß, also $\\alpha = \\beta$ – der Basiswinkelsatz"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c15",
+   "phase": "Konstruktionen und besondere Linien",
+   "titel": "Kongruenzsätze",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c15-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Abkürzung SWS beim Kongruenzsatz bedeutet.",
+       "e": [
+        "Zwei Dreiecke stimmen in zwei Seiten und dem Winkel zwischen diesen Seiten überein",
+        "Dann sind sie kongruent",
+        "Das W steht in der Mitte: Der Winkel ist der eingeschlossene Winkel",
+        "Beispiel: b, c und $\\alpha$ – $\\alpha$ liegt bei A zwischen b und c"
+       ]
+      },
+      {
+       "id": "c15-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein Dreieck hat $a = 4\\,\\mathrm{cm}$, $b = 6\\,\\mathrm{cm}$ und $\\gamma = 50°$. Ein zweites hat zwei Seiten mit 6 cm und 4 cm, die einen Winkel von 50° einschließen. Begründe, dass die Dreiecke kongruent sind.",
+       "e": [
+        "$\\gamma$ liegt bei C zwischen den Seiten a und b, ist also der eingeschlossene Winkel",
+        "Beide Dreiecke stimmen in zwei Seiten und dem eingeschlossenen Winkel überein",
+        "Nach dem Kongruenzsatz SWS sind sie kongruent"
+       ]
+      },
+      {
+       "id": "c15-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Von einem Dreieck kennst du $c = 5\\,\\mathrm{cm}$, $\\alpha = 40°$ und $\\beta = 70°$. Gib an, welcher Kongruenzsatz zeigt, dass das Dreieck damit eindeutig festgelegt ist.",
+       "e": [
+        "WSW",
+        "Die Seite c liegt zwischen A und B, die Winkel $\\alpha$ und $\\beta$ liegen an ihren beiden Enden",
+        "Jedes Dreieck mit diesen Angaben ist kongruent zu jedem anderen"
+       ]
+      },
+      {
+       "id": "c15-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Aus drei Holzleisten mit 30 cm, 40 cm und 50 cm wird ein Dreieck zusammengeschraubt. Begründe, dass jedes so gebaute Dreieck gleich aussieht.",
+       "e": [
+        "Alle diese Dreiecke stimmen in allen drei Seiten überein",
+        "Nach dem Kongruenzsatz SSS sind sie kongruent",
+        "Die Winkel liegen damit fest – das Dreieck ist starr und wackelt nicht",
+        "Annahme: Die Leisten werden genau an ihren Enden verschraubt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c15-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Dreieck 1 hat $c = 5\\,\\mathrm{cm}$, $\\alpha = 40°$, $\\beta = 60°$, Dreieck 2 hat $c = 5\\,\\mathrm{cm}$, $\\alpha = 60°$, $\\beta = 40°$. Mila sagt: „Die Winkel sind vertauscht, also sind die Dreiecke nicht kongruent.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Die Dreiecke sind kongruent",
+        "Beide haben eine 5-cm-Seite mit 40° an einem und 60° am anderen Ende (WSW)",
+        "Dreieck 2 ist das Spiegelbild von Dreieck 1, nur A und B sind anders benannt",
+        "Es kommt auf die Lage der Stücke an, nicht auf die Buchstaben"
+       ]
+      },
+      {
+       "id": "c15-a-2-2",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Von einem Dreieck kennst du $\\alpha = 50°$, $\\beta = 70°$ und $a = 5\\,\\mathrm{cm}$. Begründe, dass das Dreieck eindeutig festgelegt ist, obwohl a nicht zwischen $\\alpha$ und $\\beta$ liegt.",
+       "e": [
+        "Mit der Innenwinkelsumme: $\\gamma = 180° - 50° - 70° = 60°$",
+        "Die Seite a liegt zwischen B und C, also zwischen $\\beta$ und $\\gamma$",
+        "Damit sind eine Seite und die beiden anliegenden Winkel bekannt: WSW",
+        "Bei zwei Winkeln und einer Seite liegt deshalb immer alles fest"
+       ]
+      },
+      {
+       "id": "c15-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Beurteile die Aussage: „Zwei Dreiecke, die in allen drei Winkeln übereinstimmen, sind kongruent.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: zwei gleichseitige Dreiecke mit 3 cm und mit 5 cm Seitenlänge – alle Winkel 60°",
+        "Sie haben dieselbe Form, aber verschiedene Größe",
+        "Es muss mindestens eine Seite übereinstimmen, deshalb gibt es keinen Satz WWW"
+       ],
+       "fv": "Gleiche Winkel werden mit „deckungsgleich“ verwechselt."
+      },
+      {
+       "id": "c15-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K1",
+       "f": "M ist die Mitte von $\\overline{AB}$, P liegt auf der Mittelsenkrechten. Begründe mit einem Kongruenzsatz, dass P von A und von B gleich weit entfernt ist.",
+       "e": [
+        "Betrachte die Dreiecke AMP und BMP",
+        "$\\overline{AM} = \\overline{BM}$ (M ist die Mitte), beide haben bei M einen rechten Winkel, $\\overline{MP}$ gehört zu beiden",
+        "Nach SWS sind sie kongruent",
+        "Also sind auch die dritten Seiten gleich lang: $\\overline{PA} = \\overline{PB}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c15-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Beim Kongruenzsatz SsW muss der Winkel der längeren Seite gegenüberliegen. Erläutere am Beispiel $c = 6\\,\\mathrm{cm}$, $\\alpha = 30°$ und $a = 4\\,\\mathrm{cm}$, was sonst passieren kann.",
+       "e": [
+        "Konstruktion: $\\overline{AB}$ zeichnen, 30° bei A antragen, Kreis um B mit 4 cm",
+        "Der Kreis schneidet den freien Schenkel zweimal – zwei verschiedene Dreiecke, einmal mit spitzem, einmal mit stumpfem Winkel bei C",
+        "Die Angaben legen das Dreieck also nicht fest, denn $\\alpha$ liegt der kürzeren Seite a gegenüber",
+        "Mit $a = 7\\,\\mathrm{cm}$ (länger als c) gäbe es nur einen Schnittpunkt auf dem Schenkel"
+       ]
+      },
+      {
+       "id": "c15-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Für Vierecke gilt auch ein Satz SSSS: Stimmen zwei Vierecke in allen vier Seiten überein, sind sie kongruent.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: ein Quadrat mit 3 cm und eine Raute mit 3 cm Seitenlänge und einem 60°-Winkel",
+        "Ein Viereck aus vier Leisten lässt sich verschieben („wackelt“), ein Dreieck aus drei Leisten nicht",
+        "Für Vierecke braucht man mehr Angaben, z. B. zusätzlich eine Diagonale oder einen Winkel"
+       ]
+      },
+      {
+       "id": "c15-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei rechtwinklige Dreiecke sind kongruent, wenn sie in der längsten Seite und einer weiteren Seite übereinstimmen.“",
+       "e": [
+        "Richtig",
+        "Der rechte Winkel ist der größte Winkel und liegt der längsten Seite gegenüber",
+        "Bekannt sind also zwei Seiten und der Winkel, der der längeren gegenüberliegt: SsW"
+       ]
+      },
+      {
+       "id": "c15-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Um die Breite $\\overline{AB}$ eines Teiches zu bestimmen, steckt Ella einen Pfahl C ab. Dann verlängert sie AC über C hinaus um dieselbe Länge bis A′ und ebenso BC bis B′. Begründe, dass $\\overline{A'B'}$ so lang ist wie der Teich breit.",
+       "e": [
+        "$\\overline{CA'} = \\overline{CA}$ und $\\overline{CB'} = \\overline{CB}$ (so abgesteckt)",
+        "Die Winkel bei C sind Scheitelwinkel, also gleich groß",
+        "Nach SWS sind die Dreiecke ABC und A′B′C kongruent, also $\\overline{A'B'} = \\overline{AB}$",
+        "Die Strecke $\\overline{A'B'}$ liegt an Land und kann gemessen werden"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2351 @@
+{
+ "fach": "mathe",
+ "stufe": "8",
+ "titel": "Lineare Funktionen",
+ "quelle": "Lerntheke 8/lineare-funktionen (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Wertetabelle und Funktionsgleichung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum du in einer Wertetabelle die x-Werte frei wählen darfst, die y-Werte aber nicht.",
+       "e": [
+        "Die x-Werte sind die Eingabe: Man entscheidet selbst, für welche Stellen man die Funktion untersucht",
+        "die y-Werte ergeben sich aus der Funktionsgleichung oder der Sachsituation",
+        "zu jedem x-Wert gehört genau ein y-Wert – ein frei gewählter y-Wert passt in der Regel nicht zur Funktion"
+       ]
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine Wertetabelle enthält die Wertepaare $(1\\mid 12)$, $(2\\mid 6)$, $(3\\mid 4)$ und $(4\\mid 3)$. Gib eine passende Funktionsgleichung an.",
+       "e": [
+        "$y=12:x$",
+        "das Produkt $x\\cdot y$ ist bei allen Wertepaaren 12",
+        "die Funktion ist antiproportional: doppelter x-Wert, halber y-Wert"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Vergleiche Wertetabelle und Funktionsgleichung als Beschreibung derselben Funktion.",
+       "e": [
+        "Die Wertetabelle zeigt nur einzelne Wertepaare, die man direkt ablesen kann",
+        "die Funktionsgleichung beschreibt alle Wertepaare: Man kann zu jedem x-Wert den y-Wert berechnen, auch zu 1000 oder 2,7",
+        "aus der Gleichung kann man jederzeit eine Tabelle machen, aus einer Tabelle die Gleichung nicht immer sicher"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Bei einer Funktion wird jede Zahl $x$ halbiert und das Ergebnis um 3 verkleinert. Gib die Funktionsgleichung an.",
+       "e": [
+        "$y=x:2-3$ (auch $y=0{,}5\\cdot x-3$)",
+        "Reihenfolge beachten: erst halbieren, dann 3 abziehen – $(x-3):2$ wäre eine andere Funktion",
+        "Probe: $x=10$ ergibt $5-3=2$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Zu einer Funktion gehören die Wertepaare $(1\\mid 5)$, $(2\\mid 7)$ und $(3\\mid 9)$. Ben sagt: „Zu 1 gehört 5, also lautet die Gleichung $y=5\\cdot x$.“ Nimm Stellung.",
+       "e": [
+        "Bens Gleichung ist falsch: Für $x=2$ liefert sie 10 statt 7",
+        "Ben hat nur das erste Wertepaar geprüft",
+        "der y-Wert wächst je Schritt um 2 und für $x=1$ ist er 5: $y=2\\cdot x+3$",
+        "Probe mit allen drei Wertepaaren: 5, 7, 9 ✓"
+       ],
+       "fv": "Aus einem einzigen Wertepaar wird auf eine proportionale Funktion geschlossen."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lea sagt: „$y=2\\cdot(x+3)$ und $y=2\\cdot x+6$ beschreiben verschiedene Funktionen, die Gleichungen sehen ja verschieden aus.“ Beurteile Leas Aussage.",
+       "e": [
+        "Die Aussage ist falsch: Beide Gleichungen beschreiben dieselbe Funktion",
+        "ausmultipliziert gilt $2\\cdot(x+3)=2\\cdot x+6$, die Terme sind gleichwertig",
+        "deshalb liefern beide zu jedem x-Wert denselben y-Wert, z. B. $x=-1$: beide Male 4",
+        "gleiche Wertetabelle bedeutet gleiche Funktion"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für eine Klassenfahrt zahlt jede Person 180 € für Unterkunft und Programm, der Bus kostet 900 € und wird gleichmäßig auf alle verteilt. Stelle eine Funktionsgleichung für die Kosten pro Person bei $x$ Teilnehmenden auf.",
+       "e": [
+        "$y=180+900:x$ ($y$: Kosten pro Person in €)",
+        "Busanteil pro Person: $900:x$, dazu der feste Betrag 180 €",
+        "Beispiele: 25 Personen: $180+36=216$ €, 30 Personen: 210 €",
+        "je mehr mitfahren, desto günstiger – aber nie unter 180 €"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Vergleiche die Funktionen Seitenlänge → Umfang und Seitenlänge → Flächeninhalt eines Quadrats.",
+       "e": [
+        "Umfang: $y=4\\cdot x$, Flächeninhalt: $y=x\\cdot x$",
+        "Wertetabelle für $x=1$, 2, 3, 4: Umfang 4, 8, 12, 16; Flächeninhalt 1, 4, 9, 16",
+        "der Umfang ist proportional zur Seitenlänge: doppelte Seite, doppelter Umfang",
+        "der Flächeninhalt nicht: doppelte Seite, vierfacher Flächeninhalt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Jonas sagt: „Bei $y=3\\cdot x+2$ verdoppelt sich der y-Wert, wenn man den x-Wert verdoppelt.“ Beurteile Jonas’ Aussage.",
+       "e": [
+        "Die Aussage ist falsch: $x=1$ ergibt 5, $x=2$ ergibt 8 und nicht 10",
+        "verdoppelt wird nur der Teil $3\\cdot x$, der Summand 2 bleibt gleich",
+        "allgemein: doppelter x-Wert gibt $6\\cdot x+2$, doppelter y-Wert wäre $6\\cdot x+4$",
+        "die Regel gilt nur für proportionale Funktionen $y=q\\cdot x$"
+       ],
+       "fv": "Die Verdopplungs-Regel der proportionalen Funktionen wird auf alle Funktionen übertragen."
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Handytarif kostet 15 € im Monat, 20 Minuten sind frei, jede weitere Minute kostet 0,50 €. Ben beschreibt die Kosten mit $y=0{,}5\\cdot x+5$ ($x$: Minuten im Monat). Beurteile Bens Funktionsgleichung.",
+       "e": [
+        "Ab 20 Minuten stimmt die Gleichung: $15+0{,}5\\cdot(x-20)=0{,}5\\cdot x+5$, z. B. 60 Minuten: 35 €",
+        "unter 20 Minuten ist sie falsch: Es kostet immer 15 €, die Gleichung liefert für 10 Minuten nur 10 €",
+        "die Kosten lassen sich nicht mit einer einzigen Gleichung beschreiben: bis 20 Minuten $y=15$, danach $y=0{,}5\\cdot x+5$"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Jede Funktion kann man mit einer Funktionsgleichung beschreiben.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiel: Uhrzeit → Temperatur an einem Tag; es gibt nur Messwerte, keine Rechenvorschrift",
+        "solche Funktionen beschreibt man mit Wertetabelle, Graph oder Worten",
+        "manchmal findet man eine Gleichung, die nur ungefähr passt (Modell)"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bei einer Funktion gilt $y=4\\cdot x-3$. Gib die Funktionsgleichung einer Funktion an, die aus dem y-Wert wieder den x-Wert macht.",
+       "e": [
+        "$y=(x+3):4$",
+        "rückwärts rechnen: Gegenoperationen in umgekehrter Reihenfolge, erst $+3$, dann $:4$",
+        "Probe: $2\\to 4\\cdot 2-3=5\\to (5+3):4=2$ ✓"
+       ],
+       "fv": "Die Gegenoperationen werden in der alten Reihenfolge ausgeführt: $y=x:4+3$."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Koordinatensystem und Graphen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was der Graph einer Funktion im Koordinatensystem darstellt.",
+       "e": [
+        "Der Graph besteht aus allen Punkten $(x\\mid y)$, deren Koordinaten ein Wertepaar der Funktion sind",
+        "jeder Punkt des Graphen entspricht einer Zeile der Wertetabelle",
+        "man sieht auf einen Blick, wie sich der y-Wert ändert, wenn x größer wird"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Auf der x-Achse stehen 2 Kästchen für eine Einheit, auf der y-Achse steht 1 Kästchen für 10 Einheiten. Gib an, wie viele Kästchen du für den Punkt $P(3\\mid 40)$ nach rechts und nach oben gehst.",
+       "e": [
+        "6 Kästchen nach rechts: $3\\cdot 2=6$",
+        "4 Kästchen nach oben: $40:10=4$",
+        "die Achsen dürfen verschieden eingeteilt sein, jede Achse aber gleichmäßig"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K6",
+       "f": "Vom Punkt $A(1\\mid -2)$ aus gehst du 3 Einheiten nach links und 4 Einheiten nach oben. Gib den Punkt an, bei dem du ankommst.",
+       "e": [
+        "$(-2\\mid 2)$",
+        "nach links verkleinert den x-Wert: $1-3=-2$",
+        "nach oben vergrößert den y-Wert: $-2+4=2$"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Der Graph einer proportionalen Funktion geht durch den Punkt $(4\\mid 2)$. Gib zwei weitere Punkte des Graphen an.",
+       "e": [
+        "z. B. $(2\\mid 1)$, $(8\\mid 4)$ oder $(-2\\mid -1)$, außerdem $(0\\mid 0)$",
+        "proportional: halber x-Wert, halber y-Wert; doppelter x-Wert, doppelter y-Wert",
+        "Funktionsgleichung $y=0{,}5\\cdot x$, der Graph ist eine Gerade durch den Ursprung"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Mia sagt: „Beim Eintragen eines Punktes muss man immer zuerst nach rechts oder links gehen, sonst landet man woanders.“ Beurteile Mias Aussage.",
+       "e": [
+        "Die Aussage ist falsch: Die Reihenfolge der Bewegungen ist egal, man landet am selben Punkt",
+        "wichtig ist nur die Reihenfolge der Koordinaten: Die erste gibt rechts/links an, die zweite oben/unten",
+        "Beispiel $(4\\mid 1)$: erst 4 nach rechts und 1 nach oben oder umgekehrt – derselbe Punkt"
+       ],
+       "fv": "Die feste Reihenfolge der Koordinaten wird mit einer festen Reihenfolge beim Gehen verwechselt."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Lukas zeichnet den Graphen von $y=12:x$ und verbindet die Punkte $(-2\\mid -6)$ und $(2\\mid 6)$ mit einer Linie durch den Ursprung. Nimm Stellung.",
+       "e": [
+        "Der Fehler: Zu $x=0$ gibt es keinen y-Wert, denn durch 0 kann man nicht teilen",
+        "der Graph geht nicht durch den Ursprung und auch nicht über die y-Achse hinweg",
+        "er besteht aus zwei getrennten Ästen: rechts oben für positive x, links unten für negative x",
+        "die Äste sind gekrümmt, nicht gerade"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Die Punkte $A(-1\\mid 1)$, $B(3\\mid 1)$ und $C(5\\mid 4)$ sind Ecken eines Parallelogramms $ABCD$. Bestimme den Punkt $D$.",
+       "e": [
+        "$D(1\\mid 4)$",
+        "von B nach A geht es 4 nach links, also von C aus ebenso 4 nach links: $5-4=1$, y-Wert bleibt 4",
+        "Kontrolle: Von A nach D geht es 2 nach rechts und 3 nach oben, genau wie von B nach C"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Graph soll die Temperatur in einer Kühltruhe nach dem Einschalten zeigen ($x$: Zeit in h, $y$: Temperatur in °C). Beschreibe, in welchem Bereich des Koordinatensystems der Graph verläuft.",
+       "e": [
+        "nur rechts der y-Achse, denn die Zeit ist nicht negativ",
+        "er beginnt oberhalb der x-Achse (Raumtemperatur, etwa 20 °C) und fällt dann unter die x-Achse",
+        "der größte Teil liegt unterhalb der x-Achse, weil eine Truhe etwa auf −18 °C kühlt",
+        "die y-Achse muss also auch weit genug nach unten eingeteilt werden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Untersuche, wie sich der Graph von $y=2\\cdot x+1$ verändert, wenn man alle y-Werte mit $-1$ multipliziert.",
+       "e": [
+        "Der Graph wird an der x-Achse gespiegelt",
+        "aus jedem Punkt $(x\\mid y)$ wird $(x\\mid -y)$, z. B. $(1\\mid 3)$ wird $(1\\mid -3)$",
+        "neue Gleichung: $y=-(2\\cdot x+1)=-2\\cdot x-1$",
+        "aus der steigenden Geraden wird eine fallende"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Darstellung wechseln",
+       "k": "K3",
+       "f": "Untersuche, wo im Koordinatensystem alle Punkte liegen, bei denen x-Wert und y-Wert zusammen 5 ergeben.",
+       "e": [
+        "Auf einer fallenden Geraden durch $(0\\mid 5)$ und $(5\\mid 0)$",
+        "weitere Punkte: $(2\\mid 3)$, $(-1\\mid 6)$, $(7\\mid -2)$ – auch Kommazahlen wie $(2{,}5\\mid 2{,}5)$",
+        "es ist der Graph der Funktion $y=5-x$: wird x um 1 größer, wird y um 1 kleiner"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Den Graphen einer Funktion kann man immer vollständig zeichnen.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "die x-Werte gehen nach links und rechts unendlich weit, eine Zeichnung zeigt nur einen Ausschnitt",
+        "bei $y=12:x$ werden die y-Werte nahe 0 beliebig groß, sie passen nie ganz aufs Blatt",
+        "man zeichnet den Teil, der für die Frage oder die Sachsituation wichtig ist"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tom sagt: „Ein Punkt, dessen y-Wert kleiner ist als sein x-Wert, liegt immer unterhalb des Graphen von $y=x$.“ Beurteile Toms Aussage.",
+       "e": [
+        "Die Aussage stimmt",
+        "zum x-Wert $a$ liegt auf dem Graphen der Punkt $(a\\mid a)$",
+        "ein Punkt $(a\\mid b)$ mit $b<a$ liegt genau senkrecht darunter, z. B. $(3\\mid 1)$ unter $(3\\mid 3)$",
+        "das gilt auch für negative Zahlen: $(-1\\mid -4)$ liegt unter $(-1\\mid -1)$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Terme aufstellen und vereinfachen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre den Unterschied zwischen den Termen $2x$ und $x^2$.",
+       "e": [
+        "$2x=x+x$ ist das Doppelte von $x$, $x^2=x\\cdot x$ ist $x$ mal sich selbst",
+        "Beispiel $x=3$: $2x=6$, aber $x^2=9$",
+        "nur für $x=0$ und $x=2$ haben beide Terme denselben Wert"
+       ],
+       "fv": "$x^2$ wird als $2\\cdot x$ gelesen."
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Term $3(x-4)-2(x+1)$ vereinfachst.",
+       "e": [
+        "Ergebnis: $x-14$",
+        "erst die Klammern ausmultiplizieren: $3(x-4)=3x-12$",
+        "beim Minus vor der zweiten Klammer ändern sich alle Vorzeichen: $-2(x+1)=-2x-2$",
+        "dann gleichartige Summanden zusammenfassen: $3x-2x=x$, $-12-2=-14$"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Kinoticket kostet $x$ Euro, eine Tüte Popcorn 2 Euro weniger als ein Ticket. Stelle einen Term für den Preis von 3 Tickets und 2 Tüten Popcorn auf.",
+       "e": [
+        "$3x+2(x-2)$",
+        "vereinfacht: $3x+2x-4=5x-4$",
+        "Popcorn kostet $x-2$, die Klammer ist nötig, weil beide Tüten 2 Euro billiger sind"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass der Term $4(x+2)$ für jede Zahl $x$ denselben Wert hat wie $4x+8$.",
+       "e": [
+        "Distributivgesetz: Jeder Summand in der Klammer wird mit 4 multipliziert",
+        "anschaulich: $4(x+2)$ bedeutet viermal $x+2$, also $x+x+x+x+2+2+2+2=4x+8$",
+        "Beispiel $x=3$: $4\\cdot 5=20$ und $12+8=20$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lukas sagt: „$(x+1)(x+2)$ ist dasselbe wie $x^2+2$.“ Beurteile Lukas’ Aussage.",
+       "e": [
+        "Die Aussage ist falsch",
+        "jeder Summand der ersten Klammer wird mit jedem der zweiten multipliziert: $x^2+2x+x+2=x^2+3x+2$",
+        "Lukas hat die gemischten Produkte $2x$ und $x$ vergessen",
+        "Probe mit $x=1$: $2\\cdot 3=6$, aber $1+2=3$"
+       ],
+       "fv": "Beim Ausmultiplizieren zweier Klammern werden nur „Erstes mal Erstes“ und „Letztes mal Letztes“ gerechnet."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Streichhölzer werden zu einer Reihe von Quadraten gelegt, benachbarte Quadrate teilen sich ein Hölzchen. Ole beschreibt die Anzahl der Hölzer mit $3n+1$, Ida mit $4+3(n-1)$ ($n$: Anzahl der Quadrate). Vergleiche die beiden Terme.",
+       "e": [
+        "Beide Terme sind richtig und gleichwertig: $4+3(n-1)=4+3n-3=3n+1$",
+        "Ole: ein Anfangsholz, dann für jedes Quadrat 3 weitere",
+        "Ida: das erste Quadrat braucht 4, jedes weitere 3",
+        "Kontrolle: 1, 2, 3 Quadrate brauchen 4, 7, 10 Hölzer"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ben vereinfacht $7x-(3x-4)$ zu $4x-4$. Nimm Stellung.",
+       "e": [
+        "Richtig ist $4x+4$",
+        "ein Minus vor der Klammer ändert alle Vorzeichen in der Klammer: $-(3x-4)=-3x+4$",
+        "Ben hat nur das Vorzeichen von $3x$ geändert",
+        "Probe mit $x=1$: $7-(-1)=8$, aber $4\\cdot 1-4=0$"
+       ],
+       "fv": "Beim Minus vor der Klammer wird nur der erste Summand umgedreht."
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib einen Term mit einer Klammer an, der sich zu $5x-3$ vereinfachen lässt.",
+       "e": [
+        "z. B. $5(x-1)+2$, denn $5x-5+2=5x-3$",
+        "oder $3(x-1)+2x$, denn $3x-3+2x=5x-3$",
+        "Kontrolle immer durch Ausmultiplizieren und Zusammenfassen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Jan vereinfacht $5x-2(x-1)$ zu $7x+2$ und prüft mit $x=0$: Beide Terme ergeben 2. Er sagt: „Also stimmt meine Umformung.“ Beurteile Jans Aussage.",
+       "e": [
+        "Die Umformung ist falsch, richtig ist $3x+2$",
+        "mit $x=0$ fallen alle Summanden mit $x$ weg, die Probe prüft nur die Zahl ohne $x$",
+        "mit $x=1$ fällt der Fehler auf: $5-0=5$, aber $7+2=9$",
+        "eine Einsetzprobe kann Fehler aufdecken, aber nicht beweisen, dass die Umformung stimmt – besser mit einer Zahl wie 3 prüfen"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Tim sagt: „Beim Vereinfachen wird ein Term immer kürzer.“ Beurteile Tims Aussage.",
+       "e": [
+        "Die Aussage stimmt nicht immer",
+        "Zusammenfassen macht kürzer: $5x+2x-3+1=7x-2$",
+        "Ausmultiplizieren macht oft länger: $(x+3)^2=x^2+6x+9$",
+        "„vereinfachen“ heißt, den Term in eine übersichtliche Form für den nächsten Schritt zu bringen – die Länge entscheidet nicht"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Randfall",
+       "k": "K4",
+       "f": "Ein quadratischer Rahmen wird aus Fliesen gelegt, an jeder Seite liegen $x$ Fliesen. Für die Anzahl aller Fliesen gilt der Term $4x-4$. Untersuche, für welche Werte von $x$ dieser Term passt.",
+       "e": [
+        "Der Term passt für $x=2$, 3, 4, …: z. B. $x=5$ ergibt 16 Fliesen",
+        "$-4$, weil jede Eckfliese zu zwei Seiten gehört und sonst doppelt gezählt würde",
+        "für $x=1$ liefert der Term 0, es liegt aber eine Fliese – hier gibt es keine doppelt gezählten Ecken",
+        "Kommazahlen und negative Zahlen sind in der Situation sinnlos"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Zahlentrick: Denk dir eine Zahl, addiere 3, verdopple das Ergebnis, subtrahiere 6 und halbiere. Begründe mit einem Term, warum am Ende immer die gedachte Zahl herauskommt.",
+       "e": [
+        "Mit der gedachten Zahl $x$: $((x+3)\\cdot 2-6):2$",
+        "$(x+3)\\cdot 2=2x+6$, minus 6 ergibt $2x$, halbiert ergibt $x$",
+        "der Term ist gleichwertig zu $x$, deshalb klappt der Trick für jede Zahl, auch für negative und Kommazahlen",
+        "ein Beispiel zeigt nur, dass es einmal klappt – der Term zeigt es für alle Zahlen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Termwerte berechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum der Term $4-2{,}5\\cdot x$ für $x=0{,}4$ den Wert 3 hat und nicht 0,6.",
+       "e": [
+        "Punkt vor Strich: zuerst $2{,}5\\cdot 0{,}4=1$, dann $4-1=3$",
+        "0,6 erhält man, wenn man falsch zuerst $4-2{,}5=1{,}5$ rechnet und dann $1{,}5\\cdot 0{,}4$",
+        "das wäre der Term $(4-2{,}5)\\cdot x$ – dafür bräuchte man eine Klammer"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man beim Einsetzen von $x=-4$ in den Term $x^2$ eine Klammer setzen muss.",
+       "e": [
+        "Mit Klammer: $(-4)^2=(-4)\\cdot(-4)=16$",
+        "ohne Klammer bedeutet $-4^2=-(4\\cdot 4)=-16$, quadriert wird nur die 4",
+        "die Klammer zeigt, dass die ganze Zahl mit ihrem Vorzeichen eingesetzt wird"
+       ],
+       "fv": "$-4^2$ wird als $(-4)^2=16$ gelesen."
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Der Term $1{,}5\\cdot x-12$ beschreibt Lauras Kontostand in Euro nach $x$ Wochen. Berechne den Wert für $x=6$ und deute ihn.",
+       "e": [
+        "$1{,}5\\cdot 6-12=9-12=-3$",
+        "nach 6 Wochen ist Lauras Konto 3 € im Minus",
+        "sie hat mit 12 € Schulden begonnen und spart 1,50 € pro Woche"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Wert des Terms $-3\\cdot(x-1{,}2)$ für $x=0{,}2$ berechnest.",
+       "e": [
+        "Ergebnis: 3",
+        "zuerst die Klammer: $0{,}2-1{,}2=-1$",
+        "dann multiplizieren: $-3\\cdot(-1)=3$, Minus mal Minus ergibt Plus"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Tim berechnet den Term $x^2-4x$ für $x=-3$ und erhält $9-12=-3$. Nimm Stellung.",
+       "e": [
+        "Richtig ist 21",
+        "$(-3)^2=9$ hat Tim richtig berechnet",
+        "Fehler beim zweiten Teil: $-4\\cdot(-3)=+12$, also $9+12=21$",
+        "Tim hat das Minus von $-3$ nicht mitgenommen"
+       ],
+       "fv": "Bei negativen Zahlen wird das Vorzeichen beim Einsetzen weggelassen."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für die Lufttemperatur an einem Sommertag gilt ungefähr $15-0{,}6\\cdot x$ ($x$: Höhe in Hundert Metern, Ergebnis in °C). Ole rechnet für einen 3000 m hohen Berg $15-0{,}6\\cdot 3000=-1785$. Beurteile Oles Ergebnis.",
+       "e": [
+        "Das Ergebnis ist unmöglich, so kalt wird es auf der Erde nirgends",
+        "Ole hat 3000 eingesetzt, gemeint sind aber Hundert Meter: $x=30$",
+        "richtig: $15-0{,}6\\cdot 30=15-18=-3$, also etwa −3 °C auf dem Gipfel",
+        "ein unrealistisches Ergebnis ist ein Hinweis, die Einheiten zu prüfen"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Mia sagt: „Der Term $-x$ hat immer einen negativen Wert.“ Beurteile Mias Aussage.",
+       "e": [
+        "Die Aussage ist falsch",
+        "$-x$ ist die Gegenzahl von $x$, nicht automatisch eine negative Zahl",
+        "für negative $x$ ist $-x$ positiv: $x=-5$ ergibt $-(-5)=5$",
+        "für $x=0$ ist $-x=0$"
+       ],
+       "fv": "Ein Minuszeichen vor einer Variablen wird als „negativ“ gelesen."
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Für den Wert von $3(x-2)+3$ bei $x=2{,}4$ setzt Lea direkt ein, Ben vereinfacht zuerst zu $3x-3$. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide erhalten 4,2",
+        "Lea: $3\\cdot 0{,}4+3=1{,}2+3=4{,}2$ – hier bequem, weil $2{,}4-2$ einfach ist",
+        "Ben: $3\\cdot 2{,}4-3=7{,}2-3=4{,}2$",
+        "Vereinfachen lohnt sich, wenn man viele Werte berechnen muss, z. B. für eine Wertetabelle"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Das Quadrat einer Zahl ist immer größer als die Zahl selbst.“",
+       "e": [
+        "Die Aussage ist falsch",
+        "Gegenbeispiel: $0{,}5^2=0{,}25$, und 0,25 ist kleiner als 0,5",
+        "für alle Zahlen zwischen 0 und 1 ist das Quadrat kleiner, für 0 und 1 gleich groß",
+        "für negative Zahlen und Zahlen über 1 stimmt die Aussage"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, was mit dem Wert des Terms $12:x$ passiert, wenn du für $x$ Zahlen immer näher an 0 einsetzt.",
+       "e": [
+        "Der Wert wird immer größer: $x=0{,}1$ ergibt 120, $x=0{,}01$ ergibt 1200",
+        "bei negativen Zahlen nahe 0 wird er immer kleiner: $x=-0{,}1$ ergibt $-120$",
+        "für $x=0$ gibt es keinen Wert, durch 0 kann man nicht teilen"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "In der Fahrschule lernt man für den Bremsweg die Faustformel $(x:10)^2$ ($x$: Geschwindigkeit in km/h, Bremsweg in m). Max sagt: „Wer doppelt so schnell fährt, hat nach der Formel einen doppelt so langen Bremsweg.“ Beurteile Max’ Aussage.",
+       "e": [
+        "Die Aussage ist falsch: Der Bremsweg wird viermal so lang",
+        "50 km/h: $5^2=25$ m; 100 km/h: $10^2=100$ m",
+        "die Geschwindigkeit steht im Quadrat: doppelte Zahl, vierfaches Quadrat",
+        "die Faustformel ist nur ein Näherungswert, z. B. bei nasser Straße ist der Bremsweg länger"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Lisa berechnet den Term $300\\cdot x-99$ für $x=\\frac{1}{3}$ und rundet dafür $\\frac{1}{3}$ auf 0,33. Beurteile ihr Ergebnis.",
+       "e": [
+        "Lisa erhält $300\\cdot 0{,}33-99=99-99=0$, richtig ist $300\\cdot\\frac{1}{3}-99=100-99=1$",
+        "der kleine Rundungsfehler von etwa 0,003 wird mit 300 multipliziert und fällt dann ins Gewicht",
+        "besser mit dem Bruch rechnen oder erst am Ende runden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Gleichungen lösen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $0{,}2x+1{,}5=3{,}1$ löst.",
+       "e": [
+        "Lösung: $x=8$",
+        "auf beiden Seiten 1,5 subtrahieren: $0{,}2x=1{,}6$",
+        "beide Seiten durch 0,2 teilen (oder mit 5 multiplizieren): $x=8$",
+        "Probe: $1{,}6+1{,}5=3{,}1$ ✓"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was es bedeutet, dass $x=-2$ eine Lösung der Gleichung $3-4x=2x+15$ ist.",
+       "e": [
+        "Setzt man $-2$ für $x$ ein, haben beide Seiten denselben Wert",
+        "links: $3-4\\cdot(-2)=3+8=11$, rechts: $2\\cdot(-2)+15=11$",
+        "es entsteht eine wahre Aussage $11=11$; jede andere Zahl liefert eine falsche Aussage"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man bei der Gleichung $-3x=12$ durch $-3$ teilt und nicht durch 3.",
+       "e": [
+        "Ziel ist, dass $x$ allein steht: $-3x:(-3)=x$",
+        "teilt man durch 3, bleibt $-x=4$ stehen und man braucht noch einen Schritt",
+        "Lösung: $x=12:(-3)=-4$, Probe: $-3\\cdot(-4)=12$ ✓"
+       ]
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Modellieren",
+       "k": "K5",
+       "f": "Auf einer Balkenwaage im Gleichgewicht liegen links zwei gleich schwere Päckchen und ein 5-kg-Gewicht, rechts 17 kg. Bestimme mit einer Gleichung, wie schwer ein Päckchen ist.",
+       "e": [
+        "$2x+5=17$, also $x=6$: Ein Päckchen wiegt 6 kg",
+        "auf beiden Seiten 5 kg wegnehmen: $2x=12$ – die Waage bleibt im Gleichgewicht",
+        "beide Seiten halbieren: $x=6$",
+        "jede Äquivalenzumformung entspricht einer Veränderung, die auf beiden Seiten der Waage gleich ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ole löst $5-2x=11$: „$-2x=6$, also $x=3$.“ Nimm Stellung.",
+       "e": [
+        "Der erste Schritt stimmt, der zweite nicht: $6:(-2)=-3$",
+        "richtig ist $x=-3$",
+        "Probe mit 3: $5-6=-1\\neq 11$; Probe mit $-3$: $5+6=11$ ✓"
+       ],
+       "fv": "Beim Teilen durch eine negative Zahl geht das Vorzeichen verloren."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ben sagt: „Die Gleichung $4x=0$ hat keine Lösung, weil man 0 nicht teilen kann.“ Beurteile Bens Aussage.",
+       "e": [
+        "Die Aussage ist falsch: $x=0$ ist die Lösung",
+        "man darf 0 durch 4 teilen: $0:4=0$",
+        "verboten ist nur das Teilen durch 0",
+        "Probe: $4\\cdot 0=0$ ✓"
+       ],
+       "fv": "„0 kann man nicht teilen“ wird mit „durch 0 kann man nicht teilen“ verwechselt."
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Drei Geschwister sind zusammen 38 Jahre alt. Ben ist 4 Jahre älter als Lea, Mia ist 2 Jahre jünger als Lea. Bestimme die Alter der drei mit einer Gleichung.",
+       "e": [
+        "Lea ist 12, Ben 16 und Mia 10 Jahre alt",
+        "Leas Alter $x$: $x+(x+4)+(x-2)=38$",
+        "zusammengefasst $3x+2=38$, also $3x=36$ und $x=12$",
+        "Kontrolle: $12+16+10=38$ ✓"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Bei der Gleichung $3x+4=5x-6$ subtrahiert Ida zuerst $3x$, Tom zuerst $5x$. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide kommen auf $x=5$",
+        "Ida: $4=2x-6$, dann $10=2x$, also $x=5$ – sie rechnet mit positiven Zahlen",
+        "Tom: $-2x+4=-6$, dann $-2x=-10$, also $x=5$ – er muss durch $-2$ teilen, das ist fehleranfälliger",
+        "günstig ist meist, das kleinere Vielfache von $x$ abzuziehen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, wie sich die Lösung der Gleichung $2x+4=10$ verändert, wenn man die Zahl 4 immer weiter vergrößert.",
+       "e": [
+        "Die Lösung wird immer kleiner: Wird die 4 um 1 größer, wird die Lösung um 0,5 kleiner",
+        "Beispiele: mit 4 ist $x=3$, mit 5 ist $x=2{,}5$",
+        "mit 10 ist $x=0$, ab Zahlen über 10 wird die Lösung negativ, z. B. mit 12: $x=-1$",
+        "allgemein: Lösung $=(10-\\text{Zahl}):2$"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Jonas teilt bei der Gleichung $5x=2x$ beide Seiten durch $x$ und erhält $5=2$. Er sagt: „Die Gleichung hat keine Lösung.“ Beurteile Jonas’ Aussage.",
+       "e": [
+        "Die Aussage ist falsch: $x=0$ ist eine Lösung, denn $0=0$",
+        "durch $x$ zu teilen ist keine erlaubte Umformung, weil $x$ den Wert 0 haben könnte",
+        "richtig: $2x$ subtrahieren, $3x=0$, also $x=0$",
+        "Äquivalenzumformungen nur mit Zahlen ungleich 0 multiplizieren oder dividieren"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Das Zahlenrätsel „Ich denke mir eine Zahl, multipliziere sie mit 3 und subtrahiere 7, dann erhalte ich 8“ löst Mia durch Rückwärtsrechnen, Paul mit einer Gleichung. Beurteile, wann Rückwärtsrechnen nicht mehr ausreicht.",
+       "e": [
+        "Hier klappen beide Wege: $(8+7):3=5$ und $3x-7=8$ ergibt $x=5$",
+        "Rückwärtsrechnen funktioniert nur, wenn die gesuchte Zahl einmal vorkommt",
+        "kommt sie auf beiden Seiten vor, z. B. „… dann erhalte ich die gedachte Zahl plus 5“: $3x-7=x+5$, braucht man Äquivalenzumformungen (Lösung 6)"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Eine Mutter ist 40 Jahre alt, ihr Sohn 12. Zur Frage „In wie vielen Jahren ist die Mutter fünfmal so alt wie ihr Sohn?“ erhält Lea mit einer Gleichung $x=-5$. Deute dieses Ergebnis.",
+       "e": [
+        "Gleichung: $40+x=5\\cdot(12+x)$, also $40+x=60+5x$ und $x=-5$",
+        "$-5$ bedeutet: vor 5 Jahren – da war die Mutter 35 und der Sohn 7, und $35=5\\cdot 7$ ✓",
+        "in der Zukunft passiert das nie, weil die Mutter immer weniger als fünfmal so alt ist",
+        "die Gleichung liefert die Antwort, die Bedeutung muss man im Sachzusammenhang klären"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Funktionen und Steigung",
+   "titel": "Funktion oder nicht?",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel Person → Geburtsdatum, warum dieser Zusammenhang eine Funktion ist.",
+       "e": [
+        "Funktion: Jede Person hat genau ein Geburtsdatum",
+        "dass mehrere Personen am selben Tag Geburtstag haben, ist erlaubt – ein y-Wert darf zu mehreren x-Werten gehören",
+        "umgekehrt ist Geburtsdatum → Person keine Funktion: Zu einem Datum gehören oft mehrere Personen"
+       ],
+       "fv": "Gleiche y-Werte bei verschiedenen x-Werten seien bei einer Funktion verboten."
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du an einem Graphen erkennst, ob er zu einer Funktion gehört.",
+       "e": [
+        "Gedanklich eine senkrechte Linie (parallel zur y-Achse) über den Graphen schieben",
+        "trifft jede senkrechte Linie den Graphen höchstens einmal: Funktion",
+        "trifft eine senkrechte Linie ihn zweimal oder öfter, gehören zu diesem x-Wert mehrere y-Werte: keine Funktion",
+        "waagerechte Linien dürfen den Graphen mehrmals treffen"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "In einer Wertetabelle steht der x-Wert 3 zweimal, einmal mit dem y-Wert 5 und einmal mit dem y-Wert 7. Begründe, ob die Tabelle zu einer Funktion gehört.",
+       "e": [
+        "Keine Funktion",
+        "zum x-Wert 3 gehören zwei y-Werte, 5 und 7",
+        "bei einer Funktion gehört zu jedem x-Wert genau ein y-Wert",
+        "im Graphen lägen $(3\\mid 5)$ und $(3\\mid 7)$ senkrecht übereinander"
+       ]
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Entscheide, ob die Wertepaare $(1\\mid 4)$, $(2\\mid 4)$ und $(3\\mid 4)$ zu einer Funktion gehören können.",
+       "e": [
+        "Ja",
+        "jeder x-Wert kommt nur einmal vor und hat genau einen y-Wert",
+        "dass alle denselben y-Wert haben, ist erlaubt",
+        "die Punkte liegen auf einer waagerechten Geraden, z. B. $f(x)=4$"
+       ],
+       "fv": "Gleiche y-Werte machen den Zusammenhang zu „keiner Funktion“."
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Lea legt ihr Lineal waagerecht auf einen Graphen. Es trifft den Graphen zweimal. Lea sagt: „Das ist keine Funktion.“ Nimm Stellung.",
+       "e": [
+        "Leas Schluss ist falsch",
+        "eine waagerechte Linie verbindet Punkte mit gleichem y-Wert – zwei Treffer heißen nur: zwei x-Werte haben denselben y-Wert, das ist erlaubt",
+        "prüfen muss man mit einer senkrechten Linie, denn die verbindet Punkte mit gleichem x-Wert",
+        "Beispiel: Temperatur im Laufe eines Tages – um 9 Uhr und um 19 Uhr kann es gleich warm sein"
+       ],
+       "fv": "Waagerechte und senkrechte Prüflinie werden verwechselt."
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei einer Funktion gehören zu verschiedenen x-Werten immer verschiedene y-Werte.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel Schüler:in → Alter in Jahren: Viele haben dasselbe Alter, trotzdem ist es eine Funktion",
+        "ebenso $f(x)=4$: Alle x-Werte haben denselben y-Wert",
+        "die Bedingung betrifft nur die x-Werte: Zu jedem x-Wert gehört genau ein y-Wert"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Vernetzen",
+       "k": "K1",
+       "f": "Begründe, ob der Zusammenhang Länge eines Rechtecks → Flächeninhalt eine Funktion ist.",
+       "e": [
+        "Keine Funktion",
+        "zur Länge 4 cm gehören je nach Breite viele Flächeninhalte, z. B. $4\\,\\mathrm{cm^2}$ (Breite 1 cm) oder $12\\,\\mathrm{cm^2}$ (Breite 3 cm)",
+        "anders bei Quadraten: Seitenlänge → Flächeninhalt ist eine Funktion, z. B. 4 cm → $16\\,\\mathrm{cm^2}$",
+        "ebenso bei fester Breite, z. B. 2 cm: $f(x)=2x$"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Begründe, ob der Zusammenhang Haltestelle → Abfahrtszeit im Fahrplan einer Buslinie eine Funktion ist.",
+       "e": [
+        "Für den ganzen Tag nicht: An einer Haltestelle fährt der Bus zu vielen Zeiten ab",
+        "für eine einzelne Fahrt schon: Jede Haltestelle hat dann genau eine Abfahrtszeit",
+        "ob ein Zusammenhang eine Funktion ist, hängt davon ab, wie man ihn genau festlegt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Vertauscht man bei einer linearen Funktion die x-Werte und die y-Werte, erhält man wieder eine Funktion.“",
+       "e": [
+        "Als allgemeine Aussage falsch, sie stimmt nur für $m\\neq 0$",
+        "bei $m\\neq 0$ gehört zu jedem y-Wert genau ein x-Wert, z. B. bei $f(x)=2x+1$ zum y-Wert 7 nur $x=3$",
+        "Ausnahme $m=0$, z. B. $f(x)=4$: Nach dem Vertauschen gehören zum x-Wert 4 alle y-Werte",
+        "der neue Graph wäre eine senkrechte Gerade – keine Funktion"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Navi ordnet jedem Zeitpunkt einer Autofahrt die Entfernung zum Ziel zu. Beurteile, ob auch Entfernung zum Ziel → Zeitpunkt eine Funktion ist.",
+       "e": [
+        "Zeitpunkt → Entfernung ist eine Funktion: Das Auto ist zu jedem Zeitpunkt an genau einem Ort",
+        "umgekehrt nur, wenn das Auto dem Ziel ständig näher kommt",
+        "hält es an einer Ampel, gehört zu derselben Entfernung ein ganzer Zeitraum – keine Funktion",
+        "ebenso bei einem Umweg, der zuerst vom Ziel wegführt"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Mia sagt: „Ein Kreis kann nie der Graph einer Funktion sein, ein Halbkreis aber immer.“ Beurteile Mias Aussage.",
+       "e": [
+        "Der erste Teil stimmt: Eine senkrechte Linie durch das Innere trifft den Kreis zweimal",
+        "der zweite Teil stimmt nur teilweise: Der obere oder untere Halbkreis ist Graph einer Funktion",
+        "der linke oder rechte Halbkreis nicht – eine senkrechte Linie trifft ihn zweimal",
+        "es kommt also auf die Lage an"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, wie viele Punkte der Graph einer Funktion mit der y-Achse gemeinsam haben kann.",
+       "e": [
+        "Höchstens einen",
+        "auf der y-Achse ist $x=0$, und zur Stelle 0 gehört höchstens ein y-Wert",
+        "keinen, wenn die Stelle 0 nicht erlaubt ist, z. B. bei $y=12:x$ aus Klasse 7",
+        "mit der x-Achse dagegen kann ein Graph viele Punkte gemeinsam haben"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Funktionen und Steigung",
+   "titel": "Wertetabelle und Graph, Stelle und Funktionswert",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre bei $f(x)=-2x+5$ den Unterschied zwischen der Stelle 3 und dem Funktionswert an der Stelle 3.",
+       "e": [
+        "Die Stelle 3 ist der x-Wert, den man einsetzt",
+        "der Funktionswert ist der zugehörige y-Wert: $f(3)=-2\\cdot 3+5=-1$",
+        "zusammen ergeben sie den Punkt $(3\\mid -1)$ auf dem Graphen"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du am Graphen einer Funktion abliest, an welcher Stelle sie den Funktionswert 4 hat.",
+       "e": [
+        "Auf der y-Achse bei 4 starten",
+        "waagerecht bis zum Graphen gehen",
+        "von dort senkrecht zur x-Achse gehen und die Stelle ablesen",
+        "trifft die waagerechte Linie den Graphen mehrmals, gibt es mehrere solche Stellen"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib zu $f(x)=0{,}5x-1$ die Funktionswerte an den Stellen $-2$, 0 und 4 an.",
+       "e": [
+        "$f(-2)=-2$, $f(0)=-1$, $f(4)=1$",
+        "Punkt vor Strich: z. B. $0{,}5\\cdot(-2)-1=-1-1=-2$",
+        "Punkte $(-2\\mid -2)$, $(0\\mid -1)$ und $(4\\mid 1)$"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von $f$ geht durch den Punkt $(-1\\mid 3)$. Erkläre, was man daraus über $f(-1)$ und über $f(3)$ weiß.",
+       "e": [
+        "$f(-1)=3$: An der Stelle $-1$ ist der Funktionswert 3",
+        "über $f(3)$ weiß man nichts – 3 ist hier ein Funktionswert, keine Stelle",
+        "erst Stelle (x-Wert), dann Funktionswert (y-Wert)"
+       ],
+       "fv": "Aus dem Punkt wird $f(3)=-1$ abgelesen."
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ben berechnet für $f(x)=-3x+2$: $f(-2)=-6+2=-4$. Nimm Stellung.",
+       "e": [
+        "Falsch: $-3\\cdot(-2)=+6$",
+        "richtig: $f(-2)=6+2=8$",
+        "Kontrolle: $f$ fällt, also muss der Funktionswert links von 0 größer sein als $f(0)=2$"
+       ],
+       "fv": "Minus mal minus ergibt minus."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Umkehrung",
+       "k": "K4",
+       "f": "Für die Höhe einer Kerze gilt $f(x)=18-1{,}5x$ ($x$: Brenndauer in h, $f(x)$: Höhe in cm). Bestimme die Stelle mit dem Funktionswert 6 und deute sie.",
+       "e": [
+        "$x=8$",
+        "$18-1{,}5x=6$, also $-1{,}5x=-12$ und $x=8$",
+        "nach 8 Stunden Brenndauer ist die Kerze noch 6 cm hoch",
+        "Probe: $18-1{,}5\\cdot 8=6$"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein Graph soll durch $(0\\mid 1)$, $(1\\mid 3)$, $(2\\mid 9)$ und $(3\\mid 11)$ gehen. Begründe, ob er eine Gerade sein kann.",
+       "e": [
+        "Nein",
+        "die x-Werte wachsen immer um 1, die y-Werte aber um 2, dann 6, dann 2",
+        "bei einer Geraden wäre die Zunahme bei gleichen Schritten immer gleich",
+        "die Punkte mit dem Lineal zu einer Geraden zu verbinden, wäre falsch"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Emma liest am Graphen von $f(x)=0{,}4x+1$ ab: $f(3)$ ist ungefähr 2. Beurteile Emmas Ergebnis.",
+       "e": [
+        "Rechnung: $f(3)=0{,}4\\cdot 3+1=2{,}2$",
+        "Emmas Wert ist als Schätzung brauchbar, aber nicht genau",
+        "Ablesen ist durch Zeichnung und Kästchen begrenzt, 0,2 ist nur ein Bruchteil eines Kästchens",
+        "genaue Funktionswerte bestimmt man rechnerisch"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lukas sagt: „Es gilt $f(2)=4$ und $f(4)=16$, also ist $f(3)=10$.“ Beurteile Lukas’ Aussage.",
+       "e": [
+        "Nur richtig, wenn der Graph eine Gerade ist – dann liegt $f(3)$ genau in der Mitte zwischen 4 und 16",
+        "allgemein falsch: Gegenbeispiel Seitenlänge → Flächeninhalt eines Quadrats mit $f(2)=4$, $f(4)=16$, aber $f(3)=9$",
+        "ohne zu wissen, wie der Graph dazwischen verläuft, kann man $f(3)$ nicht bestimmen"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, an wie vielen Stellen eine lineare Funktion den Funktionswert 5 haben kann.",
+       "e": [
+        "Bei $m\\neq 0$ an genau einer Stelle: Die Gerade steigt oder fällt und kreuzt die Höhe 5 genau einmal",
+        "bei $f(x)=5$ an allen Stellen",
+        "bei $m=0$ und $b\\neq 5$, z. B. $f(x)=2$, an keiner Stelle",
+        "an genau zwei Stellen nie"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Eine Wertetabelle mit fünf Wertepaaren legt den Graphen einer Funktion fest.“",
+       "e": [
+        "Falsch",
+        "zwischen den Punkten kann der Graph beliebig verlaufen, z. B. im Bogen oder mit Zacken",
+        "die Tabelle zeigt nur einen Ausschnitt",
+        "weiß man dagegen, dass die Funktion linear ist, reichen schon zwei Wertepaare"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K3",
+       "f": "Gib eine Funktion an, für die $f(2)=f(6)$ gilt, deren Graph aber keine waagerechte Gerade ist.",
+       "e": [
+        "Zum Beispiel ein Graph wie ein Berg mit dem höchsten Punkt bei $x=4$, etwa die Höhe eines geworfenen Balls",
+        "als Funktionsgleichung z. B. $f(x)=(x-4)\\cdot(x-4)$: $f(2)=4$ und $f(6)=4$",
+        "mit einer linearen Funktion geht es nicht: Bei $m\\neq 0$ haben verschiedene Stellen verschiedene Funktionswerte"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Funktionen und Steigung",
+   "titel": "Steigung und Steigungsdreieck",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Steigung $m=-2$ über den Graphen einer linearen Funktion aussagt.",
+       "e": [
+        "Die Gerade fällt (von links nach rechts gelesen)",
+        "geht man 1 nach rechts, geht sie 2 nach unten",
+        "der Funktionswert wird mit jedem x-Schritt um 1 um 2 kleiner"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit einem Steigungsdreieck die Steigung einer gezeichneten Geraden bestimmst.",
+       "e": [
+        "Zwei gut ablesbare Punkte auf der Geraden wählen (Gitterpunkte)",
+        "vom linken Punkt waagerecht nach rechts bis unter oder über den rechten Punkt, dann senkrecht zu ihm",
+        "Steigung = senkrechte Strecke : waagerechte Strecke",
+        "nach unten zählt negativ"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein Steigungsdreieck an einer Geraden geht 4 nach rechts und 2 nach oben. Gib zwei andere Steigungsdreiecke an derselben Geraden an.",
+       "e": [
+        "Die Steigung ist $m=\\frac{2}{4}=0{,}5$",
+        "z. B. 2 nach rechts und 1 nach oben, 1 nach rechts und 0,5 nach oben oder 6 nach rechts und 3 nach oben",
+        "auch 2 nach links und 1 nach unten passt"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Erkläre, wie die Steigung einer Ursprungsgeraden mit dem Faktor $q$ einer proportionalen Funktion zusammenhängt.",
+       "e": [
+        "Die Steigung ist der Faktor: $y=q\\cdot x$ hat die Steigung $m=q$",
+        "ein Schritt nach rechts bringt $q$ nach oben",
+        "Beispiel: $y=1{,}5\\cdot x$ hat die Steigung 1,5",
+        "eine proportionale Funktion ist eine lineare Funktion mit $b=0$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jana berechnet die Steigung der Geraden durch $A(-2\\mid 1)$ und $B(2\\mid -5)$: $m=\\frac{-5-1}{-2-2}=1{,}5$. Nimm Stellung.",
+       "e": [
+        "Falsch: Im Zähler rechnet sie B minus A, im Nenner A minus B",
+        "die Reihenfolge muss oben und unten gleich sein",
+        "richtig: $m=\\frac{-5-1}{2-(-2)}=\\frac{-6}{4}=-1{,}5$",
+        "Kontrolle: Von A nach B geht es nach rechts und nach unten, die Gerade fällt, also ist $m$ negativ"
+       ],
+       "fv": "Die Punkte werden in Zähler und Nenner in verschiedener Reihenfolge eingesetzt."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tim sagt: „Eine Gerade mit $m=-4$ ist flacher als eine Gerade mit $m=3$, weil $-4$ kleiner ist als 3.“ Beurteile Tims Aussage.",
+       "e": [
+        "Falsch",
+        "wie steil eine Gerade ist, hängt vom Betrag der Steigung ab, also davon, wie weit sie pro Schritt nach oben oder unten geht",
+        "$m=-4$: 1 nach rechts, 4 nach unten; $m=3$: 1 nach rechts, 3 nach oben – die Gerade mit $m=-4$ ist steiler",
+        "das Vorzeichen sagt nur, ob die Gerade steigt oder fällt"
+       ],
+       "fv": "Eine negative Steigung bedeute eine flache Gerade."
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Auf der x-Achse steht ein Kästchen für 2 Einheiten, auf der y-Achse ein Kästchen für 1 Einheit. Ein Steigungsdreieck geht 3 Kästchen nach rechts und 3 Kästchen nach oben. Bestimme die Steigung.",
+       "e": [
+        "$m=0{,}5$",
+        "nach rechts sind es $3\\cdot 2=6$ Einheiten, nach oben 3 Einheiten",
+        "$m=\\frac{3}{6}=0{,}5$",
+        "die Gerade sieht wie eine Gerade mit $m=1$ aus, das täuscht wegen der Achseneinteilung"
+       ],
+       "fv": "Man zählt Kästchen statt Einheiten."
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Rampe für Rollstühle darf höchstens 6 % Steigung haben. Bestimme, wie lang sie waagerecht mindestens sein muss, um 48 cm Höhe zu überwinden.",
+       "e": [
+        "Mindestens 8 m",
+        "6 % heißt 6 cm Höhe auf 100 cm waagerechte Strecke, also $m=0{,}06$",
+        "$48:0{,}06=800$, also 800 cm",
+        "Kontrolle: $0{,}06\\cdot 800=48$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass ein großes und ein kleines Steigungsdreieck an derselben Geraden dieselbe Steigung liefern.",
+       "e": [
+        "Eine Gerade steigt gleichmäßig: Jeder gleich große Schritt nach rechts bringt gleich viel nach oben",
+        "ein großes Dreieck lässt sich wie eine Treppe aus kleinen zusammensetzen, z. B. drei Dreiecke mit 2 nach rechts und 1 nach oben ergeben 6 nach rechts und 3 nach oben",
+        "das Verhältnis bleibt gleich: $\\frac{1}{2}=\\frac{3}{6}$",
+        "auch verschobene Dreiecke liefern dasselbe, weil die Gerade überall gleich steil ist"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ole sagt: „Verdoppelt man die Steigung, wird auch der Winkel zwischen Gerade und x-Achse doppelt so groß.“ Beurteile Oles Aussage.",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: Bei $m=1$ beträgt der Winkel $45°$, bei $m=2$ nur etwa $63°$, nicht $90°$ (mit dem Geodreieck messbar)",
+        "$90°$ hätte eine senkrechte Gerade, und die hat keine Steigung",
+        "die Steigung kann beliebig groß werden, der Winkel bleibt immer unter $90°$"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Wanderweg führt auf 4 km waagerechter Strecke von 300 m auf 500 m Höhe. Mia rechnet 5 % Steigung aus und sagt: „Der Weg ist überall 5 % steil.“ Beurteile Mias Aussage.",
+       "e": [
+        "Die Rechnung stimmt: $200:4000=0{,}05$, also 5 %",
+        "das ist aber nur die durchschnittliche Steigung – so steil wäre eine gerade Linie vom Start zum Ziel",
+        "ein echter Weg hat steile und flache Stücke, vielleicht auch Stücke bergab",
+        "die Steigung einzelner Abschnitte erhält man nur aus einem genaueren Höhenprofil"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Eine Gerade mit größerer Steigung verläuft immer oberhalb einer Geraden mit kleinerer Steigung.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $f(x)=2x$ und $g(x)=x+3$ – bei $x=0$ ist $f(0)=0$ kleiner als $g(0)=3$",
+        "die Geraden schneiden sich bei $x=3$; links davon liegt die steilere Gerade unten, rechts davon oben",
+        "die Steigung sagt, wie schnell eine Gerade wächst, nicht wo sie liegt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Funktionen und Steigung",
+   "titel": "Punktprobe",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du mit einer Punktprobe prüfst, ob $P(3\\mid 4)$ auf dem Graphen von $f(x)=2x-1$ liegt.",
+       "e": [
+        "Den x-Wert von P einsetzen: $f(3)=2\\cdot 3-1=5$",
+        "mit dem y-Wert von P vergleichen: $5\\neq 4$",
+        "P liegt nicht auf dem Graphen, sondern 1 darunter"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Verfahren vergleichen",
+       "k": "K5",
+       "f": "Vergleiche zwei Wege, um zu prüfen, ob ein Punkt auf einer Geraden liegt: Nachsehen in der Zeichnung und Punktprobe.",
+       "e": [
+        "Nachsehen geht schnell und ist anschaulich, ist aber ungenau – kleine Abweichungen wie 0,1 sieht man nicht",
+        "die Punktprobe rechnet genau",
+        "die Punktprobe klappt auch für Punkte außerhalb der Zeichnung, z. B. mit dem x-Wert 100"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K2",
+       "f": "Bei der Punktprobe für $Q(-2\\mid 7)$ und $f(x)=-3x+1$ erhält Mia $7=7$. Erkläre, was dieses Ergebnis bedeutet.",
+       "e": [
+        "Q liegt auf dem Graphen von $f$",
+        "Mia hat gerechnet: $f(-2)=-3\\cdot(-2)+1=7$ – das ist genau der y-Wert von Q",
+        "eine wahre Aussage wie $7=7$ heißt: Der Punkt erfüllt die Funktionsgleichung",
+        "an der Stelle $-2$ hat $f$ den Funktionswert 7"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Rechnung, dass $P(0\\mid 3)$ nicht auf dem Graphen von $f(x)=5x-3$ liegt.",
+       "e": [
+        "P liegt auf der y-Achse, weil sein x-Wert 0 ist",
+        "der Graph schneidet die y-Achse beim y-Achsenabschnitt $b=-3$",
+        "P hat aber den y-Wert 3, also liegt P nicht auf dem Graphen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Tom prüft, ob $P(2\\mid -5)$ auf dem Graphen von $f(x)=-4x+3$ liegt. Er rechnet $f(-5)=23$ und sagt: „P liegt nicht drauf.“ Nimm Stellung.",
+       "e": [
+        "Tom hat den y-Wert statt des x-Werts eingesetzt",
+        "richtig: $f(2)=-4\\cdot 2+3=-5$",
+        "das ist der y-Wert von P, also liegt P doch auf dem Graphen"
+       ],
+       "fv": "x-Wert und y-Wert des Punktes werden vertauscht."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Prüfe, ob $A(0\\mid 1)$, $B(2\\mid 4)$ und $C(6\\mid 10)$ auf einer gemeinsamen Geraden liegen.",
+       "e": [
+        "Ja",
+        "Gerade durch A und B: $b=1$ (A liegt auf der y-Achse), $m=\\frac{4-1}{2-0}=1{,}5$, also $f(x)=1{,}5x+1$",
+        "Punktprobe mit C: $f(6)=9+1=10$ ✓"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Wasserversorger berechnet die Kosten mit $f(x)=2{,}4x+9$ ($x$: Wasserverbrauch in m³, $f(x)$: Kosten in €). Eine Rechnung lautet auf 12 m³ und 37,80 €. Prüfe, ob die Rechnung stimmt.",
+       "e": [
+        "Die Rechnung stimmt",
+        "$f(12)=2{,}4\\cdot 12+9=28{,}8+9=37{,}8$",
+        "der Punkt $(12\\mid 37{,}8)$ liegt auf dem Graphen"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lisa sagt: „Der Punkt $P(1\\mid 1)$ kann auf keiner Geraden mit der Steigung 2 liegen, weil $2\\cdot 1$ nicht 1 ergibt.“ Beurteile Lisas Aussage.",
+       "e": [
+        "Falsch",
+        "Lisa denkt nur an die Ursprungsgerade $f(x)=2x$",
+        "mit y-Achsenabschnitt: $1=2\\cdot 1+b$ ergibt $b=-1$, also geht $f(x)=2x-1$ durch P",
+        "durch jeden Punkt geht genau eine Gerade mit der Steigung 2"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für die Höhe einer Bohnenpflanze gilt das Modell $f(x)=1{,}6x$ ($x$: Zeit in Tagen, $f(x)$: Höhe in cm). Am 5. Tag misst Lea 8,1 cm und sagt: „Die Punktprobe geht nicht auf, also ist das Modell falsch.“ Beurteile Leas Aussage.",
+       "e": [
+        "Das Modell sagt $f(5)=8$ voraus, gemessen sind 8,1 cm – nur 1 mm Unterschied",
+        "Messungen sind ungenau, und Pflanzen wachsen nicht exakt gleichmäßig",
+        "ein Modell beschreibt die Wirklichkeit nur ungefähr; hier reicht „liegt nahe am Graphen“",
+        "schlecht wäre das Modell, wenn viele Messwerte deutlich abweichen"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Liegen $P(1\\mid 3)$ und $Q(5\\mid 11)$ auf einer Geraden, dann liegt auch $M(3\\mid 7)$ darauf.“",
+       "e": [
+        "Richtig",
+        "M liegt genau in der Mitte: 3 ist die Mitte von 1 und 5, 7 die Mitte von 3 und 11",
+        "eine Gerade steigt gleichmäßig: Der halbe Weg nach rechts bringt den halben Weg nach oben",
+        "Punktprobe mit $f(x)=2x+1$: $f(3)=7$ ✓; das gilt für jede Gerade, nicht für gekrümmte Graphen"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Punkt, dessen x-Wert und y-Wert gleich sind, soll auf dem Graphen von $f(x)=3x-4$ liegen. Bestimme diesen Punkt.",
+       "e": [
+        "$P(2\\mid 2)$",
+        "Ansatz: $a=3a-4$, also $-2a=-4$ und $a=2$",
+        "Probe: $f(2)=6-4=2$ ✓",
+        "es ist der Schnittpunkt mit der Geraden $y=x$"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Punkt mit negativem x-Wert und positivem y-Wert kann nicht auf einer steigenden Geraden liegen.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $f(x)=x+5$ und $P(-1\\mid 4)$, denn $f(-1)=4$",
+        "liegt der y-Achsenabschnitt hoch genug, ist eine steigende Gerade auch links der y-Achse noch oberhalb der x-Achse",
+        "richtig ist die Aussage nur für steigende Ursprungsgeraden"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Die Funktionsgleichung",
+   "titel": "y-Achsenabschnitt",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man den y-Achsenabschnitt einer linearen Funktion mit $f(0)$ erhält.",
+       "e": [
+        "Alle Punkte auf der y-Achse haben den x-Wert 0",
+        "der Schnittpunkt des Graphen mit der y-Achse ist also $(0\\mid f(0))$",
+        "$f(0)=m\\cdot 0+b=b$"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K6",
+       "f": "Gib die y-Achsenabschnitte von $f(x)=-4x$, $g(x)=5-x$ und $h(x)=3$ an.",
+       "e": [
+        "$f$: 0 (Ursprungsgerade)",
+        "$g$: 5, auch wenn die Zahl vorn steht: $g(x)=-x+5$",
+        "$h$: 3 (waagerechte Gerade)"
+       ],
+       "fv": "Bei $g$ wird $-1$ oder $-x$ als y-Achsenabschnitt genannt."
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Für die Flughöhe eines Flugzeugs im Sinkflug gilt $f(x)=-0{,}8x+10$ ($x$: Zeit in min, $f(x)$: Höhe in km). Erkläre, was der y-Achsenabschnitt bedeutet.",
+       "e": [
+        "$b=10$",
+        "zum Zeitpunkt $x=0$, also zu Beginn des Sinkflugs, fliegt das Flugzeug in 10 km Höhe",
+        "der y-Achsenabschnitt ist hier der Anfangswert"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Eine Wertetabelle einer linearen Funktion enthält $(1\\mid 7)$, $(2\\mid 10)$ und $(3\\mid 13)$. Beschreibe, wie du daraus den y-Achsenabschnitt bestimmst.",
+       "e": [
+        "$b=4$",
+        "die y-Werte wachsen bei jedem x-Schritt um 3, also ist $m=3$",
+        "einen Schritt zurück zu $x=0$: $7-3=4$",
+        "also $f(x)=3x+4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Emil liest bei $f(x)=2(x-3)$ den y-Achsenabschnitt $-3$ ab. Nimm Stellung.",
+       "e": [
+        "Falsch",
+        "erst ausmultiplizieren: $f(x)=2x-6$, also $b=-6$",
+        "Kontrolle: $f(0)=2\\cdot(0-3)=-6$"
+       ],
+       "fv": "Die Zahl in der Klammer wird als y-Achsenabschnitt gelesen."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Mara sagt: „Der y-Achsenabschnitt ist der Startwert, also immer der kleinste Funktionswert.“ Beurteile Maras Aussage.",
+       "e": [
+        "Falsch",
+        "bei einer fallenden Geraden ist $f(0)$ für positive x-Werte der größte Wert, z. B. $f(x)=-2x+8$: $f(0)=8$, $f(3)=2$",
+        "bei steigenden Geraden gibt es links der y-Achse kleinere Werte",
+        "richtig nur für steigende Geraden, wenn man nur x-Werte ab 0 betrachtet"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für den Wasserstand eines Stausees gilt $f(x)=0{,}2x-3$ ($x$: Tage ab dem 1. Mai, $f(x)$: Abweichung vom normalen Wasserstand in m). Deute den y-Achsenabschnitt.",
+       "e": [
+        "$b=-3$",
+        "am 1. Mai liegt der Wasserstand 3 m unter dem normalen Stand",
+        "ein negativer y-Achsenabschnitt ist hier sinnvoll, weil die Abweichung nach unten gemeint ist",
+        "danach steigt der Wasserstand jeden Tag um 0,2 m"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für die Körpergröße eines Jungen zwischen 8 und 14 Jahren gilt ungefähr $f(x)=6x+80$ ($x$: Alter in Jahren, $f(x)$: Größe in cm). Beurteile, ob der y-Achsenabschnitt die Größe bei der Geburt angibt.",
+       "e": [
+        "Nein",
+        "das Modell passt nur von 8 bis 14 Jahren: $f(8)=128$, $f(14)=164$",
+        "Neugeborene sind etwa 50 cm groß, und kleine Kinder wachsen viel schneller als 6 cm pro Jahr",
+        "der y-Achsenabschnitt 80 ist hier nur ein Rechenwert ohne Bedeutung"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Zug fährt gleichmäßig mit 120 km/h und ist um 10 Uhr schon 50 km über Hamburg hinaus. Erkläre, wie sich der y-Achsenabschnitt ändert, wenn man die Zeit nicht ab 10 Uhr, sondern ab 9 Uhr zählt.",
+       "e": [
+        "Ab 10 Uhr: $f(x)=120x+50$ ($x$ in h, Entfernung von Hamburg in km), also $b=50$",
+        "ab 9 Uhr: Um 9 Uhr war der Zug 120 km weiter zurück, $50-120=-70$, also $g(x)=120x-70$",
+        "$b=-70$ heißt: Um 9 Uhr fehlten noch 70 km bis Hamburg",
+        "die Steigung bleibt gleich, der y-Achsenabschnitt hängt von der Wahl des Zeitpunkts 0 ab"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, welche y-Achsenabschnitte Geraden durch den Punkt $(2\\mid 3)$ haben können.",
+       "e": [
+        "Jeden beliebigen",
+        "je nach Steigung: $3=m\\cdot 2+b$, also $b=3-2m$; z. B. $m=1$: $b=1$, $m=0$: $b=3$, $m=-1$: $b=5$",
+        "zu jedem Punkt $(0\\mid b)$ gibt es genau eine Gerade durch ihn und $(2\\mid 3)$",
+        "nur die senkrechte Gerade durch $(2\\mid 3)$ hat keinen y-Achsenabschnitt – sie gehört zu keiner Funktion"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Verschiebt man eine steigende Gerade nach oben, kann man sie stattdessen auch nach links verschieben und erhält dieselbe Gerade.“",
+       "e": [
+        "Richtig",
+        "Beispiel: $f(x)=2x+1$ um 2 nach oben ergibt $2x+3$",
+        "um 1 nach links: Der Punkt $(0\\mid 1)$ wandert nach $(-1\\mid 1)$; die Gerade mit $m=2$ durch diesen Punkt ist $2x+3$ – dieselbe Gerade",
+        "das klappt bei jeder Geraden mit $m\\neq 0$; eine waagerechte Gerade bleibt beim Verschieben nach links unverändert"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Ein Diagramm zeigt die Einwohnerzahl einer Stadt von 2000 bis 2025 als Gerade, die senkrechte Achse ist beim Jahr 2000 gezeichnet. Tom sagt: „Der y-Achsenabschnitt ist die Einwohnerzahl im Jahr 2000.“ Beurteile Toms Aussage.",
+       "e": [
+        "Es kommt darauf an, was $x$ ist",
+        "zählt $x$ die Jahre seit 2000, stimmt die Aussage",
+        "ist $x$ die Jahreszahl, gehört der y-Achsenabschnitt zum Jahr 0 – das ist sinnlos",
+        "in Diagrammen beginnt die waagerechte Achse oft nicht bei 0; der Schnitt mit der gezeichneten senkrechten Achse ist dann nicht $f(0)$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Die Funktionsgleichung",
+   "titel": "Graph zu f(x) = m·x + b zeichnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Graphen von $f(x)=\\frac{2}{3}x-1$ ohne Wertetabelle zeichnest.",
+       "e": [
+        "Den y-Achsenabschnitt eintragen: $(0\\mid -1)$",
+        "Steigungsdreieck: 3 nach rechts, 2 nach oben, das führt zu $(3\\mid 1)$",
+        "beide Punkte mit dem Lineal verbinden und die Gerade über die Punkte hinaus verlängern",
+        "Kontrolle mit einem weiteren Dreieck: $(6\\mid 3)$"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib zwei Punkte an, mit denen du den Graphen von $f(x)=-2x+4$ schnell zeichnen kannst.",
+       "e": [
+        "$(0\\mid 4)$ aus dem y-Achsenabschnitt",
+        "mit dem Steigungsdreieck 1 nach rechts, 2 nach unten: $(1\\mid 2)$, oder weiter bis $(2\\mid 0)$",
+        "weiter auseinanderliegende Punkte machen die Gerade genauer"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum zum Zeichnen einer Geraden zwei Punkte reichen, ein dritter Punkt aber trotzdem sinnvoll ist.",
+       "e": [
+        "Durch zwei Punkte geht genau eine Gerade, durch einen Punkt unendlich viele",
+        "der dritte Punkt ist eine Kontrolle: Liegt er nicht auf der Linie, steckt ein Rechen- oder Zeichenfehler drin"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Vergleiche die Graphen von $f(x)=0{,}5x+2$ und $g(x)=2x+2$.",
+       "e": [
+        "Beide gehen durch $(0\\mid 2)$ und steigen",
+        "$g$ ist steiler: 1 nach rechts, 2 nach oben",
+        "$f$ ist flacher: 2 nach rechts, 1 nach oben",
+        "sie schneiden sich nur auf der y-Achse"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nils zeichnet den Graphen von $f(x)=-\\frac{1}{2}x+3$: Er startet bei $(0\\mid 3)$ und geht 1 nach rechts und 2 nach unten. Nimm Stellung.",
+       "e": [
+        "Falsch: So erhält er die Steigung $-2$",
+        "$m=-\\frac{1}{2}$ heißt 2 nach rechts, 1 nach unten (oder 1 nach rechts, 0,5 nach unten)",
+        "Nils’ Gerade ist zu steil",
+        "Kontrolle: $f(2)=-1+3=2$, der Punkt $(2\\mid 2)$ muss auf der Geraden liegen"
+       ],
+       "fv": "Zähler und Nenner werden beim Steigungsdreieck vertauscht."
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Beschreibe, wie du den Graphen von $f(x)=1{,}25x-2$ möglichst genau zeichnest.",
+       "e": [
+        "$1{,}25=\\frac{5}{4}$ als Bruch schreiben",
+        "von $(0\\mid -2)$ aus 4 nach rechts und 5 nach oben, das führt zu $(4\\mid 3)$",
+        "so trifft man Kästchenecken statt 1 nach rechts und 1,25 nach oben",
+        "Kontrolle: $f(4)=5-2=3$"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Lena sagt: „Zu $f(x)=-x$ kann ich kein Steigungsdreieck zeichnen, weil vor dem $x$ keine Zahl steht.“ Beurteile Lenas Aussage.",
+       "e": [
+        "Falsch",
+        "$-x$ bedeutet $-1\\cdot x$, also $m=-1$: 1 nach rechts, 1 nach unten",
+        "$b=0$: eine fallende Ursprungsgerade, z. B. durch $(0\\mid 0)$ und $(3\\mid -3)$"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Für den Graphen von $f(x)=1{,}5x-1$ hast du eine x-Achse von $-4$ bis 4 und eine y-Achse von $-5$ bis 5. Prüfe, ob der Graph im ganzen Bereich auf das Blatt passt.",
+       "e": [
+        "Nicht ganz",
+        "rechts passt er gerade noch: $f(4)=5$",
+        "links nicht: $f(-4)=-7$",
+        "aus $1{,}5x-1=-5$ folgt $x\\approx -2{,}7$ – erst ab dort ist der Graph sichtbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, wie sich der Graph von $f(x)=mx+2$ verändert, wenn $m$ von 3 auf $-3$ abnimmt.",
+       "e": [
+        "Alle Geraden gehen durch $(0\\mid 2)$, sie drehen sich um diesen Punkt",
+        "bei $m=3$ steigt die Gerade steil, dann immer flacher",
+        "bei $m=0$ ist sie waagerecht: $f(x)=2$",
+        "danach fällt sie, immer steiler bis $m=-3$; senkrecht wird sie nie"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Tom zeichnet den Graphen von $f(x)=0{,}01x+3$ für x-Werte von $-5$ bis 5 und sagt: „Das ist eine waagerechte Gerade.“ Beurteile Toms Aussage.",
+       "e": [
+        "Falsch, denn $m=0{,}01$ ist nicht 0",
+        "im gezeichneten Bereich steigt der Graph nur von 2,95 auf 3,05 – das sieht man im Heft nicht",
+        "in einem größeren Bereich sieht man den Anstieg: $f(100)=4$, $f(1000)=13$",
+        "eine Zeichnung zeigt nur einen Ausschnitt"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Gib eine lineare Funktion an, deren Graph nie unterhalb der x-Achse verläuft.",
+       "e": [
+        "Zum Beispiel $f(x)=2$, allgemein $f(x)=b$ mit $b\\geq 0$",
+        "nur waagerechte Geraden kommen infrage",
+        "jede Gerade mit $m\\neq 0$ gerät irgendwann unter die x-Achse: steigende links, fallende rechts"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K3",
+       "f": "Beim Graphen von $f(x)=0{,}3x-4{,}2$ lässt sich der y-Achsenabschnitt schlecht eintragen. Beurteile, wie man den Graphen trotzdem genau zeichnen kann.",
+       "e": [
+        "Stellen suchen, an denen der Funktionswert ganzzahlig ist: $f(4)=-3$, $f(14)=0$, $f(-6)=-6$",
+        "zwischen diesen Punkten passt das Steigungsdreieck 10 nach rechts, 3 nach oben",
+        "weit auseinanderliegende Gitterpunkte verbinden ist genauer",
+        "startet man bei $-4{,}2$ mit dem Steigungsdreieck, überträgt sich die Ungenauigkeit des Startpunkts"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Die Funktionsgleichung",
+   "titel": "Funktionsgleichung aus zwei Punkten",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Funktionsgleichung der Geraden durch $A(1\\mid 2)$ und $B(3\\mid 8)$ bestimmst.",
+       "e": [
+        "Steigung: $m=\\frac{8-2}{3-1}=3$",
+        "A in $f(x)=3x+b$ einsetzen: $2=3\\cdot 1+b$, also $b=-1$",
+        "$f(x)=3x-1$",
+        "Probe mit B: $f(3)=9-1=8$ ✓"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man nach dem Berechnen der Steigung noch einen Punkt einsetzen muss.",
+       "e": [
+        "Die Steigung legt nur fest, wie steil die Gerade ist",
+        "es gibt viele parallele Geraden mit derselben Steigung",
+        "erst der Punkt legt fest, welche davon gemeint ist – daraus folgt $b$"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Eine Gerade geht durch $(0\\mid -2)$ und $(4\\mid 6)$. Gib ihre Funktionsgleichung an.",
+       "e": [
+        "$f(x)=2x-2$",
+        "$(0\\mid -2)$ liegt auf der y-Achse, also ist $b=-2$ sofort bekannt",
+        "$m=\\frac{6-(-2)}{4-0}=\\frac{8}{4}=2$"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Mia gibt für die Gerade durch $P(2\\mid 1)$ und $Q(6\\mid 3)$ die Gleichung $f(x)=0{,}5x$ an. Prüfe ihr Ergebnis.",
+       "e": [
+        "Richtig",
+        "$f(2)=1$ ✓ und $f(6)=3$ ✓",
+        "beide Punkte liegen auf dem Graphen, und durch zwei Punkte geht nur eine Gerade",
+        "$b=0$: Die Gerade ist eine Ursprungsgerade"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ole sucht die Gerade durch $A(-2\\mid 7)$ und $B(4\\mid -5)$. Er erhält richtig $m=-2$ und rechnet dann $7=-2\\cdot 2+b$, also $b=11$. Nimm Stellung.",
+       "e": [
+        "Ole hat für den x-Wert von A 2 statt $-2$ eingesetzt",
+        "richtig: $7=-2\\cdot(-2)+b=4+b$, also $b=3$ und $f(x)=-2x+3$",
+        "Probe mit B: $f(4)=-8+3=-5$ ✓",
+        "mit Oles Gleichung wäre $f(4)=3$ – eine Probe hätte den Fehler gezeigt"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Von einer linearen Funktion kennt man $f(2)=11$ und $f(5)=2$. Bestimme die Funktionsgleichung.",
+       "e": [
+        "$f(x)=-3x+17$",
+        "Punkte $(2\\mid 11)$ und $(5\\mid 2)$: $m=\\frac{2-11}{5-2}=-3$",
+        "$11=-3\\cdot 2+b$, also $b=17$",
+        "Probe: $f(5)=-15+17=2$ ✓"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Handyakku zeigt um 14 Uhr 80 % und um 17 Uhr 56 %. Bestimme eine Funktionsgleichung für den Ladestand, wenn $x$ die Stunden nach 12 Uhr angibt.",
+       "e": [
+        "$f(x)=-8x+96$",
+        "Punkte $(2\\mid 80)$ und $(5\\mid 56)$: $m=\\frac{56-80}{3}=-8$, der Akku verliert 8 Prozentpunkte pro Stunde",
+        "$80=-8\\cdot 2+b$, also $b=96$",
+        "bei gleichmäßigem Verbrauch hätte er um 12 Uhr 96 % gezeigt"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Paul sagt: „Bei $m=\\frac{y_2-y_1}{x_2-x_1}$ muss ich immer den linken Punkt als ersten Punkt nehmen.“ Beurteile Pauls Aussage.",
+       "e": [
+        "Falsch, die Reihenfolge ist egal – sie muss nur oben und unten gleich sein",
+        "Beispiel $(1\\mid 2)$ und $(3\\mid 8)$: $\\frac{8-2}{3-1}=3$ und $\\frac{2-8}{1-3}=\\frac{-6}{-2}=3$",
+        "beim Vertauschen ändern Zähler und Nenner beide ihr Vorzeichen, der Bruch bleibt gleich"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Durch zwei beliebige Punkte geht immer genau eine lineare Funktion.“",
+       "e": [
+        "Nicht immer",
+        "haben die Punkte verschiedene x-Werte, gibt es genau eine Gerade und damit genau eine lineare Funktion",
+        "gleiche x-Werte, z. B. $(3\\mid 1)$ und $(3\\mid 5)$: Die Gerade ist senkrecht, keine Funktion – in der Formel für $m$ stünde unten 0",
+        "ist es zweimal derselbe Punkt, gehen unendlich viele Geraden hindurch"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Modelle vergleichen",
+       "k": "K4",
+       "f": "Ein Behälter läuft voll. Nach 1, 2 und 4 Minuten misst man die Füllhöhen 14 cm, 19 cm und 31 cm. Lea bestimmt die Gerade aus den ersten beiden Messwerten, Ben aus dem ersten und dem letzten. Beurteile, welche Wahl besser ist.",
+       "e": [
+        "Die Messwerte liegen nicht genau auf einer Geraden, jede Wahl ist eine Näherung",
+        "Lea: $f(x)=5x+9$, sagt für 4 Minuten 29 cm voraus – 2 cm daneben",
+        "Ben: $m=\\frac{17}{3}\\approx 5{,}7$, $b\\approx 8{,}3$; für 2 Minuten etwa 19,7 cm – nur 0,7 cm daneben",
+        "Bens Wahl ist besser: Bei weit auseinanderliegenden Punkten wirken Messfehler weniger stark"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K3",
+       "f": "Für die Gerade durch $A(2\\mid 3)$ und $B(4\\mid 7)$ geht Max von A aus mit Steigungsdreiecken rückwärts bis zur y-Achse, statt A einzusetzen. Beurteile seinen Weg.",
+       "e": [
+        "Hier gut: $m=2$, zwei Schritte zurück: $3-2\\cdot 2=-1$, also $f(x)=2x-1$",
+        "Max rechnet dasselbe wie beim Einsetzen, nur anschaulich",
+        "mühsam wird es bei großen x-Werten oder Kommazahlen, z. B. bei einem Punkt mit $x=37$ oder $x=2{,}5$",
+        "Einsetzen funktioniert immer gleich schnell"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche die Steigung der Geraden durch zwei Punkte, bei denen x-Wert und y-Wert vertauscht sind, z. B. $(1\\mid 4)$ und $(4\\mid 1)$.",
+       "e": [
+        "Die Steigung ist immer $-1$",
+        "Beispiel: $\\frac{1-4}{4-1}=\\frac{-3}{3}=-1$; ebenso bei $(2\\mid 7)$ und $(7\\mid 2)$",
+        "Zähler und Nenner sind dieselbe Zahl mit verschiedenem Vorzeichen",
+        "Ausnahme: Sind x-Wert und y-Wert gleich, z. B. $(3\\mid 3)$, ist es zweimal derselbe Punkt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Nullstellen und Schnittpunkte",
+   "titel": "Nullstelle",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was die Nullstelle einer Funktion am Graphen bedeutet.",
+       "e": [
+        "Die Stelle, an der der Graph die x-Achse schneidet",
+        "dort ist der Funktionswert 0: $f(x)=0$",
+        "der Schnittpunkt mit der x-Achse ist $(x\\mid 0)$; die Nullstelle selbst ist nur der x-Wert"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Nullstelle von $f(x)=-3x+12$ berechnest.",
+       "e": [
+        "Funktionsterm gleich 0 setzen: $-3x+12=0$",
+        "$-12$ rechnen: $-3x=-12$, dann durch $-3$ teilen: $x=4$",
+        "Probe: $f(4)=-12+12=0$ ✓"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, ohne die Gleichung zu lösen, dass $x=-2$ die Nullstelle von $f(x)=1{,}5x+3$ ist.",
+       "e": [
+        "Einsetzen: $f(-2)=1{,}5\\cdot(-2)+3=-3+3=0$",
+        "der Funktionswert ist 0, also ist $-2$ eine Nullstelle",
+        "eine lineare Funktion mit $m\\neq 0$ hat nur eine Nullstelle – es ist also die Nullstelle"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für das Guthaben auf einer Mensakarte gilt $f(x)=-3{,}5x+28$ ($x$: Anzahl der Essen, $f(x)$: Guthaben in €). Berechne die Nullstelle und deute sie.",
+       "e": [
+        "$x=8$",
+        "$-3{,}5x+28=0$, also $3{,}5x=28$ und $x=8$",
+        "nach 8 Essen ist das Guthaben von 28 € aufgebraucht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Leon berechnet die Nullstelle von $f(x)=-4x+10$: $-4x=-10$, also $x=-2{,}5$. Nimm Stellung.",
+       "e": [
+        "Fehler beim Teilen: $(-10):(-4)=+2{,}5$",
+        "richtig: $x=2{,}5$",
+        "Probe: $f(2{,}5)=-10+10=0$ ✓; mit Leons Wert wäre $f(-2{,}5)=20$"
+       ],
+       "fv": "Das Minuszeichen wird beim Teilen durch eine negative Zahl übernommen."
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine lineare Funktion mit der Nullstelle 3 und dem y-Achsenabschnitt 6 an.",
+       "e": [
+        "$f(x)=-2x+6$",
+        "der Graph geht durch $(3\\mid 0)$ und $(0\\mid 6)$",
+        "$m=\\frac{0-6}{3-0}=-2$, $b=6$",
+        "Probe: $f(3)=-6+6=0$ ✓"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Taucher ist in 24 m Tiefe und steigt gleichmäßig mit 9 m pro Minute auf. Bestimme mit einer Funktion, wann er die Wasseroberfläche erreicht.",
+       "e": [
+        "Nach 2 min 40 s",
+        "Höhe bezogen auf die Wasseroberfläche: $f(x)=9x-24$ ($x$ in min, unter Wasser negativ)",
+        "Nullstelle: $9x=24$, also $x=\\frac{8}{3}\\approx 2{,}67$ min",
+        "in Wirklichkeit legen Taucher Pausen ein – dann ist der Aufstieg nicht mehr linear"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Jede lineare Funktion hat genau eine Nullstelle.“",
+       "e": [
+        "Falsch",
+        "$f(x)=3$ hat keine Nullstelle: Die waagerechte Gerade verläuft oberhalb der x-Achse",
+        "$f(x)=0$ hat unendlich viele: Der Graph ist die x-Achse",
+        "richtig ist die Aussage für alle linearen Funktionen mit $m\\neq 0$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Hat eine Gerade eine positive Steigung und einen positiven y-Achsenabschnitt, dann ist ihre Nullstelle negativ.“",
+       "e": [
+        "Richtig",
+        "bei $x=0$ liegt die Gerade schon oberhalb der x-Achse",
+        "nach rechts steigt sie weiter, sie kann die x-Achse also nur links der y-Achse treffen",
+        "Beispiel: $f(x)=2x+4$ hat die Nullstelle $-2$"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Gletscher ist 2,4 km lang und wird jedes Jahr um 30 m kürzer. Lukas berechnet mit der Nullstelle: „In 80 Jahren ist der Gletscher verschwunden.“ Beurteile Lukas’ Aussage.",
+       "e": [
+        "Die Rechnung stimmt: $f(x)=-30x+2400$ ($x$ in Jahren, Länge in m) hat die Nullstelle 80",
+        "das Modell setzt aber voraus, dass der Gletscher jedes Jahr gleich viel schmilzt",
+        "bei weiterer Erwärmung schmilzt er schneller, in kühlen Jahren langsamer; die Länge sagt außerdem wenig über die Eismenge",
+        "über 80 Jahre ist die Vorhersage nur eine grobe Abschätzung"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Untersuche, wie sich die Nullstelle von $f(x)=mx+6$ verändert, wenn $m$ von 3 aus immer kleiner wird, aber positiv bleibt.",
+       "e": [
+        "$m=3$: Nullstelle $-2$; $m=1$: $-6$; $m=0{,}1$: $-60$",
+        "die Nullstelle wandert immer weiter nach links",
+        "die Gerade dreht sich um $(0\\mid 6)$, wird flacher und erreicht die x-Achse immer später",
+        "bei $m=0$ gibt es gar keine Nullstelle mehr: $f(x)=6$"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Jonas sagt: „Verdoppelt man bei $f(x)=mx+b$ sowohl $m$ als auch $b$, bleibt die Nullstelle gleich.“ Beurteile Jonas’ Aussage.",
+       "e": [
+        "Richtig (für $m\\neq 0$)",
+        "Beispiel: $f(x)=2x-6$ und $g(x)=4x-12$ haben beide die Nullstelle 3",
+        "jeder Funktionswert verdoppelt sich: Wo $f$ den Wert 0 hat, hat auch $g$ den Wert 0",
+        "der Graph wird steiler und schneidet die y-Achse woanders, die x-Achse aber an derselben Stelle"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Nullstellen und Schnittpunkte",
+   "titel": "Schnittpunkt zweier Geraden",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Schnittpunkt der Graphen von $f(x)=3x-2$ und $g(x)=x+4$ berechnest.",
+       "e": [
+        "Funktionsterme gleichsetzen: $3x-2=x+4$",
+        "$-x$ und $+2$ rechnen: $2x=6$, also $x=3$",
+        "$x=3$ einsetzen: $f(3)=7$, Kontrolle $g(3)=7$",
+        "Schnittpunkt $S(3\\mid 7)$"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man zum Berechnen des Schnittpunkts zweier Geraden die Funktionsterme gleichsetzt.",
+       "e": [
+        "Der Schnittpunkt liegt auf beiden Geraden",
+        "dort haben beide denselben x-Wert und denselben y-Wert, also gilt $f(x)=g(x)$",
+        "die Gleichung liefert den x-Wert, den y-Wert erhält man durch Einsetzen"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Rechnung, dass sich die Graphen von $f(x)=2x+1$ und $g(x)=-3x+1$ im Punkt $(0\\mid 1)$ schneiden.",
+       "e": [
+        "Beide haben den y-Achsenabschnitt 1, gehen also durch $(0\\mid 1)$",
+        "die Steigungen sind verschieden, es sind also zwei verschiedene Geraden",
+        "zwei verschiedene Geraden haben höchstens einen gemeinsamen Punkt – das ist $(0\\mid 1)$"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für zwei Handytarife ergibt sich der Schnittpunkt $S(200\\mid 18)$ ($x$: Gesprächsminuten pro Monat, $y$: Kosten in €). Erkläre, was der Schnittpunkt bedeutet.",
+       "e": [
+        "Bei 200 Minuten kosten beide Tarife gleich viel, nämlich 18 €",
+        "unterhalb und oberhalb von 200 Minuten ist jeweils ein anderer Tarif günstiger",
+        "der Schnittpunkt ist die Grenze für die Entscheidung"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Clara sucht den Schnittpunkt von $f(x)=2x+3$ und $g(x)=-x+9$ und rechnet $2x+3=-x+9 \\quad \\mid -x$, also $x+3=9$. Nimm Stellung.",
+       "e": [
+        "Falsch: Mit $-x$ stünde rechts $-2x+9$, das $x$ verschwindet nicht",
+        "richtig ist $+x$: $3x+3=9$, also $x=2$",
+        "$f(2)=7$, Kontrolle $g(2)=7$, also $S(2\\mid 7)$",
+        "Claras $x=6$ fällt bei der Probe auf: $f(6)=15$, aber $g(6)=3$"
+       ],
+       "fv": "Beim Umformen wird die falsche Gegenoperation gewählt."
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Tim sagt: „Die Graphen von $f(x)=0{,}5x+2$ und $g(x)=\\frac{1}{2}x-1$ schneiden sich irgendwo weit draußen, man muss nur weit genug zeichnen.“ Beurteile Tims Aussage.",
+       "e": [
+        "Falsch",
+        "$0{,}5=\\frac{1}{2}$: Beide Geraden haben dieselbe Steigung, sie sind parallel",
+        "die y-Achsenabschnitte sind verschieden, also gibt es keinen Schnittpunkt",
+        "Gleichsetzen ergibt $2=-1$ – eine falsche Aussage"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Anna und Ben laufen gleichzeitig los. Anna hat 100 m Vorsprung und läuft 4 m pro Sekunde, Ben läuft 5 m pro Sekunde. Bestimme, wann und wo Ben Anna einholt.",
+       "e": [
+        "Nach 100 s, 500 m nach Bens Start",
+        "Anna: $f(x)=4x+100$, Ben: $g(x)=5x$ ($x$ in s, Strecke ab Bens Start in m)",
+        "$5x=4x+100$, also $x=100$; $g(100)=500$",
+        "vorausgesetzt, die Strecke ist mindestens 500 m lang und beide halten ihr Tempo"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Bestimme den Schnittpunkt der Graphen von $f(x)=-2x+5$ und $g(x)=3$.",
+       "e": [
+        "$S(1\\mid 3)$",
+        "$-2x+5=3$, also $-2x=-2$ und $x=1$",
+        "$g$ ist eine waagerechte Gerade – gesucht ist also die Stelle, an der $f$ den Funktionswert 3 hat"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass zwei verschiedene Geraden höchstens einen Schnittpunkt haben.",
+       "e": [
+        "Hätten sie zwei gemeinsame Punkte, wären sie dieselbe Gerade, denn durch zwei Punkte geht genau eine Gerade",
+        "verschiedene Steigungen: genau ein Schnittpunkt",
+        "gleiche Steigung, verschiedene y-Achsenabschnitte: parallel, kein Schnittpunkt",
+        "beim Gleichsetzen entsteht eine Gleichung mit genau einer, keiner oder – bei gleichen Geraden – unendlich vielen Lösungen"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Stromtarif A kostet 10 € pro Monat plus 0,32 € pro kWh, Tarif B 16 € pro Monat plus 0,28 € pro kWh. Familie Kaya verbraucht im Sommer etwa 100 kWh, im Winter etwa 400 kWh pro Monat. Beurteile, welcher Tarif für das ganze Jahr günstiger ist.",
+       "e": [
+        "Tarif B",
+        "Schnittpunkt bei 150 kWh: $10+0{,}32x=16+0{,}28x$, also $0{,}04x=6$",
+        "Sommermonat: A 42 €, B 44 €; Wintermonat: A 138 €, B 128 €",
+        "bei je sechs Monaten spart B im Jahr $6\\cdot 10-6\\cdot 2=48$ €; kurz: Im Mittel sind es 250 kWh, mehr als 150 kWh"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Ole sagt: „Die Graphen von $f(x)=2x+1$ und $g(x)=2{,}01x$ schneiden sich, aber erst sehr weit draußen.“ Beurteile Oles Aussage.",
+       "e": [
+        "Richtig",
+        "$2x+1=2{,}01x$, also $0{,}01x=1$ und $x=100$; $S(100\\mid 201)$",
+        "die Steigungen unterscheiden sich kaum, die Geraden nähern sich nur sehr langsam",
+        "wie weit draußen hängt auch von den y-Achsenabschnitten ab: Bei gleichem y-Achsenabschnitt schnitten sie sich auf der y-Achse"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib die Gleichung einer Geraden an, die die Gerade $f(x)=x+2$ im Punkt $(2\\mid 4)$ schneidet.",
+       "e": [
+        "Zum Beispiel $g(x)=-x+6$, $g(x)=2x$ oder $g(x)=4$",
+        "Bedingung 1: $g(2)=4$, die Gerade geht durch $(2\\mid 4)$ – das zeigt die Punktprobe",
+        "Bedingung 2: Die Steigung ist nicht 1, sonst wäre es dieselbe Gerade wie $f$",
+        "es gibt unendlich viele Lösungen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Nullstellen und Schnittpunkte",
+   "titel": "Sachsituationen mit linearen Funktionen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Für die Höhe einer Sonnenblume gilt $f(x)=2{,}5x+40$ ($x$: Tage seit Messbeginn, $f(x)$: Höhe in cm). Erkläre die Bedeutung der Zahlen 2,5 und 40.",
+       "e": [
+        "2,5 ist die Steigung: Die Sonnenblume wächst jeden Tag 2,5 cm",
+        "40 ist der y-Achsenabschnitt: Zu Beginn der Messung ist sie 40 cm hoch",
+        "Beispiel: Nach 10 Tagen ist sie $f(10)=65$, also 65 cm hoch"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Lastwagen hat 18 t Sand geladen und lädt an jeder Baustelle 1,5 t ab. Stelle eine Funktionsgleichung für die Ladung nach $x$ Baustellen auf.",
+       "e": [
+        "$f(x)=-1{,}5x+18$ ($f(x)$ in t)",
+        "$-1{,}5$: Die Ladung nimmt je Baustelle um 1,5 t ab",
+        "18: Ladung zu Beginn",
+        "sinnvoll sind nur ganze Zahlen von 0 bis 12"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Nach dem Einschalten der Heizung gilt für die Zimmertemperatur $f(x)=0{,}4x+16$ ($x$: Zeit in min, $f(x)$ in °C). Berechne, nach wie vielen Minuten es 22 °C warm ist.",
+       "e": [
+        "Nach 15 Minuten",
+        "$0{,}4x+16=22$, also $0{,}4x=6$ und $x=15$",
+        "Probe: $0{,}4\\cdot 15+16=22$ ✓"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, woran du in einem Sachtext erkennst, dass eine lineare Funktion passt.",
+       "e": [
+        "Eine Größe ändert sich gleichmäßig: pro Minute, je Stück, jeden Tag um denselben Betrag – das wird die Steigung",
+        "es gibt einen festen Anfangs- oder Grundwert – das wird der y-Achsenabschnitt",
+        "nicht linear sind z. B. Prozente vom jeweiligen Wert, Mengenrabatte oder „wird immer schneller“"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Paketwagen fährt um 8 Uhr mit 120 Paketen los und liefert pro Stunde 15 Pakete aus. Ina beschreibt die Anzahl der Pakete im Wagen mit $f(x)=-15x+120$, wobei $x$ die Uhrzeit ist. Nimm Stellung.",
+       "e": [
+        "So passt es nicht: Dann wäre $f(8)=0$, um 8 Uhr wären keine Pakete mehr im Wagen",
+        "die Gleichung stimmt, wenn $x$ die Stunden seit 8 Uhr zählt",
+        "mit der Uhrzeit als $x$ lautet sie $f(x)=-15x+240$, denn $f(8)=120$"
+       ]
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für die Höhe eines Aufzugs gilt $h(x)=-2{,}5x+60$ ($x$: Zeit in s, $h(x)$: Höhe über dem Erdgeschoss in m). Deute das Ergebnis $h(30)=-15$.",
+       "e": [
+        "Rechnerisch richtig, im Sachzusammenhang meist sinnlos",
+        "im Erdgeschoss ist der Aufzug bei der Nullstelle $x=24$",
+        "$-15$ hieße 15 m unter dem Erdgeschoss – nur möglich, wenn das Gebäude so tiefe Untergeschosse hat",
+        "die Funktion beschreibt die Fahrt nur von 0 bis 24 s (bzw. bis zum untersten Halt)"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Der Graph einer linearen Funktion ist eine Strecke von $(0\\mid 50)$ bis $(10\\mid 0)$. Gib eine passende Sachsituation an.",
+       "e": [
+        "Anfangswert 50, gleichmäßige Abnahme um 5 je Einheit, nach 10 Einheiten 0: $f(x)=-5x+50$",
+        "z. B. 50 € Guthaben, von dem jede Woche 5 € ausgegeben werden – nach 10 Wochen ist es aufgebraucht",
+        "oder 50 l Diesel in einem Stromaggregat, das 5 l pro Stunde verbraucht",
+        "$x$ nur von 0 bis 10 sinnvoll"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Auto startet mit 50 l im Tank und verbraucht 6 l pro 100 km. Bei 8 l Restmenge leuchtet die Reservewarnung auf. Bestimme, nach wie vielen Kilometern das passiert.",
+       "e": [
+        "Nach 700 km",
+        "$f(x)=50-0{,}06x$ ($x$ in km, $f(x)$ in l)",
+        "$50-0{,}06x=8$, also $0{,}06x=42$ und $x=700$",
+        "vorausgesetzt, der Verbrauch bleibt gleichmäßig"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Der Weltrekord im 100-m-Lauf der Männer sank von 10,6 s im Jahr 1912 auf 9,58 s im Jahr 2009. Lisa legt eine Gerade durch diese beiden Werte und berechnet, wann die Zeit 0 s erreicht wird. Beurteile Lisas Vorgehen.",
+       "e": [
+        "Rechnung: Abnahme 1,02 s in 97 Jahren, also etwa 0,01 s pro Jahr; die Nullstelle liegt etwa 911 Jahre nach 2009, um das Jahr 2920",
+        "das Ergebnis ist sinnlos – 100 m in 0 s sind unmöglich",
+        "Rekorde verbessern sich nicht gleichmäßig, es gibt eine natürliche Grenze",
+        "ein lineares Modell taugt höchstens für Zeiträume nahe an den Messwerten"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K4",
+       "f": "Nach dem Ausschalten eines Kühlschranks gilt für die Temperatur innen $f(x)=0{,}5x+4$ ($x$: Stunden nach dem Ausschalten, $f(x)$ in °C). Beurteile die Ergebnisse $f(-2)=3$ und $f(48)=28$.",
+       "e": [
+        "$f(-2)=3$ ist sinnlos: Vor dem Ausschalten hat der Kühlschrank die Temperatur bei etwa 4 °C gehalten",
+        "$f(48)=28$ ist unrealistisch: Die Temperatur steigt höchstens bis zur Raumtemperatur und nähert sich ihr immer langsamer",
+        "das Modell gilt nur für $x\\geq 0$ und nur für die ersten Stunden"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, ob das Guthaben bei 5 % Zinsen pro Jahr mit Zinseszins eine lineare Funktion der Zeit ist.",
+       "e": [
+        "Nicht linear",
+        "Beispiel: 100 € → 105 € → 110,25 € → 115,76 €",
+        "der Zuwachs wird jedes Jahr größer (5 €, 5,25 €, 5,51 €), bei einer linearen Funktion wäre er gleich",
+        "linear wäre es, wenn man die Zinsen jedes Jahr abhebt – dann kommen immer 5 € dazu"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Sachsituation an, zu der eine lineare Funktion mit negativer Steigung und negativem y-Achsenabschnitt passt.",
+       "e": [
+        "Die Größe ist am Anfang schon negativ und nimmt gleichmäßig weiter ab",
+        "z. B. Temperatur in einer Gefriertruhe: am Anfang $-2$ °C, sie sinkt um 3 °C pro Stunde: $f(x)=-3x-2$",
+        "oder ein Konto mit 50 € Schulden, von dem jeden Monat weitere 10 € abgebucht werden: $f(x)=-10x-50$",
+        "in jedem Beispiel gilt das Modell nur begrenzt, z. B. bis die Truhe ihre Endtemperatur erreicht"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

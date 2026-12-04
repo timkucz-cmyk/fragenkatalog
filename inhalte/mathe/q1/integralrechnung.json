@@ -1,0 +1,2702 @@
+{
+ "fach": "mathe",
+ "stufe": "q1",
+ "titel": "Integralrechnung",
+ "quelle": "Lerntheke q1/integralrechnung (Checkliste)",
+ "niveaus": [
+  "gN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Ableitungsregeln anwenden",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g1-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie am Beispiel $f(x)=5x^3+2x$, was die Summenregel und die Faktorregel aussagen.",
+       "e": [
+        "Ergebnis: $f'(x)=15x^2+2$",
+        "Summenregel: Eine Summe wird summandenweise abgeleitet, $(5x^3)'$ und $(2x)'$ getrennt",
+        "Faktorregel: Ein konstanter Faktor bleibt beim Ableiten stehen, $(5x^3)'=5\\cdot3x^2$",
+        "beide Regeln braucht man rückwärts genauso beim Bestimmen von Stammfunktionen"
+       ]
+      },
+      {
+       "id": "g1-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie $f(x)=\\frac23x^3-\\frac{x}{2}$ ableiten.",
+       "e": [
+        "Ergebnis: $f'(x)=2x^2-\\frac12$",
+        "$\\frac{x}{2}$ als $\\frac12\\cdot x$ lesen, dann Summen- und Faktorregel",
+        "$\\frac23\\cdot3x^2=2x^2$: Der Bruch kürzt sich mit dem Exponenten",
+        "$\\left(\\frac12x\\right)'=\\frac12$, weil $x$ die Ableitung 1 hat"
+       ]
+      },
+      {
+       "id": "g1-g-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie den Faktor $a$ an, für den $f(x)=a\\cdot x^5$ die Ableitung $f'(x)=x^4$ hat.",
+       "e": [
+        "$a=\\frac15$",
+        "$f'(x)=a\\cdot5x^4$ soll gleich $x^4$ sein, also $5a=1$",
+        "der Exponent 5 kommt beim Ableiten als Faktor herunter, deshalb muss vorher durch 5 geteilt werden",
+        "genau diesen Gedanken nutzt man beim Bestimmen von Stammfunktionen"
+       ]
+      },
+      {
+       "id": "g1-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von f ist eine Gerade durch $(0\\mid1)$ und $(2\\mid7)$. Geben Sie $f'(x)$ an.",
+       "e": [
+        "$f'(x)=3$ für alle $x$",
+        "Steigung der Geraden: $\\frac{7-1}{2-0}=3$, also $f(x)=3x+1$",
+        "eine Gerade hat überall dieselbe Steigung, die Ableitung ist konstant",
+        "der Achsenabschnitt 1 spielt für die Ableitung keine Rolle"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler rechnet $f(x)=(x+3)^2=x^2+9$ und folgert $f'(x)=2x$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $(x+3)^2=x^2+6x+9$ (binomische Formel)",
+        "richtig: $f'(x)=2x+6$",
+        "Kontrolle am Graphen: Der Scheitel der Parabel liegt bei $x=-3$, bei $x=0$ steigt sie, $f'(0)=6$ und nicht 0",
+        "Klammern vor dem Ableiten (und später vor dem Integrieren) ausmultiplizieren"
+       ],
+       "fv": "Das Quadrat einer Summe wird als Summe der Quadrate gerechnet."
+      },
+      {
+       "id": "g1-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Ableitung von $f(x)=\\frac{x^3-6x}{3}$.",
+       "e": [
+        "$f'(x)=x^2-2$",
+        "Teilen durch 3 ist der Faktor $\\frac13$: $f(x)=\\frac13x^3-2x$",
+        "dann Summen-, Faktor- und Potenzregel: $\\frac13\\cdot3x^2-2$",
+        "eine Quotientenregel ist nicht nötig, weil im Nenner nur eine Zahl steht"
+       ]
+      },
+      {
+       "id": "g1-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Schneehöhe auf einem Dach wird durch $h(t)=40+6t-0{,}5t^2$ beschrieben ($t$ in Stunden, $h$ in cm). Bestimmen Sie, ab wann die Schneehöhe abnimmt.",
+       "e": [
+        "ab $t=6$, also nach 6 Stunden",
+        "$h'(t)=6-t$ ist die Änderungsrate in cm pro Stunde",
+        "$h'(t)<0$ für $t>6$: Die Schneehöhe nimmt ab (Tauen überwiegt)",
+        "größte Schneehöhe: $h(6)=58\\,\\mathrm{cm}$"
+       ]
+      },
+      {
+       "id": "g1-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Der Vorfaktor vor einer Potenz von $x$ wird beim Ableiten immer größer.“",
+       "e": [
+        "falsch als allgemeine Aussage",
+        "stimmt für $x^n$ mit $n\\ge2$ und positivem Vorfaktor: $\\frac12x^2\\to x$, also $\\frac12\\to1$",
+        "bei $x^1$ bleibt er gleich: $\\left(\\frac14x\\right)'=\\frac14$",
+        "bei negativem Vorfaktor wird er kleiner: $-2x^3\\to-6x^2$; bei $\\sqrt{x}=x^{\\frac12}$ halbiert er sich",
+        "rückwärts gedacht: Beim Bestimmen einer Stammfunktion wird durch den neuen Exponenten geteilt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-g-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, welche ganzrationalen Funktionen mit ihrer eigenen Ableitung übereinstimmen.",
+       "e": [
+        "nur die Nullfunktion $f(x)=0$",
+        "beim Ableiten sinkt der Grad um 1, f und $f'$ können also nicht denselben Term haben",
+        "eine Konstante $c\\neq0$ hat die Ableitung 0, also auch nicht",
+        "Ausblick: Es gibt eine solche Funktion, die nicht ganzrational ist (die e-Funktion)"
+       ]
+      },
+      {
+       "id": "g1-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Hat f nur ganzzahlige Koeffizienten, dann auch $f'$ – und umgekehrt.“",
+       "e": [
+        "erster Teil richtig: Aus $a\\cdot x^n$ wird $n\\cdot a\\cdot x^{n-1}$, das Produkt ganzer Zahlen ist ganzzahlig",
+        "Umkehrung falsch: $f'(x)=x$ gehört zu $f(x)=\\frac12x^2$",
+        "Grund: Rückwärts muss durch den Exponenten geteilt werden",
+        "Folge für die Integralrechnung: Stammfunktionen haben oft Brüche als Koeffizienten"
+       ]
+      },
+      {
+       "id": "g1-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine Kugel rollt eine $5\\,\\mathrm{m}$ lange Rampe hinab, ihr Weg ist $s(t)=0{,}8t^2$ ($t$ in s, $s$ in m). Ein Mitschüler folgert aus $s'(t)=1{,}6t$, dass die Kugel nach 100 Sekunden $160\\,\\mathrm{m/s}$ schnell ist. Beurteilen Sie die Folgerung.",
+       "e": [
+        "Rechnung richtig, Folgerung unsinnig",
+        "das Modell gilt nur auf der Rampe: $0{,}8t^2=5$ ergibt $t=2{,}5\\,\\mathrm{s}$",
+        "am Ende der Rampe ist $s'(2{,}5)=4\\,\\mathrm{m/s}$; danach rollt die Kugel anders weiter",
+        "Ableitungen eines Modells nur im Gültigkeitsbereich deuten"
+       ]
+      },
+      {
+       "id": "g1-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Alle Graphen von $f(x)=x^n$ verlaufen durch den Punkt $(1\\mid1)$. Untersuchen Sie, wie steil sie dort sind.",
+       "e": [
+        "die Steigung in $(1\\mid1)$ ist genau der Exponent: $f'(1)=n\\cdot1^{n-1}=n$",
+        "$x$ hat dort Steigung 1, $x^2$ Steigung 2, $x^3$ Steigung 3",
+        "je größer der Exponent, desto steiler verläuft der Graph durch $(1\\mid1)$",
+        "das gilt auch für Bruchexponenten: $\\sqrt{x}=x^{\\frac12}$ hat dort die Steigung $\\frac12$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Potenzen und Wurzeln umwandeln",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g2-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie $f(x)=x\\cdot\\sqrt{x}$ als Potenz von $x$ schreiben.",
+       "e": [
+        "Ergebnis: $f(x)=x^{\\frac32}$",
+        "Wurzel als Potenz: $\\sqrt{x}=x^{\\frac12}$",
+        "gleiche Basis, Exponenten addieren: $x^1\\cdot x^{\\frac12}=x^{1+\\frac12}$",
+        "erst in dieser Form lässt sich f mit der Potenzregel ableiten oder integrieren"
+       ]
+      },
+      {
+       "id": "g2-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie, warum man $\\sqrt{x}$ vor dem Ableiten oder Integrieren als $x^{\\frac12}$ schreibt.",
+       "e": [
+        "die Potenzregel arbeitet mit dem Exponenten, für die Wurzelschreibweise gibt es keine eigene Regel",
+        "als Potenz: Ableitung $\\frac12x^{-\\frac12}$, Stammfunktion $\\frac23x^{\\frac32}$",
+        "so braucht man keine neuen Regeln, nur die bekannten für $x^r$",
+        "am Ende kann man wieder in Wurzeln zurückschreiben"
+       ]
+      },
+      {
+       "id": "g2-g-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Schreiben Sie $\\frac{3}{x^4}$ und $\\frac{1}{3x^4}$ jeweils in der Form $a\\cdot x^r$.",
+       "e": [
+        "$\\frac{3}{x^4}=3x^{-4}$",
+        "$\\frac{1}{3x^4}=\\frac13x^{-4}$",
+        "nur die Potenz von $x$ wandert mit negativem Exponenten in den Zähler, die Zahl im Nenner bleibt als Bruch stehen"
+       ],
+       "fv": "$\\frac{1}{3x^4}$ wird zu $3x^{-4}$, weil der ganze Nenner „hochgeholt“ wird."
+      },
+      {
+       "id": "g2-g-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie mit $\\sqrt{x}\\cdot\\sqrt{x}=x$, dass die Schreibweise $\\sqrt{x}=x^{\\frac12}$ sinnvoll ist.",
+       "e": [
+        "mit dem Potenzgesetz gilt $x^{\\frac12}\\cdot x^{\\frac12}=x^{\\frac12+\\frac12}=x^1$",
+        "das ist genau die Eigenschaft der Wurzel: mit sich selbst multipliziert ergibt sie $x$",
+        "so bleiben die Potenzgesetze auch für Bruchexponenten gültig",
+        "gilt für $x\\ge0$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Mitschüler vereinfacht $\\frac{x^2}{\\sqrt{x}}$ zu $x^4$, weil $2:\\frac12=4$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Beim Teilen von Potenzen mit gleicher Basis werden die Exponenten subtrahiert, nicht dividiert",
+        "richtig: $\\frac{x^2}{x^{\\frac12}}=x^{2-\\frac12}=x^{\\frac32}$",
+        "Probe mit $x=4$: $\\frac{16}{2}=8=4^{\\frac32}$, aber $4^4=256$"
+       ],
+       "fv": "Die Rechenart wird eine Stufe zu hoch gewählt: Teilen statt Subtrahieren der Exponenten."
+      },
+      {
+       "id": "g2-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie die Ableitung von $f(x)=6\\sqrt[3]{x}$.",
+       "e": [
+        "$f'(x)=2x^{-\\frac23}=\\frac{2}{\\sqrt[3]{x^2}}$",
+        "umschreiben: $f(x)=6x^{\\frac13}$",
+        "Potenzregel: $6\\cdot\\frac13x^{\\frac13-1}=2x^{-\\frac23}$",
+        "für $x>0$"
+       ]
+      },
+      {
+       "id": "g2-g-2-3",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Berechnen Sie $\\frac23\\cdot9^{\\frac32}-\\frac23\\cdot4^{\\frac32}$ ohne Taschenrechner.",
+       "e": [
+        "Ergebnis: $\\frac{38}{3}\\approx12{,}67$",
+        "$9^{\\frac32}=\\left(\\sqrt9\\right)^3=27$ und $4^{\\frac32}=\\left(\\sqrt4\\right)^3=8$",
+        "$\\frac23\\cdot27-\\frac23\\cdot8=18-\\frac{16}{3}=\\frac{38}{3}$",
+        "genau so wertet man beim Hauptsatz $\\int_4^9\\sqrt{x}\\,\\mathrm{d}x$ aus"
+       ]
+      },
+      {
+       "id": "g2-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „$f(x)=\\frac{1}{x^3}$ kann man nicht mit der Potenzregel ableiten, weil $x$ im Nenner steht.“",
+       "e": [
+        "falsch: $\\frac{1}{x^3}=x^{-3}$ ist eine Potenz mit negativem Exponenten",
+        "Potenzregel: $f'(x)=-3x^{-4}=-\\frac{3}{x^4}$",
+        "die Potenzregel gilt auch für negative und gebrochene Exponenten (für $x\\neq0$ bzw. $x>0$)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Untersuchen Sie, wie die Graphen von $x^{\\frac12}$, $x$, $x^{\\frac32}$ und $x^2$ für $0<x<1$ und für $x>1$ zueinander liegen.",
+       "e": [
+        "alle verlaufen durch $(0\\mid0)$ und $(1\\mid1)$",
+        "für $0<x<1$: je größer der Exponent, desto kleiner der Wert, z. B. bei $x=\\frac14$: $\\frac12>\\frac14>\\frac18>\\frac1{16}$",
+        "für $x>1$ umgekehrt, z. B. bei $x=4$: $2<4<8<16$",
+        "wichtig für Flächen zwischen Graphen: Welcher Graph oben liegt, hängt vom Intervall ab"
+       ]
+      },
+      {
+       "id": "g2-g-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, was mit dem Graphen von $f(x)=x^{\\frac1n}$ für $x>0$ passiert, wenn $n$ sehr groß wird.",
+       "e": [
+        "der Exponent $\\frac1n$ geht gegen 0, die Funktionswerte nähern sich 1",
+        "Beispiele: $1000^{\\frac1{100}}\\approx1{,}07$ und $0{,}001^{\\frac1{100}}\\approx0{,}93$",
+        "der Graph schmiegt sich für $x>0$ an die Gerade $y=1$ an, verläuft aber weiter durch $(0\\mid0)$ und $(1\\mid1)$",
+        "passt zu $x^0=1$"
+       ]
+      },
+      {
+       "id": "g2-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Jeden Term aus Wurzeln und Potenzen von $x$ kann man vor dem Integrieren in eine Summe von Potenzen von $x$ umschreiben.“",
+       "e": [
+        "falsch als allgemeine Aussage",
+        "geht bei Produkten und Quotienten von Potenzen: $\\frac{x+\\sqrt{x}}{x}=1+x^{-\\frac12}$; Klammern ausmultiplizieren: $\\left(\\sqrt{x}+1\\right)^2=x+2\\sqrt{x}+1$",
+        "geht nicht bei Summen unter der Wurzel oder im Nenner: $\\sqrt{x+1}$, $\\frac{1}{1+\\sqrt{x}}$",
+        "Potenzgesetze gelten für Produkte, nicht für Summen"
+       ],
+       "fv": "$\\sqrt{x+1}=\\sqrt{x}+1$ bzw. $(x+1)^{\\frac12}=x^{\\frac12}+1$."
+      },
+      {
+       "id": "g2-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Sichtweite bis zum Horizont beträgt näherungsweise $d=3{,}57\\cdot h^{\\frac12}$ ($d$ in km, Augenhöhe $h$ in m). Beurteilen Sie die Aussage: „Wegen des Exponenten $\\frac12$ wächst die Sichtweite immer langsamer und erreicht irgendwann einen Höchstwert.“",
+       "e": [
+        "erster Teil richtig: $d'(h)=\\frac{1{,}785}{\\sqrt{h}}$ wird mit wachsendem $h$ kleiner",
+        "zweiter Teil falsch: $\\sqrt{h}$ wächst unbegrenzt, z. B. $h=100$: $35{,}7\\,\\mathrm{km}$, $h=400$: $71{,}4\\,\\mathrm{km}$",
+        "Modellgrenzen: Näherung nur für Höhen, die klein gegenüber dem Erdradius sind; Lichtbrechung und Gelände bleiben unberücksichtigt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Bruchterme vereinfachen und berechnen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g3-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie den Doppelbruch $\\frac{x^{\\frac32}}{\\frac32}$ vereinfachen.",
+       "e": [
+        "Ergebnis: $\\frac23x^{\\frac32}$",
+        "durch einen Bruch teilen heißt mit dem Kehrwert multiplizieren: $x^{\\frac32}\\cdot\\frac23$",
+        "so entsteht beim Integrieren aus „durch den neuen Exponenten teilen“ ein Bruch als Vorfaktor"
+       ]
+      },
+      {
+       "id": "g3-g-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass man im Term $\\frac{x+2}{x}$ das $x$ nicht kürzen darf.",
+       "e": [
+        "kürzen darf man nur gemeinsame Faktoren von Zähler und Nenner, $x$ ist im Zähler nur ein Summand",
+        "Probe mit $x=1$: $\\frac{1+2}{1}=3$, nach dem Streichen von $x$ bliebe $2$",
+        "richtig ist summandenweises Teilen: $\\frac{x+2}{x}=1+\\frac2x$"
+       ],
+       "fv": "„Aus Summen kürzen nur die Dummen“ – gestrichen wird trotzdem, weil $x$ oben und unten steht."
+      },
+      {
+       "id": "g3-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Berechnen Sie den Wert von $\\frac{x^3}{3}-\\frac{x^2}{2}$ an der Stelle $x=\\frac12$.",
+       "e": [
+        "Ergebnis: $-\\frac{1}{12}$",
+        "$\\left(\\frac12\\right)^3=\\frac18$ und $\\left(\\frac12\\right)^2=\\frac14$",
+        "$\\frac{1}{24}-\\frac18=\\frac{1}{24}-\\frac{3}{24}=-\\frac{2}{24}=-\\frac{1}{12}$",
+        "solche Rechnungen entstehen beim Einsetzen von Grenzen in eine Stammfunktion"
+       ]
+      },
+      {
+       "id": "g3-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie einen Bruchterm an, der sich durch Kürzen zu $x+1$ vereinfachen lässt.",
+       "e": [
+        "z. B. $\\frac{x^2+x}{x}=\\frac{x\\,(x+1)}{x}$",
+        "oder $\\frac{x^2-1}{x-1}=\\frac{(x+1)(x-1)}{x-1}$ (dritte binomische Formel)",
+        "oder $\\frac{2x+2}{2}$",
+        "Prinzip: $x+1$ mit einem Faktor multiplizieren und durch denselben Faktor teilen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Eine Mitschülerin rechnet $\\frac1x+\\frac{1}{x^2}=\\frac{2}{x+x^2}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Brüche addiert man nicht, indem man Zähler und Nenner getrennt addiert",
+        "richtig mit Hauptnenner $x^2$: $\\frac{x}{x^2}+\\frac{1}{x^2}=\\frac{x+1}{x^2}$",
+        "Probe mit $x=1$: $1+1=2$, ihr Term liefert aber $\\frac22=1$"
+       ]
+      },
+      {
+       "id": "g3-g-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Schreiben Sie $f(x)=\\frac{x^3-2x^2+3}{x^2}$ als Summe von Potenzen von $x$.",
+       "e": [
+        "$f(x)=x-2+3x^{-2}$",
+        "jeden Summanden des Zählers einzeln durch $x^2$ teilen",
+        "$\\frac{3}{x^2}=3x^{-2}$",
+        "in dieser Form kann man f mit der Potenzregel ableiten und integrieren (für $x\\neq0$)"
+       ]
+      },
+      {
+       "id": "g3-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „$f(x)=\\frac{x^2-2x}{x}$ und $g(x)=x-2$ sind dieselbe Funktion.“",
+       "e": [
+        "fast richtig: Für alle $x\\neq0$ stimmen die Werte überein, denn $\\frac{x\\,(x-2)}{x}=x-2$",
+        "f ist bei $x=0$ nicht definiert (Division durch 0), g schon: $g(0)=-2$",
+        "der Graph von f ist die Gerade von g mit einem Loch bei $(0\\mid-2)$",
+        "streng genommen also verschiedene Funktionen"
+       ]
+      },
+      {
+       "id": "g3-g-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Vereinfachen Sie den Term $\\frac{1}{b-a}\\cdot\\left(\\frac{b^2}{2}-\\frac{a^2}{2}\\right)$ für $a\\neq b$.",
+       "e": [
+        "Ergebnis: $\\frac{a+b}{2}$",
+        "$\\frac12$ ausklammern: $\\frac{b^2-a^2}{2}$",
+        "dritte binomische Formel: $b^2-a^2=(b-a)(b+a)$, dann $b-a$ kürzen",
+        "Deutung: Der Mittelwert von $f(x)=x$ auf $[a;\\,b]$ ist die Intervallmitte"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „$\\frac{1}{x^2+1}$ kann man genauso wie $\\frac{1}{x^2}$ als Potenz von $x$ schreiben und dann integrieren.“",
+       "e": [
+        "falsch: Im Nenner steht eine Summe, kein Produkt von Potenzen",
+        "$\\frac{1}{x^2+1}\\neq x^{-2}+1$, Probe mit $x=1$: $\\frac12$ gegenüber $2$",
+        "der Kehrwert einer Summe ist nicht die Summe der Kehrwerte",
+        "mit der Potenzregel findet man hier keine Stammfunktion"
+       ],
+       "fv": "Der Nenner wird summandenweise „hochgeholt“."
+      },
+      {
+       "id": "g3-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Ein Mitschüler sagt: „Ich schreibe Ergebnisse immer als Bruch, also $\\frac83$ statt $2{,}67$, weil Brüche genauer sind.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "richtig für Zwischenergebnisse: $\\frac83$ ist exakt, $2{,}67$ gerundet",
+        "Rundungsfehler wachsen beim Weiterrechnen: $3\\cdot2{,}67=8{,}01$ statt $8$",
+        "im Sachzusammenhang ist am Ende eine gerundete Dezimalzahl mit Einheit oft sinnvoller ($2{,}67\\,\\mathrm{m^2}$)",
+        "angemessen: exakt rechnen, erst am Schluss sinnvoll runden"
+       ]
+      },
+      {
+       "id": "g3-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Betrieb hat Fixkosten von 600 Euro und Kosten von 4 Euro pro Stück. Die Stückkosten sind $k(x)=\\frac{600+4x}{x}$. Beurteilen Sie die Aussage: „Bei genügend großer Stückzahl ist jedes Stück fast kostenlos.“",
+       "e": [
+        "falsch: $k(x)=\\frac{600}{x}+4$",
+        "der Fixkostenanteil $\\frac{600}{x}$ geht gegen 0, die Stückkosten nähern sich 4 Euro, z. B. $k(1000)=4{,}60$",
+        "unter 4 Euro fallen sie nie",
+        "Modellgrenze: Bei sehr großen Stückzahlen steigen Fixkosten (neue Maschinen, Hallen) sprunghaft"
+       ]
+      },
+      {
+       "id": "g3-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, wann der Quotient $\\frac{x^n}{x^m}$ mit natürlichen Zahlen $n$ und $m$ wieder eine ganzrationale Funktion ergibt.",
+       "e": [
+        "$\\frac{x^n}{x^m}=x^{n-m}$ für $x\\neq0$",
+        "für $n\\ge m$ entsteht eine Potenz mit Exponent $\\ge0$, also ganzrational – bis auf die Lücke bei $x=0$",
+        "für $n<m$ entsteht ein negativer Exponent, z. B. $\\frac{x^2}{x^5}=x^{-3}$: nicht ganzrational, bei 0 nicht definiert",
+        "integrieren lässt sich beides mit der Potenzregel (außer $x^{-1}$)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Funktionsgraphen lesen und deuten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g4-g-1-1",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph einer ganzrationalen Funktion dritten Grades hat den Hochpunkt $H(-1\\mid2)$ und den Tiefpunkt $T(3\\mid-4)$. Geben Sie an, wo f steigt und wo f fällt.",
+       "e": [
+        "f steigt für $x<-1$ und für $x>3$",
+        "f fällt für $-1<x<3$",
+        "zwischen Hoch- und Tiefpunkt muss der Graph fallen, außerhalb gibt es keine weiteren Extrempunkte",
+        "Monotonie hängt nicht vom Vorzeichen der Funktionswerte ab"
+       ]
+      },
+      {
+       "id": "g4-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie ohne Zeichnung bestimmen, wo der Graph von $f(x)=x\\cdot(x-4)$ unterhalb der $x$-Achse liegt.",
+       "e": [
+        "Ergebnis: für $0<x<4$",
+        "Nullstellen mit dem Nullproduktsatz: $x=0$ und $x=4$",
+        "zwischen zwei Nullstellen ändert sich das Vorzeichen nicht: ein Testwert genügt, $f(1)=-3<0$",
+        "alternativ: nach oben geöffnete Parabel, also zwischen den Nullstellen negativ"
+       ]
+      },
+      {
+       "id": "g4-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erläutern Sie am Beispiel $f(x)=x^2\\cdot(x-3)$ den Unterschied zwischen einer Nullstelle mit und ohne Vorzeichenwechsel.",
+       "e": [
+        "$x=3$: einfache Nullstelle, f wechselt von negativ zu positiv, der Graph schneidet die $x$-Achse",
+        "$x=0$: doppelte Nullstelle, f ist links und rechts negativ ($f(-1)=-4$, $f(1)=-2$), der Graph berührt die $x$-Achse nur",
+        "für Flächen zählen nur Nullstellen mit Vorzeichenwechsel als Grenzen zwischen Teilflächen oberhalb und unterhalb"
+       ]
+      },
+      {
+       "id": "g4-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie den Term einer Funktion an, die genau für $-1<x<2$ negative Werte hat.",
+       "e": [
+        "z. B. $f(x)=(x+1)(x-2)=x^2-x-2$",
+        "Nullstellen bei $-1$ und $2$, nach oben geöffnete Parabel: dazwischen negativ, außerhalb positiv",
+        "Kontrolle: $f(0)=-2<0$",
+        "auch jedes positive Vielfache, z. B. $3(x+1)(x-2)$, ist richtig"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler sagt: „$f(x)=(x-1)^2-4$ ist überall positiv, weil ein Quadrat nie negativ ist.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Nur $(x-1)^2$ ist nicht negativ, davon wird 4 abgezogen",
+        "Scheitel $S(1\\mid-4)$, Nullstellen $x=-1$ und $x=3$",
+        "f ist negativ für $-1<x<3$ und positiv für $x<-1$ und $x>3$"
+       ],
+       "fv": "Das Vorzeichen eines Teilterms wird auf den ganzen Term übertragen."
+      },
+      {
+       "id": "g4-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie, wo $f(x)=-x^3+x^2+2x$ positive und wo negative Werte hat.",
+       "e": [
+        "$f(x)=-x\\,(x+1)(x-2)$, Nullstellen $-1$, $0$, $2$",
+        "positiv für $x<-1$ und für $0<x<2$",
+        "negativ für $-1<x<0$ und für $x>2$",
+        "Kontrolle mit Testwerten: $f(-2)=8$, $f(-0{,}5)=-0{,}625$, $f(1)=2$, $f(3)=-12$"
+       ]
+      },
+      {
+       "id": "g4-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Temperatur in einem unbeheizten Gewächshaus an einem Wintertag wird durch $T(t)=-0{,}5t^2+4t-6$ beschrieben ($t$ in Stunden nach 8 Uhr, $T$ in °C). Bestimmen Sie, wie lange es im Gewächshaus über 0 °C ist.",
+       "e": [
+        "4 Stunden, von 10 Uhr bis 14 Uhr",
+        "Nullstellen: $t^2-8t+12=0$, also $t=2$ und $t=6$",
+        "dazwischen ist $T(t)>0$ (nach unten geöffnete Parabel)",
+        "Höchsttemperatur $T(4)=2$ °C um 12 Uhr"
+       ]
+      },
+      {
+       "id": "g4-g-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Der Graph von f ist eine nach unten geöffnete Parabel mit den Nullstellen 1 und 5. Beschreiben Sie Vorzeichen und Monotonie von f.",
+       "e": [
+        "positiv für $1<x<5$, negativ für $x<1$ und $x>5$",
+        "der Scheitel liegt aus Symmetriegründen bei $x=3$ (Mitte der Nullstellen)",
+        "f steigt für $x<3$ und fällt für $x>3$",
+        "Vorzeichen und Monotonie wechseln an verschiedenen Stellen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Zwischen zwei benachbarten Nullstellen ändert eine Funktion ihr Vorzeichen nicht.“",
+       "e": [
+        "richtig für ganzrationale Funktionen: Ihre Graphen haben keine Sprünge, ein Vorzeichenwechsel geht nur über eine Nullstelle",
+        "darauf beruht die Testwert-Methode",
+        "falsch bei Definitionslücken: $f(x)=\\frac{x^2-1}{x}$ hat die Nullstellen $-1$ und $1$, aber $f(-0{,}5)=1{,}5$ und $f(0{,}5)=-1{,}5$",
+        "der Vorzeichenwechsel passiert dort an der Polstelle $x=0$"
+       ]
+      },
+      {
+       "id": "g4-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob eine ganzrationale Funktion dritten Grades immer sowohl positive als auch negative Funktionswerte hat.",
+       "e": [
+        "ja: Für $x\\to\\infty$ und $x\\to-\\infty$ verhält sie sich wie der Summand mit $x^3$",
+        "dieser hat für große positive und große negative $x$ verschiedene Vorzeichen",
+        "deshalb hat sie auch mindestens eine Nullstelle",
+        "bei Grad 4 gilt das nicht: $f(x)=x^4+1$ ist überall positiv"
+       ]
+      },
+      {
+       "id": "g4-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Eine Mitschülerin lässt sich mit dem Taschenrechner eine Wertetabelle von f für $x=0,1,2,3$ anzeigen. Alle Werte sind positiv. Sie folgert: „f hat auf $[0;\\,3]$ keine Nullstelle.“ Beurteilen Sie die Folgerung.",
+       "e": [
+        "nicht zulässig: Zwischen den Tabellenwerten kann der Graph unter die $x$-Achse tauchen",
+        "Beispiel: $f(x)=(x-1{,}4)(x-1{,}6)$ hat die Tabellenwerte $2{,}24$; $0{,}24$; $0{,}24$; $2{,}24$, aber $f(1{,}5)=-0{,}01$",
+        "sicher wird es nur mit einer Rechnung (Nullstellen) oder einer Begründung über den Verlauf",
+        "die Tabelle ist ein Hinweis, kein Nachweis"
+       ]
+      },
+      {
+       "id": "g4-g-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Geländehöhe entlang eines Wegs durch die Elbmarsch wird durch eine Funktion h beschrieben ($h$ in m über Normalhöhennull). Beurteilen Sie die Aussage: „Wo h negativ ist, steht das Gelände unter Wasser.“",
+       "e": [
+        "falsch: $h<0$ heißt nur, dass das Gelände tiefer liegt als die Bezugshöhe Normalhöhennull",
+        "ob dort Wasser steht, hängt von Deichen, Entwässerung (Gräben, Schöpfwerke) und dem aktuellen Wasserstand ab",
+        "die Nullstellen von h geben die Stellen genau auf Normalhöhennull an, keine Uferlinien",
+        "Modellgrenze: Eine glatte Funktion gibt das Gelände nur vereinfacht wieder"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Flächeninhalte einfacher Figuren",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g5-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreiben Sie, wie Sie den Flächeninhalt unter dem Graphen von $f(x)=0{,}5x+1$ über $[0;\\,4]$ ohne Integral bestimmen.",
+       "e": [
+        "Ergebnis: 8 FE",
+        "die Fläche ist ein Trapez mit den parallelen Seiten $f(0)=1$ und $f(4)=3$ und der Höhe 4 (Intervallbreite)",
+        "$A=\\frac{1+3}{2}\\cdot4=8$",
+        "alternativ: Rechteck $4\\cdot1=4$ plus Dreieck $\\frac12\\cdot4\\cdot2=4$"
+       ]
+      },
+      {
+       "id": "g5-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie, warum man die Trapezformel $A=\\frac{a+c}{2}\\cdot h$ als „mittlere Breite mal Höhe“ lesen kann.",
+       "e": [
+        "$\\frac{a+c}{2}$ ist der Mittelwert der parallelen Seiten, die Länge der Mittellinie",
+        "schneidet man an der Mittellinie die überstehenden Dreiecke ab und klappt sie in die Lücken, entsteht ein Rechteck mit dieser Breite",
+        "das Trapez hat also denselben Inhalt wie ein Rechteck mit der mittleren Breite",
+        "dieselbe Idee steckt später im Mittelwert einer Funktion"
+       ]
+      },
+      {
+       "id": "g5-g-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Geben Sie eine lineare Funktion an, deren Graph über $[0;\\,2]$ mit der $x$-Achse eine Fläche von 6 FE einschließt.",
+       "e": [
+        "z. B. $f(x)=3$: Rechteck $2\\cdot3=6$",
+        "oder $f(x)=3x$: Dreieck $\\frac12\\cdot2\\cdot6=6$",
+        "oder $f(x)=x+2$: Trapez $\\frac{2+4}{2}\\cdot2=6$",
+        "allgemein: Der Funktionswert in der Intervallmitte muss 3 sein (wenn f auf $[0;\\,2]$ nicht negativ ist)"
+       ]
+      },
+      {
+       "id": "g5-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Geben Sie den Flächeninhalt unter dem Graphen von $f(x)=2x$ über $[0;\\,b]$ als Term in $b$ an.",
+       "e": [
+        "$A(b)=b^2$",
+        "Dreieck mit der Grundseite $b$ und der Höhe $f(b)=2b$: $\\frac12\\cdot b\\cdot2b$",
+        "Kontrolle mit $b=3$: Dreieck $\\frac12\\cdot3\\cdot6=9$",
+        "auffällig: $A'(b)=2b=f(b)$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler bestimmt den Inhalt der Fläche zwischen dem Graphen von $f(x)=2x-4$ und der $x$-Achse über $[0;\\,5]$ als Trapez: $\\frac{-4+6}{2}\\cdot5=5$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Graph schneidet die $x$-Achse bei $x=2$, die Fläche besteht aus zwei Dreiecken",
+        "Dreieck unterhalb: $\\frac12\\cdot2\\cdot4=4$, Dreieck oberhalb: $\\frac12\\cdot3\\cdot6=9$",
+        "Flächeninhalt $4+9=13$ FE",
+        "seine 5 ist die Flächenbilanz $9-4$, die negative Seite $-4$ zieht den Teil unterhalb ab"
+       ],
+       "fv": "Die Trapezformel wird auch dann benutzt, wenn eine „Seite“ negativ ist."
+      },
+      {
+       "id": "g5-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimmen Sie den Inhalt der Fläche, die die Geraden $y=x$ und $y=-x+6$ mit der $x$-Achse einschließen.",
+       "e": [
+        "Ergebnis: 9 FE",
+        "Schnittpunkt der Geraden: $x=-x+6$, also $S(3\\mid3)$",
+        "Nullstellen 0 und 6: Dreieck mit Grundseite 6 und Höhe 3",
+        "$A=\\frac12\\cdot6\\cdot3=9$"
+       ]
+      },
+      {
+       "id": "g5-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "K1",
+       "f": "Begründen Sie ohne Integral, dass die Fläche unter dem Graphen von $f(x)=x^2$ über $[0;\\,2]$ kleiner als 4 FE ist.",
+       "e": [
+        "die Strecke von $(0\\mid0)$ nach $(2\\mid4)$ liegt oberhalb der Parabel",
+        "das Dreieck unter dieser Strecke hat den Inhalt $\\frac12\\cdot2\\cdot4=4$",
+        "die Fläche unter der Parabel ist ein Teil davon, also kleiner als 4",
+        "exakt: $\\frac83\\approx2{,}67$"
+       ]
+      },
+      {
+       "id": "g5-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine S-Bahn beschleunigt 30 s lang gleichmäßig auf $20\\,\\mathrm{m/s}$, fährt 60 s mit dieser Geschwindigkeit und bremst dann in 20 s gleichmäßig bis zum Halt. Bestimmen Sie den Abstand der beiden Bahnhöfe.",
+       "e": [
+        "Ergebnis: $1700\\,\\mathrm{m}$",
+        "der Weg ist die Fläche unter dem Zeit-Geschwindigkeit-Graphen",
+        "Dreieck $\\frac12\\cdot30\\cdot20=300$, Rechteck $60\\cdot20=1200$, Dreieck $\\frac12\\cdot20\\cdot20=200$",
+        "die Fläche ist insgesamt ein Trapez: $\\frac{110+60}{2}\\cdot20=1700$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die Fläche unter dem Graphen einer linearen Funktion über $[a;\\,b]$ ist immer die Intervallbreite mal dem Funktionswert in der Intervallmitte.“",
+       "e": [
+        "richtig, solange der Graph über $[a;\\,b]$ nicht unter der $x$-Achse liegt",
+        "Trapez: Bei einer Geraden ist der Mittelwert $\\frac{f(a)+f(b)}{2}$ gleich $f\\left(\\frac{a+b}{2}\\right)$",
+        "schneidet der Graph die $x$-Achse im Intervall, liefert die Formel nur die Flächenbilanz",
+        "für gekrümmte Graphen gilt sie nicht mehr exakt"
+       ]
+      },
+      {
+       "id": "g5-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Feldmesser berechneten früher die Fläche eines viereckigen Felds als „Mittelwert zweier gegenüberliegender Seiten mal Mittelwert der beiden anderen Seiten“. Beurteilen Sie dieses Verfahren.",
+       "e": [
+        "exakt nur für Rechtecke",
+        "sonst ist das Ergebnis zu groß: Eine Raute mit 5 m Seitenlänge und $60°$-Winkel hat etwa $21{,}7\\,\\mathrm{m^2}$, die Formel liefert $25\\,\\mathrm{m^2}$",
+        "die Formel nutzt nur Seitenlängen, keine Winkel bzw. Höhen",
+        "für fast rechteckige Felder eine brauchbare Näherung"
+       ]
+      },
+      {
+       "id": "g5-g-3-3",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Untersuchen Sie, ob die Trapezformel $A=\\frac{a+c}{2}\\cdot h$ auch für Dreiecke und Rechtecke gilt.",
+       "e": [
+        "ja, beide sind Randfälle des Trapezes",
+        "Dreieck: eine parallele Seite hat die Länge 0, $A=\\frac{a+0}{2}\\cdot h=\\frac12a\\cdot h$",
+        "Rechteck: beide Seiten gleich lang, $A=\\frac{a+a}{2}\\cdot h=a\\cdot h$",
+        "deshalb reicht die Trapezformel für alle Flächen unter geradlinigen Graphen"
+       ]
+      },
+      {
+       "id": "g5-g-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Liegt der Graph von f über $[0;\\,4]$ überall oberhalb des Graphen von g, dann ist die Fläche zwischen dem Graphen von f und der $x$-Achse größer als die zwischen dem Graphen von g und der $x$-Achse.“",
+       "e": [
+        "falsch, wenn die Graphen unterhalb der $x$-Achse verlaufen",
+        "Gegenbeispiel: $f(x)=-1$, $g(x)=-2$: f liegt oberhalb, aber die Flächen sind $4$ und $8$",
+        "richtig, wenn beide Funktionen auf $[0;\\,4]$ nicht negativ sind",
+        "Flächeninhalte zählen den Abstand zur $x$-Achse, nicht die Lage"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Grenzwert an Sekanten- und Tangentensteigung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "g6-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie mit der h-Methode die Steigung des Graphen von $f(x)=2x^2$ an der Stelle $x_0=1$ bestimmen.",
+       "e": [
+        "Ergebnis: Steigung 4",
+        "Sekantensteigung zwischen 1 und $1+h$: $\\frac{f(1+h)-f(1)}{h}=\\frac{2(1+h)^2-2}{h}$",
+        "ausmultiplizieren und kürzen: $\\frac{4h+2h^2}{h}=4+2h$",
+        "Grenzwert für $h\\to0$: 4"
+       ]
+      },
+      {
+       "id": "g6-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie den Unterschied zwischen einer Sekantensteigung und einer Tangentensteigung.",
+       "e": [
+        "Sekante: Gerade durch zwei Punkte des Graphen, ihre Steigung ist die mittlere Änderungsrate auf einem Intervall",
+        "Tangente: Gerade, die sich in einem Punkt an den Graphen anschmiegt, ihre Steigung ist die momentane Änderungsrate",
+        "die Tangentensteigung ist der Grenzwert der Sekantensteigungen, wenn der zweite Punkt gegen den ersten rückt",
+        "Tangentensteigung $=f'(x_0)$"
+       ]
+      },
+      {
+       "id": "g6-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Für die Sekanten an den Graphen von $f(x)=x^3$ zwischen 2 und $2+h$ erhält man die Steigung $m(h)=12+6h+h^2$. Deuten Sie diesen Term.",
+       "e": [
+        "für $h\\to0$ geht $m(h)$ gegen 12: Die Tangente bei $x=2$ hat die Steigung 12, also $f'(2)=12$",
+        "für $h\\neq0$ ist $m(h)$ die mittlere Steigung, z. B. $m(0{,}1)=12{,}61$",
+        "die Sekanten sind für $h>0$ steiler als die Tangente, weil der Graph rechts von 2 immer steiler wird",
+        "passt zu $f'(x)=3x^2$"
+       ]
+      },
+      {
+       "id": "g6-g-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass man im Differenzenquotienten $\\frac{f(x_0+h)-f(x_0)}{h}$ nicht einfach $h=0$ einsetzen darf.",
+       "e": [
+        "es entstünde $\\frac00$, durch 0 darf man nicht teilen",
+        "geometrisch: Für $h=0$ fallen beide Punkte zusammen, durch einen Punkt ist keine Sekante festgelegt",
+        "deshalb erst umformen und kürzen, dann den Grenzwert $h\\to0$ bilden"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Mitschüler bestimmt die Steigung von $f(x)=x^2$ bei $x_0=-2$ so: $\\frac{(-2+h)^2-4}{h}=\\frac{4+h^2-4}{h}=h$, also Steigung 0. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $(-2+h)^2=4-4h+h^2$ (binomische Formel), das Glied $-4h$ fehlt",
+        "richtig: $\\frac{-4h+h^2}{h}=-4+h$, Grenzwert $-4$",
+        "Plausibilität: Bei $x=-2$ fällt die Normalparabel, die Steigung kann nicht 0 sein; $f'(-2)=-4$"
+       ],
+       "fv": "$(a+b)^2=a^2+b^2$"
+      },
+      {
+       "id": "g6-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie mit der h-Methode die Steigung des Graphen von $f(x)=\\frac1x$ an der Stelle $x_0=1$.",
+       "e": [
+        "Ergebnis: $-1$",
+        "$\\frac{\\frac{1}{1+h}-1}{h}$, Zähler auf den Hauptnenner: $\\frac{1-(1+h)}{1+h}=\\frac{-h}{1+h}$",
+        "durch $h$ teilen: $-\\frac{1}{1+h}$",
+        "für $h\\to0$: $-1$"
+       ]
+      },
+      {
+       "id": "g6-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die Sekantensteigung mit $h=0{,}001$ ist praktisch die Tangentensteigung, also braucht man keinen Grenzwert.“",
+       "e": [
+        "für eine Näherung richtig: Bei $f(x)=x^2$ und $x_0=3$ ergibt sich $6{,}001$ statt $6$",
+        "ein exakter Wert entsteht aber nur durch den Grenzwert",
+        "mit dem Grenzwert erhält man allgemeine Ableitungsregeln, z. B. $(x^2)'=2x$",
+        "bei stark gekrümmten Graphen kann auch $h=0{,}001$ noch merklich abweichen"
+       ]
+      },
+      {
+       "id": "g6-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Stein fällt aus der Ruhe, sein Fallweg ist $s(t)=5t^2$ ($t$ in s, $s$ in m). Bestimmen Sie mit Sekantensteigungen seine Geschwindigkeit nach 2 Sekunden.",
+       "e": [
+        "Ergebnis: $20\\,\\mathrm{m/s}$",
+        "mittlere Geschwindigkeit zwischen 2 und $2+h$: $\\frac{5(2+h)^2-20}{h}=20+5h$",
+        "für $h\\to0$: momentane Geschwindigkeit $20\\,\\mathrm{m/s}$",
+        "die Sekantensteigung ist eine Durchschnittsgeschwindigkeit, die Tangentensteigung die Momentangeschwindigkeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-g-3-1",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Vergleichen Sie den Grenzwertgedanken bei der Tangentensteigung mit dem bei der Fläche unter einem Graphen.",
+       "e": [
+        "gemeinsam: Etwas schwer Fassbares wird mit Einfachem angenähert, das immer feiner wird, der Grenzwert liefert den exakten Wert",
+        "Tangente: Sekanten mit $h\\to0$, ein einzelner Quotient wird betrachtet",
+        "Fläche: Rechtecksummen mit immer mehr, immer schmaleren Streifen, eine Summe vieler Produkte wird betrachtet",
+        "der Hauptsatz verbindet beide: Integrieren ist die Umkehrung des Ableitens"
+       ]
+      },
+      {
+       "id": "g6-g-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob man bei der h-Methode auch negative Werte für $h$ verwenden darf.",
+       "e": [
+        "ja: Dann liegt der zweite Punkt links von $x_0$",
+        "bei $f(x)=x^2$ und $x_0=3$ ist $m(h)=6+h$ auch für $h<0$, Grenzwert ebenfalls 6",
+        "eine Tangente gibt es nur, wenn beide Seiten denselben Grenzwert liefern",
+        "Gegenbeispiel $f(x)=|x|$ bei 0: von rechts Steigung 1, von links $-1$, also keine Tangente (Knick)"
+       ]
+      },
+      {
+       "id": "g6-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K6",
+       "f": "Untersuchen Sie, bei welchen Funktionen die Sekantensteigung gar nicht von $h$ abhängt.",
+       "e": [
+        "bei linearen Funktionen $f(x)=mx+b$",
+        "$\\frac{m(x_0+h)+b-(mx_0+b)}{h}=\\frac{mh}{h}=m$",
+        "jede Sekante ist dort der Graph selbst, die Tangente ebenfalls",
+        "sobald der Graph gekrümmt ist, ändert sich die Sekantensteigung mit $h$"
+       ]
+      },
+      {
+       "id": "g6-g-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Für $f(x)=x^2$ hat die Sekante zwischen $x=1$ und $x=5$ dieselbe Steigung wie die Tangente bei $x=3$. Beurteilen Sie die Aussage: „Das gilt für jede Funktion: Sekantensteigung gleich Tangentensteigung in der Intervallmitte.“",
+       "e": [
+        "für $x^2$ richtig: $\\frac{25-1}{4}=6=f'(3)$, das gilt bei Parabeln für jedes Intervall",
+        "allgemein falsch: $f(x)=x^3$ zwischen 0 und 2 hat die Sekantensteigung $\\frac{8-0}{2}=4$, aber $f'(1)=3$",
+        "bei Graphen ohne Knick gibt es zwar irgendwo im Intervall eine Tangente mit der Sekantensteigung (hier bei $x\\approx1{,}15$), aber nicht unbedingt in der Mitte"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Das Integral",
+   "titel": "Ober- und Untersumme",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c1-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie für $f(x)=x^2$ auf $[0;\\,3]$ die Untersumme $U_3$ und die Obersumme $O_3$ bestimmen.",
+       "e": [
+        "Ergebnis: $U_3=5$ und $O_3=14$",
+        "Streifenbreite $\\Delta x=\\frac{3}{3}=1$",
+        "f steigt auf $[0;\\,3]$: Der kleinste Wert je Streifen liegt am linken, der größte am rechten Rand",
+        "$U_3=1\\cdot(0+1+4)=5$, $O_3=1\\cdot(1+4+9)=14$; der Flächeninhalt (exakt 9) liegt dazwischen"
+       ]
+      },
+      {
+       "id": "c1-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erläutern Sie, warum der Flächeninhalt unter einem Graphen immer zwischen Untersumme und Obersumme liegt.",
+       "e": [
+        "Untersumme: Rechteckhöhe ist der kleinste Funktionswert im Streifen, die Rechtecke liegen ganz unter dem Graphen",
+        "Obersumme: Rechteckhöhe ist der größte Funktionswert, die Rechtecke ragen über den Graphen hinaus",
+        "die Fläche unter dem Graphen enthält also alle Untersummen-Rechtecke und ist in den Obersummen-Rechtecken enthalten",
+        "deshalb gilt $U_n\\le A\\le O_n$ für jede Streifenzahl $n$"
+       ]
+      },
+      {
+       "id": "c1-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "Für die Fläche unter einem Graphen erhält man mit vier Streifen $U_4=6{,}2$ und $O_4=7{,}8$. Deuten Sie diese Werte.",
+       "e": [
+        "der Flächeninhalt A liegt zwischen $6{,}2$ und $7{,}8$ FE",
+        "als Schätzwert bietet sich die Mitte $7{,}0$ an; die Abweichung ist dann höchstens $0{,}8$ FE",
+        "genauer wird die Abschätzung mit mehr, schmaleren Streifen"
+       ]
+      },
+      {
+       "id": "c1-g-1-4",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Geben Sie eine Funktion an, bei der Untersumme und Obersumme für jede Streifenzahl übereinstimmen.",
+       "e": [
+        "z. B. die konstante Funktion $f(x)=3$",
+        "in jedem Streifen sind kleinster und größter Funktionswert gleich, also sind die Rechtecke gleich hoch",
+        "die Rechtecke füllen die Fläche exakt aus: $U_n=O_n=A$",
+        "bei jeder nicht konstanten Funktion gibt es Streifen mit $U_n<O_n$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler berechnet für $f(x)=4-x^2$ auf $[0;\\,2]$ mit zwei Streifen die Obersumme mit den rechten Randwerten: $O_2=1\\cdot(3+0)=3$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Er hat die Untersumme berechnet",
+        "f fällt auf $[0;\\,2]$, der größte Wert je Streifen liegt deshalb am linken Rand",
+        "richtig: $O_2=1\\cdot\\big(f(0)+f(1)\\big)=1\\cdot(4+3)=7$",
+        "Kontrolle: Der Flächeninhalt $\\frac{16}{3}\\approx5{,}33$ liegt zwischen $U_2=3$ und $O_2=7$"
+       ],
+       "fv": "Obersumme bedeutet immer „rechte Randwerte“, auch bei fallenden Funktionen."
+      },
+      {
+       "id": "c1-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimmen Sie für $f(x)=6x-x^2$ auf $[0;\\,6]$ die Untersumme und die Obersumme mit drei Streifen.",
+       "e": [
+        "$U_3=16$ und $O_3=50$",
+        "$\\Delta x=2$; f steigt bis zum Scheitel $(3\\mid9)$ und fällt danach",
+        "$U_3=2\\cdot(0+8+0)=16$: in jedem Streifen den kleinsten Randwert",
+        "$O_3=2\\cdot(8+9+8)=50$: im mittleren Streifen liegt der Hochpunkt, der größte Wert ist dort $f(3)=9$, kein Randwert",
+        "Kontrolle: Der Flächeninhalt 36 liegt dazwischen"
+       ]
+      },
+      {
+       "id": "c1-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Verdoppelt man die Anzahl der Streifen, halbiert sich der Unterschied zwischen Obersumme und Untersumme.“",
+       "e": [
+        "stimmt für monotone Funktionen, im Allgemeinen nur ungefähr",
+        "bei steigendem f gilt $O_n-U_n=\\Delta x\\cdot\\big(f(b)-f(a)\\big)$, weil sich die mittleren Rechteckhöhen wegheben; halbiertes $\\Delta x$ halbiert den Unterschied",
+        "Beispiel $f(x)=x^2$ auf $[0;\\,2]$: $O_4-U_4=2$, $O_8-U_8=1$",
+        "bei $f(x)=6x-x^2$ auf $[0;\\,6]$: $O_3-U_3=34$, $O_6-U_6=18$ – nicht genau die Hälfte"
+       ]
+      },
+      {
+       "id": "c1-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Leistung einer Solaranlage steigt am Vormittag ständig an. Um 8, 9, 10 und 11 Uhr misst man $0{,}4$, $1{,}2$, $2{,}0$ und $2{,}6\\,\\mathrm{kW}$. Bestimmen Sie Grenzen für die Energie, die die Anlage von 8 bis 11 Uhr liefert.",
+       "e": [
+        "zwischen $3{,}6\\,\\mathrm{kWh}$ und $5{,}8\\,\\mathrm{kWh}$",
+        "Energie = Fläche unter dem Leistungsgraphen; Streifenbreite $1\\,\\mathrm{h}$",
+        "Untersumme mit den Anfangswerten: $(0{,}4+1{,}2+2{,}0)\\,\\mathrm{kW}\\cdot1\\,\\mathrm{h}=3{,}6\\,\\mathrm{kWh}$",
+        "Obersumme mit den Endwerten: $(1{,}2+2{,}0+2{,}6)\\,\\mathrm{kW}\\cdot1\\,\\mathrm{h}=5{,}8\\,\\mathrm{kWh}$; die Grenzen gelten, weil die Leistung ständig steigt"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob der Mittelwert aus Untersumme und Obersumme den Flächeninhalt exakt liefert.",
+       "e": [
+        "bei linearen Funktionen ja, sonst im Allgemeinen nicht",
+        "linear: $\\frac{U_n+O_n}{2}$ entspricht der Summe der Trapeze unter der Geraden, z. B. $f(x)=2x$ auf $[0;\\,3]$: $\\frac{6+12}{2}=9$, exakt",
+        "gekrümmt: $f(x)=x^2$ auf $[0;\\,2]$ mit $U_4=1{,}75$, $O_4=3{,}75$ ergibt $2{,}75$, exakt ist $\\frac83\\approx2{,}67$",
+        "bei Linkskrümmung liegen die Trapezseiten über dem Graphen, der Mittelwert ist zu groß"
+       ]
+      },
+      {
+       "id": "c1-g-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, was Untersumme und Obersumme angeben, wenn der Graph im Intervall teilweise unterhalb der $x$-Achse liegt.",
+       "e": [
+        "sie schätzen die Flächenbilanz (orientierte Fläche) ab, nicht den Flächeninhalt",
+        "Rechtecke unterhalb der $x$-Achse haben negative Höhe und zählen negativ",
+        "Beispiel $f(x)=x$ auf $[-1;\\,1]$ mit zwei Streifen: $U_2=-1$, $O_2=1$; die Bilanz ist 0, der Flächeninhalt 1",
+        "für den Flächeninhalt muss man die Teile unter der $x$-Achse getrennt betrachten"
+       ]
+      },
+      {
+       "id": "c1-g-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Mit 100 Streifen liegen Untersumme und Obersumme bei jeder Funktion höchstens $0{,}1$ auseinander.“",
+       "e": [
+        "falsch: Der Abstand hängt von Intervall und Funktion ab, nicht nur von der Streifenzahl",
+        "Gegenbeispiel $f(x)=x^2$ auf $[0;\\,10]$: $O_{100}-U_{100}=0{,}1\\cdot(100-0)=10$",
+        "bei monotonen Funktionen gilt $O_n-U_n=\\Delta x\\cdot|f(b)-f(a)|$: groß bei langem Intervall oder großem Anstieg",
+        "für eine vorgegebene Genauigkeit muss man $n$ passend zu f wählen"
+       ]
+      },
+      {
+       "id": "c1-g-3-4",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Den Flächeninhalt eines Sees auf einer Karte schätzt man mit einem Kästchengitter: einmal zählt man nur Kästchen, die ganz im See liegen, einmal alle, die den See berühren. Beurteilen Sie den Zusammenhang mit Untersumme und Obersumme.",
+       "e": [
+        "gleiche Idee: innere Kästchen entsprechen der Untersumme, berührte Kästchen der Obersumme",
+        "die wahre Fläche liegt zwischen beiden Zählungen",
+        "ein feineres Gitter verkleinert den Unterschied, wie schmalere Streifen",
+        "Unterschied: Der Seerand ist kein Funktionsgraph; man braucht Kästchen statt senkrechter Streifen über der $x$-Achse"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Das Integral",
+   "titel": "Das Integral als Grenzwert von Summen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c2-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie die Schreibweise $\\int_a^b f(x)\\,\\mathrm{d}x$ mithilfe von Rechtecksummen.",
+       "e": [
+        "das Integralzeichen ist ein langgezogenes S und erinnert an die Summe",
+        "$f(x)\\cdot\\mathrm{d}x$ steht für ein Rechteck mit der Höhe $f(x)$ und einer beliebig kleinen Breite $\\mathrm{d}x$",
+        "a und b sind die Grenzen des Intervalls, über das summiert wird",
+        "das Integral ist der Grenzwert dieser Rechtecksummen, wenn die Streifenbreite gegen 0 geht"
+       ]
+      },
+      {
+       "id": "c2-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie das bestimmte Integral mithilfe von Untersummen und Obersummen festgelegt wird.",
+       "e": [
+        "das Intervall $[a;\\,b]$ in $n$ gleich breite Streifen teilen und $U_n$ und $O_n$ bilden",
+        "die Streifenzahl immer weiter erhöhen ($n\\to\\infty$)",
+        "nähern sich $U_n$ und $O_n$ demselben Grenzwert, ist dieser das Integral $\\int_a^b f(x)\\,\\mathrm{d}x$",
+        "weil stets $U_n\\le A\\le O_n$ gilt, ist der gemeinsame Grenzwert der Flächeninhalt (bei $f\\ge0$)"
+       ]
+      },
+      {
+       "id": "c2-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Für $f(x)=x^2$ auf $[0;\\,2]$ erhält man die Untersummen $U_4=1{,}75$, $U_{40}\\approx2{,}568$ und $U_{400}\\approx2{,}657$. Deuten Sie diese Werte.",
+       "e": [
+        "die Untersummen wachsen und nähern sich dem Grenzwert $\\frac83\\approx2{,}667$",
+        "dieser Grenzwert ist das Integral $\\int_0^2 x^2\\,\\mathrm{d}x$, der Flächeninhalt unter der Parabel",
+        "jede Untersumme bleibt kleiner als $\\frac83$, weil die Rechtecke unter dem Graphen liegen",
+        "Kontrolle mit dem Hauptsatz: $\\frac13\\cdot2^3=\\frac83$"
+       ]
+      },
+      {
+       "id": "c2-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Für $f(x)=x$ auf $[0;\\,b]$ gilt $U_n=\\frac{b^2}{2}\\cdot\\frac{n-1}{n}$. Deuten Sie den Grenzwert für $n\\to\\infty$ geometrisch.",
+       "e": [
+        "wegen $\\frac{n-1}{n}\\to1$ ist der Grenzwert $\\frac{b^2}{2}$",
+        "das ist der Flächeninhalt des rechtwinkligen Dreiecks mit den Katheten b und $f(b)=b$: $\\frac12\\cdot b\\cdot b$",
+        "also $\\int_0^b x\\,\\mathrm{d}x=\\frac{b^2}{2}$: Der Grenzwert der Summen liefert die bekannte Dreiecksfläche"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler sagt: „Das Integral ist die Obersumme mit sehr vielen Streifen.“ Nehmen Sie Stellung.",
+       "e": [
+        "ungenau: Das Integral ist der Grenzwert der Obersummen für $n\\to\\infty$, keine einzelne Obersumme",
+        "jede Obersumme mit endlich vielen Streifen ist bei einer nicht konstanten Funktion zu groß",
+        "erst der Grenzwert ist exakt, z. B. $O_n\\to\\frac13$ für $f(x)=x^2$ auf $[0;\\,1]$",
+        "richtig ist: Die Obersummen nähern sich dem Integral beliebig genau an"
+       ],
+       "fv": "Grenzwert und „sehr gute Näherung“ werden gleichgesetzt."
+      },
+      {
+       "id": "c2-g-2-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass man für den Grenzwert der Rechtecksummen die Rechteckhöhe an einer beliebigen Stelle im Streifen ablesen darf.",
+       "e": [
+        "jede so gebildete Summe liegt zwischen Untersumme und Obersumme",
+        "für $n\\to\\infty$ nähern sich $U_n$ und $O_n$ demselben Grenzwert",
+        "die eingeschlossene Summe wird mitgezogen und hat denselben Grenzwert",
+        "linker Rand, rechter Rand oder Mitte führen also zum selben Integral; nur die Näherungen bei kleinem $n$ unterscheiden sich"
+       ]
+      },
+      {
+       "id": "c2-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Begründen Sie mit Rechtecksummen, dass die Fläche unter dem Graphen einer Geschwindigkeitsfunktion $v(t)$ den zurückgelegten Weg angibt.",
+       "e": [
+        "in einem kurzen Zeitabschnitt $\\Delta t$ ist die Geschwindigkeit fast konstant, der Weg dort ist ungefähr $v(t)\\cdot\\Delta t$",
+        "das ist der Flächeninhalt eines schmalen Rechtecks unter dem Graphen",
+        "der Gesamtweg ist ungefähr die Summe dieser Rechtecke",
+        "für $\\Delta t\\to0$ wird die Näherung exakt: Weg $=\\int_{t_1}^{t_2} v(t)\\,\\mathrm{d}t$"
+       ]
+      },
+      {
+       "id": "c2-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Die Funktion f ist auf $[0;\\,3]$ negativ. Erläutern Sie mit Rechtecksummen, warum $\\int_0^3 f(x)\\,\\mathrm{d}x$ negativ ist.",
+       "e": [
+        "jedes Rechteck hat die Höhe $f(x)<0$ und eine positive Breite $\\Delta x$",
+        "jedes Produkt $f(x)\\cdot\\Delta x$ ist negativ, also auch jede Summe",
+        "der Grenzwert dieser negativen Summen ist negativ",
+        "sein Betrag ist der Flächeninhalt zwischen Graph und $x$-Achse"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Weil man unendlich viele Rechtecke nicht addieren kann, ist das Integral nur ein Näherungswert.“",
+       "e": [
+        "falsch: Das Integral ist ein Grenzwert und damit eine exakte Zahl",
+        "nur die Rechtecksummen sind Näherungen; ihr Grenzwert wird nicht durch Addieren, sondern durch Grenzwertbildung bestimmt",
+        "Beispiel: $U_n=\\frac{(n-1)(2n-1)}{6n^2}$ für $x^2$ auf $[0;\\,1]$ strebt genau gegen $\\frac13$",
+        "gleiche Idee wie bei der Tangentensteigung: Sekantensteigungen nähern, der Grenzwert ist exakt"
+       ]
+      },
+      {
+       "id": "c2-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob man das Integral auch mit Streifen unterschiedlicher Breite als Grenzwert von Rechtecksummen erhält.",
+       "e": [
+        "ja, wenn die Breite jedes Streifens gegen 0 geht",
+        "sinnvoll ist das z. B. dort, wo der Graph steil ist: schmale Streifen dort, breitere im flachen Teil",
+        "bleibt ein Streifen breit, wird die Näherung in diesem Streifen nicht besser – der Grenzwert stimmt dann im Allgemeinen nicht",
+        "gleich breite Streifen sind nur bequemer zu rechnen"
+       ]
+      },
+      {
+       "id": "c2-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Grundstück grenzt mit einer Seite an ein geschwungenes Seeufer. Ein Vermesser misst alle 2 m die Tiefe des Grundstücks und addiert Tiefe mal 2 m. Beurteilen Sie die Aussage: „Würde er jeden Millimeter messen, wäre das Ergebnis exakt.“",
+       "e": [
+        "mathematisch strebt die Summe gegen das Integral, also gegen den exakten Wert",
+        "praktisch bleibt jede Messung mit Messabweichungen behaftet; bei sehr vielen Messungen summieren sie sich",
+        "ein natürliches Ufer ist kein glatter Funktionsgraph und nicht auf den Millimeter festgelegt (Wasserstand)",
+        "schon wenige Meter Abstand liefern meist eine ausreichende Genauigkeit"
+       ]
+      },
+      {
+       "id": "c2-g-3-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass die Untersumme nicht kleiner wird, wenn man jeden Streifen halbiert.",
+       "e": [
+        "in jeder Hälfte ist der kleinste Funktionswert mindestens so groß wie der kleinste Wert im ganzen Streifen",
+        "die zwei neuen Rechtecke sind also zusammen mindestens so groß wie das alte",
+        "damit wachsen die Untersummen beim Halbieren (oder bleiben gleich), entsprechend fallen die Obersummen",
+        "die Fläche wird von beiden Seiten immer enger eingeschlossen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Das Integral",
+   "titel": "Stammfunktionen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c3-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie den Begriff Stammfunktion am Beispiel $f(x)=6x^2$.",
+       "e": [
+        "F ist eine Stammfunktion von f, wenn $F'(x)=f(x)$ für alle x gilt",
+        "Beispiel: $F(x)=2x^3$, denn $F'(x)=6x^2$",
+        "auch $2x^3+5$ oder $2x^3-1$ sind Stammfunktionen: Konstanten fallen beim Ableiten weg",
+        "Stammfunktionen findet man durch „Rückwärts-Ableiten“ und prüft sie durch Ableiten"
+       ]
+      },
+      {
+       "id": "c3-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie eine Stammfunktion von $f(x)=\\frac34x^3-2x+5$ bestimmen.",
+       "e": [
+        "Ergebnis: $F(x)=\\frac{3}{16}x^4-x^2+5x$",
+        "jeden Summanden einzeln behandeln",
+        "Potenzregel rückwärts: Exponent um 1 erhöhen, durch den neuen Exponenten teilen; der Vorfaktor bleibt stehen: $\\frac34\\cdot\\frac14x^4$",
+        "die Konstante 5 wird zu $5x$; Probe durch Ableiten"
+       ]
+      },
+      {
+       "id": "c3-g-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie drei verschiedene Stammfunktionen von $f(x)=2x+1$ an.",
+       "e": [
+        "z. B. $F_1(x)=x^2+x$, $F_2(x)=x^2+x+4$, $F_3(x)=x^2+x-1$",
+        "allgemein $F(x)=x^2+x+C$ mit einer beliebigen Zahl C",
+        "Probe: Jede hat die Ableitung $2x+1$"
+       ]
+      },
+      {
+       "id": "c3-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph einer Stammfunktion F von f fällt auf $[1;\\,3]$. Geben Sie an, was daraus für f folgt.",
+       "e": [
+        "$f(x)\\le0$ auf $[1;\\,3]$, der Graph von f verläuft dort unterhalb der $x$-Achse (höchstens mit einzelnen Nullstellen)",
+        "Begründung: $f=F'$ ist die Steigung von F, und ein fallender Graph hat keine positive Steigung",
+        "über die Werte von F selbst sagt das nichts: F kann dabei positiv oder negativ sein"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler gibt als Stammfunktion von $f(x)=x^3-4$ die Funktion $F(x)=\\frac14x^4-4$ an. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $F'(x)=x^3$, der Summand $-4$ von f fehlt",
+        "eine Konstante in f wird beim Integrieren zu einem Vielfachen von x: aus $-4$ wird $-4x$",
+        "richtig: $F(x)=\\frac14x^4-4x$ (plus beliebige Konstante)",
+        "die Probe durch Ableiten hätte den Fehler gezeigt"
+       ],
+       "fv": "Konstante Summanden bleiben beim Integrieren unverändert stehen."
+      },
+      {
+       "id": "c3-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie eine Stammfunktion von $f(x)=\\frac{1}{x^2}$.",
+       "e": [
+        "$F(x)=-\\frac{1}{x}$",
+        "als Potenz schreiben: $f(x)=x^{-2}$",
+        "Exponent um 1 erhöhen: $-1$; durch $-1$ teilen: $F(x)=\\frac{x^{-1}}{-1}=-x^{-1}$",
+        "Probe: $\\left(-x^{-1}\\right)'=-(-1)\\cdot x^{-2}=\\frac{1}{x^2}$"
+       ],
+       "fv": "Exponent um 1 verringern statt erhöhen, also $x^{-3}$."
+      },
+      {
+       "id": "c3-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lea gibt als Stammfunktion von $f(x)=2x+2$ die Funktion $F(x)=(x+1)^2$ an, Tom die Funktion $G(x)=x^2+2x$. Beurteilen Sie, wer recht hat.",
+       "e": [
+        "beide haben recht",
+        "$F(x)=(x+1)^2=x^2+2x+1$, also $F'(x)=2x+2$",
+        "$G'(x)=2x+2$",
+        "F und G unterscheiden sich nur um die Konstante 1: $F(x)=G(x)+1$"
+       ]
+      },
+      {
+       "id": "c3-g-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Ball wird aus $1{,}5\\,\\mathrm{m}$ Höhe senkrecht nach oben geworfen; seine Geschwindigkeit ist $v(t)=10-9{,}81t$ ($t$ in s, $v$ in m/s). Bestimmen Sie die Höhe $h(t)$.",
+       "e": [
+        "$h(t)=-4{,}905t^2+10t+1{,}5$",
+        "die Höhe ist eine Stammfunktion der Geschwindigkeit: $h'(t)=v(t)$",
+        "alle Stammfunktionen: $h(t)=10t-4{,}905t^2+C$",
+        "die Abwurfhöhe legt C fest: $h(0)=C=1{,}5$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Durch jeden Punkt $P(x_0\\mid y_0)$ verläuft genau eine Stammfunktion einer ganzrationalen Funktion f.“",
+       "e": [
+        "richtig",
+        "alle Stammfunktionen haben die Form $F(x)+C$ mit einer festen Stammfunktion F",
+        "die Bedingung $F(x_0)+C=y_0$ legt C eindeutig fest: $C=y_0-F(x_0)$",
+        "anschaulich: Die Graphen der Stammfunktionen sind in $y$-Richtung verschoben und überdecken die Ebene, ohne sich zu schneiden"
+       ]
+      },
+      {
+       "id": "c3-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Untersuchen Sie, ob die Regel „Exponent um 1 erhöhen, durch den neuen Exponenten teilen“ auch für $f(x)=\\frac1x$ funktioniert.",
+       "e": [
+        "nein: $\\frac1x=x^{-1}$, der neue Exponent wäre 0",
+        "man müsste durch 0 teilen, die Regel versagt genau für den Exponenten $-1$",
+        "auch $x^0=1$ hätte die Ableitung 0 und nicht $\\frac1x$",
+        "$\\frac1x$ hat trotzdem eine Stammfunktion, aber keine Potenzfunktion (später: die Logarithmusfunktion)"
+       ]
+      },
+      {
+       "id": "c3-g-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist F eine Stammfunktion von f und G eine Stammfunktion von g, dann ist $F\\cdot G$ eine Stammfunktion von $f\\cdot g$.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: $f(x)=g(x)=1$ mit $F(x)=G(x)=x$",
+        "$F\\cdot G=x^2$ hat die Ableitung $2x$, aber $f\\cdot g=1$",
+        "für Summen gilt die entsprechende Regel, für Produkte nicht – schon beim Ableiten ist die Ableitung eines Produkts nicht das Produkt der Ableitungen"
+       ],
+       "fv": "Regeln für Summen werden auf Produkte übertragen."
+      },
+      {
+       "id": "c3-g-3-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie, dass sich zwei Stammfunktionen derselben Funktion nur um eine Konstante unterscheiden.",
+       "e": [
+        "sind F und G Stammfunktionen von f, gilt $(G-F)'=f-f=0$",
+        "eine Funktion mit der Ableitung 0 hat überall die Steigung 0, ihr Graph ist eine waagerechte Gerade",
+        "also ist $G-F$ konstant: $G(x)=F(x)+C$",
+        "anschaulich: gleiche Steigung an jeder Stelle, die Graphen verlaufen „parallel“ in $y$-Richtung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Das Integral",
+   "titel": "Hauptsatz der Differenzial- und Integralrechnung",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c4-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie, welche beiden Bereiche der Analysis der Hauptsatz miteinander verbindet.",
+       "e": [
+        "die Integralrechnung (Flächen, Grenzwerte von Rechtecksummen) und die Differenzialrechnung (Ableitungen)",
+        "Aussage: $\\int_a^b f(x)\\,\\mathrm{d}x=F(b)-F(a)$ für jede Stammfunktion F von f, also $F'=f$",
+        "Integrieren ist damit die Umkehrung des Ableitens",
+        "statt eines Grenzwerts von Summen genügt eine Stammfunktion und das Einsetzen zweier Zahlen"
+       ]
+      },
+      {
+       "id": "c4-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie $\\int_1^2 (3x^2-2x)\\,\\mathrm{d}x$ mit dem Hauptsatz berechnen.",
+       "e": [
+        "Ergebnis: 4",
+        "Stammfunktion bestimmen: $F(x)=x^3-x^2$",
+        "obere Grenze minus untere Grenze: $F(2)-F(1)=(8-4)-(1-1)$",
+        "Schreibweise: $\\left[x^3-x^2\\right]_1^2=4-0=4$"
+       ]
+      },
+      {
+       "id": "c4-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Für eine Stammfunktion F von f gilt $F(2)=5$ und $F(6)=-1$. Geben Sie $\\int_2^6 f(x)\\,\\mathrm{d}x$ an.",
+       "e": [
+        "$\\int_2^6 f(x)\\,\\mathrm{d}x=F(6)-F(2)=-1-5=-6$",
+        "die Flächenbilanz über $[2;\\,6]$ ist negativ: Der Teil unterhalb der $x$-Achse überwiegt",
+        "über den Flächeninhalt sagt der Wert allein nichts, wenn f in $[2;\\,6]$ das Vorzeichen wechselt"
+       ]
+      },
+      {
+       "id": "c4-g-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Geben Sie ein Integral an, das man mit dem Hauptsatz als $F(4)-F(1)$ mit $F(x)=x^2$ berechnet.",
+       "e": [
+        "$\\int_1^4 2x\\,\\mathrm{d}x$, denn $F'(x)=2x$",
+        "die Grenzen ergeben sich aus den Einsetzstellen: unten 1, oben 4",
+        "Wert: $16-1=15$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Mitschülerin rechnet $\\int_{-1}^{2} x^2\\,\\mathrm{d}x=\\frac83-\\frac13=\\frac73$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Vorzeichenfehler bei der unteren Grenze",
+        "$F(x)=\\frac13x^3$, also $F(-1)=\\frac13\\cdot(-1)^3=-\\frac13$",
+        "richtig: $F(2)-F(-1)=\\frac83-\\left(-\\frac13\\right)=3$",
+        "Plausibilität: Wegen $x^2\\ge0$ muss das Ergebnis größer als $\\int_0^2 x^2\\,\\mathrm{d}x=\\frac83$ sein"
+       ],
+       "fv": "$(-1)^3$ wird als $+1$ gerechnet oder die Klammer um $F(-1)$ vergessen."
+      },
+      {
+       "id": "c4-g-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K3",
+       "f": "Vergleichen Sie die Berechnung von $\\int_0^2 x^2\\,\\mathrm{d}x$ mit Ober- und Untersummen mit der Berechnung über den Hauptsatz.",
+       "e": [
+        "beide Wege liefern $\\frac83$",
+        "Summen: Rechtecke für n Streifen aufstellen, Summenformel bestimmen, Grenzwert für $n\\to\\infty$ – aufwendig",
+        "Hauptsatz: $\\left[\\frac13x^3\\right]_0^2=\\frac83$ – zwei Einsetzungen",
+        "der Hauptsatz braucht eine bekannte Stammfunktion; die Summen zeigen, was das Integral bedeutet"
+       ]
+      },
+      {
+       "id": "c4-g-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie mit dem Hauptsatz, dass $\\int_a^b f'(x)\\,\\mathrm{d}x=f(b)-f(a)$ gilt.",
+       "e": [
+        "f ist eine Stammfunktion von $f'$",
+        "der Hauptsatz mit $F=f$ liefert sofort $f(b)-f(a)$",
+        "Deutung: Die aufsummierten Änderungen ergeben die Gesamtänderung von f",
+        "Beispiel: $\\int_0^2 3x^2\\,\\mathrm{d}x=2^3-0^3=8$"
+       ]
+      },
+      {
+       "id": "c4-g-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Berechnen Sie $\\int_1^4 \\sqrt{x}\\,\\mathrm{d}x$.",
+       "e": [
+        "$\\frac{14}{3}\\approx4{,}67$",
+        "$\\sqrt{x}=x^{\\frac12}$, Stammfunktion $F(x)=\\frac{x^{\\frac32}}{\\frac32}=\\frac23x^{\\frac32}$",
+        "$F(4)-F(1)=\\frac23\\cdot8-\\frac23\\cdot1=\\frac{14}{3}$, denn $4^{\\frac32}=\\sqrt{4}^{\\,3}=8$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist $\\int_a^b f(x)\\,\\mathrm{d}x>0$, dann ist f auf ganz $[a;\\,b]$ positiv.“",
+       "e": [
+        "falsch: Das Integral ist eine Bilanz, negative Teile können von positiven überwogen werden",
+        "Gegenbeispiel: $f(x)=x$ auf $[-1;\\,2]$: $\\int_{-1}^{2}x\\,\\mathrm{d}x=2-\\frac12=\\frac32>0$, aber $f(x)<0$ für $x<0$",
+        "richtig ist nur die Umkehrung: Ist $f>0$ auf $[a;\\,b]$ (mit $a<b$), dann ist das Integral positiv"
+       ]
+      },
+      {
+       "id": "c4-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Ein Mitschüler rechnet $\\int_{-1}^{1}\\frac{1}{x^2}\\,\\mathrm{d}x=\\left[-\\frac1x\\right]_{-1}^{1}=-1-1=-2$. Beurteilen Sie das Ergebnis.",
+       "e": [
+        "das Ergebnis ist unsinnig: $\\frac{1}{x^2}>0$, ein Integral darüber kann nicht negativ sein",
+        "f ist bei $x=0$ nicht definiert, der Graph wächst dort über alle Grenzen",
+        "der Hauptsatz setzt voraus, dass f auf dem ganzen Intervall definiert ist und keine Sprünge oder Lücken hat",
+        "ohne die Stelle 0, z. B. auf $[1;\\,2]$, liefert der Hauptsatz richtig $\\frac12$"
+       ]
+      },
+      {
+       "id": "c4-g-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Beurteilen Sie die Aussage: „Seit wir den Hauptsatz kennen, braucht man Ober- und Untersummen nicht mehr.“",
+       "e": [
+        "zum Rechnen oft richtig, im Ganzen falsch",
+        "die Summen erklären, warum das Integral eine Fläche oder einen Bestand beschreibt; der Hauptsatz setzt diese Bedeutung voraus",
+        "liegen nur Messwerte vor (z. B. Geschwindigkeit jede Sekunde), gibt es keine Stammfunktion – man rechnet mit Rechtecksummen",
+        "zu manchen Funktionen kennt man keine Stammfunktion als Term; dann rechnen Taschenrechner mit Näherungssummen"
+       ]
+      },
+      {
+       "id": "c4-g-3-4",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, was für f gilt, wenn eine Stammfunktion F an den Stellen a und b denselben Wert hat.",
+       "e": [
+        "dann ist $\\int_a^b f(x)\\,\\mathrm{d}x=F(b)-F(a)=0$: Die Flächen über und unter der $x$-Achse sind gleich groß",
+        "ist f nicht überall 0, nimmt f in $[a;\\,b]$ positive und negative Werte an und wechselt das Vorzeichen; F hat dazwischen einen Extrempunkt",
+        "Beispiel: $F(x)=x^2-2x$ mit $F(0)=F(2)=0$; $f(x)=2x-2$ wechselt bei $x=1$ das Vorzeichen",
+        "der Flächeninhalt zwischen Graph und $x$-Achse ist trotzdem positiv"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Anwendung der Integralrechnung",
+   "titel": "Flächen unter Funktionsgraphen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c5-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie den Flächeninhalt zwischen dem Graphen von f und der $x$-Achse über $[a;\\,b]$ bestimmen, wenn f in diesem Intervall Nullstellen hat.",
+       "e": [
+        "Nullstellen von f im Intervall bestimmen",
+        "das Intervall an diesen Nullstellen zerlegen und die Teilintegrale einzeln berechnen",
+        "Teilintegrale unterhalb der $x$-Achse sind negativ: von jedem Teilintegral den Betrag nehmen",
+        "die Beträge addieren"
+       ]
+      },
+      {
+       "id": "c5-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von f liegt über $[0;\\,3]$ oberhalb der $x$-Achse und schließt dort mit ihr 2 FE ein, über $[3;\\,5]$ liegt er unterhalb und schließt 6 FE ein. Geben Sie $\\int_0^5 f(x)\\,\\mathrm{d}x$ und den Flächeninhalt an.",
+       "e": [
+        "$\\int_0^5 f(x)\\,\\mathrm{d}x=2-6=-4$ (Bilanz)",
+        "Flächeninhalt: $2+6=8$ FE",
+        "die Fläche unterhalb der $x$-Achse zählt im Integral negativ"
+       ]
+      },
+      {
+       "id": "c5-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Berechnen Sie den Flächeninhalt, den der Graph von $f(x)=4-x^2$ mit der $x$-Achse einschließt.",
+       "e": [
+        "$A=\\frac{32}{3}\\approx10{,}67$ FE",
+        "Nullstellen $x=-2$ und $x=2$; dazwischen liegt der Graph oberhalb der $x$-Achse",
+        "$\\int_{-2}^{2}(4-x^2)\\,\\mathrm{d}x=\\left[4x-\\frac13x^3\\right]_{-2}^{2}=\\frac{16}{3}-\\left(-\\frac{16}{3}\\right)=\\frac{32}{3}$"
+       ]
+      },
+      {
+       "id": "c5-g-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutern Sie den Unterschied zwischen dem Wert von $\\int_a^b f(x)\\,\\mathrm{d}x$ und dem Flächeninhalt zwischen Graph und $x$-Achse über $[a;\\,b]$.",
+       "e": [
+        "das Integral ist eine Bilanz (orientierter Flächeninhalt): Flächen oberhalb zählen positiv, unterhalb negativ",
+        "der Flächeninhalt ist immer positiv, alle Teilflächen zählen positiv",
+        "beide stimmen überein, wenn f auf $[a;\\,b]$ nicht negativ ist",
+        "liegt der Graph ganz unterhalb, ist der Flächeninhalt der Betrag des Integrals"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler bestimmt die Fläche zwischen dem Graphen von $f(x)=x^2-4$ und der $x$-Achse über $[0;\\,3]$ als $\\left|\\int_0^3 f(x)\\,\\mathrm{d}x\\right|=|-3|=3$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Betrag muss nach dem Zerlegen genommen werden, nicht am Ende",
+        "f hat bei $x=2$ eine Nullstelle mit Vorzeichenwechsel",
+        "$\\int_0^2 f(x)\\,\\mathrm{d}x=-\\frac{16}{3}$ und $\\int_2^3 f(x)\\,\\mathrm{d}x=\\frac73$",
+        "$A=\\frac{16}{3}+\\frac73=\\frac{23}{3}\\approx7{,}67$ FE"
+       ],
+       "fv": "Der Betrag des Gesamtintegrals wird für den Flächeninhalt gehalten."
+      },
+      {
+       "id": "c5-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bestimmen Sie $a>0$ so, dass der Graph von $f(x)=a-x^2$ mit der $x$-Achse eine Fläche von 36 FE einschließt.",
+       "e": [
+        "$a=9$",
+        "Nullstellen $x=\\pm\\sqrt{a}$",
+        "$\\int_{-\\sqrt a}^{\\sqrt a}(a-x^2)\\,\\mathrm{d}x=2\\cdot\\left(a\\sqrt a-\\frac13a\\sqrt a\\right)=\\frac43a^{\\frac32}$",
+        "$\\frac43a^{\\frac32}=36\\Leftrightarrow a^{\\frac32}=27\\Leftrightarrow a=9$; Kontrolle: $\\int_{-3}^{3}(9-x^2)\\,\\mathrm{d}x=36$"
+       ]
+      },
+      {
+       "id": "c5-g-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Fensterbogen hat die Form der Fläche zwischen dem Graphen von $f(x)=-0{,}5x^2+2$ und der $x$-Achse ($x$ und $f(x)$ in m). Bestimmen Sie die Glasfläche.",
+       "e": [
+        "etwa $5{,}33\\,\\mathrm{m^2}$",
+        "Nullstellen $x=\\pm2$: Das Fenster ist 4 m breit und 2 m hoch",
+        "$\\int_{-2}^{2}(-0{,}5x^2+2)\\,\\mathrm{d}x=\\left[-\\frac16x^3+2x\\right]_{-2}^{2}=\\frac{16}{3}\\approx5{,}33$",
+        "Plausibilität: weniger als das Rechteck $4\\cdot2=8$, mehr als das Dreieck $\\frac12\\cdot4\\cdot2=4$"
+       ]
+      },
+      {
+       "id": "c5-g-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Für eine Funktion f gilt $\\int_0^4 f(x)\\,\\mathrm{d}x=0$, und f hat in $]0;\\,4[$ genau eine Nullstelle, bei $x=1$. Deuten Sie das Ergebnis.",
+       "e": [
+        "f wechselt bei $x=1$ das Vorzeichen; die Teilflächen über $[0;\\,1]$ und $[1;\\,4]$ liegen auf verschiedenen Seiten der $x$-Achse",
+        "die Bilanz 0 bedeutet: Beide Teilflächen sind gleich groß",
+        "der Flächeninhalt ist nicht 0, sondern $2\\cdot\\left|\\int_0^1 f(x)\\,\\mathrm{d}x\\right|$",
+        "über $[1;\\,4]$ verteilt sich dieselbe Fläche auf ein dreimal so langes Intervall: Dort liegt der Graph im Mittel näher an der $x$-Achse"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Der Flächeninhalt zwischen Graph und $x$-Achse ist immer mindestens so groß wie der Betrag des Integrals.“",
+       "e": [
+        "richtig",
+        "im Integral heben sich Teile über und unter der $x$-Achse teilweise auf, beim Flächeninhalt zählen alle positiv",
+        "Gleichheit gilt genau dann, wenn f im Intervall das Vorzeichen nicht wechselt",
+        "Beispiel $f(x)=x^2-4$ auf $[0;\\,3]$: Betrag des Integrals 3, Flächeninhalt $\\frac{23}{3}$"
+       ]
+      },
+      {
+       "id": "c5-g-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob man beim Flächeninhalt zwischen dem Graphen von $f(x)=(x-1)^2$ und der $x$-Achse über $[0;\\,3]$ an der Nullstelle zerlegen muss.",
+       "e": [
+        "nein: f berührt die $x$-Achse bei $x=1$ nur, ohne Vorzeichenwechsel",
+        "$f(x)\\ge0$ auf dem ganzen Intervall, das Integral ist schon der Flächeninhalt",
+        "$\\int_0^3 (x^2-2x+1)\\,\\mathrm{d}x=\\left[\\frac13x^3-x^2+x\\right]_0^3=3$, also $A=3$ FE",
+        "Zerlegen schadet nicht, ist aber nur bei Vorzeichenwechsel nötig"
+       ]
+      },
+      {
+       "id": "c5-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Der Querschnitt eines geraden Deichs wird durch den Graphen von $f(x)=-0{,}0125x^2+0{,}5x$ über $[0;\\,40]$ beschrieben ($x$ und $f(x)$ in m). Beurteilen Sie, ob $1000\\cdot\\int_0^{40}f(x)\\,\\mathrm{d}x$ das Erdvolumen für 1 km Deich liefert.",
+       "e": [
+        "Rechnung: Querschnitt $\\frac{400}{3}\\approx133\\,\\mathrm{m^2}$, also etwa $133\\,000\\,\\mathrm{m^3}$ je km",
+        "gilt, wenn der Querschnitt auf dem ganzen Kilometer gleich ist und der Deich gerade verläuft (Prisma)",
+        "echte Deiche haben oft eine flache Krone und geradlinige Böschungen; die Parabel ist nur eine Näherung (Höhe 5 m, Böschung am Fuß etwa $27^\\circ$)",
+        "außerdem: Untergrund, Verdichtung des Bodens und Kurven verändern das benötigte Volumen"
+       ]
+      },
+      {
+       "id": "c5-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuchen Sie, welchen Anteil des Rechtecks mit den Ecken $(0\\mid0)$, $(a\\mid0)$, $(a\\mid a^2)$ und $(0\\mid a^2)$ die Fläche unter der Normalparabel einnimmt.",
+       "e": [
+        "immer genau ein Drittel, unabhängig von a",
+        "Fläche unter der Parabel: $\\int_0^a x^2\\,\\mathrm{d}x=\\frac13a^3$",
+        "Rechteck: $a\\cdot a^2=a^3$",
+        "Beispiel $a=3$: 9 von 27 FE; die Fläche über der Parabel im Rechteck ist entsprechend zwei Drittel"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Anwendung der Integralrechnung",
+   "titel": "Flächen zwischen zwei Graphen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c6-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie den Inhalt der Fläche bestimmen, die die Graphen zweier Funktionen f und g einschließen.",
+       "e": [
+        "Schnittstellen bestimmen: $f(x)=g(x)$ lösen",
+        "Differenzfunktion $d(x)=f(x)-g(x)$ bilden",
+        "d zwischen je zwei benachbarten Schnittstellen integrieren",
+        "die Beträge der Teilintegrale addieren"
+       ]
+      },
+      {
+       "id": "c6-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erläutern Sie, warum man für die Fläche zwischen zwei Graphen die Differenzfunktion $f-g$ integriert.",
+       "e": [
+        "denkt man sich die Fläche in schmale senkrechte Streifen zerlegt, ist die Streifenhöhe der Abstand $f(x)-g(x)$ der beiden Graphen",
+        "das gilt unabhängig davon, ob die Graphen oberhalb oder unterhalb der $x$-Achse liegen",
+        "zugleich ist $\\int_a^b (f(x)-g(x))\\,\\mathrm{d}x$ die Fläche unter f minus die Fläche unter g (jeweils orientiert)",
+        "wechselt die Reihenfolge der Graphen, wird d negativ: dort Betrag nehmen"
+       ]
+      },
+      {
+       "id": "c6-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Berechnen Sie den Inhalt der Fläche, die die Graphen von $f(x)=x^2$ und $g(x)=x+2$ einschließen.",
+       "e": [
+        "$A=\\frac92=4{,}5$ FE",
+        "Schnittstellen: $x^2=x+2\\Leftrightarrow x^2-x-2=0\\Leftrightarrow x=-1$ oder $x=2$",
+        "dazwischen liegt die Gerade oben: $\\int_{-1}^{2}(x+2-x^2)\\,\\mathrm{d}x=\\left[\\frac12x^2+2x-\\frac13x^3\\right]_{-1}^{2}=\\frac{10}{3}-\\left(-\\frac76\\right)=\\frac92$"
+       ]
+      },
+      {
+       "id": "c6-g-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Die Graphen von f und g schneiden sich nur bei $x=1$ und $x=4$, dazwischen verläuft der Graph von g oberhalb des Graphen von f. Geben Sie einen Term für den Inhalt der eingeschlossenen Fläche an.",
+       "e": [
+        "$A=\\int_1^4 \\big(g(x)-f(x)\\big)\\,\\mathrm{d}x$",
+        "oberer Graph minus unterer Graph, dann ist der Integrand positiv",
+        "gleichwertig: $\\left|\\int_1^4 \\big(f(x)-g(x)\\big)\\,\\mathrm{d}x\\right|$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler bestimmt die Fläche zwischen den Graphen von $f(x)=1-x^2$ und $g(x)=x^2-1$ so: „Die Fläche unter f ist $\\frac43$, die Fläche über g ist auch $\\frac43$, also ist die Fläche dazwischen $\\frac43-\\frac43=0$.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Die Graphen schließen eine Fläche von $\\frac83$ FE ein",
+        "g liegt unterhalb der $x$-Achse; abziehen muss man das Integral mit Vorzeichen: $\\frac43-\\left(-\\frac43\\right)=\\frac83$",
+        "sicherer mit der Differenzfunktion: $\\int_{-1}^{1}(2-2x^2)\\,\\mathrm{d}x=4-\\frac43=\\frac83$",
+        "anschaulich: Die beiden Teilflächen liegen übereinander und werden addiert"
+       ],
+       "fv": "Flächeninhalte (Beträge) statt orientierter Flächen voneinander abziehen."
+      },
+      {
+       "id": "c6-g-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Zwei Radfahrer starten gleichzeitig am selben Ort mit den Geschwindigkeiten $v_A(t)=0{,}6t$ und $v_B(t)=0{,}05t^2$ ($t$ in s, $v$ in m/s). Deuten Sie die Fläche zwischen den beiden Graphen über $[0;\\,12]$.",
+       "e": [
+        "die Fläche ist der Vorsprung von A nach 12 s: $\\int_0^{12}(0{,}6t-0{,}05t^2)\\,\\mathrm{d}t=43{,}2-28{,}8=14{,}4\\,\\mathrm{m}$",
+        "auf $[0;\\,12]$ ist $v_A\\ge v_B$, A entfernt sich immer weiter von B",
+        "bei $t=12$ sind beide gleich schnell; danach ist B schneller und holt auf",
+        "14,4 m ist deshalb der größte Vorsprung von A"
+       ]
+      },
+      {
+       "id": "c6-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die eingeschlossene Fläche ist immer $\\left|\\int_a^b \\big(f(x)-g(x)\\big)\\,\\mathrm{d}x\\right|$, wobei a und b die kleinste und die größte Schnittstelle sind.“",
+       "e": [
+        "nur richtig, wenn es dazwischen keine weitere Schnittstelle gibt",
+        "bei weiteren Schnittstellen wechselt $f-g$ das Vorzeichen, Teilflächen heben sich im Integral teilweise auf",
+        "Beispiel $f(x)=x^3-3x^2$, $g(x)=x^2-3x$ mit Schnittstellen 0, 1, 3: $\\left|\\int_0^3(f-g)\\,\\mathrm{d}x\\right|=\\frac94$, die Fläche ist aber $\\frac{5}{12}+\\frac83=\\frac{37}{12}\\approx3{,}08$",
+        "also an allen Schnittstellen zerlegen"
+       ]
+      },
+      {
+       "id": "c6-g-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Bestimmen Sie den Inhalt der Fläche, die der Graph von $f(x)=x^2$, seine Tangente im Punkt $P(1\\mid1)$ und die $y$-Achse einschließen.",
+       "e": [
+        "$A=\\frac13$ FE",
+        "Tangente: $f'(1)=2$, also $t(x)=2x-1$",
+        "die Parabel liegt über der Tangente, sie berühren sich nur bei $x=1$: Grenzen 0 und 1",
+        "$\\int_0^1(x^2-2x+1)\\,\\mathrm{d}x=\\left[\\frac13x^3-x^2+x\\right]_0^1=\\frac13$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-g-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, wie sich die eingeschlossene Fläche zweier Graphen ändert, wenn man beide Graphen um 3 nach oben oder beide um 3 nach rechts verschiebt.",
+       "e": [
+        "in beiden Fällen gar nicht",
+        "nach oben: $(f+3)-(g+3)=f-g$, die Differenzfunktion bleibt gleich",
+        "nach rechts: Die Schnittstellen verschieben sich um 3, die Differenzfunktion ebenso – die Fläche wird nur verschoben",
+        "entscheidend ist nur der Abstand der Graphen, nicht ihre Lage zur $x$-Achse"
+       ]
+      },
+      {
+       "id": "c6-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die beiden Ufer eines Flussabschnitts werden in einer Karte durch die Graphen zweier Funktionen beschrieben. Beurteilen Sie, ob sich die Wasserfläche so immer bestimmen lässt.",
+       "e": [
+        "nur, wenn jede senkrechte Linie jedes Ufer genau einmal trifft",
+        "bei Flussschleifen (Mäandern) ist ein Ufer kein Funktionsgraph: Zu einem x gehören mehrere Uferpunkte",
+        "Abhilfe: Koordinatensystem drehen oder den Fluss in Abschnitte zerlegen",
+        "außerdem: Die Funktionen sind nur Näherungen, und die Wasserfläche ändert sich mit dem Wasserstand"
+       ]
+      },
+      {
+       "id": "c6-g-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Die Graphen zweier verschiedener Parabeln schließen immer eine Fläche ein.“",
+       "e": [
+        "falsch",
+        "Gegenbeispiel: $f(x)=x^2$ und $g(x)=x^2+1$ schneiden sich nie",
+        "auch $f(x)=x^2$ und $g(x)=-x^2$ berühren sich nur im Ursprung, eine Fläche wird nicht eingeschlossen",
+        "eine Fläche wird erst bei mindestens zwei Schnittstellen eingeschlossen, z. B. bei $f(x)=x^2$ und $g(x)=2-x^2$"
+       ]
+      },
+      {
+       "id": "c6-g-3-4",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Die Graphen von f und g schneiden sich nirgends. Untersuchen Sie, ob man trotzdem von einer Fläche zwischen den Graphen sprechen kann.",
+       "e": [
+        "eine eingeschlossene Fläche gibt es nicht, der Streifen zwischen den Graphen ist unbegrenzt",
+        "mit zusätzlichen Grenzen $x=a$ und $x=b$ entsteht eine begrenzte Fläche",
+        "dann ist kein Zerlegen nötig: $f-g$ hat keinen Vorzeichenwechsel, $A=\\left|\\int_a^b \\big(f(x)-g(x)\\big)\\,\\mathrm{d}x\\right|$",
+        "Beispiel: $f(x)=x^2+1$ und $g(x)=x$ zwischen $x=0$ und $x=3$: $\\int_0^3(x^2-x+1)\\,\\mathrm{d}x=7{,}5$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Anwendung der Integralrechnung",
+   "titel": "Änderungsrate und Bestand",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c7-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Die Funktion n gibt die Niederschlagsrate an einem Ort in mm pro Stunde an ($t$ in Stunden nach Mitternacht). Erläutern Sie die Bedeutung von $\\int_6^{18} n(t)\\,\\mathrm{d}t$.",
+       "e": [
+        "die Niederschlagsmenge zwischen 6 und 18 Uhr in mm",
+        "Einheit: $\\frac{\\mathrm{mm}}{\\mathrm{h}}\\cdot\\mathrm{h}=\\mathrm{mm}$; 1 mm entspricht 1 Liter pro Quadratmeter",
+        "das Integral fasst die Raten über den Zeitraum zusammen: Rate mal Zeit, aufsummiert"
+       ]
+      },
+      {
+       "id": "c7-g-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie aus einer Änderungsrate r und einem Anfangsbestand $B(0)$ den Bestand zum Zeitpunkt $t$ bestimmen.",
+       "e": [
+        "$B(t)=B(0)+\\int_0^t r(s)\\,\\mathrm{d}s$",
+        "das Integral liefert die Änderung des Bestands seit dem Zeitpunkt 0",
+        "der Anfangsbestand muss addiert werden, die Rate allein kennt ihn nicht",
+        "Einheiten prüfen: Rate pro Zeiteinheit mal Zeit ergibt die Einheit des Bestands"
+       ]
+      },
+      {
+       "id": "c7-g-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für die Änderungsrate z der Wassermenge in einem Stausee (in Millionen $\\mathrm{m^3}$ pro Tag) gilt $\\int_0^7 z(t)\\,\\mathrm{d}t=-2$. Deuten Sie das Ergebnis.",
+       "e": [
+        "in der ersten Woche hat die Wassermenge insgesamt um 2 Millionen $\\mathrm{m^3}$ abgenommen",
+        "es ist eine Bilanz: Es floss mehr Wasser ab als zu",
+        "zeitweise kann die Wassermenge trotzdem gestiegen sein",
+        "wie viel Wasser im See ist, sagt der Wert nicht"
+       ]
+      },
+      {
+       "id": "c7-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "In einen Tank fließt 2 Stunden lang konstant Wasser mit $30$ Litern pro Minute, danach wird 1 Stunde lang mit $10$ Litern pro Minute abgepumpt. Geben Sie die Änderung der Wassermenge nach 3 Stunden an.",
+       "e": [
+        "$+3000$ Liter",
+        "der Graph der Rate besteht aus zwei Rechtecken: eines oberhalb, eines unterhalb der Zeitachse",
+        "Zufluss: $120\\,\\mathrm{min}\\cdot30\\,\\frac{\\mathrm{l}}{\\mathrm{min}}=3600\\,\\mathrm{l}$; Abfluss: $60\\,\\mathrm{min}\\cdot10\\,\\frac{\\mathrm{l}}{\\mathrm{min}}=600\\,\\mathrm{l}$",
+        "Einheiten anpassen: Stunden in Minuten umrechnen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "In einem Becken sind zu Beginn $50\\,\\mathrm{m^3}$ Wasser, die Zuflussrate ist $r(t)=12-3t$ (in $\\mathrm{m^3}$ pro Stunde). Ein Mitschüler gibt die Wassermenge nach 4 Stunden mit $\\int_0^4 r(t)\\,\\mathrm{d}t=24\\,\\mathrm{m^3}$ an. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Das Integral ist nur die Änderung, der Anfangsbestand fehlt",
+        "$\\int_0^4(12-3t)\\,\\mathrm{d}t=48-24=24$: In 4 Stunden kommen $24\\,\\mathrm{m^3}$ hinzu",
+        "Wassermenge nach 4 Stunden: $50+24=74\\,\\mathrm{m^3}$"
+       ],
+       "fv": "Integral der Änderungsrate und Bestand werden gleichgesetzt."
+      },
+      {
+       "id": "c7-g-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Die Wassermenge in einem Becken ändert sich mit der Rate $r(t)=6-2t$ (in $\\mathrm{m^3}$ pro Stunde, $0\\le t\\le5$). Bestimmen Sie den Zeitpunkt, zu dem die Wassermenge am größten ist.",
+       "e": [
+        "nach 3 Stunden, sie ist dann um $9\\,\\mathrm{m^3}$ gestiegen",
+        "bis $t=3$ ist $r>0$, die Wassermenge nimmt zu; danach ist $r<0$, sie nimmt ab",
+        "Zunahme: $\\int_0^3(6-2t)\\,\\mathrm{d}t=18-9=9$",
+        "am größten ist der Bestand dort, wo die Rate von $+$ nach $-$ wechselt, nicht dort, wo die Rate am größten ist"
+       ]
+      },
+      {
+       "id": "c7-g-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Wenn die Zuflussrate abnimmt, nimmt auch die Wassermenge im Becken ab.“",
+       "e": [
+        "falsch",
+        "solange die Zuflussrate positiv ist, wächst die Wassermenge – nur langsamer",
+        "die Wassermenge nimmt erst ab, wenn die Rate negativ wird",
+        "Beispiel: Ein Wasserhahn wird langsam zugedreht, die Wanne füllt sich trotzdem weiter"
+       ],
+       "fv": "Monotonie der Rate und Monotonie des Bestands werden verwechselt."
+      },
+      {
+       "id": "c7-g-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Aus einem Tank läuft Wasser mit der Rate $a(t)=0{,}5t$ (in Litern pro Minute, $t$ in min). Bestimmen Sie, wann 100 Liter ausgelaufen sind.",
+       "e": [
+        "nach 20 Minuten",
+        "ausgelaufene Menge bis zum Zeitpunkt T: $\\int_0^T 0{,}5t\\,\\mathrm{d}t=0{,}25T^2$",
+        "$0{,}25T^2=100\\Leftrightarrow T^2=400\\Leftrightarrow T=20$ (die negative Lösung entfällt)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-g-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Die Wachstumsrate einer jungen Fichte wird für die ersten 20 Jahre durch $w(t)=-0{,}1t^2+2t+10$ modelliert (in cm pro Jahr, $t$ in Jahren). Beurteilen Sie, ob man mit diesem Modell auch die Höhe nach 40 Jahren bestimmen kann.",
+       "e": [
+        "nein",
+        "in den ersten 20 Jahren liefert das Modell ein Wachstum von $\\int_0^{20}w(t)\\,\\mathrm{d}t\\approx333\\,\\mathrm{cm}$",
+        "ab etwa $t\\approx24$ wird $w$ negativ, z. B. $w(40)=-70$: Der Baum würde schrumpfen",
+        "über 40 Jahre ergäbe sich sogar $\\int_0^{40}w(t)\\,\\mathrm{d}t\\approx-133\\,\\mathrm{cm}$ – unsinnig; das Modell gilt nur im angepassten Zeitraum"
+       ]
+      },
+      {
+       "id": "c7-g-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist ein Bestand am Ende genauso groß wie am Anfang, dann war die Änderungsrate die ganze Zeit null.“",
+       "e": [
+        "falsch: Gleich großer Bestand bedeutet nur, dass das Integral der Rate null ist",
+        "Zunahmen und Abnahmen können sich ausgleichen",
+        "Beispiel: In einem Parkhaus fahren morgens viele Autos ein und abends wieder aus; um Mitternacht ist es so leer wie am Morgen",
+        "mathematisch: $\\int_a^b r(t)\\,\\mathrm{d}t=0$, obwohl r positive und negative Werte hat"
+       ]
+      },
+      {
+       "id": "c7-g-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K4",
+       "f": "Die Einlassrate eines Museums ist $e(t)$ (Personen pro Stunde, Öffnung um 10 Uhr). Beurteilen Sie die Aussage: „$\\int_{10}^{18}e(t)\\,\\mathrm{d}t$ gibt an, wie viele Personen um 18 Uhr im Museum sind.“",
+       "e": [
+        "falsch: Das Integral zählt alle, die zwischen 10 und 18 Uhr hineingegangen sind",
+        "für die Personen im Museum braucht man die Bilanz aus Einlass- und Auslassrate: $\\int_{10}^{18}\\big(e(t)-a(t)\\big)\\,\\mathrm{d}t$",
+        "ein Anfangsbestand entfällt hier, weil das Museum um 10 Uhr leer ist",
+        "außerdem sind Personen ganzzahlig: Die glatte Rate ist ein Modell, das Ergebnis muss gerundet werden"
+       ]
+      },
+      {
+       "id": "c7-g-3-4",
+       "art": "Vernetzen",
+       "k": "K4",
+       "f": "Ein Wasserwerk liest den Zählerstand nur einmal pro Stunde ab. Beurteilen Sie, was man daraus über die Verbrauchsrate erfährt.",
+       "e": [
+        "man erhält die mittlere Verbrauchsrate je Stunde: Differenz zweier Zählerstände geteilt durch 1 h",
+        "das ist der umgekehrte Weg zum Integrieren: vom Bestand zur Rate (Differenzenquotient statt Ableitung)",
+        "kurzzeitige Spitzen innerhalb einer Stunde bleiben unsichtbar",
+        "die Gesamtmenge stimmt trotzdem exakt, denn sie ist die Differenz der Zählerstände"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Anwendung der Integralrechnung",
+   "titel": "Mittelwerte mit Integralen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c8-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie den Mittelwert einer Funktion f auf dem Intervall $[a;\\,b]$ bestimmen.",
+       "e": [
+        "$\\bar f=\\frac{1}{b-a}\\int_a^b f(x)\\,\\mathrm{d}x$",
+        "zuerst das Integral über $[a;\\,b]$ berechnen (Hauptsatz)",
+        "dann durch die Intervalllänge $b-a$ teilen",
+        "Kontrolle: Der Mittelwert liegt zwischen dem kleinsten und dem größten Funktionswert auf $[a;\\,b]$"
+       ]
+      },
+      {
+       "id": "c8-g-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erläutern Sie, warum man beim Mittelwert einer Funktion durch die Intervalllänge teilt und nicht durch eine Anzahl von Werten.",
+       "e": [
+        "eine Funktion hat auf einem Intervall unendlich viele Werte, man kann sie nicht zählen",
+        "Idee: n Werte in gleichen Abständen $\\Delta x$ mitteln; $\\frac{f(x_1)+\\ldots+f(x_n)}{n}=\\frac{\\left(f(x_1)+\\ldots+f(x_n)\\right)\\cdot\\Delta x}{b-a}$, weil $n\\cdot\\Delta x=b-a$",
+        "im Zähler steht eine Rechtecksumme, die für $n\\to\\infty$ zum Integral wird",
+        "so entsteht $\\frac{1}{b-a}\\int_a^b f(x)\\,\\mathrm{d}x$"
+       ]
+      },
+      {
+       "id": "c8-g-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Berechnen Sie den Mittelwert von $f(x)=3x^2$ auf $[0;\\,2]$.",
+       "e": [
+        "$\\bar f=4$",
+        "$\\int_0^2 3x^2\\,\\mathrm{d}x=\\left[x^3\\right]_0^2=8$",
+        "$\\frac{1}{2-0}\\cdot8=4$; plausibel, da $0\\le4\\le f(2)=12$"
+       ]
+      },
+      {
+       "id": "c8-g-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Der Wasserstand in einem Hafen wird über einen Tag durch $W(t)$ beschrieben ($t$ in h, $W$ in m). Es gilt $\\frac{1}{24}\\int_0^{24}W(t)\\,\\mathrm{d}t=3{,}2$. Deuten Sie das Ergebnis.",
+       "e": [
+        "der mittlere Wasserstand an diesem Tag beträgt $3{,}2\\,\\mathrm{m}$",
+        "ein konstanter Wasserstand von $3{,}2\\,\\mathrm{m}$ hätte über 24 Stunden dasselbe Integral",
+        "anschaulich: Das Rechteck mit Höhe $3{,}2$ über $[0;\\,24]$ ist so groß wie die Fläche unter dem Graphen",
+        "zu einem bestimmten Zeitpunkt kann der Wasserstand deutlich höher oder niedriger sein (Ebbe und Flut)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler berechnet den Mittelwert von $f(x)=x^2$ auf $[4;\\,6]$ als $\\frac16\\int_4^6 x^2\\,\\mathrm{d}x\\approx8{,}44$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Er hat durch 6 statt durch die Intervalllänge $6-4=2$ geteilt",
+        "$\\int_4^6 x^2\\,\\mathrm{d}x=\\frac{216-64}{3}=\\frac{152}{3}$, also $\\bar f=\\frac{76}{3}\\approx25{,}33$",
+        "Plausibilitätskontrolle: Auf $[4;\\,6]$ liegen alle Funktionswerte zwischen 16 und 36; $8{,}44$ kann kein Mittelwert sein"
+       ],
+       "fv": "Durch die obere Grenze statt durch die Intervalllänge teilen."
+      },
+      {
+       "id": "c8-g-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Zug fährt an, seine Geschwindigkeit ist $v(t)=0{,}03t^2$ ($t$ in s, $v$ in m/s). Bestimmen Sie die Durchschnittsgeschwindigkeit in den ersten 20 Sekunden.",
+       "e": [
+        "$4\\,\\mathrm{m/s}$",
+        "$\\bar v=\\frac{1}{20}\\int_0^{20}0{,}03t^2\\,\\mathrm{d}t=\\frac{1}{20}\\cdot\\left[0{,}01t^3\\right]_0^{20}=\\frac{80}{20}=4$",
+        "Deutung: In 20 s legt der Zug $80\\,\\mathrm{m}$ zurück; Weg durch Zeit ergibt dieselben $4\\,\\mathrm{m/s}$",
+        "nicht $\\frac{0+12}{2}=6$: Der Zug ist die meiste Zeit langsamer als $6\\,\\mathrm{m/s}$"
+       ]
+      },
+      {
+       "id": "c8-g-2-3",
+       "art": "Vorhersage begründen",
+       "k": "K1",
+       "f": "Begründen Sie ohne Rechnung, dass der Mittelwert von $f(x)=x^2$ auf $[0;\\,2]$ kleiner als 2 ist.",
+       "e": [
+        "2 wäre der Mittelwert der Geraden durch $(0\\mid0)$ und $(2\\mid4)$",
+        "die Parabel ist linksgekrümmt und liegt auf $]0;\\,2[$ unterhalb dieser Geraden",
+        "also ist die Fläche unter der Parabel kleiner als die unter der Geraden (Dreieck mit 4 FE), damit auch der Mittelwert",
+        "Kontrolle: $\\bar f=\\frac12\\cdot\\frac83=\\frac43$"
+       ]
+      },
+      {
+       "id": "c8-g-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bestimmen Sie c so, dass $f(x)=x^2+c$ auf $[0;\\,3]$ den Mittelwert 5 hat.",
+       "e": [
+        "$c=2$",
+        "$\\frac13\\int_0^3(x^2+c)\\,\\mathrm{d}x=\\frac13\\,(9+3c)=3+c$",
+        "$3+c=5\\Leftrightarrow c=2$",
+        "anschaulich: Verschiebt man den Graphen um c nach oben, steigt der Mittelwert um c"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-g-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Der Mittelwert einer Funktion auf einem Intervall wird von der Funktion irgendwo im Intervall auch angenommen.“",
+       "e": [
+        "richtig für Funktionen ohne Sprünge, z. B. alle ganzrationalen Funktionen",
+        "der Mittelwert liegt zwischen kleinstem und größtem Funktionswert; ein Graph ohne Sprünge nimmt jeden Wert dazwischen an",
+        "anschaulich: Die obere Rechteckseite muss den Graphen schneiden, sonst wäre das Rechteck zu groß oder zu klein",
+        "falsch bei Sprüngen: f gleich 0 auf $[0;\\,1[$ und gleich 2 auf $[1;\\,2]$ hat den Mittelwert 1, nimmt ihn aber nie an"
+       ]
+      },
+      {
+       "id": "c8-g-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Früher bestimmte der Wetterdienst die Tagesmitteltemperatur aus drei Messungen: $\\frac{T_7+T_{14}+2\\cdot T_{21}}{4}$ (Temperaturen um 7, 14 und 21 Uhr). Beurteilen Sie dieses Verfahren im Vergleich zum Mittelwert mit dem Integral.",
+       "e": [
+        "das Integralmittel $\\frac{1}{24}\\int_0^{24}T(t)\\,\\mathrm{d}t$ berücksichtigt den ganzen Verlauf, die Formel nur drei Zeitpunkte",
+        "die doppelte Gewichtung von 21 Uhr soll die kühle Nacht mitvertreten",
+        "bei typischem Tagesverlauf liefert sie brauchbare Werte, bei Wetterumschwüngen (Gewitter, Kaltfront) kann sie deutlich abweichen",
+        "heute mittelt man stündliche Messwerte – eine Rechtecksumme als Näherung des Integrals"
+       ]
+      },
+      {
+       "id": "c8-g-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob der Mittelwert von f auf $[0;\\,4]$ der Durchschnitt der beiden Mittelwerte auf $[0;\\,2]$ und $[2;\\,4]$ ist.",
+       "e": [
+        "ja, weil beide Teilintervalle gleich lang sind",
+        "$\\frac{1}{4}\\int_0^4 f\\,\\mathrm{d}x=\\frac12\\left(\\frac12\\int_0^2 f\\,\\mathrm{d}x+\\frac12\\int_2^4 f\\,\\mathrm{d}x\\right)$",
+        "Beispiel $f(x)=x^2$: Mittelwerte $\\frac43$ und $\\frac{28}{3}$, Durchschnitt $\\frac{16}{3}$ – wie auf $[0;\\,4]$",
+        "bei verschieden langen Teilintervallen gilt das nicht: Die Mittelwerte müssen mit den Intervalllängen gewichtet werden (für $[0;\\,1]$ und $[1;\\,4]$: $\\frac{1\\cdot\\frac13+3\\cdot7}{4}=\\frac{16}{3}$)"
+       ]
+      },
+      {
+       "id": "c8-g-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K4",
+       "f": "Beurteilen Sie die Aussage: „Wer 60 km mit $30\\,\\mathrm{km/h}$ und danach 60 km mit $90\\,\\mathrm{km/h}$ fährt, hat eine Durchschnittsgeschwindigkeit von $60\\,\\mathrm{km/h}$.“",
+       "e": [
+        "falsch: Die Durchschnittsgeschwindigkeit ist $45\\,\\mathrm{km/h}$",
+        "Fahrzeiten: 2 h und $\\frac23$ h; Gesamtweg 120 km in $\\frac83$ h",
+        "Mittelwert der Geschwindigkeit über die Zeit: $\\frac{1}{8/3}\\int_0^{8/3} v(t)\\,\\mathrm{d}t=\\frac{120}{8/3}=45$",
+        "die langsame Strecke dauert länger und zählt deshalb stärker; 60 wäre der Mittelwert über den Weg"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Das Integral als Funktion",
+   "titel": "Grafisch integrieren und ableiten",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c9-g-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreiben Sie, wie Sie mit Flächen unter dem Graphen von f einzelne Funktionswerte der Stammfunktion F mit $F(0)=0$ bestimmen.",
+       "e": [
+        "$F(x)=\\int_0^x f(t)\\,\\mathrm{d}t$ ist die orientierte Fläche zwischen Graph und $x$-Achse von 0 bis x",
+        "Flächen oberhalb der $x$-Achse addieren, Flächen unterhalb abziehen",
+        "Flächen durch Kästchenzählen oder einfache Figuren (Dreiecke, Rechtecke, Trapeze) bestimmen",
+        "die Punkte $(x\\mid F(x))$ eintragen und mit passender Steigung $f(x)$ verbinden"
+       ]
+      },
+      {
+       "id": "c9-g-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Der Graph von f ist auf $[0;\\,4]$ eine Strecke von $(0\\mid2)$ nach $(4\\mid0)$. Geben Sie an, um wie viel jede Stammfunktion von f auf $[0;\\,4]$ steigt.",
+       "e": [
+        "um 4",
+        "$F(4)-F(0)$ ist die Fläche unter dem Graphen von f: Dreieck $\\frac12\\cdot4\\cdot2=4$",
+        "f ist auf $[0;\\,4[$ positiv, also steigt F dort; immer langsamer, weil f abnimmt"
+       ]
+      },
+      {
+       "id": "c9-g-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erläutern Sie, wie man am Graphen von f erkennt, an welcher Stelle der Graph einer Stammfunktion F am stärksten steigt.",
+       "e": [
+        "an der Stelle, an der f seinen größten positiven Wert hat",
+        "denn $f(x)=F'(x)$ ist die Steigung von F",
+        "liegt dort ein Hochpunkt von f, hat F dort eine Wendestelle",
+        "wo f seinen kleinsten negativen Wert hat, fällt F am stärksten"
+       ]
+      },
+      {
+       "id": "c9-g-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Der Graph von f ist auf $[0;\\,3[$ konstant 2 und auf $[3;\\,5]$ konstant $-1$. Beschreiben Sie den Graphen der Funktion F, die zu jedem x die orientierte Fläche unter dem Graphen von f zwischen 0 und x angibt.",
+       "e": [
+        "auf $[0;\\,3]$ eine Strecke mit Steigung 2 von $(0\\mid0)$ nach $(3\\mid6)$",
+        "auf $[3;\\,5]$ eine Strecke mit Steigung $-1$ bis $(5\\mid4)$",
+        "bei $x=3$ hat F seinen größten Wert und einen Knick, weil f dort springt",
+        "Kontrolle: $F(5)=2\\cdot3-1\\cdot2=4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Eine Mitschülerin skizziert zum Graphen von f eine Stammfunktion F und setzt die Hochpunkte von F an die Stellen, an denen f Hochpunkte hat. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Hochpunkte von F liegen dort, wo f von $+$ nach $-$ wechselt, also an Nullstellen von f",
+        "an einem Hochpunkt von f ist die Steigung von F am größten (bei $f>0$): Dort hat F eine Wendestelle",
+        "sie hat die Rollen von f und $f'$ verwechselt: Für den Graphen von $f'$ wären die Hochpunkte von f wichtig, und zwar als Nullstellen"
+       ],
+       "fv": "Besondere Punkte von f werden als gleichartige Punkte auf F übertragen."
+      },
+      {
+       "id": "c9-g-2-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Der Graph von f schließt über $[0;\\,2]$ oberhalb der $x$-Achse 3 FE und über $[2;\\,5]$ unterhalb 5 FE ein. Bestimmen Sie den größten und den kleinsten Wert der Stammfunktion F mit $F(0)=1$ auf $[0;\\,5]$.",
+       "e": [
+        "größter Wert $F(2)=4$, kleinster Wert $F(5)=-1$",
+        "$F(2)=1+3=4$: Bis 2 steigt F, danach fällt F – Hochpunkt bei $x=2$",
+        "$F(5)=4-5=-1$",
+        "Randwerte vergleichen: $F(0)=1$ liegt dazwischen"
+       ]
+      },
+      {
+       "id": "c9-g-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Vergleichen Sie, welche Information aus dem gegebenen Graphen man beim grafischen Ableiten und beim grafischen Integrieren verwendet.",
+       "e": [
+        "Ableiten: die Steigung an jeder Stelle (Tangenten) – eine Eigenschaft in der Nähe einer einzelnen Stelle",
+        "Integrieren: die orientierten Flächen bis zur jeweiligen Stelle – Information über ein ganzes Intervall",
+        "beim Ableiten ist das Ergebnis eindeutig, beim Integrieren nur bis auf eine Verschiebung in $y$-Richtung",
+        "Merkmale: Extremstellen von f werden zu Nullstellen von $f'$, Nullstellen von f mit Vorzeichenwechsel zu Extremstellen von F"
+       ]
+      },
+      {
+       "id": "c9-g-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Wenn der Graph von f fällt, dann fällt auch der Graph jeder Stammfunktion von f.“",
+       "e": [
+        "falsch: Ob F steigt oder fällt, hängt vom Vorzeichen von f ab, nicht von der Monotonie von f",
+        "Beispiel: $f(x)=4-x$ fällt, ist auf $[0;\\,4[$ aber positiv; F steigt dort, nur immer langsamer",
+        "die Monotonie von f bestimmt die Krümmung von F: Fällt f, ist F rechtsgekrümmt"
+       ],
+       "fv": "Steigen und Fallen von f werden direkt auf F übertragen."
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-g-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Beim Integrieren wird ein Graph glatter, beim Ableiten wird er eckiger.“",
+       "e": [
+        "im Kern richtig",
+        "hat f einen Sprung, hat F dort nur einen Knick; hat f einen Knick, verläuft F dort knickfrei",
+        "umgekehrt beim Ableiten: Aus einem Knick wird ein Sprung",
+        "Grund: F summiert Flächen auf, ein Sprung von f ändert nur die Steigung von F schlagartig, nicht den Wert"
+       ]
+      },
+      {
+       "id": "c9-g-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Beurteilen Sie, ob eine von Hand skizzierte Stammfunktion genauso zuverlässig ist wie eine von Hand skizzierte Ableitung.",
+       "e": [
+        "beim grafischen Integrieren sammeln sich Ablesefehler an: Jeder Wert von F baut auf allen Flächen davor auf",
+        "ein Fehler am Anfang verschiebt den ganzen restlichen Graphen",
+        "beim grafischen Ableiten wirkt ein Fehler nur an der jeweiligen Stelle, Tangenten sind dafür lokal schwer genau zu zeichnen",
+        "zuverlässig sind in beiden Fällen die qualitativen Merkmale: Monotonie, Lage der Extrem- und Wendestellen"
+       ]
+      },
+      {
+       "id": "c9-g-3-3",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob man allein am Graphen von f ablesen kann, ob der Tiefpunkt einer Stammfunktion F unterhalb der $x$-Achse liegt.",
+       "e": [
+        "nein: F ist nur bis auf eine Verschiebung in $y$-Richtung bestimmt",
+        "ablesbar sind die Lage des Tiefpunkts (Vorzeichenwechsel von f von $-$ nach $+$) und Höhenunterschiede zu anderen Punkten über Flächen",
+        "erst mit einem bekannten Wert, z. B. $F(0)$, lässt sich die Höhe des Tiefpunkts bestimmen",
+        "für passend gewählte Konstanten liegt der Tiefpunkt oberhalb, auf oder unterhalb der $x$-Achse"
+       ]
+      },
+      {
+       "id": "c9-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Der Graph von f ist achsensymmetrisch zur $y$-Achse. Untersuchen Sie, welche Symmetrie die Stammfunktion F mit $F(0)=0$ hat.",
+       "e": [
+        "der Graph von F ist punktsymmetrisch zum Ursprung",
+        "die Fläche von 0 bis x ist genauso groß wie die von $-x$ bis 0, wird aber in umgekehrter Richtung durchlaufen: $F(-x)=-F(x)$",
+        "Beispiel: $f(x)=x^2$ hat $F(x)=\\frac13x^3$",
+        "jede andere Stammfunktion $F+C$ ist punktsymmetrisch zum Punkt $(0\\mid C)$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Das Integral als Funktion",
+   "titel": "Additivität und Linearität",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c10-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erläutern Sie die Regel $\\int_a^b f(x)\\,\\mathrm{d}x+\\int_b^c f(x)\\,\\mathrm{d}x=\\int_a^c f(x)\\,\\mathrm{d}x$ (Additivität) an einer Skizze.",
+       "e": [
+        "die Fläche über $[a;\\,c]$ wird bei b in zwei Teilflächen zerlegt",
+        "die beiden orientierten Teilflächen ergeben zusammen die Gesamtbilanz",
+        "mit dem Hauptsatz: $F(b)-F(a)+F(c)-F(b)=F(c)-F(a)$",
+        "Anwendung: Integrale an Nullstellen zerlegen oder aus Teilergebnissen zusammensetzen"
+       ]
+      },
+      {
+       "id": "c10-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Es gilt $\\int_0^2 f(x)\\,\\mathrm{d}x=3$ und $\\int_2^5 f(x)\\,\\mathrm{d}x=-1$. Geben Sie $\\int_0^5 f(x)\\,\\mathrm{d}x$ an.",
+       "e": [
+        "$\\int_0^5 f(x)\\,\\mathrm{d}x=3+(-1)=2$",
+        "Additivität: Die Intervalle $[0;\\,2]$ und $[2;\\,5]$ setzen sich zu $[0;\\,5]$ zusammen",
+        "der Flächeninhalt über $[0;\\,5]$ ist dagegen $3+1=4$ FE, falls f auf den Teilintervallen das Vorzeichen nicht wechselt"
+       ]
+      },
+      {
+       "id": "c10-g-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreiben Sie, wie Sie $\\int_0^1(6x^2+4x)\\,\\mathrm{d}x$ mit der Summen- und der Faktorregel in einfache Integrale zerlegen.",
+       "e": [
+        "Ergebnis: 4",
+        "Summenregel: $\\int_0^1 6x^2\\,\\mathrm{d}x+\\int_0^1 4x\\,\\mathrm{d}x$",
+        "Faktorregel: $6\\cdot\\int_0^1 x^2\\,\\mathrm{d}x+4\\cdot\\int_0^1 x\\,\\mathrm{d}x=6\\cdot\\frac13+4\\cdot\\frac12$",
+        "$=2+2=4$; das ist dasselbe wie gliedweises Integrieren mit der Stammfunktion $2x^3+2x^2$"
+       ]
+      },
+      {
+       "id": "c10-g-1-4",
+       "art": "Begründen",
+       "k": "K5",
+       "f": "Begründen Sie am Graphen, dass $\\int_a^b 3f(x)\\,\\mathrm{d}x=3\\cdot\\int_a^b f(x)\\,\\mathrm{d}x$ gilt.",
+       "e": [
+        "der Graph von $3f$ entsteht durch Strecken des Graphen von f in $y$-Richtung mit dem Faktor 3",
+        "jedes Rechteck einer Rechtecksumme wird dreimal so hoch, bei gleicher Breite",
+        "damit wird jede Summe und auch ihr Grenzwert verdreifacht",
+        "Teile unterhalb der $x$-Achse werden ebenfalls verdreifacht, das Vorzeichen bleibt"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler rechnet $\\int_0^2 x\\cdot x^2\\,\\mathrm{d}x=\\int_0^2 x\\,\\mathrm{d}x\\cdot\\int_0^2 x^2\\,\\mathrm{d}x=2\\cdot\\frac83=\\frac{16}{3}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Für Produkte gibt es keine solche Regel, nur für Summen und konstante Faktoren",
+        "richtig: $x\\cdot x^2=x^3$, also $\\int_0^2 x^3\\,\\mathrm{d}x=\\left[\\frac14x^4\\right]_0^2=4$",
+        "Faktorregel heißt: Eine Zahl darf vor das Integral, eine Funktion von x nicht"
+       ],
+       "fv": "Die Linearität wird auf Produkte übertragen."
+      },
+      {
+       "id": "c10-g-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Für eine Funktion f gilt $\\int_0^4 f(x)\\,\\mathrm{d}x=10$. Bestimmen Sie $\\int_0^4\\big(2f(x)+1\\big)\\,\\mathrm{d}x$.",
+       "e": [
+        "24",
+        "Linearität: $2\\cdot\\int_0^4 f(x)\\,\\mathrm{d}x+\\int_0^4 1\\,\\mathrm{d}x$",
+        "$\\int_0^4 1\\,\\mathrm{d}x=4$ (Rechteck der Höhe 1 und Breite 4), also $2\\cdot10+4=24$"
+       ],
+       "fv": "Die Konstante 1 wird einfach addiert: $2\\cdot10+1=21$."
+      },
+      {
+       "id": "c10-g-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für die Zuflussrate r eines Wasserspeichers gilt $\\int_0^{12} r(t)\\,\\mathrm{d}t=400$ und $\\int_0^{24} r(t)\\,\\mathrm{d}t=700$ ($t$ in h, Werte in Litern). Deuten Sie $\\int_{12}^{24} r(t)\\,\\mathrm{d}t$.",
+       "e": [
+        "$\\int_{12}^{24} r(t)\\,\\mathrm{d}t=700-400=300$",
+        "in der zweiten Tageshälfte nimmt die Wassermenge um 300 Liter zu",
+        "Additivität: Die Änderung über den ganzen Tag ist die Summe der Änderungen in beiden Hälften"
+       ]
+      },
+      {
+       "id": "c10-g-2-4",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Es gilt $\\int_2^5 f(x)\\,\\mathrm{d}x=6$. Geben Sie $\\int_3^3 f(x)\\,\\mathrm{d}x$ und $\\int_5^2 f(x)\\,\\mathrm{d}x$ an.",
+       "e": [
+        "$\\int_3^3 f(x)\\,\\mathrm{d}x=0$: über einem Intervall der Breite 0 gibt es keine Fläche; $F(3)-F(3)=0$",
+        "$\\int_5^2 f(x)\\,\\mathrm{d}x=-6$: Vertauschen der Grenzen ändert das Vorzeichen",
+        "Begründung mit dem Hauptsatz: $F(2)-F(5)=-\\big(F(5)-F(2)\\big)$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Der Flächeninhalt unter dem Graphen von $f+g$ ist die Summe der Flächeninhalte unter den Graphen von f und g.“",
+       "e": [
+        "falsch für Flächeninhalte, richtig für Integrale",
+        "Gegenbeispiel: $f(x)=x$, $g(x)=-x$ auf $[0;\\,1]$: Flächeninhalte je $\\frac12$, aber $f+g=0$ hat den Flächeninhalt 0",
+        "die Summenregel gilt für die orientierten Flächen: $\\frac12+\\left(-\\frac12\\right)=0$",
+        "für Flächeninhalte stimmt sie, wenn f und g auf dem Intervall das Vorzeichen nicht wechseln und dasselbe Vorzeichen haben"
+       ]
+      },
+      {
+       "id": "c10-g-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuchen Sie, ob die Additivität $\\int_a^b f(x)\\,\\mathrm{d}x+\\int_b^c f(x)\\,\\mathrm{d}x=\\int_a^c f(x)\\,\\mathrm{d}x$ auch gilt, wenn b nicht zwischen a und c liegt.",
+       "e": [
+        "ja, sie gilt für jede Lage von b",
+        "mit dem Hauptsatz: $F(b)-F(a)+F(c)-F(b)=F(c)-F(a)$, die Lage von b spielt keine Rolle",
+        "Beispiel $a=0$, $b=5$, $c=3$: $\\int_0^5 f+\\int_5^3 f=\\int_0^5 f-\\int_3^5 f=\\int_0^3 f$",
+        "anschaulich: Man geht über c hinaus bis b und zieht das zu viel Gezählte wieder ab"
+       ]
+      },
+      {
+       "id": "c10-g-3-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Nach einer Umstellung sinkt der Wasserverbrauch eines Betriebs zu jedem Zeitpunkt um 20 % und zusätzlich um konstant 5 Liter pro Stunde. Begründen Sie, dass man den neuen Tagesverbrauch allein aus dem alten berechnen kann.",
+       "e": [
+        "neue Rate: $0{,}8\\cdot v(t)-5$, wenn $v(t)$ die alte Rate in Litern pro Stunde ist",
+        "Linearität: $\\int_0^{24}\\big(0{,}8\\,v(t)-5\\big)\\,\\mathrm{d}t=0{,}8\\cdot\\int_0^{24}v(t)\\,\\mathrm{d}t-120$",
+        "neuer Tagesverbrauch $=0{,}8\\cdot$ alter Tagesverbrauch $-120$ Liter; der Verlauf von v wird nicht gebraucht",
+        "Voraussetzung im Modell: $0{,}8\\cdot v(t)\\ge5$ zu jeder Zeit, sonst würde die neue Rate negativ"
+       ]
+      },
+      {
+       "id": "c10-g-3-4",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Der Graph von f ist achsensymmetrisch zur $y$-Achse. Untersuchen Sie, wie sich $\\int_{-a}^{a} f(x)\\,\\mathrm{d}x$ mit der Additivität vereinfachen lässt.",
+       "e": [
+        "$\\int_{-a}^{a} f(x)\\,\\mathrm{d}x=2\\cdot\\int_0^{a} f(x)\\,\\mathrm{d}x$",
+        "Additivität: Zerlegen bei 0 in $\\int_{-a}^{0}$ und $\\int_0^{a}$",
+        "wegen der Symmetrie sind beide orientierten Teilflächen gleich",
+        "Beispiel: $\\int_{-3}^{3}x^2\\,\\mathrm{d}x=2\\cdot9=18$; bei Punktsymmetrie zum Ursprung ergäbe sich dagegen 0"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Das Integral als Funktion",
+   "titel": "Integralfunktionen",
+   "fragen": {
+    "gN": {
+     "I": [
+      {
+       "id": "c11-g-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erläutern Sie, was die Integralfunktion $I_0(x)=\\int_0^x f(t)\\,\\mathrm{d}t$ am Graphen von f angibt.",
+       "e": [
+        "zu jedem x die orientierte Fläche zwischen Graph von f und $t$-Achse von 0 bis x",
+        "die untere Grenze ist fest, die obere Grenze x ist die Variable",
+        "Flächen oberhalb der Achse zählen positiv, unterhalb negativ",
+        "$I_0(0)=0$: Bei $x=0$ gibt es noch keine Fläche"
+       ]
+      },
+      {
+       "id": "c11-g-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Bestimmen Sie einen Funktionsterm von $I_1(x)=\\int_1^x(4t-1)\\,\\mathrm{d}t$.",
+       "e": [
+        "$I_1(x)=2x^2-x-1$",
+        "Stammfunktion $F(t)=2t^2-t$, Hauptsatz: $I_1(x)=F(x)-F(1)=2x^2-x-(2-1)$",
+        "Kontrolle: $I_1(1)=2-1-1=0$"
+       ]
+      },
+      {
+       "id": "c11-g-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Geben Sie eine Nullstelle an, die jede Integralfunktion $I_a(x)=\\int_a^x f(t)\\,\\mathrm{d}t$ sicher hat.",
+       "e": [
+        "$x=a$",
+        "$I_a(a)=\\int_a^a f(t)\\,\\mathrm{d}t=0$: Über einem Intervall der Breite 0 gibt es keine Fläche",
+        "mit dem Hauptsatz: $F(a)-F(a)=0$",
+        "weitere Nullstellen hängen von f ab"
+       ]
+      },
+      {
+       "id": "c11-g-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründen Sie mit dem Hauptsatz, dass $I_a(x)=\\int_a^x f(t)\\,\\mathrm{d}t$ eine Stammfunktion von f ist.",
+       "e": [
+        "mit einer Stammfunktion F von f gilt $I_a(x)=F(x)-F(a)$",
+        "$F(a)$ ist eine feste Zahl, beim Ableiten fällt sie weg",
+        "$I_a'(x)=F'(x)=f(x)$",
+        "also ist $I_a$ die Stammfunktion von f mit der Nullstelle a"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-g-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Mitschüler bestimmt $I_2(x)=\\int_2^x(2t+1)\\,\\mathrm{d}t$ und schreibt $I_2(x)=x^2+x$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Wert der Stammfunktion an der unteren Grenze fehlt",
+        "richtig: $I_2(x)=\\left[t^2+t\\right]_2^x=x^2+x-6$",
+        "Kontrolle: Es muss $I_2(2)=0$ gelten; bei ihm wäre $I_2(2)=6$"
+       ],
+       "fv": "Die Integralfunktion wird mit irgendeiner Stammfunktion gleichgesetzt."
+      },
+      {
+       "id": "c11-g-2-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Bestimmen Sie den Extrempunkt der Integralfunktion $I_0(x)=\\int_0^x(t-2)\\,\\mathrm{d}t$.",
+       "e": [
+        "Tiefpunkt $(2\\mid-2)$",
+        "$I_0'(x)=x-2$ wechselt bei $x=2$ von $-$ nach $+$",
+        "$I_0(2)=\\int_0^2(t-2)\\,\\mathrm{d}t=2-4=-2$: Dreieck unterhalb der Achse mit 2 FE",
+        "ohne Term ablesbar: Bis 2 kommt nur negative Fläche hinzu, danach positive"
+       ]
+      },
+      {
+       "id": "c11-g-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Vergleichen Sie die Graphen von $I_0(x)=\\int_0^x 3t^2\\,\\mathrm{d}t$ und $I_1(x)=\\int_1^x 3t^2\\,\\mathrm{d}t$.",
+       "e": [
+        "$I_0(x)=x^3$ und $I_1(x)=x^3-1$",
+        "der Graph von $I_1$ ist der um 1 nach unten verschobene Graph von $I_0$",
+        "die Verschiebung ist $\\int_0^1 3t^2\\,\\mathrm{d}t=1$, die Fläche zwischen den beiden unteren Grenzen",
+        "beide haben dieselbe Ableitung $3x^2$; $I_0$ hat die Nullstelle 0, $I_1$ die Nullstelle 1"
+       ]
+      },
+      {
+       "id": "c11-g-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bestimmen Sie die untere Grenze a so, dass $I_a(x)=\\int_a^x 2t\\,\\mathrm{d}t$ den Term $x^2-4$ hat.",
+       "e": [
+        "$a=2$ oder $a=-2$",
+        "$I_a(x)=x^2-a^2$",
+        "$a^2=4$ liefert zwei Lösungen",
+        "anschaulich: $x^2-4$ hat die Nullstellen $\\pm2$, und jede Integralfunktion hat bei ihrer unteren Grenze eine Nullstelle"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-g-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Jede Stammfunktion von f ist eine Integralfunktion von f.“",
+       "e": [
+        "falsch",
+        "jede Integralfunktion $I_a$ hat eine Nullstelle, nämlich a",
+        "Gegenbeispiel: $F(x)=x^4+1$ ist eine Stammfunktion von $f(x)=4x^3$, hat aber keine Nullstelle",
+        "umgekehrt ist jede Integralfunktion eine Stammfunktion"
+       ]
+      },
+      {
+       "id": "c11-g-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteilen Sie die Aussage: „Ist f überall positiv, dann hat keine Integralfunktion von f negative Funktionswerte.“",
+       "e": [
+        "falsch: Für $x<a$ ist $I_a(x)$ negativ",
+        "die Grenzen sind dann vertauscht: $I_a(x)=-\\int_x^a f(t)\\,\\mathrm{d}t<0$",
+        "Beispiel $f(t)=1$: $I_0(x)=x$, also $I_0(-2)=-2$",
+        "richtig ist: Jede Integralfunktion von f ist streng monoton steigend, weil $I_a'=f>0$"
+       ]
+      },
+      {
+       "id": "c11-g-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Fitnessarmband zeigt die seit Mitternacht verbrauchte Energie $E(t)=\\int_0^t P(s)\\,\\mathrm{d}s$ an, wobei P der geschätzte Energieumsatz pro Stunde ist. Beurteilen Sie die Aussage: „Die Anzeige kann im Laufe des Tages nie sinken.“",
+       "e": [
+        "im Modell richtig: $E'(t)=P(t)>0$, denn auch in Ruhe verbraucht der Körper Energie (Grundumsatz)",
+        "E ist eine Integralfunktion mit $E(0)=0$ und steigt streng monoton",
+        "in Ruhephasen steigt E langsam, beim Sport schnell",
+        "die Werte sind nur so gut wie die Schätzung von P; Schätzfehler summieren sich über den Tag"
+       ]
+      },
+      {
+       "id": "c11-g-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Erläutern Sie, wie man mit einer Integralfunktion begründet, dass auch eine Funktion wie $f(x)=\\sqrt{1+x^4}$ eine Stammfunktion hat.",
+       "e": [
+        "$I_0(x)=\\int_0^x\\sqrt{1+t^4}\\,\\mathrm{d}t$ existiert als Fläche unter dem Graphen, auch ohne bekannten Stammfunktionsterm",
+        "geometrisch: Von x bis $x+h$ wächst die Fläche um etwa $f(x)\\cdot h$, also gilt $I_0'(x)=f(x)$ – $I_0$ ist eine Stammfunktion",
+        "Werte lassen sich über Rechtecksummen oder mit dem Taschenrechner näherungsweise bestimmen",
+        "so hat jede Funktion ohne Sprünge eine Stammfunktion, auch wenn man sie nicht als Term aufschreiben kann"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

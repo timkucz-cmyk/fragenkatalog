@@ -47,6 +47,7 @@ for (const fach of katalog.faecher) for (const stufe of fach.stufen) for (const 
               try { katex.renderToString(m[1], { throwOnError: true }); } catch (e) { fehler.push(`${wo}: KaTeX-Fehler ${e.message.split('\n')[0]}`); }
             }
             for (const re of TABU) if (re.test(s)) fehler.push(`${wo}: Tabu ${re}`);
+            if (/[\u0000-\u001f]/.test(s)) fehler.push(`${wo}: Steuerzeichen (Backslash nicht verdoppelt?)`);
           }
           if (stufe.niveau && /\b(du|dein\w*|dir|dich)\b/i.test(q.f)) fehler.push(`${wo}: Oberstufe mit „du“`);
         }

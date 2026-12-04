@@ -1,0 +1,2386 @@
+{
+ "fach": "physik",
+ "stufe": "e",
+ "titel": "Gravitationsfeld",
+ "quelle": "Lerntheke e/gravitationsfeld (Checkliste)",
+ "niveaus": [
+  "gN",
+  "eN"
+ ],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Zehnerpotenzen und SI-Vorsätze",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g1-e-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Bei einer Satellitenrechnung erhalten Sie $v^2=6{,}4\\cdot10^{7}\\,\\mathrm{m^2/s^2}$. Beschreiben Sie, wie Sie $v$ ohne Taschenrechner bestimmen.",
+       "e": [
+        "Exponent gerade machen: $6{,}4\\cdot10^{7}=64\\cdot10^{6}$",
+        "Wurzel getrennt ziehen: $\\sqrt{64}\\cdot\\sqrt{10^{6}}=8\\cdot10^{3}$, also $v=8{,}0\\cdot10^{3}\\,\\mathrm{m/s}=8{,}0\\,\\mathrm{km/s}$",
+        "Einheit: $\\sqrt{\\mathrm{m^2/s^2}}=\\mathrm{m/s}$",
+        "Probe: $(8\\cdot10^{3})^2=64\\cdot10^{6}=6{,}4\\cdot10^{7}$"
+       ],
+       "fv": "$\\sqrt{6{,}4}\\cdot10^{3}\\approx2{,}5\\cdot10^{3}$ – der halbe Exponent $3{,}5$ wird einfach abgeschnitten, das Ergebnis ist um den Faktor $\\sqrt{10}$ zu klein."
+      },
+      {
+       "id": "g1-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Die Sonne ist rund $1{,}5\\cdot10^{11}\\,\\mathrm{m}$ von der Erde entfernt, der Mond $3{,}8\\cdot10^{8}\\,\\mathrm{m}$; der Sonnendurchmesser ist etwa 400-mal so groß wie der Monddurchmesser. Deuten Sie diese Angaben im Hinblick auf eine totale Sonnenfinsternis.",
+       "e": [
+        "Entfernungsverhältnis: $\\frac{1{,}5\\cdot10^{11}}{3{,}8\\cdot10^{8}}=\\frac{1{,}5}{3{,}8}\\cdot10^{3}\\approx3{,}9\\cdot10^{2}$, also ebenfalls rund 400",
+        "die Sonne ist etwa 400-mal so groß, aber auch etwa 400-mal so weit weg: Beide erscheinen am Himmel fast gleich groß",
+        "deshalb kann der Mond die Sonnenscheibe gerade eben ganz verdecken",
+        "weil die Abstände im Lauf der Bahnen schwanken, gibt es auch ringförmige Finsternisse, bei denen der Mond etwas zu klein erscheint"
+       ]
+      },
+      {
+       "id": "g1-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Die Gezeitenwirkung des Mondes verändert die Fallbeschleunigung an der Erdoberfläche um höchstens etwa $1{,}1\\cdot10^{-6}\\,\\mathrm{m/s^2}$. Ordnen Sie diesen Wert ein, indem Sie ihn mit einem passenden SI-Vorsatz und als Bruchteil von $g$ angeben.",
+       "e": [
+        "$1{,}1\\cdot10^{-6}\\,\\mathrm{m/s^2}=1{,}1\\,\\mathrm{\\mu m/s^2}$ (Mikro $=10^{-6}$)",
+        "$\\frac{1{,}1\\cdot10^{-6}\\,\\mathrm{m/s^2}}{9{,}81\\,\\mathrm{m/s^2}}\\approx1{,}1\\cdot10^{-7}$, also rund ein Zehnmillionstel von $g$",
+        "im Alltag völlig unmerklich, für empfindliche Gravimeter aber messbar"
+       ]
+      },
+      {
+       "id": "g1-e-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Erläutern Sie, warum man die Masse der Erde als $5{,}97\\cdot10^{24}\\,\\mathrm{kg}$ angibt und nicht als Zahl mit 22 Nullen.",
+       "e": [
+        "Größenordnung sofort ablesbar (Exponent 24); Vergleiche, etwa mit dem Mond ($7{,}35\\cdot10^{22}\\,\\mathrm{kg}$), gelingen auf einen Blick",
+        "Genauigkeit eindeutig: drei geltende Ziffern; ausgeschriebene Nullen täuschen eine Genauigkeit vor, die es nicht gibt",
+        "Rechnen mit Potenzgesetzen statt Nullenzählen, weniger Abschreibfehler",
+        "Taschenrechner und Excel verwenden dieselbe Schreibweise („5.97E24“)"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Schülerin berechnet die Erdoberfläche mit $4\\pi\\cdot(6{,}37\\cdot10^{6}\\,\\mathrm{m})^2$ und erhält $5{,}1\\cdot10^{8}\\,\\mathrm{m^2}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Sie hat nur die Mantisse quadriert, nicht die Zehnerpotenz; $(10^{6})^2=10^{12}$",
+        "richtig: $4\\pi\\cdot40{,}6\\cdot10^{12}\\,\\mathrm{m^2}\\approx5{,}1\\cdot10^{14}\\,\\mathrm{m^2}$",
+        "Plausibilität: Ihr Zahlenwert ist die Erdoberfläche in $\\mathrm{km^2}$ ($1\\,\\mathrm{km^2}=10^{6}\\,\\mathrm{m^2}$); schon Europa hat rund $10^{13}\\,\\mathrm{m^2}$"
+       ],
+       "fv": "$(a\\cdot10^{n})^2=a^2\\cdot10^{n}$ – das Quadrat gilt aber für beide Faktoren."
+      },
+      {
+       "id": "g1-e-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler setzt für einen GPS-Satelliten $v=3{,}87\\,\\mathrm{km/s}$ und $r=26\\,560\\,\\mathrm{km}$ direkt in $a_Z=\\frac{v^2}{r}$ ein und erhält $5{,}64\\cdot10^{-4}$. Beurteilen Sie sein Vorgehen.",
+       "e": [
+        "zulässig, wenn er die Einheit mitführt: $\\frac{\\mathrm{km^2/s^2}}{\\mathrm{km}}=\\mathrm{km/s^2}$",
+        "$a_Z=5{,}64\\cdot10^{-4}\\,\\mathrm{km/s^2}=0{,}564\\,\\mathrm{m/s^2}$",
+        "falsch wird es erst, wenn er die Zahl ohne Einheit als $\\mathrm{m/s^2}$ liest oder mit SI-Größen wie $g$ oder $\\gamma$ weiterrechnet",
+        "sicherer Weg: vor dem Einsetzen in SI-Einheiten umrechnen"
+       ]
+      },
+      {
+       "id": "g1-e-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Die Massen von Mond, Erde, Jupiter und Sonne reichen von etwa $7\\cdot10^{22}\\,\\mathrm{kg}$ bis $2\\cdot10^{30}\\,\\mathrm{kg}$. Begründen Sie, warum man sie in einem Diagramm auf einer logarithmisch geteilten Achse darstellt.",
+       "e": [
+        "linear bestimmt die Sonne die Skala: Mond, Erde und Jupiter (zusammen unter $0{,}1\\,\\%$ der Sonnenmasse) liegen praktisch alle bei null",
+        "logarithmisch bekommt jeder Faktor 10 denselben Abstand; die Werte liegen bei den Exponenten etwa $22{,}9$, $24{,}8$, $27{,}3$ und $30{,}3$ gut unterscheidbar",
+        "Abstände auf der Achse lesen sich als Verhältnisse: Erde–Sonne gut $5{,}5$ Zehnerpotenzen, also Faktor $3{,}3\\cdot10^{5}$"
+       ]
+      },
+      {
+       "id": "g1-e-2-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "In älteren Büchern steht $\\gamma=6{,}67\\cdot10^{-8}\\,\\mathrm{cm^3/(g\\cdot s^2)}$. Prüfen Sie, ob das mit $\\gamma=6{,}67\\cdot10^{-11}\\,\\mathrm{m^3/(kg\\cdot s^2)}$ übereinstimmt.",
+       "e": [
+        "ja, beide Angaben sind gleich",
+        "Vorsatz mitpotenzieren: $1\\,\\mathrm{m^3}=(10^{2}\\,\\mathrm{cm})^3=10^{6}\\,\\mathrm{cm^3}$, außerdem $1\\,\\mathrm{kg}=10^{3}\\,\\mathrm{g}$",
+        "$6{,}67\\cdot10^{-11}\\cdot\\frac{10^{6}\\,\\mathrm{cm^3}}{10^{3}\\,\\mathrm{g}\\cdot\\mathrm{s^2}}=6{,}67\\cdot10^{-8}\\,\\mathrm{cm^3/(g\\cdot s^2)}$"
+       ],
+       "fv": "$1\\,\\mathrm{m^3}=100\\,\\mathrm{cm^3}$ – der Vorsatz wird nicht mit hoch 3 genommen."
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Untersuchen Sie, um welchen Faktor das Ergebnis falsch wird, wenn man in $v=\\sqrt{\\frac{\\gamma\\cdot m_E}{r}}$ den Bahnradius versehentlich in Kilometern statt in Metern einsetzt.",
+       "e": [
+        "der Zahlenwert von $r$ ist $1000$-mal zu klein, der Bruch also $1000$-mal zu groß",
+        "$v$ wird um $\\sqrt{1000}\\approx32$ zu groß, z. B. etwa $97\\,\\mathrm{km/s}$ statt $3{,}1\\,\\mathrm{km/s}$ bei $r=42\\,200\\,\\mathrm{km}$",
+        "allgemein: Steht $r$ mit dem Exponenten $n$ in der Formel, ist das Ergebnis um $1000^{|n|}$ falsch – bei $\\frac{1}{r^2}$ um $10^{6}$, bei $\\frac{1}{\\sqrt{r}}$ nur um rund 32",
+        "ein Faktor 32 fällt weniger auf als einer von einer Million; deshalb mit bekannten Werten vergleichen (Satelliten: einige km/s)"
+       ]
+      },
+      {
+       "id": "g1-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Die Sonne hat die $3{,}3\\cdot10^{5}$-fache Masse und den 109-fachen Radius der Erde. Beurteilen Sie die Vermutung: „Die Sonne ist ein Gasball, ihre mittlere Dichte ist deshalb viel kleiner als die von Wasser.“",
+       "e": [
+        "Volumen wächst mit $r^3$: $109^3\\approx1{,}3\\cdot10^{6}$ Erdvolumina",
+        "Dichteverhältnis $\\frac{3{,}3\\cdot10^{5}}{1{,}3\\cdot10^{6}}\\approx0{,}26$; mit $5{,}5\\,\\mathrm{g/cm^3}$ für die Erde rund $1{,}4\\,\\mathrm{g/cm^3}$",
+        "Vermutung falsch: Die mittlere Dichte ist größer als die von Wasser, aber nur etwa ein Viertel der Erddichte",
+        "„Gas“ heißt nicht dünn: Im Inneren ist das Gas stark zusammengepresst, im Kern weit über $100\\,\\mathrm{g/cm^3}$"
+       ],
+       "fv": "Mit dem Radiusverhältnis 109 statt $109^3$ gerechnet."
+      },
+      {
+       "id": "g1-e-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Ein Schüler sagt: „In der Mitte zwischen $10^{22}\\,\\mathrm{kg}$ und $10^{30}\\,\\mathrm{kg}$ liegt $10^{26}\\,\\mathrm{kg}$.“ Beurteilen Sie die Aussage.",
+       "e": [
+        "als arithmetisches Mittel falsch: $\\frac{10^{22}+10^{30}}{2}\\approx5\\cdot10^{29}$, der kleine Wert spielt praktisch keine Rolle",
+        "in Größenordnungen gedacht richtig: $10^{26}$ ist von beiden Werten um denselben Faktor $10^{4}$ entfernt und liegt auf einer logarithmischen Achse genau in der Mitte (geometrisches Mittel $\\sqrt{10^{22}\\cdot10^{30}}$)",
+        "welche Mitte sinnvoll ist, hängt von der Frage ab: Bei Größen über viele Zehnerpotenzen vergleicht man Faktoren, nicht Differenzen"
+       ]
+      },
+      {
+       "id": "g1-e-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Für eine Überschlagsrechnung rundet ein Schüler jede Größe auf eine reine Zehnerpotenz: $\\gamma\\approx10^{-10}$, $m_E\\approx10^{25}$, $R_E\\approx10^{7}$ (SI-Einheiten). Er erhält $\\frac{\\gamma\\cdot m_E}{R_E^2}\\approx10\\,\\mathrm{N/kg}$. Beurteilen Sie die Zuverlässigkeit dieses Verfahrens.",
+       "e": [
+        "das gute Ergebnis (genau $9{,}81\\,\\mathrm{N/kg}$) ist Glück: Die Rundungen (Faktor $1{,}5$ und $1{,}7$ im Zähler, $2{,}5$ im Nenner) heben sich zufällig fast auf",
+        "jede Rundung auf eine Zehnerpotenz kann bis etwa Faktor $\\sqrt{10}\\approx3$ danebenliegen; Fehler können sich multiplizieren, Potenzen wie $R_E^2$ verstärken sie",
+        "geeignet, um die Größenordnung zu prüfen und Fehler um Faktor 1000 zu entdecken, nicht für Ergebnisse mit zwei geltenden Ziffern",
+        "besser: Mantissen grob mitnehmen, z. B. $6{,}7\\cdot6\\approx40$ und $6{,}4^2\\approx40$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Aktions- und Wechselwirkungsprinzip",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g2-e-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie für einen Satelliten auf einer Kreisbahn um die Erde die Gravitationskraft der Erde auf den Satelliten und ihren Wechselwirkungspartner.",
+       "e": [
+        "Kraft auf den Satelliten: Angriffspunkt im Satelliten, Richtung zum Erdmittelpunkt",
+        "Wechselwirkungspartner: Kraft des Satelliten auf die Erde, gleich groß und entgegengesetzt (zum Satelliten hin), Angriffspunkt in der Erde (Erdmittelpunkt)",
+        "beide sind Gravitationskräfte und wirken gleichzeitig; die Gegenkraft dreht sich mit dem Satelliten mit"
+       ],
+       "fv": "Die Gegenkraft wird am Satelliten selbst nach außen eingezeichnet („Fliehkraft“)."
+      },
+      {
+       "id": "g2-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "Im $t$-$v$-Diagramm einer senkrecht startenden Rakete ($500\\,\\mathrm{t}$) steigt die Geschwindigkeit in den ersten $10\\,\\mathrm{s}$ gleichmäßig auf $40\\,\\mathrm{m/s}$. Bestimmen Sie die Schubkraft.",
+       "e": [
+        "Steigung: $a=\\frac{40\\,\\mathrm{m/s}}{10\\,\\mathrm{s}}=4{,}0\\,\\mathrm{m/s^2}$",
+        "Aktionsprinzip mit der resultierenden Kraft: $F_S-m\\cdot g=m\\cdot a$",
+        "$F_S=m\\cdot(g+a)=5{,}0\\cdot10^{5}\\,\\mathrm{kg}\\cdot13{,}8\\,\\mathrm{m/s^2}\\approx6{,}9\\,\\mathrm{MN}$"
+       ],
+       "fv": "$F_S=m\\cdot a=2{,}0\\,\\mathrm{MN}$ – die Gewichtskraft wird vergessen."
+      },
+      {
+       "id": "g2-e-1-3",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Die Erde ($5{,}97\\cdot10^{24}\\,\\mathrm{kg}$) zieht den Mond ($7{,}35\\cdot10^{22}\\,\\mathrm{kg}$) mit $1{,}98\\cdot10^{20}\\,\\mathrm{N}$ an. Bestimmen Sie die Beschleunigungen, die diese Wechselwirkung bei Mond und Erde hervorruft.",
+       "e": [
+        "Mond: $a_M=\\frac{1{,}98\\cdot10^{20}\\,\\mathrm{N}}{7{,}35\\cdot10^{22}\\,\\mathrm{kg}}\\approx2{,}7\\cdot10^{-3}\\,\\mathrm{m/s^2}$",
+        "Erde: Nach dem Wechselwirkungsprinzip wirkt auf sie eine gleich große Kraft, $a_E=\\frac{1{,}98\\cdot10^{20}\\,\\mathrm{N}}{5{,}97\\cdot10^{24}\\,\\mathrm{kg}}\\approx3{,}3\\cdot10^{-5}\\,\\mathrm{m/s^2}$",
+        "gleiche Kraft, verschiedene Wirkung: Die Beschleunigungen verhalten sich umgekehrt wie die Massen (rund 81 : 1)",
+        "beide Beschleunigungen ändern vor allem die Bewegungsrichtung"
+       ]
+      },
+      {
+       "id": "g2-e-1-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "In einem Fallturm wird eine Versuchskapsel ($500\\,\\mathrm{kg}$) am Ende in einem Bett aus Styroporkugeln mit $300\\,\\mathrm{m/s^2}$ abgebremst. Bestimmen Sie die Kraft, die das Bett auf die Kapsel ausübt.",
+       "e": [
+        "beim Abbremsen der Abwärtsbewegung zeigt die Beschleunigung nach oben: resultierende Kraft $m\\cdot a=150\\,\\mathrm{kN}$ nach oben",
+        "$F_{Bett}-m\\cdot g=m\\cdot a\\Rightarrow F_{Bett}=m\\cdot(a+g)\\approx155\\,\\mathrm{kN}$",
+        "rund das 32-Fache der Gewichtskraft; Wechselwirkung: Die Kapsel drückt mit $155\\,\\mathrm{kN}$ auf das Bett"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Schüler erklärt, warum der Mond nicht auf die Erde stürzt: „Die Erde zieht den Mond an, der Mond zieht mit einer gleich großen Gegenkraft zurück – die Kräfte heben sich auf.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Kraft und Gegenkraft greifen an verschiedenen Körpern an (am Mond bzw. an der Erde) und können sich nicht aufheben",
+        "auf den Mond wirkt die Gravitationskraft der Erde, die resultierende Kraft ist nicht null: Er wird ständig zur Erde hin beschleunigt",
+        "er stürzt nicht ab, weil er quer zur Kraft eine große Geschwindigkeit hat; die Kraft ändert nur die Richtung, er fällt ständig um die Erde herum"
+       ],
+       "fv": "Wechselwirkungspaar und Kräftegleichgewicht werden verwechselt."
+      },
+      {
+       "id": "g2-e-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Raumschiff ($20\\,\\mathrm{t}$) schleppt fern aller Himmelskörper eine Kapsel ($5{,}0\\,\\mathrm{t}$) an einem Seil und beschleunigt dabei mit $0{,}50\\,\\mathrm{m/s^2}$. Bestimmen Sie die Seilkraft und die Schubkraft des Triebwerks.",
+       "e": [
+        "das Seil beschleunigt nur die Kapsel: $F_{Seil}=5{,}0\\cdot10^{3}\\,\\mathrm{kg}\\cdot0{,}50\\,\\mathrm{m/s^2}=2{,}5\\,\\mathrm{kN}$",
+        "der Schub beschleunigt beide: $F_S=2{,}5\\cdot10^{4}\\,\\mathrm{kg}\\cdot0{,}50\\,\\mathrm{m/s^2}=12{,}5\\,\\mathrm{kN}$",
+        "Kontrolle am Raumschiff: Das Seil zieht es nach dem Wechselwirkungsprinzip mit $2{,}5\\,\\mathrm{kN}$ zurück, $12{,}5\\,\\mathrm{kN}-2{,}5\\,\\mathrm{kN}=20\\,\\mathrm{t}\\cdot0{,}50\\,\\mathrm{m/s^2}$",
+        "Modellannahmen: Seil masselos und straff; auch ohne Gewichtskraft braucht Beschleunigen eine Kraft"
+       ]
+      },
+      {
+       "id": "g2-e-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Eine Rakete mit konstanter Schubkraft steigt gleichmäßig beschleunigt.“",
+       "e": [
+        "falsch: Die Masse sinkt, weil Treibstoff ausgestoßen wird; $a=\\frac{F_S}{m}-g$ wird dadurch größer",
+        "dazu ändern sich Luftwiderstand (Geschwindigkeit, Luftdichte) und, schwach, die Gewichtskraft mit der Höhe",
+        "Beispiel: Startet sie mit $4\\,\\mathrm{m/s^2}$ ($\\frac{F_S}{m}=13{,}8\\,\\mathrm{m/s^2}$), wären es bei einem Drittel der Startmasse rund $32\\,\\mathrm{m/s^2}$",
+        "mit konstanter Beschleunigung darf man nur in kurzen Zeitabschnitten rechnen"
+       ]
+      },
+      {
+       "id": "g2-e-2-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Bestimmen Sie, wie stark ein Lander beim Start vom Mars ($g_{Mars}=3{,}71\\,\\mathrm{N/kg}$) beschleunigen müsste, damit eine Personenwaage im Lander für die Astronautin genau ihre Anzeige auf der Erde zeigt.",
+       "e": [
+        "die Waage zeigt die Kraft zwischen Person und Waage: $F_N-m\\cdot g_{Mars}=m\\cdot a\\Rightarrow F_N=m\\cdot(g_{Mars}+a)$",
+        "Bedingung $m\\cdot(g_{Mars}+a)=m\\cdot g$: $a=9{,}81\\,\\mathrm{m/s^2}-3{,}71\\,\\mathrm{m/s^2}=6{,}1\\,\\mathrm{m/s^2}$ nach oben",
+        "unabhängig von der Masse der Astronautin"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Behauptung: „Würden alle 8 Milliarden Menschen gleichzeitig hochspringen, käme die Erde messbar aus ihrer Bahn.“",
+       "e": [
+        "beim Absprung drücken die Menschen die Erde weg (Wechselwirkung); gleiche Kräfte, gleiche Zeit: Die Wege verhalten sich umgekehrt wie die Massen",
+        "Abschätzung: $8\\cdot10^{9}\\cdot60\\,\\mathrm{kg}\\approx5\\cdot10^{11}\\,\\mathrm{kg}$, Sprunghöhe $0{,}5\\,\\mathrm{m}$; die Erde weicht um $0{,}5\\,\\mathrm{m}\\cdot\\frac{5\\cdot10^{11}}{6\\cdot10^{24}}\\approx4\\cdot10^{-14}\\,\\mathrm{m}$ aus – Größenordnung eines Atomkerns",
+        "beim Landen kehrt sich alles um; es wirken nur innere Kräfte, der gemeinsame Schwerpunkt läuft unverändert weiter",
+        "Behauptung falsch"
+       ]
+      },
+      {
+       "id": "g2-e-3-2",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Ein Schüler sagt: „Dass im Vakuum alle Körper gleich schnell fallen, folgt allein aus dem Aktionsprinzip $F=m\\cdot a$.“ Nehmen Sie Stellung.",
+       "e": [
+        "nicht allein: Aus $F=m\\cdot a$ folgt nur $a=\\frac{F}{m}$ – ein Körper mit größerer Masse braucht mehr Kraft für dieselbe Beschleunigung",
+        "alle fallen gleich schnell, weil die Gewichtskraft genau proportional zur Masse ist ($F_G=m\\cdot g$); erst dann kürzt sich $m$",
+        "das ist eine Erfahrungstatsache: Masse als Maß der Trägheit und Masse als Ursache der Gravitation stimmen überein (heute auf etwa $10^{-15}$ genau geprüft)",
+        "bei anderen Kräften gilt das nicht: Ein Magnet beschleunigt eine Eisen- und eine gleich schwere Holzkugel verschieden"
+       ]
+      },
+      {
+       "id": "g2-e-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Eine Personenwaage zeigt die Gewichtskraft an, mit der die Erde mich anzieht.“",
+       "e": [
+        "die Waage misst die Kraft, mit der die Person auf sie drückt – den Wechselwirkungspartner der Kraft der Waage auf die Person, nicht die Gewichtskraft selbst",
+        "gleich der Gewichtskraft nur ohne Beschleunigung ($F_N-F_G=m\\cdot a$ mit $a=0$): im anfahrenden Aufzug mehr, im freien Fall null",
+        "auch in Ruhe auf der Erde nur näherungsweise: Die Erddrehung erfordert eine Zentripetalkraft, am Äquator zeigt die Waage rund $0{,}3\\,\\%$ weniger",
+        "die Anzeige in kg ist umgerechnet: Kraft geteilt durch $9{,}81\\,\\mathrm{N/kg}$"
+       ]
+      },
+      {
+       "id": "g2-e-3-4",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Eine Rakete startet einmal von der Erde und einmal, mit gleicher Masse und gleicher Schubkraft, vom Mond. Ein Mitschüler sagt voraus, die Startbeschleunigung sei auf dem Mond sechsmal so groß. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Ein Sechstel beträgt nur die Gewichtskraft, nicht die resultierende Kraft",
+        "$a=\\frac{F_S}{m}-g$: Auf dem Mond ist die Startbeschleunigung um $g-g_M\\approx8{,}2\\,\\mathrm{m/s^2}$ größer; das Verhältnis hängt vom Schub ab",
+        "Beispiel $\\frac{F_S}{m}=13{,}8\\,\\mathrm{m/s^2}$: Erde $4{,}0\\,\\mathrm{m/s^2}$, Mond $12{,}2\\,\\mathrm{m/s^2}$, also etwa dreimal so groß",
+        "Randfall: Schub knapp über der Gewichtskraft auf der Erde ergibt dort fast null, auf dem Mond viel – das Verhältnis kann beliebig groß werden"
+       ],
+       "fv": "Das Verhältnis der Ortsfaktoren wird direkt auf die Beschleunigung übertragen."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Grundgrößen der Kreisbewegung",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g3-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Astronomen geben Positionen am Himmel auch in Stunden an: Eine Stunde entspricht $15^\\circ$. Erläutern Sie diese Umrechnung mit der Winkelgeschwindigkeit der Erde.",
+       "e": [
+        "die Erde dreht sich in rund $24\\,\\mathrm{h}$ einmal um $360^\\circ$: $\\omega=\\frac{360^\\circ}{24\\,\\mathrm{h}}=15^\\circ/\\mathrm{h}$",
+        "der Sternhimmel scheint sich deshalb jede Stunde um $15^\\circ$ weiterzudrehen; ein Stern, der eine Stunde später kulminiert, liegt $15^\\circ$ weiter östlich",
+        "im Bogenmaß: $\\omega=\\frac{2\\pi}{86\\,400\\,\\mathrm{s}}\\approx7{,}3\\cdot10^{-5}\\,\\frac{1}{\\mathrm{s}}$"
+       ]
+      },
+      {
+       "id": "g3-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Ordnen Sie die Bahngeschwindigkeit der Erde auf ihrem näherungsweise kreisförmigen Weg um die Sonne ($r=1{,}50\\cdot10^{11}\\,\\mathrm{m}$) ein, indem Sie sie in $\\mathrm{km/s}$ und in $\\mathrm{km/h}$ angeben.",
+       "e": [
+        "$T=365{,}25\\cdot86\\,400\\,\\mathrm{s}\\approx3{,}16\\cdot10^{7}\\,\\mathrm{s}$",
+        "$v=\\frac{2\\pi\\cdot r}{T}=\\frac{2\\pi\\cdot1{,}50\\cdot10^{11}\\,\\mathrm{m}}{3{,}16\\cdot10^{7}\\,\\mathrm{s}}\\approx2{,}99\\cdot10^{4}\\,\\mathrm{m/s}\\approx30\\,\\mathrm{km/s}$",
+        "rund $1{,}1\\cdot10^{5}\\,\\mathrm{km/h}$, über 100-mal so schnell wie ein Verkehrsflugzeug",
+        "wir merken davon nichts, weil sich die Geschwindigkeit nur sehr langsam ändert (eine Richtungsänderung von etwa einem Grad pro Tag)"
+       ]
+      },
+      {
+       "id": "g3-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Erdbeobachtungssatellit umrundet die Erde genau 15-mal pro Tag. Geben Sie Umlaufdauer, Frequenz und Winkelgeschwindigkeit an.",
+       "e": [
+        "$T=\\frac{24\\,\\mathrm{h}}{15}=96\\,\\mathrm{min}=5760\\,\\mathrm{s}$",
+        "$f=\\frac{1}{T}\\approx1{,}74\\cdot10^{-4}\\,\\mathrm{Hz}$ (gleichwertig: $15$ pro Tag)",
+        "$\\omega=2\\pi\\cdot f\\approx1{,}09\\cdot10^{-3}\\,\\frac{1}{\\mathrm{s}}$"
+       ],
+       "fv": "$f=15\\,\\mathrm{Hz}$ – „pro Tag“ wird mit „pro Sekunde“ verwechselt."
+      },
+      {
+       "id": "g3-e-1-4",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Am Sonnenäquator bewegt sich die Oberfläche mit etwa $2{,}0\\,\\mathrm{km/s}$, eine Umdrehung dauert dort rund 25 Tage. Bestimmen Sie daraus den Radius der Sonne.",
+       "e": [
+        "$v=\\frac{2\\pi\\cdot r}{T}\\Rightarrow r=\\frac{v\\cdot T}{2\\pi}$",
+        "$r=\\frac{2{,}0\\cdot10^{3}\\,\\mathrm{m/s}\\cdot25\\cdot86\\,400\\,\\mathrm{s}}{2\\pi}\\approx6{,}9\\cdot10^{8}\\,\\mathrm{m}$",
+        "rund 108 Erdradien; der Tabellenwert ist $6{,}96\\cdot10^{8}\\,\\mathrm{m}$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-e-2-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Satellit auf einer Bahn über die Pole umrundet die Erde in $90\\,\\mathrm{min}$. Bestimmen Sie, um wie viele Längengrade seine nächste Äquatorüberquerung in derselben Richtung gegenüber der vorigen nach Westen verschoben ist.",
+       "e": [
+        "die Bahnebene des Satelliten bleibt im Raum fest, die Erde dreht sich unter ihr weiter",
+        "in $1{,}5\\,\\mathrm{h}$ dreht sich die Erde um $1{,}5\\cdot15^\\circ=22{,}5^\\circ$ nach Osten, die Bodenspur verschiebt sich also um $22{,}5^\\circ$ nach Westen",
+        "am Äquator sind das rund $2500\\,\\mathrm{km}$; nach 16 Umläufen ($24\\,\\mathrm{h}$) hat er jeden Längengrad überflogen"
+       ]
+      },
+      {
+       "id": "g3-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Eine Schülerin berechnet die Winkelgeschwindigkeit des Mondes auf seiner Bahn um die Erde als $\\omega=\\frac{360}{27{,}3}\\approx13{,}2\\,\\frac{1}{\\mathrm{s}}$. Nehmen Sie Stellung.",
+       "e": [
+        "zwei Fehler: Winkel in Grad statt im Bogenmaß, Umlaufdauer in Tagen statt in Sekunden",
+        "richtig: $\\omega=\\frac{2\\pi}{27{,}3\\cdot86\\,400\\,\\mathrm{s}}\\approx2{,}66\\cdot10^{-6}\\,\\frac{1}{\\mathrm{s}}$",
+        "ihr Zahlenwert hat trotzdem eine Bedeutung: $13{,}2^\\circ$ pro Tag – so weit wandert der Mond täglich vor den Sternen (rund 25 Monddurchmesser)"
+       ],
+       "fv": "Ohne mitgeschriebene Einheiten wird aus „Grad pro Tag“ unbemerkt „1/s“."
+      },
+      {
+       "id": "g3-e-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Merkur umläuft die Sonne in 88 Tagen auf einer Bahn mit $r=0{,}387\\,\\mathrm{AE}$, die Erde in 365 Tagen mit $r=1{,}00\\,\\mathrm{AE}$. Beurteilen Sie die Aussage: „Merkur ist etwa viermal so schnell wie die Erde.“",
+       "e": [
+        "für die Winkelgeschwindigkeit richtig: $\\frac{\\omega_{Merkur}}{\\omega_{Erde}}=\\frac{365}{88}\\approx4{,}1$",
+        "für die Bahngeschwindigkeit falsch: Bei $v=\\frac{2\\pi\\cdot r}{T}$ wirkt der kleinere Bahnradius entgegen, $\\frac{v_{Merkur}}{v_{Erde}}=0{,}387\\cdot4{,}15\\approx1{,}6$",
+        "also rund $48\\,\\mathrm{km/s}$ gegenüber $30\\,\\mathrm{km/s}$",
+        "„schnell“ muss präzisiert werden: Winkel pro Zeit oder Weg pro Zeit"
+       ]
+      },
+      {
+       "id": "g3-e-2-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Der schnellste bekannte Pulsar, ein Neutronenstern mit etwa $10\\,\\mathrm{km}$ Radius, dreht sich 716-mal pro Sekunde. Vergleichen Sie die Bahngeschwindigkeit eines Punkts an seinem Äquator mit der Lichtgeschwindigkeit.",
+       "e": [
+        "$v=2\\pi\\cdot r\\cdot f=2\\pi\\cdot1{,}0\\cdot10^{4}\\,\\mathrm{m}\\cdot716\\,\\mathrm{Hz}\\approx4{,}5\\cdot10^{7}\\,\\mathrm{m/s}$",
+        "rund $15\\,\\%$ der Lichtgeschwindigkeit ($3{,}0\\cdot10^{8}\\,\\mathrm{m/s}$)",
+        "etwa das $10^{5}$-Fache der Geschwindigkeit am Erdäquator ($0{,}47\\,\\mathrm{km/s}$)",
+        "nur möglich, weil die Gravitation des extrem dichten Sterns ihn trotz dieser Drehung zusammenhält"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-e-3-1",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Ein geostationärer Satellit steht scheinbar still über einem Punkt des Äquators. Begründen Sie, warum seine Umlaufdauer nicht 24 h, sondern 23 h 56 min beträgt.",
+       "e": [
+        "24 h ist der Sonnentag: die Zeit, bis die Sonne wieder gleich steht",
+        "in einem Tag läuft die Erde etwa $\\frac{360^\\circ}{365}\\approx1^\\circ$ auf ihrer Bahn weiter; damit die Sonne wieder gleich steht, muss sie sich gegenüber den Sternen um etwa $361^\\circ$ drehen",
+        "eine volle Drehung um $360^\\circ$ (Sterntag) dauert deshalb rund $4\\,\\mathrm{min}$ weniger",
+        "der Satellit muss die Drehung der Erde gegenüber dem Sternhimmel mitmachen: $\\omega=\\frac{2\\pi}{86\\,164\\,\\mathrm{s}}\\approx7{,}29\\cdot10^{-5}\\,\\frac{1}{\\mathrm{s}}$"
+       ]
+      },
+      {
+       "id": "g3-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Mitschüler sagt: „Der Mond dreht sich nicht um sich selbst, denn er zeigt uns immer dieselbe Seite.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Gerade weil er uns immer dieselbe Seite zeigt, dreht er sich – genau einmal pro Umlauf ($27{,}3\\,\\mathrm{d}$)",
+        "Eigendrehung und Umlauf haben dieselbe Winkelgeschwindigkeit (gebundene Rotation)",
+        "ohne Eigendrehung behielte er seine Ausrichtung gegenüber den Sternen bei; von der Erde aus sähe man dann im Lauf eines Monats alle Seiten",
+        "Drehung bezieht man auf den Sternhimmel, nicht auf die Erde"
+       ]
+      },
+      {
+       "id": "g3-e-3-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Schätzen Sie ab, zwischen welchen Werten die Geschwindigkeit eines Menschen in Uetersen (geografische Breite $53{,}7^\\circ$) gegenüber der Sonne im Lauf eines Tages schwankt.",
+       "e": [
+        "Bahnbewegung der Erde: rund $29{,}9\\,\\mathrm{km/s}$",
+        "Erddrehung: am Äquator $\\omega\\cdot R_E\\approx0{,}47\\,\\mathrm{km/s}$; in Uetersen ist der Abstand zur Erdachse nur $R_E\\cdot\\cos(53{,}7^\\circ)$, also rund $0{,}28\\,\\mathrm{km/s}$",
+        "um Mitternacht zeigt die Drehgeschwindigkeit etwa in Richtung der Bahnbewegung, mittags entgegen: etwa $(29{,}9\\pm0{,}3)\\,\\mathrm{km/s}$",
+        "Modell: Kreisbahn, Erdachse senkrecht zur Bahnebene; die Achsneigung ($23{,}4^\\circ$) verkleinert den Effekt je nach Jahreszeit etwas"
+       ]
+      },
+      {
+       "id": "g3-e-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Am Nordpol ist die Bahngeschwindigkeit durch die Erddrehung null, also ist dort auch die Winkelgeschwindigkeit null.“",
+       "e": [
+        "$v=\\omega\\cdot r$ mit $r$ als Abstand von der Drehachse; am Pol ist $r=0$, also $v=0$",
+        "die Winkelgeschwindigkeit ist für alle Punkte der starren Erde gleich, auch am Pol: $\\omega\\approx7{,}3\\cdot10^{-5}\\,\\frac{1}{\\mathrm{s}}$",
+        "eine Person genau am Pol dreht sich in einem Sterntag einmal auf der Stelle; der Sternhimmel kreist über ihr",
+        "$\\omega=\\frac{v}{r}$ ist für $r=0$ nicht bestimmt; man muss die Drehung des ganzen Körpers betrachten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Zentripetalkraft",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g4-e-1-1",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Bestimmen Sie die Zentripetalkraft, die die Erde ($5{,}97\\cdot10^{24}\\,\\mathrm{kg}$) auf ihrer Bahn um die Sonne ($r=1{,}50\\cdot10^{11}\\,\\mathrm{m}$, $T=1$ Jahr) braucht, und geben Sie an, welche Kraft sie liefert.",
+       "e": [
+        "$F_Z=m\\cdot\\omega^2\\cdot r$ mit $\\omega=\\frac{2\\pi}{T}$: $F_Z=5{,}97\\cdot10^{24}\\,\\mathrm{kg}\\cdot\\frac{4\\pi^2\\cdot1{,}50\\cdot10^{11}\\,\\mathrm{m}}{(3{,}16\\cdot10^{7}\\,\\mathrm{s})^2}\\approx3{,}5\\cdot10^{22}\\,\\mathrm{N}$",
+        "die Zentripetalbeschleunigung ist nur $5{,}9\\cdot10^{-3}\\,\\mathrm{m/s^2}$, rund ein Sechzehnhundertstel von $g$",
+        "geliefert wird sie von der Gravitationskraft der Sonne auf die Erde – eine weitere Kraft gibt es nicht"
+       ]
+      },
+      {
+       "id": "g4-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Jupiter dreht sich in $9{,}9\\,\\mathrm{h}$ einmal um sich selbst, sein Äquatorradius beträgt $71\\,500\\,\\mathrm{km}$. Vergleichen Sie die Zentripetalbeschleunigung eines Punkts an seinem Äquator mit der Beschleunigung, die die Gravitation dort hervorruft ($24{,}8\\,\\mathrm{m/s^2}$).",
+       "e": [
+        "$a_Z=\\frac{4\\pi^2\\cdot r}{T^2}=\\frac{4\\pi^2\\cdot7{,}15\\cdot10^{7}\\,\\mathrm{m}}{(9{,}9\\cdot3600\\,\\mathrm{s})^2}\\approx2{,}2\\,\\mathrm{m/s^2}$",
+        "rund $9\\,\\%$ der Gravitationsbeschleunigung (Erde: $0{,}3\\,\\%$)",
+        "ein merklicher Teil der Gravitation wird am Äquator für die Kreisbewegung gebraucht; Jupiter ist deshalb deutlich abgeplattet (Polradius rund $6{,}5\\,\\%$ kleiner)"
+       ]
+      },
+      {
+       "id": "g4-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Eine Raumstation fern aller Himmelskörper rotiert, damit ihre Bewohner am Außenring stehen können. Skizzieren Sie alle Kräfte, die auf eine Astronautin wirken, die dort ruhig steht.",
+       "e": [
+        "nur eine Kraft: die Normalkraft des Bodens, zur Drehachse gerichtet; sie ist die Zentripetalkraft, $F_N=m\\cdot\\omega^2\\cdot r$",
+        "keine Gewichtskraft (fern aller Himmelskörper) und keine Kraft nach außen",
+        "nach dem Wechselwirkungsprinzip drückt die Astronautin gleich stark nach außen auf den Boden – das empfindet sie als ihr Gewicht"
+       ],
+       "fv": "An der Astronautin wird eine nach außen gerichtete „Fliehkraft“ eingezeichnet, die die Normalkraft ausgleicht."
+      },
+      {
+       "id": "g4-e-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie Sie bei einem Körper auf einer Kreisbahn herausfinden, welche Kraft die Zentripetalkraft liefert.",
+       "e": [
+        "alle Kräfte einzeichnen, die andere Körper auf ihn ausüben (Gravitations-, Normal-, Seil-, Reibungskraft …)",
+        "die resultierende Kraft bestimmen; bei gleichförmiger Kreisbewegung zeigt sie zum Kreismittelpunkt und ist die Zentripetalkraft",
+        "die Zentripetalkraft ist keine zusätzliche Kraft, sondern die Rolle, die eine Kraft oder die Resultierende mehrerer Kräfte spielt",
+        "Kontrolle: Ihr Betrag muss $\\frac{m\\cdot v^2}{r}$ ergeben"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-e-2-1",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "In einer rotierenden Raumstation lässt eine Astronautin am Außenring einen Ball aus Schulterhöhe los. Sagen Sie begründet voraus, wie sich der Ball bewegt, von außen betrachtet und aus Sicht der Astronautin.",
+       "e": [
+        "nach dem Loslassen wirkt keine Kraft mehr auf den Ball: Von außen gesehen fliegt er geradlinig und gleichförmig mit seiner Bahngeschwindigkeit tangential weiter",
+        "der Boden dreht sich weiter und trifft nach kurzer Zeit auf die Flugbahn",
+        "die Astronautin sieht den Ball zum Boden „fallen“; er landet etwas entgegen der Drehrichtung neben ihren Füßen, weil er weiter innen eine kleinere Bahngeschwindigkeit hatte",
+        "künstliche Schwerkraft wirkt also wie Gravitation, beruht aber auf der Trägheit, nicht auf einer Anziehung"
+       ]
+      },
+      {
+       "id": "g4-e-2-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei einem Kometen auf einer Ellipsenbahn ist die Gravitationskraft der Sonne an jeder Stelle die Zentripetalkraft.“",
+       "e": [
+        "nur im Perihel und im Aphel steht die Gravitationskraft senkrecht zur Geschwindigkeit und wirkt ganz als Zentripetalkraft",
+        "dazwischen zeigt sie schräg zur Bahn: Die Komponente senkrecht zur Geschwindigkeit krümmt die Bahn, die Komponente längs der Bahn ändert den Betrag der Geschwindigkeit",
+        "auf dem Weg zur Sonne wird der Komet dadurch schneller, auf dem Weg nach außen langsamer",
+        "die Aussage gilt streng nur für Kreisbahnen"
+       ]
+      },
+      {
+       "id": "g4-e-2-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Flugzeug fliegt mit $250\\,\\mathrm{km/h}$ eine waagerechte Kurve mit $30^\\circ$ Querneigung. Bestimmen Sie den Kurvenradius.",
+       "e": [
+        "Kräfte: Gewichtskraft senkrecht nach unten, Auftriebskraft senkrecht zu den Tragflächen, also um $30^\\circ$ gegen die Senkrechte geneigt",
+        "die senkrechte Komponente des Auftriebs trägt das Flugzeug, die waagerechte liefert die Zentripetalkraft: $\\frac{m\\cdot v^2}{r}=m\\cdot g\\cdot\\tan(30^\\circ)$",
+        "$r=\\frac{v^2}{g\\cdot\\tan(30^\\circ)}=\\frac{(69{,}4\\,\\mathrm{m/s})^2}{9{,}81\\,\\mathrm{m/s^2}\\cdot0{,}577}\\approx850\\,\\mathrm{m}$, unabhängig von der Masse",
+        "die Passagiere werden mit dem $\\frac{1}{\\cos(30^\\circ)}\\approx1{,}15$-Fachen ihrer Gewichtskraft in den Sitz gedrückt"
+       ]
+      },
+      {
+       "id": "g4-e-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Schiff fährt am Äquator mit $10\\,\\mathrm{m/s}$ einmal nach Osten, einmal nach Westen. Untersuchen Sie, ob eine empfindliche Waage an Bord für dasselbe Massestück verschiedene Werte anzeigt.",
+       "e": [
+        "gegenüber der Erdachse läuft das Schiff mit $465\\,\\mathrm{m/s}+10\\,\\mathrm{m/s}$ (Osten) bzw. $465\\,\\mathrm{m/s}-10\\,\\mathrm{m/s}$ (Westen) auf einem Kreis mit $R_E$",
+        "die nötigen Zentripetalbeschleunigungen unterscheiden sich um $\\frac{(475\\,\\mathrm{m/s})^2-(455\\,\\mathrm{m/s})^2}{6{,}38\\cdot10^{6}\\,\\mathrm{m}}\\approx2{,}9\\cdot10^{-3}\\,\\mathrm{m/s^2}$",
+        "nach Osten wird mehr von der Gravitationskraft für die Kreisbewegung gebraucht: Die Waage zeigt rund $0{,}03\\,\\%$ weniger an als nach Westen",
+        "mit Präzisionsinstrumenten messbar (Eötvös-Effekt)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-e-3-1",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Untersuchen Sie, warum ein Lot in Mitteleuropa (geografische Breite rund $50^\\circ$) nicht genau zum Erdmittelpunkt zeigt.",
+       "e": [
+        "auf das Lotgewicht wirken die Gravitationskraft (zum Erdmittelpunkt) und die Fadenkraft",
+        "es läuft mit der Erddrehung auf einem Kreis um die Erdachse mit dem Radius $R_E\\cdot\\cos(50^\\circ)$; die Resultierende muss als Zentripetalkraft zur Achse zeigen, nicht zum Mittelpunkt",
+        "deshalb können Faden- und Gravitationskraft nicht genau entgegengesetzt sein: Das Lot ist leicht zum Äquator hin ausgelenkt",
+        "Größe: $a_Z=\\omega^2\\cdot R_E\\cdot\\cos(50^\\circ)\\approx0{,}022\\,\\mathrm{m/s^2}$, davon quer zur Lotrichtung $\\approx0{,}017\\,\\mathrm{m/s^2}$, Winkel $\\approx\\frac{0{,}017}{9{,}81}\\approx1{,}7\\cdot10^{-3}$, also rund $0{,}1^\\circ$",
+        "zusammen mit der Abplattung der Erde weicht die Lotrichtung in mittleren Breiten um rund $0{,}2^\\circ$ von der Richtung zum Erdmittelpunkt ab"
+       ]
+      },
+      {
+       "id": "g4-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Zentripetalkraft auf den Mond ist die Kraft, mit der der Mond die Erde anzieht.“",
+       "e": [
+        "falsch: Die Zentripetalkraft auf den Mond muss am Mond angreifen; es ist die Gravitationskraft der Erde auf den Mond",
+        "die genannte Kraft greift an der Erde an – sie ist der Wechselwirkungspartner, gleich groß und entgegengesetzt",
+        "sie hat trotzdem eine Rolle: Sie ist die Zentripetalkraft für die Erde, die einen kleinen Kreis um den gemeinsamen Schwerpunkt beschreibt (rund 4700 km vom Erdmittelpunkt)",
+        "Zentripetalkraft und die Kraft, die sie liefert, sind immer dieselbe Kraft am selben Körper"
+       ]
+      },
+      {
+       "id": "g4-e-3-3",
+       "art": "Modelle vergleichen",
+       "k": "K",
+       "f": "Vergleichen Sie zwei Erklärungen für die Schwerelosigkeit im Parabelflug: freier Fall auf einer Wurfparabel und Flug über eine Kuppe, bei der die Gewichtskraft allein die Zentripetalkraft liefert.",
+       "e": [
+        "beide beschreiben dasselbe: Auf die Passagiere wirkt nur die Gewichtskraft, der Sitz übt keine Kraft aus",
+        "Kuppenbild: im Scheitel $\\frac{m\\cdot v^2}{r}=m\\cdot g$, also $r=\\frac{v^2}{g}$; bei $150\\,\\mathrm{m/s}$ rund $2{,}3\\,\\mathrm{km}$",
+        "Wurfbild: Die Beschleunigung ist während der ganzen Phase $g$ nach unten; die Wurfparabel hat im Scheitel genau diesen Krümmungsradius",
+        "das Kuppenbild gilt streng nur im Scheitel, wo die Kraft senkrecht zur Bahn steht, das Wurfbild für die ganze schwerelose Phase"
+       ]
+      },
+      {
+       "id": "g4-e-3-4",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie den Vergleich: „Ein Satellit wird von der Gravitation auf seiner Bahn gehalten wie ein Stein, den man an einer Schnur im Kreis schleudert.“",
+       "e": [
+        "passend: In beiden Fällen liefert eine zum Zentrum gerichtete Kraft die Zentripetalkraft; fällt sie weg, fliegt der Körper tangential weiter",
+        "Unterschied: Die Schnurkraft passt sich der Geschwindigkeit an, jede Geschwindigkeit ist auf demselben Kreis möglich; die Gravitationskraft ist durch den Abstand festgelegt, auf einem Kreis passt nur eine Geschwindigkeit",
+        "die Schnur hält einen festen Radius und kann nur ziehen; bei zu großer oder zu kleiner Geschwindigkeit wird die Satellitenbahn zur Ellipse",
+        "die Schnur greift an einer Stelle an, die Gravitation an jedem Teilchen: Deshalb schweben Astronauten im Satelliten, der Stein dagegen wird gespannt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Arbeit und Energieerhaltung",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "g5-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie am Beispiel eines Steins, der hochgehoben wird und danach wieder herunterfällt, welche Arbeit die Gewichtskraft jeweils an ihm verrichtet.",
+       "e": [
+        "beim Fallen um $h$ zeigen Gewichtskraft und Weg in dieselbe Richtung: $W_G=+m\\cdot g\\cdot h$, die kinetische Energie nimmt um diesen Betrag zu",
+        "beim Hochheben zeigt der Weg gegen die Gewichtskraft: $W_G=-m\\cdot g\\cdot h$; die Hubarbeit $+m\\cdot g\\cdot h$ verrichtet die Hand",
+        "die potenzielle Energie ändert sich jeweils um das Negative der Arbeit der Gewichtskraft: $\\Delta E_{Pot}=-W_G$"
+       ]
+      },
+      {
+       "id": "g5-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Beim Spannen eines Bogens steigt die nötige Kraft gleichmäßig von $0$ auf $200\\,\\mathrm{N}$, während die Sehne $0{,}50\\,\\mathrm{m}$ zurückgezogen wird. Bestimmen Sie die Spannarbeit.",
+       "e": [
+        "die Kraft ist nicht konstant; $W=F\\cdot s$ mit $200\\,\\mathrm{N}$ wäre zu groß",
+        "Arbeit ist die Fläche unter dem Graphen im $s$-$F$-Diagramm, hier ein Dreieck: $W=\\frac{1}{2}\\cdot0{,}50\\,\\mathrm{m}\\cdot200\\,\\mathrm{N}=50\\,\\mathrm{J}$",
+        "gleichwertig: mittlere Kraft $100\\,\\mathrm{N}$ mal Weg",
+        "die Flächenmethode funktioniert für jeden Kraftverlauf, z. B. auch für eine Kraft, die mit dem Abstand abnimmt"
+       ],
+       "fv": "$W=200\\,\\mathrm{N}\\cdot0{,}50\\,\\mathrm{m}=100\\,\\mathrm{J}$ – mit der Endkraft gerechnet."
+      },
+      {
+       "id": "g5-e-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Eine Bergsteigerin ($60\\,\\mathrm{kg}$) steigt von Meereshöhe auf den Gipfel des Mount Everest ($8849\\,\\mathrm{m}$). Vergleichen Sie die nötige Hubarbeit mit dem Energiegehalt einer Tafel Schokolade ($2{,}3\\,\\mathrm{MJ}$).",
+       "e": [
+        "$W=m\\cdot g\\cdot h=60\\,\\mathrm{kg}\\cdot9{,}81\\,\\mathrm{N/kg}\\cdot8849\\,\\mathrm{m}\\approx5{,}2\\,\\mathrm{MJ}$",
+        "das entspricht nur gut zwei Tafeln Schokolade",
+        "tatsächlich braucht sie ein Vielfaches: Muskeln wandeln höchstens etwa ein Viertel der Nahrungsenergie in mechanische Arbeit um, dazu kommen Grundumsatz, Kälte und Gepäck",
+        "$m\\cdot g\\cdot h$ ist hier zulässig: In $8{,}8\\,\\mathrm{km}$ Höhe ist die Gewichtskraft nur um $0{,}3\\,\\%$ kleiner"
+       ]
+      },
+      {
+       "id": "g5-e-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie für einen senkrecht hochgeworfenen Ball die potenzielle, die kinetische und die Gesamtenergie in Abhängigkeit von der Höhe $h$ (ohne Luftwiderstand).",
+       "e": [
+        "$E_{Pot}=m\\cdot g\\cdot h$: Ursprungsgerade (Nullniveau Abwurfhöhe)",
+        "$E_{ges}$: waagerechte Gerade",
+        "$E_{kin}=E_{ges}-E_{Pot}$: fallende Gerade, null in der Steighöhe; derselbe Graph gilt für Aufstieg und Fall",
+        "für jede Höhe ist $E_{kin}$ der Abstand zwischen der $E_{Pot}$-Geraden und der $E_{ges}$-Geraden"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Mitschüler sagt: „Ein Aufzug, der eine Last aus der Ruhe anhebt und oben wieder abbremst, verrichtet mehr Arbeit als $m\\cdot g\\cdot h$, weil er beim Anfahren eine größere Kraft braucht.“ Nehmen Sie Stellung.",
+       "e": [
+        "beim Anfahren ist die Seilkraft größer als $m\\cdot g$; die zusätzliche Arbeit steckt danach als kinetische Energie in der Last",
+        "beim Abbremsen ist die Seilkraft kleiner als $m\\cdot g$: Die kinetische Energie wird wieder abgegeben und hilft beim Heben",
+        "insgesamt (von Ruhe zu Ruhe) verrichtet das Seil genau $m\\cdot g\\cdot h$; übrig bleibt nur die Zunahme der potenziellen Energie",
+        "mehr Energie braucht der Motor nur wegen Reibung und Wirkungsgrad"
+       ]
+      },
+      {
+       "id": "g5-e-2-2",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Eine Schülerin springt aus dem Stand $0{,}5\\,\\mathrm{m}$ hoch (Anstieg ihres Schwerpunkts). Schätzen Sie ab, wie hoch sie mit derselben Absprunggeschwindigkeit auf dem Mond ($g_M=1{,}62\\,\\mathrm{N/kg}$) springen würde.",
+       "e": [
+        "gleiche Absprunggeschwindigkeit, gleiche kinetische Energie: $\\frac{1}{2}\\cdot m\\cdot v^2=m\\cdot g\\cdot h$, also $h=\\frac{v^2}{2\\cdot g}$, umgekehrt proportional zu $g$",
+        "$h_M=0{,}5\\,\\mathrm{m}\\cdot\\frac{9{,}81}{1{,}62}\\approx3\\,\\mathrm{m}$",
+        "Modellannahmen: dieselbe Beinarbeit beim Absprung (auf dem Mond bleibt sogar etwas mehr für die Bewegung übrig), kein Raumanzug; mit Anzug, der etwa so viel Masse hat wie sie selbst, deutlich weniger"
+       ]
+      },
+      {
+       "id": "g5-e-2-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Ball wird senkrecht hochgeworfen und in Abwurfhöhe wieder gefangen. Beurteilen Sie die Aussage: „Die Gewichtskraft hat dabei insgesamt Arbeit verrichtet, denn sie hat die ganze Zeit gewirkt.“",
+       "e": [
+        "ohne Luftwiderstand falsch: Beim Aufstieg verrichtet die Gewichtskraft $-m\\cdot g\\cdot h$, beim Fall $+m\\cdot g\\cdot h$, zusammen null",
+        "passend dazu kommt der Ball mit derselben Geschwindigkeit wieder an",
+        "das gilt für die Gewichtskraft auf jedem geschlossenen Weg; nur deshalb kann man ihr eine potenzielle Energie zuordnen, die allein von der Höhe abhängt",
+        "die Luftreibung verrichtet dagegen auf beiden Teilstrecken negative Arbeit: Der Ball kommt langsamer zurück"
+       ]
+      },
+      {
+       "id": "g5-e-2-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Meteorit trifft mit $20\\,\\mathrm{km/s}$ auf die Erde. Vergleichen Sie seine kinetische Energie pro Kilogramm mit der Energie, die $1\\,\\mathrm{kg}$ Sprengstoff (TNT) freisetzt ($4{,}2\\,\\mathrm{MJ}$).",
+       "e": [
+        "pro Kilogramm: $\\frac{E_{kin}}{m}=\\frac{1}{2}\\cdot v^2=\\frac{1}{2}\\cdot(2{,}0\\cdot10^{4}\\,\\mathrm{m/s})^2=2{,}0\\cdot10^{8}\\,\\mathrm{J/kg}$",
+        "rund 48-mal so viel wie TNT ($4{,}2\\cdot10^{6}\\,\\mathrm{J/kg}$)",
+        "die Masse kürzt sich: Die Energie pro Kilogramm hängt nur von der Geschwindigkeit ab; ein Einschlag wirkt wie die Explosion der etwa 50-fachen Masse Sprengstoff"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Zeigen Sie mit den Bewegungsgesetzen des freien Falls, dass $E_{kin}+E_{Pot}$ für einen aus der Ruhe fallenden Körper konstant bleibt.",
+       "e": [
+        "Start in der Höhe $h_0$: nach der Zeit $t$ gilt $v=g\\cdot t$ und $h=h_0-\\frac{1}{2}\\cdot g\\cdot t^2$",
+        "$E_{kin}=\\frac{1}{2}\\cdot m\\cdot g^2\\cdot t^2$ und $E_{Pot}=m\\cdot g\\cdot h_0-\\frac{1}{2}\\cdot m\\cdot g^2\\cdot t^2$",
+        "Summe: $m\\cdot g\\cdot h_0$, unabhängig von $t$",
+        "hier folgt die Energieerhaltung aus den Bewegungsgesetzen; ihr Nutzen liegt darin, dass sie auch dort gilt, wo man die Bewegung nicht im Einzelnen kennt (Rutsche, Pendel)"
+       ]
+      },
+      {
+       "id": "g5-e-3-2",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Stein auf einem Turm besitzt potenzielle Energie.“",
+       "e": [
+        "vereinfacht: Die potenzielle Energie gehört nicht dem Stein allein, sondern dem System Stein–Erde; sie steckt in der Anordnung zweier Körper, die sich gegenseitig anziehen",
+        "beim Fallen bewegen sich streng genommen beide aufeinander zu; weil die Erde so viel Masse hat, erhält praktisch nur der Stein kinetische Energie",
+        "fern aller Himmelskörper hätte der Stein keine potenzielle Energie der Lage",
+        "der Zahlenwert hängt vom gewählten Nullniveau ab; physikalisch bedeutsam sind nur Änderungen"
+       ]
+      },
+      {
+       "id": "g5-e-3-3",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Wer einen schweren Koffer $1\\,\\mathrm{km}$ weit waagerecht trägt, verrichtet nach $W=F\\cdot s$ keine Arbeit am Koffer, wird aber trotzdem müde. Beurteilen Sie diesen Widerspruch.",
+       "e": [
+        "physikalisch richtig: Die Haltekraft zeigt nach oben, der Weg waagerecht; am Koffer wird keine Arbeit verrichtet, seine Energie ändert sich nicht",
+        "der Körper setzt trotzdem Energie um: Muskeln halten eine Kraft nur, indem Muskelfasern ständig neu kontrahieren; die Energie wird zu Wärme",
+        "dazu kommen kleine Auf-und-ab-Bewegungen bei jedem Schritt",
+        "$W=F\\cdot s$ beschreibt die an einem Körper verrichtete Arbeit, nicht den Energiebedarf dessen, der die Kraft aufbringt – ein Regal hält den Koffer ohne jeden Energieumsatz"
+       ]
+      },
+      {
+       "id": "g5-e-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Beurteilen Sie die Aussage: „Arbeit und Energie sind dasselbe – beide werden in Joule gemessen.“",
+       "e": [
+        "falsch, trotz gleicher Einheit: Energie beschreibt einen Zustand eines Körpers oder Systems, Arbeit einen Vorgang, bei dem eine Kraft längs eines Weges Energie überträgt",
+        "Arbeit ist die übertragene Energiemenge: Hubarbeit erhöht die potenzielle Energie, Beschleunigungsarbeit die kinetische",
+        "Energie kann auch ohne Arbeit übertragen werden, etwa durch Wärme oder Strahlung",
+        "Vergleich: Kontostand (Energie) und Überweisung (Arbeit) haben dieselbe Einheit, sind aber verschiedene Größen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Bahnen am Himmel",
+   "titel": "Astronomische Grundgrößen",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c1-e-1-1",
+       "art": "Fehleranalyse",
+       "k": "FW",
+       "f": "Ein Mitschüler sagt: „Das Lichtjahr ist eine Zeiteinheit für sehr lange Zeiträume.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Das Lichtjahr ist eine Länge – die Strecke, die Licht im Vakuum in einem Jahr zurücklegt",
+        "$1\\,\\mathrm{Lj}=c\\cdot1\\,\\text{Jahr}=2{,}998\\cdot10^8\\,\\mathrm{m/s}\\cdot3{,}156\\cdot10^7\\,\\mathrm{s}\\approx9{,}46\\cdot10^{15}\\,\\mathrm{m}$, rund $63\\,000\\,\\mathrm{AE}$",
+        "„Jahr“ steckt nur in der Definition; eine Entfernung in Lichtjahren sagt zugleich, wie lange das Licht, das wir sehen, unterwegs war"
+       ],
+       "fv": "Das Lichtjahr wird als Zeitspanne verstanden."
+      },
+      {
+       "id": "c1-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie eine Ellipsenbahn um die Sonne und tragen Sie große Halbachse $a$, kleine Halbachse $b$, lineare Exzentrizität $e$ sowie Perihel- und Aphelabstand ein.",
+       "e": [
+        "Sonne in einem Brennpunkt, nicht im Mittelpunkt $M$; $e$ ist der Abstand von $M$ zum Brennpunkt",
+        "$a$ reicht von $M$ bis zum Scheitel auf der langen Achse, $b$ von $M$ bis zum Scheitel auf der kurzen Achse",
+        "Perihelabstand $r_P=a-e$, Aphelabstand $r_A=a+e$, also $a=\\frac{r_P+r_A}{2}$",
+        "numerische Exzentrizität $\\varepsilon=\\frac{e}{a}$; beim Kreis ist $e=0$ und $a=b=r$"
+       ]
+      },
+      {
+       "id": "c1-e-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Funksignale der Raumsonde Voyager 1 sind derzeit fast einen Tag ($23{,}5\\,\\mathrm{h}$) bis zur Erde unterwegs. Ordnen Sie ihre Entfernung ein, indem Sie sie in AE und in Lichtjahren angeben.",
+       "e": [
+        "$s=c\\cdot t=3{,}00\\cdot10^8\\,\\mathrm{m/s}\\cdot8{,}46\\cdot10^4\\,\\mathrm{s}\\approx2{,}54\\cdot10^{13}\\,\\mathrm{m}$",
+        "$\\approx170\\,\\mathrm{AE}$ – mehr als fünfmal so weit wie Neptun ($30\\,\\mathrm{AE}$)",
+        "aber nur $\\approx0{,}0027\\,\\mathrm{Lj}$: Der nächste Stern Proxima Centauri ($4{,}24\\,\\mathrm{Lj}$) ist rund 1600-mal so weit entfernt",
+        "AE eignet sich für das Sonnensystem, Lichtjahre für Abstände zwischen Sternen"
+       ]
+      },
+      {
+       "id": "c1-e-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie die Bedeutung der numerischen Exzentrizität am Vergleich der Erdbahn ($\\varepsilon=0{,}017$) mit der Bahn des Kometen Halley ($\\varepsilon=0{,}967$).",
+       "e": [
+        "$\\varepsilon=\\frac{e}{a}$ gibt an, wie weit die Sonne im Verhältnis zur großen Halbachse vom Mittelpunkt der Bahn entfernt ist; für Ellipsen gilt $0\\le\\varepsilon<1$, $\\varepsilon=0$ ist der Kreis",
+        "Erde: Die Sonne liegt nur $1{,}7\\,\\%$ von $a$ neben dem Mittelpunkt – die Bahn ist fast ein Kreis",
+        "Halley: Der Brennpunkt liegt fast am Bahnende, die Bahn ist stark gestreckt; $\\frac{r_A}{r_P}=\\frac{1+\\varepsilon}{1-\\varepsilon}\\approx60$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "In einem Buch ist die Erdbahn als deutlich gestreckte Ellipse gezeichnet. Beurteilen Sie diese Darstellung mithilfe der Exzentrizität $\\varepsilon=0{,}0167$.",
+       "e": [
+        "irreführend: Zeichnet man $a=10\\,\\mathrm{cm}$, liegt die Sonne nur $e=\\varepsilon\\cdot a\\approx1{,}7\\,\\mathrm{mm}$ neben dem Mittelpunkt",
+        "$b=\\sqrt{a^2-e^2}\\approx9{,}9986\\,\\mathrm{cm}$ – die Halbachsen unterscheiden sich um $0{,}014\\,\\mathrm{mm}$, weniger als eine Strichbreite",
+        "maßstäblich ist die Erdbahn ein Kreis mit leicht außermittiger Sonne; gestreckte Bilder zeigen nur das Prinzip der Ellipse"
+       ]
+      },
+      {
+       "id": "c1-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für Merkur ($a=0{,}387\\,\\mathrm{AE}$, $\\varepsilon=0{,}206$) berechnet eine Schülerin den Perihelabstand als $r_P=a-\\varepsilon=0{,}181\\,\\mathrm{AE}$. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: $\\varepsilon$ ist ein Verhältnis ohne Einheit und darf nicht von einer Länge abgezogen werden (Einheitenprobe)",
+        "richtig: $e=\\varepsilon\\cdot a\\approx0{,}080\\,\\mathrm{AE}$, also $r_P=a-e=a\\cdot(1-\\varepsilon)\\approx0{,}307\\,\\mathrm{AE}$",
+        "entsprechend $r_A=a\\cdot(1+\\varepsilon)\\approx0{,}467\\,\\mathrm{AE}$"
+       ]
+      },
+      {
+       "id": "c1-e-2-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Komet hat den Perihelabstand $0{,}50\\,\\mathrm{AE}$ und die numerische Exzentrizität $\\varepsilon=0{,}80$. Bestimmen Sie seinen Aphelabstand.",
+       "e": [
+        "$r_A=4{,}5\\,\\mathrm{AE}$",
+        "aus $r_P=a\\cdot(1-\\varepsilon)$ folgt $a=\\frac{0{,}50\\,\\mathrm{AE}}{0{,}20}=2{,}5\\,\\mathrm{AE}$",
+        "$r_A=a\\cdot(1+\\varepsilon)=2{,}5\\,\\mathrm{AE}\\cdot1{,}8=4{,}5\\,\\mathrm{AE}$, ebenso $r_A=2a-r_P$",
+        "Kontrolle: $\\frac{r_A-r_P}{r_A+r_P}=\\frac{4{,}0}{5{,}0}=0{,}80$"
+       ]
+      },
+      {
+       "id": "c1-e-2-4",
+       "art": "Modell beurteilen",
+       "k": "K",
+       "f": "Ein Kurs baut auf dem Schulhof ein Modell des Sonnensystems, in dem $1\\,\\mathrm{AE}$ genau $10\\,\\mathrm{m}$ entspricht. Beurteilen Sie, ob auch der nächste Stern Proxima Centauri ($4{,}24\\,\\mathrm{Lj}$) ins Modell passt.",
+       "e": [
+        "nein: $4{,}24\\,\\mathrm{Lj}\\approx2{,}68\\cdot10^5\\,\\mathrm{AE}$, im Modell also rund $2700\\,\\mathrm{km}$ – quer durch Europa",
+        "Erde $10\\,\\mathrm{m}$, Neptun ($30{,}1\\,\\mathrm{AE}$) nur $301\\,\\mathrm{m}$ von der Modellsonne entfernt",
+        "Sterne sind im Vergleich zu Planetenabständen extrem weit entfernt; deshalb nutzt man im Sonnensystem AE, zwischen Sternen Lichtjahre"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Erklärung: „Im Sommer ist es bei uns warm, weil die Erde auf ihrer Ellipsenbahn dann der Sonne näher ist.“",
+       "e": [
+        "falsch: Die Erde ist Anfang Januar im Perihel, also im Nordwinter der Sonne am nächsten",
+        "$\\frac{r_A}{r_P}=\\frac{1+\\varepsilon}{1-\\varepsilon}\\approx1{,}034$; die Bestrahlung ($\\sim\\frac{1}{r^2}$) schwankt nur um etwa $7\\,\\%$",
+        "Gegenargument: Nord- und Südhalbkugel haben zur selben Zeit entgegengesetzte Jahreszeiten",
+        "Ursache ist die Neigung der Erdachse (Einfallswinkel des Sonnenlichts und Tageslänge)"
+       ],
+       "fv": "Die Jahreszeiten werden mit dem wechselnden Sonnenabstand erklärt."
+      },
+      {
+       "id": "c1-e-3-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Bei fester großer Halbachse $a$ wird die numerische Exzentrizität einer Bahn immer näher an $1$ gebracht. Beschreiben Sie, wie sich die Bahn dabei verändert.",
+       "e": [
+        "$r_P=a\\cdot(1-\\varepsilon)\\to0$ und $r_A=a\\cdot(1+\\varepsilon)\\to2a$: Der Körper kommt der Sonne immer näher und entfernt sich bis fast $2a$",
+        "$b=\\sqrt{a^2-e^2}=a\\cdot\\sqrt{1-\\varepsilon^2}\\to0$: Die Ellipse wird zu einer immer schmaleren, fast geraden Strecke von der Sonne bis $2a$",
+        "real endet das vorher: Der Körper würde die Sonnenoberfläche treffen",
+        "die Umlaufdauer bleibt dabei nach Kepler 3 gleich, weil sie nur von $a$ abhängt"
+       ]
+      },
+      {
+       "id": "c1-e-3-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Marsrover kann nicht in Echtzeit von der Erde aus gesteuert werden. Schätzen Sie ab, zwischen welchen Werten die Laufzeit eines Funksignals zum Mars schwankt (Mars: $a=1{,}52\\,\\mathrm{AE}$, $\\varepsilon=0{,}093$; Erdbahn als Kreis).",
+       "e": [
+        "etwa $3$ bis $22$ Minuten",
+        "kleinster Abstand: Mars im Perihel ($r_P=1{,}52\\,\\mathrm{AE}\\cdot0{,}907\\approx1{,}38\\,\\mathrm{AE}$), Erde auf derselben Seite: $0{,}38\\,\\mathrm{AE}$, $t\\approx3{,}1\\,\\mathrm{min}$",
+        "größter Abstand: Mars im Aphel ($r_A\\approx1{,}66\\,\\mathrm{AE}$) auf der anderen Seite der Sonne: $2{,}66\\,\\mathrm{AE}$, $t\\approx22\\,\\mathrm{min}$",
+        "Signal hin und Antwort zurück dauern mindestens gut $6\\,\\mathrm{min}$ – der Rover muss selbstständig fahren"
+       ]
+      },
+      {
+       "id": "c1-e-3-4",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Je größer die große Halbachse einer Bahn ist, desto weiter entfernt sich der Körper höchstens von der Sonne.“",
+       "e": [
+        "als allgemeine Regel falsch: Der größte Abstand $r_A=a\\cdot(1+\\varepsilon)$ hängt auch von $\\varepsilon$ ab",
+        "Gegenbeispiel: Kreisbahn mit $a=2{,}0\\,\\mathrm{AE}$ hat $r_A=2{,}0\\,\\mathrm{AE}$, eine Bahn mit $a=1{,}5\\,\\mathrm{AE}$ und $\\varepsilon=0{,}6$ dagegen $r_A=2{,}4\\,\\mathrm{AE}$",
+        "richtig ist nur $a\\le r_A<2a$; bei gleicher Exzentrizität stimmt die Aussage"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Bahnen am Himmel",
+   "titel": "Kepler’sche Gesetze",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c2-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, welche Aussage jedes der drei Kepler’schen Gesetze über die Bewegung eines Planeten macht.",
+       "e": [
+        "1. Gesetz (Bahnform): Planeten bewegen sich auf Ellipsen, die Sonne steht in einem Brennpunkt",
+        "2. Gesetz (Tempo auf der Bahn): Der Fahrstrahl Sonne–Planet überstreicht in gleichen Zeiten gleich große Flächen – nahe der Sonne ist der Planet schneller, fern langsamer",
+        "3. Gesetz (Vergleich der Bahnen): $\\frac{T^2}{a^3}$ ist für alle Körper um denselben Zentralkörper gleich"
+       ]
+      },
+      {
+       "id": "c2-e-1-2",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Ein Kleinplanet umläuft die Sonne in $8{,}0$ Jahren. Bestimmen Sie die große Halbachse seiner Bahn.",
+       "e": [
+        "$a=4{,}0\\,\\mathrm{AE}$",
+        "Kepler 3 mit der Erde als Vergleichskörper: $\\frac{a^3}{(1\\,\\mathrm{AE})^3}=\\frac{T^2}{(1\\,\\text{Jahr})^2}=64$",
+        "$a=\\sqrt[3]{64}\\,\\mathrm{AE}=4{,}0\\,\\mathrm{AE}$ – zwischen Mars- und Jupiterbahn"
+       ]
+      },
+      {
+       "id": "c2-e-1-3",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "Beschreiben Sie den Graphen, der entsteht, wenn man für die Planeten die Umlaufdauer $T$ über der großen Halbachse $a$ aufträgt.",
+       "e": [
+        "steigend, durch den Ursprung, nach oben gekrümmt: $T\\sim a^{1{,}5}$",
+        "Beispiel: $a=1\\,\\mathrm{AE}$, $4\\,\\mathrm{AE}$, $9\\,\\mathrm{AE}$ ergibt $T=1$, $8$, $27$ Jahre – vierfacher Abstand, achtfache Umlaufdauer",
+        "eine Ursprungsgerade ergibt erst die Auftragung von $T^2$ über $a^3$"
+       ]
+      },
+      {
+       "id": "c2-e-1-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Erläutern Sie, was die drei Kepler’schen Gesetze für eine Kreisbahn aussagen.",
+       "e": [
+        "1.: Der Kreis ist eine Ellipse mit $\\varepsilon=0$, beide Brennpunkte fallen in den Mittelpunkt",
+        "2.: Der Fahrstrahl ist immer gleich lang; gleiche Flächen bedeuten gleiche Bogenlängen in gleichen Zeiten – eine gleichförmige Kreisbewegung",
+        "3.: Mit $a=r$ ist $\\frac{T^2}{r^3}$ für alle Kreisbahnen um denselben Zentralkörper gleich; das folgt auch aus $F_G=F_Z$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Zwei Planeten mit derselben großen Halbachse haben dieselbe Umlaufdauer, auch wenn einer 100-mal so schwer ist wie der andere.“",
+       "e": [
+        "im Rahmen von Kepler 3 richtig: Die Konstante $\\frac{T^2}{a^3}=\\frac{4\\pi^2}{\\gamma\\cdot M}$ hängt nur von der Masse $M$ des Zentralkörpers ab",
+        "die Planetenmasse kürzt sich, weil sie sowohl die Gravitationskraft als auch die Trägheit bestimmt",
+        "genauer steht $M+m$ im Nenner (Mitbewegung der Sonne): Selbst bei Jupiter ($m\\approx\\frac{1}{1000}\\cdot M$) ändert sich $T$ nur um etwa $0{,}05\\,\\%$"
+       ]
+      },
+      {
+       "id": "c2-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler bestimmt den Abstand Erde–Sonne mit Kepler 3 aus der Mondbahn ($r=384\\,000\\,\\mathrm{km}$, $T=27{,}3\\,\\mathrm{d}$) und dem Erdjahr. Er erhält $2{,}2\\cdot10^6\\,\\mathrm{km}$. Nehmen Sie Stellung.",
+       "e": [
+        "Fehler: Kepler 3 vergleicht nur Körper um denselben Zentralkörper; der Mond kreist um die Erde, die Erde um die Sonne",
+        "die Konstante $\\frac{4\\pi^2}{\\gamma\\cdot M}$ ist für die viel schwerere Sonne viel kleiner",
+        "tatsächlich sind es $1{,}5\\cdot10^8\\,\\mathrm{km}$, rund 70-mal so viel wie das Ergebnis"
+       ]
+      },
+      {
+       "id": "c2-e-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Eine Marssonde fliegt antriebslos auf einer halben Ellipse um die Sonne: Das Perihel liegt auf der Erdbahn ($1{,}00\\,\\mathrm{AE}$), das Aphel auf der Marsbahn ($1{,}52\\,\\mathrm{AE}$). Bestimmen Sie die Flugdauer.",
+       "e": [
+        "etwa $258\\,\\mathrm{d}$, gut 8 Monate",
+        "große Halbachse $a=\\frac{1{,}00\\,\\mathrm{AE}+1{,}52\\,\\mathrm{AE}}{2}=1{,}26\\,\\mathrm{AE}$",
+        "Kepler 3 mit der Erde: $T=1\\,\\text{Jahr}\\cdot\\sqrt{1{,}26^3}\\approx1{,}41$ Jahre; der Flug dauert einen halben Umlauf",
+        "Modell: Kreisbahnen für Erde und Mars, nur die Sonne zieht; reale Marsflüge dauern 7 bis 9 Monate"
+       ]
+      },
+      {
+       "id": "c2-e-2-4",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Der Mond umkreist die Erde in $27{,}3\\,\\mathrm{d}$ im Abstand $384\\,000\\,\\mathrm{km}$. Bestimmen Sie daraus den Bahnradius eines Satelliten, der die Erde in einem Tag umrundet.",
+       "e": [
+        "$r\\approx42\\,000\\,\\mathrm{km}$ vom Erdmittelpunkt",
+        "Mond und Satellit haben denselben Zentralkörper: $r=384\\,000\\,\\mathrm{km}\\cdot\\left(\\frac{1\\,\\mathrm{d}}{27{,}3\\,\\mathrm{d}}\\right)^{\\frac{2}{3}}$",
+        "$\\left(\\frac{1}{27{,}3}\\right)^{\\frac{2}{3}}\\approx\\frac{1}{9{,}1}$, also gut ein Neuntel des Mondabstands",
+        "das ist die Bahn geostationärer Satelliten (genauer $42\\,200\\,\\mathrm{km}$, mit dem Sterntag von $23{,}9\\,\\mathrm{h}$)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-e-3-1",
+       "art": "Grenzen der Regel",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Nach dem 2. Kepler’schen Gesetz überstreichen die Fahrstrahlen von Erde und Mars in gleichen Zeiten gleich große Flächen.“",
+       "e": [
+        "falsch: Kepler 2 vergleicht nur verschiedene Abschnitte derselben Bahn",
+        "in Kreisnäherung ist die Fläche pro Zeit $\\frac{\\pi\\cdot a^2}{T}$; mit $T\\sim a^{1{,}5}$ wächst sie wie $\\sqrt{a}$",
+        "Mars ($1{,}52\\,\\mathrm{AE}$) überstreicht pro Zeit etwa $\\sqrt{1{,}52}\\approx1{,}23$-mal so viel Fläche wie die Erde"
+       ]
+      },
+      {
+       "id": "c2-e-3-2",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Zeigen Sie, dass aus dem 3. Kepler’schen Gesetz für Kreisbahnen folgt, dass die Zentripetalbeschleunigung mit $\\frac{1}{r^2}$ abnimmt.",
+       "e": [
+        "$a_Z=\\omega^2\\cdot r=\\frac{4\\pi^2\\cdot r}{T^2}$",
+        "Kepler 3: $T^2=C\\cdot r^3$ mit derselben Konstanten $C$ für alle Körper um den Zentralkörper",
+        "eingesetzt: $a_Z=\\frac{4\\pi^2\\cdot r}{C\\cdot r^3}=\\frac{4\\pi^2}{C}\\cdot\\frac{1}{r^2}$",
+        "so schloss Newton auf eine Kraft $\\sim\\frac{1}{r^2}$, die die Bahnen bestimmt – das Gravitationsgesetz"
+       ]
+      },
+      {
+       "id": "c2-e-3-3",
+       "art": "Modell beurteilen",
+       "k": "FW",
+       "f": "Jupiter hat etwa ein Tausendstel der Sonnenmasse und ist $7{,}8\\cdot10^{11}\\,\\mathrm{m}$ von ihr entfernt; der Sonnenradius beträgt $7{,}0\\cdot10^8\\,\\mathrm{m}$. Beurteilen Sie die Annahme, dass die Sonne ruhend im Brennpunkt der Jupiterbahn steht.",
+       "e": [
+        "genau genommen kreisen Sonne und Jupiter um ihren gemeinsamen Schwerpunkt: $m_S\\cdot r_S=m_J\\cdot r_J$ (gleich große Kräfte, gleiche Umlaufdauer)",
+        "$r_S\\approx\\frac{7{,}8\\cdot10^{11}\\,\\mathrm{m}}{1000}\\approx7{,}8\\cdot10^8\\,\\mathrm{m}$ – der Schwerpunkt liegt knapp außerhalb der Sonne",
+        "die Sonne beschreibt also einen Kreis von gut einem Sonnenradius; für die Jupiterbahn selbst ist das nur eine Abweichung von $0{,}1\\,\\%$, das Modell ist gut",
+        "an diesem Wackeln ihrer Sterne entdeckt man Planeten bei anderen Sternen"
+       ]
+      },
+      {
+       "id": "c2-e-3-4",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Schülerin trägt in Excel für die acht Planeten $T$ über $a$ auf, legt eine lineare Trendlinie an und erhält $R^2=0{,}98$. Sie folgert: „$T$ ist proportional zu $a$.“ Beurteilen Sie die Folgerung.",
+       "e": [
+        "nicht haltbar: $R^2$ nahe 1 zeigt nur, dass eine Gerade grob passt, nicht dass sie das richtige Modell ist",
+        "Warnsignale: Die Trendlinie schneidet die Hochachse bei etwa $-9$ Jahren (negative Umlaufdauer bei $a=0$), und die Punkte liegen systematisch erst über, dann unter, am Ende wieder über der Geraden",
+        "Proportionalität verlangt eine Ursprungsgerade; prüfen z. B. über $\\frac{T}{a}$ (nicht konstant) oder über $T^2$ gegen $a^3$ (Ursprungsgerade)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Gravitationskraft",
+   "titel": "Gravitationsgesetz",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c3-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was im Gravitationsgesetz $F_G=\\gamma\\cdot\\frac{m_1\\cdot m_2}{r^2}$ mit $r$ gemeint ist und für welche Körper das Gesetz in dieser Form gilt.",
+       "e": [
+        "$r$ ist der Abstand der Mittelpunkte, nicht der Abstand der Oberflächen",
+        "streng gilt das Gesetz für punktförmige Körper und für Kugeln mit kugelsymmetrischer Massenverteilung (Planeten und Sterne näherungsweise)",
+        "für ausgedehnte, unregelmäßige Körper dicht beieinander (zwei Menschen, zwei Autos) liefert es nur eine Abschätzung",
+        "$\\gamma=6{,}67\\cdot10^{-11}\\,\\frac{\\mathrm{m^3}}{\\mathrm{kg}\\cdot\\mathrm{s^2}}$ ist eine Naturkonstante, für alle Körper gleich"
+       ]
+      },
+      {
+       "id": "c3-e-1-2",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Schätzen Sie die Gravitationskraft zwischen zwei Personen mit je $70\\,\\mathrm{kg}$ ab, die $1\\,\\mathrm{m}$ voneinander entfernt sitzen.",
+       "e": [
+        "$F_G=6{,}67\\cdot10^{-11}\\cdot\\frac{70\\cdot70}{1^2}\\,\\mathrm{N}\\approx3\\cdot10^{-7}\\,\\mathrm{N}$",
+        "so groß ist die Gewichtskraft eines Körpers von etwa $0{,}03\\,\\mathrm{mg}$, etwa eines Staubkorns",
+        "die Kraft geht neben Reibung und anderen Kräften völlig unter – merklich wird Gravitation erst bei riesigen Massen"
+       ]
+      },
+      {
+       "id": "c3-e-1-3",
+       "art": "Umkehrung",
+       "k": "FW",
+       "f": "Der Abstand zweier Kugeln wird verdoppelt. Geben Sie an, wie man die Massen ändern muss, damit die Gravitationskraft gleich bleibt.",
+       "e": [
+        "das Produkt $m_1\\cdot m_2$ muss vervierfacht werden",
+        "der doppelte Abstand allein ergibt $\\frac{1}{2^2}=\\frac{1}{4}$ der Kraft",
+        "z. B. beide Massen verdoppeln oder eine Masse vervierfachen"
+       ]
+      },
+      {
+       "id": "c3-e-1-4",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Vergleichen Sie das Gravitationsgesetz mit dem Coulomb’schen Gesetz $F_C=\\frac{1}{4\\pi\\varepsilon_0}\\cdot\\frac{q_1\\cdot q_2}{r^2}$.",
+       "e": [
+        "gemeinsam: Die Kraft ist proportional zum Produkt der Massen bzw. Ladungen und antiproportional zu $r^2$; beide wirken ohne Berührung und werden mit Feldern beschrieben",
+        "Gravitation wirkt immer anziehend (Massen sind positiv), die elektrische Kraft anziehend oder abstoßend (Ladungen beider Vorzeichen)",
+        "Gravitation wirkt auf alle Körper mit Masse, die elektrische Kraft nur auf geladene",
+        "Stärke: $\\gamma$ ist winzig, $\\frac{1}{4\\pi\\varepsilon_0}\\approx9\\cdot10^9\\,\\frac{\\mathrm{N\\,m^2}}{\\mathrm{C^2}}$ riesig"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Eine Schülerin berechnet die Gravitationskraft zwischen Erde und Mond mit $r=3{,}84\\cdot10^5$ und erhält $2\\cdot10^{26}\\,\\mathrm{N}$. Nehmen Sie Stellung.",
+       "e": [
+        "Fehler: Abstand in km statt in m eingesetzt",
+        "weil $r$ im Quadrat im Nenner steht, ist das Ergebnis um den Faktor $(10^3)^2=10^6$ zu groß",
+        "richtig: $F_G=6{,}67\\cdot10^{-11}\\cdot\\frac{5{,}97\\cdot10^{24}\\cdot7{,}35\\cdot10^{22}}{(3{,}84\\cdot10^8)^2}\\,\\mathrm{N}\\approx2{,}0\\cdot10^{20}\\,\\mathrm{N}$",
+        "Abhilfe: vor dem Einsetzen in SI-Einheiten umrechnen bzw. Einheiten mitrechnen"
+       ]
+      },
+      {
+       "id": "c3-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "EG",
+       "f": "Bestimmen Sie die Masse der Erde aus dem Ortsfaktor $g=9{,}81\\,\\mathrm{N/kg}$ und dem Erdradius $6370\\,\\mathrm{km}$.",
+       "e": [
+        "$m_E\\approx5{,}97\\cdot10^{24}\\,\\mathrm{kg}$",
+        "die Gewichtskraft ist die Gravitationskraft der Erde: $m\\cdot g=\\gamma\\cdot\\frac{m_E\\cdot m}{R_E^2}$, also $m_E=\\frac{g\\cdot R_E^2}{\\gamma}$",
+        "$m_E=\\frac{9{,}81\\cdot(6{,}37\\cdot10^6)^2}{6{,}67\\cdot10^{-11}}\\,\\mathrm{kg}$",
+        "entscheidend ist $\\gamma$: Erst als Cavendish 1798 die Anziehung zwischen Bleikugeln maß, konnte man die Erde „wiegen“"
+       ]
+      },
+      {
+       "id": "c3-e-2-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Cavendish maß die Anziehung zwischen einer großen ($158\\,\\mathrm{kg}$) und einer kleinen Bleikugel ($0{,}73\\,\\mathrm{kg}$) im Abstand $23\\,\\mathrm{cm}$ mit einer Drehwaage. Begründen Sie, warum ein Federkraftmesser dafür nicht taugt.",
+       "e": [
+        "die Kraft beträgt nur $F_G\\approx1{,}5\\cdot10^{-7}\\,\\mathrm{N}$",
+        "das ist rund ein Fünfzigmillionstel der Gewichtskraft der kleinen Kugel ($7{,}2\\,\\mathrm{N}$); ein Federkraftmesser löst bestenfalls Hundertstel Newton auf",
+        "in der Drehwaage trägt ein dünner Draht die Gewichtskraft; die waagerechte Anziehung verdrillt ihn, und schon winzige Kräfte ergeben eine messbare Drehung (Lichtzeiger)"
+       ]
+      },
+      {
+       "id": "c3-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Astrologe behauptet, der Planet Mars beeinflusse ein Baby bei der Geburt durch seine Gravitation. Beurteilen Sie die Behauptung (Mars: $6{,}4\\cdot10^{23}\\,\\mathrm{kg}$, kleinster Abstand $5{,}6\\cdot10^{10}\\,\\mathrm{m}$).",
+       "e": [
+        "Kraft des Mars auf ein Baby ($3\\,\\mathrm{kg}$): $F\\approx4\\cdot10^{-8}\\,\\mathrm{N}$",
+        "die Hebamme ($70\\,\\mathrm{kg}$, $0{,}5\\,\\mathrm{m}$ entfernt) zieht das Baby mit etwa $6\\cdot10^{-8}\\,\\mathrm{N}$ an – stärker als Mars",
+        "beide Kräfte sind gegen die Gewichtskraft von rund $29\\,\\mathrm{N}$ bedeutungslos; die Behauptung ist physikalisch nicht haltbar"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Sonne zieht den Mond stärker an als die Erde. Eigentlich müsste der Mond deshalb zur Sonne fliegen.“",
+       "e": [
+        "der erste Teil stimmt: $\\frac{F_{Sonne}}{F_{Erde}}=\\frac{m_S}{m_E}\\cdot\\left(\\frac{3{,}84\\cdot10^8\\,\\mathrm{m}}{1{,}50\\cdot10^{11}\\,\\mathrm{m}}\\right)^2\\approx2{,}2$",
+        "die Folgerung ist falsch: Die Anziehung der Sonne liefert die Zentripetalkraft für die Bahn, auf der der Mond gemeinsam mit der Erde um die Sonne läuft",
+        "die Erde lenkt den Mond dabei nur zusätzlich ab; seine Bahn um die Sonne ist eine leicht gewellte, stets zur Sonne hin gekrümmte Kurve",
+        "eine Kraft bestimmt die Änderung der Geschwindigkeit, nicht die Richtung, in die sich ein Körper bewegt"
+       ],
+       "fv": "Ein Körper bewegt sich in Richtung der größten Kraft."
+      },
+      {
+       "id": "c3-e-3-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Die elektrische Kraft zwischen Proton und Elektron ist etwa $10^{39}$-mal so groß wie ihre Gravitationskraft. Erläutern Sie, warum trotzdem die Gravitation die Bewegung von Planeten und Sternen bestimmt.",
+       "e": [
+        "Massen sind immer positiv, ihre Anziehungen addieren sich: Große Körper erzeugen große Gravitationskräfte",
+        "Ladungen gibt es mit beiden Vorzeichen; große Körper sind fast genau neutral, elektrische Anziehung und Abstoßung heben sich auf",
+        "deshalb bestimmt die elektrische Kraft das Geschehen im Kleinen (Atome, Kontakt- und Reibungskräfte), die Gravitation im Großen",
+        "schon ein winziger Ladungsüberschuss erzeugt riesige Kräfte und wird deshalb rasch ausgeglichen"
+       ]
+      },
+      {
+       "id": "c3-e-3-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Für $r\\to0$ wird die Gravitationskraft unendlich groß. Zwei Kugeln, die sich berühren, könnte man deshalb nie mehr trennen.“",
+       "e": [
+        "falsch: $r$ ist der Abstand der Mittelpunkte; berühren sich zwei Kugeln, ist $r=r_1+r_2$, also nicht null",
+        "Beispiel: zwei Bleikugeln mit $10\\,\\mathrm{cm}$ Durchmesser ($m\\approx5{,}9\\,\\mathrm{kg}$) im Mittelpunktsabstand $10\\,\\mathrm{cm}$: $F_G\\approx2\\cdot10^{-7}\\,\\mathrm{N}$",
+        "für $r\\to0$ müssten die Körper ineinanderstecken; dann liegt Masse in allen Richtungen, und das Gesetz für Punktmassen gilt nicht mehr"
+       ]
+      },
+      {
+       "id": "c3-e-3-4",
+       "art": "Grenzen der Regel",
+       "k": "EG",
+       "f": "Beurteilen Sie die Aussage: „Nach dem Gravitationsgesetz fallen alle Körper exakt gleich schnell auf die Erde – auch ein Körper mit der Masse des Mondes.“",
+       "e": [
+        "jeder Körper selbst erfährt $a=\\frac{F_G}{m}=\\gamma\\cdot\\frac{m_E}{r^2}$, unabhängig von seiner Masse",
+        "nach dem Wechselwirkungsprinzip zieht er aber die Erde mit gleich großer Kraft an; sie erhält $a_E=\\gamma\\cdot\\frac{m}{r^2}$",
+        "beide nähern sich mit $a_{rel}=\\gamma\\cdot\\frac{m_E+m}{r^2}$: Ein Körper mit Mondmasse ($\\frac{1}{81}\\cdot m_E$) kommt gut $1\\,\\%$ schneller an",
+        "für Alltagsmassen ist der Unterschied unmessbar klein; dort gilt die Aussage in sehr guter Näherung"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Gravitationskraft",
+   "titel": "Kreisbahnen im Gravitationsfeld",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c4-e-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie man die Bahngeschwindigkeit eines Satelliten auf einer Kreisbahn um die Erde aus dem Bahnradius bestimmt.",
+       "e": [
+        "die Gravitationskraft ist die einzige Kraft und liefert die Zentripetalkraft: $\\gamma\\cdot\\frac{m_E\\cdot m}{r^2}=\\frac{m\\cdot v^2}{r}$",
+        "aufgelöst: $v=\\sqrt{\\frac{\\gamma\\cdot m_E}{r}}$; die Masse des Satelliten kürzt sich",
+        "$r$ ist der Abstand vom Erdmittelpunkt, also Erdradius plus Bahnhöhe",
+        "die Umlaufdauer folgt aus $T=\\frac{2\\pi\\cdot r}{v}$"
+       ]
+      },
+      {
+       "id": "c4-e-1-2",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Bestimmen Sie die Geschwindigkeit, mit der ein Satellit die Erde dicht über der Oberfläche umkreisen müsste (ohne Luftwiderstand).",
+       "e": [
+        "$v=\\sqrt{\\frac{\\gamma\\cdot m_E}{R_E}}\\approx7{,}9\\,\\mathrm{km/s}$",
+        "ebenso $v=\\sqrt{g\\cdot R_E}$, weil $g=\\gamma\\cdot\\frac{m_E}{R_E^2}$",
+        "Umlaufdauer $T=\\frac{2\\pi\\cdot R_E}{v}\\approx84\\,\\mathrm{min}$ – schneller geht es um die Erde nicht",
+        "reale Satelliten fliegen wegen der Luft höher und etwas langsamer"
+       ]
+      },
+      {
+       "id": "c4-e-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Bei der Herleitung von $v=\\sqrt{\\frac{\\gamma\\cdot m_E}{r}}$ kürzt sich die Masse des Satelliten. Erläutern Sie, was das für einen Astronauten bei einem Außeneinsatz an einer Raumstation bedeutet.",
+       "e": [
+        "Astronaut und Station haben auf derselben Bahn dieselbe Geschwindigkeit, obwohl ihre Massen sehr verschieden sind",
+        "der Astronaut bleibt ohne Antrieb neben der Station; die Sicherungsleine muss kaum Kraft aufbringen",
+        "ein Werkzeug, das ihm entgleitet, fliegt ebenfalls mit und entfernt sich nur durch den kleinen Schubs beim Loslassen"
+       ]
+      },
+      {
+       "id": "c4-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Satellit braucht ständig Treibstoff, um auf seiner Kreisbahn zu bleiben.“",
+       "e": [
+        "falsch: Für die Kreisbahn braucht er nur eine Zentripetalkraft, und die liefert die Gravitationskraft der Erde",
+        "in Bahnrichtung wirkt (ohne Luft) keine Kraft; der Betrag der Geschwindigkeit bleibt nach dem Trägheitsprinzip erhalten",
+        "Treibstoff braucht man nur für Bahnänderungen und, in niedrigen Bahnen, gegen die Reibung in der dünnen Restatmosphäre"
+       ],
+       "fv": "Ohne Antrieb müsse ein Satellit langsamer werden und herunterfallen."
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler berechnet die Bahngeschwindigkeit des Mondes mit $v=\\sqrt{\\frac{\\gamma\\cdot m_{Mond}}{r}}$ und erhält $113\\,\\mathrm{m/s}$. Nehmen Sie Stellung.",
+       "e": [
+        "Fehler: Im Ansatz $F_G=F_Z$ kürzt sich die Masse des umlaufenden Körpers; stehen bleibt die Masse des Zentralkörpers, hier der Erde",
+        "richtig: $v=\\sqrt{\\frac{6{,}67\\cdot10^{-11}\\cdot5{,}97\\cdot10^{24}}{3{,}84\\cdot10^8}}\\,\\mathrm{m/s}\\approx1{,}02\\,\\mathrm{km/s}$",
+        "Kontrolle über die Umlaufdauer: $113\\,\\mathrm{m/s}$ ergäbe $T\\approx247\\,\\mathrm{d}$ statt der beobachteten $27{,}3\\,\\mathrm{d}$"
+       ]
+      },
+      {
+       "id": "c4-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Das Weltraumteleskop Hubble umkreist die Erde in $540\\,\\mathrm{km}$ Höhe in $95{,}4\\,\\mathrm{min}$. Bestimmen Sie daraus die Masse der Erde.",
+       "e": [
+        "$m_E\\approx5{,}96\\cdot10^{24}\\,\\mathrm{kg}$",
+        "$F_G=F_Z$ mit $v=\\frac{2\\pi\\cdot r}{T}$ ergibt $m_E=\\frac{4\\pi^2\\cdot r^3}{\\gamma\\cdot T^2}$",
+        "$r=6370\\,\\mathrm{km}+540\\,\\mathrm{km}=6{,}91\\cdot10^6\\,\\mathrm{m}$, $T=5724\\,\\mathrm{s}$",
+        "so bestimmt man die Masse jedes Himmelskörpers, den ein Mond oder eine Sonde umkreist"
+       ]
+      },
+      {
+       "id": "c4-e-2-3",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Die Sonne umkreist das Zentrum der Milchstraße mit etwa $230\\,\\mathrm{km/s}$ im Abstand von $26\\,000\\,\\mathrm{Lj}$. Schätzen Sie die Masse ab, die diese Bahn zusammenhält.",
+       "e": [
+        "$M=\\frac{v^2\\cdot r}{\\gamma}\\approx2\\cdot10^{41}\\,\\mathrm{kg}$, rund $10^{11}$ Sonnenmassen",
+        "Ansatz $F_G=F_Z$ mit $r=26\\,000\\cdot9{,}46\\cdot10^{15}\\,\\mathrm{m}\\approx2{,}5\\cdot10^{20}\\,\\mathrm{m}$",
+        "Modell: Die Masse innerhalb der Sonnenbahn wirkt wie ein Punkt im Zentrum – für eine flache Scheibe aus Sternen nur eine grobe Näherung"
+       ]
+      },
+      {
+       "id": "c4-e-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie, wie die Bahngeschwindigkeit von Satelliten auf Kreisbahnen um die Erde vom Bahnradius abhängt, für $r=R_E$ bis $r=10\\,R_E$.",
+       "e": [
+        "fallende, nach außen immer flacher werdende Kurve: $v\\sim\\frac{1}{\\sqrt{r}}$",
+        "Werte: $7{,}9\\,\\mathrm{km/s}$ bei $R_E$, $5{,}6\\,\\mathrm{km/s}$ bei $2\\,R_E$, $4{,}0\\,\\mathrm{km/s}$ bei $4\\,R_E$, $2{,}5\\,\\mathrm{km/s}$ bei $10\\,R_E$",
+        "äußere Satelliten sind langsamer und haben zugleich einen längeren Weg – ihre Umlaufdauer wächst stark ($T\\sim r^{1{,}5}$)"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Zeigen Sie, dass die kürzestmögliche Umlaufdauer eines Satelliten dicht über einem kugelförmigen Himmelskörper nur von dessen mittlerer Dichte abhängt.",
+       "e": [
+        "Kreisbahn mit $r=R$: $T^2=\\frac{4\\pi^2\\cdot R^3}{\\gamma\\cdot M}$",
+        "mit $M=\\rho\\cdot\\frac{4}{3}\\pi\\cdot R^3$ kürzt sich $R^3$: $T=\\sqrt{\\frac{3\\pi}{\\gamma\\cdot\\rho}}$",
+        "Erde ($\\rho\\approx5510\\,\\mathrm{kg/m^3}$): $84\\,\\mathrm{min}$; Mond ($\\rho\\approx3340\\,\\mathrm{kg/m^3}$): $108\\,\\mathrm{min}$",
+        "ein kleiner Gesteinsbrocken hat dieselbe Mindestumlaufdauer wie ein großer Planet gleicher Dichte"
+       ]
+      },
+      {
+       "id": "c4-e-3-2",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Ein Raumtransporter fliegt auf derselben Kreisbahn wie eine Raumstation, aber $100\\,\\mathrm{km}$ hinter ihr. Sagen Sie begründet voraus, was geschieht, wenn er kurz in Flugrichtung beschleunigt, um aufzuholen.",
+       "e": [
+        "er fällt zurück, statt aufzuholen",
+        "mit größerer Geschwindigkeit reicht die Gravitationskraft nicht mehr als Zentripetalkraft $\\frac{m\\cdot v^2}{r}$: Er steigt auf eine Ellipsenbahn, die weiter nach außen reicht",
+        "größere große Halbachse heißt nach Kepler 3 längere Umlaufdauer; nach einem Umlauf ist er weiter hinter der Station als vorher",
+        "zum Aufholen bremst man dagegen kurz ab: tiefere Bahn, kürzere Umlaufdauer"
+       ]
+      },
+      {
+       "id": "c4-e-3-3",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Die Masse eines Planeten lässt sich mit Bahnrechnungen nur bestimmen, wenn ihn ein Mond oder eine Raumsonde umkreist.“",
+       "e": [
+        "im Kern richtig: In $F_G=F_Z$ kürzt sich die Masse des umlaufenden Körpers; aus Bahndaten folgt nur die Masse des Zentralkörpers",
+        "die Bahn des Planeten um die Sonne liefert deshalb die Sonnenmasse, nicht seine eigene",
+        "ohne Mond nutzt man andere Wirkungen seiner Gravitation: die Ablenkung vorbeifliegender Sonden oder Störungen der Bahnen anderer Planeten (so wurde Neptun gefunden)",
+        "Merkur und Venus haben keine Monde; ihre Massen kennt man genau erst aus Sondenvorbeiflügen"
+       ]
+      },
+      {
+       "id": "c4-e-3-4",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum ein geostationärer Satellit nicht ständig über Hamburg stehen kann.",
+       "e": [
+        "geostationär heißt: Kreisbahn mit der Umlaufdauer der Erddrehung in einer Ebene senkrecht zur Erdachse",
+        "über Hamburg müsste der Mittelpunkt dieses Kreises auf der Erdachse nördlich des Erdmittelpunkts liegen",
+        "die Gravitationskraft zeigt aber immer zum Erdmittelpunkt; sie hätte eine Komponente nach Süden, die den Satelliten aus dieser Bahnebene zieht",
+        "jede Satellitenbahn liegt in einer Ebene durch den Erdmittelpunkt – geostationär geht nur über dem Äquator"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Das Gravitationsfeld",
+   "titel": "Feldmodell",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c5-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, was man unter dem Gravitationsfeld eines Körpers versteht.",
+       "e": [
+        "der Raum um einen Körper mit Masse, in dem auf jeden anderen Körper mit Masse eine Kraft zu ihm hin wirkt – ohne Berührung",
+        "das Feld ist ein Zustand des Raumes, den der Körper erzeugt; es ist auch dort vorhanden, wo sich gerade kein anderer Körper befindet",
+        "jedem Ort sind eine Richtung und eine Stärke zugeordnet; dargestellt mit Feldlinien, beschrieben durch die Feldstärke"
+       ]
+      },
+      {
+       "id": "c5-e-1-2",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, warum man ein Gravitationsfeld mit einem Probekörper kleiner Masse untersucht.",
+       "e": [
+        "der Probekörper macht das Feld durch die Kraft auf ihn nachweisbar",
+        "er erzeugt aber selbst ein Feld und zieht am felderzeugenden Körper; bei kleiner Masse verändert er das zu untersuchende Feld praktisch nicht",
+        "weil die Kraft proportional zur Masse ist, lässt sich das Ergebnis trotzdem auf beliebige Körper übertragen"
+       ]
+      },
+      {
+       "id": "c5-e-1-3",
+       "art": "Modelle vergleichen",
+       "k": "K",
+       "f": "Vergleichen Sie das Gravitationsfeld der Erde mit dem Magnetfeld eines Stabmagneten.",
+       "e": [
+        "gemeinsam: Kraftwirkung ohne Berührung, beschrieben durch ein Feld und dargestellt mit Feldlinien, deren Dichte die Stärke zeigt",
+        "Gravitationsfeld: wirkt auf alle Körper mit Masse, nur anziehend; die Feldlinien kommen von weit außen und enden in der Erde",
+        "Magnetfeld: wirkt nur auf Magnete und magnetisierbare Stoffe, anziehend oder abstoßend; die Feldlinien sind geschlossen und verlaufen außen vom Nord- zum Südpol"
+       ]
+      },
+      {
+       "id": "c5-e-1-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Gravitationsfeld der Erde hört dort auf, wo die Atmosphäre endet.“",
+       "e": [
+        "falsch: Das Feld reicht beliebig weit, es wird nur schwächer ($\\sim\\frac{1}{r^2}$)",
+        "in $100\\,\\mathrm{km}$ Höhe beträgt die Feldstärke noch rund $97\\,\\%$ des Werts am Boden",
+        "das Erdfeld hält auch den Mond in $384\\,000\\,\\mathrm{km}$ Entfernung auf seiner Bahn"
+       ],
+       "fv": "Gravitation wird an die Luft bzw. die Atmosphäre geknüpft."
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "B",
+       "f": "Zwischen Erde und Mond gibt es einen Punkt N, in dem die Feldstärke null ist. Ein Schüler folgert: „Dort gibt es kein Gravitationsfeld.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: In N sind beide Felder vorhanden; sie sind gleich stark und entgegengesetzt gerichtet",
+        "Felder überlagern sich: Die Feldstärken addieren sich als Vektoren, ihre Summe ist in N null",
+        "schon wenig neben N überwiegt eines der beiden Felder – N ist ein besonderer Punkt im Feld, keine Lücke"
+       ]
+      },
+      {
+       "id": "c5-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein geriebener Luftballon zieht Papierschnipsel an. Übertragen Sie das Feldmodell der Gravitation auf diese Situation.",
+       "e": [
+        "der geladene Ballon erzeugt in seiner Umgebung ein elektrisches Feld, auch ohne Schnipsel",
+        "nachweisen lässt es sich mit einer kleinen Probeladung über die Kraft auf sie; die Schnipsel reagieren auf das Feld an ihrem Ort",
+        "Unterschied zur Gravitation: Das elektrische Feld wirkt nur auf Ladungen, je nach Vorzeichen anziehend oder abstoßend (in den neutralen Schnipseln verschieben sich die Ladungen im Feld, sie werden polarisiert)"
+       ]
+      },
+      {
+       "id": "c5-e-2-3",
+       "art": "Bedeutung erläutern",
+       "k": "K",
+       "f": "Newton hielt es für absurd, dass ein Körper ohne jede Vermittlung über große Entfernungen auf einen anderen wirkt. Erläutern Sie, wie das Feldmodell mit diesem Problem umgeht.",
+       "e": [
+        "im Feldmodell wirkt nicht die Erde direkt auf den fernen Mond, sondern das Feld an dem Ort, an dem sich der Mond befindet",
+        "der felderzeugende Körper verändert den Raum um sich; der andere Körper reagiert nur auf das Feld an seinem eigenen Ort",
+        "Vorteil: Das Feld beschreibt die Wirkung auf jeden möglichen Körper an jedem Ort, unabhängig davon, ob dort gerade einer ist"
+       ]
+      },
+      {
+       "id": "c5-e-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein Lot hängt in Hamburg, ein zweites in New York, längs der Erdoberfläche etwa $6100\\,\\mathrm{km}$ entfernt. Bestimmen Sie den Winkel zwischen den beiden Lotrichtungen.",
+       "e": [
+        "etwa $55^\\circ$",
+        "ein Lot zeigt in Richtung der Feldlinie, also zum Erdmittelpunkt (radiales Feld)",
+        "Winkel am Erdmittelpunkt im Bogenmaß: $\\varphi=\\frac{6100\\,\\mathrm{km}}{6370\\,\\mathrm{km}}\\approx0{,}96$, das sind etwa $55^\\circ$",
+        "im Klassenraum (wenige Meter Abstand) hängen Lote dagegen praktisch parallel"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-e-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie, wann man das Gravitationsfeld der Erde als homogen modellieren darf.",
+       "e": [
+        "homogen heißt: überall gleiche Richtung und gleiche Stärke, parallele Feldlinien in gleichen Abständen",
+        "Richtung: Das Feld ist radial; längs der Oberfläche dreht sich seine Richtung um $1^\\circ$ je $111\\,\\mathrm{km}$",
+        "Stärke: Sie nimmt mit $\\frac{1}{r^2}$ ab, ändert sich aber erst über Höhenunterschiede von einigen Kilometern um Promille",
+        "gut für Räume, Gebäude, Würfe und Fahrzeuge; nicht für Satelliten, Raketenbahnen oder Bewegungen über Tausende Kilometer"
+       ]
+      },
+      {
+       "id": "c5-e-3-2",
+       "art": "Modelle vergleichen",
+       "k": "EG",
+       "f": "Im Feldmodell breiten sich Änderungen des Gravitationsfeldes mit Lichtgeschwindigkeit aus. Vergleichen Sie, was Fernwirkungs- und Feldmodell vorhersagen, wenn die Sonne plötzlich verschwände.",
+       "e": [
+        "Fernwirkung: Die Erde verliert im selben Augenblick ihre Zentripetalkraft und fliegt sofort geradeaus weiter",
+        "Feldmodell: Die Änderung erreicht die Erde erst nach $\\frac{1\\,\\mathrm{AE}}{c}\\approx8{,}3\\,\\mathrm{min}$; bis dahin läuft sie auf ihrer Bahn weiter",
+        "im Feldmodell bemerkt man das Verschwinden der Gravitation genau dann, wenn auch das Licht ausgeht",
+        "2017 kamen Gravitationswellen und Licht derselben Sternkollision fast gleichzeitig an – das stützt das Feldmodell"
+       ]
+      },
+      {
+       "id": "c5-e-3-3",
+       "art": "Vorhersage begründen",
+       "k": "FW",
+       "f": "Sagen Sie begründet voraus, wie sich die Mondbahn änderte, wenn die Erde bei gleicher Masse auf die Größe einer Murmel zusammenschrumpfte.",
+       "e": [
+        "die Mondbahn bliebe gleich",
+        "das Feld außerhalb eines kugelförmigen Körpers hängt nur von seiner Masse und vom Abstand zum Mittelpunkt ab: $G^*=\\gamma\\cdot\\frac{m_E}{r^2}$",
+        "am Ort des Mondes ändern sich weder $m_E$ noch $r$, also auch nicht die Kraft, die die Zentripetalkraft liefert",
+        "anders wäre es nur nahe der geschrumpften Erde: Wo vorher Erdinneres war, entstünden riesige Feldstärken"
+       ]
+      },
+      {
+       "id": "c5-e-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K",
+       "f": "Ein Schüler veranschaulicht die Gravitation als „unsichtbare Gummibänder“ zwischen allen Körpern. Beurteilen Sie dieses Bild.",
+       "e": [
+        "passend: Anziehung, Wechselwirkung (beide Körper werden gleich stark gezogen), Wirkung ohne sichtbare Verbindung",
+        "unpassend: Ein Gummiband zieht umso stärker, je weiter es gedehnt ist – die Gravitation nimmt dagegen mit $\\frac{1}{r^2}$ ab",
+        "ein Band verbindet immer zwei bestimmte Körper (Fernwirkungsbild); das Feld existiert dagegen auch ohne zweiten Körper, und Felder mehrerer Körper überlagern sich"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Das Gravitationsfeld",
+   "titel": "Feldlinienbilder",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c6-e-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K",
+       "f": "Beschreiben Sie, wie man das Feldlinienbild eines kugelförmigen Planeten zeichnet.",
+       "e": [
+        "Linien radial, von allen Seiten geradlinig auf den Mittelpunkt zu, Pfeile nach innen",
+        "gleichmäßig verteilt; sie enden senkrecht auf der Oberfläche und beginnen weit außen, nicht am Planeten",
+        "keine Linie kreuzt eine andere; nach außen liegen sie weiter auseinander (schwächeres Feld)"
+       ]
+      },
+      {
+       "id": "c6-e-1-2",
+       "art": "Darstellung wechseln",
+       "k": "FW",
+       "f": "Ein Planet hat zwei gleich schwere Monde, der eine doppelt so weit entfernt wie der andere. Skizzieren Sie im Feldlinienbild des Planeten die Gravitationskräfte des Planeten auf beide Monde.",
+       "e": [
+        "beide Kraftpfeile liegen auf der Feldlinie durch den jeweiligen Mond und zeigen zum Planetenmittelpunkt",
+        "der Pfeil am äußeren Mond ist nur ein Viertel so lang ($F\\sim\\frac{1}{r^2}$)",
+        "am Ort des äußeren Mondes liegen die Feldlinien weniger dicht",
+        "das Feldlinienbild zeigt nur die Feldrichtung; die Kraft hängt zusätzlich von der Masse des Mondes ab"
+       ]
+      },
+      {
+       "id": "c6-e-1-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Zwischen zwei Feldlinien gibt es kein Gravitationsfeld.“",
+       "e": [
+        "falsch: Das Feld ist an jedem Ort des Raumes vorhanden",
+        "man zeichnet nur eine Auswahl von Linien; durch jeden Punkt könnte man eine weitere Linie legen",
+        "die Anzahl der Linien ist frei gewählt; nur ihre Dichte im Vergleich zeigt, wo das Feld stärker ist"
+       ],
+       "fv": "Feldlinien werden für real vorhandene „Kraftfäden“ gehalten."
+      },
+      {
+       "id": "c6-e-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, welche Informationen ein Feldlinienbild über ein Gravitationsfeld liefert und welche nicht.",
+       "e": [
+        "liefert: die Richtung der Kraft auf einen Probekörper an jedem Ort (Richtung der Linie, Pfeil)",
+        "liefert: einen Vergleich der Feldstärken über die Liniendichte – dichter heißt stärker",
+        "liefert nicht: Zahlenwerte der Feldstärke, die Kraft auf einen bestimmten Körper oder dessen Bahn"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-e-2-1",
+       "art": "Vorhersage begründen",
+       "k": "EG",
+       "f": "Skizzieren Sie das Feldlinienbild zweier gleich schwerer, kugelförmiger Asteroiden, die sich in geringem Abstand gegenüberstehen.",
+       "e": [
+        "spiegelsymmetrisch zur Mittelebene zwischen beiden Körpern",
+        "jede Linie kommt von weit außen und endet an einem der beiden Asteroiden; keine Linie verbindet sie",
+        "in der Mitte zwischen ihnen ist die Feldstärke null; Linien, die auf die Mitte zulaufen, biegen dort zum einen oder anderen Körper ab",
+        "Begründung: An jedem Ort addieren sich die Feldstärken beider Körper als Vektoren"
+       ]
+      },
+      {
+       "id": "c6-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "In einer Skizze des Feldes von Erde und Mond zeichnet ein Schüler eine Feldlinie, die mit Pfeil von der Erde zum Mond läuft. Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Gravitationsfeldlinien enden an Massen, sie beginnen an keiner Masse – beide Körper ziehen an",
+        "auf der Verbindungslinie zeigt das Feld zwischen Erde und N zur Erde, zwischen N und Mond zum Mond; in N ist es null",
+        "eine Linie, die von der Erde wegführt, bedeutete dort eine abstoßende Kraft"
+       ]
+      },
+      {
+       "id": "c6-e-2-3",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie das Feldlinienbild von Erde und Mond aus sehr großer Entfernung, etwa $10$ Millionen Kilometern, aussieht.",
+       "e": [
+        "wie das eines einzigen Körpers: radiale Linien auf einen Punkt zu",
+        "dieser Punkt ist der gemeinsame Schwerpunkt, er liegt noch innerhalb der Erde",
+        "maßgeblich ist die Gesamtmasse $\\frac{82}{81}\\cdot m_E$; Einzelheiten wie der Punkt N zwischen Erde und Mond zeigen sich nur aus der Nähe"
+       ]
+      },
+      {
+       "id": "c6-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Feldlinienbild von Sonne und Erde sieht genauso aus wie das von Erde und Mond.“",
+       "e": [
+        "nur im Prinzip gleich: zwei anziehende Körper und ein Punkt N mit Feldstärke null auf der Verbindungslinie",
+        "das Massenverhältnis ist viel größer: Sonne zu Erde etwa $333\\,000$, Erde zu Mond $81$",
+        "deshalb liegt N viel näher am kleineren Körper: $\\frac{d-x}{x}=\\sqrt{333\\,000}\\approx577$, also $x\\approx\\frac{1{,}5\\cdot10^8\\,\\mathrm{km}}{578}\\approx260\\,000\\,\\mathrm{km}$ von der Erde",
+        "der Mond kreist weiter draußen – passend dazu zieht die Sonne ihn stärker an als die Erde"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-e-3-1",
+       "art": "Modell beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Im Feldlinienbild eines Planeten halbiert sich die Liniendichte beim doppelten Abstand. Also halbiert sich dort auch die Feldstärke.“",
+       "e": [
+        "die Beobachtung in der Zeichnung stimmt: Gleich viele Linien verteilen sich auf den doppelten Kreisumfang",
+        "die Zeichnung ist aber nur ein ebener Schnitt; im Raum verteilen sich die Linien auf die Kugeloberfläche $4\\pi\\cdot r^2$",
+        "räumliche Liniendichte und Feldstärke sinken beim doppelten Abstand auf ein Viertel ($\\sim\\frac{1}{r^2}$)",
+        "ebene Feldlinienbilder geben Stärken nur qualitativ wieder"
+       ]
+      },
+      {
+       "id": "c6-e-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Ein Körper, den man im Feld von Erde und Mond ruhend loslässt, bewegt sich genau entlang der Feldlinie durch seinen Startpunkt.“",
+       "e": [
+        "nur auf geraden Feldlinien richtig, z. B. auf der Verbindungslinie oder im Feld eines einzelnen Planeten",
+        "der Körper startet in Richtung der Feldlinie und wird dann schneller",
+        "um einer gekrümmten Linie zu folgen, bräuchte er eine Kraft quer zu seiner Bewegung; die Feldkraft zeigt aber längs der Linie, also in Bewegungsrichtung",
+        "er bewegt sich daher geradliniger, als die Linie verläuft, und gerät auf die Außenseite ihrer Krümmung"
+       ]
+      },
+      {
+       "id": "c6-e-3-3",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Vergleichen Sie zwei Darstellungen des Erdfeldes: Feldstärkepfeile an den Punkten eines Gitters und Feldlinien.",
+       "e": [
+        "Pfeilbild: Richtung und Betrag an einzelnen Orten direkt ablesbar (Pfeillänge), also quantitativ; nahe der Erde werden die Pfeile sehr lang und überdecken sich",
+        "Feldlinienbild: zusammenhängender Überblick über die Richtungen, die Stärke nur über die Liniendichte und nur qualitativ",
+        "ein Pfeilbild entsteht direkt aus Messwerten; Feldlinien legt man so, dass die Pfeile überall tangential an ihnen liegen"
+       ]
+      },
+      {
+       "id": "c6-e-3-4",
+       "art": "Randfall",
+       "k": "FW",
+       "f": "Feldlinien kreuzen sich nie. Begründen Sie, warum im Punkt N zwischen Erde und Mond, in dem die Feldstärke null ist, trotzdem Feldlinien zusammentreffen dürfen.",
+       "e": [
+        "das Kreuzungsverbot beruht darauf, dass das Feld an jedem Ort genau eine Richtung hat",
+        "in N ist die Feldstärke null, das Feld hat dort keine Richtung – zusammentreffende Linien widersprechen sich nicht",
+        "senkrecht zur Verbindungslinie laufen Linien auf N zu, längs der Verbindungslinie führen Linien von N weg zur Erde und zum Mond"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Das Gravitationsfeld",
+   "titel": "Gravitationsfeldstärke",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c7-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie, warum man ein Gravitationsfeld mit der Feldstärke $G^*=\\frac{F_G}{m}$ beschreibt und nicht mit der Kraft selbst.",
+       "e": [
+        "die Kraft hängt vom Probekörper ab (doppelte Masse, doppelte Kraft), der Quotient $\\frac{F_G}{m}$ nicht",
+        "$G^*$ kennzeichnet damit nur den Ort im Feld",
+        "aus $G^*$ folgt die Kraft auf jeden beliebigen Körper: $F_G=m\\cdot G^*$",
+        "$\\vec G^*$ ist ein Vektor in Richtung der Kraft, im Erdfeld zum Erdmittelpunkt"
+       ]
+      },
+      {
+       "id": "c7-e-1-2",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Erläutern Sie, warum die Feldstärke $9{,}81\\,\\mathrm{N/kg}$ an der Erdoberfläche zugleich die Fallbeschleunigung $9{,}81\\,\\mathrm{m/s^2}$ ist.",
+       "e": [
+        "Einheiten: $1\\,\\frac{\\mathrm{N}}{\\mathrm{kg}}=1\\,\\frac{\\mathrm{kg}\\cdot\\mathrm{m/s^2}}{\\mathrm{kg}}=1\\,\\frac{\\mathrm{m}}{\\mathrm{s^2}}$",
+        "wirkt nur die Gravitationskraft, gilt nach dem Aktionsprinzip $a=\\frac{F_G}{m}=G^*$",
+        "deshalb fallen ohne Luftwiderstand alle Körper am selben Ort gleich schnell; auch ein Satellit hat die Beschleunigung $G^*$ seines Ortes"
+       ]
+      },
+      {
+       "id": "c7-e-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Uranus hat die $14{,}5$-fache Masse und den $4{,}0$-fachen Radius der Erde. Bestimmen Sie die Feldstärke an seiner Wolkenobergrenze.",
+       "e": [
+        "$G^*\\approx8{,}9\\,\\mathrm{N/kg}$, etwas weniger als auf der Erde",
+        "Verhältnis: $\\frac{G^*_U}{G^*_E}=\\frac{14{,}5}{4{,}0^2}\\approx0{,}91$",
+        "die größere Masse wird durch den größeren Abstand zum Mittelpunkt mehr als ausgeglichen ($G^*\\sim\\frac{m}{r^2}$)"
+       ],
+       "fv": "Ein schwererer Planet habe an der Oberfläche automatisch ein stärkeres Feld."
+      },
+      {
+       "id": "c7-e-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie den Graphen der Feldstärke der Erde über dem Abstand $r$ vom Erdmittelpunkt für $r=R_E$ bis $4\\,R_E$.",
+       "e": [
+        "fallende, nach rechts immer flacher werdende Kurve: $G^*\\sim\\frac{1}{r^2}$",
+        "Werte: $9{,}81\\,\\mathrm{N/kg}$ bei $R_E$, $2{,}45\\,\\mathrm{N/kg}$ bei $2\\,R_E$, $1{,}09\\,\\mathrm{N/kg}$ bei $3\\,R_E$, $0{,}61\\,\\mathrm{N/kg}$ bei $4\\,R_E$",
+        "keine Gerade und kein $\\frac{1}{r}$-Verlauf: Beim doppelten Abstand bleibt ein Viertel, nicht die Hälfte"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Schüler bestimmt die Feldstärke der Erde auf der Bahn geostationärer Satelliten ($r=42\\,200\\,\\mathrm{km}\\approx6{,}6\\,R_E$) als $\\frac{9{,}81\\,\\mathrm{N/kg}}{6{,}6}\\approx1{,}5\\,\\mathrm{N/kg}$. Nehmen Sie Stellung.",
+       "e": [
+        "Fehler: $G^*\\sim\\frac{1}{r^2}$, nicht $\\sim\\frac{1}{r}$",
+        "richtig: $G^*=\\frac{9{,}81\\,\\mathrm{N/kg}}{6{,}6^2}\\approx0{,}22\\,\\mathrm{N/kg}$",
+        "ebenso direkt: $G^*=\\gamma\\cdot\\frac{m_E}{r^2}=\\frac{6{,}67\\cdot10^{-11}\\cdot5{,}97\\cdot10^{24}}{(4{,}22\\cdot10^7)^2}\\,\\mathrm{N/kg}\\approx0{,}22\\,\\mathrm{N/kg}$"
+       ]
+      },
+      {
+       "id": "c7-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Neutronenstern hat die $1{,}4$-fache Sonnenmasse ($m_S=1{,}99\\cdot10^{30}\\,\\mathrm{kg}$) bei nur $12\\,\\mathrm{km}$ Radius. Bestimmen Sie die Feldstärke an seiner Oberfläche.",
+       "e": [
+        "$G^*=\\gamma\\cdot\\frac{1{,}4\\cdot1{,}99\\cdot10^{30}\\,\\mathrm{kg}}{(1{,}2\\cdot10^4\\,\\mathrm{m})^2}\\approx1{,}3\\cdot10^{12}\\,\\mathrm{N/kg}$",
+        "mehr als das $10^{11}$-Fache der Feldstärke an der Erdoberfläche",
+        "auf einen Körper mit $1\\,\\mathrm{g}$ wirkte dort eine Kraft von über $10^9\\,\\mathrm{N}$"
+       ]
+      },
+      {
+       "id": "c7-e-2-3",
+       "art": "Umkehrung",
+       "k": "EG",
+       "f": "Ermitteln Sie, in welcher Höhe über der Erdoberfläche die Feldstärke um $1\\,\\%$ kleiner ist als am Boden.",
+       "e": [
+        "in etwa $32\\,\\mathrm{km}$ Höhe",
+        "$\\left(\\frac{R_E}{R_E+h}\\right)^2=0{,}99$, also $\\frac{R_E+h}{R_E}=\\frac{1}{\\sqrt{0{,}99}}\\approx1{,}005$",
+        "$h\\approx0{,}005\\cdot6370\\,\\mathrm{km}\\approx32\\,\\mathrm{km}$, etwa die Gipfelhöhe von Wetterballons",
+        "Faustregel für kleine Höhen: $\\frac{\\Delta G^*}{G^*}\\approx-2\\cdot\\frac{h}{R_E}$"
+       ]
+      },
+      {
+       "id": "c7-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Astronaut auf dem Mond spürt die Anziehung der Erde noch deutlich, weil die Erde 81-mal so viel Masse hat wie der Mond.“",
+       "e": [
+        "falsch: Die Feldstärke der Erde am Ort des Mondes beträgt nur $\\gamma\\cdot\\frac{m_E}{(3{,}84\\cdot10^8\\,\\mathrm{m})^2}\\approx0{,}0027\\,\\mathrm{N/kg}$",
+        "die Feldstärke des Mondes an seiner Oberfläche ist mit $1{,}62\\,\\mathrm{N/kg}$ rund 600-mal so groß",
+        "der Abstand zum Erdmittelpunkt ist etwa 220-mal so groß wie der Mondradius; das überwiegt den Massenfaktor 81 bei Weitem: $\\frac{220^2}{81}\\approx600$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-e-3-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Ein Planet mit doppeltem Erdradius und gleicher Dichte hat die achtfache Masse, also an seiner Oberfläche die achtfache Feldstärke.“",
+       "e": [
+        "die achtfache Masse stimmt ($m\\sim\\rho\\cdot R^3$)",
+        "die Feldstärke sinkt aber mit dem Quadrat des größeren Radius: $G^*\\sim\\frac{m}{R^2}=\\frac{8}{2^2}$ – nur die doppelte Feldstärke",
+        "allgemein bei gleicher Dichte: $G^*=\\gamma\\cdot\\frac{\\rho\\cdot\\frac{4}{3}\\pi\\cdot R^3}{R^2}=\\frac{4}{3}\\pi\\cdot\\gamma\\cdot\\rho\\cdot R$, also $G^*\\sim R$",
+        "deshalb haben kleine Himmelskörper wie Asteroiden winzige Feldstärken"
+       ]
+      },
+      {
+       "id": "c7-e-3-2",
+       "art": "Grenzen der Regel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Die Feldstärke an der Erdoberfläche beträgt überall genau $9{,}81\\,\\mathrm{N/kg}$.“",
+       "e": [
+        "$9{,}81$ ist ein gerundeter Mittelwert; die gemessene Fallbeschleunigung reicht von etwa $9{,}78\\,\\mathrm{m/s^2}$ am Äquator bis $9{,}83\\,\\mathrm{m/s^2}$ an den Polen",
+        "Höhe: Auf der Zugspitze ($2960\\,\\mathrm{m}$) ist sie um etwa $0{,}009\\,\\mathrm{N/kg}$ kleiner ($\\frac{\\Delta G^*}{G^*}\\approx-2\\cdot\\frac{h}{R_E}$)",
+        "die Erde ist abgeplattet: Am Äquator ist man weiter vom Mittelpunkt entfernt",
+        "am Äquator wird außerdem ein kleiner Teil der Gravitationskraft für die Kreisbewegung mit der Erddrehung gebraucht ($a_Z\\approx0{,}034\\,\\mathrm{m/s^2}$); auch das Gestein im Untergrund verändert den Wert"
+       ]
+      },
+      {
+       "id": "c7-e-3-3",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Über einem Salzstock misst man eine etwas kleinere Feldstärke als in der Umgebung; Salz hat eine geringere Dichte als das umgebende Gestein. Erklären Sie diese Messung mit dem Feldmodell.",
+       "e": [
+        "die Feldstärke an einem Ort ist die Vektorsumme der Beiträge aller Massen (Überlagerung)",
+        "unter dem Messpunkt fehlt im Vergleich zu normalem Gestein Masse, der Beitrag nach unten ist kleiner",
+        "die Unterschiede betragen nur etwa Hunderttausendstel von $G^*$ und erfordern sehr empfindliche Gravimeter",
+        "so sucht man nach Salzstöcken, Erzlagern oder Hohlräumen"
+       ]
+      },
+      {
+       "id": "c7-e-3-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Ein Raumschiff fliegt auf der Verbindungslinie von der Erde zum Mond. Beschreiben Sie, wie sich Betrag und Richtung der Feldstärke entlang des Weges ändern.",
+       "e": [
+        "Start: $9{,}81\\,\\mathrm{N/kg}$ zur Erde hin, dann stark abnehmend (etwa $\\sim\\frac{1}{r^2}$)",
+        "das entgegengesetzt gerichtete Mondfeld gewinnt an Gewicht; im Punkt N bei rund $90\\,\\%$ des Weges ($346\\,000\\,\\mathrm{km}$ vom Erdmittelpunkt) ist die Feldstärke null",
+        "danach zeigt sie zum Mond und steigt bis $1{,}62\\,\\mathrm{N/kg}$ an der Mondoberfläche",
+        "ohne Antrieb wird das Raumschiff also bis N gebremst und danach zum Mond hin beschleunigt"
+       ]
+      }
+     ],
+     "EXP": [
+      {
+       "id": "c7-e-x-1",
+       "art": "Experiment planen",
+       "k": "EG",
+       "f": "Planen Sie mit einem Federkraftmesser und einem Satz Massestücke ein Experiment, das zeigt, dass die Feldstärke im Klassenraum nicht vom Probekörper abhängt.",
+       "e": [
+        "Massestücke von z. B. $50\\,\\mathrm{g}$ bis $500\\,\\mathrm{g}$ nacheinander an den ruhenden Federkraftmesser hängen und $F_G$ ablesen",
+        "$F_G$ über $m$ auftragen: Ursprungsgerade mit der Steigung $G^*\\approx9{,}8\\,\\mathrm{N/kg}$ für alle Massen",
+        "zusätzlich $\\frac{F_G}{m}$ für jede Masse bilden: im Rahmen der Messgenauigkeit konstant",
+        "Messbereich passend wählen, Nullpunkt vorher justieren, Skala in Augenhöhe ablesen"
+       ]
+      },
+      {
+       "id": "c7-e-x-2",
+       "art": "Messung beurteilen",
+       "k": "EG",
+       "f": "Eine Gruppe legt die Beschleunigungssonde ruhend einmal mit der $z$-Achse nach oben, einmal nach unten auf den Tisch und liest $+9{,}86\\,\\mathrm{m/s^2}$ und $-9{,}76\\,\\mathrm{m/s^2}$ ab. Werten Sie die Messung aus.",
+       "e": [
+        "Betrag der Feldstärke: Mittelwert der Beträge, $\\frac{9{,}86+9{,}76}{2}\\,\\mathrm{m/s^2}=9{,}81\\,\\mathrm{m/s^2}$",
+        "die Sonde hat einen Nullpunktfehler von $\\frac{9{,}86-9{,}76}{2}\\,\\mathrm{m/s^2}=+0{,}05\\,\\mathrm{m/s^2}$, der in beiden Lagen gleich dazukommt",
+        "deshalb misst man jede Achse in beiden Richtungen: Der systematische Fehler fällt bei der Mittelung heraus",
+        "die Unterlage muss waagerecht sein (Wasserwaage), sonst verteilt sich der Wert auf mehrere Achsen"
+       ]
+      },
+      {
+       "id": "c7-e-x-3",
+       "art": "Ergebnis deuten",
+       "k": "EG",
+       "f": "Mit einem Fadenpendel, $T=2\\pi\\cdot\\sqrt{\\frac{l}{G^*}}$, misst eine Gruppe für fünf Längen die Schwingungsdauer. Im $T^2$-$l$-Diagramm liegen die Punkte auf einer Geraden mit der Steigung $4{,}02\\,\\mathrm{s^2/m}$, die die Hochachse bei $0{,}08\\,\\mathrm{s^2}$ schneidet. Deuten Sie das Ergebnis.",
+       "e": [
+        "$T^2=\\frac{4\\pi^2}{G^*}\\cdot l$, also $G^*=\\frac{4\\pi^2}{4{,}02\\,\\mathrm{s^2/m}}\\approx9{,}82\\,\\mathrm{N/kg}$ – passt gut",
+        "der Achsenabschnitt zeigt einen systematischen Fehler in $l$: vermutlich bis zum Oberrand des Pendelkörpers statt bis zu seinem Mittelpunkt gemessen",
+        "$\\frac{0{,}08\\,\\mathrm{s^2}}{4{,}02\\,\\mathrm{s^2/m}}\\approx2\\,\\mathrm{cm}$ fehlen bei jeder Länge",
+        "die Steigung hängt von diesem konstanten Fehler nicht ab – deshalb wertet man über die Steigung aus, nicht über einzelne Messpunkte"
+       ]
+      },
+      {
+       "id": "c7-e-x-4",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Eine Gruppe lässt die Beschleunigungssonde in einer gepolsterten Box fallen. Während des Falls zeigt sie fast $0$ an, obwohl die Feldstärke $9{,}81\\,\\mathrm{N/kg}$ beträgt. Erklären Sie die Anzeige.",
+       "e": [
+        "die Sonde misst nicht $G^*$ selbst, sondern die Kraft, die ihr Gehäuse auf eine eingebaute kleine Probemasse ausübt, geteilt durch deren Masse",
+        "in Ruhe muss das Gehäuse die Probemasse gegen die Gravitationskraft halten: Anzeige $9{,}81\\,\\mathrm{m/s^2}$, nach oben gerichtet",
+        "im freien Fall fallen Gehäuse und Probemasse gleich schnell, das Gehäuse muss nichts halten: Anzeige $0$",
+        "deshalb bestimmt man $G^*$ mit der ruhenden Sonde; eine kleine Anzeige beim Fall kommt vom Luftwiderstand"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Energie im Gravitationsfeld",
+   "titel": "Potenzielle Energie im Gravitationsfeld",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c8-e-1-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Schüler sagt: „Eine negative potenzielle Energie ist physikalisch unmöglich.“ Nehmen Sie Stellung.",
+       "e": [
+        "falsch: Der Wert der potenziellen Energie hängt vom gewählten Bezugspunkt ab",
+        "mit Bezugspunkt im Unendlichen gilt $E_{Pot}(r)=-\\gamma\\cdot\\frac{M\\cdot m}{r}$: Jeder Ort in endlichem Abstand liegt „tiefer“, also negativ",
+        "„negativ“ heißt: weniger Energie als im Unendlichen; um dorthin zu kommen, muss man Energie zuführen",
+        "physikalisch bedeutsam sind nur Differenzen, und die hängen nicht vom Bezugspunkt ab"
+       ]
+      },
+      {
+       "id": "c8-e-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Beschreiben Sie, wie man mit dem Energieerhaltungssatz die Geschwindigkeit eines antriebslosen Raumfahrzeugs an einem zweiten Ort im Gravitationsfeld der Erde bestimmt.",
+       "e": [
+        "ohne Antrieb und Reibung bleibt $E_{kin}+E_{Pot}$ erhalten: $\\frac{1}{2}\\cdot m\\cdot v_1^2-\\gamma\\cdot\\frac{m_E\\cdot m}{r_1}=\\frac{1}{2}\\cdot m\\cdot v_2^2-\\gamma\\cdot\\frac{m_E\\cdot m}{r_2}$",
+        "die Masse $m$ kürzt sich; nach $v_2$ auflösen",
+        "$r$ jeweils vom Erdmittelpunkt; $m\\cdot g\\cdot h$ nur, wenn sich der Abstand wenig ändert"
+       ]
+      },
+      {
+       "id": "c8-e-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Beschreiben Sie den Graphen der potenziellen Energie $E_{Pot}(r)=-\\gamma\\cdot\\frac{m_E\\cdot m}{r}$ eines Körpers außerhalb der Erde, also für $r\\ge R_E$.",
+       "e": [
+        "beginnt bei $r=R_E$ mit dem tiefsten Wert $-\\gamma\\cdot\\frac{m_E\\cdot m}{R_E}$ (für $1\\,\\mathrm{kg}$: $-6{,}25\\cdot10^7\\,\\mathrm{J}$)",
+        "steigt mit wachsendem $r$, zunächst steil, dann immer flacher",
+        "nähert sich für $r\\to\\infty$ von unten der Null, ohne sie zu erreichen",
+        "wo der Graph steil ist, ist die Gravitationskraft groß"
+       ]
+      },
+      {
+       "id": "c8-e-1-4",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Komet läuft auf einer Ellipsenbahn um die Sonne. Geben Sie an, wo seine potenzielle und wo seine kinetische Energie am größten ist.",
+       "e": [
+        "$E_{Pot}$ ist im Aphel am größten (am wenigsten negativ), $E_{kin}$ im Perihel",
+        "ohne Reibung bleibt die Summe gleich: Auf dem Weg zum Perihel wird potenzielle in kinetische Energie umgewandelt, danach umgekehrt",
+        "passt zu Kepler 2: nahe der Sonne schnell, fern langsam"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-e-2-1",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Ein Satellit hat im erdnächsten Punkt seiner Bahn ($r=7000\\,\\mathrm{km}$) die Geschwindigkeit $8{,}71\\,\\mathrm{km/s}$; sein erdfernster Punkt liegt bei $r=14\\,000\\,\\mathrm{km}$. Bestimmen Sie mit dem Energieerhaltungssatz seine Geschwindigkeit dort.",
+       "e": [
+        "$v_A\\approx4{,}36\\,\\mathrm{km/s}$",
+        "$v_A^2=v_P^2-2\\cdot\\gamma\\cdot m_E\\cdot\\left(\\frac{1}{r_P}-\\frac{1}{r_A}\\right)$, die Satellitenmasse kürzt sich",
+        "$v_A^2=(8710\\,\\mathrm{m/s})^2-2\\cdot3{,}98\\cdot10^{14}\\,\\mathrm{\\frac{m^3}{s^2}}\\cdot7{,}14\\cdot10^{-8}\\,\\mathrm{\\frac{1}{m}}\\approx1{,}90\\cdot10^7\\,\\mathrm{\\frac{m^2}{s^2}}$",
+        "Kontrolle mit Kepler 2: $v_A=v_P\\cdot\\frac{r_P}{r_A}=\\frac{8{,}71\\,\\mathrm{km/s}}{2}\\approx4{,}36\\,\\mathrm{km/s}$"
+       ]
+      },
+      {
+       "id": "c8-e-2-2",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Meteorit fällt aus der Ruhe aus $1000\\,\\mathrm{km}$ Höhe zur Erde. Eine Schülerin rechnet ohne Luftwiderstand mit $v=\\sqrt{2\\cdot g\\cdot h}\\approx4{,}4\\,\\mathrm{km/s}$. Nehmen Sie Stellung.",
+       "e": [
+        "zu groß: $\\sqrt{2\\cdot g\\cdot h}$ setzt auf dem ganzen Weg $9{,}81\\,\\mathrm{N/kg}$ voraus; in $1000\\,\\mathrm{km}$ Höhe sind es nur etwa $7{,}3\\,\\mathrm{N/kg}$",
+        "richtig mit $E_{Pot}=-\\gamma\\cdot\\frac{m_E\\cdot m}{r}$: $v=\\sqrt{2\\cdot\\gamma\\cdot m_E\\cdot\\left(\\frac{1}{R_E}-\\frac{1}{R_E+h}\\right)}\\approx4{,}1\\,\\mathrm{km/s}$",
+        "Abweichung gut $7\\,\\%$; für Höhen klein gegen den Erdradius ist die einfache Formel gut"
+       ]
+      },
+      {
+       "id": "c8-e-2-3",
+       "art": "Begründen",
+       "k": "EG",
+       "f": "Begründen Sie, warum Meteoroiden nie langsamer als etwa $11\\,\\mathrm{km/s}$ in die Erdatmosphäre eintreten.",
+       "e": [
+        "sie kommen aus großer Entfernung, wo ihre potenzielle Energie im Erdfeld praktisch null ist",
+        "beim Fall zur Erde wird pro Kilogramm $\\gamma\\cdot\\frac{m_E}{R_E}\\approx6{,}25\\cdot10^7\\,\\mathrm{J/kg}$ in kinetische Energie umgewandelt",
+        "schon aus der Ruhe ergibt das $v=\\sqrt{\\frac{2\\cdot\\gamma\\cdot m_E}{R_E}}\\approx11{,}2\\,\\mathrm{km/s}$; jede Anfangsgeschwindigkeit erhöht den Wert",
+        "das ist die Umkehrung der Fluchtgeschwindigkeit"
+       ]
+      },
+      {
+       "id": "c8-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Die Sonde New Horizons ist $60\\,\\mathrm{AE}$ von der Sonne entfernt und fliegt mit $13{,}7\\,\\mathrm{km/s}$ nach außen. Beurteilen Sie die Aussage: „Die Sonne bremst sie ständig ab, also kehrt sie irgendwann um.“",
+       "e": [
+        "das Abbremsen stimmt, die Folgerung nicht: Entscheidend ist, ob die Gesamtenergie $\\frac{1}{2}\\cdot m\\cdot v^2-\\gamma\\cdot\\frac{m_S\\cdot m}{r}$ positiv ist",
+        "pro Kilogramm: $\\frac{1}{2}\\cdot v^2\\approx9{,}4\\cdot10^7\\,\\mathrm{J/kg}$, aber nur $\\gamma\\cdot\\frac{m_S}{r}\\approx1{,}5\\cdot10^7\\,\\mathrm{J/kg}$ – die Summe ist positiv",
+        "die Sonde verlässt das Sonnensystem und behält weit draußen noch etwa $12{,}6\\,\\mathrm{km/s}$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-e-3-1",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Zeigen Sie, dass für einen Körper auf einer Kreisbahn die Gesamtenergie (Bezugspunkt im Unendlichen) halb so groß ist wie seine potenzielle Energie.",
+       "e": [
+        "$F_G=F_Z$: $\\gamma\\cdot\\frac{M\\cdot m}{r^2}=\\frac{m\\cdot v^2}{r}$, also $m\\cdot v^2=\\gamma\\cdot\\frac{M\\cdot m}{r}$",
+        "$E_{kin}=\\frac{1}{2}\\cdot m\\cdot v^2=\\frac{1}{2}\\cdot\\gamma\\cdot\\frac{M\\cdot m}{r}=-\\frac{1}{2}\\cdot E_{Pot}$",
+        "$E_{ges}=E_{kin}+E_{Pot}=\\frac{1}{2}\\cdot E_{Pot}<0$: Der Körper ist gebunden",
+        "Beispiel Erde um die Sonne: $E_{kin}\\approx2{,}6\\cdot10^{33}\\,\\mathrm{J}$, $E_{Pot}\\approx-5{,}3\\cdot10^{33}\\,\\mathrm{J}$"
+       ]
+      },
+      {
+       "id": "c8-e-3-2",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Ein Satellit in niedriger Bahn wird durch die Restatmosphäre gebremst und sinkt langsam tiefer. Beurteilen Sie die Aussage: „Durch die Reibung wird der Satellit immer langsamer.“",
+       "e": [
+        "falsch, er wird schneller: Auf jeder tieferen Kreisbahn ist $v=\\sqrt{\\frac{\\gamma\\cdot m_E}{r}}$ größer",
+        "energetisch: Die Reibung verringert die Gesamtenergie $E_{ges}=-\\gamma\\cdot\\frac{m_E\\cdot m}{2r}$, also wird $r$ kleiner",
+        "die potenzielle Energie nimmt dabei doppelt so stark ab, wie die kinetische zunimmt; die andere Hälfte der abgegebenen potenziellen Energie wird durch Reibung zu innerer Energie",
+        "auf der leicht nach innen führenden Spiralbahn hat die Gravitationskraft eine Komponente in Bewegungsrichtung"
+       ],
+       "fv": "Reibung mache einen Körper immer langsamer."
+      },
+      {
+       "id": "c8-e-3-3",
+       "art": "Begründen",
+       "k": "FW",
+       "f": "Begründen Sie, warum die Fluchtgeschwindigkeit von der Erdoberfläche nicht von der Abschussrichtung abhängt (ohne Luft).",
+       "e": [
+        "die Fluchtbedingung ist eine Energiebedingung: $\\frac{1}{2}\\cdot m\\cdot v^2-\\gamma\\cdot\\frac{m_E\\cdot m}{R_E}\\ge0$",
+        "kinetische und potenzielle Energie hängen nur vom Betrag der Geschwindigkeit bzw. vom Abstand ab, nicht von einer Richtung",
+        "die Richtung bestimmt nur die Form der Bahn; Voraussetzung ist, dass die Bahn nicht wieder in die Erde führt",
+        "man startet trotzdem nach Osten, weil die Erddrehung dann einen Teil der nötigen Geschwindigkeit schon mitgibt"
+       ]
+      },
+      {
+       "id": "c8-e-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K",
+       "f": "Für die potenzielle Energie im Erdfeld kann man den Bezugspunkt auf der Erdoberfläche oder im Unendlichen wählen. Beurteilen Sie, welche Wahl für die Raumfahrt zweckmäßiger ist.",
+       "e": [
+        "beide Wahlen sind gleichwertig: Energiedifferenzen und berechnete Geschwindigkeiten stimmen überein",
+        "Oberfläche: $E_{Pot}=\\gamma\\cdot m_E\\cdot m\\cdot\\left(\\frac{1}{R_E}-\\frac{1}{r}\\right)$, positiv und anschaulich wie $m\\cdot g\\cdot h$",
+        "Unendlich: einfachere Formel $-\\gamma\\cdot\\frac{m_E\\cdot m}{r}$; das Vorzeichen der Gesamtenergie zeigt sofort, ob ein Körper gebunden ist ($E_{ges}<0$) oder entkommt",
+        "bei mehreren Himmelskörpern (Erde, Mond, Sonne) ist „unendlich“ ein gemeinsamer Bezugspunkt – deshalb ist er in der Raumfahrt zweckmäßiger"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Energie im Gravitationsfeld",
+   "titel": "Hubarbeit im Gravitationsfeld",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c9-e-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "FW",
+       "f": "Erläutern Sie, wie man die Hubarbeit von der Erdoberfläche bis auf eine Satellitenbahn berechnet, obwohl sich die Gravitationskraft unterwegs ändert.",
+       "e": [
+        "$W=F\\cdot s$ gilt nur für eine konstante Kraft; die Gravitationskraft nimmt aber mit $\\frac{1}{r^2}$ ab",
+        "die Arbeit ist die Fläche unter dem Graphen $F(r)$ zwischen Start- und Zielabstand",
+        "für das radiale Feld ergibt das $W=\\gamma\\cdot m_E\\cdot m\\cdot\\left(\\frac{1}{r_1}-\\frac{1}{r_2}\\right)$ mit $r_1$ Start und $r_2$ Ziel",
+        "$r_1$ und $r_2$ werden vom Erdmittelpunkt aus gemessen"
+       ]
+      },
+      {
+       "id": "c9-e-1-2",
+       "art": "Darstellung lesen",
+       "k": "K",
+       "f": "In einem Diagramm ist die Gravitationskraft der Erde auf einen Körper über dem Abstand $r$ vom Erdmittelpunkt aufgetragen. Erläutern Sie, wie man darin die Hubarbeit von $R_E$ bis $2\\,R_E$ und die Näherung $m\\cdot g\\cdot h$ erkennt.",
+       "e": [
+        "Hubarbeit = Fläche unter der fallenden Kurve $F(r)$ zwischen $R_E$ und $2\\,R_E$",
+        "$m\\cdot g\\cdot h$ = Rechteck mit der Höhe $F(R_E)$ über derselben Strecke",
+        "das Rechteck ragt über die Kurve hinaus: $m\\cdot g\\cdot h$ ist zu groß, hier sogar doppelt so groß wie die richtige Arbeit $\\frac{1}{2}\\cdot m\\cdot g\\cdot R_E$"
+       ]
+      },
+      {
+       "id": "c9-e-1-3",
+       "art": "Ergebnis deuten",
+       "k": "FW",
+       "f": "Bestimmen Sie, um wie viel Prozent $m\\cdot g\\cdot h$ die Hubarbeit bis auf $100\\,\\mathrm{km}$ Höhe überschätzt.",
+       "e": [
+        "um etwa $1{,}5\\,\\%$",
+        "exakt pro Kilogramm: $\\gamma\\cdot m_E\\cdot\\left(\\frac{1}{R_E}-\\frac{1}{R_E+h}\\right)\\approx9{,}66\\cdot10^5\\,\\mathrm{J/kg}$; genähert $g\\cdot h=9{,}81\\cdot10^5\\,\\mathrm{J/kg}$",
+        "passt zur Faustregel: relativer Fehler $\\approx\\frac{h}{R_E}=\\frac{100}{6370}\\approx1{,}6\\,\\%$ (der kleine Unterschied kommt vom gerundeten $g$)",
+        "für Forschungsraketen oft noch vertretbar, für Satellitenbahnen nicht mehr"
+       ]
+      },
+      {
+       "id": "c9-e-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K",
+       "f": "Skizzieren Sie, wie die Hubarbeit von der Erdoberfläche aus von der erreichten Höhe $h$ abhängt, und zeichnen Sie $m\\cdot g\\cdot h$ zum Vergleich ein.",
+       "e": [
+        "$m\\cdot g\\cdot h$: Ursprungsgerade, die ohne Grenze wächst",
+        "exakte Hubarbeit $W=m\\cdot g\\cdot R_E\\cdot\\frac{h}{R_E+h}$: startet mit derselben Steigung wie die Gerade, bleibt aber darunter und wird immer flacher",
+        "sie nähert sich dem Grenzwert $m\\cdot g\\cdot R_E=\\gamma\\cdot\\frac{m_E\\cdot m}{R_E}$, der Arbeit bis ins Unendliche"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-e-2-1",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Um einen Körper von $0$ auf $1000\\,\\mathrm{km}$ Höhe zu heben, braucht man dieselbe Arbeit wie von $10\\,000$ auf $11\\,000\\,\\mathrm{km}$ Höhe.“",
+       "e": [
+        "falsch: Die untere Strecke kostet etwa sechsmal so viel",
+        "pro Kilogramm: $\\gamma\\cdot m_E\\cdot\\left(\\frac{1}{R_E}-\\frac{1}{R_E+1000\\,\\mathrm{km}}\\right)\\approx8{,}5\\cdot10^6\\,\\mathrm{J/kg}$, weiter oben nur $\\approx1{,}4\\cdot10^6\\,\\mathrm{J/kg}$",
+        "in größerem Abstand ist die Gravitationskraft viel kleiner; derselbe Höhenunterschied kostet dort weniger Arbeit",
+        "die Aussage stimmt nur im homogenen Feld ($m\\cdot g\\cdot h$)"
+       ]
+      },
+      {
+       "id": "c9-e-2-2",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Eine Sonde ($1{,}0\\,\\mathrm{t}$) wird von der Mondoberfläche ($R_M=1737\\,\\mathrm{km}$, $g_M=1{,}62\\,\\mathrm{N/kg}$) auf $100\\,\\mathrm{km}$ Höhe gebracht. Beurteilen Sie, ob man die Hubarbeit mit $m\\cdot g_M\\cdot h$ berechnen darf.",
+       "e": [
+        "$m\\cdot g_M\\cdot h\\approx1{,}62\\cdot10^8\\,\\mathrm{J}$, exakt $W=m\\cdot g_M\\cdot R_M\\cdot\\frac{h}{R_M+h}\\approx1{,}53\\cdot10^8\\,\\mathrm{J}$",
+        "Fehler etwa $\\frac{h}{R_M}\\approx6\\,\\%$ – fast viermal so viel wie bei $100\\,\\mathrm{km}$ über der Erde",
+        "entscheidend ist das Verhältnis von Höhe zu Radius; auf kleinen Himmelskörpern versagt das homogene Modell früher"
+       ]
+      },
+      {
+       "id": "c9-e-2-3",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Für die Hubarbeit auf $400\\,\\mathrm{km}$ Höhe setzt eine Schülerin $r_1=6370\\,\\mathrm{km}$ und $r_2=400\\,\\mathrm{km}$ in $W=\\gamma\\cdot m_E\\cdot m\\cdot\\left(\\frac{1}{r_1}-\\frac{1}{r_2}\\right)$ ein. Nehmen Sie Stellung.",
+       "e": [
+        "Fehler: $r_2$ ist der Abstand vom Erdmittelpunkt, nicht die Höhe: $r_2=6770\\,\\mathrm{km}$",
+        "mit ihren Werten wird die Klammer negativ – eine negative Hubarbeit ist ein deutliches Warnsignal",
+        "richtig pro Kilogramm: $\\gamma\\cdot m_E\\cdot\\left(\\frac{1}{6{,}37\\cdot10^6\\,\\mathrm{m}}-\\frac{1}{6{,}77\\cdot10^6\\,\\mathrm{m}}\\right)\\approx3{,}7\\cdot10^6\\,\\mathrm{J/kg}$"
+       ]
+      },
+      {
+       "id": "c9-e-2-4",
+       "art": "Modellieren",
+       "k": "EG",
+       "f": "Ein „Weltraumlift“ soll Lasten an einem Seil von der Erdoberfläche bis auf die Höhe geostationärer Satelliten ($r=42\\,200\\,\\mathrm{km}$) heben. Schätzen Sie die Energiekosten für $1\\,\\mathrm{t}$ Nutzlast bei $0{,}30$ Euro pro kWh ab.",
+       "e": [
+        "$W=\\gamma\\cdot m_E\\cdot m\\cdot\\left(\\frac{1}{R_E}-\\frac{1}{r}\\right)\\approx5{,}3\\cdot10^{10}\\,\\mathrm{J}\\approx1{,}5\\cdot10^4\\,\\mathrm{kWh}$",
+        "Kosten etwa $4400$ Euro",
+        "$m\\cdot g\\cdot h$ ergäbe das 6,6-Fache – hier unbrauchbar",
+        "Modell: nur die Hubarbeit gegen das Gravitationsfeld, ohne Verluste und ohne die Energie für die Bahngeschwindigkeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-e-3-1",
+       "art": "Modell beurteilen",
+       "k": "EG",
+       "f": "Eine Schülerin schätzt die Hubarbeit von $R_E$ bis $2\\,R_E$ ab, indem sie die Gravitationskraft in der Mitte, bei $1{,}5\\,R_E$, für den ganzen Weg ansetzt. Beurteilen Sie dieses Verfahren.",
+       "e": [
+        "Ergebnis: $F(1{,}5\\,R_E)\\cdot R_E=\\frac{1}{2{,}25}\\cdot m\\cdot g\\cdot R_E\\approx0{,}44\\cdot m\\cdot g\\cdot R_E$",
+        "exakt sind es $0{,}50\\cdot m\\cdot g\\cdot R_E$ – die Schätzung ist etwa $11\\,\\%$ zu klein",
+        "Grund: Der Graph $F(r)$ ist gekrümmt, links steil, rechts flach; links liegt die Kurve über dem Rechteck, rechts darunter, und links fehlt mehr Fläche, als rechts zu viel ist",
+        "besser: in kleinere Abschnitte zerlegen oder je Abschnitt das geometrische Mittel der Randkräfte nehmen – das liefert sogar das exakte Ergebnis"
+       ]
+      },
+      {
+       "id": "c9-e-3-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Ein Asteroid hat den Radius $1\\,\\mathrm{km}$ und die Dichte $2000\\,\\mathrm{kg/m^3}$. Beurteilen Sie, ob ein Astronaut ihn durch einen kräftigen Sprung für immer verlassen könnte.",
+       "e": [
+        "ja: Die Hubarbeit von der Oberfläche bis ins Unendliche beträgt mit $M\\approx8{,}4\\cdot10^{12}\\,\\mathrm{kg}$ pro Kilogramm nur $\\gamma\\cdot\\frac{M}{R}\\approx0{,}56\\,\\mathrm{J/kg}$",
+        "ein Sprung, der auf der Erde $0{,}5\\,\\mathrm{m}$ hoch führt, liefert pro Kilogramm etwa $g\\cdot h\\approx4{,}9\\,\\mathrm{J/kg}$ – fast das Neunfache",
+        "nötig ist nur $v=\\sqrt{2\\cdot0{,}56\\,\\mathrm{J/kg}}\\approx1{,}1\\,\\mathrm{m/s}$, Schritttempo; Astronauten müssten sich dort festhalten"
+       ]
+      },
+      {
+       "id": "c9-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Bei einem Flug zum Mond steckt der größte Teil der Hubarbeit gegen das Erdfeld im langen Weg zwischen Erde und Mond, nicht in den ersten paar Tausend Kilometern.“",
+       "e": [
+        "falsch: $W\\sim\\frac{1}{R_E}-\\frac{1}{r}$; bis $r=2\\,R_E$ (gut $6000\\,\\mathrm{km}$ Höhe) ist schon die Hälfte der Arbeit bis ins Unendliche verrichtet",
+        "bis zur Mondbahn sind es $1-\\frac{R_E}{r_{Mond}}\\approx98\\,\\%$ – der restliche Weg kostet kaum noch etwas",
+        "nahe der Erde ist die Kraft groß, dort kostet jeder Kilometer viel Arbeit"
+       ]
+      },
+      {
+       "id": "c9-e-3-4",
+       "art": "Verallgemeinern",
+       "k": "FW",
+       "f": "Zeigen Sie, dass die Hubarbeit im Gravitationsfeld der Erde nur vom Start- und Zielabstand abhängt, nicht vom Weg dazwischen.",
+       "e": [
+        "man zerlegt einen beliebigen Weg in kleine Stücke quer zum Feld (auf Kugelflächen um den Erdmittelpunkt) und Stücke in Feldrichtung",
+        "quer zum Feld steht die Kraft senkrecht zum Weg: keine Arbeit",
+        "die radialen Stücke ergeben zusammen den Weg von $r_1$ nach $r_2$; Stücke, die hin und wieder zurück führen, heben sich auf",
+        "deshalb gilt $W=\\gamma\\cdot m_E\\cdot m\\cdot\\left(\\frac{1}{r_1}-\\frac{1}{r_2}\\right)$ für jeden Weg – Voraussetzung dafür, dass man eine potenzielle Energie angeben kann"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Energie im Gravitationsfeld",
+   "titel": "Gravitationspotenzial",
+   "fragen": {
+    "eN": {
+     "I": [
+      {
+       "id": "c10-e-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "FW",
+       "f": "Erläutern Sie den Unterschied zwischen dem Potenzial an einem Ort im Gravitationsfeld und der potenziellen Energie eines Körpers an diesem Ort.",
+       "e": [
+        "Potenzial $V=\\frac{E_{Pot}}{m}$: potenzielle Energie pro Kilogramm, Einheit $\\mathrm{J/kg}$",
+        "$V$ hängt nur vom Ort (und vom felderzeugenden Körper) ab, nicht vom Probekörper",
+        "$E_{Pot}=m\\cdot V$ gehört zu einem bestimmten Körper und wächst mit seiner Masse",
+        "dieselbe Idee wie bei Feldstärke und Kraft: $G^*=\\frac{F_G}{m}$"
+       ]
+      },
+      {
+       "id": "c10-e-1-2",
+       "art": "Vernetzen",
+       "k": "K",
+       "f": "Zeigen Sie, dass man ein Potenzial statt in $\\mathrm{J/kg}$ auch in $\\mathrm{m^2/s^2}$ angeben kann.",
+       "e": [
+        "$1\\,\\frac{\\mathrm{J}}{\\mathrm{kg}}=1\\,\\frac{\\mathrm{N\\,m}}{\\mathrm{kg}}=1\\,\\frac{\\mathrm{kg\\,m^2/s^2}}{\\mathrm{kg}}=1\\,\\frac{\\mathrm{m^2}}{\\mathrm{s^2}}$",
+        "eine Potenzialdifferenz entspricht also dem Quadrat einer Geschwindigkeit: Fällt ein Körper aus der Ruhe durch $\\Delta V$, gilt $\\frac{1}{2}\\cdot v^2=\\Delta V$",
+        "Beispiel: $\\Delta V=6{,}25\\cdot10^7\\,\\mathrm{J/kg}$ (Erdoberfläche bis unendlich) gehört zu $v=\\sqrt{2\\cdot\\Delta V}\\approx11{,}2\\,\\mathrm{km/s}$"
+       ]
+      },
+      {
+       "id": "c10-e-1-3",
+       "art": "Verfahren übertragen",
+       "k": "FW",
+       "f": "Bestimmen Sie die Potenzialdifferenz zwischen Fuß und Spitze des Hamburger Fernsehturms ($279\\,\\mathrm{m}$).",
+       "e": [
+        "$\\Delta V=g\\cdot h=9{,}81\\,\\mathrm{N/kg}\\cdot279\\,\\mathrm{m}\\approx2{,}74\\cdot10^3\\,\\mathrm{J/kg}$",
+        "bei so kleinen Höhen gilt das homogene Modell",
+        "für eine Person mit $70\\,\\mathrm{kg}$: $\\Delta E_{Pot}=m\\cdot\\Delta V\\approx1{,}9\\cdot10^5\\,\\mathrm{J}$; für jede andere Masse entsprechend"
+       ]
+      },
+      {
+       "id": "c10-e-1-4",
+       "art": "Darstellung lesen",
+       "k": "FW",
+       "f": "In einem Bild des Erdfeldes sind Äquipotenziallinien als Kreise um die Erde eingezeichnet. Erläutern Sie ihre Bedeutung.",
+       "e": [
+        "auf einer Äquipotenziallinie (im Raum: Kugelfläche) hat das Potenzial überall denselben Wert",
+        "eine Bewegung längs der Fläche erfordert keine Hubarbeit",
+        "sie stehen überall senkrecht auf den Feldlinien, weil die Kraft keine Komponente längs der Fläche hat",
+        "nahe der Erdoberfläche (homogenes Modell) werden daraus waagerechte Ebenen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-e-2-1",
+       "art": "Fehleranalyse",
+       "k": "K",
+       "f": "Ein Satellit mit $500\\,\\mathrm{kg}$ kreist bei $r=7000\\,\\mathrm{km}$, einer mit $2000\\,\\mathrm{kg}$ bei $r=14\\,000\\,\\mathrm{km}$. Ein Schüler sagt: „Der äußere hat das höhere Potenzial, also auch die größere potenzielle Energie.“ Nehmen Sie Stellung.",
+       "e": [
+        "das höhere Potenzial stimmt: $V=-\\gamma\\cdot\\frac{m_E}{r}$, innen $\\approx-5{,}7\\cdot10^7\\,\\mathrm{J/kg}$, außen $\\approx-2{,}8\\cdot10^7\\,\\mathrm{J/kg}$",
+        "die Folgerung nicht: $E_{Pot}=m\\cdot V$ hängt auch von der Masse ab",
+        "innen $E_{Pot}\\approx-2{,}8\\cdot10^{10}\\,\\mathrm{J}$, außen $\\approx-5{,}7\\cdot10^{10}\\,\\mathrm{J}$ – der äußere hat die kleinere potenzielle Energie"
+       ]
+      },
+      {
+       "id": "c10-e-2-2",
+       "art": "Vernetzen",
+       "k": "FW",
+       "f": "Vergleichen Sie das Potenzial der Sonne am Ort der Erde mit dem Potenzial der Erde an ihrer eigenen Oberfläche (Bezugspunkt jeweils im Unendlichen).",
+       "e": [
+        "Sonne am Ort der Erde: $V=-\\gamma\\cdot\\frac{m_S}{1\\,\\mathrm{AE}}\\approx-8{,}9\\cdot10^8\\,\\mathrm{J/kg}$",
+        "Erde an ihrer Oberfläche: $V\\approx-6{,}3\\cdot10^7\\,\\mathrm{J/kg}$, nur etwa ein Vierzehntel davon",
+        "um das Sonnensystem von der Erdbahn aus zu verlassen, braucht man pro Kilogramm rund 14-mal so viel Energie wie zum Verlassen der Erde",
+        "die Hälfte davon hat die Erde mit ihrer Bahngeschwindigkeit von $30\\,\\mathrm{km/s}$ schon als kinetische Energie"
+       ]
+      },
+      {
+       "id": "c10-e-2-3",
+       "art": "Begründen",
+       "k": "K",
+       "f": "Um die Erde werden Äquipotenzialflächen in gleichen Schritten von $1\\cdot10^7\\,\\mathrm{J/kg}$ gezeichnet, beginnend an der Erdoberfläche ($V\\approx-6{,}25\\cdot10^7\\,\\mathrm{J/kg}$). Begründen Sie, warum die Flächen nach außen immer weiter auseinanderliegen.",
+       "e": [
+        "aus $V=-\\gamma\\cdot\\frac{m_E}{r}$ folgen die Radien $1{,}0$; $1{,}19$; $1{,}47$; $1{,}92$; $2{,}78$; $5{,}0$ und $25$ Erdradien",
+        "gleicher Potenzialschritt heißt gleiche Hubarbeit pro Kilogramm; weiter außen ist die Kraft kleiner, dafür braucht man einen längeren Weg",
+        "dicht liegende Äquipotenzialflächen zeigen ein starkes Feld, weit auseinanderliegende ein schwaches"
+       ]
+      },
+      {
+       "id": "c10-e-2-4",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Weil man den Nullpunkt des Potenzials frei wählen kann, ist das Potenzial physikalisch bedeutungslos.“",
+       "e": [
+        "richtig ist nur: Der Wert an einem einzelnen Ort hängt vom Bezugspunkt ab",
+        "Potenzialdifferenzen hängen nicht vom Bezugspunkt ab; sie liefern Arbeiten ($W=m\\cdot\\Delta V$) und Geschwindigkeitsänderungen",
+        "mit dem Bezugspunkt im Unendlichen bekommt sogar das Vorzeichen eine Bedeutung: gebunden oder nicht"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-e-3-1",
+       "art": "Gegenbeispiel",
+       "k": "FW",
+       "f": "Beurteilen Sie die Aussage: „Wo das Potenzial null ist, ist auch die Feldstärke null.“",
+       "e": [
+        "falsch; Gegenbeispiel: Mit Bezugspunkt auf der Erdoberfläche ist dort $V=0$, die Feldstärke aber $9{,}81\\,\\mathrm{N/kg}$",
+        "umgekehrt: Im Punkt N zwischen Erde und Mond ist $G^*=0$, das Potenzial aber $\\approx-1{,}3\\cdot10^6\\,\\mathrm{J/kg}$",
+        "die Feldstärke hängt davon ab, wie schnell sich das Potenzial von Ort zu Ort ändert, nicht von seinem Wert",
+        "nur mit dem Bezugspunkt im Unendlichen gehen beide weit draußen gemeinsam gegen null"
+       ]
+      },
+      {
+       "id": "c10-e-3-2",
+       "art": "Vernetzen",
+       "k": "EG",
+       "f": "Eine Kapsel fliegt von der Erde zum Mond und zurück. Erläutern Sie mithilfe des Potenzialverlaufs auf der Verbindungslinie, warum der Rückflug energetisch viel günstiger ist.",
+       "e": [
+        "das gemeinsame Potenzial von Erde und Mond steigt von der Erdoberfläche ($\\approx-6{,}25\\cdot10^7\\,\\mathrm{J/kg}$) bis zum Punkt N ($\\approx-1{,}3\\cdot10^6\\,\\mathrm{J/kg}$) und fällt danach zur Mondoberfläche ($\\approx-3{,}9\\cdot10^6\\,\\mathrm{J/kg}$)",
+        "Hinflug: bis N müssen pro Kilogramm etwa $6{,}1\\cdot10^7\\,\\mathrm{J}$ aufgebracht werden, danach „fällt“ die Kapsel zum Mond",
+        "Rückflug: vom Mond bis N nur etwa $2{,}6\\cdot10^6\\,\\mathrm{J/kg}$, rund ein Vierundzwanzigstel",
+        "Modell: Erde und Mond ruhend; deshalb genügte bei Apollo eine kleine Aufstiegsstufe für den Rückweg"
+       ]
+      },
+      {
+       "id": "c10-e-3-3",
+       "art": "Aussage beurteilen",
+       "k": "B",
+       "f": "Beurteilen Sie die Aussage: „Das Potenzial beschreibt das Gravitationsfeld genauso vollständig wie die Feldstärke, ist aber einfacher.“",
+       "e": [
+        "im Wesentlichen richtig: Kennt man $V$ überall, kennt man auch das Feld – es zeigt senkrecht zu den Äquipotenzialflächen in Richtung abnehmenden Potenzials und ist dort stark, wo sich $V$ schnell ändert",
+        "einfacher: $V$ ist eine Zahl ohne Richtung; die Potenziale mehrerer Körper addiert man einfach, Feldstärken nur als Vektoren",
+        "für Energien und Geschwindigkeiten ist $V$ direkt nützlich, für Kräfte und Bahnkrümmungen braucht man $G^*$",
+        "Ausblick: Die Feldstärke ist die Änderungsrate (Ableitung) des Potenzials nach dem Ort"
+       ]
+      },
+      {
+       "id": "c10-e-3-4",
+       "art": "Modelle vergleichen",
+       "k": "K",
+       "f": "Vergleichen Sie Äquipotenziallinien im Gravitationsfeld mit den Höhenlinien einer Wanderkarte.",
+       "e": [
+        "gemeinsam: Linien gleicher Höhe bzw. gleichen Potenzials; längs einer Linie ist keine Hubarbeit nötig",
+        "dicht liegende Linien bedeuten steiles Gelände bzw. starkes Feld; ein Ball rollt senkrecht zu den Höhenlinien bergab, so wie die Kraft senkrecht zu den Äquipotenziallinien zeigt",
+        "Grenzen: Höhenlinien beschreiben das homogene Feld nahe der Erdoberfläche ($\\Delta V=g\\cdot\\Delta h$); im Großen ist das Potenzial um die Erde ein „Trichter“ mit $V\\sim-\\frac{1}{r}$, dessen Wände nach außen flacher werden"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

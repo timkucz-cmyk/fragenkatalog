@@ -1,0 +1,2884 @@
+{
+ "fach": "mathe",
+ "stufe": "7",
+ "titel": "Proportionale und antiproportionale Funktionen",
+ "quelle": "Lerntheke 7/zuordnungen (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Mit Kommazahlen und Brüchen rechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du $\\frac{3}{5} : \\frac{3}{10}$ berechnest.",
+       "e": [
+        "Ergebnis: $2$",
+        "durch einen Bruch teilt man, indem man mit dem Kehrwert multipliziert: $\\frac{3}{5} \\cdot \\frac{10}{3}$",
+        "Zähler mal Zähler, Nenner mal Nenner: $\\frac{30}{15} = 2$ (geschickter: vorher kürzen)",
+        "Kontrolle: $\\frac{3}{10}$ passt in $\\frac{6}{10}$ genau zweimal"
+       ],
+       "fv": "Nur den ersten Bruch umdrehen oder beide Brüche umdrehen."
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib $\\frac{3}{4}$, $\\frac{1}{5}$ und $\\frac{3}{8}$ als Kommazahl an.",
+       "e": [
+        "$\\frac{3}{4} = 0{,}75$, $\\frac{1}{5} = 0{,}2$, $\\frac{3}{8} = 0{,}375$",
+        "Weg 1: auf Zehntel, Hundertstel oder Tausendstel erweitern, z. B. $\\frac{3}{4} = \\frac{75}{100}$, $\\frac{1}{5} = \\frac{2}{10}$",
+        "Weg 2: Zähler durch Nenner teilen, z. B. $3 : 8 = 0{,}375$",
+        "Hilfe: $\\frac{1}{8} = 0{,}125$ ist die Hälfte von $\\frac{1}{4} = 0{,}25$"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne zu rechnen, welches Vorzeichen das Ergebnis von $(-2{,}5) \\cdot (-4) \\cdot (-0{,}1)$ hat.",
+       "e": [
+        "Das Ergebnis ist negativ",
+        "zwei negative Faktoren ergeben ein positives Produkt, der dritte negative Faktor macht es wieder negativ",
+        "allgemein: ungerade Anzahl negativer Faktoren → negatives Ergebnis",
+        "Kontrolle: $(-2{,}5) \\cdot (-4) = 10$ und $10 \\cdot (-0{,}1) = -1$"
+       ]
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man „$\\frac{3}{4}$ von 12“ mit $\\frac{3}{4} \\cdot 12$ berechnet.",
+       "e": [
+        "Ergebnis: $9$",
+        "ein Viertel von 12 ist $12 : 4 = 3$, drei Viertel sind dreimal so viel: $3 \\cdot 3 = 9$",
+        "genau das rechnet $\\frac{3}{4} \\cdot 12 = \\frac{3 \\cdot 12}{4} = \\frac{36}{4} = 9$",
+        "„von“ bei Bruchteilen bedeutet also „mal“"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jonas rechnet $\\frac{2}{3} \\cdot \\frac{4}{3} = \\frac{8}{3}$ und sagt: „Die Nenner sind gleich, also bleibt der Nenner.“ Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $\\frac{2}{3} \\cdot \\frac{4}{3} = \\frac{2 \\cdot 4}{3 \\cdot 3} = \\frac{8}{9}$",
+        "Jonas verwechselt die Regel für das Addieren (gleicher Nenner bleibt) mit der für das Multiplizieren (Nenner mal Nenner)",
+        "Überschlag: $\\frac{4}{3}$ ist nur etwas mehr als 1, das Ergebnis muss also etwas mehr als $\\frac{2}{3}$ sein – $\\frac{8}{3}$ ist fast 3 und viel zu groß"
+       ]
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Malnehmen macht eine Zahl immer größer, Teilen macht sie immer kleiner.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $8 \\cdot 0{,}5 = 4$ ist kleiner als 8, und $8 : 0{,}5 = 16$ ist größer als 8",
+        "die Aussage stimmt nur für positive Zahlen, wenn man mit Zahlen größer als 1 multipliziert bzw. durch sie teilt",
+        "Mal $0{,}5$ heißt „die Hälfte davon“, durch $0{,}5$ heißt „Wie oft passt ein Halbes hinein?“"
+       ],
+       "fv": "Die Erfahrung aus dem Rechnen mit natürlichen Zahlen wird auf Kommazahlen und Brüche übertragen."
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Mila berechnet $4{,}9 \\cdot 0{,}21 = 10{,}29$. Prüfe mit einem Überschlag, ob das stimmen kann.",
+       "e": [
+        "Kann nicht stimmen",
+        "Überschlag: $5 \\cdot 0{,}2 = 1$, das Ergebnis muss also ungefähr 1 sein",
+        "richtig: $49 \\cdot 21 = 1029$, zusammen drei Nachkommastellen, also $1{,}029$",
+        "Mila hat das Komma an der falschen Stelle gesetzt"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Bäcker füllt 6 kg Mehl in Tüten mit je $\\frac{3}{4}$ kg. Bestimme, wie viele Tüten er füllen kann.",
+       "e": [
+        "8 Tüten",
+        "gesucht ist, wie oft $\\frac{3}{4}$ kg in 6 kg passen: $6 : \\frac{3}{4} = 6 \\cdot \\frac{4}{3} = \\frac{24}{3} = 8$",
+        "anders: In 3 kg passen 4 Tüten, in 6 kg also 8",
+        "Probe: $8 \\cdot \\frac{3}{4} = \\frac{24}{4} = 6$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, für welche Zahlen $a$ das Produkt $a \\cdot 0{,}5$ größer ist als $a$ selbst.",
+       "e": [
+        "Genau für negative Zahlen",
+        "Beispiel: $(-4) \\cdot 0{,}5 = -2$, und $-2$ ist größer als $-4$ (liegt weiter rechts auf der Zahlengeraden)",
+        "für positive Zahlen wird das Ergebnis kleiner (Hälfte), für $a = 0$ bleibt es gleich",
+        "„Die Hälfte“ einer negativen Zahl liegt näher an der Null und ist deshalb größer"
+       ],
+       "fv": "„Die Hälfte ist immer weniger“ – bei negativen Zahlen bedeutet „näher an der Null“ aber „größer“."
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum $3{,}6 : 0{,}4$ dasselbe Ergebnis hat wie $36 : 4$.",
+       "e": [
+        "Beide ergeben 9",
+        "beide Zahlen wurden mit 10 multipliziert; dann passt die zweite Zahl gleich oft in die erste",
+        "anschaulich: $3{,}6$ sind 36 Zehntel, $0{,}4$ sind 4 Zehntel – 4 Zehntel passen 9-mal in 36 Zehntel",
+        "Probe: $9 \\cdot 0{,}4 = 3{,}6$",
+        "der Trick klappt nur, wenn man beide Zahlen mit derselben Zahl multipliziert"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Jede Zahl hat einen Kehrwert, und Zahl mal Kehrwert ergibt immer 1.“",
+       "e": [
+        "Fast richtig – die Null hat keinen Kehrwert",
+        "es gibt keine Zahl, die mit 0 multipliziert 1 ergibt (und $\\frac{1}{0}$ ist nicht erlaubt)",
+        "für alle anderen Zahlen stimmt es, auch für negative: $-\\frac{2}{3} \\cdot \\left(-\\frac{3}{2}\\right) = 1$",
+        "auch Kommazahlen und ganze Zahlen haben Kehrwerte: $0{,}25 \\cdot 4 = 1$, $5 \\cdot \\frac{1}{5} = 1$"
+       ],
+       "fv": "Der Kehrwert einer negativen Zahl sei positiv – das Vorzeichen bleibt aber erhalten."
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Max berechnet $\\frac{3}{4} \\cdot 0{,}8$ mit Kommazahlen, Ida mit Brüchen. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide kommen auf $0{,}6$",
+        "Max: $0{,}75 \\cdot 0{,}8 = 0{,}600 = 0{,}6$ ($75 \\cdot 8 = 600$, drei Nachkommastellen)",
+        "Ida: $\\frac{3}{4} \\cdot \\frac{4}{5} = \\frac{3}{5} = 0{,}6$ – durch Kürzen der 4 besonders einfach",
+        "der Bruchweg geht immer, der Kommaweg nur, wenn der Bruch eine abbrechende Kommazahl hat (bei $\\frac{1}{3} = 0{,}333\\ldots$ wird es ungenau)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Punkte im Koordinatensystem",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du den Punkt $P(-2{,}5\\mid 4)$ in ein Koordinatensystem einträgst.",
+       "e": [
+        "Im Ursprung $(0\\mid 0)$ starten",
+        "zuerst der x-Wert: 2,5 Einheiten nach links, weil er negativ ist",
+        "dann der y-Wert: 4 Einheiten nach oben",
+        "die halbe Einheit genau abmessen, z. B. ein Kästchen, wenn eine Einheit zwei Kästchen lang ist"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erkläre, wo alle Punkte mit dem x-Wert 0 liegen und wo alle Punkte mit dem y-Wert 0 liegen.",
+       "e": [
+        "x-Wert 0: auf der y-Achse, z. B. $(0\\mid 3)$ oder $(0\\mid -2)$",
+        "y-Wert 0: auf der x-Achse, z. B. $(4\\mid 0)$ oder $(-1{,}5\\mid 0)$",
+        "Begründung: Der x-Wert sagt, wie weit man nach rechts oder links geht – bei 0 bleibt man auf der senkrechten Achse",
+        "der Ursprung $(0\\mid 0)$ liegt auf beiden Achsen"
+       ],
+       "fv": "Verwechslung: „x-Wert 0 heißt: auf der x-Achse“."
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum $A(3\\mid -1)$ und $B(-1\\mid 3)$ verschiedene Punkte sind.",
+       "e": [
+        "Bei Koordinaten kommt es auf die Reihenfolge an: zuerst der x-Wert, dann der y-Wert",
+        "$A$ liegt 3 nach rechts und 1 nach unten, also rechts unten",
+        "$B$ liegt 1 nach links und 3 nach oben, also links oben",
+        "gleich wären die Punkte nur, wenn beide Koordinaten übereinstimmen"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K3",
+       "f": "Gib den Punkt an, der genau in der Mitte zwischen $A(-3\\mid 2)$ und $B(5\\mid 2)$ liegt.",
+       "e": [
+        "$M(1\\mid 2)$",
+        "beide Punkte haben den y-Wert 2, die Strecke verläuft waagerecht",
+        "von $-3$ bis $5$ sind es 8 Einheiten, die Hälfte sind 4: $-3 + 4 = 1$",
+        "Kontrolle: Von 1 bis 5 sind es ebenfalls 4 Einheiten"
+       ],
+       "fv": "Mitte bei $5 - 3 = 2$ vermutet, weil die Strecke über die y-Achse hinweg nicht richtig gezählt wird."
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Im Koordinatensystem sind zwei Kästchen eine Einheit. Ole zählt vom Ursprung aus 3 Kästchen nach rechts und 1 Kästchen nach unten und schreibt $(3\\mid -1)$. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $(1{,}5\\mid -0{,}5)$",
+        "Ole hat Kästchen gezählt statt Einheiten",
+        "3 Kästchen sind $3 : 2 = 1{,}5$ Einheiten, 1 Kästchen ist eine halbe Einheit",
+        "deshalb immer zuerst die Achsenbeschriftung lesen"
+       ]
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lisa sagt: „Der Punkt $(-3\\mid 1)$ liegt näher an der y-Achse als der Punkt $(2\\mid 1)$, weil $-3$ kleiner ist als 2.“ Beurteile Lisas Aussage.",
+       "e": [
+        "Falsch: $(2\\mid 1)$ liegt näher an der y-Achse",
+        "der Abstand zur y-Achse ist der Abstand des x-Werts von 0, also 3 Einheiten bzw. 2 Einheiten",
+        "das Vorzeichen sagt nur, auf welcher Seite der Punkt liegt (links oder rechts)",
+        "„kleiner“ heißt „weiter links“, nicht „näher an der Achse“"
+       ]
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "$A(-1\\mid -2)$ und $B(2\\mid -2)$ sind zwei benachbarte Ecken eines Quadrats. Bestimme die beiden anderen Ecken.",
+       "e": [
+        "Zwei Lösungen: $C(2\\mid 1)$ und $D(-1\\mid 1)$ oder $C(2\\mid -5)$ und $D(-1\\mid -5)$",
+        "die Seite $AB$ ist waagerecht und $2 - (-1) = 3$ Einheiten lang",
+        "die anderen Ecken liegen 3 Einheiten senkrecht darüber oder darunter: $-2 + 3 = 1$ bzw. $-2 - 3 = -5$",
+        "die x-Werte bleiben gleich"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Auf einem Plan des Schulhofs liegt der Eingang im Ursprung, die x-Achse zeigt nach Osten, die y-Achse nach Norden, eine Einheit sind 10 m. Der Kiosk liegt 25 m westlich und 40 m südlich vom Eingang. Gib den Punkt des Kiosks an.",
+       "e": [
+        "$K(-2{,}5\\mid -4)$",
+        "westlich ist entgegen der x-Achse, also ein negativer x-Wert: $25 : 10 = 2{,}5$",
+        "südlich ist entgegen der y-Achse, also ein negativer y-Wert: $40 : 10 = 4$",
+        "die Meter müssen erst in Einheiten umgerechnet werden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Vertauscht man bei einem Punkt den x-Wert und den y-Wert, kommt man immer zu einem anderen Punkt.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: $(2\\mid 2)$ bleibt beim Vertauschen derselbe Punkt, ebenso $(-1{,}5\\mid -1{,}5)$",
+        "das passiert genau dann, wenn x-Wert und y-Wert gleich sind",
+        "diese Punkte liegen alle auf einer Geraden schräg durch den Ursprung (von links unten nach rechts oben)"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K5",
+       "f": "Untersuche, wo im Koordinatensystem alle Punkte liegen, deren x-Wert und y-Wert verschiedene Vorzeichen haben.",
+       "e": [
+        "Links oben oder rechts unten",
+        "x negativ und y positiv: links von der y-Achse und über der x-Achse",
+        "x positiv und y negativ: rechts von der y-Achse und unter der x-Achse",
+        "Punkte auf den Achsen gehören nicht dazu, weil 0 kein Vorzeichen hat"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Lena sagt: „Zwischen $(1\\mid 2)$ und $(2\\mid 2)$ gibt es keinen Punkt, der auch den y-Wert 2 hat.“ Beurteile Lenas Aussage.",
+       "e": [
+        "Falsch",
+        "zum Beispiel $(1{,}5\\mid 2)$, $(1{,}25\\mid 2)$ oder $(1{,}9\\mid 2)$ liegen dazwischen",
+        "zwischen zwei Zahlen gibt es immer weitere Kommazahlen und Brüche, also unendlich viele solche Punkte",
+        "Lena denkt nur an ganze Zahlen"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Modelle vergleichen",
+       "k": "K4",
+       "f": "Beim Spiel „Schiffe versenken“ nennt man Felder wie „B4“. Vergleiche diese Angabe mit einem Punkt im Koordinatensystem.",
+       "e": [
+        "Gemeinsam: Zwei Angaben in fester Reihenfolge (Spalte, dann Zeile) legen eine Stelle fest",
+        "beim Spiel ist es ein Kästchen (eine Fläche), im Koordinatensystem ein Punkt, an dem sich zwei Linien kreuzen",
+        "das Spiel nutzt Buchstaben und nur wenige ganze Zahlen, im Koordinatensystem gibt es auch negative Zahlen und Kommazahlen",
+        "zwischen B4 und B5 gibt es kein weiteres Feld, zwischen zwei Punkten aber immer weitere Punkte"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Größen umwandeln",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du 3,2 kg in Gramm und 450 g in Kilogramm umwandelst.",
+       "e": [
+        "3,2 kg = 3200 g und 450 g = 0,45 kg",
+        "Umrechnungszahl: 1 kg = 1000 g",
+        "in die kleinere Einheit: mal 1000, das Komma rückt drei Stellen nach rechts",
+        "in die größere Einheit: durch 1000, das Komma rückt drei Stellen nach links"
+       ]
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib 12 Minuten als Bruchteil einer Stunde und als Kommazahl in Stunden an.",
+       "e": [
+        "$\\frac{1}{5}$ h $= 0{,}2$ h",
+        "eine Stunde hat 60 Minuten: $\\frac{12}{60} = \\frac{1}{5}$",
+        "$\\frac{1}{5} = \\frac{2}{10} = 0{,}2$",
+        "Kontrolle: $0{,}2 \\cdot 60 = 12$"
+       ],
+       "fv": "12 min = 0,12 h – Minuten werden wie Hundertstel behandelt."
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Erkläre, in welcher Einheit man die Masse eines Lastwagens, eines Apfels und einer Ameise sinnvoll angibt.",
+       "e": [
+        "Lastwagen in Tonnen (t), z. B. 12 t",
+        "Apfel in Gramm (g), z. B. 150 g",
+        "Ameise in Milligramm (mg), z. B. 5 mg",
+        "sinnvoll ist die Einheit, bei der eine gut vorstellbare Zahl herauskommt – nicht 12 000 000 g und nicht 0,005 g"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum 2,5 € und 2,05 € verschiedene Beträge sind.",
+       "e": [
+        "2,5 € = 2,50 € = 250 ct, aber 2,05 € = 205 ct",
+        "die erste Nachkommastelle zählt die Zehntel-Euro (10 ct), die zweite die Cent",
+        "bei 2,5 € steht die 5 an der Zehntel-Stelle, das sind 50 ct",
+        "eine Null am Ende darf man weglassen, eine Null direkt hinter dem Komma nicht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K2",
+       "f": "Nils schreibt: „2,5 h sind 2 h 50 min.“ Nimm Stellung.",
+       "e": [
+        "Falsch, richtig sind 2 h 30 min (150 min)",
+        "0,5 h ist eine halbe Stunde, also 30 min",
+        "Nils behandelt die Stunde, als hätte sie 100 Minuten",
+        "bei Zeit ist die Umrechnungszahl 60, nicht 100"
+       ]
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Beim Umwandeln in die nächstkleinere Einheit multipliziert man immer mit 10, 100 oder 1000.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel Zeit: 1 h = 60 min, 1 min = 60 s, 1 Tag = 24 h",
+        "richtig ist die Aussage bei Länge (10, 100, 1000), Masse (1000) und Geld (100)",
+        "deshalb kann man bei Zeitangaben nicht einfach das Komma verschieben"
+       ]
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ordne die Längen 0,8 km, 750 m und 80 000 cm der Größe nach.",
+       "e": [
+        "750 m ist am kleinsten, 0,8 km und 80 000 cm sind gleich lang",
+        "alles in Meter: 0,8 km = 800 m, 80 000 cm = 800 m",
+        "vergleichen kann man nur in derselben Einheit",
+        "die große Zahl 80 000 täuscht: Zentimeter sind eine sehr kleine Einheit"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Päckchen darf höchstens 2 kg wiegen. Es enthält drei Bücher mit je 450 g und eine Dose mit 0,6 kg. Prüfe, ob es als Päckchen verschickt werden darf.",
+       "e": [
+        "Ja, knapp: zusammen 1,95 kg",
+        "Bücher: $3 \\cdot 450$ g $= 1350$ g, Dose: 0,6 kg = 600 g",
+        "$1350$ g $+ 600$ g $= 1950$ g $= 1{,}95$ kg",
+        "Einschränkung: Karton und Polstermaterial wiegen auch etwas – dann wird es eng"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Kommazahlen sind bei Zeitangaben ungenau, deshalb schreibt man besser 1 h 15 min statt 1,25 h.“",
+       "e": [
+        "Bei diesem Beispiel falsch: 1,25 h ist genau 1 h 15 min",
+        "die Kommazahl ist sogar praktisch, weil man mit ihr direkt rechnen kann",
+        "richtig ist sie aber z. B. bei 20 min $= \\frac{1}{3}$ h $= 0{,}333\\ldots$ h – dort muss man runden",
+        "also: Kommazahl, wenn sie aufgeht, sonst Bruch oder Stunden und Minuten"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Randfall",
+       "k": "K4",
+       "f": "Beurteile, ob man einen Betrag von 0,125 € bezahlen kann.",
+       "e": [
+        "Mit Münzen nicht: 0,125 € sind 12,5 ct, die kleinste Münze ist 1 ct",
+        "Beträge mit mehr als zwei Nachkommastellen gibt es trotzdem, z. B. beim Spritpreis pro Liter oder bei Strompreisen",
+        "bezahlt wird am Ende ein auf ganze Cent gerundeter Gesamtbetrag",
+        "mathematisch ist 0,125 € eine sinnvolle Größe, nur im Alltag nicht genau bezahlbar"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Lars sagt: „Beim Umwandeln in die kleinere Einheit lasse ich einfach das Komma weg: 2,75 m = 275 cm.“ Beurteile Lars' Regel.",
+       "e": [
+        "Die Regel stimmt nur manchmal – bei 2,75 m zufällig",
+        "das Komma rückt so viele Stellen, wie die Umrechnungszahl Nullen hat; bei m → cm sind es 2, und 2,75 hat genau 2 Nachkommastellen",
+        "Gegenbeispiele: 3,5 kg = 3500 g (nicht 35 g), 1,2 m = 120 cm (nicht 12 cm)",
+        "bei Zeit klappt es nie sicher: 0,5 h = 30 min (nicht 5 min)"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Entscheide, ob eine Million Sekunden eher 12 Tage, 12 Wochen oder 12 Monate sind.",
+       "e": [
+        "Etwa 12 Tage (genauer: etwa 11 Tage und 14 Stunden)",
+        "ein Tag hat $24 \\cdot 60 \\cdot 60 = 86\\,400$ Sekunden",
+        "11 Tage sind $950\\,400$ s, 12 Tage sind $1\\,036\\,800$ s – eine Million liegt dazwischen",
+        "Überschlag genügt: 1 Tag ist knapp 100 000 s, also sind eine Million Sekunden gut 10 Tage"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Mit Größen rechnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Ein Containerschiff fährt gleichmäßig mit 30 km/h. Erkläre, was diese Angabe bedeutet.",
+       "e": [
+        "In einer Stunde legt das Schiff 30 km zurück",
+        "„km/h“ heißt „Kilometer pro Stunde“",
+        "bei gleichbleibender Geschwindigkeit schafft es in einer Minute $30\\,000$ m $: 60 = 500$ m",
+        "die Angabe sagt nicht, wie lange es fährt oder wie weit es insgesamt kommt"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Ein Zug fährt um 9:47 Uhr ab und kommt um 11:15 Uhr an. Beschreibe, wie du die Fahrzeit bestimmst.",
+       "e": [
+        "Fahrzeit: 1 h 28 min = 88 min",
+        "in Etappen bis zu vollen Stunden: 9:47 bis 10:00 sind 13 min, 10:00 bis 11:00 sind 60 min, 11:00 bis 11:15 sind 15 min",
+        "$13 + 60 + 15 = 88$ min",
+        "nicht wie Kommazahlen subtrahieren: $11{,}15 - 9{,}47 = 1{,}68$ ergibt keine Zeit, weil eine Stunde 60 Minuten hat"
+       ]
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Auf einem Wegweiser steht „Leuchtturm 4,5 km“. Du gehst gleichmäßig 5 km pro Stunde. Bestimme, wie lange du bis zum Leuchtturm brauchst.",
+       "e": [
+        "54 Minuten",
+        "Zeit: $4{,}5 : 5 = 0{,}9$, also 0,9 h",
+        "0,9 h $= 0{,}9 \\cdot 60$ min $= 54$ min",
+        "Annahme: gleichbleibendes Tempo ohne Pause"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man 2 m + 30 cm nicht als 32 ausrechnen darf.",
+       "e": [
+        "Man darf nur Größen in derselben Einheit addieren",
+        "erst umwandeln: 2 m = 200 cm, also 200 cm + 30 cm = 230 cm = 2,30 m",
+        "„32“ hätte gar keine Einheit – Meter und Zentimeter wurden vermischt",
+        "Überschlag: Das Ergebnis muss etwas mehr als 2 m sein"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Inlineskater fährt gleichmäßig 12 km/h. Paul rechnet für 40 Minuten: $12 \\cdot 40 = 480$, also 480 km. Nimm Stellung.",
+       "e": [
+        "Falsch, richtig sind 8 km",
+        "12 km/h bedeutet 12 km pro Stunde, Paul hat aber mit Minuten multipliziert",
+        "erst umwandeln: 40 min $= \\frac{2}{3}$ h, dann $12 \\cdot \\frac{2}{3} = 8$",
+        "Plausibilität: In weniger als einer Stunde kann er nicht mehr als 12 km schaffen"
+       ]
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Pferd, das 12 km/h trabt, ist schneller als ein Hund, der 3 m pro Sekunde läuft.“",
+       "e": [
+        "Richtig",
+        "Hund in km/h: 3 m pro Sekunde sind 180 m pro Minute, also $10\\,800$ m pro Stunde $= 10{,}8$ km/h",
+        "$12$ km/h ist mehr als $10{,}8$ km/h",
+        "vergleichen kann man Geschwindigkeiten nur in derselben Einheit"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Eine Schnecke kriecht gleichmäßig 3 m pro Stunde. Bestimme, wie lange sie für 50 cm braucht.",
+       "e": [
+        "10 Minuten",
+        "erst in dieselbe Einheit: 3 m = 300 cm pro Stunde, also $300 : 60 = 5$ cm pro Minute",
+        "$50 : 5 = 10$, also 10 min",
+        "anders: $0{,}5 : 3 = \\frac{1}{6}$ h, und $\\frac{1}{6}$ von 60 min sind 10 min"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Familie fährt um 8:30 Uhr los, legt 210 km mit durchschnittlich 100 km/h zurück und macht unterwegs 20 Minuten Pause. Bestimme, wann sie ankommt.",
+       "e": [
+        "Um 10:56 Uhr",
+        "Fahrzeit: $210 : 100 = 2{,}1$, also 2,1 h = 2 h 6 min ($0{,}1$ h = 6 min)",
+        "mit Pause: 2 h 26 min",
+        "8:30 Uhr + 2 h 26 min = 10:56 Uhr"
+       ],
+       "fv": "2,1 h als 2 h 10 min gelesen."
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Stadtbus fährt höchstens 50 km/h. Jan rechnet: „Für die 10 km lange Linie braucht der Bus 12 Minuten.“ Beurteile Jans Rechnung.",
+       "e": [
+        "Gerechnet ist es richtig: $10 : 50 = 0{,}2$ h $= 12$ min",
+        "aber 50 km/h ist die Höchstgeschwindigkeit, nicht die gleichbleibende Geschwindigkeit",
+        "Haltestellen, Ampeln, Anfahren und Bremsen machen den Bus im Durchschnitt deutlich langsamer",
+        "12 min ist also nur die kürzestmögliche Fahrzeit, in Wirklichkeit dauert es länger"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Bei einer Rechnung mit Größen hat das Ergebnis immer dieselbe Einheit wie die Größen in der Aufgabe.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiele: $4$ m $\\cdot\\, 3$ m $= 12$ m² (Fläche), 150 km : 50 km/h = 3 h (Zeit), 12 € : 3 € = 4 (Anzahl, ohne Einheit)",
+        "richtig ist sie beim Addieren und Subtrahieren gleicher Größen und bei Größe mal Zahl, z. B. $3 \\cdot 2$ kg $= 6$ kg",
+        "die Einheit gehört zur Rechnung dazu und verrät, was man ausgerechnet hat"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Modellieren",
+       "k": "K3",
+       "f": "Ein 200 m langer Güterzug fährt gleichmäßig mit 72 km/h durch einen 400 m langen Tunnel. Bestimme, wie lange er ganz oder teilweise im Tunnel ist.",
+       "e": [
+        "30 Sekunden",
+        "72 km/h = $72\\,000$ m in $3600$ s, also 20 m pro Sekunde",
+        "die Spitze fährt in den Tunnel ein, das Ende verlässt ihn erst nach Tunnel plus Zuglänge: $400 + 200 = 600$ m",
+        "$600 : 20 = 30$, also 30 s"
+       ],
+       "fv": "Nur die Tunnellänge betrachten (20 s) – der Zug ist aber kein Punkt."
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Größen können nie negativ sein.“",
+       "e": [
+        "Falsch – es kommt auf die Größe an",
+        "negative Werte haben Sinn bei Temperatur ($-5$ °C), Kontostand ($-20$ €, Schulden) oder Höhe unter dem Meeresspiegel ($-15$ m)",
+        "nicht negativ sein können z. B. die Länge einer Strecke, eine Masse oder eine Zeitdauer",
+        "bei negativen Größen gibt es eine festgelegte Null (Gefrierpunkt, leeres Konto, Meeresspiegel)"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Umfang und Fläche von Rechtecken",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre am Beispiel eines Fußballfelds den Unterschied zwischen Umfang und Flächeninhalt.",
+       "e": [
+        "Umfang: Länge des ganzen Randes, z. B. wie lang die äußere Kreidelinie ist",
+        "Flächeninhalt: Größe der Fläche, z. B. wie viel Rasen man braucht",
+        "Umfang ist eine Länge (m), Flächeninhalt wird in Flächeneinheiten angegeben (m²)",
+        "Rechnung: Umfang $2 \\cdot$ Länge $+ 2 \\cdot$ Breite, Flächeninhalt Länge $\\cdot$ Breite"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Umfang eines Rechtecks mit 12 m Länge und 7,5 m Breite berechnest.",
+       "e": [
+        "Umfang: 39 m",
+        "jede Seite kommt zweimal vor: $2 \\cdot 12 + 2 \\cdot 7{,}5 = 24 + 15 = 39$",
+        "oder erst Länge plus Breite, dann verdoppeln: $2 \\cdot (12 + 7{,}5) = 2 \\cdot 19{,}5 = 39$",
+        "die Einheit bleibt m, weil Längen addiert werden"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Rechteck hat einen Umfang von 30 cm und ist 9 cm lang. Gib seine Breite an.",
+       "e": [
+        "6 cm",
+        "Länge plus Breite ist der halbe Umfang: $30 : 2 = 15$",
+        "Breite: $15 - 9 = 6$",
+        "Probe: $2 \\cdot 9 + 2 \\cdot 6 = 18 + 12 = 30$"
+       ],
+       "fv": "$30 - 9 = 21$ – dabei wird vergessen, dass die Länge zweimal zum Umfang gehört."
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Ein Rechteck hat die Ecken $A(-2\\mid -1)$, $B(4\\mid -1)$, $C(4\\mid 2{,}5)$ und $D(-2\\mid 2{,}5)$, eine Einheit ist 1 cm. Gib seinen Flächeninhalt an.",
+       "e": [
+        "21 cm²",
+        "Länge (waagerecht, $A$ bis $B$): von $-2$ bis $4$ sind es 6 cm",
+        "Breite (senkrecht, $B$ bis $C$): von $-1$ bis $2{,}5$ sind es 3,5 cm",
+        "$6 \\cdot 3{,}5 = 21$"
+       ],
+       "fv": "Länge als $4 - 2 = 2$ berechnet – über die Null hinweg werden beide Teile gezählt."
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jana berechnet den Flächeninhalt eines Rechtecks mit 2 m Länge und 40 cm Breite: $2 \\cdot 40 = 80$, also 80 cm². Nimm Stellung.",
+       "e": [
+        "Falsch, richtig sind 8000 cm² (= 0,8 m²)",
+        "Jana hat Meter und Zentimeter gemischt",
+        "erst in dieselbe Einheit umwandeln: 2 m = 200 cm, dann $200 \\cdot 40 = 8000$",
+        "Plausibilität: Das Rechteck ist so groß wie ein langes Regalbrett, 80 cm² wären nur etwa eine Handfläche"
+       ]
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, wie sich der Flächeninhalt eines Rechtecks ändert, wenn man Länge und Breite verdoppelt.",
+       "e": [
+        "Er wird viermal so groß",
+        "Beispiel: 5 cm mal 3 cm $= 15$ cm², 10 cm mal 6 cm $= 60$ cm²",
+        "in das große Rechteck passen genau vier Rechtecke der alten Größe (zwei nebeneinander, zwei übereinander)",
+        "der Umfang verdoppelt sich dagegen nur"
+       ],
+       "fv": "„Doppelte Seiten, doppelte Fläche.“"
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein rechteckiges Zimmer ist 4,5 m lang und 3 m breit, die Tür ist 1 m breit. Bestimme, wie viel Meter Fußleiste man ringsum braucht.",
+       "e": [
+        "14 m",
+        "Fußleisten laufen am Rand entlang, gesucht ist also der Umfang: $2 \\cdot 4{,}5 + 2 \\cdot 3 = 15$ m",
+        "an der Tür kommt keine Leiste hin: $15 - 1 = 14$ m",
+        "in der Praxis etwas mehr kaufen (Verschnitt an den Ecken)"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Quadrat hat einen Umfang von 18 cm. Bestimme seinen Flächeninhalt.",
+       "e": [
+        "20,25 cm²",
+        "alle vier Seiten sind gleich lang: $18 : 4 = 4{,}5$ cm",
+        "Flächeninhalt: $4{,}5 \\cdot 4{,}5 = 20{,}25$ ($45 \\cdot 45 = 2025$, zwei Nachkommastellen)",
+        "ein Quadrat ist ein Rechteck mit gleich langen Seiten, deshalb gelten dieselben Formeln"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein Rechteck mit größerem Umfang hat auch den größeren Flächeninhalt.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel: 10 cm mal 1 cm hat den Umfang 22 cm und den Flächeninhalt 10 cm²",
+        "5 cm mal 4 cm hat den kleineren Umfang 18 cm, aber den größeren Flächeninhalt 20 cm²",
+        "lange, schmale Rechtecke haben viel Rand, aber wenig Fläche"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, ob es ein Rechteck gibt, bei dem der Umfang in cm und der Flächeninhalt in cm² dieselbe Zahl ergeben.",
+       "e": [
+        "Ja, z. B. das Quadrat mit 4 cm Seitenlänge: Umfang 16 cm, Flächeninhalt 16 cm²",
+        "auch 3 cm mal 6 cm: Umfang 18 cm, Flächeninhalt 18 cm²",
+        "gleich ist nur die Zahl, nicht die Größe – eine Länge und eine Fläche kann man nicht vergleichen",
+        "in einer anderen Einheit (z. B. mm) stimmen die Zahlen nicht mehr überein"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Gartenteich hat ungefähr die Form eines Ovals. Beschreibe, wie man seinen Flächeninhalt mit Rechtecken abschätzen kann.",
+       "e": [
+        "Ein Rechteck um den Teich herum legen: Sein Flächeninhalt ist zu groß",
+        "ein Rechteck innerhalb des Teichs: Sein Flächeninhalt ist zu klein",
+        "der echte Flächeninhalt liegt dazwischen, z. B. etwa in der Mitte",
+        "genauer wird es mit vielen kleinen Rechtecken bzw. Kästchen, die man zählt"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Mia macht ein Rechteck mit 7 cm Länge und 5 cm Breite 2 cm länger und 2 cm schmaler und sagt: „Der Flächeninhalt bleibt gleich, ich gebe ja genauso viel dazu, wie ich wegnehme.“ Beurteile Mias Aussage.",
+       "e": [
+        "Falsch: Der Flächeninhalt sinkt von 35 cm² auf 27 cm² (9 cm mal 3 cm)",
+        "gleich bleibt nur der Umfang (24 cm), weil die Seitenlängen zusammen gleich bleiben",
+        "der Streifen, der dazukommt ($2 \\cdot 5 = 10$ cm²), ist kleiner als der, der wegfällt ($9 \\cdot 2 = 18$ cm²)",
+        "Mia verwechselt Umfang und Flächeninhalt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Diagramme und Graphen",
+   "titel": "Werte aus Graphen ablesen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Ein Graph zeigt deinen Puls (Schläge pro Minute) während einer Sportstunde. Beschreibe, wie du abliest, wann dein Puls 150 erreicht.",
+       "e": [
+        "bei 150 auf der y-Achse eine waagerechte Hilfslinie nach rechts ziehen (Geodreieck)",
+        "wo sie den Graphen trifft, senkrecht nach unten zur x-Achse gehen und die Zeit ablesen",
+        "die Hilfslinie kann den Graphen mehrmals treffen: Dann erreicht der Puls 150 zu mehreren Zeitpunkten (beim Ansteigen und beim Abfallen)",
+        "trifft sie den Graphen nie, war der Puls nie so hoch"
+       ],
+       "fv": "Nach dem ersten Treffpunkt wird aufgehört – weitere Zeitpunkte werden übersehen."
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Ein Graph zeigt, wie viel Benzin im Tank eines Autos ist (x-Achse: Zeit). Erkläre, was ein waagerechtes Stück des Graphen bedeutet.",
+       "e": [
+        "Die Benzinmenge bleibt in dieser Zeit gleich",
+        "das Auto fährt nicht (es parkt), denn beim Fahren wird Benzin verbraucht",
+        "die Zeit läuft trotzdem weiter: Je länger das waagerechte Stück, desto länger steht das Auto",
+        "zum Vergleich: Ein steiles Stück nach oben bedeutet Tanken"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Ein Graph zeigt den Wasserstand im Hafen (in m) im Laufe eines Tages. Ein höchster Punkt liegt bei $(14\\mid 5)$. Erkläre, was dieser Punkt bedeutet.",
+       "e": [
+        "Um 14 Uhr ist der Wasserstand am höchsten, nämlich 5 m (Hochwasser)",
+        "der x-Wert ist die Uhrzeit, der y-Wert der Wasserstand",
+        "vorher steigt der Wasserstand (Flut), danach fällt er wieder (Ebbe)"
+       ],
+       "fv": "x- und y-Wert vertauscht: „Um 5 Uhr ist der Wasserstand 14 m.“"
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K1",
+       "f": "Ein Graph zeigt, wie viele Kilometer eine Radfahrerin seit dem Start zurückgelegt hat. Erkläre, woran du erkennst, in welchem Abschnitt sie am schnellsten fährt.",
+       "e": [
+        "Dort, wo der Graph am steilsten steigt",
+        "steil heißt: In derselben Zeit kommen viele Kilometer dazu",
+        "flach heißt langsam, waagerecht heißt Pause (die Strecke wächst nicht)",
+        "zur Kontrolle Werte ablesen und vergleichen, z. B. Kilometer pro Viertelstunde"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Graph zeigt die Geschwindigkeit eines Zuges. Von Minute 5 bis 10 verläuft er waagerecht bei 80 km/h. Mia sagt: „Da steht der Zug.“ Nimm Stellung.",
+       "e": [
+        "Mia hat nicht recht: Der Zug fährt in dieser Zeit gleichmäßig mit 80 km/h",
+        "waagerecht heißt nur, dass sich der Wert auf der y-Achse nicht ändert – hier die Geschwindigkeit",
+        "stehen würde der Zug, wenn der Graph auf der x-Achse liegt (0 km/h)",
+        "Mia liest den Graphen wie einen Graphen Zeit → Strecke: Dort bedeutet waagerecht Stillstand"
+       ],
+       "fv": "„Waagerecht heißt immer Stillstand“ – egal, welche Größe auf der y-Achse steht."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Graph zeigt die Höhe eines schmelzenden Schneemanns: am Anfang 150 cm, nach 4 Tagen 110 cm, dazwischen eine gerade Strecke. Bestimme, nach wie vielen Tagen er ganz geschmolzen wäre, wenn es so weitergeht.",
+       "e": [
+        "Nach 15 Tagen",
+        "in 4 Tagen 40 cm, also 10 cm pro Tag",
+        "die restlichen 110 cm dauern $110 : 10 = 11$ Tage, insgesamt $4 + 11 = 15$ Tage",
+        "am Graphen: die Strecke verlängern, bis sie die x-Achse trifft – bei $(15\\mid 0)$"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Graph zeigt die Außentemperatur an einem Tag. Um 8 Uhr und um 20 Uhr liest Tom jeweils 15 °C ab und sagt: „Dazwischen war es also immer 15 °C.“ Beurteile Toms Aussage.",
+       "e": [
+        "Falsch: Zwei gleiche Werte sagen nichts darüber, was dazwischen passiert",
+        "meist steigt die Temperatur bis zum Nachmittag und fällt dann wieder – der Graph hat dazwischen einen Berg",
+        "immer 15 °C wäre es nur, wenn der Graph von 8 bis 20 Uhr waagerecht verläuft",
+        "eine waagerechte Hilfslinie bei 15 °C trifft den Graphen hier mindestens zweimal"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K2",
+       "f": "Ein Graph zeigt das restliche Datenvolumen eines Handys in einem Monat: Er fällt erst langsam, ab dem 20. Tag steil, erreicht am 25. Tag die x-Achse und bleibt dort. Beschreibe, was in diesem Monat passiert.",
+       "e": [
+        "Bis zum 20. Tag wird wenig Datenvolumen verbraucht (flacher Abschnitt)",
+        "ab dem 20. Tag wird viel verbraucht, z. B. durch Videos oder Spiele (steiler Abschnitt)",
+        "am 25. Tag ist das Datenvolumen aufgebraucht und bleibt bis zum Monatsende bei 0",
+        "der Graph zeigt das, was übrig ist: Fallen bedeutet Verbrauch"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Zwei Graphen zeigen, wie zwei Pflanzen wachsen, und sehen gleich steil aus. Beim ersten steht 1 cm auf der y-Achse für 1 cm Höhe, beim zweiten für 5 cm. Beurteile die Aussage: „Beide Pflanzen wachsen gleich schnell.“",
+       "e": [
+        "Falsch: Die zweite Pflanze wächst fünfmal so schnell (bei gleich eingeteilter x-Achse)",
+        "wie steil ein Graph aussieht, hängt von der Einteilung der Achsen ab",
+        "vergleichen kann man nur abgelesene Werte, z. B. den Zuwachs pro Woche",
+        "deshalb vor jedem Vergleich die Achseneinteilung lesen"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Randfall",
+       "k": "K4",
+       "f": "Ein Graph zeigt die Höhe eines Fahrstuhls im Laufe der Zeit. An einer Stelle verläuft er genau senkrecht nach oben. Beurteile, ob das sein kann.",
+       "e": [
+        "Nein: Senkrecht hieße, dass der Fahrstuhl im selben Augenblick von einer Höhe zur anderen springt",
+        "zu einem Zeitpunkt gehörten dann viele Höhen – der Fahrstuhl ist aber zu jedem Zeitpunkt an genau einem Ort",
+        "realistisch ist ein steiles, aber kein senkrechtes Stück: Die Fahrt dauert einige Sekunden",
+        "bei grober Zeiteinteilung (z. B. in Stunden) kann ein sehr steiles Stück fast senkrecht aussehen"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Graph zeigt die Geschwindigkeit eines Autos während einer Fahrt. Lena sagt: „Wo der Graph am höchsten ist, hat das Auto die längste Strecke zurückgelegt.“ Beurteile Lenas Aussage.",
+       "e": [
+        "Falsch: Am höchsten Punkt fährt das Auto am schnellsten – das ist eine Geschwindigkeit, keine Strecke",
+        "die zurückgelegte Strecke wächst, solange das Auto fährt (Geschwindigkeit größer als 0)",
+        "die längste Strecke hat das Auto deshalb am Ende der Fahrt zurückgelegt",
+        "Lenas Aussage würde zu einem Graphen Zeit → Strecke passen"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Ein Graph zeigt die Höhe einer Wasserrakete vom Start bis zur Landung. Untersuche, welche Höhen die Rakete genau einmal, zweimal oder nie erreicht.",
+       "e": [
+        "Genau einmal: nur die größte Höhe (der Gipfel des Graphen)",
+        "zweimal: jede Höhe zwischen 0 und dem Gipfel – einmal beim Steigen, einmal beim Fallen; auch die Höhe 0 (Start und Landung)",
+        "nie: alle Höhen über dem Gipfel",
+        "am Graphen: Eine waagerechte Hilfslinie trifft ihn einmal, zweimal oder gar nicht"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Diagramme und Graphen",
+   "titel": "Graph aus Wertetabelle, Punkte verbinden?",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du aus einer Wertetabelle einen Graphen zeichnest.",
+       "e": [
+        "Achsen zeichnen und beschriften: x-Achse für die erste Größe, y-Achse für die zweite, jeweils mit Einheit",
+        "jede Achse gleichmäßig einteilen, sodass der größte Wert noch passt",
+        "jedes Wertepaar als Kreuz $(x\\mid y)$ eintragen: erst nach rechts, dann nach oben",
+        "entscheiden, ob es Werte zwischen den Punkten gibt – nur dann die Punkte verbinden"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Eine Tabelle zeigt, was 1, 2, 3 und 4 Brötchen kosten. Begründe, ob du die Punkte im Graphen verbinden darfst.",
+       "e": [
+        "Nein, die Punkte bleiben einzeln",
+        "Brötchen kauft man nur ganz: Für 2,5 Brötchen gibt es keinen Preis",
+        "eine Linie würde Werte zwischen den Punkten zeigen, die es nicht gibt"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K5",
+       "f": "Erkläre, was es bedeutet, wenn in einem Graphen die Punkte zu einer Linie verbunden sind.",
+       "e": [
+        "Zu jedem x-Wert zwischen den Punkten gehört auch ein y-Wert",
+        "die Linie zeigt diese Zwischenwerte – meist nur geschätzt, denn gemessen wurde nur an den Punkten",
+        "das passt, wenn die Größe auf der x-Achse jeden Wert annehmen kann, z. B. die Zeit"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Die Werte einer Tabelle reichen von 0 bis 60 Minuten und von 0 bis 1200 m. Gib eine passende Einteilung der Achsen an, wenn du für jede Achse etwa 12 cm Platz hast.",
+       "e": [
+        "x-Achse: 1 cm für 5 min (12 cm für 60 min)",
+        "y-Achse: 1 cm für 100 m (12 cm für 1200 m)",
+        "die beiden Achsen dürfen verschieden eingeteilt sein, jede aber gleichmäßig",
+        "auf Karopapier sind 2 Kästchen 1 cm"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "In Pauls Tabelle stehen die x-Werte 0, 1, 2, 5 und 10. Er trägt sie auf der x-Achse jeweils ein Kästchen weiter ein. Nimm Stellung.",
+       "e": [
+        "Falsch: Die Achse ist so nicht gleichmäßig eingeteilt",
+        "von 2 bis 5 und von 5 bis 10 ist der Unterschied größer als von 0 bis 1, trotzdem jeweils nur ein Kästchen",
+        "dadurch wird der Graph verzerrt: Er bekommt z. B. einen Knick, den es gar nicht gibt",
+        "richtig: gleiche Abstände auf der Achse für gleiche Unterschiede, z. B. 1 Kästchen für 1"
+       ],
+       "fv": "Die Werte der Tabelle werden der Reihe nach eingetragen, statt die Achse gleichmäßig einzuteilen."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Eine Tabelle zeigt die Körpergröße eines Kindes an seinen Geburtstagen. Lara sagt: „Die Punkte darf man nicht verbinden, weil nur an den Geburtstagen gemessen wurde.“ Beurteile Laras Aussage.",
+       "e": [
+        "Falsch: Verbinden ist erlaubt",
+        "das Kind hat zu jeder Zeit eine Größe, auch zwischen den Geburtstagen",
+        "entscheidend ist, ob es Zwischenwerte gibt – nicht, wann gemessen wurde",
+        "die Linie zwischen den Punkten ist eine Schätzung der Zwischenwerte"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Eine Tabelle zeigt, wie weit ein Stein fällt: nach 0, 1, 2 und 3 Sekunden 0, 5, 20 und 45 m. Beschreibe, wie der Graph aussieht.",
+       "e": [
+        "Eine Kurve, die immer steiler wird – keine Gerade",
+        "in jeder Sekunde fällt der Stein weiter: erst 5 m, dann 15 m, dann 25 m",
+        "der Stein wird also immer schneller",
+        "die Punkte werden verbunden (die Zeit läuft ohne Sprünge), am besten mit einer glatten Kurve"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Baby wiegt nach 2 Monaten 5 kg und nach 4 Monaten 6 kg. Bestimme mit einem verbundenen Graphen, wie viel es nach 3 Monaten etwa wiegt.",
+       "e": [
+        "Etwa 5,5 kg",
+        "die Punkte $(2\\mid 5)$ und $(4\\mid 6)$ mit einer geraden Strecke verbinden und bei 3 Monaten ablesen: genau in der Mitte",
+        "verbinden ist erlaubt, weil das Baby zu jeder Zeit ein Gewicht hat",
+        "der Wert ist nur eine Schätzung: Das Baby nimmt nicht genau gleichmäßig zu"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Wenn in einer Wertetabelle Kommazahlen stehen, darf man die Punkte verbinden.“",
+       "e": [
+        "Falsch: Kommazahlen allein entscheiden nichts",
+        "Gegenbeispiel: Anzahl der Hefte → Preis bei 1,50 € pro Heft – Kommazahlen beim Preis, trotzdem einzelne Punkte",
+        "umgekehrt: Zeit 0, 5, 10 min → Temperatur 20, 30, 40 °C – nur ganze Zahlen, trotzdem verbinden",
+        "entscheidend: Kann die Größe auf der x-Achse jeden Wert dazwischen annehmen?"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Randfall",
+       "k": "K4",
+       "f": "Eine Tabelle zeigt, wie viele Personen zu verschiedenen Uhrzeiten im Schulgebäude sind. Beurteile, ob man die Punkte verbinden darf.",
+       "e": [
+        "Zu jeder Uhrzeit gibt es eine Anzahl – Zwischenwerte gibt es also",
+        "die Anzahl ändert sich aber nur in ganzen Schritten; eine Linie zeigt auch Werte wie 412,5 Personen",
+        "genau wäre eine Treppe mit sehr vielen kleinen Stufen",
+        "bei großen Anzahlen ist eine verbundene Linie eine sinnvolle Vereinfachung, um den Verlauf zu zeigen"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K5",
+       "f": "Eine App zeigt deine Schritte pro Tag von Montag bis Sonntag als Punkte und verbindet sie mit Linien. Beurteile diese Darstellung.",
+       "e": [
+        "Streng genommen nicht passend: Zwischen Montag und Dienstag gibt es keinen Tageswert – jeder Punkt fasst einen ganzen Tag zusammen",
+        "ein Punkt auf der Linie, etwa „zwischen Montag und Dienstag“, hat keine Bedeutung",
+        "die Linien sollen nur zeigen, ob die Schritte von Tag zu Tag mehr oder weniger werden",
+        "passender wären einzelne Punkte oder ein Säulendiagramm"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Ein Brief bis 20 g kostet 0,95 €, über 20 g bis 50 g kostet er 1,10 €. Paul verbindet die Punkte $(10\\mid 0{,}95)$ und $(40\\mid 1{,}10)$ mit einer geraden Strecke. Beurteile sein Vorgehen.",
+       "e": [
+        "Nicht richtig: Das Porto steigt nicht gleichmäßig, es springt bei 20 g",
+        "bis 20 g bleibt der Preis bei 0,95 €, danach bis 50 g bei 1,10 €: Der Graph besteht aus waagerechten Stücken (Treppe)",
+        "Pauls Strecke zeigt für 25 g etwa 1,03 € – diesen Preis gibt es nicht",
+        "verbinden darf man zwar (jedes Gewicht hat einen Preis), aber wie man verbindet, verrät erst die Sachsituation"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Diagramme und Graphen",
+   "titel": "Graphen und Sachsituationen zuordnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du vorgehst, um zu entscheiden, welcher von mehreren Graphen zu einer Sachsituation passt.",
+       "e": [
+        "Achsen lesen: Welche Größen stehen auf der x- und der y-Achse?",
+        "die Situation in Abschnitte zerlegen: Steigt die Größe, fällt sie oder bleibt sie gleich – schnell oder langsam?",
+        "Anfangswert, Endwert und besondere Stellen prüfen, z. B. den Wert 0",
+        "Graphen ausschließen, bei denen ein Abschnitt nicht passt"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein Graph Zeit → gefahrene Strecke steigt erst steil und dann flach. Begründe, ob er zu einer Radtour passt, die erst bergab und dann bergauf führt.",
+       "e": [
+        "Ja, er passt",
+        "bergab fährt man schneller: in gleicher Zeit mehr Strecke, der Graph ist steil",
+        "bergauf fährt man langsamer: Der Graph wird flacher, steigt aber weiter",
+        "der Graph zeigt die Strecke, nicht die Höhe des Weges – deshalb fällt er nirgends"
+       ],
+       "fv": "Den Graphen als Bild der Landschaft lesen: „Es geht bergab, also muss der Graph fallen.“"
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Du füllst eine Gießkanne am Wasserhahn, trägst sie zum Beet und gießt sie leer. Beschreibe den Graphen Zeit → Wassermenge in der Kanne.",
+       "e": [
+        "Erst steigt der Graph gleichmäßig von 0 an (Füllen)",
+        "dann verläuft er waagerecht (Tragen – die Wassermenge bleibt gleich)",
+        "zum Schluss fällt er bis auf 0 (Gießen)",
+        "die Zeit läuft immer weiter: Der Graph geht nur nach rechts"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Umkehrung",
+       "k": "K4",
+       "f": "Ein Graph Zeit → Geschwindigkeit steigt von 0 gleichmäßig an, bleibt dann eine Weile waagerecht und fällt am Ende wieder auf 0. Gib eine passende Sachsituation an.",
+       "e": [
+        "z. B. eine U-Bahn zwischen zwei Stationen",
+        "Anfahren: Die Geschwindigkeit nimmt zu",
+        "waagerecht: Sie fährt gleich schnell weiter (sie steht nicht)",
+        "Bremsen bis zum Stillstand an der nächsten Station; auch passend: eine Radfahrt von Ampel zu Ampel"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Lina fährt mit dem Rad einen Hügel hinauf und wieder hinunter. Jonas zeichnet dazu einen Graphen Zeit → Geschwindigkeit, der wie ein Berg aussieht. Nimm Stellung.",
+       "e": [
+        "Falsch: Jonas zeichnet ein Bild des Hügels",
+        "bergauf fährt Lina langsam, bergab schnell",
+        "passend: Der Graph liegt erst niedrig und steigt beim Hinunterfahren deutlich an",
+        "ein Berg würde zu einem Graphen Zeit → Höhe passen, nicht zu Zeit → Geschwindigkeit"
+       ],
+       "fv": "Der Graph wird als Bild der Landschaft oder des Weges gelesen."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Eine Vase ist unten breit und oben schmal. Die Vase wird mit einem gleichmäßigen Wasserstrahl gefüllt. Beschreibe den Graphen Zeit → Füllhöhe.",
+       "e": [
+        "Der Graph steigt und wird dabei immer steiler",
+        "unten ist die Vase breit: Das Wasser verteilt sich, die Höhe wächst langsam",
+        "oben ist sie schmal: Die gleiche Wassermenge pro Sekunde lässt die Höhe schneller steigen",
+        "ist die Vase voll, bleibt die Höhe gleich (das Wasser läuft über): Der Graph wird waagerecht"
+       ]
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Zwei gleich hohe Kerzen, eine dicke und eine dünne, werden gleichzeitig angezündet. Beschreibe die beiden Graphen Zeit → Höhe in einem Koordinatensystem.",
+       "e": [
+        "Beide beginnen am selben Punkt auf der y-Achse und fallen",
+        "die dünne Kerze brennt schneller herunter: Ihr Graph fällt steiler und erreicht die x-Achse früher",
+        "die dicke Kerze brennt länger: Ihr Graph fällt flacher",
+        "vereinfacht fallen beide gleichmäßig (gerade Strecken)"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein Becher heißer Kakao kühlt auf dem Tisch ab. Begründe, warum der Graph Zeit → Temperatur nicht bis auf 0 °C fällt.",
+       "e": [
+        "Der Kakao kühlt nur bis auf die Raumtemperatur ab, z. B. 20 °C",
+        "anfangs fällt der Graph schnell (großer Unterschied zur Umgebung), dann immer langsamer",
+        "er nähert sich einer waagerechten Linie bei der Raumtemperatur",
+        "0 °C würde der Kakao nur in einer sehr kalten Umgebung erreichen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Eine Radtour führt im Kreis zurück nach Hause. Vergleiche die Graphen Zeit → gefahrene Strecke und Zeit → Entfernung von zu Hause.",
+       "e": [
+        "Beide beginnen bei 0",
+        "gefahrene Strecke: Der Graph steigt (bei Pausen waagerecht), fällt nie und endet beim größten Wert, der Länge der Tour",
+        "Entfernung von zu Hause: Der Graph steigt, fällt später wieder und endet bei 0",
+        "gleich verlaufen die Graphen nur, solange man sich geradlinig von zu Hause entfernt"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zu jeder Sachsituation gibt es genau einen richtigen Graphen.“",
+       "e": [
+        "Falsch",
+        "es kommt darauf an, welche Größen auf den Achsen stehen: Zeit → Strecke und Zeit → Geschwindigkeit derselben Fahrt sehen ganz verschieden aus",
+        "auch bei gleichen Größen lässt der Text oft Details offen (wie schnell genau?), deshalb passen mehrere Skizzen",
+        "festgelegt ist nur der grobe Verlauf: steigen, fallen, gleich bleiben, steil oder flach"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Anna und Ben wohnen 2 km voneinander entfernt und gehen gleichzeitig los, einander entgegen. Beschreibe die Graphen Zeit → Entfernung von Annas Haus für beide.",
+       "e": [
+        "Annas Graph steigt von $(0\\mid 0)$ an, Bens Graph fällt von $(0\\mid 2)$ ab (Entfernung in km)",
+        "der Schnittpunkt zeigt, wann und wie weit von Annas Haus entfernt sie sich treffen",
+        "wer schneller geht, hat den steileren Graphen; der Treffpunkt liegt dann näher am Haus des Langsameren",
+        "beide Graphen stehen in einem Koordinatensystem mit denselben Achsen"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Elektroauto wird an einer Schnellladesäule von 10 % auf 100 % geladen. Ole skizziert den Graphen Zeit → Ladestand als gerade Strecke. Beurteile seine Skizze.",
+       "e": [
+        "Als grobe Skizze brauchbar: Der Graph beginnt bei 10 %, steigt und endet bei 100 %",
+        "in Wirklichkeit lädt der Akku anfangs schnell und ab etwa 80 % deutlich langsamer",
+        "der Graph müsste deshalb oben immer flacher werden; bei 100 % bleibt er waagerecht",
+        "eine Skizze soll zeigen, was man über die Situation weiß – hier die langsame Phase am Ende"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Funktionsgleichungen",
+   "titel": "Wertetabelle und Graph aus der Funktionsgleichung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du zur Funktionsgleichung $y = 3\\cdot x + 1$ eine Wertetabelle anlegst.",
+       "e": [
+        "einige x-Werte wählen, z. B. 0, 1, 2, 3",
+        "jeden x-Wert einsetzen, Punkt vor Strich: erst $3\\cdot x$, dann $+1$",
+        "y-Werte: 1, 4, 7, 10",
+        "Wertepaare $(0\\mid 1)$, $(1\\mid 4)$, … notieren und als Punkte eintragen"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Bestimme den x-Wert, zu dem bei $y = 2\\cdot x + 4$ der y-Wert 10 gehört.",
+       "e": [
+        "$x = 3$",
+        "rückwärts rechnen: erst $10 - 4 = 6$, dann $6 : 2 = 3$",
+        "Probe: $2\\cdot 3 + 4 = 10$"
+       ],
+       "fv": "Rückwärts in falscher Reihenfolge: erst $10 : 2 = 5$, dann $5 - 4 = 1$."
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, ob der Punkt $P(4\\mid 17)$ auf dem Graphen von $y = 5\\cdot x - 3$ liegt.",
+       "e": [
+        "Ja, $P$ liegt auf dem Graphen",
+        "$x = 4$ einsetzen: $5\\cdot 4 - 3 = 20 - 3 = 17$",
+        "der berechnete y-Wert stimmt mit dem y-Wert von $P$ überein"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib an, in welchem Punkt der Graph von $y = 6\\cdot x + 7$ die y-Achse schneidet.",
+       "e": [
+        "$(0\\mid 7)$",
+        "auf der y-Achse ist $x = 0$",
+        "$6\\cdot 0 + 7 = 7$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mila legt zu $y = 4\\cdot x + 2$ eine Tabelle mit den x-Werten 0, 2, 4 und 6 an. Mila rechnet nur den ersten y-Wert aus und addiert dann immer 4: 2, 6, 10, 14. Nimm Stellung.",
+       "e": [
+        "Falsch: Die x-Werte wachsen in Zweierschritten, also wächst y jeweils um $2\\cdot 4 = 8$",
+        "richtig: 2, 10, 18, 26",
+        "Probe: $4\\cdot 6 + 2 = 26$",
+        "Milas Abkürzung „immer 4 dazu“ stimmt nur, wenn x in Einerschritten wächst"
+       ]
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Begründe, welche x-Werte du für eine Wertetabelle zu $y = x : 4 + 2$ geschickt wählst.",
+       "e": [
+        "Vielfache von 4, z. B. 0, 4, 8, 12",
+        "dann geht die Division auf: y-Werte 2, 3, 4, 5",
+        "bei anderen x-Werten entstehen Kommazahlen, z. B. bei $x = 2$: $2 : 4 + 2 = 2{,}5$ – schwerer zu rechnen und einzutragen",
+        "Punkt vor Strich: erst $x : 4$, dann $+2$"
+       ]
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum sich die Graphen von $y = 2\\cdot x + 1$ und $y = 2\\cdot x + 4$ nicht schneiden.",
+       "e": [
+        "Für jeden x-Wert ist der zweite y-Wert genau um 3 größer",
+        "Beispiel: $x = 2$ ergibt 5 und 8, $x = 10$ ergibt 21 und 24",
+        "die Graphen haben also nie einen gemeinsamen Punkt",
+        "beide steigen gleich schnell (je x-Schritt um 2): Sie verlaufen parallel, der zweite immer 3 höher"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Nils berechnet zu $y = 3\\cdot x + 1$ nur die Punkte für $x = 1$ und $x = 2$ und will damit den Graphen bis $x = 10$ zeichnen. Beurteile sein Vorgehen.",
+       "e": [
+        "Möglich, aber ungenau",
+        "der Graph ist eine Gerade, zwei Punkte legen sie fest",
+        "$(1\\mid 4)$ und $(2\\mid 7)$ liegen aber dicht beieinander: Ein kleiner Zeichenfehler verschiebt die Gerade bei $x = 10$ deutlich",
+        "besser weit auseinanderliegende Punkte, z. B. $(0\\mid 1)$ und $(10\\mid 31)$, und ein dritter Punkt zur Kontrolle"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Begründe, dass bei $y = 3\\cdot x + 2$ der y-Wert immer um 3 wächst, wenn x um 1 größer wird – egal, bei welchem x du startest.",
+       "e": [
+        "Beispiel: $x = 4$ ergibt 14, $x = 5$ ergibt 17 – genau 3 mehr",
+        "allgemein: Ein x mehr heißt einmal mehr 3 im Teil $3\\cdot x$; die $+2$ bleibt immer gleich",
+        "mit dem Distributivgesetz: $3\\cdot (x + 1) + 2 = 3\\cdot x + 3 + 2$",
+        "deshalb steigt der Graph gleichmäßig – er ist eine Gerade"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Bestimme eine Funktionsgleichung, deren Graph durch die Punkte $(1\\mid 5)$, $(3\\mid 9)$ und $(6\\mid 15)$ geht.",
+       "e": [
+        "$y = 2\\cdot x + 3$",
+        "von $x = 1$ bis $x = 3$ wächst y um 4, also um 2 je x-Schritt; von $x = 3$ bis $x = 6$ um 6, ebenfalls um 2 je Schritt",
+        "von $(1\\mid 5)$ einen Schritt zurück: Bei $x = 0$ ist $y = 3$",
+        "Probe: $2\\cdot 6 + 3 = 15$"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zu jeder Funktionsgleichung kann man den Graphen mit dem Lineal zeichnen.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel $y = x\\cdot x$: Punkte $(0\\mid 0)$, $(1\\mid 1)$, $(2\\mid 4)$, $(3\\mid 9)$ – die y-Werte wachsen um 1, 3, 5, also immer schneller",
+        "die Punkte liegen nicht auf einer Geraden; man verbindet sie mit einer glatten Kurve",
+        "mit dem Lineal geht es bei Gleichungen wie $y = 3\\cdot x + 2$, bei denen y gleichmäßig wächst"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib zwei verschiedene Funktionsgleichungen an, deren Graphen beide durch den Punkt $(2\\mid 7)$ gehen.",
+       "e": [
+        "z. B. $y = 3\\cdot x + 1$ und $y = x + 5$",
+        "Probe: $3\\cdot 2 + 1 = 7$ und $2 + 5 = 7$",
+        "weitere Beispiele: $y = 2\\cdot x + 3$ oder $y = 7$",
+        "durch einen Punkt gehen unendlich viele Graphen; erst ein zweiter Punkt legt eine Gerade fest"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Funktionsgleichungen",
+   "titel": "Sachsituation als Funktionsgleichung",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Eine Taxifahrt kostet $y = 2\\cdot x + 4$ ($x$: Strecke in km, $y$: Preis in €). Erkläre die Bedeutung der Zahlen 2 und 4.",
+       "e": [
+        "2: Für jeden Kilometer kommen 2 € dazu – deshalb wird die Strecke $x$ mit 2 multipliziert",
+        "4: Grundpreis, der einmal anfällt, egal wie weit man fährt",
+        "Beispiel: 5 km kosten $2\\cdot 5 + 4 = 14$, also 14 €"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Paula hat 15 € im Sparschwein und legt jede Woche 3 € dazu. Gib eine Funktionsgleichung für ihr Geld nach $x$ Wochen an.",
+       "e": [
+        "$y = 3\\cdot x + 15$ (auch richtig: $y = 15 + 3\\cdot x$)",
+        "3 € pro Woche: die Anzahl der Wochen $x$ mal 3",
+        "15 €: Startbetrag, wird nur einmal addiert",
+        "Probe: Nach 4 Wochen sind es $3\\cdot 4 + 15 = 27$, also 27 €"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K5",
+       "f": "Beim Füllen eines Pools gilt $y = 200\\cdot x + 1000$ ($x$: Zeit in min, $y$: Wassermenge in l). Erkläre, was der y-Wert zu $x = 5$ bedeutet.",
+       "e": [
+        "Nach 5 Minuten sind 2000 l Wasser im Pool",
+        "Rechnung: $200\\cdot 5 + 1000 = 2000$",
+        "1000 l waren schon vorher im Pool, in 5 Minuten kamen $5\\cdot 200 = 1000$ l dazu"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Umkehrung",
+       "k": "K4",
+       "f": "Gib eine Sachsituation an, die zur Funktionsgleichung $y = 5\\cdot x + 10$ passt.",
+       "e": [
+        "z. B. Bastelkurs: 10 € Materialgeld einmalig und 5 € pro Kurstag ($x$: Anzahl der Tage, $y$: Kosten in €)",
+        "die 5 gehört zu etwas, das für jede Einheit von $x$ dazukommt (pro Stück, Stunde, Tag)",
+        "die 10 ist ein fester Betrag, der nur einmal anfällt",
+        "Kontrolle: Bei $x = 0$ bleibt nur der feste Betrag 10"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Fahrradverleih verlangt 5 € Grundgebühr und 3 € pro Stunde. Max schreibt $y = 5\\cdot x + 3$. Nimm Stellung.",
+       "e": [
+        "Falsch: Max hat die Zahlen vertauscht",
+        "mit $x$ multipliziert wird der Betrag pro Stunde: $y = 3\\cdot x + 5$",
+        "Probe für 2 Stunden: richtig $3\\cdot 2 + 5 = 11$, also 11 €; mit Max’ Gleichung kämen 13 € heraus"
+       ],
+       "fv": "Die Zahlen werden in der Reihenfolge des Textes in die Gleichung geschrieben."
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "In einem Freizeitpark gilt $y = 4\\cdot x + 2$ ($x$: Anzahl der Fahrten, $y$: Kosten in €). Lea hat 20 €. Bestimme, wie viele Fahrten sie machen kann.",
+       "e": [
+        "4 Fahrten",
+        "erst den Eintritt abziehen: $20 - 2 = 18$, dann $18 : 4 = 4{,}5$",
+        "halbe Fahrten gibt es nicht, also abrunden: 4 Fahrten kosten $4\\cdot 4 + 2 = 18$, also 18 €",
+        "2 € bleiben übrig; für eine 5. Fahrt bräuchte sie 22 €"
+       ],
+       "fv": "Auf 5 Fahrten aufrunden – dann reicht das Geld nicht."
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "In einem Regenfass sind 80 l Wasser. Jeden Tag werden zum Gießen 5 l entnommen. Stelle eine Funktionsgleichung für die Wassermenge nach $x$ Tagen auf.",
+       "e": [
+        "$y = 80 - 5\\cdot x$",
+        "80: Anfangsmenge; $5\\cdot x$: in $x$ Tagen entnommenes Wasser, es wird abgezogen",
+        "Probe: Nach 2 Tagen sind es $80 - 10 = 70$, also 70 l",
+        "nach $80 : 5 = 16$ Tagen ist das Fass leer; danach passt die Gleichung nicht mehr (ebenso, wenn es regnet)"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Ein Fitnessstudio kostet mit einer einmaligen Aufnahmegebühr für 1 Monat 35 € und für 2 Monate 60 €. Bestimme die Funktionsgleichung.",
+       "e": [
+        "$y = 25\\cdot x + 10$ ($x$: Anzahl der Monate, $y$: Kosten in €)",
+        "ein Monat mehr kostet $60 - 35 = 25$, also 25 € Monatsbeitrag",
+        "Aufnahmegebühr: $35 - 25 = 10$, also 10 €",
+        "Probe: $25\\cdot 2 + 10 = 60$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Baby ist bei der Geburt 50 cm groß und wächst im ersten Jahr etwa 2 cm pro Monat. Lukas berechnet mit $y = 2\\cdot x + 50$ die Größe mit 18 Jahren. Beurteile sein Vorgehen.",
+       "e": [
+        "Die Gleichung passt nur für das erste Lebensjahr",
+        "mit 18 Jahren: $x = 18\\cdot 12 = 216$ Monate, $2\\cdot 216 + 50 = 482$, also 4,82 m – unrealistisch",
+        "Kinder wachsen später viel langsamer, mit etwa 18 Jahren hört das Wachstum auf",
+        "eine Funktionsgleichung beschreibt eine Sachsituation nur in einem bestimmten Bereich"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Ein Handytarif wird durch $y = 0\\cdot x + 20$ beschrieben ($x$: telefonierte Minuten im Monat, $y$: Kosten pro Monat in €). Erkläre, was das für den Tarif bedeutet.",
+       "e": [
+        "Flatrate: Jeden Monat 20 €, egal wie viel man telefoniert",
+        "$0\\cdot x$ ist immer 0 – die Minuten ändern nichts am Preis; kurz: $y = 20$",
+        "der Graph ist waagerecht bei 20",
+        "trotzdem eine Funktion: Zu jeder Minutenzahl gehört genau ein Preis"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Beschreibe allgemein, woran du in einer Sachsituation erkennst, welche Zahl in der Funktionsgleichung mit $x$ multipliziert wird und welche allein steht.",
+       "e": [
+        "mit $x$ multipliziert: der Betrag, der für jede Einheit von $x$ dazukommt oder wegfällt – Signalwörter „pro“, „je“, „jede Woche“",
+        "allein: ein fester Betrag, der nicht von $x$ abhängt – Grundgebühr, Startbetrag, Anfangsmenge",
+        "Kontrolle: Bei $x = 0$ bleibt nur die allein stehende Zahl übrig",
+        "wird etwas weniger (Entnahme, Verbrauch), wird abgezogen statt addiert"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Zu $y = 4\\cdot x + 6$ ($x$: Anzahl, $y$: Preis in €) sagt Mara: „Das erste Stück kostet 10 €, jedes weitere 4 €.“ Beurteile Maras Aussage.",
+       "e": [
+        "Richtig, sobald man mindestens ein Stück kauft: 1 Stück 10 €, 2 Stück 14 €, 3 Stück 18 €",
+        "Maras Beschreibung als Gleichung: $y = 10 + 4\\cdot (x - 1) = 4\\cdot x + 6$",
+        "Unterschied nur bei $x = 0$: Die Gleichung ergibt 6 €, bei Mara kostet „nichts kaufen“ 0 €",
+        "die Gleichung beschreibt die Situation deshalb erst ab $x = 1$ sinnvoll"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Proportionale Funktionen",
+   "titel": "Proportionalität prüfen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du mit Quotienten prüfst, ob eine Wertetabelle zu einer proportionalen Funktion gehören kann.",
+       "e": [
+        "Zu jedem Wertepaar den Quotienten $y : x$ berechnen",
+        "Sind alle Quotienten gleich (quotientengleich), kann die Funktion proportional sein; der gemeinsame Wert ist $q$",
+        "Ist auch nur ein Quotient anders, ist sie nicht proportional – ein Gegenbeispiel genügt",
+        "Ein Wertepaar mit $x = 0$ lässt man weg (nicht durch 0 teilen); dort muss aber $y = 0$ stehen"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, woran du am Graphen erkennst, ob eine Funktion proportional ist.",
+       "e": [
+        "Der Graph ist eine Ursprungsgerade",
+        "Dafür muss beides stimmen: Er ist eine Gerade (keine Kurve) und er geht durch $(0\\mid 0)$",
+        "Eine Gerade, die die y-Achse woanders schneidet (z. B. bei einer Grundgebühr), gehört zu keiner proportionalen Funktion",
+        "Eine Kurve durch $(0\\mid 0)$ ebenfalls nicht"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "5 Schrauben wiegen 20 g, 10 Schrauben 40 g und 15 Schrauben 60 g. Begründe, ob die Funktion Anzahl der Schrauben → Masse proportional sein kann.",
+       "e": [
+        "Sie kann proportional sein",
+        "Quotienten: $20 : 5 = 40 : 10 = 60 : 15 = 4$ – quotientengleich",
+        "$q = 4$: Jede Schraube wiegt 4 g, also $y = 4\\cdot x$",
+        "auch beim Vervielfachen sichtbar: doppelte Anzahl (10 statt 5), doppelte Masse (40 g statt 20 g)"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Zeige mit einem Gegenbeispiel, dass die Funktion mit den Wertepaaren $(2\\mid 6)$, $(4\\mid 12)$ und $(5\\mid 14)$ nicht proportional ist.",
+       "e": [
+        "Gegenbeispiel: das Wertepaar $(5\\mid 14)$",
+        "$6 : 2 = 3$ und $12 : 4 = 3$, aber $14 : 5 = 2{,}8$",
+        "bei Proportionalität mit $q = 3$ müsste zu $x = 5$ der Wert $y = 15$ gehören",
+        "ein einziges Wertepaar, das nicht passt, reicht"
+       ],
+       "fv": "„Die ersten beiden Paare passen, also ist sie proportional.“ – Es müssen alle Paare passen."
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Emma trägt $(1\\mid 2)$, $(2\\mid 4)$ und $(3\\mid 6)$ ein, zeichnet die Strecke von $(1\\mid 2)$ bis $(3\\mid 6)$ und sagt: „Die Strecke beginnt nicht im Ursprung, also ist die Funktion nicht proportional.“ Nimm Stellung.",
+       "e": [
+        "Emma hat nicht recht",
+        "Verlängert man die Strecke nach links unten, geht die Gerade durch $(0\\mid 0)$",
+        "die Tabelle muss das Paar $(0\\mid 0)$ nicht enthalten – entscheidend ist, ob die Gerade durch den Ursprung geht",
+        "Kontrolle mit Quotienten: $2 : 1 = 4 : 2 = 6 : 3 = 2$, also $y = 2\\cdot x$"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Zu einer Funktion gehört das Wertepaar $(0\\mid 0)$. Jan sagt: „Dann ist sie proportional.“ Beurteile Jans Aussage.",
+       "e": [
+        "Falsch: $(0\\mid 0)$ muss dabei sein, reicht aber nicht",
+        "Gegenbeispiel: $(0\\mid 0)$, $(1\\mid 3)$, $(2\\mid 5)$ – hier ist $3 : 1 = 3$, aber $5 : 2 = 2{,}5$",
+        "zum Doppelten von $x = 1$ gehört nicht das Doppelte von 3",
+        "zusätzlich müssen alle Quotienten gleich sein bzw. die Punkte auf einer Geraden liegen"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Zu $x$: 2, 4, 8 gehören $y$: 3, 6, 12. Ole prüft mit Quotienten, Ida mit dem Vervielfachen. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide kommen zum selben Ergebnis: kann proportional sein",
+        "Ole: $3 : 2 = 6 : 4 = 12 : 8 = 1{,}5$ – er erhält gleich $q = 1{,}5$",
+        "Ida: zum Doppelten von 2 gehört das Doppelte von 3, zum Vierfachen das Vierfache",
+        "Idas Weg ist bequem, wenn die x-Werte Vielfache voneinander sind; bei x-Werten wie 3 und 7 ist der Quotient einfacher"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Begründen",
+       "k": "K4",
+       "f": "Alle Stufen einer Treppe sind 18 cm hoch. Begründe, ob die Funktion Anzahl der Stufen → erreichte Höhe proportional ist.",
+       "e": [
+        "Ja, sie ist proportional: $y = 18\\cdot x$ (Höhe in cm)",
+        "0 Stufen – 0 cm; doppelt so viele Stufen, doppelte Höhe (10 Stufen 180 cm, 20 Stufen 360 cm)",
+        "jeder Quotient Höhe : Anzahl ist 18",
+        "die Punkte werden nicht verbunden (nur ganze Stufen) – proportional ist die Funktion trotzdem"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Ein Graph sieht aus wie eine Ursprungsgerade, aber die y-Achse beginnt unten bei 50 statt bei 0. Beurteile, ob die Funktion proportional ist.",
+       "e": [
+        "Wahrscheinlich nicht: Der scheinbare Ursprung ist der Punkt $(0\\mid 50)$",
+        "die Gerade beginnt also bei $y = 50$ – zu $x = 0$ gehört nicht $y = 0$",
+        "Beispiel: Geht sie durch $(0\\mid 50)$ und $(10\\mid 100)$, gehört zu $x = 20$ der Wert 150 statt 200",
+        "deshalb vor jeder Entscheidung die Achseneinteilung lesen und Werte ablesen"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ist eine Funktion proportional, dann ist sie es auch, wenn man $x$ und $y$ vertauscht.“",
+       "e": [
+        "Richtig (für $q$ nicht 0)",
+        "Beispiel: Ein Heft kostet 2 €. Preis → Anzahl: 2 € – 1 Heft, 4 € – 2 Hefte, 10 € – 5 Hefte, der Faktor ist $0{,}5$",
+        "allgemein: Sind alle Quotienten $y : x$ gleich $q$, sind auch alle Quotienten $x : y$ gleich, nämlich $1 : q$",
+        "auch das Vervielfachen gilt in beide Richtungen: doppeltes $y$ gehört zu doppeltem $x$"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Pia sagt: „Wenn $y$ bei jedem Schritt von $x$ um gleich viel wächst, ist die Funktion proportional.“ Beurteile Pias Aussage.",
+       "e": [
+        "Falsch – gleichmäßiges Wachsen reicht nicht",
+        "Gegenbeispiel: $(1\\mid 4)$, $(2\\mid 6)$, $(3\\mid 8)$ – $y$ wächst immer um 2, aber $4 : 1 = 4$ und $6 : 2 = 3$",
+        "gleichmäßiges Wachsen bedeutet nur: Der Graph ist eine Gerade (hier $y = 2\\cdot x + 2$)",
+        "proportional ist die Funktion erst, wenn zusätzlich $(0\\mid 0)$ dazugehört"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K4",
+       "f": "Eine Kopie kostet 10 ct; ab 100 Kopien kostet jede Kopie nur 8 ct. Beurteile, ob die Funktion Anzahl der Kopien → Preis proportional ist.",
+       "e": [
+        "Insgesamt nicht proportional",
+        "Gegenbeispiel: 50 Kopien kosten 5 €, 100 Kopien aber 8 € statt 10 €",
+        "in jedem Bereich für sich ist sie proportional: unter 100 Kopien $q = 0{,}10$, ab 100 Kopien $q = 0{,}08$ (Preis in €)",
+        "Folge: 99 Kopien kosten 9,90 €, 100 Kopien nur 8 € – der Graph springt bei 100 nach unten"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Proportionale Funktionen",
+   "titel": "Proportionalitätsfaktor q",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K4",
+       "f": "Für Kirschen gilt $y = 6\\cdot x$ ($x$: Masse in kg, $y$: Preis in €). Erkläre die Bedeutung von $q = 6$.",
+       "e": [
+        "1 kg Kirschen kostet 6 €",
+        "$q$ ist der y-Wert zu $x = 1$: $6\\cdot 1 = 6$",
+        "für jedes Kilogramm mehr kommen 6 € dazu, z. B. 2,5 kg kosten $6\\cdot 2{,}5 = 15$, also 15 €",
+        "Einheit von $q$: € pro kg"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Eine proportionale Funktion enthält das Wertepaar $(4\\mid 18)$. Gib die Funktionsgleichung an.",
+       "e": [
+        "$y = 4{,}5\\cdot x$",
+        "$q = y : x = 18 : 4 = 4{,}5$",
+        "Probe: $4{,}5\\cdot 4 = 18$",
+        "weitere Werte z. B. $x = 10$: $y = 45$"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man $q$ nicht mit dem Wertepaar $(0\\mid 0)$ bestimmen kann.",
+       "e": [
+        "Man müsste $0 : 0$ rechnen – durch 0 kann man nicht teilen",
+        "$(0\\mid 0)$ gehört zu jeder proportionalen Funktion, egal wie groß $q$ ist",
+        "es verrät deshalb nichts über $q$",
+        "man braucht ein Wertepaar mit $x$ ungleich 0"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, wo du am Graphen einer proportionalen Funktion den Faktor $q$ direkt ablesen kannst.",
+       "e": [
+        "Beim x-Wert 1: Der zugehörige y-Wert ist $q$",
+        "Grund: $y = q\\cdot 1 = q$, der Graph geht durch $(1\\mid q)$",
+        "ist der Wert bei $x = 1$ schlecht ablesbar, einen gut ablesbaren Punkt wählen und $q = y : x$ rechnen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Zu einer proportionalen Funktion gehört $(5\\mid 2)$. Jonas rechnet $5 : 2 = 2{,}5$ und schreibt $y = 2{,}5\\cdot x$. Nimm Stellung.",
+       "e": [
+        "Falsch: Jonas hat $x : y$ statt $y : x$ gerechnet",
+        "richtig: $q = 2 : 5 = 0{,}4$, also $y = 0{,}4\\cdot x$",
+        "Probe: $0{,}4\\cdot 5 = 2$ ✓; mit Jonas’ Gleichung käme $2{,}5\\cdot 5 = 12{,}5$ heraus",
+        "Kontrolle: Ist $y$ kleiner als $x$, muss $q$ kleiner als 1 sein"
+       ],
+       "fv": "„$q$ ist immer die größere Zahl geteilt durch die kleinere.“"
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Drucker druckt 30 Seiten pro Minute. Gib die Funktionsgleichung an, wenn $x$ die Zeit in Sekunden ist.",
+       "e": [
+        "$y = 0{,}5\\cdot x$ ($y$: Anzahl der Seiten)",
+        "30 Seiten in 60 s: $q = 30 : 60 = 0{,}5$ Seiten pro Sekunde",
+        "Probe: 120 s (2 min) ergeben $0{,}5\\cdot 120 = 60$ Seiten",
+        "mit $x$ in Minuten wäre $y = 30\\cdot x$: $q$ hängt von den Einheiten ab"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Zwei Ursprungsgeraden zeigen Masse → Preis für zwei Käsesorten. Die Gerade für Gouda ist steiler. Beurteile die Aussage: „Gouda ist teurer.“",
+       "e": [
+        "Richtig, wenn beide Geraden im selben Koordinatensystem gezeichnet sind",
+        "steiler heißt: größeres $q$ – beim x-Wert 1 liegt die Gouda-Gerade höher",
+        "$q$ ist hier der Preis für 1 kg; für jede Masse ist Gouda teurer",
+        "in zwei verschieden eingeteilten Koordinatensystemen könnte man die Steilheit nicht vergleichen"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Umkehrung",
+       "k": "K4",
+       "f": "Gib eine Sachsituation an, die zur Funktionsgleichung $y = 0{,}25\\cdot x$ passt.",
+       "e": [
+        "z. B. Anzahl der Kaugummis → Preis (in €), ein Kaugummi kostet 25 ct",
+        "0,25 ist der Wert für ein Stück bzw. eine Einheit",
+        "Kontrolle: 8 Kaugummis kosten $0{,}25\\cdot 8 = 2$, also 2 €",
+        "keine Grundgebühr: zu 0 Stück gehören 0 €"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Verfahren vergleichen",
+       "k": "K3",
+       "f": "Auto A braucht 6 l Benzin auf 100 km, Auto B fährt mit 1 l Benzin 20 km. Bestimme, welches Auto sparsamer ist.",
+       "e": [
+        "Auto B ist sparsamer",
+        "Strecke → Benzin: A: $q = 6 : 100 = 0{,}06$ l pro km; B: $q = 1 : 20 = 0{,}05$ l pro km",
+        "auf 100 km: A braucht 6 l, B nur 5 l",
+        "Vorsicht: „20 km pro Liter“ gehört zur vertauschten Funktion Benzin → Strecke – dort heißt ein großer Faktor sparsam, bei l pro km ein kleiner"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ist $q$ kleiner als 1, dann sind die y-Werte kleiner als die x-Werte.“",
+       "e": [
+        "Richtig für positive x-Werte (bei $x = 0$ sind beide 0)",
+        "Beispiel $y = 0{,}5\\cdot x$: $(4\\mid 2)$, $(10\\mid 5)$",
+        "Malnehmen mit einer Zahl kleiner als 1 verkleinert",
+        "der Graph verläuft flacher als der Graph von $y = x$"
+       ],
+       "fv": "„Malnehmen macht immer größer.“"
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Begründe, dass das Umrechnen von Metern in Zentimeter eine proportionale Funktion ist, und gib $q$ an.",
+       "e": [
+        "$q = 100$: $y = 100\\cdot x$ ($x$: Länge in m, $y$: Länge in cm)",
+        "0 m sind 0 cm; doppelt so viele Meter, doppelt so viele Zentimeter",
+        "der Quotient cm : m ist immer 100",
+        "so ist jede Umrechnung zwischen Einheiten proportional, $q$ ist die Umrechnungszahl, z. B. min → s: $q = 60$, g → kg: $q = 0{,}001$"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Die Graphen von $y = 2\\cdot x$ und $y = 3\\cdot x$ schneiden sich nicht.“",
+       "e": [
+        "Falsch: Beide gehen durch $(0\\mid 0)$ – dort schneiden sie sich",
+        "sonst haben sie keinen gemeinsamen Punkt: Für $x$ ungleich 0 ist $2\\cdot x$ nicht gleich $3\\cdot x$, z. B. bei $x = 1$: 2 und 3",
+        "allgemein: Alle Ursprungsgeraden schneiden sich im Ursprung",
+        "zwei proportionale Funktionen mit gleichem $q$ haben denselben Graphen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c9",
+   "phase": "Proportionale Funktionen",
+   "titel": "Proportionale Sachaufgaben",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du in der Wertetabelle einer proportionalen Funktion fehlende Werte mit $q$ berechnest.",
+       "e": [
+        "$q$ aus einem vollständigen Wertepaar bestimmen: $q = y : x$",
+        "fehlender y-Wert: den x-Wert mit $q$ multiplizieren",
+        "fehlender x-Wert: den y-Wert durch $q$ dividieren (rückwärts rechnen)",
+        "Probe: Jeder neue Quotient $y : x$ muss wieder $q$ ergeben"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für eine Wand braucht man 0,2 l Farbe pro m². Berechne, wie viel Farbe man für 15 m² braucht.",
+       "e": [
+        "3 l Farbe",
+        "Funktion Fläche → Farbe: $y = 0{,}2\\cdot x$",
+        "$0{,}2\\cdot 15 = 3$"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Bei einer proportionalen Funktion gilt $y = 4\\cdot x$. Bestimme den x-Wert, zu dem $y = 30$ gehört.",
+       "e": [
+        "$x = 7{,}5$",
+        "rückwärts rechnen: $30 : 4 = 7{,}5$",
+        "Probe: $4\\cdot 7{,}5 = 30$"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Zu einer proportionalen Funktion gehört $(6\\mid 15)$. Begründe, ohne $q$ zu berechnen, welcher y-Wert zu $x = 12$ gehört.",
+       "e": [
+        "$y = 30$",
+        "12 ist das Doppelte von 6",
+        "bei proportionalen Funktionen gehört zum Doppelten von $x$ das Doppelte von $y$: $2\\cdot 15 = 30$",
+        "Kontrolle mit $q = 15 : 6 = 2{,}5$: $2{,}5\\cdot 12 = 30$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "8 Fliesen bedecken 2 m². Paul berechnet $q = 8 : 2 = 4$ und für 30 Fliesen $4\\cdot 30 = 120$, also 120 m². Nimm Stellung.",
+       "e": [
+        "Falsch: 30 Fliesen bedecken nur 7,5 m²",
+        "$q = 4$ gehört zur Funktion Fläche → Anzahl der Fliesen ($y = 4\\cdot x$): 4 Fliesen pro m²",
+        "gesucht ist hier ein x-Wert, also dividieren: $30 : 4 = 7{,}5$",
+        "Plausibilität: Eine Fliese bedeckt 0,25 m², 30 Fliesen können nie 120 m² bedecken"
+       ],
+       "fv": "„Mit $q$ wird immer multipliziert.“"
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für eine Feier rechnet man mit 0,4 l Saft pro Person. Eine Flasche enthält 1,5 l. Bestimme, wie viele Flaschen man für 25 Personen kaufen muss.",
+       "e": [
+        "7 Flaschen",
+        "Saft: $0{,}4\\cdot 25 = 10$, also 10 l",
+        "6 Flaschen sind nur 9 l, 7 Flaschen sind 10,5 l",
+        "es wird aufgerundet, weil man nur ganze Flaschen kaufen kann"
+       ]
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Zu einer proportionalen Funktion gehört $(4\\mid 10)$, gesucht ist der y-Wert zu $x = 6$. Lea rechnet mit $q$. Max sagt: „Zu 2 gehört die Hälfte von 10, also 5, und $10 + 5 = 15$.“ Vergleiche die beiden Wege.",
+       "e": [
+        "Beide erhalten 15",
+        "Lea: $q = 10 : 4 = 2{,}5$ und $2{,}5\\cdot 6 = 15$",
+        "Max: Zur Hälfte von 4 gehört die Hälfte von 10; zu $4 + 2$ gehört dann $10 + 5$",
+        "Leas Weg klappt immer, Max’ Weg ist bei passenden Zahlen schneller im Kopf"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Ein 3D-Drucker druckt 5 gleiche Figuren in 3 Stunden. Gib in Stunden und Minuten an, wie lange er für 12 Figuren braucht.",
+       "e": [
+        "7 h 12 min",
+        "$q = 3 : 5 = 0{,}6$ h pro Figur, also $y = 0{,}6\\cdot x$",
+        "$0{,}6\\cdot 12 = 7{,}2$, also 7,2 h",
+        "0,2 h sind $0{,}2\\cdot 60 = 12$ min – nicht 20 min"
+       ],
+       "fv": "„7,2 h sind 7 h 20 min.“"
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Paket mit 500 Blatt Papier ist 5 cm hoch und wiegt 2,5 kg. Bestimme, wie schwer ein 12 cm hoher Stapel dieses Papiers ist.",
+       "e": [
+        "6 kg",
+        "Höhe und Masse wachsen beide proportional mit der Blattzahl, also ist auch Höhe → Masse proportional",
+        "$q = 2{,}5 : 5 = 0{,}5$ kg pro cm, $0{,}5\\cdot 12 = 6$",
+        "auch über die Blattzahl: 100 Blatt pro cm, also 1200 Blatt; ein Blatt wiegt 5 g, $1200\\cdot 5 = 6000$ g"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Wird bei einer proportionalen Funktion $x$ um 5 größer, dann wird auch $y$ um 5 größer.“",
+       "e": [
+        "Falsch (stimmt nur für $q = 1$)",
+        "$y$ wird um $5\\cdot q$ größer",
+        "Beispiel $y = 3\\cdot x$: $x$ von 2 auf 7, $y$ von 6 auf 21 – also um 15",
+        "bei proportionalen Funktionen wird vervielfacht: gleicher Faktor bei $x$ und $y$, nicht gleicher Zuwachs"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Lena und Max bekommen für Gartenarbeit denselben Stundenlohn. Lena arbeitet 3 Stunden, Max 5 Stunden, zusammen bekommen sie 56 €. Bestimme, wie viel jeder bekommt.",
+       "e": [
+        "Lena 21 €, Max 35 €",
+        "zusammen 8 Stunden für 56 €: $q = 56 : 8 = 7$, also 7 € pro Stunde",
+        "Lena: $7\\cdot 3 = 21$, Max: $7\\cdot 5 = 35$",
+        "Probe: $21 + 35 = 56$"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Mensch blinzelt etwa 15-mal pro Minute. Schätze, wie oft du an einem Tag blinzelst.",
+       "e": [
+        "etwa 14 400-mal (gerundet etwa 15 000-mal)",
+        "Annahme: 16 Stunden wach, im Schlaf blinzelt man nicht",
+        "Zeit in min → Anzahl: $y = 15\\cdot x$; 16 h sind $16\\cdot 60 = 960$ min",
+        "$15\\cdot 960 = 14\\,400$; das Ergebnis ist nur eine Schätzung, weil man nicht gleichmäßig blinzelt"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Proportionale Funktionen",
+   "titel": "Passt das proportionale Modell?",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was es bedeutet, dass Messwerte „annähernd proportional“ sind.",
+       "e": [
+        "Die Quotienten $y : x$ sind fast, aber nicht genau gleich",
+        "die Punkte liegen nahe an einer Ursprungsgeraden",
+        "die Abweichungen kommen z. B. von Messfehlern oder kleinen Schwankungen",
+        "man rechnet trotzdem mit einem $q$; die Ergebnisse sind dann Schätzwerte"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Begründen",
+       "k": "K4",
+       "f": "Begründe, warum die Funktion Anzahl der Äpfel in einer Tüte → Masse nur annähernd proportional ist.",
+       "e": [
+        "Äpfel sind verschieden schwer",
+        "rechnet man mit einem Durchschnitt, z. B. 150 g pro Apfel, gilt ungefähr $y = 150\\cdot x$",
+        "10 Äpfel wiegen dann etwa 1500 g – genau stimmt das selten",
+        "exakt proportional wäre es nur, wenn alle Äpfel gleich schwer wären"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Messpunkte liegen fast auf einer Geraden, die die y-Achse bei 30 schneidet. Gib an, ob ein proportionales Modell passt.",
+       "e": [
+        "Nein: Die Gerade geht nicht durch den Ursprung",
+        "zu $x = 0$ gehört schon der Wert 30 (ein Startwert)",
+        "passend ist eine Gleichung mit Startwert, also $y = q\\cdot x + 30$"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Nenne zwei typische Gründe, warum eine echte Situation nicht genau proportional ist.",
+       "e": [
+        "ein Startwert oder fester Betrag: Der Graph geht nicht durch $(0\\mid 0)$",
+        "Mengenrabatt oder nur ganze Packungen: Der Preis wächst nicht gleichmäßig",
+        "ein Ende: Etwas ist voll, aufgebraucht oder fertig",
+        "ungleichmäßiges Tempo (z. B. Ermüdung) oder Messfehler"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Ein Läufer schafft 100 m in 12 s. Tom rechnet damit aus, wie lange er für einen Marathon (etwa 42 km) braucht. Beurteile Toms Vorgehen.",
+       "e": [
+        "Gerechnet: $q = 0{,}12$ s pro m, $0{,}12\\cdot 42\\,000 = 5040$ s, also 84 min",
+        "das ist unrealistisch: Der Weltrekord liegt bei etwa 2 Stunden",
+        "das Sprinttempo kann niemand 42 km lang halten – die Funktion Strecke → Zeit ist nur für kurze Strecken annähernd proportional",
+        "für lange Strecken braucht man ein langsameres Tempo als Grundlage"
+       ]
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "An eine Feder werden Gewichte gehängt: 100 g dehnen sie um 2 cm, 200 g um 4 cm, 300 g um 6 cm. Mia sagt: „Mit 10 kg dehnt sie sich um 2 m.“ Beurteile Mias Aussage.",
+       "e": [
+        "Rechnerisch stimmt es: $q = 0{,}02$ cm pro g, $0{,}02\\cdot 10\\,000 = 200$ cm",
+        "in Wirklichkeit nicht: Bei so großer Last wird die Feder überdehnt oder reißt",
+        "die Messwerte zeigen Proportionalität nur im gemessenen Bereich bis 300 g",
+        "weit außerhalb der Messwerte darf man das Modell nicht ohne Prüfung verwenden"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Messung beurteilen",
+       "k": "K5",
+       "f": "10 Murmeln wiegen 49 g, 20 Murmeln 101 g, 40 Murmeln 260 g. Beurteile, ob die Funktion Anzahl → Masse annähernd proportional ist.",
+       "e": [
+        "Die ersten beiden Werte passen gut: $49 : 10 = 4{,}9$ und $101 : 20 = 5{,}05$, also $q$ etwa 5",
+        "der dritte weicht stark ab: $260 : 40 = 6{,}5$",
+        "vermutlich ein Messfehler oder andere (schwerere) Murmeln – nachmessen",
+        "mit $q = 5$ wären für 40 Murmeln etwa 200 g zu erwarten"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein 1,40 m großes Kind wirft einen 2 m langen Schatten, ein Baum zur selben Zeit einen 15 m langen. Beurteile, ob man die Höhe des Baums mit einer proportionalen Funktion Schattenlänge → Höhe bestimmen kann.",
+       "e": [
+        "Ja, das Modell passt gut: Baum etwa 10,5 m hoch",
+        "zur selben Zeit ist das Verhältnis Höhe : Schatten für alle senkrechten Gegenstände gleich",
+        "$q = 1{,}4 : 2 = 0{,}7$ und $0{,}7\\cdot 15 = 10{,}5$",
+        "Voraussetzungen: gleiche Uhrzeit, ebener Boden, Baum steht senkrecht – zu einer anderen Uhrzeit gilt ein anderes $q$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine quadratische Blechpizza mit 20 cm Seitenlänge kostet 6 €. Der Pizzabäcker will den Preis proportional zur Seitenlänge machen, 40 cm kosten dann 12 €. Beurteile diesen Plan.",
+       "e": [
+        "Ungünstig für den Bäcker",
+        "bei doppelter Seitenlänge ist die Fläche viermal so groß: 400 cm² und 1600 cm²",
+        "er braucht also viermal so viel Teig und Belag, verlangt aber nur den doppelten Preis",
+        "passender wäre ein Preis proportional zur Fläche: 40 cm kosten dann etwa 24 €"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Echte Situationen sind nie genau proportional, deshalb sind proportionale Funktionen nutzlos.“",
+       "e": [
+        "Der erste Teil stimmt oft (Messfehler, Schwankungen, Grenzen), aber nicht immer: Umrechnungen von Einheiten oder ein fester Stückpreis sind genau proportional",
+        "der zweite Teil ist falsch: Ein Modell vereinfacht und liefert trotzdem brauchbare Schätzwerte",
+        "wichtig ist, den Bereich anzugeben, in dem das Modell passt, und das Ergebnis zu prüfen"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Messung beurteilen",
+       "k": "K3",
+       "f": "Eine Spielzeugbahn fährt gleichmäßig 0,5 m pro Sekunde. Beim Stoppen drückt man oft 0,2 s zu spät. Beurteile, ob man $q$ besser mit einer Strecke von 1 m oder von 10 m misst.",
+       "e": [
+        "Besser mit 10 m",
+        "1 m dauert 2 s, gestoppt 2,2 s: $1 : 2{,}2$ ergibt etwa 0,45 statt 0,5 – deutlich daneben",
+        "10 m dauern 20 s, gestoppt 20,2 s: $10 : 20{,}2$ ergibt etwa 0,495 – fast genau 0,5",
+        "der Stoppfehler ist immer gleich groß, fällt bei langen Zeiten aber kaum ins Gewicht"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K4",
+       "f": "Beim Tanken gilt $y = 1{,}8\\cdot x$ ($x$: Benzin in l, $y$: Preis in €). Gib an, für welche x-Werte dieses Modell sinnvoll ist.",
+       "e": [
+        "Für $x$ von 0 bis zur Größe des Tanks, z. B. bis 50 l (höchstens 90 €)",
+        "negative x-Werte haben keine Bedeutung",
+        "das Modell gilt nur bei gleichem Literpreis – an einem anderen Tag oder an einer anderen Tankstelle gilt ein anderes $q$",
+        "$x$ darf eine Kommazahl sein, der Preis wird auf Cent gerundet"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c11",
+   "phase": "Antiproportionale Funktionen und Dreisatz",
+   "titel": "Antiproportionalität prüfen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c11-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du mit Produkten prüfst, ob eine Wertetabelle zu einer antiproportionalen Funktion gehören kann.",
+       "e": [
+        "Zu jedem Wertepaar das Produkt $x\\cdot y$ berechnen",
+        "Sind alle Produkte gleich (produktgleich), kann die Funktion antiproportional sein; das gemeinsame Produkt ist $p$",
+        "Ist auch nur ein Produkt anders, ist sie nicht antiproportional – ein Gegenbeispiel genügt",
+        "Es müssen alle Wertepaare geprüft werden, nicht nur die ersten beiden"
+       ],
+       "fv": "Mit Quotienten geprüft – gleiche Quotienten gehören zu proportionalen Funktionen."
+      },
+      {
+       "id": "c11-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Ein 24 m langes Seil wird in gleich lange Stücke geschnitten: 4 Stücke sind je 6 m lang, 6 Stücke je 4 m und 8 Stücke je 3 m. Begründe, ob die Funktion Anzahl der Stücke → Länge eines Stücks antiproportional sein kann.",
+       "e": [
+        "Sie kann antiproportional sein",
+        "Produkte: $4\\cdot 6 = 6\\cdot 4 = 8\\cdot 3 = 24$ – produktgleich",
+        "auch beim Vervielfachen sichtbar: doppelt so viele Stücke (8 statt 4), halb so lang (3 m statt 6 m)",
+        "das Produkt 24 ist die Länge des ganzen Seils"
+       ]
+      },
+      {
+       "id": "c11-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Eine antiproportionale Funktion enthält das Wertepaar $(4\\mid 30)$. Erkläre an diesem Beispiel, wie sich $y$ ändert, wenn du $x$ verdoppelst oder verdreifachst.",
+       "e": [
+        "Zum Doppelten von $x$ gehört die Hälfte von $y$: $(8\\mid 15)$",
+        "zum Dreifachen von $x$ gehört ein Drittel von $y$: $(12\\mid 10)$",
+        "umgekehrt gehört zur Hälfte von $x$ das Doppelte von $y$: $(2\\mid 60)$",
+        "Kontrolle: Alle Produkte sind 120"
+       ],
+       "fv": "„Zum Doppelten von x gehört das Doppelte von y“ – das gilt bei proportionalen Funktionen."
+      },
+      {
+       "id": "c11-a-1-4",
+       "art": "Gegenbeispiel",
+       "k": "K1",
+       "f": "Zeige mit einem Gegenbeispiel, dass die Funktion mit den Wertepaaren $(1\\mid 60)$, $(2\\mid 30)$ und $(4\\mid 16)$ nicht antiproportional ist.",
+       "e": [
+        "Gegenbeispiel: das Wertepaar $(4\\mid 16)$",
+        "$1\\cdot 60 = 60$ und $2\\cdot 30 = 60$, aber $4\\cdot 16 = 64$",
+        "zum Doppelten von 2 müsste die Hälfte von 30 gehören, also 15 statt 16",
+        "ein einziges Wertepaar, das nicht passt, reicht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein Kinosaal hat 120 Plätze. Emil sagt: „Je mehr Leute im Saal sitzen, desto weniger Plätze sind frei – also ist die Funktion Anzahl der Leute → freie Plätze antiproportional.“ Nimm Stellung.",
+       "e": [
+        "Emil hat nicht recht: „Je mehr, desto weniger“ reicht nicht",
+        "20 Leute: 100 Plätze frei, 40 Leute: 80 Plätze frei – zum Doppelten gehört nicht die Hälfte (50)",
+        "Produkte: $20\\cdot 100 = 2000$, aber $40\\cdot 80 = 3200$",
+        "die freien Plätze werden bei jeder weiteren Person um genau 1 weniger und sind bei 120 Leuten 0 – eine antiproportionale Funktion erreicht nie 0"
+       ],
+       "fv": "„Je mehr, desto weniger“ heißt antiproportional."
+      },
+      {
+       "id": "c11-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Zu $x$: 2, 5, 10 gehören $y$: 25, 10, 5. Ole prüft mit Produkten, Ida mit dem Vervielfachen. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide kommen zum selben Ergebnis: Die Funktion kann antiproportional sein",
+        "Ole: $2\\cdot 25 = 5\\cdot 10 = 10\\cdot 5 = 50$ – er erhält gleich $p = 50$",
+        "Ida: von 5 zu 10 verdoppelt, 10 zu 5 halbiert; von 2 zu 10 verfünffacht, 25 zu 5 ein Fünftel",
+        "von 2 zu 5 ist es das 2,5-Fache – dort ist Idas Weg mühsam, Oles Produkte gehen immer"
+       ]
+      },
+      {
+       "id": "c11-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Ein Graph geht durch die Punkte $(2\\mid 9)$ und $(6\\mid 3)$. Mara sagt: „Die Produkte sind gleich, also ist die Funktion antiproportional.“ Beurteile Maras Aussage.",
+       "e": [
+        "Zu schnell: $2\\cdot 9 = 6\\cdot 3 = 18$, die Funktion kann antiproportional sein, sicher ist das nicht",
+        "zwei Punkte reichen nicht: Auch eine fallende Gerade geht durch beide Punkte",
+        "die Gerade hätte bei $x = 3$ den Wert 7,5 und träfe bei $x = 8$ die x-Achse; antiproportional müsste zu $x = 3$ der Wert 6 gehören",
+        "also weitere Punkte ablesen und prüfen, ob der Graph eine Hyperbel ist"
+       ]
+      },
+      {
+       "id": "c11-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Begründe, ob die Funktion Geschwindigkeit → Zeit für einen 3 km langen Schulweg antiproportional ist.",
+       "e": [
+        "Ja, wenn man immer gleich schnell ist: doppelt so schnell – halbe Zeit",
+        "Beispiel: zu Fuß mit 5 km/h 36 min, mit dem Rad mit 15 km/h 12 min – dreifache Geschwindigkeit, ein Drittel der Zeit",
+        "Geschwindigkeit mal Zeit ergibt immer den Weg von 3 km",
+        "in Wirklichkeit nur ungefähr: Ampeln und Anfahren ändern die Zeit"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-a-3-1",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Untersuche, ob die Funktion Länge → Breite antiproportional ist – einmal für alle Rechtecke mit 24 cm² Flächeninhalt, einmal für alle Rechtecke mit 20 cm Umfang.",
+       "e": [
+        "Flächeninhalt 24 cm²: antiproportional, denn Länge mal Breite ist immer 24, z. B. $(2\\mid 12)$, $(3\\mid 8)$, $(4\\mid 6)$",
+        "Umfang 20 cm: nicht antiproportional, denn Länge plus Breite ist immer 10, z. B. $(2\\mid 8)$, $(4\\mid 6)$",
+        "dort Produkte $2\\cdot 8 = 16$ und $4\\cdot 6 = 24$; zur doppelten Länge gehört nicht die halbe Breite (4)",
+        "beim Umfang wird die Breite um genau so viel kleiner, wie die Länge wächst"
+       ]
+      },
+      {
+       "id": "c11-a-3-2",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "In der Wertetabelle einer Funktion steht das Wertepaar $(0\\mid 10)$. Begründe, dass die Funktion nicht antiproportional sein kann.",
+       "e": [
+        "Das Produkt ist $0\\cdot 10 = 0$ – bei einer antiproportionalen Funktion müssten dann alle Produkte 0 sein",
+        "dann wären alle anderen y-Werte 0; das $p$ einer antiproportionalen Funktion (z. B. die ganze Strecke oder Menge) ist aber nie 0",
+        "anders gesehen: $y = p : x$ geht für $x = 0$ nicht, man kann nicht durch 0 teilen",
+        "im Sachzusammenhang: Mit 0 Pumpen wird ein Becken nie leer"
+       ]
+      },
+      {
+       "id": "c11-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Zu $x$: 1, 2, 3, 4 gehören $y$: 16, 8, 4, 2. Jonas sagt: „Der y-Wert halbiert sich immer, also ist die Funktion antiproportional.“ Beurteile Jonas' Aussage.",
+       "e": [
+        "Falsch: Der y-Wert halbiert sich, wenn $x$ um 1 größer wird – nicht, wenn $x$ sich verdoppelt",
+        "Produkte: $1\\cdot 16 = 16$, $2\\cdot 8 = 16$, aber $3\\cdot 4 = 12$ und $4\\cdot 2 = 8$",
+        "zum Doppelten von 2 müsste die Hälfte von 8 gehören, also 4 statt 2",
+        "antiproportional heißt: Verdoppeln von $x$ halbiert $y$, Verdreifachen drittelt $y$"
+       ]
+      },
+      {
+       "id": "c11-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Lina sagt: „Eine Funktion kann nicht gleichzeitig proportional und antiproportional sein.“ Beurteile Linas Aussage.",
+       "e": [
+        "Lina hat recht (sobald ein y-Wert nicht 0 ist)",
+        "Beispiel mit $(1\\mid 4)$: proportional müsste zu $x = 2$ der Wert 8 gehören, antiproportional der Wert 2",
+        "allgemein: Beim Verdoppeln von $x$ müsste $y$ zugleich doppelt und halb so groß werden – das geht nicht",
+        "auch die Graphen passen nicht zusammen: Ursprungsgerade gegen Hyperbel"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c12",
+   "phase": "Antiproportionale Funktionen und Dreisatz",
+   "titel": "Antiproportionalitätskonstante p, Hyperbel",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c12-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Eine Tüte Bonbons wird gerecht verteilt: $y = 120 : x$ ($x$: Anzahl der Kinder, $y$: Bonbons pro Kind). Erkläre die Bedeutung von $p = 120$.",
+       "e": [
+        "In der Tüte sind insgesamt 120 Bonbons",
+        "Anzahl der Kinder mal Bonbons pro Kind ergibt immer die ganze Tüte, z. B. $4\\cdot 30 = 120$",
+        "$p$ ist auch der y-Wert zu $x = 1$: Ein Kind allein bekäme alle 120 Bonbons"
+       ]
+      },
+      {
+       "id": "c12-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Eine antiproportionale Funktion enthält die Wertepaare $(2\\mid 15)$, $(3\\mid 10)$ und $(5\\mid 6)$. Gib die Funktionsgleichung an.",
+       "e": [
+        "$y = 30 : x$ (auch $y = \\frac{30}{x}$)",
+        "$p = x\\cdot y = 2\\cdot 15 = 30$",
+        "Kontrolle mit den anderen Paaren: $3\\cdot 10 = 5\\cdot 6 = 30$",
+        "Probe: $30 : 5 = 6$"
+       ],
+       "fv": "$p$ als Quotient $y : x$ berechnet oder $y = 30\\cdot x$ geschrieben – beides gehört zu proportionalen Funktionen."
+      },
+      {
+       "id": "c12-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du den Graphen von $y = 24 : x$ zeichnest.",
+       "e": [
+        "Wertetabelle mit geschickten x-Werten (Teiler von 24): $(1\\mid 24)$, $(2\\mid 12)$, $(3\\mid 8)$, $(4\\mid 6)$, $(6\\mid 4)$, $(8\\mid 3)$, $(12\\mid 2)$",
+        "Achsen so einteilen, dass Werte bis 24 Platz haben",
+        "Punkte eintragen und – wenn das Verbinden sinnvoll ist – freihand mit einer gebogenen Linie verbinden, nicht mit dem Lineal",
+        "der Graph ist eine Hyperbel; für $x = 0$ gibt es keinen Punkt"
+       ]
+      },
+      {
+       "id": "c12-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, woran du erkennst, dass ein Graph nicht zu einer antiproportionalen Funktion gehören kann.",
+       "e": [
+        "Er steigt, statt zu fallen",
+        "er ist eine Gerade",
+        "er trifft eine Achse oder geht durch $(0\\mid 0)$ – eine Hyperbel berührt die Achsen nie",
+        "abgelesene Punkte haben verschiedene Produkte $x\\cdot y$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c12-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Eine antiproportionale Funktion enthält das Wertepaar $(4\\mid 6)$. Ben rechnet $6 : 4 = 1{,}5$ und schreibt $y = 1{,}5 : x$. Nimm Stellung.",
+       "e": [
+        "Falsch: Ben bildet den Quotienten, $p$ ist aber das Produkt",
+        "richtig: $p = 4\\cdot 6 = 24$, also $y = 24 : x$",
+        "Probe zeigt den Fehler: Mit Bens Gleichung gehört zu $x = 4$ der Wert $1{,}5 : 4$, nicht 6",
+        "mit $y = 24 : x$: $24 : 4 = 6$ ✓"
+       ],
+       "fv": "Quotient und Produkt verwechselt (Verfahren der proportionalen Funktion übernommen)."
+      },
+      {
+       "id": "c12-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Fahrrad kostet 480 € und wird in gleich hohen Monatsraten bezahlt. Gib die Funktionsgleichung für die Funktion Anzahl der Raten → Höhe einer Rate an.",
+       "e": [
+        "$y = 480 : x$ ($x$: Anzahl der Raten, $y$: Rate in €)",
+        "$p = 480$ ist der Preis des Fahrrads: Anzahl der Raten mal Rate ergibt immer 480 €",
+        "Beispiele: 12 Raten zu 40 €, 24 Raten zu 20 €",
+        "gilt nur, wenn keine Zinsen oder Gebühren dazukommen"
+       ]
+      },
+      {
+       "id": "c12-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Die Funktion Anzahl der Erntehelfer → Zeit (in h) für ein Erdbeerfeld ist antiproportional, ihr Graph geht durch $(3\\mid 4)$. Erkläre, was $p$ hier bedeutet.",
+       "e": [
+        "$p = 3\\cdot 4 = 12$",
+        "ein Helfer allein bräuchte 12 Stunden (Punkt $(1\\mid 12)$)",
+        "anders gesagt: Für das ganze Feld braucht man insgesamt 12 Helferstunden, egal wie man sie aufteilt",
+        "z. B. 2 Helfer 6 Stunden, 6 Helfer 2 Stunden"
+       ]
+      },
+      {
+       "id": "c12-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Jana zeichnet den Graphen von $y = 12 : x$ und sagt: „Zwischen $(2\\mid 6)$ und $(4\\mid 3)$ darf ich mit dem Lineal verbinden, die Punkte liegen ja nah beieinander.“ Beurteile Janas Aussage.",
+       "e": [
+        "Nicht richtig: Die Hyperbel ist auch zwischen den Punkten gekrümmt",
+        "auf der Strecke läge bei $x = 3$ der Wert 4,5, auf der Hyperbel liegt $(3\\mid 4)$",
+        "besser: weitere Punkte berechnen, z. B. $(3\\mid 4)$, und freihand gebogen verbinden"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c12-a-3-1",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Der Punkt $(3\\mid 8)$ liegt auf dem Graphen einer antiproportionalen Funktion. Beurteile die Aussage: „Dann liegt auch der Punkt $(8\\mid 3)$ auf diesem Graphen.“",
+       "e": [
+        "Richtig: $p = 3\\cdot 8 = 24$ und auch $8\\cdot 3 = 24$, also $24 : 8 = 3$ ✓",
+        "allgemein: Vertauscht man x- und y-Wert, bleibt das Produkt gleich",
+        "deshalb liegt mit jedem Punkt auch der „vertauschte“ Punkt auf der Hyperbel, z. B. $(4\\mid 6)$ und $(6\\mid 4)$",
+        "die Hyperbel ist spiegelsymmetrisch zur Geraden durch $(0\\mid 0)$ und $(1\\mid 1)$"
+       ]
+      },
+      {
+       "id": "c12-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Die Graphen von $y = 12 : x$ und $y = 20 : x$ schneiden sich.“",
+       "e": [
+        "Falsch: Sie haben keinen gemeinsamen Punkt",
+        "zu jedem x-Wert gehören verschiedene y-Werte, z. B. bei $x = 2$: 6 und 10, bei $x = 10$: 1,2 und 2",
+        "der Graph von $y = 20 : x$ verläuft überall oberhalb; beide nähern sich den Achsen, treffen sie aber nie",
+        "anders als bei Ursprungsgeraden, die sich alle in $(0\\mid 0)$ schneiden"
+       ]
+      },
+      {
+       "id": "c12-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Bestimme den Punkt, in dem sich die Graphen von $y = 4\\cdot x$ und $y = 16 : x$ schneiden.",
+       "e": [
+        "Schnittpunkt $(2\\mid 8)$",
+        "gesucht ist ein x-Wert, zu dem beide Gleichungen denselben y-Wert liefern",
+        "Probieren mit einer Tabelle: $x = 1$: 4 und 16; $x = 2$: 8 und 8; $x = 4$: 16 und 4",
+        "links von 2 liegt die Hyperbel oben, rechts davon die Ursprungsgerade"
+       ]
+      },
+      {
+       "id": "c12-a-3-4",
+       "art": "Gegenbeispiel",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Jeder Graph, der fällt und dabei immer flacher wird, gehört zu einer antiproportionalen Funktion.“",
+       "e": [
+        "Falsch – die Form allein reicht nicht",
+        "Gegenbeispiel: Wasserstand in einer Badewanne mit offenem Abfluss – er sinkt erst schnell, dann langsamer",
+        "dieser Graph beginnt auf der y-Achse (bei 0 Minuten) und erreicht irgendwann die x-Achse (Wanne leer); eine Hyperbel berührt keine Achse",
+        "prüfen kann man nur mit Werten: Alle Produkte $x\\cdot y$ müssen gleich sein"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c13",
+   "phase": "Antiproportionale Funktionen und Dreisatz",
+   "titel": "Dreisatz",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c13-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "6 Tennisbälle kosten 9 €. Beschreibe, wie du mit dem Dreisatz den Preis für 10 Tennisbälle berechnest.",
+       "e": [
+        "Die Funktion Anzahl → Preis ist proportional: links und rechts dieselben Rechenzeichen",
+        "1. Zeile: 6 Bälle – 9 €",
+        "2. Zeile: links und rechts $: 6$ – 1 Ball kostet 1,50 €",
+        "3. Zeile: links und rechts $\\cdot 10$ – 10 Bälle kosten 15 €"
+       ]
+      },
+      {
+       "id": "c13-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum beim Dreisatz zu einer antiproportionalen Funktion rechts immer die Gegenoperation steht.",
+       "e": [
+        "Bei antiproportionalen Funktionen gehört zum Doppelten von $x$ die Hälfte von $y$",
+        "teilt man links durch 3, muss man rechts mal 3 rechnen (und umgekehrt)",
+        "Beispiel: 3 Bagger brauchen 8 Tage; 1 Bagger allein braucht länger, nämlich $8\\cdot 3 = 24$ Tage",
+        "so bleibt das Produkt aus beiden Werten gleich: $3\\cdot 8 = 1\\cdot 24$"
+       ]
+      },
+      {
+       "id": "c13-a-1-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Mit 2 Mähdreschern dauert die Ernte auf einem Feld 9 Stunden. Berechne mit dem Dreisatz, wie lange es mit 3 gleichen Mähdreschern dauert.",
+       "e": [
+        "6 Stunden",
+        "antiproportional: mehr Mähdrescher – weniger Zeit, rechts die Gegenoperation",
+        "2 – 9 h; $: 2$ links, $\\cdot 2$ rechts: 1 – 18 h; $\\cdot 3$ links, $: 3$ rechts: 3 – 6 h",
+        "Probe: $2\\cdot 9 = 3\\cdot 6 = 18$"
+       ]
+      },
+      {
+       "id": "c13-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "In einem Dreisatz stehen links die Rechenzeichen $: 4$ und $\\cdot 7$. Gib an, welche Rechenzeichen rechts stehen – bei einer proportionalen und bei einer antiproportionalen Funktion.",
+       "e": [
+        "Proportional: rechts dieselben, also $: 4$ und $\\cdot 7$",
+        "antiproportional: rechts die Gegenoperationen, also $\\cdot 4$ und $: 7$",
+        "Grund: proportional – doppelt so viel, doppelt so viel; antiproportional – doppelt so viel, halb so viel"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c13-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "3 Kugeln Eis kosten 4 €. Mila rechnet: 1 Kugel kostet 1,33 €, also kosten 6 Kugeln 7,98 €. Nimm Stellung.",
+       "e": [
+        "Richtig sind 8 €",
+        "$4 : 3$ geht nicht auf; Mila rundet auf 1,33 € und rechnet mit dem gerundeten Wert weiter – der Fehler wird mal 6 genommen",
+        "geschickter ohne den Schritt über 1: 6 Kugeln sind das Doppelte von 3 Kugeln, also $2\\cdot 4 = 8$ €",
+        "Regel: Zwischenergebnisse möglichst nicht runden oder einen Zwischenschritt wählen, der aufgeht"
+       ]
+      },
+      {
+       "id": "c13-a-2-2",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Erkläre, was der Wert in der Zeile mit der 1 im Dreisatz bedeutet – bei einer proportionalen und bei einer antiproportionalen Funktion.",
+       "e": [
+        "Proportional: Der Wert zu $x = 1$ ist der Proportionalitätsfaktor $q$, z. B. der Preis für 1 Stück",
+        "antiproportional: Der Wert zu $x = 1$ ist die Antiproportionalitätskonstante $p$, denn $1\\cdot y = p$, z. B. die Zeit für einen Helfer allein",
+        "der Dreisatz rechnet also über $q$ bzw. $p$ – wie $y = q\\cdot x$ bzw. $y = p : x$",
+        "Beispiel: 6 Tennisbälle 9 € – Zeile mit der 1: 1,50 € $= q$"
+       ]
+      },
+      {
+       "id": "c13-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Aus einem undichten Wasserhahn tropfen in 3 Minuten 12 ml Wasser. Berechne, wie viel Wasser an einem Tag verloren geht.",
+       "e": [
+        "5760 ml, also etwa 5,8 l",
+        "proportional: in 1 Minute $12 : 3 = 4$ ml",
+        "ein Tag hat $24\\cdot 60 = 1440$ Minuten, also $4\\cdot 1440 = 5760$ ml",
+        "Einheiten anpassen: x-Wert erst in Minuten umrechnen"
+       ]
+      },
+      {
+       "id": "c13-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ein Lastwagen muss 6-mal fahren, wenn er jedes Mal 10 t Sand lädt. Bestimme, wie viel er jedes Mal laden muss, damit 4 Fahrten reichen.",
+       "e": [
+        "15 t pro Fahrt",
+        "antiproportional: weniger Fahrten – mehr Ladung pro Fahrt; insgesamt sind es $6\\cdot 10 = 60$ t",
+        "Dreisatz: 6 Fahrten – 10 t; 1 Fahrt – 60 t; 4 Fahrten – $60 : 4 = 15$ t",
+        "auch über 2 Fahrten: 2 Fahrten – 30 t, 4 Fahrten – 15 t"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c13-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ole sagt: „Beim Dreisatz muss man immer über die 1 rechnen.“ Beurteile Oles Aussage.",
+       "e": [
+        "Falsch: Jeder passende Zwischenschritt geht, manchmal geht es sogar direkt",
+        "proportional: 4 Hefte kosten 6 €, 12 Hefte sind das Dreifache, also 18 €",
+        "antiproportional: 8 Kinder brauchen 15 min; über 4 Kinder (30 min) kommt man zu 12 Kindern (10 min)",
+        "über die 1 geht es zwar immer, kann aber zu Kommazahlen und Rundungsfehlern führen"
+       ]
+      },
+      {
+       "id": "c13-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Beim Dreisatz zu einer antiproportionalen Funktion kommt immer eine kleinere Zahl heraus als die gegebene.“",
+       "e": [
+        "Falsch: Es kommt auf die Richtung an",
+        "wird $x$ größer, wird $y$ kleiner; wird $x$ kleiner, wird $y$ größer",
+        "Beispiel: 3 Mähdrescher brauchen 6 h, 2 Mähdrescher brauchen 9 h – das Ergebnis ist größer",
+        "nur das Produkt bleibt immer gleich (hier 18)"
+       ]
+      },
+      {
+       "id": "c13-a-3-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "In einem Dreisatz steht links 6, 1, 9 und rechts 12, 72, 8. Gib eine passende Sachsituation an.",
+       "e": [
+        "Die Funktion ist antiproportional: links $: 6$ und $\\cdot 9$, rechts $\\cdot 6$ und $: 9$; Produkt $6\\cdot 12 = 9\\cdot 8 = 72$",
+        "passend z. B.: 6 Kinder bekommen je 12 Bonbons, 9 Kinder je 8 Bonbons (72 Bonbons insgesamt)",
+        "oder: 6 Pumpen brauchen 12 h, 9 Pumpen 8 h",
+        "eine proportionale Situation (Preis, Menge) passt nicht"
+       ]
+      },
+      {
+       "id": "c13-a-3-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Ein Futtervorrat reicht für 6 Kaninchen 20 Tage. Nach 5 Tagen kommen 4 Kaninchen dazu. Bestimme, wie lange der Rest dann noch reicht.",
+       "e": [
+        "noch 9 Tage",
+        "nach 5 Tagen reicht der Rest für 6 Kaninchen noch 15 Tage",
+        "antiproportional: 6 Kaninchen – 15 Tage; 1 Kaninchen – 90 Tage; 10 Kaninchen – 9 Tage",
+        "insgesamt hält der Vorrat also 14 statt 20 Tage"
+       ],
+       "fv": "Mit 20 Tagen statt mit den restlichen 15 Tagen gerechnet."
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c14",
+   "phase": "Antiproportionale Funktionen und Dreisatz",
+   "titel": "Dreisatz sinnvoll? Ergebnis realistisch?",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c14-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man den Dreisatz nur bei proportionalen oder antiproportionalen Funktionen benutzen darf.",
+       "e": [
+        "Der Dreisatz nutzt das Vervielfachen: doppelt – doppelt (proportional) oder doppelt – halb (antiproportional)",
+        "nur bei diesen beiden Funktionen gilt das für alle Werte",
+        "sonst kommt ein falsches Ergebnis heraus, z. B. Alter → Körpergröße: Wer mit 10 Jahren 1,40 m groß ist, ist mit 20 Jahren nicht 2,80 m groß"
+       ]
+      },
+      {
+       "id": "c14-a-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Maler streicht einen Gartenzaun in 6 Stunden. Tom rechnet mit dem Dreisatz: „36 Maler schaffen das in 10 Minuten.“ Beurteile, ob das Ergebnis realistisch ist.",
+       "e": [
+        "Gerechnet ist es richtig: 6 h = 360 min, $360 : 36 = 10$",
+        "realistisch ist es nicht: 36 Maler stehen sich am Zaun im Weg",
+        "dazu kommen Zeiten, die nicht kürzer werden: Farbe holen, absprechen, Pinsel auswaschen",
+        "das antiproportionale Modell passt nur für wenige Maler"
+       ]
+      },
+      {
+       "id": "c14-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du in einer Sachaufgabe entscheidest, ob du mit dem Dreisatz rechnen kannst.",
+       "e": [
+        "Fragen: Gehört zum Doppelten das Doppelte (proportional) oder die Hälfte (antiproportional)?",
+        "auf Bedingungen achten: gleicher Preis pro Stück, alle arbeiten gleich schnell, keine Grundgebühr",
+        "passt keins von beiden, ist der Dreisatz nicht sinnvoll",
+        "nach dem Rechnen prüfen, ob das Ergebnis zur Situation passt"
+       ]
+      },
+      {
+       "id": "c14-a-1-4",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ein T-Shirt trocknet auf der Wäscheleine in 2 Stunden. Lukas rechnet: „Dann brauchen 5 T-Shirts 10 Stunden.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Hängen alle gleichzeitig auf der Leine, brauchen 5 T-Shirts auch etwa 2 Stunden",
+        "Anzahl der T-Shirts → Trockenzeit ist weder proportional noch antiproportional – die Zeit bleibt gleich",
+        "deshalb ist der Dreisatz hier nicht sinnvoll"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c14-a-2-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Eine 0,5-l-Flasche Saft kostet 0,80 €. Paul sagt: „Nach dem Dreisatz muss die 1,5-l-Flasche derselben Sorte 2,40 € kosten.“ Im Laden kostet sie 1,20 €. Beurteile Pauls Aussage.",
+       "e": [
+        "Gerechnet ist es richtig, aber der Dreisatz setzt denselben Preis pro Liter voraus",
+        "im Laden sind große Packungen oft günstiger: Die Funktion Menge → Preis ist nicht proportional",
+        "nützlich ist der Dreisatz trotzdem zum Vergleichen: kleine Flasche 1,60 € pro Liter, große 0,80 € pro Liter",
+        "die große Flasche ist also pro Liter nur halb so teuer"
+       ]
+      },
+      {
+       "id": "c14-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K3",
+       "f": "Für ein Grillfest rechnet man mit 6 Würstchen für 4 Gäste. Berechne, wie viele Würstchen man für 25 Gäste kaufen sollte.",
+       "e": [
+        "Dreisatz (proportional): 4 – 6; 1 – 1,5; 25 – 37,5",
+        "halbe Würstchen kauft man nicht: mindestens 38",
+        "gibt es Würstchen nur in Packungen zu 10, kauft man 4 Packungen (40 Stück)",
+        "„6 für 4 Gäste“ ist nur ein Durchschnitt – manche essen mehr, manche weniger"
+       ]
+      },
+      {
+       "id": "c14-a-2-3",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Ein Handwerker verlangt 40 € für die Anfahrt und 50 € pro Stunde. Für 2 Stunden zahlt eine Familie 140 €. Nachbarin Ute rechnet mit dem Dreisatz, dass 3 Stunden 210 € kosten. Nimm Stellung.",
+       "e": [
+        "Falsch: Richtig sind 190 €",
+        "die Anfahrt kostet immer 40 €, egal wie lange er arbeitet – die Funktion Arbeitszeit → Preis ist nicht proportional",
+        "Ute nimmt die Anfahrt mit 1,5 mal, also 20 € zu viel",
+        "richtig: nur die Arbeitszeit ist proportional, $3\\cdot 50 + 40 = 190$"
+       ]
+      },
+      {
+       "id": "c14-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Beim Umzug tragen 4 Personen alle Kisten in 2 Stunden ins Auto. Beurteile, ob 6 Personen das in 80 Minuten schaffen.",
+       "e": [
+        "Der Dreisatz liefert 80 min: 1 Person bräuchte 8 h = 480 min, $480 : 6 = 80$",
+        "realistisch, wenn alle gleich schnell tragen und genug Kisten für alle bereitstehen",
+        "im engen Treppenhaus behindern sich 6 Personen eher – dann dauert es länger",
+        "das Ergebnis ist also ein guter Richtwert, aber keine sichere Vorhersage"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c14-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Mit einem Gartenschlauch dauert es 20 Stunden, einen Pool zu füllen. Am Haus gibt es nur einen Wasseranschluss. Beurteile Pias Plan, mit 4 Schläuchen an diesem Anschluss den Pool in 5 Stunden zu füllen.",
+       "e": [
+        "Der Dreisatz liefert 5 h – aber nur, wenn jeder Schlauch so viel Wasser liefert wie einer allein",
+        "an einem Anschluss teilen sich die 4 Schläuche dasselbe Wasser: Es fließt nicht viermal so viel",
+        "die Funktion Anzahl der Schläuche → Zeit ist hier nicht antiproportional; es dauert deutlich länger als 5 h",
+        "mit 4 getrennten Anschlüssen wäre der Dreisatz eher sinnvoll"
+       ]
+      },
+      {
+       "id": "c14-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Der Dreisatz ist immer sinnvoll, wenn gilt: je mehr, desto mehr.“",
+       "e": [
+        "Falsch: „Je mehr, desto mehr“ reicht nicht, zum Doppelten muss das Doppelte gehören",
+        "Gegenbeispiel: Taxifahrt mit Grundgebühr – längere Fahrt kostet mehr, die doppelte Strecke aber nicht das Doppelte",
+        "Gegenbeispiel: Seitenlänge → Flächeninhalt eines Quadrats – doppelte Seitenlänge, vierfacher Flächeninhalt",
+        "genauso reicht „je mehr, desto weniger“ nicht für den antiproportionalen Dreisatz"
+       ]
+      },
+      {
+       "id": "c14-a-3-3",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Ein Reisebus mit 50 Plätzen kostet für einen Ausflug 400 €. Tom rechnet: „25 Kinder – 400 €, also 75 Kinder – 1200 €.“ Beurteile Toms Rechnung.",
+       "e": [
+        "Falsch: Der Preis hängt von der Anzahl der Busse ab, nicht von der Anzahl der Kinder",
+        "25 und 50 Kinder zahlen zusammen gleich viel, nämlich 400 €",
+        "75 Kinder brauchen 2 Busse, also 800 €",
+        "antiproportional ist dagegen der Preis pro Kind in einem Bus: 25 Kinder je 16 €, 50 Kinder je 8 €"
+       ]
+      },
+      {
+       "id": "c14-a-3-4",
+       "art": "Modellieren",
+       "k": "K3",
+       "f": "Ein Kuchenrezept für 12 Stücke braucht 3 Eier, 300 g Mehl und 50 Minuten Backzeit. Beurteile, welche Angaben man mit dem Dreisatz auf 36 Stücke umrechnen kann.",
+       "e": [
+        "Zutaten ja (proportional): 9 Eier, 900 g Mehl",
+        "Backzeit nein: In drei Formen gleichzeitig backt der Kuchen weiter etwa 50 Minuten, nicht 150",
+        "auch die Ofentemperatur bleibt gleich",
+        "bei jeder Angabe neu prüfen, ob sie von der Anzahl der Stücke abhängt"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

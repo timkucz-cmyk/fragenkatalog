@@ -1,0 +1,2225 @@
+{
+ "fach": "mathe",
+ "stufe": "8",
+ "titel": "Lineare Gleichungssysteme",
+ "quelle": "Lerntheke 8/lineare-gleichungssysteme (Checkliste)",
+ "niveaus": [],
+ "unterthemen": [
+  {
+   "id": "g1",
+   "phase": "Grundlagen",
+   "titel": "Graphen linearer Funktionen zeichnen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g1-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du den Graphen von $y=-1{,}5x+3$ zeichnest, ohne Kommazahlen abmessen zu müssen.",
+       "e": [
+        "Start im y-Achsenabschnitt: $(0\\mid 3)$",
+        "$-1{,}5=-\\frac{3}{2}$: Steigungsdreieck 2 nach rechts, 3 nach unten, das führt zu $(2\\mid 0)$ und weiter zu $(4\\mid -3)$",
+        "nach links genauso: 2 nach links, 3 nach oben, das führt zu $(-2\\mid 6)$",
+        "die Punkte mit dem Lineal verbinden und die Gerade verlängern"
+       ],
+       "fv": "Bei $-1{,}5$ wird 1 nach rechts und 1,5 nach oben gegangen – Minus übersehen und Kommazahl abgemessen."
+      },
+      {
+       "id": "g1-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man die beiden Geraden eines Gleichungssystems in dasselbe Koordinatensystem mit derselben Achseneinteilung zeichnet.",
+       "e": [
+        "Gesucht ist der Punkt, der auf beiden Geraden liegt – den sieht man nur, wenn beide im selben Koordinatensystem liegen",
+        "bei verschiedener Einteilung lägen die Geraden falsch zueinander, der Kreuzungspunkt im Bild wäre nicht der Schnittpunkt",
+        "beide Geraden beschriften (I und II), damit man sie beim Ablesen nicht verwechselt"
+       ]
+      },
+      {
+       "id": "g1-a-1-3",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Beschreibe den Graphen von $y=-2$.",
+       "e": [
+        "Eine waagerechte Gerade, 2 Einheiten unterhalb der x-Achse",
+        "jeder Punkt hat den y-Wert $-2$, z. B. $(-3\\mid -2)$, $(0\\mid -2)$, $(4\\mid -2)$",
+        "Steigung $m=0$ und y-Achsenabschnitt $b=-2$, denn $y=0\\cdot x-2$"
+       ],
+       "fv": "Es wird eine senkrechte Gerade durch $(-2\\mid 0)$ gezeichnet."
+      },
+      {
+       "id": "g1-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, worin sich die Graphen von $y=2x$ und $y=x+2$ unterscheiden.",
+       "e": [
+        "$y=2x$: Ursprungsgerade mit der Steigung 2, also 1 nach rechts, 2 nach oben",
+        "$y=x+2$: y-Achsenabschnitt 2, Steigung 1, also 1 nach rechts, 1 nach oben",
+        "die 2 ist einmal Faktor vor $x$ (Steigung), einmal Summand (y-Achsenabschnitt)",
+        "die Geraden schneiden sich in $(2\\mid 4)$"
+       ],
+       "fv": "Weil in beiden Gleichungen eine 2 steht, werden die Graphen für gleich gehalten."
+      }
+     ],
+     "II": [
+      {
+       "id": "g1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Elias zeichnet den Graphen von $y=-\\frac{2}{3}x+1$ als Gerade durch $(0\\mid 1)$ und $(3\\mid 3)$. Nimm Stellung.",
+       "e": [
+        "Falsch: Elias ist 3 nach rechts und 2 nach oben gegangen, seine Gerade hat die Steigung $+\\frac{2}{3}$",
+        "$m=-\\frac{2}{3}$ heißt 3 nach rechts, 2 nach unten: richtig ist $(3\\mid -1)$",
+        "Kontrolle: $-\\frac{2}{3}\\cdot 3+1=-1$",
+        "die Gerade muss fallen, Elias’ Gerade steigt"
+       ],
+       "fv": "Beim Steigungsdreieck wird das Minus der Steigung übersehen."
+      },
+      {
+       "id": "g1-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K3",
+       "f": "Zu einem Gleichungssystem gehören die Geraden $y=2x-4$ und $y=-x+5$. Pauline zeichnet beide nur für x-Werte von $-2$ bis 2. Beurteile ihre Wahl.",
+       "e": [
+        "Ungünstig: In diesem Bereich schneiden sich die Geraden nicht",
+        "bei $x=2$ liegt die erste Gerade bei 0, die zweite bei 3 – der Abstand wird pro Einheit nach rechts um 3 kleiner",
+        "der Schnittpunkt liegt erst bei $(3\\mid 2)$; Kontrolle: $2\\cdot 3-4=2$ und $-3+5=2$",
+        "sie muss mindestens bis $x=3$ zeichnen, besser etwas weiter"
+       ]
+      },
+      {
+       "id": "g1-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein E-Scooter-Verleih hat zwei Tarife: $y=0{,}1x+5$ und $y=0{,}2x$ ($x$: Fahrzeit in min, $y$: Kosten in €). Beschreibe eine sinnvolle Achseneinteilung, um beide Geraden für 0 bis 100 Minuten zu zeichnen.",
+       "e": [
+        "x-Achse von 0 bis 100 min, z. B. 1 cm für 10 min",
+        "y-Achse bis 20 €, denn der größte Wert ist $0{,}2\\cdot 100=20$; z. B. 1 cm für 2 €",
+        "Punkte zum Zeichnen: $(0\\mid 5)$ und $(100\\mid 15)$ bzw. $(0\\mid 0)$ und $(100\\mid 20)$",
+        "so liegt auch der Schnittpunkt $(50\\mid 10)$ gut sichtbar im Bild"
+       ]
+      },
+      {
+       "id": "g1-a-2-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Theo zeichnet den Graphen von $y=\\frac{1}{3}x+1$, indem er von $(0\\mid 1)$ aus zehnmal 1 Einheit nach rechts und 0,3 Einheiten nach oben geht. Beurteile sein Vorgehen.",
+       "e": [
+        "Ungenau: 0,3 ist nur gerundet, richtig wäre $0{,}333\\ldots$",
+        "der Fehler wächst mit jedem Schritt: Theo landet bei $(10\\mid 4)$, richtig ist $y=\\frac{10}{3}+1\\approx 4{,}33$",
+        "besser: Steigungsdreieck 3 nach rechts, 1 nach oben, das trifft genau $(3\\mid 2)$, $(6\\mid 3)$, $(9\\mid 4)$",
+        "außerdem besser zwei weit entfernte Punkte verbinden statt viele kleine Schritte aneinanderzureihen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g1-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Nimmt man auf der y-Achse 1 cm für 2 Einheiten statt 1 cm für 1 Einheit, sehen zwei Geraden flacher aus, aber ihr Schnittpunkt bleibt derselbe.“",
+       "e": [
+        "Richtig",
+        "die Einteilung ändert nur das Bild: Jeder Punkt behält seine Koordinaten, er liegt nur halb so hoch über der x-Achse",
+        "die Geraden wirken halb so steil, ihre Steigung bleibt aber gleich",
+        "z. B. schneiden sich $y=3x-1$ und $y=x+3$ in beiden Zeichnungen in $(2\\mid 5)$ – beim Ablesen muss man die Einteilung beachten"
+       ]
+      },
+      {
+       "id": "g1-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für die Höhe zweier Pflanzen gilt $y=2x+5$ und $y=3x$ ($x$: Wochen seit Messbeginn, $y$: Höhe in cm). Mattis zeichnet beide Geraden für $x$ von $-5$ bis 10. Beurteile seine Zeichnung.",
+       "e": [
+        "Mathematisch richtig, der Schnittpunkt $(5\\mid 15)$ liegt im Bereich",
+        "im Sachzusammenhang ist der linke Teil sinnlos: Vor Messbeginn gilt das Modell nicht, $y=3x$ ergäbe bei $x=-5$ sogar $-15$ cm",
+        "sinnvoll ist nur $x\\ge 0$, also der Teil im ersten Quadranten",
+        "auch nach rechts gilt das Modell nur, solange die Pflanzen gleichmäßig wachsen"
+       ]
+      },
+      {
+       "id": "g1-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Untersuche, durch welche Punkte mit ganzzahligen Koordinaten die Gerade zu $y=\\frac{3}{7}x+2$ geht.",
+       "e": [
+        "Nur bei x-Werten, die durch 7 teilbar sind: z. B. $(-7\\mid -1)$, $(0\\mid 2)$, $(7\\mid 5)$, $(14\\mid 8)$",
+        "$\\frac{3}{7}x$ ist nur dann ganzzahlig, wenn $x$ ein Vielfaches von 7 ist, denn 3 und 7 haben keinen gemeinsamen Teiler",
+        "dazwischen trifft die Gerade keinen Gitterpunkt; Steigungsdreieck: 7 nach rechts, 3 nach oben",
+        "für eine genaue Zeichnung braucht man deshalb einen großen Bereich, z. B. bis $x=7$"
+       ]
+      },
+      {
+       "id": "g1-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Steigung $m$ an, sodass sich die Geraden zu $y=mx+1$ und $y=2x-3$ schneiden, aber nicht im Bereich $-5\\le x\\le 5$.",
+       "e": [
+        "Zum Beispiel $m=2{,}5$: $2{,}5x+1=2x-3$ ergibt $0{,}5x=-4$, also $x=-8$; Schnittpunkt $(-8\\mid -19)$",
+        "auch $m=1{,}5$ passt: Schnittpunkt $(8\\mid 13)$",
+        "$m$ muss nah bei 2 liegen (genauer: zwischen 1,2 und 2,8), dann schneiden sich die Geraden erst weit außen",
+        "$m=2$ geht nicht: Dann sind die Geraden parallel und schneiden sich nie"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g2",
+   "phase": "Grundlagen",
+   "titel": "Geradengleichung ablesen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g2-a-1-1",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Eine gezeichnete Gerade schneidet die y-Achse in $(0\\mid 3)$ und geht durch $(4\\mid 1)$. Gib ihre Funktionsgleichung an.",
+       "e": [
+        "$y=-0{,}5x+3$",
+        "y-Achsenabschnitt $b=3$",
+        "Steigungsdreieck von $(0\\mid 3)$ nach $(4\\mid 1)$: 4 nach rechts, 2 nach unten, also $m=\\frac{-2}{4}=-0{,}5$",
+        "Kontrolle: $-0{,}5\\cdot 4+3=1$"
+       ]
+      },
+      {
+       "id": "g2-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Bastian hat an einer gezeichneten Geraden die Gleichung $y=3x-2$ abgelesen. Beschreibe, wie er seine Gleichung an der Zeichnung kontrollieren kann.",
+       "e": [
+        "Prüfen, ob die Gerade die y-Achse in $(0\\mid -2)$ schneidet",
+        "prüfen, ob sie steigt und von dort 1 nach rechts, 3 nach oben zu $(1\\mid 1)$ führt",
+        "einen weiteren gut ablesbaren Punkt einsetzen, z. B. $(2\\mid 4)$: $3\\cdot 2-2=4$",
+        "passt ein Punkt nicht, ist $m$ oder $b$ falsch abgelesen"
+       ]
+      },
+      {
+       "id": "g2-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Zu einem Gleichungssystem sind zwei Geraden gezeichnet: Gerade I geht durch $(0\\mid 4)$ und $(2\\mid 0)$, Gerade II ist waagerecht und geht durch $(0\\mid 2)$. Gib die beiden Gleichungen an.",
+       "e": [
+        "I: $y=-2x+4$ (2 nach rechts, 4 nach unten, also $m=-2$; $b=4$)",
+        "II: $y=2$ (waagerecht, also $m=0$)",
+        "die Geraden schneiden sich in $(1\\mid 2)$; Kontrolle: $-2\\cdot 1+4=2$"
+       ]
+      },
+      {
+       "id": "g2-a-1-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Graph zeigt die Kosten einer Taxifahrt: Er beginnt in $(0\\mid 4)$ und geht durch $(10\\mid 24)$ ($x$: Strecke in km, $y$: Kosten in €). Bestimme die Funktionsgleichung.",
+       "e": [
+        "$y=2x+4$",
+        "$b=4$: Grundpreis 4 €",
+        "Steigung $m=\\frac{24-4}{10}=2$: 2 € pro Kilometer",
+        "Kontrolle: $2\\cdot 10+4=24$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Nina liest an einer Geraden durch $(0\\mid 2)$ und $(3\\mid 0)$ die Gleichung $y=\\frac{2}{3}x+2$ ab. Nimm Stellung.",
+       "e": [
+        "Falsch: Die Gerade fällt, die Steigung muss negativ sein",
+        "Steigungsdreieck 3 nach rechts, 2 nach unten: $y=-\\frac{2}{3}x+2$",
+        "Kontrolle mit $(3\\mid 0)$: Ninas Gleichung ergibt $2+2=4\\ne 0$, die richtige $-2+2=0$"
+       ],
+       "fv": "Beim Steigungsdreieck werden nur die Kästchen gezählt, die Richtung nach unten wird vergessen."
+      },
+      {
+       "id": "g2-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "In einem Diagramm zu Leihbooten ($x$: Zeit in h, $y$: Kosten in €) steht auf der y-Achse ein Kästchen für 5 €, auf der x-Achse ein Kästchen für 1 h. Die Gerade beginnt 4 Kästchen über dem Ursprung und steigt pro Stunde um 2 Kästchen. Levin schreibt $y=2x+4$. Beurteile Levins Gleichung.",
+       "e": [
+        "Falsch: Levin hat Kästchen gezählt statt Euro",
+        "$b=4\\cdot 5=20$: 20 € Grundgebühr; $m=2\\cdot 5=10$: 10 € pro Stunde",
+        "richtig: $y=10x+20$",
+        "Kontrolle: Nach 2 h liegt die Gerade 8 Kästchen hoch, das sind 40 €, und $10\\cdot 2+20=40$"
+       ],
+       "fv": "Die Achseneinteilung wird beim Ablesen nicht beachtet."
+      },
+      {
+       "id": "g2-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine gezeichnete Gerade schneidet die y-Achse zwischen zwei ganzen Zahlen, geht aber genau durch $(1\\mid 2)$ und $(3\\mid 3)$. Bestimme ihre Funktionsgleichung.",
+       "e": [
+        "$y=0{,}5x+1{,}5$",
+        "Steigungsdreieck von $(1\\mid 2)$ nach $(3\\mid 3)$: 2 nach rechts, 1 nach oben, also $m=0{,}5$",
+        "$b$ durch Einsetzen von $(1\\mid 2)$: $2=0{,}5\\cdot 1+b$, also $b=1{,}5$",
+        "Kontrolle mit $(3\\mid 3)$: $1{,}5+1{,}5=3$; $b$ nur abzulesen wäre ungenau"
+       ]
+      },
+      {
+       "id": "g2-a-2-4",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Zwei gezeichnete Geraden schneiden sich in $(4\\mid 3)$. Gerade I geht außerdem durch $(0\\mid 1)$, Gerade II durch $(2\\mid 4)$. Bestimme die Gleichungen beider Geraden.",
+       "e": [
+        "I: $y=0{,}5x+1$ – von $(0\\mid 1)$ nach $(4\\mid 3)$: 4 nach rechts, 2 nach oben",
+        "II: von $(2\\mid 4)$ nach $(4\\mid 3)$: 2 nach rechts, 1 nach unten, also $m=-0{,}5$; aus $4=-0{,}5\\cdot 2+b$ folgt $b=5$: $y=-0{,}5x+5$",
+        "Probe mit dem Schnittpunkt: $0{,}5\\cdot 4+1=3$ und $-0{,}5\\cdot 4+5=3$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Ella liest zu einem Gleichungssystem die Gleichungen I: $y=x+1$ und II: $y=-x+3$ und den Schnittpunkt $(1\\mid 2)$ ab und sagt: „Hätte ich eine Gleichung falsch abgelesen, würde die Probe mit dem Schnittpunkt nicht aufgehen.“ Beurteile Ellas Aussage.",
+       "e": [
+        "Nicht unbedingt richtig",
+        "die Probe zeigt nur, dass $(1\\mid 2)$ auf beiden abgelesenen Geraden liegt",
+        "eine falsch abgelesene Gerade durch denselben Punkt besteht die Probe auch: z. B. II falsch als $y=-2x+4$, trotzdem $-2\\cdot 1+4=2$",
+        "sicherer: für jede Gerade noch einen zweiten Punkt prüfen, z. B. $(3\\mid 0)$ auf II: $-3+3=0$"
+       ]
+      },
+      {
+       "id": "g2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Liegen zwei Geraden spiegelbildlich zur y-Achse, dann unterscheiden sich ihre Gleichungen nur im Vorzeichen der Steigung.“",
+       "e": [
+        "Richtig",
+        "beim Spiegeln an der y-Achse wird aus $(x\\mid y)$ der Punkt $(-x\\mid y)$; der Schnittpunkt mit der y-Achse bleibt, also auch $b$",
+        "steigt die eine Gerade, fällt die andere genauso steil: aus $m$ wird $-m$",
+        "Beispiel: $y=2x+1$ und $y=-2x+1$; sie schneiden sich auf der Spiegelachse in $(0\\mid 1)$",
+        "bei Spiegelung an der x-Achse ändern sich dagegen $m$ und $b$: $y=-2x-1$"
+       ]
+      },
+      {
+       "id": "g2-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, bei welchen Geraden man die Funktionsgleichung allein aus den Schnittpunkten mit den beiden Achsen bestimmen kann.",
+       "e": [
+        "Bei allen Geraden, die die beiden Achsen in zwei verschiedenen Punkten schneiden",
+        "Beispiel $(4\\mid 0)$ und $(0\\mid 2)$: $b=2$, Steigungsdreieck 4 nach rechts, 2 nach unten, also $y=-0{,}5x+2$",
+        "nicht bei Geraden durch den Ursprung: Beide Schnittpunkte sind $(0\\mid 0)$, man braucht einen weiteren Punkt",
+        "waagerechte Geraden $y=b$ mit $b\\ne 0$ schneiden die x-Achse nicht; ihre Gleichung erkennt man aber sofort"
+       ]
+      },
+      {
+       "id": "g2-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Zu einem Gleichungssystem sind zwei Geraden gezeichnet. Jan liest die beiden Gleichungen ab und berechnet den Schnittpunkt, Pia liest den Schnittpunkt direkt ab. Beurteile die beiden Wege.",
+       "e": [
+        "Pias Weg ist schneller, aber nur genau, wenn der Schnittpunkt auf ganzzahligen Koordinaten liegt",
+        "Jans Weg ist genau, auch wenn der Schnittpunkt zwischen den Kästchen liegt – vorausgesetzt, er liest die Gleichungen richtig ab",
+        "Beispiel: $y=x$ und $y=-2x+1$ schneiden sich in $\\left(\\frac{1}{3}\\mid \\frac{1}{3}\\right)$ – ablesen kann man das nur ungefähr",
+        "in beiden Fällen gehört die Probe in beiden Gleichungen dazu"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g3",
+   "phase": "Grundlagen",
+   "titel": "Gleichungen zu Sachsituationen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g3-a-1-1",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Stelle zum Satz „Der rote Zug ist 40 m länger als der blaue“ eine Gleichung auf ($x$: Länge des blauen Zugs in m, $y$: Länge des roten Zugs in m).",
+       "e": [
+        "$y=x+40$",
+        "der rote Zug ist länger, also kommen die 40 m zur Länge des blauen dazu",
+        "Kontrolle mit Beispielzahlen: blauer Zug 100 m, roter 140 m: $140=100+40$"
+       ],
+       "fv": "Die 40 wird zur falschen Größe addiert: $x=y+40$ hieße, der blaue Zug ist länger."
+      },
+      {
+       "id": "g3-a-1-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Eine Musikschule berechnet einmalig 25 € Anmeldegebühr und 30 € pro Monat. Ole hat bisher 205 € bezahlt. Stelle eine Gleichung für die Anzahl der Monate auf.",
+       "e": [
+        "$25+30x=205$ ($x$: Anzahl der Monate)",
+        "die Anmeldegebühr kommt einmal dazu, die 30 € für jeden Monat",
+        "Lösung $x=6$: Ole ist seit 6 Monaten angemeldet; Kontrolle: $25+180=205$"
+       ]
+      },
+      {
+       "id": "g3-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K3",
+       "f": "Ein gleichschenkliges Dreieck hat den Umfang 30 cm, seine Basis ist 6 cm lang. Beschreibe, wie du eine Gleichung für die Länge eines Schenkels aufstellst.",
+       "e": [
+        "Variable festlegen: $x$ ist die Länge eines Schenkels in cm",
+        "Umfang = beide Schenkel + Basis: $2x+6=30$",
+        "Lösung $x=12$: Jeder Schenkel ist 12 cm lang; Kontrolle: $12+12+6=30$"
+       ]
+      },
+      {
+       "id": "g3-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Für den Eintritt einer Gruppe in ein Kletterzentrum gilt $8x+5y=60$ ($x$: Anzahl der Erwachsenen, $y$: Anzahl der Kinder). Erkläre, was die Zahlen 8, 5 und 60 bedeuten.",
+       "e": [
+        "8: Eintritt für einen Erwachsenen in €, $8x$ ist der Preis für alle Erwachsenen",
+        "5: Eintritt für ein Kind in €",
+        "60: Gesamtpreis der Gruppe in €",
+        "z. B. passen 5 Erwachsene und 4 Kinder: $40+20=60$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "An einer Schule gibt es sechsmal so viele Schülerinnen und Schüler wie Lehrkräfte. Leon schreibt $6x=y$ ($x$: Anzahl der Schülerinnen und Schüler, $y$: Anzahl der Lehrkräfte). Nimm Stellung.",
+       "e": [
+        "Falsch, richtig ist $x=6y$",
+        "Kontrolle mit Zahlen: 50 Lehrkräfte, 300 Schülerinnen und Schüler: $300=6\\cdot 50$",
+        "Leons Gleichung ergäbe bei 300 Schülerinnen und Schülern 1800 Lehrkräfte",
+        "Leon hat die Wörter der Reihe nach übersetzt; mit Beispielzahlen fällt der Fehler auf"
+       ],
+       "fv": "„Sechsmal so viele Schüler“ wird wörtlich als $6x$ übernommen – dann gibt es mehr Lehrkräfte als Schüler."
+      },
+      {
+       "id": "g3-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Zu „$x$ Briefmarken zu 80 Cent und $y$ Briefmarken zu 1,60 € kosten zusammen 12 €“ schreibt Lara $80x+1{,}6y=12$. Beurteile Laras Gleichung.",
+       "e": [
+        "Falsch: Lara mischt Cent und Euro",
+        "richtig in Euro: $0{,}8x+1{,}6y=12$, oder in Cent: $80x+160y=1200$",
+        "Kontrolle mit 5 Marken jeder Sorte: $0{,}8\\cdot 5+1{,}6\\cdot 5=4+8=12$ passt, Laras Gleichung ergibt $400+8=408$"
+       ],
+       "fv": "Die Zahlen werden aus dem Text übernommen, ohne die Einheiten anzugleichen."
+      },
+      {
+       "id": "g3-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Bennet und Amira wohnen 60 km voneinander entfernt und fahren gleichzeitig mit dem Rad aufeinander zu, Bennet mit 18 km/h, Amira mit 12 km/h. Stelle eine Gleichung auf, mit der du berechnest, wann sie sich treffen.",
+       "e": [
+        "$18x+12x=60$ ($x$: Zeit in h)",
+        "Bennet fährt in $x$ Stunden $18x$ km, Amira $12x$ km; zusammen legen sie die ganze Strecke zurück",
+        "$30x=60$, also $x=2$: Sie treffen sich nach 2 Stunden",
+        "Kontrolle: $36+24=60$; Treffpunkt 36 km von Bennets Start"
+       ]
+      },
+      {
+       "id": "g3-a-2-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Sachsituation an, zu der die Gleichung $15+2x=5x$ passt.",
+       "e": [
+        "Zum Beispiel: Ida hat 15 € und spart jede Woche 2 €, Ben hat nichts und spart jede Woche 5 €",
+        "$x$: Anzahl der Wochen; die Gleichung fragt, wann beide gleich viel Geld haben",
+        "Lösung $x=5$: Nach 5 Wochen haben beide 25 €; Kontrolle: $15+10=25=5\\cdot 5$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g3-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Parkhaus kostet 2 € Grundgebühr und 1,50 € für jede angefangene Stunde. Henrik hat 8 € bezahlt und folgert mit $2+1{,}5x=8$: „Ich habe genau 4 Stunden geparkt.“ Beurteile Henriks Folgerung.",
+       "e": [
+        "Die Rechnung stimmt: $1{,}5x=6$, also $x=4$",
+        "$x$ ist aber die Anzahl der angefangenen Stunden, nicht die Parkdauer",
+        "Henrik hat mehr als 3 und höchstens 4 Stunden geparkt",
+        "die genaue Parkdauer lässt sich aus dem Preis nicht bestimmen"
+       ]
+      },
+      {
+       "id": "g3-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Regel: „Steht im Text ‚mehr als‘, kommt in die Gleichung ein Plus.“",
+       "e": [
+        "Nicht verlässlich: Es kommt darauf an, zu welcher Größe man addiert",
+        "„Ben hat 5 € mehr als Ina“: $x=y+5$ ($x$: Bens Geld, $y$: Inas Geld) – das Plus steht bei der kleineren Größe",
+        "wer nur „mehr = plus“ übersetzt, schreibt leicht $x+5=y$; gleichwertig richtig ist auch $x-5=y$, also mit Minus",
+        "sicherer: überlegen, wer mehr hat, und mit Beispielzahlen kontrollieren"
+       ]
+      },
+      {
+       "id": "g3-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "In einer Gruppe sind 3 Mädchen mehr als Jungen. Untersuche, wie viele Personen die Gruppe haben kann.",
+       "e": [
+        "Nur eine ungerade Anzahl, mindestens 3 (mit mindestens einem Jungen: mindestens 5)",
+        "$x$ Jungen und $x+3$ Mädchen, zusammen $2x+3$ Personen",
+        "$2x$ ist gerade, plus 3 ergibt eine ungerade Zahl",
+        "z. B. 23 Personen: $2x+3=23$, also 10 Jungen und 13 Mädchen; 24 ist unmöglich, denn $x=10{,}5$"
+       ]
+      },
+      {
+       "id": "g3-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Eine Aufgabe lautet: „Ein Zug mit 8 Wagen fährt um 9:20 Uhr ab und fährt 300 km mit durchschnittlich 120 km/h. Wie lange ist er unterwegs?“ Tobias will alle Zahlen des Textes in seiner Gleichung verwenden. Beurteile sein Vorhaben.",
+       "e": [
+        "Nicht sinnvoll: Für die Fahrzeit braucht man nur Strecke und Geschwindigkeit",
+        "$120x=300$ ($x$: Fahrzeit in h), also $x=2{,}5$: 2,5 Stunden",
+        "die Anzahl der Wagen spielt keine Rolle; die Abfahrtszeit braucht man erst für eine andere Frage, z. B. die Ankunft um 11:50 Uhr",
+        "in eine Gleichung gehören nur Angaben, die mit der gesuchten Größe zusammenhängen"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g4",
+   "phase": "Grundlagen",
+   "titel": "Probe",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g4-a-1-1",
+       "art": "Vernetzen",
+       "k": "K6",
+       "f": "Beim Gleichsetzungsverfahren erhält Svenja die Gleichung $4x-1=2x+2$ und daraus $x=1{,}5$. Prüfe Svenjas Ergebnis mit einer Probe.",
+       "e": [
+        "Das Ergebnis stimmt",
+        "links: $4\\cdot 1{,}5-1=6-1=5$; rechts: $2\\cdot 1{,}5+2=3+2=5$",
+        "beide Seiten sind gleich, es entsteht eine wahre Aussage",
+        "wurden zwei Terme für $y$ gleichgesetzt, ist der gemeinsame Wert 5 zugleich der y-Wert der Lösung"
+       ]
+      },
+      {
+       "id": "g4-a-1-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Johanna behauptet, dass $x=-2$ eine Lösung der Gleichung $3(x+4)=2-x$ ist. Prüfe Johannas Behauptung.",
+       "e": [
+        "Die Behauptung ist falsch",
+        "links: $3\\cdot(-2+4)=3\\cdot 2=6$; rechts: $2-(-2)=4$; $6\\ne 4$",
+        "die Lösung ist $x=-2{,}5$: links $3\\cdot 1{,}5=4{,}5$, rechts $2+2{,}5=4{,}5$"
+       ],
+       "fv": "Beim Einsetzen in $2-x$ wird $2-2=0$ gerechnet, weil die Klammer um $-2$ fehlt."
+      },
+      {
+       "id": "g4-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Topf Wasser kühlt ab, seine Temperatur ist $80-4x$ (in °C). Ein Glas Eistee erwärmt sich, seine Temperatur ist $8+5x$ (in °C; $x$: Zeit in min). Prüfe mit einer Probe, ob beide nach 8 Minuten gleich warm sind.",
+       "e": [
+        "Ja, beide sind nach 8 Minuten 48 °C warm",
+        "Wasser: $80-4\\cdot 8=48$; Eistee: $8+5\\cdot 8=48$",
+        "$x=8$ ist also die Lösung der Gleichung $80-4x=8+5x$"
+       ]
+      },
+      {
+       "id": "g4-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du mit Proben entscheidest, welche der Zahlen $-2$, 0 und 3 die Gleichung $5-x=2x-4$ löst.",
+       "e": [
+        "Jede Zahl einsetzen und linke und rechte Seite getrennt ausrechnen",
+        "$-2$: links 7, rechts $-8$ – keine Lösung; 0: links 5, rechts $-4$ – keine Lösung",
+        "3: links 2, rechts 2 – wahre Aussage, also ist 3 die Lösung",
+        "negative Zahlen in Klammern einsetzen: $5-(-2)$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Moritz prüft, ob $x=-2$ eine Lösung von $7-2x=x+13$ ist. Er rechnet links $7-2\\cdot(-2)=7-4=3$, rechts $-2+13=11$ und sagt: „Keine Lösung.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Moritz hat sich in der Probe verrechnet",
+        "$-2\\cdot(-2)=+4$, also links $7+4=11$",
+        "links und rechts ergibt sich 11: $x=-2$ ist eine Lösung",
+        "auch die Probe muss sorgfältig gerechnet werden, besonders bei Vorzeichen"
+       ],
+       "fv": "Minus mal Minus wird als Minus gerechnet."
+      },
+      {
+       "id": "g4-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Nesrin sagt: „Bei der Probe darf ich jede Seite der Gleichung vorher vereinfachen, das spart Rechenarbeit.“ Beurteile Nesrins Aussage.",
+       "e": [
+        "Richtig, solange jede Seite für sich vereinfacht wird: Termumformungen ändern den Wert einer Seite nicht",
+        "Beispiel $2(x+3)-x=4x$ mit $x=2$: links vereinfacht $x+6=8$, rechts $4\\cdot 2=8$",
+        "nicht erlaubt: Terme von einer Seite auf die andere bringen – das wäre schon wieder Lösen",
+        "ein Fehler beim Vereinfachen verfälscht die Probe, deshalb sorgfältig umformen"
+       ]
+      },
+      {
+       "id": "g4-a-2-3",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Bei der Probe mit $x=2$ ergibt die Gleichung $3x-2=x+1$ links 4 und rechts 3. Erkläre, was das für die Geraden zu $y=3x-2$ und $y=x+1$ bedeutet.",
+       "e": [
+        "Die Probe-Ergebnisse sind die y-Werte der beiden Geraden an der Stelle 2: $(2\\mid 4)$ und $(2\\mid 3)$",
+        "dort schneiden sich die Geraden nicht, die erste liegt 1 über der zweiten",
+        "der Schnittpunkt liegt dort, wo beide Seiten gleich sind: $2x=3$, also $x=1{,}5$ und $(1{,}5\\mid 2{,}5)$"
+       ]
+      },
+      {
+       "id": "g4-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Prüfe, ob $x=\\frac{2}{3}$ eine Lösung von $3x+1=6x-1$ ist.",
+       "e": [
+        "Ja",
+        "links: $3\\cdot\\frac{2}{3}+1=2+1=3$; rechts: $6\\cdot\\frac{2}{3}-1=4-1=3$",
+        "mit dem Bruch rechnen, nicht mit einer gerundeten Dezimalzahl: Mit 0,67 erhält man links 3,01 und rechts 3,02"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g4-a-3-1",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Wiebke löst $2(x-3)=x+1$ über die Zeilen $2x-3=x+1$ und $x-3=1$ zu $x=4$; die Probe geht nicht auf. Untersuche, wie Wiebke mit der Zahl 4 die fehlerhafte Zeile findet.",
+       "e": [
+        "Die 4 in jede Zeile einsetzen",
+        "alle Zeilen nach dem Fehler werden von 4 erfüllt, denn sie sind richtig auseinander entstanden; die Zeilen davor nicht",
+        "hier: Ausgangsgleichung links 2, rechts 5; zweite Zeile links 5, rechts 5 – der Fehler steckt im ersten Schritt",
+        "richtig: $2x-6=x+1$, also $x=7$; Probe: $2\\cdot 4=8=7+1$"
+       ]
+      },
+      {
+       "id": "g4-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Bei der Gleichung $5x+2=3x+10$ ergibt die Probe mit $x=1$ links 7 und rechts 13, mit $x=2$ links 12 und rechts 16. Untersuche, wie du daraus ohne Umformen die Lösung findest.",
+       "e": [
+        "Lösung: $x=4$",
+        "der Unterschied zwischen rechts und links ist erst 6, dann 4: Er wird pro Schritt um 2 kleiner",
+        "Grund: Links kommen pro Schritt 5 dazu, rechts nur 3",
+        "nach zwei weiteren Schritten ist der Unterschied 0; Probe: $5\\cdot 4+2=22=3\\cdot 4+10$"
+       ]
+      },
+      {
+       "id": "g4-a-3-3",
+       "art": "Gegenbeispiel",
+       "k": "K2",
+       "f": "Lotte findet durch Probieren, dass $x=3$ die Gleichung $x\\cdot x=9$ erfüllt, und sagt: „Also ist 3 die Lösung.“ Beurteile Lottes Aussage.",
+       "e": [
+        "Nur zum Teil richtig: 3 ist eine Lösung, aber nicht die einzige",
+        "auch $-3$ erfüllt die Gleichung: $(-3)\\cdot(-3)=9$",
+        "eine Probe zeigt nur, dass eine Zahl eine Lösung ist, nicht, dass es keine weitere gibt",
+        "bei Gleichungen wie $2x+1=7$ gibt es dagegen nur eine Lösung, das zeigt das Umformen"
+       ]
+      },
+      {
+       "id": "g4-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Untersuche, ob man mit Proben zeigen kann, dass eine Gleichung keine Lösung hat.",
+       "e": [
+        "Nein: Eine Probe prüft immer nur eine einzelne Zahl, man kann nicht alle Zahlen ausprobieren",
+        "zeigen kann man es durch Umformen: $2x+1=2x+4$ führt zu $1=4$, einer falschen Aussage",
+        "grafisch: Die Geraden zu $y=2x+1$ und $y=2x+4$ sind parallel",
+        "viele Proben, die nicht aufgehen, sind nur ein Hinweis"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g5",
+   "phase": "Grundlagen",
+   "titel": "Äquivalenzumformungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Gleichung $2{,}5x-4=0{,}5x+6$ löst.",
+       "e": [
+        "Lösung: $x=5$",
+        "auf beiden Seiten $0{,}5x$ subtrahieren: $2x-4=6$",
+        "auf beiden Seiten 4 addieren: $2x=10$; beide Seiten durch 2 teilen: $x=5$",
+        "Probe: links $12{,}5-4=8{,}5$, rechts $2{,}5+6=8{,}5$"
+       ]
+      },
+      {
+       "id": "g5-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum die Gleichungen $2y=6x-4$ und $y=3x-2$ dieselben Lösungen haben.",
+       "e": [
+        "Die zweite Gleichung entsteht aus der ersten, wenn man beide Seiten durch 2 teilt",
+        "das ist eine Äquivalenzumformung: Sie lässt sich rückgängig machen (mal 2) und ändert die Lösungen nicht",
+        "Beispiel $(1\\mid 1)$: $2\\cdot 1=6-4$ und $1=3-2$ – beide wahr",
+        "beide Gleichungen gehören deshalb zur selben Geraden"
+       ]
+      },
+      {
+       "id": "g5-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib eine Äquivalenzumformung an, mit der aus $\\frac{1}{2}x+\\frac{1}{3}y=2$ eine Gleichung ohne Brüche wird.",
+       "e": [
+        "Beide Seiten mit 6 multiplizieren: $3x+2y=12$",
+        "6 ist durch 2 und durch 3 teilbar, so verschwinden beide Nenner",
+        "jeder Summand wird mit 6 multipliziert, auch die rechte Seite",
+        "Kontrolle mit $(2\\mid 3)$: $1+1=2$ und $6+6=12$"
+       ],
+       "fv": "Nur die Brüche werden multipliziert, die rechte Seite bleibt 2."
+      },
+      {
+       "id": "g5-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum das Multiplizieren beider Seiten mit 0 keine Äquivalenzumformung ist.",
+       "e": [
+        "Aus jeder Gleichung wird $0=0$, das gilt für jede Zahl",
+        "die Lösungen ändern sich: $2x=6$ hat nur die Lösung 3, $0=0$ jede Zahl",
+        "die Umformung lässt sich nicht rückgängig machen, denn durch 0 kann man nicht teilen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Luca formt $4x-2y=10$ nach $y$ um: „$-2y=10-4x$, also $y=-5-4x$.“ Nimm Stellung.",
+       "e": [
+        "Der erste Schritt stimmt, der zweite nicht: Beim Teilen durch $-2$ muss jeder Summand geteilt werden",
+        "$10:(-2)=-5$ und $-4x:(-2)=+2x$",
+        "richtig: $y=2x-5$",
+        "Kontrolle mit $(1\\mid -3)$: $4\\cdot 1-2\\cdot(-3)=4+6=10$"
+       ],
+       "fv": "Nur ein Summand wird geteilt, oder das Vorzeichen geht beim Teilen durch eine negative Zahl verloren."
+      },
+      {
+       "id": "g5-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Bei $0{,}4x+1{,}2=2$ multipliziert Carla zuerst beide Seiten mit 5, Jannes subtrahiert zuerst 1,2. Vergleiche die beiden Wege.",
+       "e": [
+        "Beide erhalten $x=2$",
+        "Carla: $2x+6=10$, $2x=4$, $x=2$ – danach ohne Kommazahlen",
+        "Jannes: $0{,}4x=0{,}8$, $x=0{,}8:0{,}4=2$ – er muss durch eine Dezimalzahl teilen",
+        "bei Carlas Weg muss jeder Summand mit 5 multipliziert werden, auch die rechte Seite"
+       ]
+      },
+      {
+       "id": "g5-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Stelle die Umfangsformel des Rechtecks $u=2a+2b$ nach $b$ um.",
+       "e": [
+        "$b=\\frac{u}{2}-a$ (oder $b=(u-2a):2$)",
+        "auf beiden Seiten $2a$ subtrahieren: $u-2a=2b$; dann beide Seiten durch 2 teilen",
+        "Kontrolle: $u=20$ cm, $a=6$ cm ergibt $b=10-6=4$ cm, und $2\\cdot 6+2\\cdot 4=20$",
+        "anschaulich: Der halbe Umfang ist $a+b$"
+       ]
+      },
+      {
+       "id": "g5-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Jonte sagt: „Bei $3y=6x+9$ darf ich durch 3 teilen, bei $3y+x=6$ aber nicht, weil dann ein Bruch entsteht.“ Beurteile Jontes Aussage.",
+       "e": [
+        "Falsch: Teilen durch 3 ist in beiden Fällen eine Äquivalenzumformung",
+        "$3y=6x+9$ ergibt $y=2x+3$",
+        "$3y+x=6$ ergibt nach $-x$ und $:3$: $y=-\\frac{1}{3}x+2$ – ein Bruch ist erlaubt, nur weniger bequem",
+        "Kontrolle mit $(3\\mid 1)$: $3+3=6$ und $-1+2=1$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g5-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Merve multipliziert beide Seiten von $2x=6$ mit $x$ und erhält $2x\\cdot x=6x$. Beurteile, ob das eine Äquivalenzumformung ist.",
+       "e": [
+        "Nein: Die neue Gleichung hat eine Lösung mehr",
+        "$x=0$ erfüllt $2x\\cdot x=6x$, denn $0=0$, aber nicht $2x=6$",
+        "$x=3$ erfüllt beide Gleichungen: $18=18$",
+        "Multiplizieren mit einem Term, der 0 sein kann, ist wie Multiplizieren mit 0 – nur Zahlen ungleich 0 sind erlaubt"
+       ]
+      },
+      {
+       "id": "g5-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, für welche Zahlen $a$ die Gleichung $ax+3=2x+7$ eine negative Lösung hat.",
+       "e": [
+        "Für alle $a<2$",
+        "Umformen: $ax-2x=4$, also $(a-2)\\cdot x=4$ und $x=4:(a-2)$ für $a\\ne 2$",
+        "Beispiele: $a=0$ ergibt $x=-2$, $a=1$ ergibt $x=-4$; für $a>2$ ist die Lösung positiv, z. B. $a=4$: $x=2$",
+        "für $a=2$ entsteht $3=7$: keine Lösung"
+       ]
+      },
+      {
+       "id": "g5-a-3-3",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Untersuche, für welche Zahlen $a$ man die Gleichung $ax+2y=6$ nach $x$ umformen kann.",
+       "e": [
+        "Für alle $a\\ne 0$: $ax=6-2y$, also $x=(6-2y):a$",
+        "Beispiel $a=4$: $x=1{,}5-0{,}5y$",
+        "für $a=0$ steht kein $x$ mehr in der Gleichung: $2y=6$, also $y=3$ – für $x$ ist jede Zahl möglich",
+        "die Lösungen bilden dann die waagerechte Gerade $y=3$"
+       ]
+      },
+      {
+       "id": "g5-a-3-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "In den USA misst man Temperaturen in Grad Fahrenheit: $F=1{,}8\\cdot C+32$ ($C$: Temperatur in °C, $F$: Temperatur in °F). Untersuche, ob es eine Temperatur gibt, bei der beide Skalen denselben Zahlenwert zeigen.",
+       "e": [
+        "Ja: $-40$ °C sind $-40$ °F",
+        "Ansatz: $C=1{,}8\\cdot C+32$",
+        "$\\mid -1{,}8C$: $-0{,}8C=32$, also $C=32:(-0{,}8)=-40$",
+        "Probe: $1{,}8\\cdot(-40)+32=-72+32=-40$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "g6",
+   "phase": "Grundlagen",
+   "titel": "Klammern auflösen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "g6-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du den Term $4x-(x-y)+2y$ vereinfachst.",
+       "e": [
+        "Ergebnis: $3x+3y$",
+        "Minus vor der Klammer: Beim Weglassen der Klammer ändern sich alle Vorzeichen darin: $-(x-y)=-x+y$",
+        "$4x-x+y+2y$",
+        "gleichartige Summanden zusammenfassen: $4x-x=3x$ und $y+2y=3y$"
+       ]
+      },
+      {
+       "id": "g6-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Gib die Gleichung an, die aus $2x+3y=7$ entsteht, wenn man beide Seiten mit $-2$ multipliziert.",
+       "e": [
+        "$-4x-6y=-14$",
+        "die linke Seite wird als Ganzes multipliziert: $-2\\cdot(2x+3y)=-4x-6y$",
+        "jeder Summand ändert dabei sein Vorzeichen, auch die rechte Seite: $-2\\cdot 7=-14$",
+        "so etwas braucht man beim Additionsverfahren, um Gegenzahlen zu erzeugen"
+       ],
+       "fv": "Nur der erste Summand wird multipliziert: $-4x+3y=-14$."
+      },
+      {
+       "id": "g6-a-1-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Beim Einsetzungsverfahren entsteht die Gleichung $3x-2(4-x)=7$. Fasse die linke Seite zusammen.",
+       "e": [
+        "$5x-8$",
+        "$-2$ mit jedem Summanden der Klammer multiplizieren: $-2\\cdot 4=-8$ und $-2\\cdot(-x)=+2x$",
+        "$3x-8+2x=5x-8$",
+        "weiter: $5x-8=7$, also $x=3$"
+       ],
+       "fv": "Das Minus wird nur auf die erste Zahl angewendet: $3x-8-2x$."
+      },
+      {
+       "id": "g6-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K1",
+       "f": "Erkläre am Term $10-(3+4)$, warum beim Weglassen der Klammer vor der 4 ein Minus stehen muss.",
+       "e": [
+        "Mit Klammer: $10-7=3$",
+        "abgezogen wird die ganze Summe, also beide Summanden: $10-3-4=3$",
+        "ohne Vorzeichenwechsel käme $10-3+4=11$ heraus – falsch"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "g6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nele rechnet bei I: $3x+2y=12$ und II: $x-2y=4$ die Differenz $\\text{I}-\\text{II}$ und schreibt links $3x+2y-x-2y=2x$. Nimm Stellung.",
+       "e": [
+        "Falsch: II wird als Ganzes abgezogen, also $-(x-2y)=-x+2y$",
+        "richtig: $3x+2y-x+2y=2x+4y$; rechts $12-4=8$",
+        "$y$ fällt hier nicht weg; geschickter wäre $\\text{I}+\\text{II}$: $4x=16$, also $x=4$ und $y=0$"
+       ],
+       "fv": "Beim Subtrahieren einer Gleichung wird nur das Vorzeichen des ersten Summanden geändert."
+      },
+      {
+       "id": "g6-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Konzertticket kostet $x$ Euro, dazu kommen 2 € Gebühr pro Ticket. Arne bezahlt 4 Tickets mit einem 100-€-Schein. Stelle einen vereinfachten Term für sein Wechselgeld auf.",
+       "e": [
+        "$92-4x$ (in €)",
+        "ein Ticket kostet mit Gebühr $x+2$, vier Tickets $4(x+2)$",
+        "Wechselgeld: $100-4(x+2)=100-4x-8=92-4x$",
+        "Kontrolle mit $x=15$: $100-68=32$ und $92-60=32$"
+       ],
+       "fv": "Das Minus vor der Klammer wird übersehen: $100-4x+8$."
+      },
+      {
+       "id": "g6-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Thea sagt: „$12-3(x-2)$ ist dasselbe wie $9(x-2)$.“ Beurteile Theas Aussage.",
+       "e": [
+        "Falsch: Punkt vor Strich – die 3 gehört zur Klammer, nicht zur 12",
+        "richtig: $12-3x+6=18-3x$",
+        "Kontrolle mit $x=2$: $12-3\\cdot 0=12$, aber $9\\cdot 0=0$"
+       ],
+       "fv": "Es wird von links nach rechts gerechnet: zuerst $12-3$."
+      },
+      {
+       "id": "g6-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Vereinfache den Term $0{,}5x+0{,}2(40-x)$.",
+       "e": [
+        "$0{,}3x+8$",
+        "$0{,}2\\cdot 40=8$ und $0{,}2\\cdot(-x)=-0{,}2x$",
+        "$0{,}5x-0{,}2x=0{,}3x$",
+        "Kontrolle mit $x=10$: $5+6=11$ und $3+8=11$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "g6-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Beurteile die Regel: „Bei einem Minus vor der Klammer ändert man das Vorzeichen jeder Zahl in der Klammer.“",
+       "e": [
+        "Sie gilt nur, wenn in der Klammer eine Summe oder Differenz steht",
+        "Gegenbeispiel: $-(2\\cdot 5)=-10$, nach der Regel aber $(-2)\\cdot(-5)=10$",
+        "bei einem Produkt ändert sich das Vorzeichen nur einmal: $-(2x\\cdot 3)=-6x$",
+        "genauer: Jeder Summand in der Klammer wechselt sein Vorzeichen"
+       ]
+      },
+      {
+       "id": "g6-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Untersuche, ob die Terme $a-(b-c)$ und $(a-b)-c$ für alle Zahlen denselben Wert haben.",
+       "e": [
+        "Nein: $a-(b-c)=a-b+c$, aber $(a-b)-c=a-b-c$",
+        "die Werte unterscheiden sich um $2c$, gleich sind sie nur für $c=0$",
+        "Beispiel: $10-(5-2)=7$, aber $(10-5)-2=3$",
+        "beim Subtrahieren darf man Klammern nicht beliebig versetzen"
+       ]
+      },
+      {
+       "id": "g6-a-3-3",
+       "art": "Modelle vergleichen",
+       "k": "K4",
+       "f": "Ein Laden gibt einen Gutschein über 2 € und 10 % Rabatt. Untersuche, ob es für den Endpreis darauf ankommt, was zuerst abgezogen wird.",
+       "e": [
+        "Ja: Zuerst den Rabatt abzuziehen ist immer 0,20 € günstiger",
+        "erst Gutschein: $0{,}9\\cdot(x-2)=0{,}9x-1{,}8$; erst Rabatt: $0{,}9x-2$ ($x$: Preis in €)",
+        "Beispiel 50 €: 43,20 € bzw. 43 €",
+        "Grund: Im ersten Fall werden die 10 % auch vom Gutschein abgezogen"
+       ]
+      },
+      {
+       "id": "g6-a-3-4",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bestimme die Zahl $a$, für die der Term $3(x+a)-(3x-6)$ für jedes $x$ den Wert 0 hat.",
+       "e": [
+        "$a=-2$",
+        "Klammern auflösen: $3x+3a-3x+6=3a+6$ – $x$ fällt weg",
+        "$3a+6=0$, also $a=-2$",
+        "Kontrolle mit $x=1$: $3\\cdot(1-2)-(3-6)=-3+3=0$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c1",
+   "phase": "Gleichungen mit zwei Variablen",
+   "titel": "Gleichungen mit zwei Variablen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c1-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was es bedeutet, dass das Zahlenpaar $(3\\mid 4)$ eine Lösung der Gleichung $2x+y=10$ ist.",
+       "e": [
+        "Setzt man $x=3$ und $y=4$ ein, entsteht eine wahre Aussage: $2\\cdot 3+4=10$",
+        "im Zahlenpaar steht zuerst der x-Wert, dann der y-Wert",
+        "der Punkt $(3\\mid 4)$ liegt auf der Geraden zur Gleichung",
+        "es ist nur eine von unendlich vielen Lösungen, z. B. ist auch $(5\\mid 0)$ eine"
+       ]
+      },
+      {
+       "id": "c1-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du drei Lösungen der Gleichung $x-2y=6$ findest.",
+       "e": [
+        "Einen Wert für $x$ (oder $y$) frei wählen und einsetzen",
+        "die entstandene Gleichung nach der anderen Variablen auflösen",
+        "z. B. $x=0$: $-2y=6$, also $y=-3$; Lösung $(0\\mid -3)$",
+        "ebenso: $(2\\mid -2)$ und $(6\\mid 0)$"
+       ]
+      },
+      {
+       "id": "c1-a-1-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Gib die Steigung und den y-Achsenabschnitt der Geraden zur Gleichung $4x+2y=6$ an.",
+       "e": [
+        "$m=-2$ und $b=3$",
+        "nach $y$ umformen: $2y=-4x+6 \\quad \\mid :2$, also $y=-2x+3$",
+        "Kontrolle: $(0\\mid 3)$ erfüllt $4\\cdot 0+2\\cdot 3=6$ ✓"
+       ],
+       "fv": "Die Zahlen 4 und 6 werden ohne Umformen als Steigung und y-Achsenabschnitt gelesen."
+      },
+      {
+       "id": "c1-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, dass die Gleichung $x+y=7$ unendlich viele Lösungen hat.",
+       "e": [
+        "Für $x$ kann man jede Zahl wählen, dazu passt genau ein $y=7-x$",
+        "z. B. $(0\\mid 7)$, $(2{,}5\\mid 4{,}5)$, $(-3\\mid 10)$",
+        "es gibt unendlich viele Zahlen für $x$, also unendlich viele Zahlenpaare",
+        "alle Lösungen zusammen bilden die Gerade $y=-x+7$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c1-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Nora prüft, ob $(2\\mid 5)$ eine Lösung von $3x-y=1$ ist, rechnet $3\\cdot 5-2=13$ und sagt: „Keine Lösung.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Nora hat $x$ und $y$ vertauscht",
+        "im Zahlenpaar ist $x=2$ und $y=5$",
+        "richtig: $3\\cdot 2-5=1$ – eine wahre Aussage",
+        "$(2\\mid 5)$ ist also eine Lösung"
+       ],
+       "fv": "Die erste Zahl im Zahlenpaar wird für $y$ gehalten."
+      },
+      {
+       "id": "c1-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib eine Gleichung mit zwei Variablen an, zu deren Lösungen $(1\\mid 4)$ und $(3\\mid 0)$ gehören.",
+       "e": [
+        "Zum Beispiel $2x+y=6$ (oder $y=-2x+6$)",
+        "Gerade durch beide Punkte: Steigung $\\frac{0-4}{3-1}=-2$",
+        "y-Achsenabschnitt: $4=-2\\cdot 1+b$, also $b=6$",
+        "Probe: $2\\cdot 1+4=6$ ✓, $2\\cdot 3+0=6$ ✓; auch jedes Vielfache passt, z. B. $4x+2y=12$"
+       ]
+      },
+      {
+       "id": "c1-a-2-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Blumenstrauß aus Rosen zu 3 € und Tulpen zu 2 € soll genau 24 € kosten. Lena beschreibt das mit $3x+2y=24$. Beurteile, welche Lösungen der Gleichung hier sinnvoll sind.",
+       "e": [
+        "Nur Zahlenpaare aus natürlichen Zahlen ($x$: Rosen, $y$: Tulpen)",
+        "$y=12-1{,}5x$ ist nur für gerade $x$ ganzzahlig",
+        "sinnvoll: $(0\\mid 12)$, $(2\\mid 9)$, $(4\\mid 6)$, $(6\\mid 3)$, $(8\\mid 0)$ – eventuell ohne die Sträuße mit nur einer Sorte",
+        "$(1\\mid 10{,}5)$ oder $(-2\\mid 15)$ erfüllen die Gleichung, ergeben aber keinen Strauß"
+       ]
+      },
+      {
+       "id": "c1-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Prüfe, ob die Gerade mit dem y-Achsenabschnitt 2 und der Steigung $\\frac{1}{2}$ zur Gleichung $x-2y=-4$ gehört.",
+       "e": [
+        "Ja",
+        "$x-2y=-4$ nach $y$ umformen: $-2y=-x-4 \\quad \\mid :(-2)$",
+        "$y=\\frac{1}{2}x+2$ – Steigung $\\frac{1}{2}$, y-Achsenabschnitt 2",
+        "Kontrolle mit Punkten der Geraden: $(0\\mid 2)$: $0-4=-4$ ✓, $(2\\mid 3)$: $2-6=-4$ ✓"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c1-a-3-1",
+       "art": "Randfall",
+       "k": "K2",
+       "f": "Merle sagt: „Die Gleichung $y=3$ hat genau eine Lösung.“ Beurteile Merles Aussage.",
+       "e": [
+        "Es kommt darauf an: Als Gleichung mit einer Variablen hat $y=3$ genau eine Lösung",
+        "als Gleichung mit zwei Variablen ($0\\cdot x+y=3$) ist jedes Zahlenpaar $(x\\mid 3)$ eine Lösung, z. B. $(-5\\mid 3)$, $(0\\mid 3)$, $(7\\mid 3)$",
+        "dann gibt es unendlich viele Lösungen, sie bilden eine waagerechte Gerade",
+        "man muss also wissen, wie viele Variablen gemeint sind"
+       ]
+      },
+      {
+       "id": "c1-a-3-2",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein rechteckiges Beet soll mit 24 m Zaun ganz eingezäunt werden. Malte beschreibt Länge $x$ und Breite $y$ (in m) mit $x+y=12$ und sagt: „Die Lösungen bilden eine Gerade, also gibt es unendlich viele mögliche Beete.“ Beurteile Maltes Aussage.",
+       "e": [
+        "Die Gleichung stimmt: $2x+2y=24$, also $x+y=12$",
+        "sinnvoll sind nur positive Längen: nicht die ganze Gerade, nur die Strecke zwischen $(0\\mid 12)$ und $(12\\mid 0)$ ohne die Endpunkte",
+        "mathematisch sind das noch unendlich viele Beete; misst man z. B. auf ganze Meter, bleiben nur $(1\\mid 11)$ bis $(11\\mid 1)$, also 11 Möglichkeiten",
+        "$(4\\mid 8)$ und $(8\\mid 4)$ beschreiben dasselbe Beet, nur gedreht"
+       ]
+      },
+      {
+       "id": "c1-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Sind bei $ax+by=c$ die Zahlen $a$, $b$ und $c$ alle positiv, dann hat die Gleichung keine Lösung, bei der $x$ und $y$ beide negativ sind.“",
+       "e": [
+        "Richtig",
+        "sind $x$ und $y$ negativ, dann sind auch $ax$ und $by$ negativ und damit $ax+by$",
+        "eine negative Zahl kann nicht gleich der positiven Zahl $c$ sein",
+        "Beispiel $2x+3y=6$: Die Gerade verläuft nie durch den Bereich links unterhalb des Ursprungs"
+       ]
+      },
+      {
+       "id": "c1-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Untersuche, welche Gleichungen der Form $ax+by=c$ das Zahlenpaar $(0\\mid 0)$ als Lösung haben.",
+       "e": [
+        "Genau die Gleichungen mit $c=0$, z. B. $3x-2y=0$",
+        "Einsetzen von $(0\\mid 0)$ ergibt links immer $a\\cdot 0+b\\cdot 0=0$, also muss $c=0$ sein",
+        "ihre Geraden gehen durch den Ursprung, z. B. $y=1{,}5x$",
+        "ist $c\\ne 0$, entsteht $0=c$, eine falsche Aussage"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c2",
+   "phase": "Gleichungen mit zwei Variablen",
+   "titel": "Grafisches Lösen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c2-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum der Schnittpunkt der beiden Geraden die Lösung eines Gleichungssystems ist.",
+       "e": [
+        "Die Punkte der Geraden zu I sind genau die Lösungen von I, die Punkte der Geraden zu II die Lösungen von II",
+        "die Lösung des Systems muss beide Gleichungen gleichzeitig erfüllen",
+        "nur der Schnittpunkt liegt auf beiden Geraden"
+       ]
+      },
+      {
+       "id": "c2-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du das Gleichungssystem I: $y=2x-1$, II: $x+y=5$ grafisch löst.",
+       "e": [
+        "II nach $y$ umformen: $y=-x+5$",
+        "Gerade zu I: Start in $(0\\mid -1)$, 1 nach rechts, 2 nach oben; Gerade zu II: Start in $(0\\mid 5)$, 1 nach rechts, 1 nach unten",
+        "Schnittpunkt ablesen: $(2\\mid 3)$",
+        "Probe: I: $2\\cdot 2-1=3$ ✓, II: $2+3=5$ ✓"
+       ]
+      },
+      {
+       "id": "c2-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man nach dem grafischen Lösen die Probe in beiden Gleichungen macht.",
+       "e": [
+        "Abgelesene Werte können ungenau sein: Zeichenfehler oder ein Schnittpunkt zwischen den Kästchenecken",
+        "erfüllt das Zahlenpaar nur eine Gleichung, liegt es nur auf einer der beiden Geraden",
+        "erst wenn beide Gleichungen eine wahre Aussage ergeben, ist es sicher die Lösung"
+       ]
+      },
+      {
+       "id": "c2-a-1-4",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Planschbecken wird befüllt, gleichzeitig wird eine Badewanne geleert. I beschreibt die Wassermenge im Becken, II die in der Wanne ($x$: Zeit in min, $y$: Wasser in l). Die Geraden schneiden sich in $(6\\mid 90)$. Erkläre, was dieser Punkt bedeutet.",
+       "e": [
+        "Nach 6 Minuten ist in Becken und Wanne gleich viel Wasser, nämlich 90 l",
+        "vorher ist mehr Wasser in der Wanne, danach mehr im Becken",
+        "$(6\\mid 90)$ erfüllt beide Gleichungen, ist also die Lösung des Systems"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c2-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K5",
+       "f": "Ayla zeichnet zu II: $y=3x$ eine Gerade durch $(0\\mid 3)$ mit der Steigung 1. Mit der Geraden zu I: $y=-x+4$ liest sie den Schnittpunkt $(0{,}5\\mid 3{,}5)$ ab. Nimm Stellung.",
+       "e": [
+        "Die Gerade zu II ist falsch: $y=3x$ geht durch den Ursprung und hat die Steigung 3",
+        "richtig schneiden sich die Geraden in $(1\\mid 3)$; Probe: $-1+4=3$ ✓, $3\\cdot 1=3$ ✓",
+        "die Probe in II hätte den Fehler gezeigt: $3\\cdot 0{,}5=1{,}5\\ne 3{,}5$"
+       ],
+       "fv": "Bei $y=3x$ wird die 3 als y-Achsenabschnitt gelesen."
+      },
+      {
+       "id": "c2-a-2-2",
+       "art": "Ergebnis deuten",
+       "k": "K1",
+       "f": "In einer Zeichnung schneiden sich die Geraden zu I: $x+3y=6$ und II: $2x-y=4$ ungefähr in $(2{,}5\\mid 1)$. Beurteile dieses Ergebnis.",
+       "e": [
+        "$(2{,}5\\mid 1)$ ist nicht genau die Lösung, nur eine Näherung",
+        "Probe: II: $2\\cdot 2{,}5-1=4$ ✓, aber I: $2{,}5+3\\cdot 1=5{,}5\\ne 6$",
+        "der Punkt liegt auf der Geraden zu II, aber knapp neben der Geraden zu I",
+        "der genaue Schnittpunkt liegt nicht auf einer Kästchenecke (etwa $(2{,}57\\mid 1{,}14)$) – genau bestimmt man ihn rechnerisch"
+       ]
+      },
+      {
+       "id": "c2-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib ein Gleichungssystem an, dessen Lösung $(-1\\mid 2)$ ist.",
+       "e": [
+        "Zum Beispiel I: $x+y=1$, II: $y=2x+4$",
+        "beide Geraden müssen durch $(-1\\mid 2)$ gehen: Probe I: $-1+2=1$ ✓, II: $2\\cdot(-1)+4=2$ ✓",
+        "die Geraden brauchen verschiedene Steigungen, sonst gibt es keine oder unendlich viele Lösungen"
+       ]
+      },
+      {
+       "id": "c2-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K3",
+       "f": "Zur linearen Gleichung I gehören die Zahlenpaare $(0\\mid 5)$, $(1\\mid 3)$, $(2\\mid 1)$, zur linearen Gleichung II die Zahlenpaare $(0\\mid -4)$, $(1\\mid -3)$, $(2\\mid -2)$. Bestimme die Lösung des Gleichungssystems ohne Zeichnung.",
+       "e": [
+        "$(3\\mid -1)$",
+        "bei I sinkt $y$ pro Schritt um 2, bei II steigt $y$ um 1",
+        "der Abstand der y-Werte schrumpft von 9 über 6 auf 3 – bei $x=3$ ist er 0",
+        "Kontrolle: I: $y=-2x+5$ und II: $y=x-4$ ergeben bei $x=3$ beide $y=-1$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c2-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K5",
+       "f": "Beurteile die Aussage: „Mit einer sehr genauen Zeichnung kann man jedes Gleichungssystem grafisch exakt lösen.“",
+       "e": [
+        "Falsch",
+        "liegt der Schnittpunkt nicht auf einer Kästchenecke, z. B. bei $x=\\frac{1}{3}$, kann man ihn nur ungefähr ablesen",
+        "Strichstärke und kleine Zeichenfehler bleiben, besonders bei fast parallelen Geraden",
+        "der Schnittpunkt kann außerhalb des gezeichneten Bereichs liegen",
+        "grafisch erhält man eine Näherung; ob sie exakt ist, zeigt erst die Probe"
+       ]
+      },
+      {
+       "id": "c2-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Hanna sagt: „Je steiler die beiden Geraden sind, desto genauer kann ich ihren Schnittpunkt ablesen.“ Beurteile Hannas Aussage.",
+       "e": [
+        "Nicht richtig: Es kommt auf den Winkel zwischen den beiden Geraden an, nicht auf ihre Steilheit",
+        "schneiden sich die Geraden sehr flach (fast parallel), verschiebt schon ein kleiner Zeichenfehler den Schnittpunkt stark",
+        "schneiden sie sich fast rechtwinklig, wirkt sich ein Zeichenfehler kaum aus",
+        "Beispiel: $y=5x$ und $y=6x-1$ sind beide steil, schneiden sich aber unter einem Winkel von nur knapp 2°"
+       ]
+      },
+      {
+       "id": "c2-a-3-3",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Erkläre, wie man die Gleichung $3x-2=-x+6$ mithilfe von zwei Geraden grafisch lösen kann.",
+       "e": [
+        "Jede Seite als Gerade zeichnen: $y=3x-2$ und $y=-x+6$",
+        "die Geraden schneiden sich in $(2\\mid 4)$",
+        "die Lösung der Gleichung ist der x-Wert des Schnittpunkts: $x=2$",
+        "der y-Wert 4 ist der Wert beider Seiten: $3\\cdot 2-2=4=-2+6$"
+       ]
+      },
+      {
+       "id": "c2-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Die Gerade zu I fällt und hat einen positiven y-Achsenabschnitt, die Gerade zu II steigt und hat einen negativen y-Achsenabschnitt. Beurteile die Aussage: „Die Lösung des Gleichungssystems hat dann einen positiven x-Wert.“",
+       "e": [
+        "Richtig",
+        "bei $x=0$ liegt die Gerade zu I oberhalb der Geraden zu II",
+        "nach rechts fällt I und steigt II, die Geraden treffen sich also rechts der y-Achse; nach links laufen sie auseinander",
+        "über das Vorzeichen des y-Werts sagt das nichts: $y=-x+1$ und $y=x-3$ ergeben $(2\\mid -1)$, $y=-x+3$ und $y=x-1$ ergeben $(2\\mid 1)$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c3",
+   "phase": "Gleichungen mit zwei Variablen",
+   "titel": "Anzahl der Lösungen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c3-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K5",
+       "f": "Beschreibe, wie du an den Gleichungen $y=mx+b$ zweier Geraden erkennst, wie viele Lösungen das Gleichungssystem hat.",
+       "e": [
+        "Verschiedene Steigungen: Die Geraden schneiden sich, genau eine Lösung",
+        "gleiche Steigung, verschiedene y-Achsenabschnitte: Die Geraden sind parallel, keine Lösung",
+        "gleiche Steigung und gleicher y-Achsenabschnitt: Die Geraden sind identisch, unendlich viele Lösungen"
+       ]
+      },
+      {
+       "id": "c3-a-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K6",
+       "f": "Beim Lösen eines Gleichungssystems erhält Tilda am Ende $0=5$. Erkläre, was dieses Ergebnis bedeutet.",
+       "e": [
+        "$0=5$ ist eine falsche Aussage ohne Variable",
+        "kein Zahlenpaar erfüllt beide Gleichungen: keine Lösung, $L=\\{\\,\\}$",
+        "die Geraden zu den beiden Gleichungen sind parallel",
+        "vorausgesetzt, Tilda hat richtig gerechnet"
+       ]
+      },
+      {
+       "id": "c3-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe ohne Rechnung, dass das Gleichungssystem I: $y=4x-1$, II: $y=4x+3$ keine Lösung hat.",
+       "e": [
+        "Beide Geraden haben die Steigung 4, aber verschiedene y-Achsenabschnitte ($-1$ und 3)",
+        "sie sind parallel und haben keinen gemeinsamen Punkt",
+        "für jedes $x$ ist der y-Wert von II um 4 größer als der von I"
+       ]
+      },
+      {
+       "id": "c3-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum bei einem Gleichungssystem mit unendlich vielen Lösungen trotzdem nicht jedes Zahlenpaar eine Lösung ist.",
+       "e": [
+        "Unendlich viele Lösungen heißt: Beide Gleichungen beschreiben dieselbe Gerade",
+        "Lösungen sind nur die Punkte dieser Geraden, alle anderen Zahlenpaare nicht",
+        "Beispiel I: $y=2x+1$, II: $2y=4x+2$: $(1\\mid 3)$ ist eine Lösung, $(1\\mid 4)$ nicht"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c3-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Mats löst I: $y=3x-2$, II: $6x-2y=4$ mit dem Einsetzungsverfahren und erhält $4=4$. Er schreibt: „Lösung: $x=4$“. Nimm Stellung.",
+       "e": [
+        "Falsch: $4=4$ ist eine wahre Aussage ohne Variable, sie sagt nichts über den Wert von $x$",
+        "Rechnung: $6x-2(3x-2)=4$, also $6x-6x+4=4$",
+        "II umgeformt ergibt $y=3x-2$ – dieselbe Gerade wie I, also unendlich viele Lösungen",
+        "Lösungen sind alle Zahlenpaare dieser Geraden, z. B. $(0\\mid -2)$ und $(2\\mid 4)$"
+       ],
+       "fv": "Die Zahl in einer wahren Aussage wie $4=4$ wird als Wert der Variablen gelesen."
+      },
+      {
+       "id": "c3-a-2-2",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Ergänze in II: $6x+ay=c$ die Zahlen $a$ und $c$ so, dass das Gleichungssystem mit I: $3x-y=2$ keine Lösung hat.",
+       "e": [
+        "$a=-2$ und $c\\ne 4$, z. B. II: $6x-2y=5$",
+        "mit $a=-2$ ist die linke Seite von II das Doppelte von I: Die Geraden haben dieselbe Steigung 3",
+        "$c=4$ ergäbe dieselbe Gerade und damit unendlich viele Lösungen",
+        "mit $a\\ne -2$ gäbe es genau eine Lösung"
+       ]
+      },
+      {
+       "id": "c3-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Rätsel: „Jan ist 3 Jahre älter als seine Schwester Ida. In 5 Jahren ist Jan 3 Jahre älter als Ida.“ Untersuche, ob man daraus die Alter der beiden bestimmen kann.",
+       "e": [
+        "Nein",
+        "I: $x-y=3$, II: $(x+5)-(y+5)=3$, also ebenfalls $x-y=3$",
+        "II liefert keine neue Information: unendlich viele Lösungen, z. B. $(13\\mid 10)$ oder $(8\\mid 5)$",
+        "der Altersunterschied bleibt immer gleich; für eine eindeutige Lösung braucht man eine andere Angabe, z. B. die Summe der Alter"
+       ]
+      },
+      {
+       "id": "c3-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Haben die Geraden zu I und II denselben y-Achsenabschnitt, dann hat das Gleichungssystem genau eine Lösung.“",
+       "e": [
+        "Nicht immer",
+        "bei verschiedenen Steigungen schneiden sich die Geraden auf der y-Achse: genau eine Lösung",
+        "bei gleicher Steigung sind die Geraden identisch: unendlich viele Lösungen",
+        "keine Lösung ist dagegen unmöglich, denn beide Geraden gehen durch denselben Punkt der y-Achse"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c3-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Fällt beim Rechnen eine Variable weg, hat das Gleichungssystem keine Lösung.“",
+       "e": [
+        "Falsch",
+        "bei den Rechenverfahren lässt man absichtlich eine Variable wegfallen; bleibt die andere stehen, gibt es meist genau eine Lösung",
+        "nur wenn beide Variablen wegfallen, entscheidet die übrige Aussage",
+        "falsche Aussage (z. B. $0=3$): keine Lösung; wahre Aussage (z. B. $0=0$): unendlich viele Lösungen"
+       ]
+      },
+      {
+       "id": "c3-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Untersuche, für welche Zahl $a$ das Gleichungssystem I: $y=ax+2$, II: $y=3x-1$ keine Lösung hat.",
+       "e": [
+        "Für $a=3$",
+        "dann haben beide Geraden die Steigung 3 und verschiedene y-Achsenabschnitte (2 und $-1$): Sie sind parallel",
+        "für jedes andere $a$ schneiden sich die Geraden: genau eine Lösung",
+        "unendlich viele Lösungen gibt es für kein $a$, weil die y-Achsenabschnitte verschieden sind"
+       ]
+      },
+      {
+       "id": "c3-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Stehen in I und II vor $x$ und vor $y$ jeweils dieselben Zahlen, dann hat das Gleichungssystem nie genau eine Lösung.“",
+       "e": [
+        "Richtig",
+        "gleiche linke Seiten bedeuten gleiche Steigung, die Geraden sind parallel oder identisch",
+        "$\\text{I}-\\text{II}$ lässt beide Variablen wegfallen, übrig bleibt nur der Unterschied der rechten Seiten",
+        "z. B. $2x+5y=10$ und $2x+5y=7$: $0=3$, keine Lösung; bei gleichen rechten Seiten unendlich viele"
+       ]
+      },
+      {
+       "id": "c3-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Lisa sagt: „Hat das Gleichungssystem zu einer Sachaufgabe keine Lösung, dann ist die Aufgabe falsch gestellt.“ Beurteile Lisas Aussage.",
+       "e": [
+        "Nicht unbedingt",
+        "keine Lösung heißt: Die Bedingungen können nicht gleichzeitig erfüllt werden",
+        "das kann die Antwort sein: Fahren zwei Busse gleich schnell im Abstand von 2 km hintereinander, holt der zweite den ersten nie ein (parallele Geraden)",
+        "falsch gestellt ist die Aufgabe nur, wenn sich Angaben widersprechen, die eigentlich zusammenpassen müssten, z. B. durch einen Messfehler"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c4",
+   "phase": "Gleichsetzen und Einsetzen",
+   "titel": "Gleichsetzungsverfahren",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c4-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du das Gleichungssystem I: $y=5x-7$, II: $y=2x+2$ mit dem Gleichsetzungsverfahren löst.",
+       "e": [
+        "Die rechten Seiten gleichsetzen: $5x-7=2x+2$",
+        "$\\mid -2x$: $3x-7=2$; $\\mid +7$: $3x=9$, also $x=3$",
+        "$x=3$ in II einsetzen: $y=2\\cdot 3+2=8$",
+        "Probe in I: $5\\cdot 3-7=8$ ✓; Lösung $(3\\mid 8)$"
+       ]
+      },
+      {
+       "id": "c4-a-1-2",
+       "art": "Darstellung wechseln",
+       "k": "K6",
+       "f": "Forme das Gleichungssystem I: $x+y=6$, II: $2x-y=0$ so um, dass du das Gleichsetzungsverfahren anwenden kannst.",
+       "e": [
+        "Beide Gleichungen nach derselben Variablen umformen, z. B. nach $y$",
+        "I: $y=-x+6$, II: $y=2x$",
+        "danach gleichsetzen: $-x+6=2x$, also $x=2$ und $y=4$"
+       ]
+      },
+      {
+       "id": "c4-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Zoe erhält beim Gleichsetzungsverfahren $x=-1$. Begründe, warum sie damit noch nicht fertig ist.",
+       "e": [
+        "Die Lösung eines Gleichungssystems ist ein Zahlenpaar $(x\\mid y)$",
+        "der y-Wert fehlt noch: $x=-1$ in eine der beiden Gleichungen einsetzen",
+        "zur Kontrolle die Probe in der anderen Gleichung machen"
+       ]
+      },
+      {
+       "id": "c4-a-1-4",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Berechne die Lösung von I: $x=2y+1$, II: $x=-y+7$ mit dem Gleichsetzungsverfahren.",
+       "e": [
+        "$(5\\mid 2)$",
+        "beide Gleichungen sind nach $x$ umgeformt: $2y+1=-y+7$",
+        "$3y=6$, also $y=2$; dann $x=2\\cdot 2+1=5$",
+        "Probe in II: $-2+7=5$ ✓; im Zahlenpaar steht trotzdem zuerst $x$"
+       ],
+       "fv": "Weil zuerst $y$ berechnet wird, wird die Lösung als $(2\\mid 5)$ notiert."
+      }
+     ],
+     "II": [
+      {
+       "id": "c4-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Milan löst I: $y=-3x+4$, II: $y=x-8$. Er rechnet $-4x+4=-8$, $-4x=-12$ und daraus $x=-3$. Nimm Stellung.",
+       "e": [
+        "Der letzte Schritt ist falsch: $-12:(-4)=3$, also $x=3$",
+        "$y=3-8=-5$, Lösung $(3\\mid -5)$; Probe in I: $-9+4=-5$ ✓",
+        "mit $x=-3$ hätte die Probe den Fehler gezeigt: I ergibt $y=13$, II ergibt $y=-11$"
+       ],
+       "fv": "Minus geteilt durch Minus ergibt Minus."
+      },
+      {
+       "id": "c4-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Löse das Gleichungssystem I: $2y=4x+6$, II: $y=x+5$ mit dem Gleichsetzungsverfahren.",
+       "e": [
+        "$(2\\mid 7)$",
+        "I durch 2 teilen: $y=2x+3$; dann $2x+3=x+5$, also $x=2$",
+        "oder II verdoppeln: $2y=2x+10$; dann $4x+6=2x+10$, ebenfalls $x=2$",
+        "$y=2+5=7$; Probe in I: $2\\cdot 7=14=4\\cdot 2+6$ ✓"
+       ],
+       "fv": "$4x+6$ wird mit $x+5$ gleichgesetzt, obwohl der eine Term für $2y$ und der andere für $y$ steht."
+      },
+      {
+       "id": "c4-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Heißluftballon startet in 100 m Höhe und steigt 20 m pro Minute, ein zweiter ist gleichzeitig in 400 m Höhe und sinkt 30 m pro Minute. Bestimme mit dem Gleichsetzungsverfahren, wann beide gleich hoch sind.",
+       "e": [
+        "Nach 6 Minuten, beide in 220 m Höhe",
+        "I: $y=20x+100$, II: $y=-30x+400$ ($x$: Zeit in min, $y$: Höhe in m)",
+        "$20x+100=-30x+400$, also $50x=300$ und $x=6$",
+        "$y=20\\cdot 6+100=220$; Kontrolle: $-30\\cdot 6+400=220$ ✓"
+       ]
+      },
+      {
+       "id": "c4-a-2-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Sophie sagt: „Beim Gleichsetzungsverfahren ist es egal, in welche Gleichung ich den x-Wert einsetze.“ Beurteile Sophies Aussage.",
+       "e": [
+        "Richtig",
+        "die Lösung erfüllt beide Gleichungen, also liefern beide denselben y-Wert",
+        "sinnvoll: in die einfachere einsetzen, die andere für die Probe nutzen",
+        "ergeben sich zwei verschiedene y-Werte, ist der x-Wert falsch"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c4-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Das Gleichsetzungsverfahren funktioniert nur, wenn beide Gleichungen nach $y$ umgeformt sind.“",
+       "e": [
+        "Falsch",
+        "man kann auch beide Gleichungen nach $x$ umformen oder nach demselben Term, z. B. beide nach $2y$",
+        "wichtig ist nur: Die beiden Terme, die man gleichsetzt, stehen für dieselbe Größe",
+        "umformen lässt sich fast immer, eventuell mit Brüchen – dann ist ein anderes Verfahren geschickter"
+       ]
+      },
+      {
+       "id": "c4-a-3-2",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Vergleiche das Gleichsetzungsverfahren mit dem Berechnen des Schnittpunkts der Graphen zweier linearer Funktionen.",
+       "e": [
+        "Die Rechnung ist dieselbe: $f(x)=g(x)$ entspricht dem Gleichsetzen der beiden Terme für $y$",
+        "die Lösung $(x\\mid y)$ des Gleichungssystems ist der Schnittpunkt der beiden Geraden",
+        "beim Gleichungssystem muss man die Gleichungen oft erst umformen",
+        "man kann auch nach $x$ umformen und gleichsetzen – das hat bei Funktionen keine Entsprechung"
+       ]
+      },
+      {
+       "id": "c4-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Sportverein hat 300 Mitglieder und gewinnt jedes Jahr 20 dazu, ein anderer hat 500 und verliert jedes Jahr 30. Henri berechnet mit dem Gleichsetzungsverfahren, dass beide in 4 Jahren gleich viele Mitglieder haben. Beurteile Henris Vorhersage.",
+       "e": [
+        "Die Rechnung stimmt: $300+20x=500-30x$, also $50x=200$ und $x=4$; beide haben dann 380 Mitglieder",
+        "das Modell nimmt an, dass sich die Zahlen jedes Jahr um genau gleich viel ändern",
+        "in Wirklichkeit schwanken Ein- und Austritte, z. B. durch neue Angebote oder Umzüge",
+        "als grobe Schätzung für wenige Jahre brauchbar, keine sichere Vorhersage"
+       ]
+      },
+      {
+       "id": "c4-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ronja sagt: „Kommt beim Gleichsetzen $2x+3=-x+9$ heraus, dann ist die Lösung des Gleichungssystems $(2\\mid 7)$.“ Beurteile Ronjas Aussage.",
+       "e": [
+        "Nur zum Teil richtig",
+        "$x=2$ stimmt immer: $3x=6$",
+        "der y-Wert hängt davon ab, was gleichgesetzt wurde: Bei I: $y=2x+3$, II: $y=-x+9$ ist $y=7$",
+        "bei I: $2y=2x+3$, II: $2y=-x+9$ ist dagegen $2y=7$, also $y=3{,}5$ – die Lösung ist $(2\\mid 3{,}5)$"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c5",
+   "phase": "Gleichsetzen und Einsetzen",
+   "titel": "Einsetzungsverfahren",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c5-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du das Gleichungssystem I: $y=2x+1$, II: $3x+y=11$ mit dem Einsetzungsverfahren löst.",
+       "e": [
+        "Den Term $2x+1$ aus I für $y$ in II einsetzen: $3x+(2x+1)=11$",
+        "$5x+1=11$, also $x=2$",
+        "$x=2$ in I einsetzen: $y=2\\cdot 2+1=5$",
+        "Probe in II: $6+5=11$ ✓; Lösung $(2\\mid 5)$"
+       ]
+      },
+      {
+       "id": "c5-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man beim Einsetzungsverfahren den eingesetzten Term in Klammern schreibt.",
+       "e": [
+        "Der ganze Term ersetzt die Variable",
+        "steht vor der Variablen eine Zahl oder ein Minus, wirkt sie auf den ganzen Term",
+        "Beispiel: $4y$ mit $y=x-2$ ergibt $4(x-2)=4x-8$, nicht $4x-2$"
+       ]
+      },
+      {
+       "id": "c5-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Berechne mit dem Einsetzungsverfahren die Lösung von I: $x=3y$, II: $x+y=12$.",
+       "e": [
+        "$(9\\mid 3)$",
+        "$3y$ für $x$ in II einsetzen: $3y+y=12$, also $4y=12$ und $y=3$",
+        "$x=3\\cdot 3=9$; Probe in II: $9+3=12$ ✓"
+       ]
+      },
+      {
+       "id": "c5-a-1-4",
+       "art": "Umkehrung",
+       "k": "K2",
+       "f": "Nach dem Einsetzen erhält Noah die Gleichung $4(y+1)+y=19$. Gib ein Gleichungssystem an, aus dem sie entstanden sein kann.",
+       "e": [
+        "I: $x=y+1$, II: $4x+y=19$",
+        "der Term $y+1$ hat $x$ in II ersetzt",
+        "weiter: $5y+4=19$, also $y=3$ und $x=4$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c5-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Finn formt bei I: $x+2y=8$, II: $3x-y=3$ die Gleichung I zu $x=8-2y$ um und setzt das wieder in I ein. Er erhält $8=8$ und sagt: „Unendlich viele Lösungen.“ Nimm Stellung.",
+       "e": [
+        "Falsch: Der Term muss in die andere Gleichung II eingesetzt werden",
+        "setzt man in dieselbe Gleichung ein, entsteht immer eine wahre Aussage – sie enthält keine neue Information",
+        "richtig: $3(8-2y)-y=3$, also $24-7y=3$ und $y=3$, $x=2$",
+        "das System hat genau eine Lösung: $(2\\mid 3)$"
+       ],
+       "fv": "Der umgeformte Term wird in die Gleichung eingesetzt, aus der er stammt."
+      },
+      {
+       "id": "c5-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Löse I: $3x+y=7$, II: $5x-2y=8$ mit dem Einsetzungsverfahren.",
+       "e": [
+        "$(2\\mid 1)$",
+        "I nach $y$ umformen: $y=7-3x$",
+        "in II einsetzen: $5x-2(7-3x)=8$, also $5x-14+6x=8$ und $11x=22$",
+        "$x=2$, $y=7-6=1$; Probe in II: $10-2=8$ ✓"
+       ],
+       "fv": "Beim Minus vor der Klammer wird nur das erste Vorzeichen geändert: $-14-6x$."
+      },
+      {
+       "id": "c5-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Rechteck ist 3 cm länger als doppelt so breit, sein Umfang beträgt 36 cm. Bestimme Länge und Breite mit dem Einsetzungsverfahren.",
+       "e": [
+        "Länge 13 cm, Breite 5 cm",
+        "I: $x=2y+3$, II: $2x+2y=36$ ($x$: Länge, $y$: Breite in cm)",
+        "$2(2y+3)+2y=36$, also $6y+6=36$ und $y=5$; $x=2\\cdot 5+3=13$",
+        "Probe: $2\\cdot 13+2\\cdot 5=36$ ✓"
+       ]
+      },
+      {
+       "id": "c5-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Bei I: $2x+3y=12$, II: $4x-y=10$ formt Emil die Gleichung I nach $x$ um und erhält $x=6-1{,}5y$. Beurteile seine Wahl.",
+       "e": [
+        "Möglich, aber ungeschickt: Er muss mit Dezimalzahlen weiterrechnen",
+        "geschickter: II nach $y$ umformen, vor $y$ steht nur ein Minus: $y=4x-10$",
+        "$2x+3(4x-10)=12$, also $14x=42$, $x=3$ und $y=2$",
+        "beide Wege führen zur Lösung $(3\\mid 2)$"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c5-a-3-1",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Kerem macht nach dem Einsetzungsverfahren die Probe immer nur in der Gleichung, die er nach $y$ umgeformt hatte. Beurteile sein Vorgehen.",
+       "e": [
+        "Nicht ausreichend",
+        "den y-Wert hat er mit genau dieser Gleichung berechnet – dort geht die Probe immer auf, auch bei falschem x-Wert",
+        "Fehler beim Einsetzen oder Lösen zeigt nur die Probe in der anderen Gleichung",
+        "Beispiel I: $y=x-4$, II: $2x+y=5$: Mit dem falschen $x=1$ folgt $y=-3$; I stimmt, aber II: $2-3=-1\\ne 5$"
+       ]
+      },
+      {
+       "id": "c5-a-3-2",
+       "art": "Randfall",
+       "k": "K5",
+       "f": "Beurteile, ob man das Gleichungssystem I: $x=-2$, II: $y=3x+5$ mit dem Einsetzungsverfahren lösen kann.",
+       "e": [
+        "Ja: $x=-2$ in II einsetzen, $y=3\\cdot(-2)+5=-1$; Lösung $(-2\\mid -1)$",
+        "in I kommt $y$ nicht vor ($x+0\\cdot y=-2$), trotzdem ist es eine lineare Gleichung mit zwei Variablen",
+        "ihre Lösungen $(-2\\mid y)$ bilden eine senkrechte Gerade – sie ist kein Graph einer Funktion",
+        "die senkrechte Gerade schneidet die Gerade zu II in genau einem Punkt"
+       ]
+      },
+      {
+       "id": "c5-a-3-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Bei I: $2y=3x-1$, II: $4y+x=12$ ersetzt Mia in II den Term $4y$ durch $2(3x-1)$. Beurteile Mias Weg.",
+       "e": [
+        "Richtig und geschickt: $4y=2\\cdot 2y=2(3x-1)$",
+        "so vermeidet sie den Bruch beim Umformen nach $y$",
+        "$6x-2+x=12$, also $7x=14$ und $x=2$; aus I: $2y=5$, also $y=2{,}5$",
+        "Probe in II: $4\\cdot 2{,}5+2=12$ ✓"
+       ]
+      },
+      {
+       "id": "c5-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Steht in einer Gleichung vor einer Variablen keine Zahl, dann entstehen beim Einsetzungsverfahren keine Brüche.“",
+       "e": [
+        "Nur zum Teil richtig",
+        "das Umformen nach dieser Variablen gelingt ohne Bruch, z. B. $x=2y+1$",
+        "die Lösung selbst kann trotzdem ein Bruch sein: I: $x=2y+1$, II: $3x+y=5$ ergibt $7y=2$, also $y=\\frac{2}{7}$",
+        "ob die Lösung ganzzahlig ist, hängt von allen Zahlen im System ab, nicht vom Verfahren"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c6",
+   "phase": "Additionsverfahren und Sachaufgaben",
+   "titel": "Additionsverfahren",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c6-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du das Gleichungssystem I: $3x+2y=16$, II: $x-2y=0$ mit dem Additionsverfahren löst.",
+       "e": [
+        "Vor $y$ stehen die Gegenzahlen $+2y$ und $-2y$",
+        "$\\text{I}+\\text{II}$: $4x=16$, also $x=4$",
+        "$x=4$ in II einsetzen: $4-2y=0$, also $y=2$",
+        "Probe in I: $12+4=16$ ✓; Lösung $(4\\mid 2)$"
+       ]
+      },
+      {
+       "id": "c6-a-1-2",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man beim Additionsverfahren zwei Gleichungen addieren darf.",
+       "e": [
+        "Für die Lösung sind in jeder Gleichung linke und rechte Seite gleich groß",
+        "addiert man zu Gleichem Gleiches, bleiben beide Seiten gleich – wie bei einer Waage, auf die man auf beiden Seiten gleich viel legt",
+        "die Lösung des Systems erfüllt deshalb auch die neue Gleichung"
+       ]
+      },
+      {
+       "id": "c6-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Gib an, mit welcher Zahl du I: $4x+5y=13$ multiplizieren musst, damit $y$ beim Addieren mit II: $3x-10y=-4$ wegfällt.",
+       "e": [
+        "Mit 2: $8x+10y=26$",
+        "dann stehen vor $y$ die Gegenzahlen $+10y$ und $-10y$",
+        "$2\\cdot\\text{I}+\\text{II}$: $11x=22$, also $x=2$ (und $y=1$)"
+       ]
+      },
+      {
+       "id": "c6-a-1-4",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, welche Rolle Gegenzahlen beim Additionsverfahren spielen.",
+       "e": [
+        "Gegenzahlen wie 3 und $-3$ ergeben zusammen 0",
+        "stehen vor einer Variablen Gegenzahlen, fällt sie beim Addieren weg: $3y+(-3y)=0$",
+        "stehen gleiche Zahlen davor, subtrahiert man die Gleichungen",
+        "sonst erzeugt man Gegenzahlen, indem man eine oder beide Gleichungen multipliziert"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c6-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Jakob rechnet bei I: $5x+3y=19$, II: $2x+3y=13$ die Differenz $\\text{I}-\\text{II}$ und erhält $3x=32$. Nimm Stellung.",
+       "e": [
+        "Falsch: Rechts hat er addiert statt subtrahiert",
+        "richtig: $19-13=6$, also $3x=6$ und $x=2$",
+        "aus II: $4+3y=13$, also $y=3$; Lösung $(2\\mid 3)$",
+        "Probe in I: $10+9=19$ ✓"
+       ],
+       "fv": "Beim Subtrahieren der Gleichungen wird nur die linke Seite subtrahiert."
+      },
+      {
+       "id": "c6-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Löse I: $3x+4y=10$, II: $2x+3y=7$ mit dem Additionsverfahren.",
+       "e": [
+        "$(2\\mid 1)$",
+        "beide Gleichungen multiplizieren, z. B. $2\\cdot\\text{I}$: $6x+8y=20$ und $3\\cdot\\text{II}$: $6x+9y=21$",
+        "$3\\cdot\\text{II}-2\\cdot\\text{I}$: $y=1$",
+        "in I: $3x+4=10$, also $x=2$; Probe in II: $4+3=7$ ✓"
+       ]
+      },
+      {
+       "id": "c6-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Anouk sagt: „Beim Additionsverfahren darf ich eine Gleichung auch durch eine Zahl teilen.“ Beurteile Anouks Aussage.",
+       "e": [
+        "Richtig, durch jede Zahl außer 0",
+        "Teilen beider Seiten ist eine Äquivalenzumformung, die Lösungen bleiben gleich",
+        "das kann die Zahlen vereinfachen: Aus $6x+9y=15$ wird $2x+3y=5$",
+        "Teilen durch 3 ist dasselbe wie Multiplizieren mit $\\frac{1}{3}$"
+       ]
+      },
+      {
+       "id": "c6-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "2 Pizzen und 3 Getränke kosten 25 €, 2 Pizzen und 1 Getränk kosten 21 €. Bestimme den Preis eines Getränks, ohne zuerst den Pizzapreis zu berechnen.",
+       "e": [
+        "Ein Getränk kostet 2 €",
+        "die Bestellungen unterscheiden sich nur um 2 Getränke und um 4 €",
+        "das ist genau $\\text{I}-\\text{II}$: $2y=4$",
+        "danach: $2x+2=21$, eine Pizza kostet 9,50 €"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c6-a-3-1",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Aus I: $2x+y=7$ und II: $x-y=2$ erhält Ida mit $\\text{I}+\\text{II}$ die Gleichung $3x=9$. Erkläre, was diese neue Gleichung im Koordinatensystem darstellt.",
+       "e": [
+        "$3x=9$, also $x=3$: alle Punkte $(3\\mid y)$, eine senkrechte Gerade",
+        "die Lösung $(3\\mid 1)$ erfüllt I und II, also auch ihre Summe – die senkrechte Gerade geht durch den Schnittpunkt",
+        "das Additionsverfahren ersetzt eine Gerade durch eine einfachere Gerade durch denselben Schnittpunkt",
+        "Probe: $6+1=7$ ✓, $3-1=2$ ✓"
+       ]
+      },
+      {
+       "id": "c6-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Beim Additionsverfahren kann man immer erreichen, dass eine Variable wegfällt.“",
+       "e": [
+        "Richtig",
+        "man multipliziert I mit der Zahl vor $y$ aus II und II mit der Zahl vor $y$ aus I – dann steht vor $y$ in beiden Gleichungen dieselbe Zahl",
+        "Subtrahieren lässt $y$ wegfallen, z. B. bei $3x+4y$ und $2x+5y$: $5\\cdot\\text{I}-4\\cdot\\text{II}$ ergibt links $7x$",
+        "fallen dabei beide Variablen weg, hat das System keine oder unendlich viele Lösungen"
+       ]
+      },
+      {
+       "id": "c6-a-3-3",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Lotta sagt: „Beim Additionsverfahren kann ich auch die zweite Variable mit einer zweiten Addition bestimmen, statt einzusetzen.“ Beurteile Lottas Aussage.",
+       "e": [
+        "Richtig",
+        "Beispiel I: $3x+2y=13$, II: $x-2y=-1$: $\\text{I}+\\text{II}$ ergibt $4x=12$, also $x=3$",
+        "$\\text{I}-3\\cdot\\text{II}$ ergibt $8y=16$, also $y=2$",
+        "meist ist Einsetzen schneller, der zweite Weg ist aber eine gute Kontrolle"
+       ]
+      },
+      {
+       "id": "c6-a-3-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Beurteile, ob es bei I: $6x+5y=17$, II: $4x+3y=11$ geschickter ist, $x$ oder $y$ wegfallen zu lassen.",
+       "e": [
+        "$x$ wegfallen zu lassen ist etwas geschickter",
+        "für $x$: $2\\cdot\\text{I}-3\\cdot\\text{II}$ ergibt sofort $y=1$, die Zahlen bleiben klein (bis $12x$)",
+        "für $y$: $3\\cdot\\text{I}-5\\cdot\\text{II}$ ergibt $-2x=-4$, die Zahlen werden größer (bis $20x$)",
+        "beide Wege führen zu $(2\\mid 1)$; kleinere Faktoren bedeuten weniger Rechenarbeit und weniger Fehler"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c7",
+   "phase": "Additionsverfahren und Sachaufgaben",
+   "titel": "Lösungsverfahren auswählen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c7-a-1-1",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, welches Verfahren sich für I: $x=2y-1$, II: $3x-4y=5$ anbietet.",
+       "e": [
+        "Das Einsetzungsverfahren",
+        "I ist schon nach $x$ umgeformt, der Term $2y-1$ kann direkt für $x$ in II eingesetzt werden",
+        "$3(2y-1)-4y=5$, also $2y=8$, $y=4$ und $x=7$"
+       ]
+      },
+      {
+       "id": "c7-a-1-2",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Nenne für jedes der drei Rechenverfahren, in welcher Form die Gleichungen dafür am besten vorliegen.",
+       "e": [
+        "Gleichsetzungsverfahren: beide Gleichungen nach derselben Variablen umgeformt, z. B. $y=\\ldots$ und $y=\\ldots$",
+        "Einsetzungsverfahren: mindestens eine Gleichung nach einer Variablen umgeformt",
+        "Additionsverfahren: beide Gleichungen in der Form $ax+by=c$, vor einer Variablen gleiche Zahlen, Gegenzahlen oder leicht passende Vielfache"
+       ]
+      },
+      {
+       "id": "c7-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was das Gleichsetzungs-, das Einsetzungs- und das Additionsverfahren gemeinsam haben.",
+       "e": [
+        "Alle machen aus zwei Gleichungen mit zwei Variablen eine Gleichung mit nur einer Variablen",
+        "diese Gleichung löst man mit Äquivalenzumformungen",
+        "den zweiten Wert erhält man durch Einsetzen in eine der Gleichungen",
+        "alle führen zur selben Lösung, sie unterscheiden sich nur im Weg"
+       ]
+      },
+      {
+       "id": "c7-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Gib an, welche Variable du bei I: $4x-3y=5$, II: $2x+3y=7$ wegfallen lässt und wie.",
+       "e": [
+        "$y$: Vor $y$ stehen die Gegenzahlen $-3y$ und $+3y$",
+        "$\\text{I}+\\text{II}$: $6x=12$, also $x=2$",
+        "aus II: $4+3y=7$, also $y=1$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c7-a-2-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Paul sagt: „Das Additionsverfahren ist immer das beste Verfahren.“ Beurteile Pauls Aussage.",
+       "e": [
+        "Falsch",
+        "das Additionsverfahren funktioniert zwar immer, ist aber nicht immer am schnellsten",
+        "bei I: $y=2x+1$, II: $y=-x+7$ setzt man direkt gleich: $3x=6$, Lösung $(2\\mid 5)$",
+        "für das Additionsverfahren müsste man die Gleichungen hier erst umformen"
+       ]
+      },
+      {
+       "id": "c7-a-2-2",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Bei I: $y=2x-1$, II: $4x-3y=-1$ will Frieda einsetzen, Luis will II nach $y$ umformen und dann gleichsetzen. Beurteile beide Wahlen.",
+       "e": [
+        "Friedas Wahl ist geschickter",
+        "Frieda: $4x-3(2x-1)=-1$, also $-2x+3=-1$, $x=2$ und $y=3$",
+        "Luis erhält $y=\\frac{4}{3}x+\\frac{1}{3}$ und muss mit Brüchen rechnen",
+        "bei richtiger Rechnung kommen beide auf $(2\\mid 3)$"
+       ]
+      },
+      {
+       "id": "c7-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Gib ein Gleichungssystem mit der Lösung $(1\\mid -2)$ an, das man am geschicktesten mit dem Additionsverfahren löst.",
+       "e": [
+        "Zum Beispiel I: $3x+y=1$, II: $2x-y=4$",
+        "beide Gleichungen in der Form $ax+by=c$, vor $y$ Gegenzahlen",
+        "$\\text{I}+\\text{II}$ ergibt sofort $5x=5$",
+        "Probe: $3-2=1$ ✓, $2+2=4$ ✓"
+       ]
+      },
+      {
+       "id": "c7-a-2-4",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Löse I: $2x+3y=12$, II: $2x-y=4$ mit einem geschickt gewählten Verfahren.",
+       "e": [
+        "$(3\\mid 2)$",
+        "Additionsverfahren: Vor $x$ steht beide Male $2x$, $\\text{I}-\\text{II}$ ergibt $4y=8$, also $y=2$",
+        "aus II: $2x-2=4$, also $x=3$; Probe in I: $6+6=12$ ✓",
+        "auch geschickt: II nach $y$ umformen ($y=2x-4$) und in I einsetzen"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c7-a-3-1",
+       "art": "Verfahren vergleichen",
+       "k": "K5",
+       "f": "Noah sagt: „Seit wir rechnen können, braucht man das grafische Lösen nicht mehr.“ Beurteile Noahs Aussage.",
+       "e": [
+        "Nicht richtig",
+        "Rechnen liefert die exakte Lösung, grafisch erhält man oft nur eine Näherung",
+        "die Zeichnung zeigt aber auf einen Blick, wie die Geraden liegen und ob es keine, eine oder unendlich viele Lösungen gibt",
+        "sie eignet sich zur Kontrolle einer Rechnung und zum Deuten im Sachzusammenhang, z. B. ab wann ein Angebot günstiger ist"
+       ]
+      },
+      {
+       "id": "c7-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K3",
+       "f": "Für I: $x+y=15$, II: $y=2x$ rechnet Clara nicht, sondern überlegt: „Die eine Zahl ist das Doppelte der anderen, zusammen 15 – also 5 und 10.“ Beurteile Claras Vorgehen.",
+       "e": [
+        "Zulässig: Die Probe zeigt, dass $(5\\mid 10)$ die Lösung ist: $5+10=15$ ✓, $10=2\\cdot 5$ ✓",
+        "geschicktes Überlegen ist ein gültiger Lösungsweg, wenn man die Probe in beiden Gleichungen macht",
+        "es klappt aber nur bei einfachen Zahlen; bei Brüchen oder großen Zahlen findet man die Lösung so kaum",
+        "dass es keine weitere Lösung gibt, folgt aus den verschiedenen Steigungen der Geraden"
+       ]
+      },
+      {
+       "id": "c7-a-3-3",
+       "art": "Vernetzen",
+       "k": "K2",
+       "f": "Hanna sagt: „Das Gleichsetzungsverfahren ist eigentlich ein Sonderfall des Einsetzungsverfahrens.“ Beurteile Hannas Aussage.",
+       "e": [
+        "Richtig",
+        "bei I: $y=2x+1$, II: $y=-x+4$ kann man den Term $2x+1$ für $y$ in II einsetzen",
+        "dabei entsteht $2x+1=-x+4$ – genau die Gleichung des Gleichsetzungsverfahrens",
+        "Gleichsetzen ist also Einsetzen, wenn beide Gleichungen nach derselben Variablen umgeformt sind"
+       ]
+      },
+      {
+       "id": "c7-a-3-4",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Jonas sagt: „Wenn ich richtig rechne, ist das Verfahren egal – begründen muss ich meine Wahl also nicht.“ Beurteile Jonas’ Aussage.",
+       "e": [
+        "Zum Teil richtig: Bei richtiger Rechnung liefern alle Verfahren dieselbe Lösung",
+        "die Wahl entscheidet aber über Aufwand und Fehlerrisiko, z. B. durch Brüche, Dezimalzahlen oder Minus vor Klammern",
+        "Beispiel I: $2x+5y=1$, II: $3x-4y=13$: Nach $y$ umgeformt entstehen Dezimalzahlen, mit $4\\cdot\\text{I}+5\\cdot\\text{II}$ bleibt alles ganzzahlig ($23x=69$)",
+        "wer die Wahl begründet, hat das System vorher angeschaut – das spart Zeit"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c8",
+   "phase": "Additionsverfahren und Sachaufgaben",
+   "titel": "Sachaufgaben mit Gleichungssystemen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c8-a-1-1",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Für ein Klassenfest kauft eine Klasse 40 Teile Gebäck: Brezeln zu 1,50 € und Muffins zu 2 €, zusammen für 68 €. Stelle ein passendes Gleichungssystem auf.",
+       "e": [
+        "$x$: Anzahl der Brezeln, $y$: Anzahl der Muffins",
+        "I: $x+y=40$ (Anzahl der Teile)",
+        "II: $1{,}5x+2y=68$ (Preis in €)",
+        "Lösung zur Kontrolle: 24 Brezeln und 16 Muffins"
+       ]
+      },
+      {
+       "id": "c8-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, warum man bei einer Sachaufgabe mit zwei gesuchten Größen zwei Gleichungen braucht.",
+       "e": [
+        "Eine Gleichung mit zwei Variablen hat unendlich viele Lösungen",
+        "erst eine zweite Bedingung legt die Werte fest – grafisch der Schnittpunkt zweier Geraden",
+        "die zweite Gleichung muss eine neue Information enthalten, sonst bleiben unendlich viele Lösungen"
+       ]
+      },
+      {
+       "id": "c8-a-1-3",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Ein Café hat 12 Tische, Vierer- und Sechsertische, mit zusammen 58 Plätzen. Das Gleichungssystem I: $x+y=12$, II: $4x+6y=58$ hat die Lösung $(7\\mid 5)$. Formuliere einen Antwortsatz.",
+       "e": [
+        "Das Café hat 7 Vierertische und 5 Sechsertische",
+        "dazu muss klar sein: $x$ zählt die Vierertische, $y$ die Sechsertische",
+        "Kontrolle am Text: $7+5=12$ Tische, $28+30=58$ Plätze ✓"
+       ]
+      },
+      {
+       "id": "c8-a-1-4",
+       "art": "Verfahren beschreiben",
+       "k": "K3",
+       "f": "Beschreibe die Schritte, mit denen du eine Sachaufgabe mit einem Gleichungssystem löst.",
+       "e": [
+        "Variablen festlegen, mit Bedeutung und Einheit",
+        "aus zwei Angaben des Textes zwei Gleichungen aufstellen",
+        "das System mit einem passenden Verfahren lösen",
+        "Probe am Text, Ergebnis auf Sinn prüfen (z. B. natürliche Zahlen bei Anzahlen) und Antwortsatz formulieren"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c8-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K4",
+       "f": "Im Freibad kosten 3 Erwachsenen- und 2 Kinderkarten 19 €, 2 Erwachsenen- und 4 Kinderkarten 18 €. Greta stellt auf: I: $3x+2y=19$, II: $4x+2y=18$. Nimm Stellung.",
+       "e": [
+        "II ist falsch: Greta hat die Anzahlen vertauscht, richtig ist II: $2x+4y=18$",
+        "mit dem richtigen System: $2\\cdot\\text{I}-\\text{II}$ ergibt $4x=20$, also $x=5$ und $y=2$",
+        "Erwachsene zahlen 5 €, Kinder 2 €; Probe: $15+4=19$ ✓, $10+8=18$ ✓",
+        "Gretas System liefert $x=-1$ – ein negativer Preis hätte ihr auffallen müssen"
+       ],
+       "fv": "Die Anzahlen werden beim Aufstellen den falschen Variablen zugeordnet."
+      },
+      {
+       "id": "c8-a-2-2",
+       "art": "Modellieren",
+       "k": "K3",
+       "f": "In einer Spardose liegen nur 50-Cent- und 2-€-Münzen, zusammen 30 Münzen im Wert von 33 €. Bestimme die Anzahl der Münzen jeder Sorte.",
+       "e": [
+        "18 Münzen zu 50 Cent und 12 Münzen zu 2 €",
+        "I: $x+y=30$, II: $0{,}5x+2y=33$",
+        "z. B. Einsetzen mit $x=30-y$: $15+1{,}5y=33$, also $y=12$",
+        "Probe: $9+24=33$ ✓"
+       ]
+      },
+      {
+       "id": "c8-a-2-3",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Elif sagt: „Bei Sachaufgaben reicht die Probe in den Gleichungen nicht, man muss auch am Text prüfen.“ Beurteile Elifs Aussage.",
+       "e": [
+        "Richtig",
+        "die Probe in den Gleichungen prüft nur das Lösen, nicht das Aufstellen",
+        "sind die Gleichungen falsch aufgestellt, passt die Lösung zu ihnen, aber nicht zum Text",
+        "am Text prüft man außerdem, ob das Ergebnis sinnvoll ist, z. B. keine negativen Preise oder halben Personen"
+       ]
+      },
+      {
+       "id": "c8-a-2-4",
+       "art": "Umkehrung",
+       "k": "K5",
+       "f": "Gib eine Sachsituation an, die zum Gleichungssystem I: $x+y=8$, II: $5x+2y=25$ passt.",
+       "e": [
+        "Zum Beispiel: Auf dem Flohmarkt kauft jemand 8 Bücher, gebundene zu 5 € und Taschenbücher zu 2 €, und zahlt 25 €",
+        "I zählt die Bücher, II beschreibt den Preis",
+        "Lösung $(3\\mid 5)$: 3 gebundene Bücher und 5 Taschenbücher; Probe: $15+10=25$ ✓"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c8-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K1",
+       "f": "Ein Hofladen verkauft an einem Tag 200 Eierkartons mit 6 oder 10 Eiern, zusammen 1600 Eier. Außerdem heißt es: „Es wurden doppelt so viele kleine wie große Kartons verkauft.“ Beurteile die Angaben.",
+       "e": [
+        "Die Angaben widersprechen sich",
+        "aus den ersten beiden: I: $x+y=200$, II: $6x+10y=1600$ ergibt $4y=400$, also 100 kleine und 100 große Kartons",
+        "die dritte Angabe verlangt $x=2y$ – das passt nicht dazu",
+        "drei Bedingungen für zwei Unbekannte: Die drei Geraden haben keinen gemeinsamen Punkt, mindestens eine Angabe ist falsch"
+       ]
+      },
+      {
+       "id": "c8-a-3-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Boot fährt flussabwärts 24 km in 2 Stunden, flussaufwärts braucht es für dieselbe Strecke 3 Stunden. Bestimme die Geschwindigkeit des Boots im ruhigen Wasser und die der Strömung.",
+       "e": [
+        "Boot 10 km/h, Strömung 2 km/h",
+        "flussabwärts addieren sich die Geschwindigkeiten: I: $x+y=12$; flussaufwärts: II: $x-y=8$",
+        "$\\text{I}+\\text{II}$: $2x=20$, also $x=10$ und $y=2$",
+        "Annahme: Boot und Strömung sind die ganze Zeit gleich schnell"
+       ]
+      },
+      {
+       "id": "c8-a-3-3",
+       "art": "Aussage beurteilen",
+       "k": "K2",
+       "f": "Beurteile die Aussage: „Hat das Gleichungssystem zu einer Sachaufgabe genau eine Lösung, dann hat auch die Sachaufgabe genau eine Lösung.“",
+       "e": [
+        "Falsch",
+        "die Lösung kann im Sachzusammenhang unsinnig sein, z. B. negativ oder ein Bruch bei Anzahlen",
+        "Beispiel: 10 Bastelsets zu 6 € und 9 € für zusammen 70 €: $x+y=10$, $6x+9y=70$ ergibt $y=\\frac{10}{3}$",
+        "dann hat die Sachaufgabe keine Lösung, die Angaben passen nicht zusammen"
+       ]
+      },
+      {
+       "id": "c8-a-3-4",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "In einem Stall stehen Hühner und Kaninchen mit zusammen 20 Köpfen. Untersuche, welche Anzahlen von Beinen möglich sind.",
+       "e": [
+        "Alle geraden Zahlen von 40 bis 80 (mit mindestens einem Tier jeder Art: 42 bis 78)",
+        "I: $x+y=20$, II: $2x+4y=B$ ($B$: Anzahl der Beine) ergibt $2y=B-40$",
+        "$y$ muss eine natürliche Zahl von 0 bis 20 sein, also ist $B$ gerade und liegt zwischen 40 und 80",
+        "anschaulich: Jedes Kaninchen statt eines Huhns bringt 2 Beine mehr"
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
