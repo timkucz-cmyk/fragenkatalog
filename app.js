@@ -125,7 +125,7 @@
     const sd = stufeDaten();
     const nTxt = hatNiveau(sd) ? ` · ${NIVEAU_NAME[Z.niveau]}es Niveau` : '';
     if (!sd.themen.length) return `<div class="leiste"><h2>${esc(sd.name)}</h2></div><p class="leer">Für diese Stufe gibt es noch keine Fragen.</p>`;
-    return `<div class="leiste"><h2>${esc(sd.name)}${esc(nTxt)}</h2><span class="leise">Thema wählen</span></div>
+    return `<div class="leiste"><h2>${esc(sd.name)}${esc(nTxt)}</h2></div>
       <div class="karten">${sd.themen.map((t) => {
         const d = themaDaten(t.datei);
         const nk = niveauSchluessel(d, sd);
