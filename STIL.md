@@ -22,6 +22,8 @@ Ein Nachschlagewerk für spontane Fragen im Unterricht: im Unterrichtsgespräch,
 - **Anrede:** Oberstufe „Sie“, Klasse 7–10 „du“ (wie in den Lerntheken).
 - Mündlich vortragbar: kurz, ohne Tabellen, höchstens eine kleine Gleichung oder ein Vektor.
 - Fachbegriffe wie im Unterricht (z. B. „Funktion“, nie „Zuordnung“).
+- Handregel in Physik immer mit der **linken Hand** und der Elektronenrichtung; bei positiver Ladung zeigt der Daumen entgegen der Bewegung.
+- Winkel mit drei Punkten **gegen den Uhrzeigersinn** lesen: $\angle ABC$ hat den Scheitel $B$ und geht von $BA$ gegen den Uhrzeigersinn nach $BC$.
 
 ## Erwartung
 

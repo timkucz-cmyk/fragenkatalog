@@ -19,7 +19,7 @@
        "f": "Gib beim Winkel $\\angle KLM$ den Scheitel und die Schenkel an.",
        "e": [
         "Scheitel ist L – der mittlere Buchstabe steht immer für den Scheitel",
-        "Schenkel sind die beiden Strahlen, die in L beginnen: der Strahl durch K und der Strahl durch M",
+        "Schenkel sind die beiden Strahlen, die in L beginnen: der Strahl durch K und der Strahl durch M; gelesen wird gegen den Uhrzeigersinn von K nach M",
         "Statt $\\angle KLM$ schreibt man oft einen griechischen Buchstaben wie $\\alpha$ und markiert den Winkel mit einem Winkelbogen"
        ],
        "fv": "Der erste Buchstabe wird für den Scheitel gehalten."
@@ -1661,9 +1661,9 @@
        "id": "c6-a-2-4",
        "art": "Vernetzen",
        "k": "K3",
-       "f": "A und B liegen auf einem Kreis mit dem Mittelpunkt M, der Winkel $\\angle AMB$ ist 80° groß. Berechne den Winkel $\\angle MAB$.",
+       "f": "A und B liegen auf einem Kreis mit dem Mittelpunkt M, der Winkel $\\angle AMB$ ist 80° groß. Berechne den Winkel $\\angle BAM$.",
        "e": [
-        "$\\angle MAB = 50°$",
+        "$\\angle BAM = 50°$",
         "$\\overline{MA} = \\overline{MB}$ (beides Radien), das Dreieck ABM ist gleichschenklig mit der Spitze M",
         "$(180° - 80°) : 2 = 50°$ (BWS, IWS)"
        ]
@@ -2130,7 +2130,7 @@
        "f": "In der Thales-Figur ist $\\alpha = 25°$. Bestimme mit den Schritten des Beweises $\\alpha'$, $\\beta$ und $\\beta'$.",
        "e": [
         "$\\alpha' = 25°$ (BWS im Dreieck AMC)",
-        "$\\angle AMC = 180° - 25° - 25° = 130°$ (IWS), $\\angle BMC = 180° - 130° = 50°$ (Nebenwinkel)",
+        "$\\angle CMA = 180° - 25° - 25° = 130°$ (IWS), $\\angle BMC = 180° - 130° = 50°$ (Nebenwinkel)",
         "$\\beta = \\beta' = (180° - 50°) : 2 = 65°$ (BWS und IWS im Dreieck MBC)",
         "Probe: $\\gamma = \\alpha' + \\beta' = 25° + 65° = 90°$"
        ]
@@ -2178,8 +2178,8 @@
        "k": "K6",
        "f": "In der Beweisfigur ist $\\angle BMC$ der Winkel bei M im Dreieck MBC. Begründe mit den Bausteinen des Beweises, dass $\\angle BMC = 2 \\cdot \\alpha$ gilt.",
        "e": [
-        "Im Dreieck AMC ist $\\alpha' = \\alpha$ (BWS), also $\\angle AMC = 180° - 2 \\cdot \\alpha$ (IWS)",
-        "$\\angle BMC$ ist Nebenwinkel zu $\\angle AMC$: $180° - (180° - 2 \\cdot \\alpha) = 2 \\cdot \\alpha$",
+        "Im Dreieck AMC ist $\\alpha' = \\alpha$ (BWS), also $\\angle CMA = 180° - 2 \\cdot \\alpha$ (IWS)",
+        "$\\angle BMC$ ist Nebenwinkel zu $\\angle CMA$: $180° - (180° - 2 \\cdot \\alpha) = 2 \\cdot \\alpha$",
         "Beispiel: $\\alpha = 25°$ ergibt $\\angle BMC = 50°$",
         "Der Winkel bei M ist doppelt so groß wie der Winkel bei A, der auf dieselbe Strecke $\\overline{BC}$ schaut"
        ]

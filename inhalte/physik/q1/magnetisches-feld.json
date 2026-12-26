@@ -1337,8 +1337,7 @@
        "e": [
         "den Leiter mit der linken Hand umfassen, der Daumen zeigt in Elektronenflussrichtung (vom Minus- zum Pluspol)",
         "die gekrümmten Finger zeigen den Umlaufsinn der kreisförmigen Feldlinien",
-        "kehrt man die Stromrichtung um, kehrt sich auch der Umlaufsinn um",
-        "gleichwertig: rechte Hand mit dem Daumen in technischer Stromrichtung"
+        "kehrt man die Stromrichtung um, kehrt sich auch der Umlaufsinn um"
        ]
       },
       {
@@ -2113,8 +2112,8 @@
        "f": "Ein Proton fliegt nach rechts, die Feldlinien zeigen in die Zeichenebene hinein. Ein Schüler bestimmt mit der Linke-Hand-Regel die Kraftrichtung „nach unten“. Nehmen Sie Stellung.",
        "e": [
         "falsch: Die Kraft zeigt nach oben",
-        "die Linke-Hand-Regel gilt für Elektronen (negative Ladung) mit dem Daumen in Bewegungsrichtung",
-        "für positive Ladungen kehrt sich die Kraftrichtung um: die rechte Hand nehmen oder das Ergebnis der linken Hand umkehren",
+        "der Schüler hat den Daumen in Bewegungsrichtung gehalten – das gilt nur für Elektronen (negative Ladung)",
+        "bei positiver Ladung zeigt der Daumen der linken Hand entgegen der Bewegung, hier nach links; Zeigefinger in die Zeichenebene, Mittelfinger nach oben",
         "Merkhilfe: Ein Proton, das nach rechts fliegt, erfährt dieselbe Kraft wie ein Elektron, das nach links fliegt"
        ]
       },
@@ -2194,14 +2193,14 @@
       },
       {
        "id": "c7-g-3-4",
-       "art": "Verfahren vergleichen",
+       "art": "Grenzen der Regel",
        "k": "K",
-       "f": "Beurteilen Sie die Aussage: „Die Linke-Hand-Regel mit der Elektronenflussrichtung und die Rechte-Hand-Regel mit der technischen Stromrichtung liefern immer dieselbe Kraftrichtung.“",
+       "f": "Beurteilen Sie die Aussage: „Die Linke-Hand-Regel gilt nur für Elektronen, bei Protonen hilft sie nicht weiter.“",
        "e": [
-        "richtig",
-        "die technische Stromrichtung ist der Elektronenflussrichtung entgegengesetzt; der Wechsel zur anderen Hand kehrt das Ergebnis ebenfalls um",
-        "beide Umkehrungen heben sich auf – die Kraftrichtung ist dieselbe",
-        "für ein einzelnes positives Teilchen nimmt man die rechte Hand mit dem Daumen in seiner Bewegungsrichtung; falsch wird es nur, wenn man Hand und Richtungsangabe mischt"
+        "falsch: Sie gilt für alle geladenen Teilchen, nur der Daumen richtet sich nach dem Vorzeichen",
+        "negative Ladung: Daumen in Bewegungsrichtung; positive Ladung: Daumen entgegen der Bewegungsrichtung",
+        "Begründung: Kehrt man das Vorzeichen der Ladung um, kehrt sich die Kraft um; kehrt man die Bewegung um, ebenfalls – ein Proton nach rechts wird also zur selben Seite abgelenkt wie ein Elektron nach links",
+        "Grenze: Für ungeladene Teilchen wie Neutronen gibt es keine Lorentzkraft"
        ]
       }
      ]
@@ -2401,7 +2400,7 @@
        "f": "Ein Proton bewegt sich in der Zeichenebene nach rechts, die Feldlinien zeigen in die Zeichenebene hinein. Bestimmen Sie den Umlaufsinn seiner Kreisbahn.",
        "e": [
         "gegen den Uhrzeigersinn",
-        "Linke-Hand-Regel wie für ein Elektron: Daumen nach rechts, Zeigefinger in die Zeichenebene, Mittelfinger nach unten; für das positive Proton kehrt sich die Kraft um – sie zeigt nach oben",
+        "Linke-Hand-Regel bei positiver Ladung: Daumen entgegen der Bewegung (nach links), Zeigefinger in die Zeichenebene, der Mittelfinger zeigt die Kraft nach oben",
         "der Kreismittelpunkt liegt also oberhalb; nach rechts laufend und nach oben gekrümmt heißt gegen den Uhrzeigersinn",
         "ein Elektron mit derselben Bewegung liefe im Uhrzeigersinn"
        ]
