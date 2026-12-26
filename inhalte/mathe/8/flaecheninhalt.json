@@ -2366,6 +2366,156 @@
      ]
     }
    }
+  },
+  {
+   "id": "c10",
+   "phase": "Trapez, Drachen, Vielecke",
+   "titel": "Umfang von Vielecken",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K2",
+       "f": "Beschreibe, wie du den Umfang eines beliebigen Vielecks bestimmst.",
+       "e": [
+        "Alle Seitenlängen addieren, einmal außen herum",
+        "vorher alle Längen in dieselbe Einheit umrechnen",
+        "Höhen und Diagonalen gehören nicht dazu"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Sechseck hat sechs gleich lange Seiten von je 4 cm. Berechne den Umfang.",
+       "e": [
+        "$U=6\\cdot 4=24$, also 24 cm",
+        "bei gleich langen Seiten: Anzahl der Seiten mal Seitenlänge"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum die Formel $U=2a+2b$ auch für das Parallelogramm gilt.",
+       "e": [
+        "Im Parallelogramm sind gegenüberliegende Seiten gleich lang",
+        "es gibt also zweimal die Seite $a$ und zweimal die Seite $b$",
+        "die Winkel spielen für den Umfang keine Rolle"
+       ]
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Umkehrung",
+       "k": "K6",
+       "f": "Eine Raute hat den Umfang 28 cm. Gib die Länge einer Seite an.",
+       "e": [
+        "7 cm",
+        "alle vier Seiten sind gleich lang: $28:4=7$"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Zwei Rechtecke mit den Seiten 5 cm und 3 cm werden an den kurzen Seiten zusammengelegt. Finn sagt: „Der Umfang verdoppelt sich auf 32 cm.“ Nimm Stellung.",
+       "e": [
+        "Falsch, der neue Umfang ist 26 cm",
+        "die beiden Seiten in der Mitte liegen nicht mehr am Rand: $32-2\\cdot 3=26$",
+        "Kontrolle: Rechteck mit 10 cm und 3 cm, $2\\cdot 10+2\\cdot 3=26$",
+        "verdoppelt hat sich nur der Flächeninhalt"
+       ],
+       "fv": "Der Umfang wird beim Zusammenlegen wie der Flächeninhalt addiert."
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Sandkasten hat acht gleich lange Seiten von je 1,20 m. Der Rand wird aus Brettern von 2,40 m Länge gebaut. Bestimme die Anzahl der Bretter.",
+       "e": [
+        "4 Bretter",
+        "Umfang: $8\\cdot 1{,}20=9{,}60$, also 9,60 m",
+        "$9{,}60:2{,}40=4$; jedes Brett reicht genau für zwei Seiten, es bleibt kein Rest"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Ein Drachen hat den Umfang 26 cm, eine Seite ist 5 cm lang. Bestimme die anderen Seitenlängen.",
+       "e": [
+        "5 cm, 8 cm und 8 cm",
+        "ein Drachen hat zwei Paare gleich langer Seiten, also zweimal 5 cm",
+        "$26-2\\cdot 5=16$ und $16:2=8$"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Aus einem großen Rechteck wird in der Mitte einer Seite ein Quadrat mit 2 cm Seitenlänge herausgeschnitten. Bestimme, wie sich der Umfang ändert.",
+       "e": [
+        "Der Umfang wird um 4 cm größer",
+        "am Rand fallen 2 cm weg, dafür kommen drei Quadratseiten dazu: $3\\cdot 2-2=4$",
+        "der Flächeninhalt wird dabei um 4 cm² kleiner"
+       ],
+       "fv": "Wird die Fläche kleiner, wird auch der Umfang kleiner."
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Zwei Parallelogramme mit den gleichen Seitenlängen haben den gleichen Umfang und den gleichen Flächeninhalt.“",
+       "e": [
+        "Falsch: Der Umfang ist gleich, der Flächeninhalt meistens nicht",
+        "der Flächeninhalt hängt von der Höhe ab",
+        "Beispiel mit 6 cm und 5 cm: Umfang immer 22 cm; Rechteck 30 cm², schräges Parallelogramm mit der Höhe 4 cm auf der Seite 6 cm nur 24 cm²"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Von einem Quadrat wird eine Ecke mit einem geraden, schrägen Schnitt abgeschnitten. Begründe, dass der Umfang dabei kleiner wird.",
+       "e": [
+        "Am Rand fallen zwei Stücke weg, dafür kommt die Schnittkante dazu",
+        "diese drei Strecken bilden ein Dreieck",
+        "im Dreieck sind zwei Seiten zusammen immer länger als die dritte",
+        "die Schnittkante ist also kürzer als die beiden weggefallenen Stücke zusammen"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Der Uferweg um einen See wird durch ein Sechseck angenähert, dessen Ecken auf dem Weg liegen. Beurteile, ob der Umfang des Sechsecks zu groß oder zu klein ist.",
+       "e": [
+        "Zu klein, wenn der Weg nicht genau gerade von Ecke zu Ecke verläuft",
+        "jede Seite ist die kürzeste Verbindung zweier Punkte, der gebogene Weg dazwischen ist länger",
+        "nimmt man zu den sechs Ecken weitere auf dem Weg dazu, wird die Näherung besser"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Von einem Dreieck sind nur zwei Seiten bekannt: 5 cm und 3 cm. Untersuche, welche Werte der Umfang haben kann.",
+       "e": [
+        "Der Umfang liegt zwischen 10 cm und 16 cm, die Grenzen selbst sind nicht möglich",
+        "die dritte Seite muss kürzer sein als $5+3=8$ und länger als $5-3=2$ (in cm)",
+        "also mehr als $5+3+2=10$ und weniger als $5+3+8=16$",
+        "bei 2 cm oder 8 cm lägen alle Punkte auf einer Strecke, es gäbe kein Dreieck"
+       ]
+      }
+     ]
+    }
+   }
   }
  ]
 }

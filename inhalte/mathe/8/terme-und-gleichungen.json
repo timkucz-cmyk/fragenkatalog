@@ -2354,6 +2354,160 @@
      ]
     }
    }
+  },
+  {
+   "id": "c11",
+   "phase": "Gleichungen und Ungleichungen",
+   "titel": "Formeln umstellen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c11-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du die Formel $U=3a$ nach $a$ umstellst.",
+       "e": [
+        "Beide Seiten durch 3 teilen: $a=\\frac{U}{3}$",
+        "Teilen macht das Multiplizieren mit 3 rückgängig",
+        "Beispiel gleichseitiges Dreieck: Bei $U=12$ cm ist $a=4$ cm"
+       ]
+      },
+      {
+       "id": "c11-a-1-2",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was es heißt, eine Formel nach einer Größe umzustellen.",
+       "e": [
+        "Die gesuchte Größe steht danach allein auf einer Seite",
+        "dazu formt man um wie bei einer Gleichung, auf beiden Seiten gleich",
+        "der Zusammenhang bleibt derselbe, nur die Schreibweise ändert sich"
+       ]
+      },
+      {
+       "id": "c11-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K4",
+       "f": "Für die Kosten gilt $K=p\\cdot n$ ($p$: Preis pro Stück, $n$: Anzahl). Stelle die Formel nach $n$ um.",
+       "e": [
+        "Beide Seiten durch $p$ teilen: $n=\\frac{K}{p}$",
+        "Bedeutung: Gesamtkosten geteilt durch Stückpreis ergibt die Anzahl",
+        "Beispiel: 15 € bei 3 € pro Stück sind 5 Stück"
+       ]
+      },
+      {
+       "id": "c11-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Begründe, warum man beim Umstellen einer Formel mit Variablen genauso rechnen darf wie mit Zahlen.",
+       "e": [
+        "Die Variablen stehen für Zahlen",
+        "deshalb gelten dieselben Rechenregeln und Äquivalenzumformungen",
+        "Vorsicht beim Teilen durch eine Variable: Sie darf nicht für 0 stehen"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c11-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Emil stellt $A=\\frac{g\\cdot h}{2}$ nach $h$ um und erhält $h=\\frac{A}{g}$. Nimm Stellung.",
+       "e": [
+        "Falsch, der Faktor 2 fehlt",
+        "erst mit 2 multiplizieren: $2A=g\\cdot h$, dann durch $g$ teilen: $h=\\frac{2A}{g}$",
+        "Kontrolle mit $g=6$, $h=4$: $A=12$; Emil erhält $12:6=2$, richtig ist $24:6=4$"
+       ],
+       "fv": "Die 2 im Nenner wird beim Umstellen vergessen."
+      },
+      {
+       "id": "c11-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Eine Handwerkerin berechnet ihre Rechnungen mit $K=45t+30$ ($t$: Stunden, $K$: Kosten in €). Stelle die Formel nach $t$ um.",
+       "e": [
+        "$t=\\frac{K-30}{45}$",
+        "erst den festen Betrag 30 subtrahieren, dann durch 45 teilen",
+        "Beispiel: Bei 165 € sind es $135:45=3$ Stunden"
+       ]
+      },
+      {
+       "id": "c11-a-2-3",
+       "art": "Verfahren vergleichen",
+       "k": "K1",
+       "f": "Mila stellt $U=2a+2b$ um zu $b=\\frac{U}{2}-a$, Can zu $b=\\frac{U-2a}{2}$. Beurteile, wer recht hat.",
+       "e": [
+        "Beide haben recht",
+        "Mila teilt zuerst durch 2, Can subtrahiert zuerst $2a$",
+        "die Terme sind gleichwertig: $\\frac{U-2a}{2}=\\frac{U}{2}-a$",
+        "Beispiel $U=20$, $a=6$: beide Male $b=4$"
+       ]
+      },
+      {
+       "id": "c11-a-2-4",
+       "art": "Begründen",
+       "k": "K2",
+       "f": "Du kennst von zwanzig Rechtecken den Flächeninhalt $A$ und die Breite $b$ und suchst jeweils die Länge $a$. Begründe, warum es sich lohnt, $A=a\\cdot b$ zuerst umzustellen.",
+       "e": [
+        "Man stellt nur einmal um: $a=\\frac{A}{b}$",
+        "danach setzt man zwanzigmal nur noch ein",
+        "sonst müsste man zwanzig einzelne Gleichungen lösen",
+        "die Formel passt auch in eine Tabellenkalkulation"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c11-a-3-1",
+       "art": "Randfall",
+       "k": "K1",
+       "f": "Aus $v=\\frac{s}{t}$ folgt $t=\\frac{s}{v}$. Beurteile, ob man damit für jede Geschwindigkeit $v$ eine Fahrzeit berechnen kann.",
+       "e": [
+        "Nein, für $v=0$ nicht: Durch 0 kann man nicht teilen",
+        "das passt zur Situation: Wer steht, kommt nie an",
+        "je kleiner $v$ wird, desto größer wird $t$: Für 10 km braucht man bei 5 km/h 2 h, bei 1 km/h 10 h"
+       ]
+      },
+      {
+       "id": "c11-a-3-2",
+       "art": "Grenzen der Regel",
+       "k": "K6",
+       "f": "Beurteile die Aussage: „Mit Addieren, Subtrahieren, Multiplizieren und Dividieren kann ich jede Formel nach jeder Variablen umstellen.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel $A=a^2$: Teilen durch $a$ ergibt $a=\\frac{A}{a}$, dann steht $a$ immer noch auf beiden Seiten",
+        "dafür braucht man eine neue Rechenart, die das Quadrieren umkehrt",
+        "richtig ist die Aussage z. B. für $U=2a+2b$"
+       ]
+      },
+      {
+       "id": "c11-a-3-3",
+       "art": "Vernetzen",
+       "k": "K3",
+       "f": "Ein Rechteck soll seinen Flächeninhalt behalten, aber doppelt so lang werden. Begründe mit einer umgestellten Formel, was mit der Breite passiert.",
+       "e": [
+        "Die Breite halbiert sich",
+        "umgestellt: $b=\\frac{A}{a}$; bei doppeltem $a$ teilt man durch das Doppelte",
+        "Beispiel $A=24$: $a=4$, $b=6$; $a=8$, $b=3$",
+        "Länge und Breite sind antiproportional"
+       ]
+      },
+      {
+       "id": "c11-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Für die Entfernung eines Gewitters gilt die Faustformel $s=\\frac{t}{3}$ ($t$: Sekunden zwischen Blitz und Donner, $s$ in km). Jan sagt: „Bei 2 km Entfernung höre ich den Donner nach genau 6 Sekunden.“ Beurteile Jans Aussage.",
+       "e": [
+        "Die Rechnung stimmt, das Wort „genau“ nicht",
+        "umgestellt: $t=3s$, also $t=3\\cdot 2=6$",
+        "die Faustformel rundet: Der Schall legt etwa 340 m pro Sekunde zurück, nicht genau 333 m",
+        "2000 m dauern damit rund 5,9 s",
+        "für eine Abschätzung reicht das Modell"
+       ]
+      }
+     ]
+    }
+   }
   }
  ]
 }

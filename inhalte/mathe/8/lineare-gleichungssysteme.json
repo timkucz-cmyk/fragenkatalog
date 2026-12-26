@@ -2220,6 +2220,316 @@
      ]
     }
    }
+  },
+  {
+   "id": "c9",
+   "phase": "Additionsverfahren und Sachaufgaben",
+   "titel": "Über- und unterbestimmte Systeme",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c9-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, wann ein Gleichungssystem überbestimmt heißt.",
+       "e": [
+        "Wenn es mehr Gleichungen als Variablen hat",
+        "Beispiel: drei Gleichungen mit den Variablen $x$ und $y$",
+        "eine Lösung muss alle Gleichungen erfüllen"
+       ]
+      },
+      {
+       "id": "c9-a-1-2",
+       "art": "Darstellung lesen",
+       "k": "K6",
+       "f": "Gib an, ob das System I: $x+y+z=6$, II: $x-z=1$ über- oder unterbestimmt ist.",
+       "e": [
+        "Unterbestimmt",
+        "es hat zwei Gleichungen, aber drei Variablen",
+        "deshalb kann es keine eindeutige Lösung geben"
+       ]
+      },
+      {
+       "id": "c9-a-1-3",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du bei drei Gleichungen mit den Variablen $x$ und $y$ prüfst, ob es eine Lösung gibt.",
+       "e": [
+        "Zuerst zwei Gleichungen als System lösen; widersprechen sie sich schon, gibt es keine Lösung",
+        "haben sie genau eine Lösung, diese in die dritte Gleichung einsetzen",
+        "stimmt sie auch dort, ist sie die Lösung des ganzen Systems",
+        "stimmt sie nicht, hat das System keine Lösung"
+       ]
+      },
+      {
+       "id": "c9-a-1-4",
+       "art": "Begründen",
+       "k": "K1",
+       "f": "Von zwei Zahlen ist nur bekannt, dass ihre Summe 10 ist. Begründe, warum man die Zahlen damit nicht bestimmen kann.",
+       "e": [
+        "Eine Gleichung für zwei Variablen: $x+y=10$, das ist unterbestimmt",
+        "es passen viele Paare, z. B. $(4\\mid 6)$ und $(7\\mid 3)$",
+        "erst eine zweite, unabhängige Angabe legt die Zahlen fest, z. B. „der Unterschied ist 4“"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c9-a-2-1",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Untersuche, ob das System I: $x+y=9$, II: $x-y=1$, III: $x+2y=13$ eine Lösung hat.",
+       "e": [
+        "Ja, $(5\\mid 4)$",
+        "$\\text{I}+\\text{II}$: $2x=10$, also $x=5$ und $y=4$",
+        "Einsetzen in III: $5+8=13$ ✓"
+       ]
+      },
+      {
+       "id": "c9-a-2-2",
+       "art": "Fehleranalyse",
+       "k": "K1",
+       "f": "Ben löst I: $x+y=5$, II: $x-y=1$, III: $2x+y=9$. Aus I und II erhält er $(3\\mid 2)$ und sagt: „Fertig.“ Nimm Stellung.",
+       "e": [
+        "Falsch, Ben hat III nicht geprüft",
+        "$2\\cdot 3+2=8$, nicht 9",
+        "das System hat keine Lösung",
+        "eine Lösung muss alle drei Gleichungen erfüllen"
+       ],
+       "fv": "Die übrige Gleichung wird für überflüssig gehalten."
+      },
+      {
+       "id": "c9-a-2-3",
+       "art": "Darstellung wechseln",
+       "k": "K5",
+       "f": "Beschreibe, wie drei verschiedene Geraden liegen müssen, damit das zugehörige Gleichungssystem genau eine Lösung hat.",
+       "e": [
+        "Alle drei Geraden gehen durch denselben Punkt",
+        "dieser Punkt ist die Lösung",
+        "schneiden sich die Geraden in verschiedenen Punkten oder sind zwei parallel, gibt es keine Lösung"
+       ]
+      },
+      {
+       "id": "c9-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "2 Hefte und 3 Stifte kosten zusammen 9 €. Gib eine zweite Angabe an, mit der man beide Preise eindeutig bestimmen kann.",
+       "e": [
+        "Zum Beispiel: 1 Heft und 1 Stift kosten zusammen 4 €",
+        "dann kostet ein Heft 3 € und ein Stift 1 €, Probe: $2\\cdot 3+3\\cdot 1=9$ ✓",
+        "nicht geeignet: „4 Hefte und 6 Stifte kosten 18 €“, das ist nur das Doppelte der ersten Angabe"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c9-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein überbestimmtes Gleichungssystem hat nie eine Lösung.“",
+       "e": [
+        "Falsch",
+        "Gegenbeispiel I: $x+y=5$, II: $x-y=1$, III: $2x+y=8$ mit der Lösung $(3\\mid 2)$",
+        "III passt hier, weil III keine neue Bedingung stellt",
+        "bei beliebig gewählten Gleichungen gibt es aber meistens keine Lösung"
+       ]
+      },
+      {
+       "id": "c9-a-3-2",
+       "art": "Randfall",
+       "k": "K3",
+       "f": "Tara sagt: „Drei Gleichungen reichen immer, um zwei Variablen eindeutig zu bestimmen.“ Beurteile Taras Aussage.",
+       "e": [
+        "Falsch, auf die Anzahl allein kommt es nicht an",
+        "Beispiel I: $x+y=4$, II: $2x+2y=8$, III: $3x+3y=12$: alle sagen dasselbe, es gibt unendlich viele Lösungen",
+        "widersprechen sich die Gleichungen, gibt es keine Lösung"
+       ]
+      },
+      {
+       "id": "c9-a-3-3",
+       "art": "Verallgemeinern",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Ein unterbestimmtes Gleichungssystem hat immer unendlich viele Lösungen.“",
+       "e": [
+        "Falsch, meistens stimmt es, aber nicht immer",
+        "Gegenbeispiel I: $x+y+z=1$, II: $x+y+z=2$: Die Gleichungen widersprechen sich, es gibt keine Lösung",
+        "genau eine Lösung kann ein unterbestimmtes System nie haben"
+       ]
+      },
+      {
+       "id": "c9-a-3-4",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Aus drei Messungen zu zwei gesuchten Größen entstehen drei Gleichungen, die keine gemeinsame Lösung haben. Beurteile, ob die Messungen deshalb unbrauchbar sind.",
+       "e": [
+        "Nicht unbedingt: Messwerte sind nie ganz genau",
+        "oft schneiden sich die drei Geraden nur ungefähr in einem Punkt und bilden ein kleines Dreieck",
+        "ein Punkt in diesem Dreieck ist ein guter Näherungswert",
+        "ist das Dreieck groß, steckt wahrscheinlich ein Messfehler dahinter"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "c10",
+   "phase": "Additionsverfahren und Sachaufgaben",
+   "titel": "Systeme mit drei Variablen",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c10-a-1-1",
+       "art": "Verfahren beschreiben",
+       "k": "K6",
+       "f": "Beschreibe, wie du ein Gleichungssystem mit drei Gleichungen und drei Variablen löst.",
+       "e": [
+        "Aus zwei verschiedenen Gleichungspaaren dieselbe Variable eliminieren",
+        "das neue System mit zwei Variablen lösen",
+        "rückwärts einsetzen, um die dritte Variable zu bestimmen",
+        "Probe in allen drei Gleichungen"
+       ]
+      },
+      {
+       "id": "c10-a-1-2",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "Löse das System I: $x+y+z=9$, II: $y+z=5$, III: $z=2$.",
+       "e": [
+        "$(4\\mid 3\\mid 2)$",
+        "von unten nach oben: $z=2$ in II ergibt $y=3$",
+        "beides in I: $x+3+2=9$, also $x=4$"
+       ]
+      },
+      {
+       "id": "c10-a-1-3",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erläutere, was es bedeutet, dass $(1\\mid 4\\mid 2)$ die Lösung eines Gleichungssystems mit den Variablen $x$, $y$ und $z$ ist.",
+       "e": [
+        "$x=1$, $y=4$ und $z=2$, die Reihenfolge ist wichtig",
+        "alle Gleichungen sind mit diesen drei Zahlen gleichzeitig erfüllt",
+        "das Zahlentripel ist eine Lösung, nicht drei Lösungen"
+       ],
+       "fv": "Das Tripel wird als drei verschiedene Lösungen gezählt."
+      },
+      {
+       "id": "c10-a-1-4",
+       "art": "Umkehrung",
+       "k": "K1",
+       "f": "Untersuche, ob $(2\\mid 1\\mid 3)$ das System I: $x+y+z=6$, II: $x-y=1$, III: $y+z=5$ löst.",
+       "e": [
+        "Nein",
+        "I: $2+1+3=6$ ✓, II: $2-1=1$ ✓",
+        "III: $1+3=4$, nicht 5",
+        "eine nicht erfüllte Gleichung reicht, damit es keine Lösung ist"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c10-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Lea addiert I und II, dabei fällt $z$ weg. Dann addiert sie I und III, dabei fällt $y$ weg. Sie kommt mit den beiden neuen Gleichungen nicht weiter. Beschreibe Leas Fehler.",
+       "e": [
+        "Lea hat verschiedene Variablen eliminiert",
+        "in den neuen Gleichungen stehen $x$ und $y$ bzw. $x$ und $z$, zusammen immer noch drei Variablen",
+        "sie muss beide Male dieselbe Variable eliminieren, dann bleiben zwei Gleichungen mit zwei Variablen"
+       ],
+       "fv": "Hauptsache, irgendeine Variable fällt weg."
+      },
+      {
+       "id": "c10-a-2-2",
+       "art": "Verfahren übertragen",
+       "k": "K3",
+       "f": "Löse das System I: $x+y+z=8$, II: $x-y+z=4$, III: $2x+y-z=5$.",
+       "e": [
+        "$(3\\mid 2\\mid 3)$",
+        "$\\text{I}-\\text{II}$: $2y=4$, also $y=2$",
+        "$\\text{I}+\\text{III}$: $3x+2y=13$, also $3x=9$ und $x=3$",
+        "in I: $3+2+z=8$, also $z=3$; Probe in III: $6+2-3=5$ ✓"
+       ]
+      },
+      {
+       "id": "c10-a-2-3",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Mia, Tom und Eva sind zusammen 32 Jahre alt. Mia ist 2 Jahre älter als Tom, Tom ist doppelt so alt wie Eva. Gib ein passendes Gleichungssystem an.",
+       "e": [
+        "$m$, $t$, $e$: Alter von Mia, Tom und Eva in Jahren",
+        "I: $m+t+e=32$, II: $m=t+2$, III: $t=2e$",
+        "Lösung zur Kontrolle: Mia 14, Tom 12, Eva 6"
+       ]
+      },
+      {
+       "id": "c10-a-2-4",
+       "art": "Verfahren vergleichen",
+       "k": "K2",
+       "f": "Gegeben ist I: $x+y+z=12$, II: $y=2x$, III: $z=3x$. Begründe, welches Lösungsverfahren hier günstig ist.",
+       "e": [
+        "Das Einsetzungsverfahren, denn II und III sind schon nach $y$ und $z$ aufgelöst",
+        "beides in I einsetzen: $x+2x+3x=12$, also $6x=12$ und $x=2$",
+        "damit $y=4$ und $z=6$",
+        "das Additionsverfahren geht auch, braucht hier aber mehr Schritte"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c10-a-3-1",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Beurteile die Aussage: „Drei Gleichungen mit drei Variablen haben immer genau eine Lösung.“",
+       "e": [
+        "Falsch",
+        "steckt in einer Gleichung nichts Neues, gibt es keine eindeutige Lösung, z. B. I: $x+y+z=6$, II: $2x+2y+2z=12$, III: $x=y$",
+        "widersprechen sich zwei Gleichungen, gibt es keine Lösung, z. B. $x+y+z=6$ und $x+y+z=7$",
+        "wie bei zwei Variablen: genau eine, keine oder unendlich viele Lösungen"
+       ]
+      },
+      {
+       "id": "c10-a-3-2",
+       "art": "Verallgemeinern",
+       "k": "K3",
+       "f": "Beurteile, ob das Lösungsverfahren für drei Variablen auch bei vier Gleichungen mit vier Variablen funktioniert.",
+       "e": [
+        "Ja, das Verfahren lässt sich fortsetzen",
+        "zuerst dieselbe Variable dreimal eliminieren: aus vier Gleichungen werden drei mit drei Variablen",
+        "dann weiter wie bekannt, am Ende rückwärts einsetzen",
+        "der Aufwand steigt aber deutlich, deshalb nutzt man dafür Computer"
+       ]
+      },
+      {
+       "id": "c10-a-3-3",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Finn sagt: „Systeme mit zwei Variablen löse ich mit einer Zeichnung im Koordinatensystem. Das mache ich bei drei Variablen genauso.“ Beurteile Finns Aussage.",
+       "e": [
+        "So geht es nicht: Im Koordinatensystem gibt es nur Achsen für $x$ und $y$",
+        "für ein Tripel $(x\\mid y\\mid z)$ braucht man eine dritte Achse, also den Raum",
+        "das lässt sich auf Papier kaum genau ablesen",
+        "deshalb rechnet man bei drei Variablen"
+       ]
+      },
+      {
+       "id": "c10-a-3-4",
+       "art": "Randfall",
+       "k": "K6",
+       "f": "Paul löst ein System mit drei Gleichungen und drei Variablen richtig und erhält dabei die Gleichung $0=0$. Er sagt: „Dann sind $x$, $y$ und $z$ gleich 0.“ Beurteile Pauls Aussage.",
+       "e": [
+        "Falsch, $0=0$ sagt nichts über $x$, $y$ und $z$ aus",
+        "die Gleichung ist immer wahr: In einer der drei Gleichungen steckte nichts Neues",
+        "übrig bleiben höchstens zwei Bedingungen für drei Variablen",
+        "es gibt also keine eindeutige Lösung, meistens unendlich viele"
+       ],
+       "fv": "$0=0$ wird als Lösung 0 gedeutet."
+      }
+     ]
+    }
+   }
   }
  ]
 }

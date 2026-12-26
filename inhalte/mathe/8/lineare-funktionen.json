@@ -2346,6 +2346,164 @@
      ]
     }
    }
+  },
+  {
+   "id": "c12",
+   "phase": "Nullstellen und Schnittpunkte",
+   "titel": "Lineares Wachstum",
+   "fragen": {
+    "alle": {
+     "I": [
+      {
+       "id": "c12-a-1-1",
+       "art": "Bedeutung erläutern",
+       "k": "K2",
+       "f": "Erkläre, was man unter linearem Wachstum versteht.",
+       "e": [
+        "In gleichen Schritten ändert sich der Wert immer um den gleichen Betrag",
+        "zum Beispiel jeden Tag 3 cm mehr",
+        "die Funktionsgleichung ist $f(x)=mx+b$ mit der Änderung $m$ (wenn $x$ um 1 wächst) und dem Anfangswert $b$"
+       ]
+      },
+      {
+       "id": "c12-a-1-2",
+       "art": "Ergebnis deuten",
+       "k": "K4",
+       "f": "Für den Wasserstand in einer Regentonne gilt $f(x)=4x+10$ ($x$ in Minuten, $f(x)$ in cm). Erläutere, was die Zahlen 4 und 10 bedeuten.",
+       "e": [
+        "10: Zu Beginn steht das Wasser 10 cm hoch (Anfangswert)",
+        "4: Der Wasserstand steigt jede Minute um 4 cm",
+        "nach 5 Minuten sind es $4\\cdot 5+10=30$ cm"
+       ]
+      },
+      {
+       "id": "c12-a-1-3",
+       "art": "Verfahren übertragen",
+       "k": "K6",
+       "f": "In gleichen Zeitabständen misst du die Werte 7, 12, 17 und 22. Untersuche, ob die Werte zu linearem Wachstum passen.",
+       "e": [
+        "Ja, die Zunahme ist immer 5",
+        "Anfangswert 7, Änderung 5 pro Schritt: $f(x)=5x+7$",
+        "der nächste Wert wäre 27"
+       ]
+      },
+      {
+       "id": "c12-a-1-4",
+       "art": "Darstellung lesen",
+       "k": "K5",
+       "f": "Beschreibe, woran du lineares Wachstum an einem Graphen erkennst.",
+       "e": [
+        "Die Punkte liegen auf einer Geraden",
+        "die Steigung $m$ ist die Änderung, wenn $x$ um 1 wächst",
+        "der $y$-Achsenabschnitt $b$ ist der Anfangswert",
+        "eine gebogene Kurve gehört nicht zu linearem Wachstum"
+       ]
+      }
+     ],
+     "II": [
+      {
+       "id": "c12-a-2-1",
+       "art": "Fehleranalyse",
+       "k": "K6",
+       "f": "Es ist $f(0)=5$, $f(1)=8$ und $f(3)=14$. Nora sagt: „Erst 3 mehr, dann 6 mehr, also kein lineares Wachstum.“ Nimm Stellung.",
+       "e": [
+        "Falsch, Nora hat die Schritte bei $x$ nicht beachtet",
+        "von 0 bis 1 ist es ein Schritt mit $+3$, von 1 bis 3 sind es zwei Schritte mit zusammen $+6$",
+        "pro Schritt ist es immer $+3$: Die Werte passen zu $f(x)=3x+5$"
+       ],
+       "fv": "Es werden nur die Funktionswerte verglichen, nicht die Schritte bei $x$."
+      },
+      {
+       "id": "c12-a-2-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Guthaben von 100 € wächst jedes Jahr um 10 %. Lukas sagt: „Es sind immer 10 %, also ist das Wachstum linear.“ Beurteile die Aussage von Lukas.",
+       "e": [
+        "Falsch",
+        "100 €, 110 €, 121 €: Die Zunahme ist erst 10 €, dann 11 €",
+        "linear wäre es nur bei gleichem Betrag, zum Beispiel jedes Jahr 10 €",
+        "gleicher Prozentsatz bedeutet nicht gleicher Betrag"
+       ],
+       "fv": "Gleicher Prozentsatz wird mit gleicher Zunahme verwechselt."
+      },
+      {
+       "id": "c12-a-2-3",
+       "art": "Umkehrung",
+       "k": "K3",
+       "f": "Bei linearem Wachstum ist $f(2)=11$ und $f(5)=20$. Bestimme den Anfangswert.",
+       "e": [
+        "Der Anfangswert ist 5",
+        "in 3 Schritten kommen 9 dazu, also 3 pro Schritt",
+        "von $x=2$ zwei Schritte zurück: $11-2\\cdot 3=5$",
+        "Probe: $3\\cdot 5+5=20$ ✓"
+       ]
+      },
+      {
+       "id": "c12-a-2-4",
+       "art": "Modellieren",
+       "k": "K4",
+       "f": "Ein Becken enthält 300 m³ Wasser, pro Stunde laufen 25 m³ ab. Begründe, dass man das mit $f(x)=mx+b$ beschreiben kann, obwohl das Wasser weniger wird.",
+       "e": [
+        "In jeder Stunde ändert sich die Menge um den gleichen Betrag, nämlich um $-25$ m³",
+        "$f(x)=-25x+300$, die Änderung $m$ ist negativ",
+        "man spricht auch von linearer Abnahme",
+        "sinnvoll nur bis $x=12$, dann ist das Becken leer"
+       ]
+      }
+     ],
+     "III": [
+      {
+       "id": "c12-a-3-1",
+       "art": "Modell beurteilen",
+       "k": "K4",
+       "f": "Ein Kind ist mit 8 Jahren 128 cm und mit 10 Jahren 140 cm groß. Ole berechnet daraus mit linearem Wachstum die Größe mit 30 Jahren. Beurteile Oles Vorgehen.",
+       "e": [
+        "Nicht sinnvoll: Es ergeben sich 260 cm",
+        "Rechnung: 6 cm pro Jahr, $140+20\\cdot 6=260$",
+        "Menschen wachsen nicht gleichmäßig und hören als Jugendliche oder junge Erwachsene auf zu wachsen",
+        "zwischen 8 und 10 Jahren ist das Modell brauchbar, z. B. etwa 134 cm mit 9 Jahren"
+       ]
+      },
+      {
+       "id": "c12-a-3-2",
+       "art": "Aussage beurteilen",
+       "k": "K1",
+       "f": "Ein Baum ist in den letzten 10 Jahren um 5 m gewachsen. Beurteile die Aussage: „Dann ist er jedes Jahr um 50 cm gewachsen.“",
+       "e": [
+        "Das ist nicht sicher, 50 cm pro Jahr sind nur der Durchschnitt",
+        "die Aussage setzt lineares Wachstum voraus, bekannt ist aber nur die gesamte Zunahme",
+        "möglich ist auch: 5 Jahre lang je 70 cm, dann 5 Jahre lang je 30 cm, zusammen ebenfalls 5 m",
+        "prüfen könnte man es mit Messwerten aus den Jahren dazwischen"
+       ],
+       "fv": "Aus einer Gesamtzunahme wird auf eine gleichmäßige Zunahme geschlossen."
+      },
+      {
+       "id": "c12-a-3-3",
+       "art": "Vernetzen",
+       "k": "K5",
+       "f": "Zwei Pflanzen wachsen linear, beide jede Woche um denselben Betrag. Eine war am Anfang kleiner. Begründe, warum sie die größere nie einholt.",
+       "e": [
+        "Beide wachsen jede Woche um den gleichen Betrag, der Unterschied bleibt immer gleich",
+        "die Graphen haben die gleiche Steigung und verschiedene Anfangswerte, sind also parallel",
+        "parallele Geraden haben keinen Schnittpunkt",
+        "einholen könnte die kleinere nur mit größerem $m$"
+       ]
+      },
+      {
+       "id": "c12-a-3-4",
+       "art": "Grenzen der Regel",
+       "k": "K1",
+       "f": "Von einem Wachstum kennst du nur zwei Messwerte. Beurteile, ob du damit entscheiden kannst, ob es linear ist.",
+       "e": [
+        "Nein, durch zwei Punkte geht immer eine Gerade",
+        "Beispiel: Auf 2 und 4 kann 6 folgen (immer $+2$) oder 8 (immer verdoppelt)",
+        "man braucht mindestens einen dritten Wert",
+        "auch dann ist es bei Messungen nur ein Hinweis, kein Beweis"
+       ]
+      }
+     ]
+    }
+   }
   }
  ]
 }
